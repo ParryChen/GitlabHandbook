@@ -38,6 +38,7 @@ A proof of concept attestation program is available [in this merge request.](htt
 * The cosign binary is feature-complete. This is in contrast to [sigstore-ruby](https://github.com/sigstore/sigstore-ruby), for example, which only supports verification.
 * `cosign` is the most widely used mechanism through which to interact with sigstore, which means there will be documentation and support if we run into any issues.
 * Shipping a binary means we can leverage existing tooling to maintain dependencies, such as [Renovate](/handbook/engineering/infrastructure-platforms/gitlab-delivery/build/maintenance/renovate/)
+* Calling out to `cosign` will result in this being run in a separate process, so it will have a degree of separation from the dependencies and concerns of the Rails backend.
 
 **Cons:**
 
