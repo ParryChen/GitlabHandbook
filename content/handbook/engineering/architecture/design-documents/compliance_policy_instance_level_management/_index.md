@@ -55,7 +55,7 @@ We propose designating a top-level group as the central authority for compliance
 3. Compliance frameworks are automatically applied to all other top-level groups in the instance.
 4. Security policies are scoped to compliance frameworks.
 5. Projects in any group can use the CSP Group's frameworks.
-6. When a project with an assoicated framework from the CSP Group runs a pipeline, it enforces the associated policies.
+6. When a project with an associated framework from the CSP Group runs a pipeline, it enforces the associated policies.
 
 ### Entity Relationship Diagram
 
