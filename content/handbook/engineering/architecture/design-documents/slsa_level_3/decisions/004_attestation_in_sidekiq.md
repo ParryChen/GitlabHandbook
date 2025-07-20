@@ -97,16 +97,36 @@ the two services.
 
 * Interacting with a command-line tool is high-risk. Although initially the parameters we would pass to the tool are not user-controlled, this may change later depending on requirements. This negative consequence can be mitigated by adhering to well-established procedures documented in the [Shell command development guidelines page](https://docs.gitlab.com/development/shell_commands/).
 
-## Performance Analysis
+## Performance & availability
 
-The relative performance difference in signign between Golang and Gitlab Rails
+In order to ensure high-levels of availability and robust performance, several
+measures will be put in place by the `SSCS: Pipeline Security` team.
+
+Firstly, in order to assess performance of `cosign` calls in production, we will
+instrument the binary. This will allow for detailed observation of performance
+of the binary at a high-level as well as detailed analysis of any potential
+bottlenecks during execution.
+
+Secondly, rollout of this feature will occur behind a feature flag so that we
+can measure the impacts to performance as we scale up. Furthermore, while the
+[architectural decision](https://gitlab.com/gitlab-org/gitlab/-/issues/547903#note_2574511236)
+has not been finalised, at this stage this feature will only be enabled for
+users who specifically opt-in.
+
+Additionally, the Sidekiq job will be configured to retry [as appropriate](https://docs.gitlab.com/development/sidekiq/#retries) to ensure
+that sporadic outages of sigstore infrastructure do not lead to persistent
+failures in SLSA attestation generation.
+
+### Benchmarking
+
+The relative performance difference in signign between Golang and GitLab Rails
 [was analysed](https://gitlab.com/gitlab-org/gitlab/-/issues/556202). In both cases the test
 performs the signature and publishes the records to `Rekor` *two times*.
 
 The analysis demonstrates no significant performance gains in Golang relative to
 GitLab Rails.
 
-### Gitlab Rails
+#### GitLab Rails
 
 ```console
 Command: ["cosign", "attest-blob", "--yes", "--new-bundle-format",
@@ -123,7 +143,7 @@ Monotonic time: 0.506 seconds
 Duration (ms): 506.1 milliseconds
 ```
 
-### Golang
+#### Golang
 
 ```console
 --- Execution Time ---
