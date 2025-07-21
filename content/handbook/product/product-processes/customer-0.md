@@ -4,13 +4,19 @@ title: Customer 0
 
 ### What is Customer 0?
 
-Customer 0 is our model of collaboration throughout the development and launch of new features to **validate their usability and value before broad release**. It includes requirements delivery, validation of intended functionality and mockups, and alpha/beta testing.
+Customer 0 means that internal team members act as first customers for new features. It is our model of collaboration throughout the development and launch of new features to **validate their usability and value before broad release**. It includes requirements delivery, validation of intended functionality and mockups, and alpha/beta testing.
 
 Every feature we are building that targets an audience that can be represented by a group of GitLab team members and that matches their needs, must be shipped to a level of quality that we would want to use ourselves.
 
 For that to have the highest possible business impact, we need to ensure that the way we work is either the same as how our customers use our product, or that we need to help our customers benefit from the way we work. The solutions we build for ourselves should also be incorporated into our product, and ideally not require extra work from the customer.
 
 Due to the fact that we already have workarounds in place for our teams to circumvent shortcomings in our product, teams also will have to critically evaluate whether "Customer 0" requests might be consequences of us using existing workarounds, or us not following DevSecOps best practices.
+
+#### Customer 0 & dogfooding
+
+There is a lot of overlap between Customer 0 and dogfooding. In both models, feedback from team members about value, usefulness and usability of features we are actively building should inform our product, design and engineering choices.
+
+The main difference is what moment of the product development flow a feature is in: While the Customer 0 model is relevant for the **ideation, development and launch of new features**, dogfooding takes over **once these features are part of our product**.
 
 #### What it means to be a "Customer 0"
 
@@ -28,10 +34,8 @@ Due to the fact that we already have workarounds in place for our teams to circu
 
 **Awareness**
 
-- In line with our Product Principles, Customer 0 recognises that we are not a replacement of actual customers, nor can we fully represent the diversity of customer experiences.
+- In line with our Product Principles, Customer 0 recognises that we are not a replacement of actual customers, nor can we fully represent the diversity of customer experiences. However, our internal use cases are a helpful informant and early indicator of value.
 
-#### Customer 0 & dogfooding
+#### Resources
 
-There is a lot of overlap between Customer 0 and dogfooding. In both models, feedback from team members about value, usefulness and usability of features we are actively building should inform our product, design and engineering choices.
-
-The main difference is what moment of the product development flow a feature is in: While the Customer 0 model is relevant for the ideation, development and launch of new features, dogfooding becomes important once these features are part of our product.
+The Product Security team has been piloting the Customer 0 approach. As part of that effort, they created [4 temaples for requesting Customer 0 validation](handbook/security/product-security/security-platforms-architecture/security-interlock/request-customer-zero-validation/#request-types).
