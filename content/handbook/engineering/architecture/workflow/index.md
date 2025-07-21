@@ -363,7 +363,7 @@ is [no right or wrong here](https://docs.google.com/document/d/1UKAK51eyy7dOA9pR
 
 - **Consultation**: Groups that should be consulted but cannot block (e.g., Domain Experts, Functional Experts)
 - **Blocking Authority**: Groups that can block proposals (e.g., App Sec for security-related changes)
-- The distinction should be clear in the design document or epic
+- The distinction should be clear in the design document.
 
 ## Stakeholder Communication
 
