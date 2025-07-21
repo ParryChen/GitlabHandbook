@@ -1,0 +1,647 @@
+- name: Adaptive
+  pipeline: Airflow
+  raw_schema: adaptive_custom
+  prep_schema: x
+  audience: Finance
+  rf_slo: ""
+  mnpi: "Yes"
+  tier: "Tier 2"
+
+- name: "Adobe / Bizible"
+  pipeline: Airflow
+  raw_schema: bizible
+  prep_schema: sensitive
+  audience: Marketing
+  rf_slo: 24h / 36h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Airflow
+  pipeline: Stitch
+  raw_schema: airflow_stitch
+  prep_schema: airflow
+  audience: Data Team
+  rf_slo: 24h / 24h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: AWS Billing
+  pipeline: Snowflake external tables
+  raw_schema: aws_billing
+  prep_schema: aws_billing
+  audience: Engineering
+  rf_slo: 24h / 24h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Clari
+  pipeline: Airflow
+  raw_schema: clari
+  prep_schema: clari
+  audience: Sales
+  rf_slo: 24h / 24h
+  mnpi: "Yes"
+  tier: "Tier 2"
+
+- name: Clearbit
+  pipeline: x
+  raw_schema: x
+  prep_schema: x
+  audience: x / x
+  rf_slo: ""
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: ClickHouse billing
+  pipeline: Airflow
+  raw_schema: clickhouse_billing
+  prep_schema: clickhouse_billing
+  audience: Engineering
+  rf_slo: 24h / 24h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Common Room
+  pipeline: Snowflake task
+  raw_schema: commonroom
+  prep_schema: commonroom
+  audience: DevRels/Developer Advocates
+  rf_slo: ""
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Cornerstone
+  pipeline: Fivetran
+  raw_schema: cornerstone
+  prep_schema: t.b.d.
+  audience: People
+  rf_slo: 6h / 12h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Coupa Production
+  pipeline: Fivetran
+  raw_schema: coupa
+  prep_schema: coupa
+  audience: Marketing
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Coupa Sandbox
+  pipeline: Fivetran
+  raw_schema: coupa_sandbox
+  prep_schema: coupa_sandbox
+  audience: Marketing
+  rf_slo: Ad-hoc
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: CustomersDot
+  pipeline: pgp
+  raw_schema: tap_postgres
+  prep_schema: customers
+  audience: Product
+  rf_slo: 24h / x
+  mnpi: "No"
+  tier: "Tier 1"
+
+- name: Demandbase
+  pipeline: Snowflake task
+  raw_schema: demandbase
+  prep_schema: demandbase
+  audience: Marketing
+  rf_slo: 24h / x
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Demo Architecture Portal
+  pipeline: Stitch
+  raw_schema: demo_architecture_portal
+  prep_schema: demo_architecture_portal
+  audience: Sales and marketing
+  rf_slo: 7 Days/7 Days
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Elastic Search Billing
+  pipeline: Airflow
+  raw_schema: elasticsearch_billing
+  prep_schema: elastic_billing
+  audience: Engineering
+  rf_slo: 24h / 24h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: End to End test metrics
+  pipeline: Snowflake tasks
+  raw_schema: e2e_metrics
+  prep_schema: e2e_metrics
+  audience: Engineering
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Ecosystems BVA
+  pipeline: Airflow
+  raw_schema: ecosystems
+  prep_schema: ecosystems
+  audience: Sales
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Facebook_ads
+  pipeline: Fivetran
+  raw_schema: facebook_ads
+  prep_schema: facebook_ads
+  audience: Marketing
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Fivetran_Logs
+  pipeline: Fivetran
+  raw_schema: N/A
+  prep_schema: N/A
+  audience: Data
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Flaky test Metrics
+  pipeline: Snowflake tasks
+  raw_schema: flaky_tests
+  prep_schema: flaky_tests
+  audience: Engineering
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Gainsight Customer Success
+  pipeline: Fivetran
+  raw_schema: gainsight_customer_success
+  prep_schema: gainsight_customer_success
+  audience: Customer Success
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: GitLab.com
+  pipeline: pgp
+  raw_schema: tap_postgres
+  prep_schema: gitlab_dotcom
+  audience: Product, Engineering
+  rf_slo: 12h / 55h
+  mnpi: "No"
+  tier: "Tier 1"
+
+- name: GitLab Ops DB
+  pipeline: pgp
+  raw_schema: tap_postgres
+  prep_schema: gitlab_ops
+  audience: Engineering
+  rf_slo: 6h / x
+  mnpi: "No"
+  tier: "Tier 1"
+
+- name: GitLab Profiler DB
+  pipeline: x
+  raw_schema: x
+  prep_schema: x
+  audience: x
+  rf_slo: x / x
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: GitLab Container Registry Logs
+  pipeline: Airflow
+  raw_schema: Container Registry
+  prep_schema: Container Registry
+  audience: Engineering
+  rf_slo: x
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Google Ads
+  pipeline: Fivetran
+  raw_schema: google_ads
+  prep_schema: google_ads
+  audience: Marketing
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Google Analytics 360
+  pipeline: Fivetran
+  raw_schema: google_analytics_360_fivetran
+  prep_schema: google_analytics_360
+  audience: Marketing
+  rf_slo: 6h / 32h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Google Analytics 4
+  pipeline: BigQuery Exporter
+  raw_schema: google_analytics_4_bigquery
+  prep_schema: google_analytics_4
+  audience: Marketing
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Google Cloud Billing
+  pipeline: BigQuery Exporter
+  raw_schema: gcp_billing
+  prep_schema: gcp_billing
+  audience: Engineering
+  rf_slo: 24h / x
+  mnpi: "No"
+  tier: "Tier 1"
+
+- name: Google Search Console
+  pipeline: Fivetran
+  raw_schema: google_search_console
+  prep_schema: google_search_console
+  audience: Marketing
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Graphite API
+  pipeline: Airflow
+  raw_schema: engineering_extracts
+  prep_schema: x
+  audience: Engineering
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Greenhouse
+  pipeline: Sheetload
+  raw_schema: greenhouse
+  prep_schema: greenhouse
+  audience: People
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Hackerone
+  pipeline: Airflow
+  raw_schema: hackerone
+  prep_schema: x
+  audience: Security/Engineering
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Handbook YAML Files
+  pipeline: Airflow
+  raw_schema: gitlab_data_yaml
+  prep_schema: gitlab_data_yaml
+  audience: Multiple
+  rf_slo: 8h / 24h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Handbook MR Data
+  pipeline: Airflow
+  raw_schema: handbook
+  prep_schema: handbook
+  audience: Multiple
+  rf_slo: 24h / 24h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Handbook Git Log Data
+  pipeline: Airflow
+  raw_schema: handbook
+  prep_schema: handbook
+  audience: Multiple
+  rf_slo: 1w / 1m
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Iterable
+  pipeline: Fivetran
+  raw_schema: iterable
+  prep_schema: n/a
+  audience: Multiple
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Just Global Campaigns
+  pipeline: Snowflake task
+  raw_schema: just_global_campaigns
+  prep_schema: just_global_campaigns
+  audience: Marketing
+  rf_slo: 7d / 14d
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Kantata
+  pipeline: Airflow
+  raw_schema: kantata
+  prep_schema: kantata
+  audience: Customer Success
+  rf_slo: 24h / 48h
+  mnpi: "Yes"
+  tier: "Tier 3"
+
+- name: Level Up/Thought Industries
+  pipeline: Airflow
+  raw_schema: level_up
+  prep_schema: level_up
+  audience: People
+  rf_slo: 24h / 24h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: LinkedIn ads
+  pipeline: Fivetran
+  raw_schema: linkedin_ads
+  prep_schema: n/a
+  audience: Marketing
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: MailGun
+  pipeline: Airflow
+  raw_schema: mailgun
+  prep_schema: sensitive
+  audience: Sales, Marketing, Customer Success, Digital Success
+  rf_slo: 24h / 24h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Marketo
+  pipeline: Fivetran
+  raw_schema: marketo
+  prep_schema: x
+  audience: Marketing
+  rf_slo: 24h / 24h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Monte Carlo
+  pipeline: Snowflake Share
+  raw_schema: n/a
+  prep_schema: prep_legacy
+  audience: Data
+  rf_slo: 12h / 24h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Netsuite
+  pipeline: Fivetran
+  raw_schema: netsuite_fivetran
+  prep_schema: netsuite
+  audience: Finance
+  rf_slo: 6h / 24h
+  mnpi: "Yes"
+  tier: "Tier 2"
+
+- name: Omamori
+  pipeline: Airflow
+  raw_schema: omamori
+  prep_schema: omamori
+  audience: Engineering
+  rf_slo: 1h / 24h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Pajamas Adoption Scanner
+  pipeline: Airflow
+  raw_schema: pajamas_adoption_scanner
+  prep_schema: pajamas_adoption_scanner
+  audience: Engineering
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: PMG
+  pipeline: x
+  raw_schema: pmg
+  prep_schema: pmg
+  audience: x
+  rf_slo: x / x
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Time Off by Deel
+  pipeline: Snowpipe
+  raw_schema: pto
+  prep_schema: gitlab_pto
+  audience: Engineering Productivity / People
+  rf_slo: 7 days / x
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Qualtrics
+  pipeline: Airflow
+  raw_schema: qualitrics
+  prep_schema: qualtrics
+  audience: Marketing
+  rf_slo: 12h / 48h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Rally
+  pipeline: Stitch Webhook
+  raw_schema: rally_webhook_stitch
+  prep_schema: sensitive
+  audience: UX
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: SaaS Service Ping
+  pipeline: Airflow
+  raw_schema: saas_usage_ping
+  prep_schema: saas_usage_ping
+  audience: Product
+  rf_slo: 1 week / 24h
+  mnpi: "No"
+  tier: "Tier 1"
+
+- name: Salesforce
+  pipeline: Stitch
+  raw_schema: salesforce_v2_stitch
+  prep_schema: sfdc
+  audience: Sales
+  rf_slo: 6h / 24h
+  mnpi: "Yes"
+  tier: "Tier 1"
+
+- name: Salesforce Sandbox
+  pipeline: Stitch
+  raw_schema: salesforce_stitch_sandbox_v2
+  prep_schema: TBC
+  audience: Sales
+  rf_slo: 24h / 48h
+  mnpi: "Yes"
+  tier: "Tier 3"
+
+- name: Salesforce Sandbox Test 2
+  pipeline: Stitch
+  raw_schema: salesforce_stitch_sandbox_test2
+  prep_schema: TBC
+  audience: Sales
+  rf_slo: 24h / 48h
+  mnpi: "Yes"
+  tier: "Tier 3"
+
+- name: SheetLoad
+  pipeline: SheetLoad
+  raw_schema: sheetload
+  prep_schema: sheetload
+  audience: Multiple
+  rf_slo: 24h / 48h
+  mnpi: "Yes"
+  tier: "Tier 1"
+
+- name: SIRT Alertapp
+  pipeline: Snowflake task
+  raw_schema: sirt_alertapp
+  prep_schema: sirt_alertapp
+  audience: Engineering
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Snowplow
+  pipeline: Snowpipe
+  raw_schema: snowplow
+  prep_schema: snowplow
+  audience: Product
+  rf_slo: 15m / 24h
+  mnpi: "No"
+  tier: "Tier 1"
+
+- name: Tableau Cloud
+  pipeline: Tableau Prep
+  raw_schema: tableau_cloud
+  prep_schema: tableau_cloud
+  audience: Data Team
+  rf_slo: 24h / 24h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Tableau Back-end Data
+  pipeline: Fivetran
+  raw_schema: tableau_fivetran
+  prep_schema: N/A
+  audience: Data Team
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Thanos
+  pipeline: Snowflake Task
+  raw_schema: prometheus
+  prep_schema: prometheus
+  audience: Engineering
+  rf_slo: 24 h / x
+  mnpi: "No"
+  tier: "Tier 3"
+
+- name: Version DB
+  pipeline: Automatic Process
+  raw_schema: version_db
+  prep_schema: version_db
+  audience: Product
+  rf_slo: 24 h / 48 h
+  mnpi: "No"
+  tier: "Tier 1"
+
+- name: Workday
+  pipeline: Fivetran
+  raw_schema: workday
+  prep_schema: workday
+  audience: People
+  rf_slo: 6h / 24h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Xactly
+  pipeline: Meltano
+  raw_schema: tap_xactly
+  prep_schema: N/A
+  audience: Sales
+  rf_slo: 24h / N/A
+  mnpi: "Yes"
+  tier: "Tier 2"
+
+- name: Zendesk
+  pipeline: Meltano
+  raw_schema: tap_zendesk
+  prep_schema: zendesk
+  audience: Support
+  rf_slo: 24h / 48h
+  mnpi: "No"
+  tier: "Tier 2"
+
+- name: Zuora
+  pipeline: Stitch
+  raw_schema: zuora_stitch
+  prep_schema: zuora
+  audience: Finance
+  rf_slo: 6h / 24h
+  mnpi: "Yes"
+  tier: "Tier 1"
+
+- name: Zuora API Sandbox
+  pipeline: Stitch
+  raw_schema: zuora_api_sandbox_stitch
+  prep_schema: Legacy
+  audience: Finance
+  rf_slo: 24h / 24h
+  mnpi: "Yes"
+  tier: "Tier 3"
+
+- name: Zuora Central Sandbox
+  pipeline: Fivetran
+  raw_schema: zuora_central_sandbox_fivetran
+  prep_schema: zuora_central_sandbox
+  audience: Finance Sandbox
+  rf_slo: "-"
+  mnpi: "Yes"
+  tier: "Tier 3"
+
+- name: Zuora Central Sandbox 2
+  pipeline: Fivetran
+  raw_schema: zuora_central_sandbox_2
+  prep_schema: zuora_central_sandbox_2
+  audience: Finance Sandbox
+  rf_slo: "-"
+  mnpi: "Yes"
+  tier: "Tier 3"
+
+- name: Zuora Developer Sandbox
+  pipeline: Fivetran
+  raw_schema: zuora_dev_sandbox_fivetran
+  prep_schema: TBD
+  audience: Finance Sandbox
+  rf_slo: "-"
+  mnpi: "Yes"
+  tier: "Tier 3"
+
+- name: Zuora Data Query
+  pipeline: Airflow
+  raw_schema: zuora_query_api
+  prep_schema: zuora_query_api
+  audience: Finance
+  rf_slo: 24h / 48h
+  mnpi: "Yes"
+  tier: "Tier 1"
+
+- name: Zuora Revenue
+  pipeline: Airflow
+  raw_schema: zuora_revenue
+  prep_schema: zuora_revenue
+  audience: Finance
+  rf_slo: 24h / 48h
+  mnpi: "Yes"
+  tier: "Tier 1"
