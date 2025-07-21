@@ -99,10 +99,10 @@ erDiagram
 
 ### Tables
 
-**application_settings**
+**security_policy_settings**
 
 ```sql
-ALTER TABLE application_settings
+ALTER TABLE security_policy_settings
 ADD COLUMN csp_namespace_id BIGINT REFERENCES namespaces(id);
 ```
 
@@ -121,7 +121,7 @@ ADD COLUMN is_from_csp_group BOOLEAN NOT NULL DEFAULT FALSE;
 
 1. Instance administrator navigates to `Admin Area > Settings > Security and compliance`.
 2. Administrator selects a top-level group to designate as the CSP Group.
-3. System creates an entry in the `application_settings` table.
+3. System creates an entry in the `security_policy_settings` table.
 4. UI updates to show special indicators for the CSP Group.
 5. Generate an instance audit event tracking creation, modification, and deletion of CSP Group Designations.
 
@@ -222,7 +222,7 @@ Each policy type follows its specific workflow for enforcement:
 2. Administrator selects a different top-level group to designate as the new CSP Group.
 3. System displays a confirmation dialog with impact information.
 4. Upon confirmation:
-   a. System updates the entry in `application_settings` table.
+   a. System updates the entry in `security_policy_settings` table.
    b. Previous frameworks from the old CSP Group are no longer visible or applied.
    c. All previous frameworks from the old CSP Group are no longer visible for projects.
    d. All security policies linked to the old CSP Group are unlinked.
@@ -236,7 +236,7 @@ Each policy type follows its specific workflow for enforcement:
 2. Administrator selects "Remove CSP Group designation".
 3. System displays a confirmation dialog with impact information.
 4. Upon confirmation:
-   a. System removes the entry from `application_settings` table.
+   a. System removes the entry from `security_policy_settings` table.
    b. All previous frameworks from the old CSP Group are no longer visible for projects.
    c. All security policies linked to the old CSP Group are unlinked.
    d. System generates an audit event tracking the CSP Group removal.
@@ -424,6 +424,16 @@ These models define the structure of the compliance framework mirroring system.
 - Provides a way to resolve and return policies that apply to a specific project.
 - Retrieves policies for a given project and returns them as a structured response.
 
+### Background Jobs
+
+These are asynchronous workers that run in the background to handle framework mirroring and cleanup.
+
+#### CSP::SyncDeletedFrameworksJob
+
+- Prevents stale framework settings for frameworks from existing when the CSP compliance framework is deleted or the CSP Group is unassigned.
+- Finds framework settings where the `framework_id` matches the deleted framework.
+- Deletes these orphaned framework settings.
+
 ### Controllers
 
 Controllers expose API endpoints for managing the CSP group configuration.
@@ -439,6 +449,12 @@ Controllers expose API endpoints for managing the CSP group configuration.
 - Update Action
   - Updates the CSP group namespace in InstanceSettings.
   - Returns a success response.
+
+## Decisions
+
+## Decisions
+
+- [001: Mirroring Frameworks](decisions/001_mirroring_frameworks.md)
 
 ## Future Considerations
 
