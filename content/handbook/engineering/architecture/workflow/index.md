@@ -356,7 +356,7 @@ is [no right or wrong here](https://docs.google.com/document/d/1UKAK51eyy7dOA9pR
 
 - The DRI (Directly Responsible Individual) is ultimately responsible for making the decision
 - DRI must consult with relevant stakeholders but has final authority
-- DRI should be identified in the epic or design document
+- DRI should be identified in the epic as assignee and design document as author
 - DRI determines who needs to be consulted based on the scope and impact
 
 ### Consultation vs. Blocking Authority
