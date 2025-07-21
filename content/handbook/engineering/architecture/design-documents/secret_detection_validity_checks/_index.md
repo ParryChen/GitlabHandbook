@@ -51,3 +51,7 @@ Work for cloud and self-managed/air-gapped instances
 Include telemetry to measure usage and effectiveness
 
 Customers can opt in via Security Configurations. Once enabled, discovered tokens will be automatically verified against issuing services, with status information displayed in the Vulnerability details page and Security Dashboard, allowing security teams to prioritize remediation of active credentials.
+
+## Decisions
+
+- [001: Validate tokens during scan execution](decisions/001_validate_tokens_during_scan_execution.md)
