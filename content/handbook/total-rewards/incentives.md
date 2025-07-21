@@ -304,7 +304,7 @@ Chances are that if you work at GitLab, you have great friends and peers who wou
 
 We encourage and support [diversity](/handbook/values/#diversity-inclusion) on our team and in our hiring practices and encourage team members to consider whether there are potential candidates in their networks who identify as members of underrepresented groups in tech.
 
-Please note if the team member has a hire date effective **before 2023-11-20**, then the [previous](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-connect-team) mentioned referral bonus amounts apply.
+Please note if the team member has a hire date effective **before 2023-11-20**, then the [previous](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-operations-team) mentioned referral bonus amounts apply.
 
 ### How to make a referral
 
@@ -323,7 +323,7 @@ For information regarding the program details and team member eligibility and un
 - In the event that more than one GitLab employee refers the same team member for the same role the People Ops team will ask the new team member to confirm who they were referred by (who should get the credit). If they mention two or more people then the bonus will be split between them.
 - In the event that someone wants to refer another candidate to GitLab before they have started, the referring party must have a signed contract at the time of the new candidate's application.
 - In the event that a GitLab sourcer adds a candidate to GreenHouse and the recruiter screens the candidate a referring party cannot be added to their profile after. The candidate source would be Prospecting by the GitLab sourcer.
-- If the referral was submitted on or before 2022-06-01, then refer to the bonus amounts as listed under [Referral Operations](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-connect-team).
+- If the referral was submitted on or before 2022-06-01, then refer to the bonus amounts as listed under [Referral Operations](/handbook/hiring/referral-operations/#adding-a-referral-to-workday-people-operations-team).
 
 ### Referral Bonus Processing
 

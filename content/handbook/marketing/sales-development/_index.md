@@ -1466,9 +1466,9 @@ A organizational change issue is opened the day of the transition date by the Pe
 **People Operations opens organizational change issue if any of the following are true:**
 
 1. If there is a change in department.  Ex. SDR/BDR moves to the SMB Sales Team
-2. Someone changes from Individual Contributor to Manager
-4. Someone Changes from Manager to Individual Contributor
-5. Someone Changes Teams
+1. Someone changes from Individual Contributor to Manager
+1. Someone Changes from Manager to Individual Contributor
+1. Someone Changes Teams
 
 ### Leave of Absence
 
