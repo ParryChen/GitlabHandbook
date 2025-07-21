@@ -12,6 +12,7 @@ Last Updated: 2025-07-21
 GitLab has a strong history of collaborating with our community through community contributions, and we continue to advocate that everyone can contribute to GitLab. These community contributions have helped strengthen the GitLab platform over the years, and as GitLab has grown, we have seen a corresponding growth in community participation via GitLab issues. 
 
 In light of this growing issue backlog, GitLab has launched the Healthy Backlog Initiative to refine our approach to managing contributed issues. The specific objectives of this intiative are to ensure: 
+
 - Issues with ongoing community engagement, recent activity, or a clear strategic alignment will remain open.
 - Issues that are no longer relevant, lack community interest, or no longer fit our current product direction will be closed.
 
@@ -22,6 +23,7 @@ This focus will lead to increased innovation, better expectation setting, and fa
 ### How does this change benefit the community?
 
 This streamlined approach means direct, tangible improvements for every GitLab user:
+
 1. **Sharper focus and faster delivery:** by narrowing our backlog to strategically aligned features, GitLab can dedicate development resources more effectively. This means the community can expect shorter development cycles and more meaningful improvements to their GitLab experience.
 2. **Clearer expectations:** GitLab is committed to providing transparent communication about what is on our roadmap and what is not, empowering the community to make informed decisions about their workflows and contributions.
 3. **Accelerated feedback loops:** with a streamlined backlog, new feedback and feature requests will be reviewed and prioritized more efficiently, reducing overall triage time and ensuring timely issues receive the necessary attention. This creates a more responsive feedback loop for the entire community.
