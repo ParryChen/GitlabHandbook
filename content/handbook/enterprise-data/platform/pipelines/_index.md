@@ -56,7 +56,7 @@ It is essential to assess current and future requirements for the data because t
 
 ETL Vendors, like Fivetran give us more flexibility than a Snowflake share, but they come with additional cost to our contract. As noted, these can be a great option when we need to move quickly, espeically when the criticality of a new data source is unclear.
 
-A lack of flexibility and maintainability is still an important consideration here. We've had trouble managing high complexity pipelines within vendor interfaces, and have experience pain in change management without the ability to apply approvals or tests to changes.  If the complexity of objects and/or attributes is relatively high, it might be worth considering a cutom pipeline. 
+A lack of flexibility and maintainability is still an important consideration here. We've had trouble managing high complexity pipelines within vendor interfaces, and have experience pain in change management without the ability to apply approvals or tests to changes.  If the complexity of objects and/or attributes is relatively high, it might be worth considering a cutom pipeline. Another aspect to consider here is that ETL vendors are often [limited in the scheduling of the refreshes](https://gitlab.com/gitlab-data/analytics/-/issues/21649#note_2262432625)
 
 The volume of records is also a primary consideration for using Vendors at the moment as they are usually priced on usage. Contract impact is a required evaluation step for this solution. High cost may also warrant a custom pipeline.
 
@@ -77,20 +77,19 @@ Custom data pipelines should be considered our best option in the sense that the
 
 Things we consider when implementing a pipeline for data extraction (but are not limited to) are:
 
-| Considerations | Descriptions | Context/links |
-| -------------- | ------------ | ------------- |
-| Data Classification | Customer Data (Red data) could only processed via listed and approved [third party sub processors]( https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors).   |
-| Schema Complexity |    |
-| Data Volume |    |
-| Business Criticality |    |
-| Latency Requirements | ETL vendors are often limited in the scheduling of the refreshes | https://gitlab.com/gitlab-data/analytics/-/issues/21649#note_2262432625 | 
-| Access Options (database, API, filestore, etc.) |    |
+- [**Data Classification**](https://handbook.gitlab.com/handbook/security/standards/data-classification-standard/)
+  * Customer Data (Red data) could only processed via listed and approved [third party sub processors]( https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors)
+- **Schema Complexity**
+  * Managing a pipeline with a high number of objects and attributes becomes tedious and risky when done in the UI of an ETL vendor.
+- **Data Volume**
+- [**Business Criticality**](https://handbook.gitlab.com/handbook/enterprise-data/platform/#tier-definition)
+- Latency Requirements
+- Integration Options (database, API, filestore, etc.)
 
 Some of these necessitate certain solutions. For example, data in a filestore like GCS will always be solutioned with custom pipelines as it's the easiest _and_ lowest cost solution. But in many cases there isn't a consistent path. For example, we sometimes have many options available for access. 
 
 We assess these factors when solutioning a new data source in the [New Data Source Issue Template](https://gitlab.com/gitlab-data/analytics/-/blob/master/.gitlab/issue_templates/%5BNew%20Request%5D%20New%20Data%20Source.md?ref_type=heads)<!-- which will be updated before this MR is merged -->. The investigation and validation process outlined there is essential to our success and is required to be completed in order for implementation to be scheduled. 
-
-<!-- needs more detail about how we ensure this process is completed in a timeline way -->
+<!-- needs more detail about how we ensure this process is completed in a timely way -->
 
 ---
 
@@ -138,10 +137,21 @@ It's often assumed that faster (low-latency) pipelines are better, in many cases
 
 There are cases where batch processing is too high latency for the business case and/or efficient use of memory (some data is so large in volume that batches are too memory intensive). Streaming pipelines, such as Snowplow, are often expensive and so the value of the business case should exceed that expense. Another way to solve for high data volume is through parellel and asynchronos processing. 
 
+Out data extraction pipelines should also do as little data transformation as possible as we operate as an EL**T** data platform, with all transformations being handled by [dbt](https://handbook.gitlab.com/handbook/enterprise-data/platform/dbt-guide/) downstream. This means that the data we extract from the source should match the source and whether using a vendor, Snwoflake Share, or a Custome Pipeline, we ensure that parity both at the creation or implementation of a new pipeline as well as programatically once implemented by use of formal testing in our code base.
+
 #### Self-Healing 
 
 Sometimes all that is needed to fix a failed pipeline run is a retry. Pipelines should be written idempotently so that this can be easily automated within Airflow configurations. In the case of connection errors, exponential backoff is advised. Additionally, circuit-breakers should be used whena single failure can result in cascading failures as we do with `check_replica_snapshot`. When completing a custom pipeline consider what is most likely to fail and what steps need to be taken to resolve the failure. If that can be written into the pipeline then do it. In many cases it just takes time for us to learn where we can improve and this is a case when we stridently apply our [iteration value](https://handbook.gitlab.com/handbook/values/#iteration).
 
+Though often done in subsequent iterations of a pipeline, as we did with Postgres Pipeline, backfilling should also be handled automatically, especially for top tier, business critical pipelines. The first iteration of any pipeline should must include documentation on an easy to use backfill process. These should be handled through the same orchestrator as the pipeline itself. For example, if the pipeline is run via airflow then backfilling should be easily done within airflow tasks. 
+
+<!-- 
 ## Roadmap
 
-This page is prescriptive and we hope generally descriptive as well. The following is our plan to bring our legacy pipelines into alignment with this strategy
+This page is prescriptive and we hope generally descriptive as well. The following is our plan to bring our legacy pipelines into alignment with this strategy.
+
+1. Deprecate redundant solutions
+  * Meltano 
+  * Stitch 
+1. ... 
+-->
