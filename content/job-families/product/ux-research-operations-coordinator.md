@@ -6,7 +6,7 @@ At GitLab, UX Research Operations Specialists enable and scale user research cap
 
 ## Core Responsibilities
 
-- Participant Recruitment & Management: Coordinate all aspects of participant recruitment, screening, scheduling, and panel management for user research studies
+- Participant Recruitment & Management: Coordinate all aspects of participant recruitment, screening, scheduling, incentivizing and panel management for user research studies
 - Research Process Optimization: Continuously examine, experiment, and improve research operations processes to increase efficiency and quality
 - Tool & Vendor Management: Administer research toolsets, manage vendor relationships, and evaluate new tools to support research needs
 - Documentation & Training: Maintain comprehensive documentation, create training materials, and support researchers with self-service guidance
