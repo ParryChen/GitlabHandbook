@@ -77,7 +77,7 @@ For context, see this merge request with some [history on this policy](https://g
 Some specialties within GitLab are using primary programming
 languages other than Ruby. These programming languages are defined as being
 primary in terms of an engineer's experience and what they'll be writing day
-to day. The expecation from the specialty is that engineers will have extensive
+to day. The expectation from the specialty is that engineers will have extensive
 experience in this primary programming language as well as some level of
 understanding of Ruby and, Ruby on Rails.
 
@@ -316,7 +316,7 @@ is an enterprise product feature, built to help speed up the development of dist
 read-only mirrors of a primary GitLab instance. This mirror (a Geo secondary node) reduces the time to clone or fetch
 large repositories and projects, or can be part of a Disaster Recovery solution.
 
-#### Responsibilties
+#### Responsibilities
 
 - Work with the Product Manager to carefully assess technical feasibility of feature requests
 - Deliver proof-of-concept proposals to help guide technical discussions
@@ -610,7 +610,7 @@ Candidate should ideally be:
 
 Other qualifications include:
 
-- High proficiency in Ruby or Go. Knowledge of other lanuages is a nice to have.
+- High proficiency in Ruby or Go. Knowledge of other languages is a nice to have.
 - Knowledge of profiling, and performance testing.
 - Understanding of basic database principles and optimisation mechanisms.
 
