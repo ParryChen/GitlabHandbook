@@ -28,6 +28,7 @@ This approach would modify the frameworks we retrieve for a given group to inclu
 Benefits include eliminating expensive copy operations, removing storage duplication, and providing instant visibility of CSP framework changes across all groups. This maintains a single source of truth and avoids synchronization complexity entirely. The approach scales better as the system grows and prevents accumulation of technical debt.
 
 The trade-offs involve ensuring union logic is consistently applied across all code paths where frameworks are accessed, potential performance impact on read operations, and more complex authorization patterns surrounding the assignment of frameworks on project level.
+
 ## Decision
 
 We decided to implement Option 2: Union the CSP group frameworks with group frameworks dynamically at query time.
