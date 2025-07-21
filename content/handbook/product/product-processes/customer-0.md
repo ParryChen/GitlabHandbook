@@ -26,8 +26,8 @@ The main difference is what moment of the product development flow a feature is 
 
 - All product features must solve an internal use-case/demand first unless it meets a unique strategic advantage and is done in partnership with a particular customer/market vertical.
 - All team members should act as Customer 0 and use the product with the intent of ensuring that it aids in doing their job efficiently and meets the quality bar that our customers can easily gain value.
-- Customer 0 must surface unmet user needs and propose feature requests based on hands-on use and experience. This should include details of the use case, need, and expected functionality.
-- If Customer 0 uses/creates a work around due to shortcomings of the product, there is an open issue that they regularly monitor and will plan to migrate to internal functionality when resolved.
+- Customer 0 must surface unmet user needs and propose feature requests based on hands-on use and experience before the initial launch. This should include details of the use case, need, and expected functionality.
+- If Customer 0 anticipates having to use/create a workaround due to shortcomings of the product once it's launched, there is an open issue that they regularly monitor and will plan to migrate to internal functionality when resolved.
 
 **Process**
 
