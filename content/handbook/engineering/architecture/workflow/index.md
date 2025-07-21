@@ -347,37 +347,37 @@ is [no right or wrong here](https://docs.google.com/document/d/1UKAK51eyy7dOA9pR
 
 ### ADR Review Timeline
 
-- ADRs have a limited review period (typically 10 days)
-- Due dates are communicated upfront to all stakeholders
-- On the due date, the decision is made and the ADR is merged
-- No extensions unless exceptional circumstances warrant it
+- ADRs have a limited review period (typically 10 days).
+- Due dates are communicated upfront to all stakeholders.
+- On the due date, the decision is made and the ADR is merged.
 
 ### DRI Responsibilities
 
-- The DRI (Directly Responsible Individual) is ultimately responsible for making the decision
-- DRI must consult with relevant stakeholders but has final authority
-- DRI should be identified in the epic as assignee and design document as author
-- DRI determines who needs to be consulted based on the scope and impact
+- The DRI (Directly Responsible Individual) is ultimately responsible for making the decision.
+- DRI must consult with relevant stakeholders but has final authority.
+- DRI should be identified in the epic as assignee and design document as author.
+- DRI determines who needs to be consulted based on the scope and impact.
 
 ### Consultation vs. Blocking Authority
 
-- **Consultation**: Groups that should be consulted but cannot block (e.g., Domain Experts, Functional Experts)
-- **Blocking Authority**: Groups that can block proposals (e.g., App Sec for security-related changes)
+- **Consultation**: Groups that should be consulted but cannot block (e.g., Domain Experts, Functional Experts).
+- **Blocking Authority**: Groups that can block proposals (e.g., App Sec for security-related changes).
 - The distinction should be clear in the design document.
 
 ## Stakeholder Communication
 
 ### Early Notification
 
-- Stakeholders should be notified as soon as a design document is proposed
-- Use appropriate channels (Slack, email, calendar invites) to ensure visibility
-- Include clear timelines for review periods and decision dates
+- Stakeholders should be notified as soon as a design document is proposed.
+- Add all stakeholders as reviewers on the MR to use GitLab todos and review system as the main communication channel.
+- Post in relevant Slack channels for additional visibility.
+- Include clear timelines for review periods and decision dates.
 
 ### Decision Transparency
 
-- All decisions and rationale should be documented in the ADR
-- Stakeholders should understand why a decision was made
-- Feedback should be acknowledged even if not incorporated
+- All decisions and rationale should be documented in the ADR.
+- Stakeholders should understand why a decision was made.
+- Feedback should be acknowledged even if not incorporated.
 
 ## Visual Workflow
 
