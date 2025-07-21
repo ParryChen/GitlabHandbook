@@ -107,7 +107,11 @@ An essential part of this is **documentation**.
 
 Additionally, contributing is often opaque by a lack of consistent testing and deployment processes. Custom pipelines should patterns and environments into their development lifecycle. 
 <!-- Abition - define this in airflow_utils.gitlab_pod_env_vars and link here -->
-Branch names are programtially prefixed to names of data storage targets for development and testing environmemnts to eliminate polution of production data and standardize our development processes. Pipelines include tests in pytest at a minimum and for pipelines that are high criticality and which require consistent changes, like Postgres Pipeline, ci jobs should be set up for explicit testing and review.
+Branch names are programmatically prefixed to names of data storage targets for development and testing environments to eliminate pollution of production data and standardize our development processes. 
+
+Pipelines should include tests in pytest at a minimum and for all pipelines, ci jobs should be set up for explicit testing and review.
+
+More details about best practices with pytest tests can be found in [**Python Guide**](https://handbook.gitlab.com/handbook/enterprise-data/platform/python-guide/#unit-testing-with-pytest).
 
 As with using pytest for testing, we use python logging for logging, with the same advantage of consistency in addition to features like exception handling and log levels, which are useful in debugging.
 
