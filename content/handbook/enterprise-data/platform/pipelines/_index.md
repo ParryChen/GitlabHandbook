@@ -10,7 +10,7 @@ Detailed information about specific **Data Pipelines** is available on our [Inte
 
 Ideally, all data extraction pipelines should fall into 1 of 3 categories:
 
-1. (Snowflake Share)[https://docs.snowflake.com/en/user-guide/data-sharing-intro]
+1. [Snowflake Share](https://docs.snowflake.com/en/user-guide/data-sharing-intro)
 1. ETL Vendor (Fivetran)
 1. Custom Pipeline 
 
@@ -75,12 +75,12 @@ Custom data pipelines should be considered our best option in the sense that the
 
 Things we consider when implementing a pipeline for data extraction (but are not limited to) are:
 
-- [**Data Classification**](https://handbook.gitlab.com/handbook/security/standards/data-classification-standard/)
-  * Customer Data (Red data) could only processed via listed and approved [third party sub processors]( https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors)
+- [**Data Classification**](/handbook/security/standards/data-classification-standard/)
+  - Customer Data (Red data) could only processed via listed and approved [third party sub processors](https://about.gitlab.com/privacy/subprocessors/#third-party-sub-processors)
 - **Schema Complexity**
-  * Managing a pipeline with a high number of objects and attributes becomes tedious and risky when done in the UI of an ETL vendor.
+  - Managing a pipeline with a high number of objects and attributes becomes tedious and risky when done in the UI of an ETL vendor.
 - **Data Volume**
-- [**Business Criticality**](https://handbook.gitlab.com/handbook/enterprise-data/platform/#tier-definition)
+- [**Business Criticality**](/handbook/enterprise-data/platform/#tier-definition)
 - Latency Requirements
 - Integration Options (database, API, filestore, etc.)
 
@@ -102,7 +102,7 @@ Not only should our custom pipelines be easy for the platform team to develop an
 An essential part of this is **documentation**, which should comply, at minimum, with our [Data Pipeline Documentation Template](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/template/). Additionally, contributing is often made opaque by a lack of consistent testing and deployment processes, therefor custom pipelines should use consistent patterns in environment management and development processes. <!-- Abition - define this in airflow_utils.gitlab_pod_env_vars and link here -->
 Branch names are programmatically prefixed to names of data storage targets for development and testing environments to eliminate pollution of production data and standardize our development processes. 
 Pipelines should include tests in pytest at a minimum and for all pipelines, ci jobs should be set up for explicit testing and review.
-More details about best practices with pytest tests can be found in [**Python Guide**](https://handbook.gitlab.com/handbook/enterprise-data/platform/python-guide/#unit-testing-with-pytest).
+More details about best practices with pytest tests can be found in [**Python Guide**](/handbook/enterprise-data/platform/python-guide/#unit-testing-with-pytest).
 As with using pytest for testing, we use python logging for logging, with the same advantage of consistency in addition to features like exception handling and log levels, which are useful in debugging.
 
 ### Secure
@@ -127,11 +127,11 @@ It's often assumed that faster (low-latency) pipelines are better, in many cases
 
 There are cases where batch processing is too high latency for the business case and/or efficient use of memory (some data is so large in volume that batches are too memory intensive). Streaming pipelines, such as Snowplow, are often expensive and so the value of the business case should exceed that expense. Another way to solve for high data volume is through parellel and asynchronos processing. 
 
-Out data extraction pipelines should also do as little data transformation as possible as we operate as an EL**T** data platform, with all transformations being handled by [dbt](https://handbook.gitlab.com/handbook/enterprise-data/platform/dbt-guide/) downstream. This means that the data we extract from the source should match the source and whether using a vendor, Snwoflake Share, or a Custome Pipeline, we ensure that parity both at the creation or implementation of a new pipeline as well as programatically once implemented by use of formal testing in our code base.
+Out data extraction pipelines should also do as little data transformation as possible as we operate as an EL**T** data platform, with all transformations being handled by [dbt](/handbook/enterprise-data/platform/dbt-guide/) downstream. This means that the data we extract from the source should match the source and whether using a vendor, Snwoflake Share, or a Custome Pipeline, we ensure that parity both at the creation or implementation of a new pipeline as well as programatically once implemented by use of formal testing in our code base.
 
 #### Self-Healing 
 
-Sometimes all that is needed to fix a failed pipeline run is a retry. Pipelines should be written idempotently so that this can be easily automated within Airflow configurations. In the case of connection errors, exponential backoff is advised. Additionally, circuit-breakers should be used whena single failure can result in cascading failures as we do with `check_replica_snapshot`. When completing a custom pipeline consider what is most likely to fail and what steps need to be taken to resolve the failure. If that can be written into the pipeline then do it. In many cases it just takes time for us to learn where we can improve and this is a case when we stridently apply our [iteration value](https://handbook.gitlab.com/handbook/values/#iteration).
+Sometimes all that is needed to fix a failed pipeline run is a retry. Pipelines should be written idempotently so that this can be easily automated within Airflow configurations. In the case of connection errors, exponential backoff is advised. Additionally, circuit-breakers should be used whena single failure can result in cascading failures as we do with `check_replica_snapshot`. When completing a custom pipeline consider what is most likely to fail and what steps need to be taken to resolve the failure. If that can be written into the pipeline then do it. In many cases it just takes time for us to learn where we can improve and this is a case when we stridently apply our [iteration value](/handbook/values/#iteration).
 
 Though often done in subsequent iterations of a pipeline, as we did with Postgres Pipeline, backfilling should also be handled automatically, especially for top tier, business critical pipelines. The first iteration of any pipeline should must include documentation on an easy to use backfill process. These should be handled through the same orchestrator as the pipeline itself. For example, if the pipeline is run via airflow then backfilling should be easily done within airflow tasks. 
 
