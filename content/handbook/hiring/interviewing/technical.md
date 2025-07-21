@@ -16,7 +16,7 @@ We know [live coding can be stressful](https://about.gitlab.com/blog/2019/03/28/
 
 **Usage of AI**
 
-You're welcome to use AI tools during this interview. We expect you to demonstrate your understanding of the underlying concepts and be able to explain both your thought process and any steps the AI tool takes to reach a solution.
+We encourage the use of AI in the interview process, you can read [our guidelines here](https://about.gitlab.com/jobs/ai-interview-process/).
 
 **Alternative Assignment Considerations**
 
