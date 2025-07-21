@@ -452,8 +452,6 @@ Controllers expose API endpoints for managing the CSP group configuration.
 
 ## Decisions
 
-## Decisions
-
 - [001: Mirroring Frameworks](decisions/001_mirroring_frameworks.md)
 
 ## Future Considerations
