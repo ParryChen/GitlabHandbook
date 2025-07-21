@@ -38,4 +38,4 @@ The main difference is what moment of the product development flow a feature is 
 
 #### Resources
 
-The Product Security team has been piloting the Customer 0 approach. As part of that effort, they created [4 temaples for requesting Customer 0 validation](handbook/security/product-security/security-platforms-architecture/security-interlock/request-customer-zero-validation/#request-types).
+The Product Security team has been piloting the Customer 0 approach. As part of that effort, they created [4 temaples for requesting Customer 0 validation](/handbook/security/product-security/security-platforms-architecture/security-interlock/request-customer-zero-validation/#request-types).
