@@ -73,8 +73,6 @@ Custom data pipelines should be considered our best option in the sense that the
 
 ## Evaluating and Solutioning Pipeline Sources
 
-<!-- I think a flow chart describing this would be much to complicated, however, maybe it's worth making a high level one -->
-
 Things we consider when implementing a pipeline for data extraction (but are not limited to) are:
 
 - [**Data Classification**](https://handbook.gitlab.com/handbook/security/standards/data-classification-standard/)
@@ -101,20 +99,12 @@ A signifcant weakness that can emerge from custom pipelines is that we can write
 
 Not only should our custom pipelines be easy for the platform team to develop and maintain, but they should be easy to use so that **everyone can contribute**. As with Postgres Pipeline (PGP), `yaml` configurations are a preferred way to abstract configurations into a common and human readable language. Additionally, custom pipelines have the most potential here as special permissions, including licenses, are often required for operating on vendor pipelines and snowflake shares. However, with project code, we can make configuration of pipelines available to everyone who'd like to participate in their development.
 
-An essential part of this is **documentation**.
-<!-- WIP -->
-
-Additionally, contributing is often opaque by a lack of consistent testing and deployment processes. Custom pipelines should patterns and environments into their development lifecycle. 
-<!-- Abition - define this in airflow_utils.gitlab_pod_env_vars and link here -->
+An essential part of this is **documentation**, which should comply, at minimum, withy our [Data Pipeline Documentation Template](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/template/). Additionally, contributing is often opaque by a lack of consistent testing and deployment processes. Custom pipelines should patterns and environments into their development lifecycle. <!-- Abition - define this in airflow_utils.gitlab_pod_env_vars and link here -->
 Branch names are programmatically prefixed to names of data storage targets for development and testing environments to eliminate pollution of production data and standardize our development processes. 
-
 Pipelines should include tests in pytest at a minimum and for all pipelines, ci jobs should be set up for explicit testing and review.
-
 More details about best practices with pytest tests can be found in [**Python Guide**](https://handbook.gitlab.com/handbook/enterprise-data/platform/python-guide/#unit-testing-with-pytest).
-
 As with using pytest for testing, we use python logging for logging, with the same advantage of consistency in addition to features like exception handling and log levels, which are useful in debugging.
 
-<!-- Is there an entry for code quality we should link here? -->
 ### Secure
 
 ### Performant
