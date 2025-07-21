@@ -7,7 +7,7 @@ description: "The Demand Generation Dashboard is a single pane of glass to under
 
 ## Overview & Purpose
 
-The Demand Gen Dashboard is our central hub for analyzing marketing campaign performance and marketing contribution to company pipeline. This unified dashboard provides comprehensive insights into touchpoints, MQLs, and Marketing Generated Pipeline across all campaigns, channels, and GEOs.
+[The Demand Gen Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/WIPMarketingDemandGenFunnelDash/CampaignPerformance) is our central hub for analyzing marketing campaign performance and marketing contribution to company pipeline. This unified dashboard provides comprehensive insights into touchpoints, MQLs, and Marketing Generated Pipeline across all campaigns, channels, and GEOs.
 
 **Who should use this dashboard:**
 
