@@ -105,7 +105,7 @@ Not only should our custom pipelines be easy for the platform team to develop an
 An essential part of this is **documentation**.
 <!-- WIP -->
 
-Additioanlly, conributing is often opaque by a lack of consistent testiong and deployment processes. Custom pipelines should patterns and environments in their development lifecycle. 
+Additionally, contributing is often opaque by a lack of consistent testing and deployment processes. Custom pipelines should patterns and environments into their development lifecycle. 
 <!-- Abition - define this in airflow_utils.gitlab_pod_env_vars and link here -->
 Branch names are programtially prefixed to names of data storage targets for development and testing environmemnts to eliminate polution of production data and standardize our development processes. Pipelines include tests in pytest at a minimum and for pipelines that are high criticality and which require consistent changes, like Postgres Pipeline, ci jobs should be set up for explicit testing and review.
 
