@@ -12,7 +12,7 @@ There are several different ways that the Success On-Demand (CSE) team engages w
 
 1. [Targeted campaigns run from Gainsight](#targeted-campaigns)
 1. [Monthly Webinars and Labs](#monthly-webinars-and-hands-on-labs)
-1. [Sales Driven CSE Engagement Request](#cse-engagement-request-process)
+1. [Sales Driven CSE Engagement Request](#success-on-demand-cse-engagement-request-process)
 
 ### Targeted Campaigns
 
@@ -88,7 +88,7 @@ When reporting a problem, use the `Bug` template in the [Content project](https:
 ### Success On-Demand (CSE) Engagement Request Process
 
 Account owners (AEs, SAEs, Renewals Managers) working with customers that [qualify](https://gitlab.com/gitlab-com/customer-success/csm/-/wikis/CSM-Segments) for Success On-Demand (CSE) may find that their customer would benefit from a CSE engagement outside of the normal operating rhythm during the customer lifecycle (programmatic call invitations from Gainsight, manual outreach by CSE in Outreach, Office Hours and Webinars). In these cases, it is best to submit ad-hoc engagement requests through Salesforce.
-To open a new Help Request (aka CSE case), go to the customer's account in SFDC and select the _Opportunity_ the case will be associated with. On the Opportunity page, click the _**Request Help**_ button. On the next page, you will be asked to select an option; Use CS Help here and afterwards _CSE Help (NOT Escalations)_. Only select _Escalations (CSM/CSE Accounts_ if it's really an escalation (please check [this section](#cse-escalations) for more information around _Escalations_).
+To open a new Help Request (aka CSE case), go to the customer's account in SFDC and select the _Opportunity_ the case will be associated with. On the Opportunity page, click the _**Request Help**_ button. On the next page, you will be asked to select an option; Use CS Help here and afterwards _CSE Help (NOT Escalations)_. Only select _Escalations (CSM/CSE Accounts_ if it's really an escalation (please check [Success On-Demand (CSE) Escalations]#success-on-demand-CSE-escalations] for more information around _Escalations_).
 The next step will ask to provide information about the case. In the _On-Demand Catalog Offerings_ dropdown, select the service that best aligns with the customer's needs. [Below](# cse-catalog-offerings), you have a detailed description of what each offering covers. Next, add the _Contact_ whom the CSE will be speaking with.
 The other mandatory information is a detailed description of what is expected from this engagement. Please add all relevant information in the _Challenges/Pain Points_ field. It is crucial for the CSE to have a clear understanding of the customer's situation so they can prepare appropriately for the meeting.
 
@@ -235,3 +235,6 @@ QBR : [Template](https://docs.google.com/presentation/d/1YlEpP81DlZd5rSqKKlxZclH
 **TRAINING** : [DevSecOps Bootcamp Nana](https://techworld-with-nana.teachable.com/p/devsecops-bootcamp) / [New CSE Learning Path](https://university.gitlab.com/learn/learning-path/scale-customer-success-engineer-cse-onboarding)
 **USEFUL APPS** : [Rectangle](https://rectangleapp.com/) / [Amphetamine](https://apps.apple.com/us/app/amphetamine/id937984704?mt=12)
 **CSE Lunch & Learn Recordings** : [Recordings](https://drive.google.com/drive/folders/1lXYzA4QSFEtR1zr0n7Nby7OYMrUYoVw4)
+
+
+[def]: #success-on-demand-CSE-escalations
