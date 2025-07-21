@@ -124,7 +124,6 @@ At GitLab, observations will be rated based on the likelihood the observation ha
 | 2 | **Medium**: *Not Likely* to result in a documented audit finding | **Manager-level**: Requires management oversight, process updates, and coordination within the department |
 | 1 | **Low**: *Would not* result in audit finding | **Individual Contributor-level**: Simple reinforcement of existing processes or minor procedural clarification |
 
-
 #### Determining Risk Rating
 
 Once the likelihood and impact scores are determined, the following table can be used to determine the risk rating for the observation:
