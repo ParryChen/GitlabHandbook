@@ -55,3 +55,13 @@ Customers can opt in via Security Configurations. Once enabled, discovered token
 ## Decisions
 
 - [001: Validate tokens during scan execution](decisions/001_validate_tokens_during_scan_execution.md)
+
+## Challenges
+
+- Authentication to Secret Detection Response Service (SDRS): Secure authentication mechanism needed for token status requests to SDRS
+- Refresh endpoint abuse protection: Manual token status refresh functionality must be protected against malicious or excessive usage
+- Feature-level abuse prevention: Overall validity checks feature requires safeguards to prevent abuse, particularly around partner token status checking volume and frequency
+
+## Design and implementation details
+
+
