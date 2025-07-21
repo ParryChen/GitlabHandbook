@@ -10,7 +10,7 @@ Detailed information about specific **Data Pipelines** is available on our [Inte
 
 Ideally, all data extraction pipelines should fall into 1 of 3 categories:
 
-1. Snowflake Share
+1. (Snowflake Share)[https://docs.snowflake.com/en/user-guide/data-sharing-intro]
 1. ETL Vendor (Fivetran)
 1. Custom Pipeline 
 
