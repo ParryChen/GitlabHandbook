@@ -57,7 +57,7 @@ The Senior UX Research Operations Coordinator reports to a [UX Research Manager]
 
 #### Job Grade
 
-The UX Research Operations Specialist is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior UX Research Operations Specialist is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
 #### Responsibilities
 
