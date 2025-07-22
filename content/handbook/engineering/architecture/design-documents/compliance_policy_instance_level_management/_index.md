@@ -456,6 +456,14 @@ Controllers expose API endpoints for managing the CSP group configuration.
 
 ## Future Considerations
 
+### Organization Entity Integration
+
+The union approach provides a clean path to organization-level implementation:
+
+- Replace instance-level designation with organization entity
+- Convert CSP framework system to work across organizations
+- Maintain the same permission model but at organization level
+
 ### Extended Capabilities
 
 - Exclusion requests for specific projects.
