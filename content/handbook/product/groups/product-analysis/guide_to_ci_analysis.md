@@ -7,7 +7,7 @@ description: "A quick start guide for doing product data analysis for the CI pro
 
 ### GitLab.com
 
-* We have namespace-level, project-level, and user-level data for most commonly used CI features in the product. This includes data on builds, pipelines, and runners. These tables below are the most commonly used tables for CI activity on [GitLab.com](http://GitLab.com): 
+* We have namespace-level, project-level, and user-level data for most commonly used CI features in the product. This includes data on builds, pipelines, and runners. These tables below are the most commonly used tables for CI activity on GitLab.com: 
 
 | Table Name | Description | Key Fields |
 | :---- | :---- | :---- |
