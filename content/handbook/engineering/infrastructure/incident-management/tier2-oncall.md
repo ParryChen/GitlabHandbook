@@ -24,7 +24,6 @@ Before promoting a rotation on the Pilot Program to 24x7 coverage, sign-off is r
   - Onboarding material to help team members join this rotation
   - Documentation and runbooks
 
-
 ## Expectations for rotation members
 
 - Respond when paged by:
