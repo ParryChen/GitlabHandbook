@@ -75,7 +75,10 @@ This is required to support all of our sorting options that we offer.
 ```sql
 CREATE INDEX idx_issues_on_root_namespace_id_and_state_id_created_at ON issues USING btree ((traversal_ids[1]), state_id, created_at);
 CREATE INDEX idx_issues_on_root_namespace_id_and_state_id_updated_at ON issues USING btree ((traversal_ids[1]), state_id, updated_at);
+CREATE INDEX idx_issues_on_root_namespace_id_and_closed_at ON issues USING btree ((traversal_ids[1]), closed_at);
 ```
+
+These are the proposed indexes, but we might need to add `work_item_type_id` as part of the index, to account for filtering on work item type.
 
 #### Index on traversal_ids
 
@@ -84,6 +87,16 @@ all work items within that sub-group and being forced to sort in memory sort.
 
 ```sql
 CREATE INDEX idx_issues_on_state_id_traversal_ids ON issues USING btree (state_id, traversal_ids);
+```
+
+This index works best by querying it the following way (in this case for the namespace_id `10510295`):
+
+```sql
+WHERE
+    state_id = 1
+    AND
+        traversal_ids >= '{9970, 10510295}'::bigint[] AND
+        traversal_ids < '{9970, 10510296}'::bigint[]
 ```
 
 #### Traversal ID Storage
@@ -107,25 +120,24 @@ estimated_column_size
 
 #### Index storage
 
-The additional storage for an indexes, in this case for the `created_at` index, and the index on `traversal_ids` itself:
+For each sorting index we can estimate around ~6GB, and for the `traversal_ids` index, we roughly account 4GB.
+Since we need three of the sorting indexes, the total storage size for the indexes will be around: ~22GB.
 
 ```sql
-SELECT
+ SELECT
     indexname,
     pg_size_pretty(pg_relation_size(indexname::regclass)) AS index_size
 FROM
     pg_indexes
 WHERE
-    indexname IN ('idx_issues_on_root_namespace_id_and_created_at_and_id')
+    indexname IN ('idx_new_issues_on_root_namespace_id_and_state_id_created_at', 'idx_new_issues_on_state_id_traversal_ids')
 ORDER BY
     pg_relation_size(indexname::regclass) DESC;
-```
-
-```sql
-                       indexname                       | index_size
--------------------------------------------------------+------------
- idx_issues_on_root_namespace_id_and_created_at_and_id | 4112 MB
-```
+                          indexname                          | index_size
+-------------------------------------------------------------+------------
+ idx_new_issues_on_state_id_traversal_ids                    | 6715 MB
+ idx_new_issues_on_root_namespace_id_and_state_id_created_at | 4109 MB
+ ```
 
 ### Delay of syncing traversal_ids when moving namespaces
 
@@ -195,6 +207,7 @@ For the new `work_item_descriptions` table, we also keep using the same indexes 
 ```sql
 CREATE INDEX idx_work_item_descriptions_on_description_trigram ON issues_metadata USING gin (description gin_trgm_ops) WHERE description IS NOT NULL;
 CREATE INDEX idx_work_item_descriptions_on_search_vector ON ONLY issue_search_data USING gin (search_vector);
+
 ```
 
 ## Why not partition the issues table?
