@@ -39,10 +39,6 @@ Union the CSP group frameworks with each group's frameworks dynamically at query
 This approach would modify the frameworks we retrieve for a given group to include both the CSP group's frameworks and the group's own frameworks.
 
 ### Benefits
-- eliminating expensive copy operations
-- removing storage duplication
-- instant visibility of CSP framework changes across all groups
-- maintains a single source of truth and avoids synchronization complexity entirely
 
 - Eliminating expensive copy operations.
 - Removing storage duplication.
