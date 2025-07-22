@@ -85,7 +85,7 @@ The Data Team backlog consists of all issues in the `workflow::2 - waiting for p
 - Scheduled quarterly through Data Steering Committee collaboration
 - Reviewed and prioritized during quarterly planning cycles
 - Require [Opportunity Canvas](https://gitlab.com/gitlab-data/analytics/-/issues) documentation for evaluation
-- Subject to [Data Leadership Forum](/handbook/enterprise-data/how-we-work/#data-leadership-forum) review and approval
+- Subject to [Data Steering Committee](/handbook/enterprise-data/how-we-work/#data-steering-committee) review and approval
 
 ##### Business Operations Projects
 
@@ -117,7 +117,15 @@ Data Team Members are empowered to make scheduling decisions independently for B
 
 Priorities can shift based on changing business needs, urgent issues, or new strategic initiatives. Our approach to backlog management recognizes this reality and empowers team members to adapt dynamically while maintaining transparency and accountability.
 
-When higher priority work emerges (either by identifying by themselves, by Business Partners or their manager), team members should pause ongoing initiatives in favor of more critical items. Move existing issues back to the backlog (`workflow::2 - waiting for prioritization`), inform stakeholders of the change and provide updated timelines, then unassign yourself from paused work and update labels appropriately. This approach ensures that stakeholders always have visibility into what's happening and why, even when priorities shift.
+When higher priority work emerges (either by identifying by themselves, by Business Partners or their manager), team members should pause ongoing initiatives in favor of more critical items. However, the approach to priority changes differs based on the type of work:
+
+**KRs and Strategic Projects:**
+For KRs, which are generally larger multi-quarter spanning work, priority changes should require broad alignment. KRs typically require contributions from multiple teams, and if one team member gets pulled into higher priority work, it must be discussed based on the overall impact to the KR and other team members' work. Before pausing or deprioritizing KR-related work, team members should consult with their manager and relevant stakeholders to assess the broader implications.
+
+**Business Operations Projects:**
+Prioritization flexibility works well for business operations initiatives. When higher priority work emerges, team members can pause ongoing Business Operations projects, move existing issues back to the backlog (`workflow::2 - waiting for prioritization`), inform stakeholders of the change and provide updated timelines, then unassign yourself from paused work and update labels appropriately.
+
+This approach ensures that stakeholders always have visibility into what's happening and why, even when priorities shift, while recognizing the different coordination requirements for different types of work.
 
 Team members should avoid carrying too many simultaneous initiatives, but what constitutes "too many" depends on several factors. 
 
@@ -161,15 +169,15 @@ Team leads and managers should regularly review:
 | Request Type | Issue Template To Choose |
 | ----- | ----- |
 | [General Data Team Support](https://gitlab.com/gitlab-data/analytics/-/issues) | `[Request] Create Standard Data Team Issue` _(note: this is the default, most commonly used template for P3 / tactical requests and Data Team support. If you are not sure where to start, start here)_ |
-| [OKR-Level Project Request](https://gitlab.com/gitlab-data/analytics/-/issues) | `[Request] Create Opportunity Canvas` _(note: this template is required for large-scale, P2 work like OKRs to be reviewed and prioritized in the Data Leadership Forum)_|
+| [OKR-Level Project Request](https://gitlab.com/gitlab-data/analytics/-/issues) | `[Request] Create Opportunity Canvas` _(note: this template is required for large-scale, P2 work like OKRs to be reviewed and prioritized in the Data Steering Committee)_|
 | [Add Data Source](https://gitlab.com/gitlab-data/analytics/-/issues) | `[Request] New Data Source` |
 | [Data Quality Issue](https://gitlab.com/gitlab-data/analytics/-/issues) | `[Report] Data Quality Problem` |
 
-### Data Leadership Forum
+### Data Steering Committee
 
-The Data Leadership Forum includes representation from partner teams across GitLab (Marketing, Sales, Customer Success, Finance, IT, Support, Product, Engineering, People, Security, Legal) and is used to oversee and drive the strategic direction of GitLab data management and analytics initiatives, including project prioritization. The forum ensures that data is leveraged effectively to support business goals, improve decision-making processes, and drive innovation. It acts as a governing body to establish policies, standards, and best practices for data governance, data quality, data privacy, and data security.
+The Data Steering Committee includes representation from partner teams across GitLab (Marketing, Sales, Customer Success, Finance, IT, Support, Product, Engineering, People, Security, Legal) and is used to oversee and drive the strategic direction of GitLab data management and analytics initiatives, including project prioritization. The forum ensures that data is leveraged effectively to support business goals, improve decision-making processes, and drive innovation. It acts as a governing body to establish policies, standards, and best practices for data governance, data quality, data privacy, and data security.
 
-In order for OKRs / projects to be prioritized through the Data Leadership Forum, an opportunity canvas is required. An opportunity canvas is a specific [issue template](https://gitlab.com/gitlab-data/analytics/-/issues) that contains detailed information about the work that is being requested, the expected business impact from that work, a rough estimate of the level of effort to accomplish the work, and known risks/dependencies. The opportunity canvas also includes a business value score based on our [Value Calculator](/handbook/enterprise-data/how-we-work/#data-team-value-calculator), which is one factor in prioritizing and ranking our backlog of work.
+In order for OKRs / projects to be prioritized through the Data Steering Committee, an opportunity canvas is required. An opportunity canvas is a specific [issue template](https://gitlab.com/gitlab-data/analytics/-/issues) that contains detailed information about the work that is being requested, the expected business impact from that work, a rough estimate of the level of effort to accomplish the work, and known risks/dependencies. The opportunity canvas also includes a business value score based on our [Value Calculator](/handbook/enterprise-data/how-we-work/#data-team-value-calculator), which is one factor in prioritizing and ranking our backlog of work.
 
 In the instance that a new project is raised mid-quarter and is proposed to be prioritized sooner than the next quarterly planning cycle, the forum will review the Opportunity Canvas for the new project, determine if the business value and impact warrants re-prioritization, and will come to a decision on the necessary trade-offs (i.e. to prioritize that new work, other planned work must be deprioritized).
 
@@ -368,7 +376,7 @@ Optional labels that are useful to communicate state or other priority:
   - Tool: (Tableau, dbt, Stitch, Airflow, etc.)
   - Pod: [Data team pod](/handbook/enterprise-data/organization/#data-team-organization) that is scheduling the work
 - **Business Logic Change**: This label is applied for any business logic changes such as adding new dimensions, facts, marts, changing joins, adding new calculated fields.
-- **Opportunity Canvas**: This label is auto-applied on the Opportunity Canvas template, but can also be applied to work that has converted into a large-scale project. This label will be used to identify topics for discussion and prioritization at the [monthly Data Leadership forum](/handbook/enterprise-data/how-we-work/#work-categorization-and-prioritization).
+- **Opportunity Canvas**: This label is auto-applied on the Opportunity Canvas template, but can also be applied to work that has converted into a large-scale project. This label will be used to identify topics for discussion and prioritization at the [monthly Data Steering Committee](/handbook/enterprise-data/how-we-work/#work-categorization-and-prioritization).
 
 #### Epic Labeling
 
