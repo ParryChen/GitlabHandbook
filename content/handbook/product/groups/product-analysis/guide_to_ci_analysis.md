@@ -1,5 +1,5 @@
 ---
-title: "Guide to CI analaysis"
+title: "Guide to CI Analysis"
 description: "A quick start guide for doing product data analysis for the CI product group"
 ---
 
