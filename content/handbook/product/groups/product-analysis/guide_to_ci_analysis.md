@@ -40,7 +40,7 @@ With these data points, we can look at CI activity across various dimensions. He
 * How many job minutes are being used on Hosted Runners?   
 * How many pipelines are being run by a specific user?   
 * How many job minutes are being used by a hosted runner machine type?   
-* How many runners are currently active on [GitLab.com](http://GitLab.com)?   
+* How many runners are currently active on GitLab.com?   
 * How many builds has a certain pipeline run?   
 * What is the average number of builds for specific plan types? 
 
