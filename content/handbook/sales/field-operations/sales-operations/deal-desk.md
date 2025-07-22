@@ -376,7 +376,9 @@ If you choose to add Annual Payments to a quote, please keep in mind the followi
 
 #### Term Requirements
 
-- Populate **"Initial Term"** in months. (i.e. for a two-year deal, enter "24"). For standard deals, "Initial Term" should always match the SKU that you are quoting (i.e. Premium - 2 Year = Initial Term 24 Months).
+- Populate **"Initial Term"** in months. (i.e. for a two-year deal, enter "24"). Effective 2025-08-06, all multi-year deals (i.e. quotes with a term >12) will be structured as ramp quotes, and must use the "1 Year" SKU. Leverage the "Payment Schedule" quote field to request full prepayment or another non-standard payment schedule.
+  - Previous State: In the previous state, you would use the "1 Year" SKU for annual payments on multi-year deals, and the multi-year SKU (i.e. SaaS - Premium - 2 Year) for prepayment on multi-year deals.
+  - New State as of 2025-08-06: Regardless of payment schedule, multi-year deals should leverage the "1 Year" SKU (i.e. SaaS - Premium - 1 Year"). Always dictate the payment schedule (i.e. prepayment vs. annual payments) using the Payment Schedule field.
 
 #### VAT ID
 
