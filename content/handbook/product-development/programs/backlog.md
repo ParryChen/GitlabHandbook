@@ -7,11 +7,10 @@ description: "Policy for triaging backlog issues in GitLab projects"
 Last Updated: 2025-07-21
 {{< /note >}}
 
-## Healthy Backlog Initiative
 
 GitLab has a strong history of collaborating with our community through community contributions, and we continue to advocate that everyone can contribute to GitLab. These community contributions have helped strengthen the GitLab platform over the years, and as GitLab has grown, we have seen a corresponding growth in community participation via GitLab issues. 
 
-In light of this growing issue backlog, GitLab has launched the Healthy Backlog Initiative to refine our approach to managing contributed issues. The specific objectives of this intiative are to ensure: 
+In light of this growing issue backlog, GitLab has launched the Healthy Backlogs Initiative to refine our approach to managing contributed issues. The specific objectives of this initiative are to ensure: 
 
 - Issues with ongoing community engagement, recent activity, or a clear strategic alignment will remain open.
 - Issues that are no longer relevant, lack community interest, or no longer fit our current product direction will be closed.
@@ -24,11 +23,11 @@ This focus will lead to increased innovation, better expectation setting, and fa
 
 This streamlined approach means direct, tangible improvements for every GitLab user:
 
-1. **Sharper focus and faster delivery:** by narrowing our backlog to strategically aligned features, GitLab can dedicate development resources more effectively. This means the community can expect shorter development cycles and more meaningful improvements to their GitLab experience.
+1. **Sharper focus and faster delivery:** By narrowing our backlog to strategically aligned features, GitLab can dedicate development resources more effectively. This means the community can expect shorter development cycles and more meaningful improvements to their GitLab experience.
 2. **Clearer expectations:** GitLab is committed to providing transparent communication about what is on our roadmap and what is not, empowering the community to make informed decisions about their workflows and contributions.
-3. **Accelerated feedback loops:** with a streamlined backlog, new feedback and feature requests will be reviewed and prioritized more efficiently, reducing overall triage time and ensuring timely issues receive the necessary attention. This creates a more responsive feedback loop for the entire community.
+3. **Accelerated feedback loops:** With a streamlined backlog, new feedback and feature requests will be reviewed and prioritized more efficiently, reducing overall triage time and ensuring timely issues receive the necessary attention. This creates a more responsive feedback loop for the entire community.
 
-This initiative does not diminish the significance of community feedback and contributions. GitLab is embarking on this initiative to create clarity around what GitLab Team Members can realistically commit to delivering, and to ensure that all feedback receives proper consideration.
+GitLab is embarking on this initiative to provide clarity around what GitLab Team Members can commit to delivering, and to ensure that all feedback receives proper consideration.
 
 ### How does this initiative impact GitLab Team Members?
 
@@ -38,9 +37,9 @@ The [single source of truth (SSOT)](/handbook/values/#single-source-of-truth) fo
 
 ### Looking forward
 
-GitLab's Healthy Backlog Initiative reflects our commitment to being transparent and effective stewards of the GitLab platform. By clearly communicating our priorities and a more accurate delivery roadmap, we are better positioned to meet and exceed your expectations.
+GitLab's Healthy Backlogs Initiative reflects our commitment to being transparent and effective stewards of the GitLab platform. 
 
-Continued community participation and feedback help make GitLab stronger, as every comment, merge request, bug report, and feature suggestion contributes to our shared vision. This Healthy Backlog Initiative is one of the ways we are collaborating with our community and customers on developing the features and improvements that matter most and have the greatest impact for our user base.
+Continued community participation and feedback help make GitLab stronger, as every comment, merge request, bug report, and feature suggestion contributes to our shared vision. The Healthy Backlogs Initiative is one of the ways we collaborate with our community and customers to develop features and improvements that matter most and have the greatest impact on our user base.
 
 To share feedback on this project, please add your comments on the following [public GitLab epic](https://gitlab.com/groups/gitlab-org/-/epics/18639)
 
@@ -59,12 +58,12 @@ To share feedback on this project, please add your comments on the following [pu
    - GitLab Team Members aim to review issues individually, but as they identify patterns, they may group issues that are closed together. Our team is committed to being thoughtful about this process while managing the scale of the backlog. If we have false positives, we ensure that any updated issue is re-triaged with the new context added to the closed issue.
 1. **Does closing old issues mean GitLab is no longer interested in the feedback or requests shared in them?**
    - Feedback from customers and the community is taken seriously and is essential for improving our product.
-   - The GitLab Healthy Backlog Initiative creates an opportunity for GitLab Team Members to actively revisit things that may have been overlooked but are important and aligned with our product strategy.
+   - The GitLab Healthy Backlogs Initiative creates an opportunity for GitLab Team Members to actively revisit things that may have been overlooked but are important and aligned with our product strategy.
    - We are committed to transparent communication about what's on our roadmap and what isn't, empowering you to make informed decisions about your workflows and contributions.
    - Your feedback continues to help inform our long-term planning and enables GitLab Team Members to understand the wider community's needs.
 1. **How will cleaning up old product issues help improve GitLab for the community?**
    - GitLab Team Members have issues in the backlog that haven't been addressed in years, but haven't been closed. By clearing the backlog, GitLab Team Members aim to:
-     - Gain a better understanding of what is most important to our community of users throughout all tiers
+     - Gain a better understanding of what is most important to our community of users 
      - Focus GitLab Team Member resources on the highest value contributions
      - Reduce triage time so new feedback gets faster attention from GitLab Team Members
      - Create more opportunities for community contributions on active issues that align with GitLab's product strategy
