@@ -70,13 +70,13 @@ The most effective and informative journey mapping goes beyond assumptions to cr
 
 ### Journey mapping essentials
 
-1. **Add journey meta data.** Set the stage for the journey by copying necessary content from the user journey issue into the meta data section.
+1. **Add journey metadata.** Set the stage for the journey by copying necessary content from the user journey issue into the metadata section.
 1. **Create the step-by-step workflow.** Document each step users take to accomplish their selected scenario, keeping steps simple (verb + noun) and arranged chronologically from the user's perspective. Prompt for missing steps, alternative paths, and error scenarios to ensure completeness.
 1. **Group steps into stages.** Group workflow steps into natural stages with clear, action-oriented names that represent what users are trying to accomplish in each phase.
     - Map user journey stages to funnels that drive first orders (acquisition → trial → purchase), accelerate customer value (onboarding → activation → feature adoption), and enable customer-focused innovation (feedback collection → feature usage → expansion)
 1. **Add additional context.** Fill in the remaining table sections, including who's involved, handoffs, insights, and opportunities. These sections differ depending on the journey map elevation level you chose.
-1. **Link related journeys.** As applicable, add nested journeys to marco and mid maps and parent journeys to mid and micro maps. Nested journeys provide a deeper dive into a particular step of your journey while a parent journey maps one elevation higher. To add a journey preview in Figjam, copy the Figjam link and paste into your Figjam file.
-1. **For micro journeys, add screenshots.** Micro journeys are grandular user flows with steps that may be represented by a single screenshot. Include these screenshots for context in your journey map.
+1. **Link related journeys.** As applicable, add nested journeys to macro and mid maps and parent journeys to mid and micro maps. Nested journeys provide a deeper dive into a particular step of your journey while a parent journey maps one elevation higher. To add a journey preview in Figjam, copy the Figjam link and paste into your Figjam file.
+1. **For micro journeys, add screenshots.** Micro journeys are granular user flows with steps that may be represented by a single screenshot. Include these screenshots for context in your journey map.
 1. **For micro and mid journeys, plot the emotional journey.** Map how users feel throughout the journey using emojis to create an emotional curve, then review where the most significant emotional drops occur and how they correlate with pain points. Emotional journeys are omitted from macro maps because the steps are often too high level to capture one emotion at this elevation.
 1. **Validate your map.** Review your map with your team stakeholders for further feedback. Cross-check insights across different data sources and test your assumptions with additional research if needed.
 
