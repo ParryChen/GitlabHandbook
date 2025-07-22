@@ -1,4 +1,10 @@
-# ADR 001: Use Sidekiq worker approach for token status checking
+---
+title: "GitLab Secret Detection Validity Checks ADR 003: Run scan within subprocess"
+---
+
+## Summary
+
+We chose to implement token status checking using Sidekiq workers triggered after report ingestion, rather than as part of the analyzer pipeline. This approach enabled faster delivery and immediate self-managed customer support without requiring complex external service authentication.
 
 ## Context
 
