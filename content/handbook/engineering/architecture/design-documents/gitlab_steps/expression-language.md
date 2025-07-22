@@ -7,9 +7,18 @@ toc_hide: false
 ## Summary
 
 This document proposes extending the CI Steps Expression Language to include string manipulation, arithmetic, comparisons,
-logic, property access, and function calls. It proposes to build the language in-house, and explains why it must differ from the CI Components Expression Language.
+logic, property access, and function calls. It proposes to build the language in-house, and explains why it differs from the CI Components Expression Language.
 
-The document then specifies the CI Steps Expression language.
+The document then formally specifies the CI Steps Expression language.
+
+## Terms
+
+- **CI Steps Expression Language**: The syntax used by Step authors and users to reference variables within Steps. These expressions use `${{ }}` delimiters. Examples include:
+  - Accessing an input: `${{ inputs.address }}`
+  - Referencing a job variable: `${{ job.GITLAB_USER_NAME }}`
+  - Getting a previous step's output: `${{ step.my_step.output.duration }}`
+- **CI Components Expression Language**: The syntax used to reference CI Pipeline and CI Component inputs. These expressions use `$[[ ]]` delimiters. For example, you can create a component with a dynamically named job: `$[[ inputs.job-prefix ]]-scan-website:`
+- **Evaluation**: The process of resolving an expression to its actual value. For instance, the expression `${{ inputs.speed_of_light_ms }}` evaluates to `299792458` when that value is provided in the inputs.
 
 ## Motivation
 
@@ -74,7 +83,7 @@ A review of existing expression languages and libraries didn't find anything sui
 ### Out-of-scope
 
 - This proposal does not outline which functions should be defined, only that functions can be called
-- This proposal does not change the CI Components expression language
+- This proposal does not change the CI Components Expression Language
 
 ## Example use-cases
 
@@ -128,11 +137,11 @@ A review of existing expression languages and libraries didn't find anything sui
 The CI Components Expression Language:
 
 - Is expressed surrounded by `$[[` and `]]`
-- Are evaluated during pipeline creation
+- Is evaluated during pipeline creation
 - Supports property access using `.`, for example, `inputs.rust_version`
 - Supports types `array`, `boolean`, `number` and `string`
 - Supports string templating, for example, `echo $[[inputs.message]]`
-- Supports function with pipes `|`, for example, `$[[ inputs.test | expand_vars | truncate(5,8) ]]`
+- Supports function calls with pipes `|`, for example, `$[[ inputs.test | expand_vars | truncate(5,8) ]]`
   - Only three piped functions are supported
   - Only supports predefined functions, of which there are two, `expand_vars` and `truncate`
 
