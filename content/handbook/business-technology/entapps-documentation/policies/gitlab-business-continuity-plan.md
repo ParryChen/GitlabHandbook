@@ -24,7 +24,7 @@ GitLab, by its remote-only nature, is not easily affected by typical causes of b
 
 ### BCP for Remote Workers
 
-In case of an all-remote company like GitLab, it is sufficient to have simple contingency plans in the form of service-level agreements with companies that host our data and services. The advantage of an all-remote workforce like GitLab is that if there are clusters of people or systems that are unavailable, the rest of the company will continue to operate normally. Given GitLab's remote-first structure, our [Incident Response Plan (IRP)](/handbook/security/security-operations/sirt/sec-incident-response/) is a major component of the Business Continuity Plan as most business disruptions are technical in nature. Procedures and criteria for IRP activation can be found [here](https://handbook.gitlab.com/handbook/security/security-operations/sirt/sec-incident-response/#procedure), and the incident response template can be found [here](https://gitlab.com/gitlab-com/gl-security/security-communications/communications/-/blob/master/.gitlab/issue_templates/security-external-incident-or-event-response-template.md).
+In case of an all-remote company like GitLab, it is sufficient to have simple contingency plans in the form of service-level agreements with companies that host our data and services. The advantage of an all-remote workforce like GitLab is that if there are clusters of people or systems that are unavailable, the rest of the company will continue to operate normally. Given GitLab's remote-first structure, our [Incident Response Plan (IRP)](/handbook/security/security-operations/sirt/sec-incident-response/) is a major component of the Business Continuity Plan as most business disruptions are technical in nature. Procedures and criteria for IRP activation can be found [here](/handbook/security/security-operations/sirt/sec-incident-response/#procedure), and the incident response template can be found [here](/gitlab-com/gl-security/security-communications/communications/-/blob/master/.gitlab/issue_templates/security-external-incident-or-event-response-template.md).
 
 The exception to this would be a scenario of a single point of failure, for example, if one of the Engineering heads who should sign off on triggering the plan is unavailable due to a disaster. In this case we would need an alternate plan in place that covers how to get in contact with the person or people affected by the disaster and trigger this business continuity plan.
 
@@ -51,7 +51,7 @@ For a business continuity plan to be effective, it needs to be triggered as soon
 
 ### Escalations
 
-Procedures can be found [here](https://handbook.gitlab.com/handbook/security/security-operations/sirt/sec-incident-response/#internal-engagement--escalation-for-high-severity-incidents) in the event that an incident needs to be escalated within GitLab.
+Procedures can be found [here](/handbook/security/security-operations/sirt/sec-incident-response/#internal-engagement--escalation-for-high-severity-incidents) in the event that an incident needs to be escalated within GitLab.
 
 ### Data Continuity System
 
@@ -108,7 +108,7 @@ More details on this will be covered in the `BC plan - roles & responsibilities 
 
 ### Backup check
 
-[Make sure that backups are performed daily](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/library/disaster-recovery/index.md), and include running an additional full local backup on all servers and data in the Business Continuity preparation plan. Run them as far in advance as possible to ensure that they're backed up to a location that will not be impacted by the disaster. [Alternate storage provisioning](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/library/disaster-recovery/index.md).
+[Make sure that backups are performed daily](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/library/disaster-recovery/index.md), and include running an additional full local backup on all servers and data in the Business Continuity preparation plan. Run them as far in advance as possible to ensure that they're backed up to a location that will not be impacted by the disaster. [Alternate storage provisioning](/gitlab-com/gl-infra/readiness/-/blob/master/library/disaster-recovery/index.md).
 
 ### Distribute and Verify the Plan / Approval from Senior management
 
@@ -129,7 +129,7 @@ Any time the business continuity plan is activated, a root cause analysis should
 
 ### External Communications
 
-External communications should be issued once the scope and impact of the incident have been determined. Procedues can be found [here](https://handbook.gitlab.com/handbook/security/security-operations/sirt/security-incident-communication-plan/#communicating-externally).
+External communications should be issued once the scope and impact of the incident have been determined. Procedues can be found [here](/handbook/security/security-operations/sirt/security-incident-communication-plan/#communicating-externally).
 
 ## Business Continuity Test
 
