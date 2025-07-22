@@ -57,7 +57,7 @@ To share feedback on this project, please add your comments on the following [pu
    - GitLab Team Members aim to review issues individually, but as they identify patterns, they may group issues that are closed together. Our team is committed to being thoughtful about this process while managing the scale of the backlog. If we have false positives, we ensure that any updated issue is re-triaged with the new context added to the closed issue.
 1. **Does closing old issues mean GitLab is no longer interested in the feedback or requests shared in them?**
    - Feedback from customers and the community is taken seriously and is essential for improving our product.
-   - The GitLab Healthy Backlogs Initiative creates an opportunity for GitLab Team Members to actively revisit things that may have been overlooked but are important and aligned with our product strategy.
+   - The GitLab Healthy Backlog Initiative creates an opportunity for GitLab Team Members to actively revisit things that may have been overlooked but are important and aligned with our product strategy.
    - We are committed to transparent communication about what's on our roadmap and what isn't, empowering you to make informed decisions about your workflows and contributions.
    - Your feedback continues to help inform our long-term planning and enables GitLab Team Members to understand the wider community's needs.
 1. **How will cleaning up old product issues help improve GitLab for the community?**
