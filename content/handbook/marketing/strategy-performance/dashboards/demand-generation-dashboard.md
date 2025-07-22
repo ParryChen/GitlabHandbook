@@ -17,26 +17,30 @@ description: "The Demand Generation Dashboard is a single pane of glass to under
 
 ## Dashboard Tabs
 
-Currently, the only has the Campaign Performance view. We plan to add more executive level views in FY26-Q3.
+Currently, the Dahsboard has one tab, Campaign Performance. We plan to add more executive level views in FY26-Q3.
 
-### Dashboard Navigation & Layout
+### Campaign Performance Tab
 
 #### Executive Summary
 
 At the top of the dashboard, you'll find four key performance indicators:
 
 - **Touchpoints**: Total marketing interactions
-- **MQLs**: Marketing Qualified Leads with linear attribution
-- **MGP SAOs**: Marketing Generated Pipeline Sales Accepted Opportunities
+- **MQLs**: Marketing Qualified Leads using linear attribution
+- **MGP SAOs**: A count of Sales Accepted Opportunities that qualify for Marketing Generated Pipeline
 - **MGP**: Marketing Generated Pipeline dollar amount
 
-Below the executive summary, you can filter the dashboard by GEO by clicking on a GEO. You can also use the filter on the side to select more than one GEO.
+Below the executive summary, is an interactive view to filter the dashboard by GEO. Clicking on a GEO, the dashboard will update to show a single GEO, the dashboard also has filters on the side to select more than one GEO.
 
 ### How to Navigate the Dashboard
 
-The dashboard is designed to work from top to bottom, allowing you to progressively drill down from high-level insights to specific campaign details:
+The dashboard is designed to work from top to bottom, allowing for building a progressively more refined drill down view from high-level insights to specific campaign details.
 
-Clicking on Offer Type or Marketing Channel will filter the dashboard to your selected group. From there, you can update the Campaign Performance view to see the cut you need. The filters on the left side can further refine the data you're looking at.
+Clicking on Offer Type or Marketing Channel will filter the dashboard. From there, the filters on the left side can further refine the data shown on the dashboard. This allows starting with broad questions like the ones below and filtering the dash to quickly gain insight.
+
+- "How are my EMEA email campaigns performing this quarter?"
+- "Which content campaigns are driving the highest MGP per touchpoint?"
+- "What's the pipeline contribution from my recent events?"
 
 **Understanding Tooltips**
 
@@ -46,19 +50,11 @@ Both the Channel Performance and Campaign Performance tables include helpful too
 - Conversion rates and efficiency metrics
 - Ranking information (e.g., "9th highest MGP per Touchpoint")
 
-**The Progressive Filtering Approach**
-
-As you click through geographic regions, channels, and use sidebar filters, each selection narrows down the data shown in all sections of the dashboard. This allows you to answer questions like:
-
-- "How are my EMEA email campaigns performing this quarter?"
-- "Which content campaigns are driving the highest MGP per touchpoint?"
-- "What's the pipeline contribution from my recent events?"
-
 ## Key Metrics Explained
 
 ### Touchpoints
 
-Touchpoints represent individual marketing interactions or engagements with prospects and customers. This includes form fills, email opens, event registrations, content downloads, and other measurable marketing activities. [Our Bizible handbook page as more details.](/handbook/marketing/marketing-operations/bizible/)
+Touchpoints represent individual marketing interactions or engagements with prospects and customers. This includes form fills, online event registrations, pathfactory interactions, and other measurable marketing activities. [Our Bizible handbook page as more details.](/handbook/marketing/marketing-operations/bizible/)
 
 ### Linear MQLs
 
@@ -72,18 +68,18 @@ Linear MQLs use a fractional attribution model that distributes credit for an MQ
 
 ### Marketing Generated Pipeline (MGP) & MGP SAOs
 
-MGP is our primary attribution metric, representing the dollar value of opportunities that can be attributed to marketing activities. [Our Marketing Attribution handbook page has more details on MGP.](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-analytics/marketing_pipeline_attribution/) We also show MGP by SAO count, showing the number of SAOs we're counting in the dollar amount.
+MGP is our primary pipeline attribution metric, representing the dollar value of opportunities that can be attributed to marketing activities. [Our Marketing Attribution handbook page has more details on MGP.](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-analytics/marketing_pipeline_attribution/) We also show MGP by SAO count, showing the number of SAOs we're counting in the dollar amount.
 
 ### Timeline View
 
-Below the main tables, the timeline view shows performance trends over your selected time period. You can:
+Below the main tables, the timeline view shows performance trends over your selected time period. The dashboard has filters too:
 
 - Switch between calendar week and fiscal quarter views
 - See how performance changes over time based on your current filters
 
 ### Opportunity Detail View
 
-At the bottom of the dashboard, you can view the specific opportunities that make up your metrics. This section allows you to:
+At the bottom of the dashboard, is an opportunity view that shows specific opportunities that make up MGP metrics. This enables users to:
 
 - See individual opportunities contributing to your MGP numbers
 - Click through to view accounts and opportunities directly in Salesforce
