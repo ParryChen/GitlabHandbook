@@ -41,7 +41,7 @@ For example:
   charts), but this represents only a few GB of data.
 - **Increased maintenance**: Managing duplicate infrastructure components will require additional
   operational overhead.
-- **Synchronization complexity**: We must ensure consistency of artifacts across both cloud providers.
+- **Synchronization complexity**: We must ensure consistency of artifacts across both cloud providers. This increases the risk of configuration drift between AWS and GCP environments which could result in difficult to debug issues or incidents.
 
 ## Alternatives
 
