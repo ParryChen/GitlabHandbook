@@ -199,7 +199,7 @@ The team member on rotation is responsible for:
   - Minor updates should have their changelogs be reviewed before merging.
   - Major updates should be looked at closely to understand breaking changes before considering merging.
 - Responding to Terraform drifts related to Foundations services posted in [`#infra-terraform-alerts`](https://gitlab.enterprise.slack.com/archives/C06PZQCRUJH).
-- Responding to any [Access Requests that need Foundations provisioning](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/26626#open-access-requests).
+- Responding to any Audit Requests, [Access Requests](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/26626#open-access-requests), and other similar issues that need Foundations action. It is recommended to batch such requests together, and complete once during your shift.
 - Monitoring the `#g_foundations` Slack channel and directing any questions that arise there into issues to be triaged.
 
 ### Project Management
