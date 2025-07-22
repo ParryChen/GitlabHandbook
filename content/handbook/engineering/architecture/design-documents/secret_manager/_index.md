@@ -107,11 +107,12 @@ and will consist of two core components:
 ```mermaid
 flowchart LR
 
-u([User]) --interacts with--> glab[GitLab Rails]--provisions secrets in-->o{OpenBao}
-
+u([User]) --interacts with--> glab[GitLab Rails]
+glab --provisions secrets<br/>internal URL--> o{OpenBao}
 glab --starts--> p[Pipeline]
 
-p --fetches secrets from--> o
+p --fetches secrets<br/>external URL--> lb[Load Balancer]
+lb --routes to--> o
 ```
 
 Because pipelines can be external to GitLab infrastructure, OpenBao thus
@@ -291,6 +292,16 @@ the public OpenBao instance and GitLab Rails will not have access to the
 secret during provisioning and thus, risk inadvertently logging it. However,
 the privileged JWT token will still be used to safely limit changes to
 the ACL policies.
+
+### Configuration Options
+
+```yaml
+openbao:
+  url: "https://openbao.example.com:8200"           # External URL for runners
+  internal_host: "http://openbao-internal:8200"      # Internal URL for Rails (optional)
+```
+
+Fallback behavior: When internal_host is not configured, Rails will use the standard url for all connections.
 
 ### Secret and authentication hierarchy
 
@@ -718,19 +729,20 @@ gl[GitLab Rails]
 u{{User}}
 p(Pipeline)
 ob{OpenBao}
+lb[Load Balancer]
 
+gl --CUD secret (internal URL)--> ob
+gl --manage mounts (internal URL)--> ob
+gl --manage auth roles (internal URL)--> ob
+gl --manage ACLs (internal URL)--> ob
+gl-. issue user JWT .->u-. CUD secret (internal URL) .->ob
+gl --issue pipeline JWT (external URL)--> p
 
-gl -- CUD secret (no Read) --> ob
-gl -- manage mounts --> ob
-gl -- manage auth roles --> ob
-gl -- manage ACLs --> ob
-gl-. issue user JWT .->u-. CUD secret (no Read) .->ob
-gl -- issue pipeline JWT --> p
+p --JWT auth--> lb
+p --fetch secrets--> lb
+lb --routes to--> ob
 
-p -- JWT auth --> ob
-p -- fetch secrets --> ob
-
-ob -- audit --> gl
+ob --audit--> gl
 ```
 
 Initially all operations will through GitLab Rails including CUD operations
@@ -945,6 +957,19 @@ than a single namespace at the GitLab tenant level, each scope of secrets
 never split and are kept atomic. This approach is reflected in the above
 hierarchy.
 
+#### External Access Architecture
+
+OpenBao supports two types of access:
+
+1. Internal Access (Rails): Direct cluster-local communication for provisioning and management operations
+2. External Access (Runners): Public internet access through load balancers for CI/CD jobs
+
+This separation provides:
+
+1. Performance: Rails uses fast cluster-local communication
+2. Security: Internal traffic stays within the cluster
+3. Scalability: Reduces load on external load balancers
+
 #### Required enhancements
 
 OpenBao will require enhancements to improve security prior to GA of this
@@ -1027,6 +1052,32 @@ update OpenBao to give non-voting status on a PostgreSQL read-only replica
 so that the secondary site's OpenBao does not attempt to become the leader.
 
 This is proposed in [an upstream PR](https://github.com/openbao/openbao/pull/1284).
+
+### Deployment Scenarios
+
+Single Instance Deployment:
+
+```yaml
+openbao:
+  url: "https://secrets.gitlab.com"
+  # internal_host not needed - Rails and Runners use same URL
+```
+
+Kubernetes Deployment:
+
+```yaml
+openbao:
+  url: "https://secrets-manager.example.com"                     # External load balancer
+  internal_host: "http://secrets-manager-internal.example.net"   # Kubernetes service
+```
+
+GitLab.com Production:
+
+```yaml
+openbao:
+  url: "https://secrets.gitlab.com"                            # Public endpoint
+  internal_host: "http://secrets-manager-internal.gitlab.net"  # Internal cluster
+```
 
 ### Backup and Restore
 
