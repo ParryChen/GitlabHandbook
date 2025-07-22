@@ -428,9 +428,11 @@ Note: _Low risk level is not mentioned here since Product team is the DRI for th
 |SDX Verify|10 days|5 days|--|
 |Security checklist completion |--|--|5 days|
 
-Requests received at least 10 calendar days before the start of next milestone will be planned for X+2 milestone, where X is current milestone.
+#### How early the review needs to be submitted ?
 
-Requests received later than 10 days before the next milestone starts will be planned for X+3 milestone, where X is current milestone.
+Review requests received at least 10 calendar days before the next milestone starts will be scoped for next milestone.
+
+Requests received later than 10 days before the next milestone starts will be scoped for milestone+2.
 
 The SLO will start from the date on which the planned milestone starts.
 
