@@ -13,18 +13,40 @@ Diversity, Inclusion & Belonging is fundamental to the success of GitLab.  We in
 Diversity complements our other [values](/handbook/values/), specifically Collaboration, Efficiency and Results.
 And diversity in our leadership [supports innovation](https://www.bcg.com/publications/2018/how-diverse-leadership-teams-boost-innovation), [promotes better decision making](https://www.cloverpop.com/hacking-diversity-with-inclusive-decision-making-white-paper) and [improves financial results](https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/why-diversity-matters).
 
-## GitLab's Diversity Inclusion and Belonging Mission
+## GitLab's Diversity, Inclusion & Belonging Mission**
 
-- **Mission**: At GitLab, we believe everyone can contribute and the Diversity Inclusion and Belonging Team are building scalable strategies based on our acronym, A.D.A.P.T. which stands for **A**ction, **D**oing Good in the communities we serve, holding ourselves **A**ccountable and creating equitable **P**olicies in a **T**ransparent environment.  We are focused on helping to build high performing, customer centric teams by expanding, establishing, embedding our DIB  (/handbook/values/#diversity-inclusion). Just as DIB is a journey, our acronym, **A.D.A.P.T.** mirrors the agility required throughout that journey.
-- **Action** - Action puts intentionality into how we attract, progress and retain our team members as well as engage with our customers and the open source community.
-- **Do Good** - We "Do Good" by providing avenues for GitLab & team members to meaningfully contribute to our community and society.
-- **Accountable** - We hold ourselves Accountable in the commitments we make as well as being Answerable for the outcome.
-- **Policies**  - We build scalable Policies to govern our work and actionable processes which inform our program development and execution.
-- **Transparent** - Transparency is the T in our GitLab CREDIT values and how we operate within DIB ensuring that our internal efforts are reflected externally.
+* **Mission**: At GitLab, Diversity, Inclusion & Belonging (DIB) is fundamental to our success. We are building an environment where everyone can thrive and contribute through three strategic pillars:
 
-## GitLab's Diversity, Inclusion & Belonging Vision
+**Pillar 1: Empowering our people**
+- Growing our talent & their experience through comprehensive learning and development programs
+- Equipping team members with skills-based learning, career mobility resources, and tailored learning journeys
+- Supporting TMRGs (Team Member Resource Groups) and TMAGs (Team Member Advocacy Groups)
+- Implementing leadership development through our Elevate programs
 
-**Vision**: The Diversity Inclusion and Belonging value empowers everyone to contribute.
+**Pillar 2: Uplifting our communities**
+- Engaging with external communities through strategic partnerships and sponsorships
+- Supporting DIB-focused events like Women of Silicon Roundabout, Black Techfest, and Grace Hopper Celebration
+- Giving back through volunteer opportunities and nonprofit donations
+- Advancing our mission through the GitLab Foundation
+
+**Pillar 3: Inclusion by design**
+- Implementing our ARISE framework for disability, neurodiversity, and accessibility
+- Embedding inclusion into every aspect of GitLab—from product design to team member experience
+- Creating sustainable, scalable change that benefits everyone
+- Recognizing and addressing intersectional identities
+
+## GitLab's Diversity, Inclusion & Belonging Vision**
+
+**Vision**: To create a global culture where everyone belongs, can contribute, and thrives—making GitLab the top organization for remote learning, development, and inclusive excellence.
+
+**Our ARISE Framework**:
+- **A**ccessibility integration
+- **R**epresentation
+- **I**nclusive Design
+- **S**trengthen through Data
+- **E**ducation and Enablement
+
+This updated structure reflects the comprehensive three-pillar approach shown in your attachment, moving away from the A.D.A.P.T. acronym to a more holistic framework that emphasizes empowerment, community engagement, and inclusive design.
 
 ## GitLab's definition of Diversity, Inclusion & Belonging
 
