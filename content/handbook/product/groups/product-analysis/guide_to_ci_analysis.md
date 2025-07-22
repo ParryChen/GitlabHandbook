@@ -3,8 +3,6 @@ title: "Guide to CI Analysis"
 description: "A quick start guide for doing product data analysis for the CI product group"
 ---
 
-# Guide to CI Analysis
-
 ## What Data is Available? 
 
 ### GitLab.com
@@ -27,7 +25,7 @@ description: "A quick start guide for doing product data analysis for the CI pro
   * There is some event-level data that is available (starting in 18.0), but metrics must be implemented via Internal Event Tracking to get event-level tracking.   
 * You can use the [Metrics Dictionary](https://metrics.gitlab.com/?status=active) to sort by feature group or search a specific metric by name to see if a metric is already implemented.
 
-Examples of Service Ping metrics: 
+#### Examples of Service Ping metrics: 
 
 | Metrics Path | Definition |
 | :---- | :---- |
@@ -64,7 +62,6 @@ Note: Service Ping has limitations to granularity due to the aggregate nature of
 
 * This dashboard provides all-in-one reporting for Product PIs and xMAUs  
 * You can use this dashboard to see the monthly values of metrics that have been implemented in Service Ping \- be sure to toggle the Select Metric Level to PI to ensure that you can select a specific metric you’re looking for. 
-
 
 [Verify Performance Indicator Dashboard](https://10az.online.tableau.com/#/site/gitlab/workbooks/3212640/views)
 
