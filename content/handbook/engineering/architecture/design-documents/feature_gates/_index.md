@@ -14,42 +14,44 @@ toc_hide: true
 
 ## Executive Summary
 
-Feature Gates is a unified solution for controlling feature releases across
-all GitLab environments - GitLab.com, Dedicated, and self-managed instances.
-This solution replaces the current fragmented feature flag approach with a
-standardized system that provides better lifecycle management, monitoring and
-operational control.
+Feature Gates propose a unified system to manage feature releases across all GitLab environments: GitLab.com, Dedicated, and self-managed instances. This standardizes the existing fragmented feature flag ecosystem, bringing consistent lifecycle governance, observability, and rollout control.
 
-The solution introduces coarse-grained feature gates (one per product feature)
-instead of fine-grained feature flags, with mandatory lifecycle management,
-automated workflows, and comprehensive monitoring. It addresses critical
-challenges including the lack of kill switches for stable features, complex
-rollouts across different environments, and the growing technical debt from
-over 700 feature flags in the codebase.
+Unlike fine-grained feature flags, this system introduces coarse-grained feature gates (mapped per product feature), backed by mandatory lifecycle enforcement, auditability, and automated workflows. The solution addresses critical limitations including a lack of kill switches for stable features, inconsistent rollout patterns, and accumulated technical debt from 700+ legacy flags.
 
-## Scope
+## Context
 
-This document pitches the concept of feature gates with focus on the capabilities it offers and correlation to GitLab's development workflow, challenges and future plans.
+### Scope
 
-## Non-Scope
+This document outlines the conceptual design, objectives, and comparative analysis for a unified feature gates system tailored for GitLab.
 
-Technical details of feature gates and implmentation plan will be addressed seperately.
+### Non-Scope
+
+Implementation details, deployment architecture, and SDK APIs will be addressed in follow-up technical documents.
 
 ## Problem Statement
 
-With over 700 feature flags in production and multiple deployment environments (GPRD, GSTG, GPRD-CNY, GSTG-CNY, PRE, OPS, DEV, Dedicated instances...), we need a better way to manage feature releases. Right now, our manual process is becoming harder to manage at scale. Teams coordinate flag rollouts individually through ChatOps commands, and we use general dashboards instead of tracking specific feature performance. Since flag information lives in different GitLab projects, we lack visibility into flag status across all environments.
+GitLab currently operates across a variety of environments (e.g., GPRD, GSTG, CNY variants, OPS, Dedicated instances), with over 700 feature flags in use. The current fragmented flag strategy creates pain points in lifecycle management, observability, and operational coordination.
+
+Key issues include:
+
+- Rollouts coordinated manually via ChatOps.
+- Lack of centralized flag status tracking.
+- Disparate ownership and visibility across projects.
+- Slowed down disaster recovery.
 
 ## Objectives
 
-- **Complete separation** of feature release processes across different environements and GitLab offerings.
-- **Gradual rollout strategies** for GitLab offerings supporting both stability and
-  growth objectives.
-- **Faster incident resolution** through instant feature disabling without
-  rollbacks.
-- **Increased velocity** by isolating feature issues without affecting entire
-  deployments.
-- **Better resilience** to handle features that develop issues hours or days
-  after deployment.
+- **Ensure environment-specific control and isolation** of feature releases, supporting the unique operational needs of GitLab SaaS, Dedicated, and Self-managed platforms.
+
+- **Enable progressive, data-driven rollouts** through built-in strategies like percentage-based gating, staged enablement, and environment-specific configurations.
+
+- **Improve incident response and resiliency** by allowing features to be instantly disabled (kill switch) without triggering redeployments or rollbacks.
+
+- **Accelerate delivery velocity** by empowering teams to integrate incomplete or experimental code safely behind gates, promoting trunk-based development and reducing merge conflicts.
+
+- **Enhance development and release governance** by providing a clear audit trail, ownership structure, and lifecycle automation from gate creation to cleanup.
+
+- **Elevate observability and product insight** by integrating gate state into metrics, logs, and alerts, enabling correlation between feature exposure and system behavior.
 
 
 ## Status Quo
