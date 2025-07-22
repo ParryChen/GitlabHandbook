@@ -16,7 +16,7 @@ In light of this growing issue backlog, GitLab has launched the Healthy Backlog 
 - Issues with ongoing community engagement, recent activity, or a clear strategic alignment will remain open.
 - Issues that are no longer relevant, lack community interest, or no longer fit our current product direction will be closed.
 
-This focus will lead to increased innovation, better expectation setting, and faster development and delivery cycles of community-contributed capabilities. In support of this, our Product and Engineering teams will continue to conduct weekly assessments of the issues in hte backlog to ensure we prioritize issues that align with our product strategy and roadmap.
+This focus will lead to increased innovation, better expectation setting, and faster development and delivery cycles of community-contributed capabilities. In support of this, our Product and Engineering teams will continue to conduct weekly assessments of the issues in the backlog to ensure we prioritize issues that align with our product strategy and roadmap.
 
 **_Note:_** If the community believes a closed issue does align with GitLab’s product strategy and roadmap, or community members are actively contributing to the request, the recommendation is to comment on the issue with updated context and details. GitLab is committed to reviewing these updated issues as part of our regular assessment efforts. 
 
@@ -30,10 +30,16 @@ This streamlined approach means direct, tangible improvements for every GitLab u
 
 This initiative does not diminish the significance of community feedback and contributions. GitLab is embarking on this initiative to create clarity around what GitLab Team Members can realistically commit to delivering, and to ensure that all feedback receives proper consideration.
 
+### How does this initiative impact GitLab Team Members?
+
+In addition to the details shared above that apply to the entire GitLab user and contributor community, as part of this initiative there is additional rigor that we are applying for GitLab team members as they pertain to backlog management.
+
+The SSOT for this additional rigor on backlog management is available to GitLab team members in the following [confidential GitLab epic](https://gitlab.com/groups/gitlab-org/-/epics/18252)
+
 ### Looking forward
 
 GitLab's Healthy Backlog Initiative reflects our commitment to being transparent and effective stewards of the GitLab platform. By clearly communicating our priorities and a more accurate delivery roadmap, we are better positioned to meet and exceed your expectations.
 
 Continued community participation and feedback help make GitLab stronger, as every comment, merge request, bug report, and feature suggestion contributes to our shared vision. This Healthy Backlog Initiative is one of the ways we are collaborating with our community and customers on developing the features and improvements that matter most and have the greatest impact for our user base.
 
-To share feedback on this project, please add your comments on the epic [GitLab epic](https://gitlab.com/groups/gitlab-org/-/epics/18252)
+To share feedback on this project, please add your comments on the following [public GitLab epic](https://gitlab.com/groups/gitlab-org/-/epics/18252)
