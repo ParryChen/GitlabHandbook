@@ -94,7 +94,9 @@ sequenceDiagram
 ```
 
 ### Beta Phase - Enhanced User Experience and Controls
+
 The Beta phase focuses on improving user experience and providing customer controls for the validity checks feature.
 
 ### GA Phase - Partner Integration
+
 The GA phase expands token status verification to include partner platform tokens, providing comprehensive visibility across GitLab and partner services.
