@@ -1,3 +1,8 @@
+---
+title: "Guide to CI analaysis"
+description: "A quick start guide for doing product data analysis for the CI product group"
+---
+
 # Guide to CI Analysis
 
 ## What Data is Available? 
@@ -22,8 +27,7 @@ Self-Managed & Dedicated
   * There is some event-level data that is available (starting in 18.0), but metrics must be implemented via Internal Event Tracking to get event-level tracking.   
 * You can use the [Metrics Dictionary](https://metrics.gitlab.com/?status=active) to sort by feature group or search a specific metric by name to see if a metric is already implemented.
 
-
-      Examples of Service Ping metrics: 
+Examples of Service Ping metrics: 
 
 | Metrics Path | Definition |
 | :---- | :---- |
