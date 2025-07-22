@@ -12,14 +12,18 @@ The Pilot Program aims to onboard subject matter experts to cover ordinary worki
 
 The Pilot Program was cleared with Legal, HR, and the German, Dutch and French Works Councils.
 
+Before promoting a rotation on the Pilot Program to 24x7 coverage, sign-off is required. If you are considering promoting your rotation, please ask in the Slack channel named [#tier2-sme-rollout](https://gitlab.enterprise.slack.com/archives/C089VUTQLV6) for more details.
+
 ## Expectations for rotation owners
 
-- Maintain a 24/7/365 rotation with reliable coverage across time zones
+- Maintain a 24/7/365 rotation with reliable coverage across time zones (24x5 for pilot rotations)
   - Pay special attention to low coverage periods like end-of-year holidays
 - Maintain an escalation path to handle unacknowledged pages
 - Help define and maintain:
   - Escalation rules for your domain
+  - Onboarding material to help team members join this rotation
   - Documentation and runbooks
+
 
 ## Expectations for rotation members
 
