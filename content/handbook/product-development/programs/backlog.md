@@ -34,7 +34,7 @@ This initiative does not diminish the significance of community feedback and con
 
 In addition to the details shared above that apply to the entire GitLab user and contributor community, as part of this initiative there is additional rigor that we are applying for GitLab team members as they pertain to backlog management.
 
-The SSOT for this additional rigor on backlog management is available to GitLab team members in the following [confidential GitLab epic](https://gitlab.com/groups/gitlab-org/-/epics/18252)
+The [single source of truth (SSOT)](/handbook/values/#single-source-of-truth) for this additional rigor on backlog management is available to GitLab team members in the following [confidential GitLab epic](https://gitlab.com/groups/gitlab-org/-/epics/18252)
 
 ### Looking forward
 
