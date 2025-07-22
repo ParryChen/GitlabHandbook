@@ -16,7 +16,7 @@ toc_hide: true
 
 Feature Gates propose a unified system to manage feature releases across all GitLab environments: GitLab.com, Dedicated, and self-managed instances. This standardizes the existing fragmented feature flag ecosystem, bringing consistent lifecycle governance, observability, and rollout control.
 
-Unlike fine-grained feature flags, this system introduces coarse-grained feature gates (mapped per product feature), backed by mandatory lifecycle enforcement, auditability, and automated workflows. The solution addresses critical limitations including a lack of kill switches for stable features, inconsistent rollout patterns, and accumulated technical debt from 700+ legacy flags.
+Unlike fine-grained feature flags, this system introduces coarse-grained feature gates (mapped per product feature), backed by mandatory lifecycle enforcement, auditability, and automated workflows. The solution addresses critical limitations including inconsistent rollout patterns, and accumulated technical debt from 700+ legacy flags, a lack of obsrvability and monitoring.
 
 ## Context
 
