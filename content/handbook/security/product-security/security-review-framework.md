@@ -476,6 +476,10 @@ Note: _The list of reviews mentioned in this section are examples and not compre
 * Self-assessment against infrastructure security guidelines
 * Automated configuration checking using [GitLab IaC scanning](https://docs.gitlab.com/user/application_security/iac_scanning/) or `Checkov`
 
+### Exception workflow
+
+The Security Review Framework (SRF) is in a dry-run phase and has not been rolled out yet, so the exception workflow is currently not applicable. After the SRF is rolled out and before security reviews become mandatory for feature releases, an appropriate [exception workflow](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/1294) will be added to the SRF to cover situations such as releasing features without completing the necessary security reviews.
+
 ## 4. Implementation
 
 ### Security Review Phase 1: Initial Triage
