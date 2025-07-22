@@ -16,6 +16,7 @@ Two main approaches were considered:
 2. **Sidekiq worker approach**: Check token status after report ingestion using background jobs triggered from the monolith
 
 The key considerations were:
+
 - Speed of delivery and implementation complexity
 - Self-managed customer support requirements
 - Need for manual refresh functionality in beta phase
