@@ -89,7 +89,7 @@ These are the specific teams that staff the incident response roles or provide a
 | **Infrastructure Liaison** | Communicates with executive team for S1 incidents | All environments | A [grade 10+](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) member of Infrastructure. |
 | **IM Coordinator** | Coordinates IMOC coverage and onboarding | GitLab.com | A single person dedicated to this function in the Infrastructure department |
 | **EOC Coordinator** | Maintains EOC quality of life and confidence | GitLab.com | A single person dedicated to this function in the Infrastructure department |
-| **Subject Matter Expert (SME)**| Engineers with specific knowledge who can be brought in to support during incidents |
+| **Subject Matter Expert (SME)**| Engineers with specific knowledge who can be brought in to support during incidents | GitLab.com / Dedicated | Specific engineers |
 
 ### Response Team Tiers
 
