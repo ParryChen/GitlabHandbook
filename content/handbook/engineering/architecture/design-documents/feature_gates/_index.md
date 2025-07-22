@@ -61,13 +61,6 @@ There are two solutions for feature flag management in GitLab:
 - Feature Flags feature in GitLab application
 - Feature Flags used in GitLab development
 
-### Scope
-| Area           | GitLab Application (Product Feature)                                   | GitLab Platform Development (Internal Use)                                  |
-| -------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| **Audience**   | GitLab end-users (DevOps teams)                                        | GitLab engineers and contributors                                           |
-| **Purpose**    | Enable teams to roll out features gradually, A/B test, and reduce risk | Control availability of features in development, CI/CD, staging, production |
-| **Visibility** | Exposed in GitLab UI and API                                           | Primarily internal and configured via YAML, code, or ChatOps                |
-
 ### Capabilities
 | Capability                                | GitLab Application                   | GitLab Platform Development                                    |
 | ----------------------------------------- | ------------------------------------ | -------------------------------------------------------------- |
@@ -106,41 +99,11 @@ There are two solutions for feature flag management in GitLab:
 | **Visibility & Observability** | Moderate                     | Low, ad hoc tracking                   |
 | **Flag Lifecycle**             | Better managed via API/UI    | Risk of flag accumulation & drift      |
 
-## Competition Analysis
+## Competitive Landscape
 
-Comparing Feature Flags feature in GitLab application vs top three 3rd party feature flag solutions from capabilities and limitations aspects.
-
-### Scope
-| Solution                 | Type                      | Hosting Model                      |
-| ------------------------ | ------------------------- | ---------------------------------- |
-| **GitLab Feature Flags** | Built-in (minimalist)     | Self-managed / SaaS                |
-| **LaunchDarkly**         | Enterprise-grade platform | SaaS (with Relay Proxy for hybrid) |
-| **Flagsmith**            | Open-source + SaaS        | SaaS / Self-hosted                 |
-| **Unleash**              | Open-source first         | Self-hosted / SaaS                 |
-
-### Capabilities
-
-| Capability                               | GitLab FF              | LaunchDarkly                            | Flagsmith                  | Unleash                      |
-| ---------------------------------------- | ---------------------- | --------------------------------------- | -------------------------- | ---------------------------- |
-| **UI for Flag Management**               | ✅ Basic                | ✅ Rich                                  | ✅ Good                     | ✅ Good                       |
-| **Environment Support**                  | ✅ Basic (manual)       | ✅ Multi-env with workflows              | ✅ Multi-env                | ✅ Multi-env                  |
-| **Targeting Rules (user, cohort, etc.)** | ⚠️ Basic actor IDs     | ✅ Advanced (segments, traits)           | ✅ Rules & segments         | ✅ Strategies                 |
-| **Percentage Rollouts**                  | ✅ Supported            | ✅ Advanced                              | ✅ Supported                | ✅ Supported                  |
-| **SDKs (Languages)**                     | ❌ Only JS SDK          | ✅ 20+ SDKs                              | ✅ 10+ SDKs                 | ✅ 10+ SDKs                   |
-| **Auditing / History**                   | ⚠️ Minimal             | ✅ Full audit trails                     | ✅ Audit logs               | ✅ History via API/UI         |
-| **Metrics / Experimentation**            | ❌ None                 | ✅ Built-in experimentation & metrics    | ⚠️ Basic exposure tracking | ⚠️ Optional via custom setup |
-| **Flag Dependencies**                    | ❌ None                 | ✅ Flag links & prerequisites            | ❌                          | ❌                            |
-| **Kill Switch**                          | ✅ Manual               | ✅ Instant kill via SDK/server           | ✅ Kill via UI              | ✅ Kill via UI                |
-| **Secrets / PII Privacy**                | ⚠️ Manual              | ✅ Encrypted targeting, no PII leakage   | ⚠️ Manual                  | ⚠️ Manual                    |
-| **Change Approvals / Workflows**         | ❌ None                 | ✅ Custom approval workflows             | ✅ Flags + roles            | ⚠️ Basic                     |
-| **SDK Behavior Offline**                 | ⚠️ JS only             | ✅ SDK caching + relay proxy             | ✅ On-device logic          | ✅ Caching strategies         |
-| **Integrations**                         | ⚠️ GitLab only         | ✅ 3rd party, CI/CD, observability tools | ✅ GitHub, Slack, CI/CD     | ✅ CI/CD, Slack               |
-| **Feature Lifecycle Management**         | ❌ Manual               | ✅ Flag TTL, cleanup workflows           | ⚠️ Manual                  | ⚠️ Manual                    |
-| **Governance & Ownership**               | ⚠️ Per-project only    | ✅ Team roles, audit, ownership          | ✅ Teams, roles             | ⚠️ Teams manually defined    |
-| **SDK Decoupling**                       | ❌ Tight coupling to JS | ✅ Strong backend-first design           | ✅ Flag resolver pattern    | ✅ Strategy-first SDKs        |
+Comparing Feature Flags feature in GitLab application to top three providers.
 
 
-### Limitations
 | Area                          | GitLab Feature Flags         | LaunchDarkly                       | Flagsmith                  | Unleash                    |
 | ----------------------------- | ---------------------------- | ---------------------------------- | -------------------------- | -------------------------- |
 | **SDK Availability**          | ❌ Only JS SDK                | ✅ Comprehensive                    | ✅ Many SDKs                | ✅ OSS SDKs                 |
@@ -164,32 +127,15 @@ Comparing Feature Flags feature in GitLab application vs top three 3rd party fea
 
 ## Proposal
 
-Feature Gates is a standalone system for feature flag and remote confirguation management, enabing various stakeholders across GitLab to contribute to the release lifecycle safely and efficiently.
+Feature Gates is a standalone system for feature flag and remote configuration management, enabling various stakeholders across GitLab to contribute to the release lifecycle safely and efficiently.
 
 ### High-level architectural Overview
 
 Feature Gates consists of the following layers:
 
-1. **Persistance layer**: Database storing everything concerning feature gates metadata, users and environments.
+1. **Persistence layer**: Database storing everything concerning feature gates metadata, users and environments.
 2. **Business Layer**: Client-side and Server-Side native SDKs backed up with wide range of APIs.
 3. **Presentation Layer**: Comprehensive UI and dashboards for managing feature gates across all environments, Projects and features with ease.
-
-### System Overview
-
-#### Feature Gate Types 
-- The system supports the following gate types:
-  - **Boolean**: simply true or false.
-    - **Suitable for**: Kill switches, dis/enabling changes in UI or feature behavior or operational workflow, etc.
-  - **Multivariate**: have more than two variations. Values can be String, Number, or JSON.
-    - **Suitable for**: A/B/n Testing, Attribute targeting or Incremental rollouts.
-- Depending on the use case at hand and what the teams are trying to accomplish, they can decide which gate type(s) to use, mixing and matching as deems fit.
-- Gates are typically removed  when their context is completed (e.g. 100% rollout, migration completed, experiment concluded,...).
-
-#### Feature Gate Structure 
-
-- Org account can contain one or several projects, each project has one or more environments.
-- Feature gates are defined on a project level.
-- Feature gates that belong to certain project are available to all environements in that project. However, the gates can have different states, targets, and rules in each environment.
 
 ### Key Components
 
@@ -209,6 +155,21 @@ Feature Gates consists of the following layers:
 - All underlying endpoints are versioned and specs are documented on swagger.
 
 ### Capablities List
+
+#### Feature Gate Types 
+- The system supports the following gate types:
+  - **Boolean**: simply true or false.
+    - **Suitable for**: Kill switches, dis/enabling changes in UI or feature behavior or operational workflow, etc.
+  - **Multivariate**: have more than two variations. Values can be String, Number, or JSON.
+    - **Suitable for**: A/B/n Testing, Attribute targeting or Incremental rollouts.
+- Depending on the use case at hand and what the teams are trying to accomplish, they can decide which gate type(s) to use, mixing and matching as deems fit.
+- Gates are typically removed  when their context is completed (e.g. 100% rollout, migration completed, experiment concluded,...).
+
+#### Feature Gate Structure 
+
+- Org account can contain one or several projects, each project has one or more environments.
+- Feature gates are defined on a project level.
+- Feature gates that belong to certain project are available to all environements in that project. However, the gates can have different states, targets, and rules in each environment.
 
 #### Feature Development workflow
 
@@ -504,5 +465,6 @@ With mature capabilities, a well-defined governance and lifecycle management fra
 
 ## References
 - [Feature Flags Survey results](https://docs.google.com/document/d/1eQuUTiiM8PzFs--NDgOacOa6m9Sqwh5A9sHvWsTMfnI/edit?tab=t.0#heading=h.7fhqmltt32dl)
-- [Feature Gates - Delivery](https://docs.google.com/document/d/19DCi1pTeiNKQPGX1Q0GwZDXbTi5G22IDvB8C0P3nFhg/edit?tab=t.0#heading=h.pcd43qwybjob)
-- [Beyond Feature Gates - Delivery](https://docs.google.com/document/d/1yqyXcqw21a4hYZjQvjjYm6N_wYb3zY4-UuuD0z3gl6U/edit?tab=t.0#heading=h.gouqe6g6xhle)
+- [Feature Gate research](https://docs.google.com/document/d/1dd2vo-drmZPrsIk5wUdRmXvIP_AdPjtjk63j4MzLX70/edit?tab=t.aku1f7yj1wwl)
+- [Feature Gates](https://docs.google.com/document/d/19DCi1pTeiNKQPGX1Q0GwZDXbTi5G22IDvB8C0P3nFhg/edit?tab=t.0#heading=h.pcd43qwybjob)
+- [Beyond Feature Gates](https://docs.google.com/document/d/1yqyXcqw21a4hYZjQvjjYm6N_wYb3zY4-UuuD0z3gl6U/edit?tab=t.0#heading=h.gouqe6g6xhle)
