@@ -1,5 +1,5 @@
 ---
-title: Healthy Backlogs at GitLab
+title: Healthy Backlog at GitLab
 description: "Policy for triaging backlog issues in GitLab projects"
 ---
 
