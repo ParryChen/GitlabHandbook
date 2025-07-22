@@ -244,3 +244,4 @@ Each extension defines an array of supported languages.
 ## Hiring
 
 Check out our [jobs page](https://about.gitlab.com/jobs/) for current openings.
+ 
