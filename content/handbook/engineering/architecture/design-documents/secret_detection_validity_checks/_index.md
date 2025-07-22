@@ -54,7 +54,7 @@ Customers can opt in via Security Configurations. Once enabled, discovered token
 
 ## Decisions
 
-- [001: Validate tokens during scan execution](decisions/001_validate_tokens_during_scan_execution.md)
+- [001: Use post analyzer approach for token validation](decisions/001_use_post_analyzer_approach_for_token_validation.md)
 
 ## Challenges
 
