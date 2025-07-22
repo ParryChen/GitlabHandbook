@@ -54,7 +54,7 @@ Customers can opt in via Security Configurations. Once enabled, discovered token
 
 ## Decisions
 
-- [001: Use post analyzer approach for token validation](decisions/001_use_post_analyzer_approach_for_token_validation.md)
+- [001: Use Sidekiq worker approach for token status checking](decisions/001_use_sidekiq_worker_approach_for_token_status_checking.md)
 
 ## Challenges
 
