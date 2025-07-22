@@ -16,19 +16,19 @@ Copy CSP group frameworks across to all other groups, creating individual framew
 This approach would trigger copy operations whenever CSP frameworks are created, updated, or deleted. Each group would maintain its own copy of the CSP frameworks alongside any group-specific frameworks. The copying would need to handle various scenarios including new group creation, group imports, requirements changing and so on.
 
 ### Benefits
-  - maintaining existing functionality without modification, 
-  - clear data ownership per group
-  - optimal performance for frequent read operations
-  - straightforward authorization logic
-  - audit trail remains clear since each group owns its framework copies
+- maintaining existing functionality without modification, 
+- clear data ownership per group
+- optimal performance for frequent read operations
+- straightforward authorization logic
+- audit trail remains clear since each group owns its framework copies
 
 ### Drawbacks
-  - expensive bulk operations during framework changes
-  - storage duplication across potentially hundreds of groups
-  - complex synchronization logic with edge case handling
-  - significant risk of data drift if synchronization fails
-  - approach may not scale well as things grow
-  - synchronization complexity could become substantial technical debt over time
+- expensive bulk operations during framework changes
+- storage duplication across potentially hundreds of groups
+- complex synchronization logic with edge case handling
+- significant risk of data drift if synchronization fails
+- approach may not scale well as things grow
+- synchronization complexity could become substantial technical debt over time
 
 ## Option 2
 
@@ -37,16 +37,16 @@ Union the CSP group frameworks with each group's frameworks dynamically at query
 This approach would modify the frameworks we retrieve for a given group to include both the CSP group's frameworks and the group's own frameworks.
 
 ### Benefits
-  - eliminating expensive copy operations
-  - removing storage duplication
-  - instant visibility of CSP framework changes across all groups
-  - maintains a single source of truth and avoids synchronization complexity entirely
-  - approach scales better as the system grows and prevents accumulation of technical debt
+- eliminating expensive copy operations
+- removing storage duplication
+- instant visibility of CSP framework changes across all groups
+- maintains a single source of truth and avoids synchronization complexity entirely
+- approach scales better as the system grows and prevents accumulation of technical debt
 
 ### Drawbacks
-  - ensuring union logic is consistently applied across all code paths where frameworks are accessed
-  - potential performance impact on read operations
-  - complex authorization patterns surrounding the assignment of frameworks on project level
+- ensuring union logic is consistently applied across all code paths where frameworks are accessed
+- potential performance impact on read operations
+- complex authorization patterns surrounding the assignment of frameworks on project level
 
 ## Decision
 
