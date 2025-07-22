@@ -288,8 +288,21 @@ To get access to snowflake support portal, please follow the below steps.
 
 To gain access to Snowflake:
 
+In order to be granted access to a default `snowflake_analyst` role, utilize a [Lumos Access Request](/handbook/security/corporate/systems/lumos/ar/). A new user will be created with access to query the `PROD` database.
+There are 2 levels of default data access:
+
+* General data --> Lumos adds the Snowflake `snowflake_analyst` role to their account.
+* SAFE data (you must be or will become a designated insider) --> Lumos adds the Snowflake `snowflake_analyst_safe` to their account. See the [SAFE Guide](/handbook/enterprise-data/platform/safe-data/#snowflake) for the needed approvals.
+
+All users will have access to `dev_xs` and `reporting` -(size M) warehouse. When creating the user, the `dev_xs` warehouse as default warehouse.
+
+Snowflake can be used to perform analyses on the data that is available by writing SQL-code. Anything created and any outcome of the analyses is considered as an [ad-hoc analyses](/handbook/enterprise-data/how-we-work/data-development/#data-development-at-gitlab). It is important to know that anything that is created (i.e. worksheets and dashboards) is not version controlled and not supported or managed by the Central Data Team. I.e. When a team member off-boards from GitLab, the worksheets and dashboards are not accessible anymore. In order to persist analyses, team members can build Tableau workbooks, store code snippets in a GitLab project, or commit code to the Data Team's [dbt project](https://gitlab.com/gitlab-data/analytics/-/tree/master/transform/snowflake-dbt).
+
+## Additional Access
+
+If access beyond the default `snowflake_analyst` and `snowflake_analyst_safe`, including the creation of a dev database needed for contrubuting to our dbt project user must also:
+
 * Create an issue in the [access requests project](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
-* Do not request a shared account - each account must be tied to a user.
 * We loosely follow the paradigm explained in [this blog post](https://www.getdbt.com/blog/how-we-configure-snowflake) around permissioning users.
 * When asking to mirror an existing account, please note that access to restricted SAFE data will **not** be provisioned/mirrored (currently provided via `restricted_safe` role).
 * Snowflake is part of the [Access Review Procedure](/handbook/security/security-assurance/security-compliance/access-reviews/) and manager will be asked on a quarterly basis to review the access their team members have in Snowflake. It is expected from the manager to understand the available roles(structure) in Snowflake if approving an AR or reviewing their team member access.
@@ -297,20 +310,8 @@ To gain access to Snowflake:
     * Roles could be distinguished between functional roles and object roles
       * See this list of functional roles in Snowflake and object roles.
       * Object roles are directly related to systems and gives Team Members access to **all** of the data we extract from those upstream source systems.
-      * To know in all detail what a role entails check this YAML [file](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml).
+      * To know in all detail what a role entails check the [`roles.yml` file](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml).
       * If unsure, during AR process or Access Review, please reach out to a Data Platform Team Member to understand in detail what a specific role entails.
-
-#### Snowflake Analyst
-
-Snowflake can be used to perform analyses on the data that is available by writing SQL-code. Anything created and any outcome of the analyses is considered as an [ad-hoc analyses](/handbook/enterprise-data/how-we-work/data-development/#data-development-at-gitlab). It is important to know that anything that is created (i.e. worksheets and dashboards) is not version controlled and not supported or managed by the Central Data Team. I.e. When a team member off-boards from GitLab, the worksheets and dashboards are not accessible anymore. In order to persist analyses, team members can build Tableau workbooks, store code snippets in a GitLab project, or commit code to the Data Team's [dbt project](https://gitlab.com/gitlab-data/analytics/-/tree/master/transform/snowflake-dbt).
-
-In order to be granted access to Snowflake, an AR must be opened as [described](/handbook/enterprise-data/platform/#warehouse-access). A new user will be created with access to query the `PROD` database.
-There are 2 levels of data access:
-
-* General data --> Adding the Snowflake `snowflake_analyst` role to their account.
-* SAFE data (you must be or will become a designated insider) --> Adding the Snowflake `snowflake_analyst_safe` to their account. See the [SAFE Guide](/handbook/enterprise-data/platform/safe-data/#snowflake) for the needed approvals.
-
-All users will have access to `dev_xs` and `reporting` -(size M) warehouse. When creating the user, the `dev_xs` warehouse as default warehouse.
 
 ### Snowflake Permissions Paradigm
 
