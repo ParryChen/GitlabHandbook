@@ -36,7 +36,7 @@ The [single source of truth (SSOT)](/handbook/values/#single-source-of-truth) fo
 
 ### Looking forward
 
-GitLab's Healthy Backlogs Initiative reflects our commitment to being transparent and effective stewards of the GitLab platform. 
+GitLab's Healthy Backlog Initiative reflects our commitment to being transparent and effective stewards of the GitLab platform. 
 
 Continued community participation and feedback help make GitLab stronger, as every comment, merge request, bug report, and feature suggestion contributes to our shared vision. The Healthy Backlogs Initiative is one of the ways we collaborate with our community and customers to develop features and improvements that matter most and have the greatest impact on our user base.
 
