@@ -42,4 +42,4 @@ GitLab's Healthy Backlog Initiative reflects our commitment to being transparent
 
 Continued community participation and feedback help make GitLab stronger, as every comment, merge request, bug report, and feature suggestion contributes to our shared vision. This Healthy Backlog Initiative is one of the ways we are collaborating with our community and customers on developing the features and improvements that matter most and have the greatest impact for our user base.
 
-To share feedback on this project, please add your comments on the following [public GitLab epic](https://gitlab.com/groups/gitlab-org/-/epics/18252)
+To share feedback on this project, please add your comments on the following [public GitLab epic](https://gitlab.com/groups/gitlab-org/-/epics/18639)
