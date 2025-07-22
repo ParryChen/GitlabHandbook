@@ -9,7 +9,7 @@ Last Updated: 2025-07-21
 
 GitLab has a strong history of collaborating with our community through community contributions, and we continue to advocate that everyone can contribute to GitLab. These community contributions have helped strengthen the GitLab platform over the years, and as GitLab has grown, we have seen a corresponding growth in community participation via GitLab issues. 
 
-In light of this growing issue backlog, GitLab has launched the Healthy Backlogs Initiative to refine our approach to managing contributed issues. The specific objectives of this initiative are to ensure: 
+In light of this growing issue backlog, GitLab has launched the Healthy Backlog Initiative to refine our approach to managing contributed issues. The specific objectives of this initiative are to ensure: 
 
 - Issues with ongoing community engagement, recent activity, or a clear strategic alignment will remain open.
 - Issues that are no longer relevant, lack community interest, or no longer fit our current product direction will be closed.
