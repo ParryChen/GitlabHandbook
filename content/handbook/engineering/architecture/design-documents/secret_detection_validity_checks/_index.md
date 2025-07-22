@@ -63,5 +63,3 @@ Customers can opt in via Security Configurations. Once enabled, discovered token
 - Feature-level abuse prevention: Overall validity checks feature requires safeguards to prevent abuse, particularly around partner token status checking volume and frequency
 
 ## Design and implementation details
-
-
