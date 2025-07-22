@@ -99,7 +99,7 @@ SELECT
     ) AS estimated_column_size;
 ```
 
-```
+```sql
 estimated_column_size
 -----------------------------
 4055 MB
@@ -121,7 +121,7 @@ ORDER BY
     pg_relation_size(indexname::regclass) DESC;
 ```
 
-```
+```sql
                        indexname                       | index_size
 -------------------------------------------------------+------------
  idx_issues_on_root_namespace_id_and_created_at_and_id | 4112 MB
@@ -144,9 +144,9 @@ This table decomposition is not just necessary for introducing the `traversal_id
 
 The table has the following columns + indexes that use 60% of the table size:
 
--   `description` (~20%)
--   `description_html` (~32%)
--   `index_issues_on_description_trigram_non_latin` (~10%)
+- `description` (~20%)
+- `description_html` (~32%)
+- `index_issues_on_description_trigram_non_latin` (~10%)
 
 The `title` and `title_html` are around 3% of the table size. However, since the access pattern of querying a list of work items with their title is common,
 and the gains are minimal to decompose them.
@@ -168,11 +168,11 @@ The downside of `root_namespace_id` as a partitioning key, is that we need to ke
 
 This leaves us with the following data for the `work_item_descriptions` table.
 
--   `last_edited_at`, `lock_version`, `cached_markdown_version` is related to modifications of the `description` column. So it makes sense to keep it in the same table, since we also don't
+- `last_edited_at`, `lock_version`, `cached_markdown_version` is related to modifications of the `description` column. So it makes sense to keep it in the same table, since we also don't
     filter or sort by these columns.
--   The `search_vector` also encodes the `title` from the `issues` table. This is not a perfect separation, but it provides us the ability to simplify our full-text search queries.
+- The `search_vector` also encodes the `title` from the `issues` table. This is not a perfect separation, but it provides us the ability to simplify our full-text search queries.
 
-```
+```sql
                                                      Table "public.work_items_descriptions"
                 Column                 |            Type             | Collation | Nullable |              Default
 ---------------------------------------+-----------------------------+-----------+----------+------------------------------------
@@ -200,12 +200,12 @@ CREATE INDEX idx_work_item_descriptions_on_search_vector ON ONLY issue_search_da
 ## Why not partition the issues table?
 
 Even after decomposing the table, the table size of `issues` is still larger than 100GB, which is our limit for large tables.
-So we also looked into partitioning the `issues` table, but the [downsides we found in the last research still remain](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/data-access/database-framework/doc/issue-group-search-partitioning/#queries-without-a-partitioning-key). Assuming we'd partition by `root_namespace_id`:
+So we also looked into partitioning the `issues` table, but the [downsides we found in the last research still remain](/engineering/infrastructure-platforms/data-access/database-framework/doc/issue-group-search-partitioning/#queries-without-a-partitioning-key). Assuming we'd partition by `root_namespace_id`:
 
--   Access patterns do not always match the partition key (e.g. assigned work items to a user, or linked work items across hierarchy)
--   Self Managed instances have fewer root_namespace_ids, compared to GitLab.com
--   With cells, the table size of `issues` will become smaller
--   We can't gradually rollout partitioning of the table
+- Access patterns do not always match the partition key (e.g. assigned work items to a user, or linked work items across hierarchy)
+- Self Managed instances have fewer root_namespace_ids, compared to GitLab.com
+- With cells, the table size of `issues` will become smaller
+- We can't gradually rollout partitioning of the table
 
 ### Implementation plan
 
