@@ -21,7 +21,7 @@ description: "A quick start guide for doing product data analysis for the CI pro
 
 * For more information on what each field means, please refer to the [CI Runner Activity](https://internal.gitlab.com/handbook/enterprise-data/data-governance/data-catalog/ci-runner-activity/) handbook page.
 
-Self-Managed & Dedicated 
+### Self-Managed & Dedicated 
 
 * For Self-Managed and Dedicated, we collect data via [Service Ping](https://docs.gitlab.com/development/internal_analytics/service_ping/), which aggregates data per month per installation. Due to the nature of this aggregation, we do not have more granular data (user, project) outside of what was implemented.  
   * There is some event-level data that is available (starting in 18.0), but metrics must be implemented via Internal Event Tracking to get event-level tracking.   
