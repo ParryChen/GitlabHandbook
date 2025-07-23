@@ -30,15 +30,15 @@ Training to get started will be made available soon.
 
 {{% /alert %}}
 
-SupportLogic can be configured to send notifications and alerts based on conditions you define.
-Some example use cases are:
+[My Alerts](https://gitlab.supportlogic.io/support/alerts) (GitLab SupportLogic) can be configured
+to send notifications and alerts based on conditions you define. Some example use cases are:
 
 - Notification when a new ticket is submitted by specific customers.
 - Alerts when a customer uses profanity in a ticket assigned to one of your direct reports.
 
 SupportLogic KB: https://support.supportlogic.com/support/solutions/articles/73000566779-my-alerts
 
-### Sentiment analysis
+### Ticket sentiment analysis and management
 
 {{% alert title="Applicable for" color="primary" %}}
 
@@ -46,10 +46,23 @@ SupportLogic KB: https://support.supportlogic.com/support/solutions/articles/730
 
 {{% /alert %}}
 
-### Identifying tickets likely to escalate
+The [Console](https://gitlab.supportlogic.io/support/console) (GitLab SupportLogic) provides an
+overview of tickets highlighted by SupportLogic through sentiment analysis.
+
+The [Backlog](https://gitlab.supportlogic.io/support/tickets) (GitLab SupportLogic) page helps with
+ticket management by showing a list of tickets based on the filters you set.
+
+### Tracking ticket escalations
 
 {{% alert title="Applicable for" color="primary" %}}
 
 - Support managers
 
 {{% /alert %}}
+
+SupportLogic offers an [Escalations Board](https://gitlab.supportlogic.io/support/escalations-board)
+(GitLab SupportLogic) that tracks tickets which have been marked as:
+
+- **Likely to Escalate**: Predicted by sentiment analysis as likely to lead to a customer escalation.
+- **Escalation Request**: Customer has used language requesting for some form of escalation.
+- **Active Escalation**: Tickets which have been [STARred](/handbook/support/internal-support/support-ticket-attention-requests/).
