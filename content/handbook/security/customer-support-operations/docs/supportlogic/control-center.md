@@ -24,10 +24,10 @@ The General section provides foundational configuration tools that allow adminis
 
 The Pages section allows administrators to customize the layout and functionality of specific pages within SupportLogic.
 
-For a detailed overview of each setting and its purpose, refer to SupportLogic’s documentation about [Control Center > Settings](https://support.supportlogic.com/support/solutions/articles/73000569815).
+For a detailed overview of each setting and its purpose, refer to SupportLogic's documentation about [Control Center > Settings](https://support.supportlogic.com/support/solutions/articles/73000569815).
 
 ## Change Management
 
-Changes within `Control Center > Settings` in SupportLogic are considered ad-hoc and take effect immediately after saving. Because these settings affect platform-wide functionality, it is strongly recommended to test all configuration changes in the SupportLogic Sandbox environment first (once available) before applying them to production. 
+Changes within `Control Center > Settings` in SupportLogic are considered ad-hoc and take effect immediately after saving. Because these settings affect platform-wide functionality, it is strongly recommended to test all configuration changes in the SupportLogic Sandbox environment first (once available) before applying them to production.
 
 All proposed changes must follow the [Customer Support Operations feature request process](/handbook/security/customer-support-operations/#feature-requests).

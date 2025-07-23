@@ -16,6 +16,6 @@ If manual user creation is required (For example: when automated provisioning fa
 
 1. Go to `Control Center` → `Manage Users`
 1. Click `+ Add User`
-1. Enter the user’s name and email address
+1. Enter the user's name and email address
 1. Choose the appropriate `Role`
 1. Click `Create`

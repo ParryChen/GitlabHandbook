@@ -8,7 +8,7 @@ canonical_path: "/handbook/security/customer-support-operations/docs/supportlogi
 
 SupportLogic offers two ways to control what users can see and do in the platform:
 
-1. `Roles & Permissions`: Define what actions a user is allowed to perform (For example: creating an alert, ML training, sentiment acknowledgement). For a full list of available permissions and their descriptions, refer to the [Role-Based Permissions Guid](https://support.supportlogic.com/support/solutions/articles/73000644606).
+1. `Roles & Permissions`: Define what actions a user is allowed to perform (For example: creating an alert, ML training, sentiment acknowledgement). For a full list of available permissions and their descriptions, refer to the [Role-Based Permissions Guide](https://support.supportlogic.com/support/solutions/articles/73000644606).
 
 1. `User Profiles`: Control which modules, tabs, and visual dashboards are visible in the interface.
 
@@ -19,22 +19,22 @@ Both areas can be configured under `Settings` → `Control Center` and can be us
 1. Go to `Control Center` → `Settings` → `Roles and Permissions`
 1. Click `+ Add Role`
 1. Define the following:
-    - Role name and description
-    - `Scope` (optional): Select CRM/Ticket field(s) (Example: Ticket Status) to limit which cases users with this role can access
-    - `Scope Ticket Owner` (optional): Restricts a user's access to only the cases where they are listed as the owner in the CRM system
-    - `Permissions`: Check the boxes for what the role should be able to do (e.g., train ML, edit cases, create alerts, etc)
+   - Role name and description
+   - `Scope` (optional): Select CRM/Ticket field(s) (Example: Ticket Status) to limit which cases users with this role can access.
+   - `Scope Ticket Owner` (optional): Restricts a user's access to only the cases where they are listed as the owner in the CRM system.
+   - `Permissions`: Check the boxes for what the role should be able to do.
 1. Click `Save`
 
 ## Editing a role
 
 1. Navigate to `Control Center` → `Settings` → `Roles and Permissions`
-1. Click the drop-down option next to the name of the `Role` you want to modify and select `Edit Role`
+1. Click the dropdown list next to the name of the `Role` you want to modify and select `Edit Role`
 1. Modify the role name, scope, ticket owner visibility, and permissions as needed.
 1. Save your changes
 
 ## Restricting access using `User Profiles`
 
-To restrict access using `User Profiles`, go to `Control Center` → `Settings` → `User Profiles`.From there, you can create a new user profile or edit the user profile for each role. Alternatively, `User Profiles` can be modified at a role level via `Control Center`> `Settings` >`Roles & Permissions` then click the drop-down option next to the name of the `Role` you want to modify and select `Edit layout`.
+To restrict access using `User Profiles`, go to `Control Center` → `Settings` → `User Profiles`.From there, you can create a new user profile or edit the user profile for each role. Alternatively, `User Profiles` can be modified at a role level via `Control Center`> `Settings` >`Roles & Permissions` then click the dropdown list next to the name of the `Role` you want to modify and select `Edit layout`.
 
 A full step-by-step guide can be found in [SupportLogic User Profiles](https://support.supportlogic.com/support/solutions/articles/73000645076).
 
