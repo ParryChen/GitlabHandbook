@@ -20,6 +20,11 @@ Depending on the context here are the most appropriate ways to reach out to the 
 * Slack Channel: `#g_workflow_catalog`
 * GitLab group `@gitlab-org/ai-powered/workflow-catalog/engineering` (just engineers)
 
+## What we're working on
+
+Right now, we're working on the first iteration of the Workflow Catalog (the MVP).
+You can track this work in the [MVP Epic](https://gitlab.com/groups/gitlab-org/-/epics/17989).
+
 ## How we work
 
 We're just getting started and will be defining how we work as we settle in to the new team.
