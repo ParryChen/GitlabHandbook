@@ -104,7 +104,7 @@ Any time there is a service disruption for team members, the CMOC should post de
 
 ### Incident response channel on Slack
 
-In the cases of incidents that are on-going and require constant communication the `Security Engineer on Call` will set up an incident response Slack channel. All security incident team members and extended POCs should be invited. If the nature of the incident allows, the Slack channel will be public to GitLab and a link to this channel will also be shared in `#security-division` Slack channel to increase visibility.
+In the cases of incidents that are on-going and require constant communication the `Security Engineer on Call` will set up an incident response Slack channel. All security incident team members and extended POCs should be invited.
 
 ### Engaging key internal stakeholders (when/how)
 
