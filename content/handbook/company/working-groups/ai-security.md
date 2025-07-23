@@ -24,6 +24,7 @@ status: active
    actionable advice for contributors.
 1. Our CI/CD pipeline will block merge requests that do not meet secure development standards
    we establish for our AI offerings.
+1. Automated scripts are established to setup local working environment and help in testing AI features on the various AI projects.
 
 ## Roles and Responsibilities
 
@@ -35,6 +36,8 @@ status: active
 | Functional Lead    | Erran Carey             | Staff Fullstack Engineer                        |
 | Functional Lead    | Jessie Young            | Principal Engineer                              |
 | Functional Lead    | Joern Schneeweisz       | Principal Security Engineer                     |
+| Member             | Ameya Darshan           | Senior Application Security Engineer, Product Security |
 | Member             | Daniel Hauenstein       | Application Security Engineer, Product Security |
 | Member             | Dillon Wheeler          | Backend Engineer, AI-powered:Duo Chat           |
 | Member             | Vitor Meireles De Sousa | Senior Manager, AppSec, Product Security        |
+| Member             | Katherine Wu            | Application Security Engineer, PSIRT, Product Security        |
