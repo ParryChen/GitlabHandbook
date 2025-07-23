@@ -1063,8 +1063,8 @@ Kubernetes Deployment:
 
 ```yaml
 openbao:
-  url: "https://secrets-manager.example.com"                     # External load balancer
-  internal_host: "http://secrets-manager-internal.example.net"   # Kubernetes service
+  url: "https://secrets-manager.example.com"                     # External load balancer for runners
+  internal_host: "http://secrets-manager-internal.example.net"   # Kubernetes service for rails
 ```
 
 GitLab.com Production:
