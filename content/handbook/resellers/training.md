@@ -3,7 +3,7 @@ title: 'Partner Enablement'
 description: "GitLab's Partner Enablement strategy provides comprehensive training for ecosystem partners, through functional, technical, and soft skills training designed to drive mutual growth and success."
 ---
 
-Our role-based training starts with foundational skills and continues with ongoing development to help partners build expertise and validate their GitLab capabilities. The Partner Enablement strategy provides for a structured program in support of partner success when engaging with customers. 
+Our role-based training starts with foundational skills and continues with ongoing development to help partners build expertise and validate their GitLab capabilities. The Partner Enablement strategy provides for a structured program in support of partner success when engaging with customers.
 
 We offer tailored training materials and learning paths for multiple roles in your organization including:
 
@@ -12,11 +12,11 @@ We offer tailored training materials and learning paths for multiple roles in yo
 - Technical consulting services certifications
 - Recommended training
 
-These resources empower your team to effectively sell, market and deliver GitLab solutions to customers. Please visit the GitLab University Partner Center via the [Partner Portal.](https://partners.gitlab.com/)_for more information regarding recommended and required training opportunities. 
+These resources empower your team to effectively sell, market and deliver GitLab solutions to customers. Please visit the GitLab University Partner Center via the [Partner Portal.](https://partners.gitlab.com/)_for more information regarding recommended and required training opportunities.
 
 ## <span style="color: #fc6d26;">Benefits of GitLab Accreditations</span>
 
-GitLab is dedicated to empowering our partners with essential skills needed to support both existing and prospective customers. 
+GitLab is dedicated to empowering our partners with essential skills needed to support both existing and prospective customers.
 
 - Demonstrated Expertise: Accreditations validate that partners possess the knowledge and skills necessary to effectively represent GitLab solutions, establishing credibility with customers.
 - Competitive Advantage: Partners with accredited team members stand out in the marketplace, showcasing their commitment to excellence and specialized GitLab knowledge.
@@ -42,7 +42,7 @@ This comprehensive training covers:
 
 ## For Channel Partners
 
-To sign up for any of the courses listed on this page, please visit the GitLab University Partner Center via the [Partner Portal.](https://partners.gitlab.com/)_for more information regarding recommended and required training opportunities. 
+To sign up for any of the courses listed on this page, please visit the GitLab University Partner Center via the [Partner Portal.](https://partners.gitlab.com/)_for more information regarding recommended and required training opportunities.
 
 ## For Alliance Partners
 
@@ -59,5 +59,5 @@ GitLab uses Credly to award our Technical Certifications and Accreditations. Onc
 ## <span style="color: #380d75;">Additional Enablement Resources</span>
 
 - **The [GitLab Partner Portal](https://partners.gitlab.com/)** - provides Partners with easy access to additional sales resources, webcast replays, competitive analysis, event calendar, Marketing campaigns, support and more.
-- **Newsletter** - sign up [here](https://partnerflash.gitlab.com/registration)
+- **Newsletter** - sign up [Partner Flash Newsletter](https://partnerflash.gitlab.com/registration)
 - **GitLab Handbook** - start your Handbook search on the [Channel Partner Handbook Page](/handbook/resellers/)
