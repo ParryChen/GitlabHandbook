@@ -499,6 +499,11 @@ Publicly available features must:
 1. TODO: [DRI needed] Future deprecation commitments added or linked to here.
 1. TODO: [DRI needed] Readiness as a platform (API, etc) information added or linked to here.
 
+#### Generally Available
+
+In addition to the publicly available criteria above, GA features:
+1. Must be available on all GitLab platforms (GitLab.com, GitLab Self-Managed, GitLab Dedicated, GitLab Dedicated for Government).
+
 ### Provide earlier access
 
 Our [mission is "everyone can contribute"](/handbook/company/mission/),
