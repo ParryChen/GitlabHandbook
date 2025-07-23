@@ -30,6 +30,14 @@ Training to get started will be made available soon.
 
 {{% /alert %}}
 
+SupportLogic can be configured to send notifications and alerts based on conditions you define.
+Some example use cases are:
+
+- Notification when a new ticket is submitted by specific customers.
+- Alerts when a customer uses profanity in a ticket assigned to one of your direct reports.
+
+SupportLogic KB: https://support.supportlogic.com/support/solutions/articles/73000566779-my-alerts
+
 ### Sentiment analysis
 
 {{% alert title="Applicable for" color="primary" %}}
