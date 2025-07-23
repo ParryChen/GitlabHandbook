@@ -32,14 +32,14 @@ Document statuses you can use:
 
 This proposal recommends segmenting our current Self-Managed deployment offerings into two distinct tiers: Self-Managed Foundation (`SMF`) and Self-Managed Scaled (`SMS`),
 and modifying the requirement for a General Availabitiy features launch to include all deployment options in a single milestone to SaaS, Dedicated, and Self-Managed Scaled.
-Launching new features on Self-Managed Foundation would become conditional upon the presence of needed components within Foundation. We intend to significantly limit the addition of new components to Foundation, which a feature might require.
+Launching new features on Self-Managed Foundation would become conditional upon the availability of required components within Foundation. We intend to significantly limit adding new components to Foundation that features might require.
 
 Any future path for Self-Managed must retain a simple initial adoption, once referred to as "Initial Delight", which has built our customer base so successfully over time.
 [Analysis of Usage Ping data](https://docs.google.com/presentation/d/1iIDrMYXrw48A6Kj3PK9AeZ6x3YKYmes4mu2jXm5H8us/edit?slide=id.g35e93cc924b_0_58#slide=id.g35e93cc924b_0_58)
 clearly shows GitLab's customer base has grown very accustomed to the reliability and consistency of the Omnibus experience, which has earned a reputation of reliable simplicity.
 The Omnibus GitLab has succeeded in its mission, however that massive success has directly delivered us a challenge.
 
-The customer, paid or unpaid, experience of simplistic but efficacious instances is the origin of our current juxtaposition: balancing reliable simplicity against the architectural complexity required to deliver our current roadmap.
+Customers, paid or unpaid, expect the same simple, reliable experience they've always had, while our roadmap increasingly requires complex underlying architecture to deliver new capabilities.
 
 > _"Great Momentum requires Gradual Change"_
 
