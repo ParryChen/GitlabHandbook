@@ -83,7 +83,7 @@ Key issues include:
 
 - **User Experience Gaps**
   - Basic reporting and analytics.
-  - No auditing or logs.
+  - No auditing and limited, scattered logging.
   - Minimal A/B testing integration.
 
 - **Advanced Configuration Constraints**
