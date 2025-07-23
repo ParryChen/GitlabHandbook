@@ -95,7 +95,7 @@ technical aspects of Geo-based migrations. The Geo Engineer works closely with S
 to set up background synchronization, plan and execute cutover processes. They provide expertise in
 Geo troubleshooting, and performance optimization.
 
-### Import Engineer (Import Eng) - Specialised in GitLab import functionality
+### Import Engineer (Import Eng) - Specialized in GitLab import functionality
 
 The Import Engineer is a specialist focused on GitLab's Import/Export functionality. Their primary
 focus is getting the GitLab import/export functionality to cover all functionality and mapping
