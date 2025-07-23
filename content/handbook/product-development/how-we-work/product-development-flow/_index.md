@@ -502,6 +502,7 @@ Publicly available features must:
 #### Generally Available
 
 In addition to the publicly available criteria above, GA features:
+
 1. Must be available on all GitLab platforms (GitLab.com, GitLab Self-Managed, GitLab Dedicated, GitLab Dedicated for Government).
 
 ### Provide earlier access
