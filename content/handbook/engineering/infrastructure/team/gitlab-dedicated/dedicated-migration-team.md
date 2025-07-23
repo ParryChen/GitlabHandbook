@@ -11,11 +11,11 @@ The Dedicate migration team is a team focussed on performing migrations into Git
 
 | Name | Title | Role | 
 |---   | -----|------|
-|Muhamed Huseinbašić|  Senior Site Reliability Engineer | [Environment Automation SRE](#environment-automation-sre-sre---infrastructure-provisioning-monitoring-and-platform-reliability-during-migrations) |
-|Dave Dittman|         Site Reliability Engineer        | [Environment Automation SRE](#environment-automation-sre-sre---infrastructure-provisioning-monitoring-and-platform-reliability-during-migrations) |
-|Sophia Langer|        Project Manager | [Project Manager](#project-manager-pjm---coordinating-project-timelines-stakeholder-communication-and-driving-deliverable-completion) |
-|Eddie Yoffe|          Program Manager | [Project Manager](#project-manager-pjm---coordinating-project-timelines-stakeholder-communication-and-driving-deliverable-completion) |
-|Oliver Seldman|       Program Manager | [Project Manager](#project-manager-pjm---coordinating-project-timelines-stakeholder-communication-and-driving-deliverable-completion) |
+|Muhamed Huseinbašić|  Senior Site Reliability Engineer | [Environment Automation SRE](#environment-automation-sre-infrastructure-provisioning-and-monitoring) |
+|Dave Dittman|         Site Reliability Engineer        | [Environment Automation SRE](#environment-automation-sre-infrastructure-provisioning-and-monitoring) |
+|Sophia Langer|        Project Manager | [Project Manager](#project-manager-coordinating-timelines-and-stakeholder-communication) |
+|Eddie Yoffe|          Program Manager | [Project Manager](#project-manager-coordinating-timelines-and-stakeholder-communication) |
+|Oliver Seldman|       Program Manager | [Project Manager](#project-manager-coordinating-timelines-and-stakeholder-communication) |
 |Eren Ekca|            Senior Technical Architect | [Technical Architect](#technical-architect-ta---scoping-and-overseeing-the-migration-related-work) |
 |Saurav Issar|         Senior Technical Architect | [Technical Architect](#technical-architect-ta---scoping-and-overseeing-the-migration-related-work) |
 |Petar Prokić|         Senior Engineer| [Migration Engineer](#migration-engineer-ps-eng---execution-of-the-migration-related-work) |
@@ -58,7 +58,7 @@ migrations and Direct Transfer imports, monitor migration progress, and troubles
 issues that arise during execution. They collaborate closely with SREs to ensure platform stability
 during migration activities and participate in post-migration validation and cleanup efforts.
 
-### Project Manager (PjM) - coordinating project timelines, stakeholder communication, and driving deliverable completion
+### Project Manager - coordinating timelines and stakeholder communication
 
 The Project Manager orchestrates the entire migration project from sales completion through
 customer success handover. They coordinate between multiple teams (Sales, Professional Services,
@@ -77,7 +77,7 @@ availability with project demands, handles escalations that require management i
 ensures team members have the support and tools needed to execute successful migrations. They also
 contribute to process improvements and knowledge sharing across the migration team.
 
-### Environment Automation SRE (SRE) - Infrastructure provisioning, monitoring, and platform reliability during migrations
+### Environment Automation SRE - infrastructure provisioning and monitoring
 
 The Site Reliability Engineer handles all infrastructure-related aspects of GitLab Dedicated
 migrations. They create and provision GitLab Dedicated infrastructure, and monitor platform health
