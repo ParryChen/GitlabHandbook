@@ -30,14 +30,14 @@ Implementation details, deployment architecture, and SDK APIs will be addressed 
 
 ## Problem Statement
 
-GitLab currently operates across a variety of environments (e.g., GPRD, GSTG, CNY variants, OPS, Dedicated instances), with over 700 feature flags in use. The current fragmented flag strategy creates pain points in lifecycle management, observability, and operational coordination.
+GitLab currently operates across a variety of environments (e.g., GPRD, GSTG, CNY variants, OPS, Dedicated instances), with over 700 feature flags in use. The current flag strategy creates pain points in lifecycle management, observability, and operational coordination.
 
 Key issues include:
 
-- Rollouts coordinated manually via ChatOps.
-- Lack of centralized flag status tracking.
-- Disparate ownership and visibility across projects.
-- Slowed down disaster recovery.
+- Rollouts coordinated manually via ChatOps
+- Lack of centralized flag status tracking
+- Unclear ownership and limited visibility across projects
+- Slowed disaster recovery
 
 ## Objectives
 
