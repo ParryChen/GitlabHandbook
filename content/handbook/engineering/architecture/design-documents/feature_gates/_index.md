@@ -117,7 +117,7 @@ Feature Gates consists of the following layers:
   - Configuration managment
   - Auditing and compliance
   - Automation
-  - Integrations with other system
+  - Integrations with other systems
 - All underlying endpoints are versioned and specs are documented on swagger.
 
 ### Capabilities List
