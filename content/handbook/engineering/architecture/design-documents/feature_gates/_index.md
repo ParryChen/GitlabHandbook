@@ -65,7 +65,7 @@ Key issues include:
 
 - **Business Gaps**
   - No support for GitLab Dedicated development.
-  - Slow incident resolution; lack of error <> feature rollout correlation.
+  - Slow incident resolution; lack of error to feature rollout correlation.
 
 - **Implementation Challenges**
   - No support for satelite apps; Tight coupling with the monolith.
