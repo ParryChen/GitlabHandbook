@@ -52,7 +52,7 @@ A strategic segmentation will enable us to deliver cutting-edge features to cust
 Throughout this proposal, we describe implementing a form of [Option 2: Prioritize/favour Hybrid Kubernetes Going Forward](https://docs.google.com/document/d/1f8Ty_AE9IX2cawkyCLsEy7DkjD9zIgcifN7yQBgs2Uo/edit?tab=t.0#bookmark=id.cke52h57bu0i)
 of the Cloud Native GitLab session from FY26 CTO Summit, while facilitating faster delivery through focused priority on cloud-native implementations of
 supplemental enterprise feature requirements. It is focused on the [Omnibus-Adjacent Cluster](https://docs.google.com/document/d/1agZVZkbDrL8Zocp-PLiunQHFNWedEErUy_-fNEAeD2Y/edit?tab=t.0#heading=h.ro7ivridf2pb)
-described in "Navigating a route towards cloud native", though we will refer to "Omnibus-Adjacent Kubernetes" for clarity regarding supported platforms.
+described in "Navigating a route towards cloud native", though we will refer to "[Omnibus-Adjacent Kubernetes](#omnibus-adjacent-kubernetes-oak)" for clarity regarding supported platforms.
 
 The Omnibus GitLab package will not be abandoned, but we will require cloud-native implementation for future optional components of Premium/Ultimate.
 
@@ -199,9 +199,9 @@ By separating GitLab from clusters it may control, we prevent circular dependenc
 This Kubernetes cluster could be facilitated by an embedded distribution such as k3s or k0s, or a customer provided cluster from any origin.
 
 If GitLab chooses to implement a meta-package capable of deploying an embedded distribution of Kubernetes, we need to take great care in considering such a choice.
-By bundling Kubernetes, our Build and Self Managed team will effectively become Kubernetes distributors.
-This creates ongoing maintenance responsibilities including testing Kubernetes upgrades, applying security patches, and ensuring compatibility across different deployment environments.
-Meeting these requirements will demand staff with specialized Kubernetes expertise.
+By bundling Kubernetes, our GitLab Delivery stage will effectively become Kubernetes distributors.
+This creates ongoing maintenance responsibilities including testing Kubernetes upgrades, applying security patches of various severity, and ensuring compatibility across different deployment environments.
+Meeting these requirements will demand staff with specialized Kubernetes expertise, and a heavy reliance on Product Security.
 Further, the primary candidates for embedded Kubernetes do not provide any FIPS certifications, which would be of significant concern.
 
 ### Illustrated Stages of Transition to Cloud Native, via Segmentation
@@ -210,7 +210,9 @@ The stages presented below are based upon our current application components, an
 
 #### Self-Managed Foundation
 
-The simplest form, as experienced today, is Foundation based on Omnibus. This is the "smallest" footprint, and a very common entry point for small instances to land, before expanding.
+The simplest form, as experienced today, is Foundation based on Omnibus.
+This is the "smallest" footprint, and a very common entry point for small instances to land, before expanding.
+Here we find only the core of GitLab's mandatory functional components, the very Foundation of GitLab.
 
 ```mermaid
 %%{ init: { 'flowchart': { 'curve': 'linear' } } }%%
@@ -233,8 +235,8 @@ flowchart LR
 
 #### Early Self-Managed Scaled (SMS)
 
-In the earliest stages and simplest forms of Scaled, all foundational services are operated within the Omnibus
-while all supplemental services are operated within the OAK.
+In the earliest stages and simplest forms of Scaled, all foundational components are operated within the Omnibus
+while all supplemental components are operated within the OAK.
 All inbound, web-based services come through Foundation _exclusively_ and are directed into OAK.
 
 ```mermaid
@@ -501,13 +503,13 @@ The expansion will be necessary to develop in parallel to the engineering work, 
 ### New Customer, cloud-based, looking to onboard with OAK experience from the outset
 
 This case will behave nearly identical to an existing customer looking to deploy Scaled components.
-See that journey.
+See that journey, below.
 
 ### Existing Customer, cloud-based, Omnibus all-in-one without GET, seeking to deploy Scaled components
 
 This customer profile would initially qualify as a consumer of Self-Managed Foundation.
 In order for them to deploy the supplemental functionality of Self-Managed Scaled (OpenBao, NATS, ClickHouse),
-they will need to provide an Omnibus-Adjacent Kubernetes (OAK) in which to place those deployments.
+they will need to provide an Omnibus-Adjacent Kubernetes (OAK) in which to place those components.
 
 As this customer is based within the cloud, they would have a few options:
 
@@ -517,7 +519,7 @@ As this customer is based within the cloud, they would have a few options:
   - _We are not guaranteed to create this offering, and it would be likely be separated from Omnibus GitLab._
 
 Once a customer has chosen a means to provide an OAK, they would proceed with moving from [Self-Managed Foundation](#self-managed-foundation) to the [Early Self-Managed Scaled](#early-self-managed-scaled-sms) model.
-Experience running Scaled should drive them to transition further towards Cloud Native GitLab over time.
+Experience running OAK for Scaled components should drive them to transition further towards Cloud Native GitLab over time.
 
 ### Existing Customer, on-premise, Omnibus and external PostgreSQL, seeking to deploy Scaled components
 
