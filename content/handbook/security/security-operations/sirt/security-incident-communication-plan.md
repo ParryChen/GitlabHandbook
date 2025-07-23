@@ -72,7 +72,7 @@ As security practitioners and incident response engineers, our security assuranc
 - Acting as an approval point on final messaging to ensure it's ready for external use
 - Liaising with PR and corporate communications for additional reviews and/or messaging needs (public/media statements)
 - Deploying the messaging via collaboration with our PR (media statement), Content Marketing (blog post) and Marketing Operations teams (email response)
-- Posting final communications materials to slack channels (`#developer-relations`, `#social_media_action`, `#sales`, `#security-division` and `#customer-success`) for awareness and use.
+- Posting final communications materials to slack channels (`#developer-relations`, `#social_media_action`, `#sales`, `#security_discuss` and `#customer-success`) for awareness and use.
   - `Support manager on call` will manage support team awareness
 
 ## Extended team roles, responsibilities and points of contact
