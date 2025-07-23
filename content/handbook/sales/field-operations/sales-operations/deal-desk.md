@@ -983,14 +983,12 @@ If the customer needs parallel access for 1 month only that can be managed throu
 
 In the case of multi-year deals, the Initial Term should be updated to reflect the number of months in the subscription term - 24, 36, 48, 60, etc.
 
-- For **prepaid multi-year deals**, you must select the correct multi-year SKU (i.e. for a prepaid 2 year SaaS - Premium deal, select "SaaS - Premium - 2 Year"). Prepaid multi-year deals that do not utilize the correct multi-year SKU will be rejected.
-
-- For **multi-year deals paid annually**, you must select the 1 Year SKU, and click on the Annual Payments checkbox to add the necessary payment language to the Order Form. Multi-year deals paid annually that do not utilize the correct 1 Year SKU will be rejected.
-
-  - In case the customer is looking to add additional users on a multi-year deal paid annually the subtotal on the created quote object will not be calculated correctly as it will include future unpaid years. Tag Sales Support on the related opportunity and the order form will be updated accordingly by the Deal Desk team.
-
-- Additional users can only be added on the same route to market a multi-year deal via add-on and amend subscription quote object.  To switch route to market, use an add-on opportunity with a new subscription quote object, co-termed with the existing subscription (there is no daily SKU, therefore the start date should be adjusted based on the end date; if the term is less than 12 months, use a monthly SKU).
-- Mid-term product upgrade can only be processed via the same route to market.
+- Effective 2025-08-06, all multi-year deals (i.e. quotes with a term >12) will be structured as ramp quotes, and must use the "1 Year" SKU. Leverage the "Payment Schedule" quote field to request full prepayment or another non-standard payment schedule.
+  - Previous State: In the previous state, you would use the "1 Year" SKU for annual payments on multi-year deals, and the multi-year SKU (i.e. SaaS - Premium - 2 Year) for prepayment on multi-year deals.
+  - New State as of 2025-08-06: Regardless of payment schedule, multi-year deals should leverage the "1 Year" SKU (i.e. SaaS - Premium - 1 Year"). Always dictate the payment schedule (i.e. prepayment vs. annual payments) using the Payment Schedule field.
+  - Why make this change:
+    - Multi-year order forms will now always show the year-by-year breakdown, even if the deal is flat and not technically ramping. No more need to contact Deal Desk to edit the order form to show annual costs!
+    - If a multi-year quote is flat and not technically ramping, you will be able to turn it into a ramping quote via later amendment with no contract reset required.
 
 For more information on ARR calculation for Multi-Year Deals, see [ARR in Practice](/handbook/sales/sales-term-glossary/arr-in-practice/#how-net-arr-is-calculated-for-standard-deals).
 
@@ -1034,12 +1032,6 @@ Ramp Deals are multi-year deals in which products can incrementally vary in pric
 1. Year 1: SaaS - Premium - 1 Year | QTY: 100 | Effective Price: $200 per user per year
 2. Year 2: SaaS - Premium - 1 Year | QTY: 150 | Effective Price: $214 per user per year
 3. Year 3: SaaS - Premium - 1 Year | QTY: 200 | Effective Price: $228 per user per year
-
-###### About Ramp Deals in Zuora
-
-**Previous State**: Prior to today, ramp deals were requested and created for GitLab customers, but they were unsupported by our systems. Each ramp deal required manual creation of multiple opportunities and quotes by Deal Desk, leading to delays in booking and complicated data tracking.
-
-**Zuora CPQ**: Zuora Ramps provides out-of-the-box functionality that allows sales reps to easily configure a ramp deal themselves from within the UI. This saves time, clicks, and allows for greater utilization of ramp offerings.
 
 ###### Ramp Deal Policies
 
@@ -1085,6 +1077,7 @@ To create a ramp deal, follow the foundational steps shared in the relevant [New
   - **For ramp deals, always select the "1 Year" SKU**
 - After adding the Product SKU to the first ramp interval, click on each ramp interval to adjust the quantity and/or pricing for each ramp interval.
 - After successfully configuring the products in each ramp interval, **click through each ramp interval to ensure that it properly reflects the deal you intend to create.**
+- Because all ramp quotes must use the "1 Year" SKU. Leverage the "Payment Schedule" quote field to request full prepayment or another non-standard payment schedule.
   - Keep in mind the policy requirements listed above. **Opportunities submitted for booking that do not meet these requirements will be rejected by the Order Management team.**
 
 To finalize the quote, click "Preview Metrics" to review the total for each ramp interval, as well as the full quote subtotal. To save and load the saved quote, click "Submit." After clicking Submit, Quote Studio will redirect you to the saved Quote.
@@ -1093,7 +1086,7 @@ Items to Note:
 
 - The Quote Subtotal will reflect the value of the entire multi-year deal.
 - Ramp quotes should always use the "1 Year" Product SKU.
-- Multi-year Ramp Deals are prepaid by default. For Annual Payments, select the "[Language] - Add Annual Payments" checkbox on the quote.
+- Multi-year Ramp Deals are prepaid by default. For Annual Payments, select the "[Language] - Add Annual Payments" checkbox on the quote and update the Payment Schedule field accordingly.
 
 **To supplement these steps, review the [Highspot Page](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49) or the [RISE Course](https://rise.articulate.com/share/HzJgdaWzK1C_SwlMSCwQchgV9PbpRNvi#/) to see each step live for a New Subscription quote.**
 
@@ -1105,7 +1098,7 @@ For more information on ARR calculation for Ramp Deals, see [ARR in Practice](/h
 
 Occasionally, changes will be made to a Custom SOW after an opportunity has been booked. These changes could include delivery (invoice) schedules or types of services delivered. The total value of the opportunity **should not change.** If the total value of an opportunity is negatively impacted, this will require an internal refund and rebooking of the order. Should there be additional revenue generated as a result of this Change Order, a new Professional Services Only opportunity is required to account for the _delta value_.
 
-#### Creating Decomission Opportunties
+#### Creating Decommission Opportunties
 
 Deal Desk will create Decommission (Refund) Opportunities for both Sales Assisted and Web Direct Orders. All refund requests should be sent to AR Team at AR@gitlab.com. Once approved AR Team will tag Sales Support (Deal Desk) to create a refund opportunity. Deal Desk will then contact Billing Ops Team who will processed the refund in Zuora.
 
