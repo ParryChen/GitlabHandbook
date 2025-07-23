@@ -11,11 +11,11 @@ The Dedicate migration team is a team focussed on performing migrations into Git
 
 | Name | Title | Role | 
 |---   | -----|------|
-|Muhamed Huseinbašić|  Senior Site Reliability Engineer | [Environment Automation SRE](#environment-automation-sre-infrastructure-provisioning-and-monitoring) |
-|Dave Dittman|         Site Reliability Engineer        | [Environment Automation SRE](#environment-automation-sre-infrastructure-provisioning-and-monitoring) |
-|Sophia Langer|        Project Manager | [Project Manager](#project-manager-coordinating-timelines-and-stakeholder-communication) |
-|Eddie Yoffe|          Program Manager | [Project Manager](#project-manager-coordinating-timelines-and-stakeholder-communication) |
-|Oliver Seldman|       Program Manager | [Project Manager](#project-manager-coordinating-timelines-and-stakeholder-communication) |
+|Muhamed Huseinbašić|  Senior Site Reliability Engineer | [Environment Automation SRE](#environment-automation-sre---infrastructure-provisioning-and-monitoring) |
+|Dave Dittman|         Site Reliability Engineer        | [Environment Automation SRE](#environment-automation-sre---infrastructure-provisioning-and-monitoring) |
+|Sophia Langer|        Project Manager | [Project Manager](#project-manager---coordinating-timelines-and-stakeholder-communication) |
+|Eddie Yoffe|          Program Manager | [Project Manager](#project-manager---coordinating-timelines-and-stakeholder-communication) |
+|Oliver Seldman|       Program Manager | [Project Manager](#project-manager---coordinating-timelines-and-stakeholder-communication) |
 |Eren Ekca|            Senior Technical Architect | [Technical Architect](#technical-architect-ta---scoping-and-overseeing-the-migration-related-work) |
 |Saurav Issar|         Senior Technical Architect | [Technical Architect](#technical-architect-ta---scoping-and-overseeing-the-migration-related-work) |
 |Petar Prokić|         Senior Engineer| [Migration Engineer](#migration-engineer-ps-eng---execution-of-the-migration-related-work) |
