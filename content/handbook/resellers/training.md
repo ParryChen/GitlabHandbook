@@ -12,7 +12,7 @@ We offer tailored training materials and learning paths for multiple roles in yo
 - Technical consulting services certifications
 - Recommended training
 
-These resources empower your team to effectively sell, market and deliver GitLab solutions to customers. Please visit the GitLab University Partner Center via the [Partner Portal](https://partners.gitlab.com/) for more information regarding recommended and required training opportunities.
+These resources empower your team to effectively sell, market and deliver GitLab solutions to customers. Please visit the GitLab University Partner Center through the [Partner Portal](https://partners.gitlab.com/) for more information regarding recommended and required training opportunities.
 
 ## <span style="color: #fc6d26;">Benefits of GitLab Accreditations</span>
 
@@ -42,7 +42,7 @@ This comprehensive training covers:
 
 ## For Channel Partners
 
-To sign up for any of the courses listed on this page, please visit the GitLab University Partner Center via the [Partner Portal](https://partners.gitlab.com/) for more information regarding recommended and required training opportunities.
+To sign up for any of the courses listed on this page, please visit the GitLab University Partner Center through the [Partner Portal](https://partners.gitlab.com/) for more information regarding recommended and required training opportunities.
 
 ## For Alliance Partners
 
