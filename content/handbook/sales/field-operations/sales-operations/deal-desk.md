@@ -229,7 +229,7 @@ The team will review opps on a monthly basis, as time allows throughout the work
 
 ### Calculating ARR
 
-To calculate ARR, please review the [ARR in Practice](/handbook/sales/sales-term-glossary/arr-in-practice/#annual-recurring-revenue-arr-and-salesforce) handbook page.
+To calculate ARR, please review the [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/) internal handbook page.
 
 ### **Zuora Quote Configuration Guide - Standard Quotes**
 
@@ -479,7 +479,7 @@ F.  **Add Annual Payments** to a order form by:
 - Updating "Initial Term" to 24, 36, 48, or 60. **If Intital Term is not updated correctly, the quote will not generate the correct Total**"
 - **All Multi-Year quotes** must use the 1 - Year Product SKU. You will see an error message if you apply a term length greater than 12 and anything other than the 1 - Year SKU.
 
-G. SuperSonics: Review the Zuora fields to determine whether any Cloud Licensing features apply to the subscription. For more information on Cloud Licensing, see: [SuperSonics and Sales Assisted Transactions](/handbook/sales/field-operations/order-processing/#supersonics-and-sales-assisted-transactions)
+G. SuperSonics: Review the Zuora fields to determine whether any Cloud Licensing features apply to the subscription.
 
 H.  **Order Form Generation**
 
@@ -691,7 +691,7 @@ The following is intended as a step-by-step guide for opportunity owners or ISRs
   - Updating "Renewal Term" to 24, 36, 48, or 60. **If Renewal Term is not updated correctly, the quote will not generate the correct Total**".
   - **All Multi-Year quotes** must use the 1 - Year Product SKU. You will see an error message if you apply a term length greater than 12 and anything other than the 1 - Year SKU.
 
-- **SuperSonics**: Review the Zuora fields to determine whether any Cloud Licensing features apply to the subscription. For more information on Cloud Licensing, see: [SuperSonics and Sales Assisted Transactions](/handbook/sales/field-operations/order-processing/#supersonics-and-sales-assisted-transactions).
+- **SuperSonics**: Review the Zuora fields to determine whether any Cloud Licensing features apply to the subscription.
 
 ##### **B. Renewal Using a New Subscription Quote**
 
@@ -756,7 +756,6 @@ Creating a distributor (i.e., two-tier distribution) quote is very similar to th
 - **Quote Template** = Distributor Quote template
 - **Invoice Owner** = Distributor's billing account
 - **Invoice Owner Contact** = Distributor's billing contact (this person will receive the invoice)
-
 
 Refer to the [Reseller and Distributor step-by-step quoting guide](https://gitlab.highspot.com/items/6412421bfb9e0fdf947cc90a) for further information.
 
@@ -844,7 +843,6 @@ GitLab's Cloud Licensing experience allows for the activation and provisioning o
 To learn more about the SuperSonics Billing and Subscription Management experience and how it impacts your quote, review the following:
 
 - [SuperSonics and Sales Assisted Transactions](/handbook/sales/field-operations/order-processing/#auto-renewal-quarterly-subscription-reconciliation-and-operational-data-sales-assisted-transactions)
-- [How To Opt-Out of SuperSonics Features](/handbook/sales/field-operations/order-processing/#how-to-opt-out-of-auto-renewal-quarterly-subscription-reconciliation-and-operational-data)
 - [How to Temporarily Pause SuperSonics Features](/handbook/sales/field-operations/order-processing/#how-to-temporarily-pause-auto-renewal-quarterly-subscription-reconciliation-and-operational-data)
 - [More Resources](/handbook/sales/field-operations/order-processing/#resources)
 
@@ -862,7 +860,7 @@ To learn more about the SuperSonics Billing and Subscription Management experien
 
 ##### Before submitting a Standard Services Opportunity for Closure
 
-- For [standard professional services SKUs](/handbook/customer-success/professional-services-engineering/SKUs/), only a signed order form is required.
+- For standard professional services SKUs, only a signed order form is required.
 
 ##### Creating a Professional Services Quote for Scoped/Custom Education or Services
 
@@ -945,7 +943,7 @@ On the main contract reset opportunity, Deal Desk will populate the "Opportunity
 
 All Contract Reset opportunities will be classified as a "Renewal" and will be subject to ARR Basis, which will impact overall Net ARR depending on the scenario.
 
-For more information on ARR calculation for Contract Resets, see [ARR in Practice](/handbook/sales/sales-term-glossary/arr-in-practice/#calculating-net-arr-for-contract-resets).
+For more information on ARR calculation for Contract Resets, see [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/).
 
 #### Concurrent Subscriptions
 
@@ -979,7 +977,7 @@ In the case of multi-year deals, the Initial Term should be updated to reflect t
     - Multi-year order forms will now always show the year-by-year breakdown, even if the deal is flat and not technically ramping. No more need to contact Deal Desk to edit the order form to show annual costs!
     - If a multi-year quote is flat and not technically ramping, you will be able to turn it into a ramping quote via later amendment with no contract reset required.
 
-For more information on ARR calculation for Multi-Year Deals, see [ARR in Practice](/handbook/sales/sales-term-glossary/arr-in-practice/#how-net-arr-is-calculated-for-standard-deals).
+For more information on ARR calculation for Multi-Year Deals, see [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/).
 
 #### Ramp Deals
 
@@ -987,7 +985,7 @@ A Ramp Deal is a multi-year deal in which products can vary in price, quantity, 
 Customer pays upfront or annually, for all users planned in the ramp schedule.
 
 - In a ramp [add-on](/handbook/sales/field-operations/sales-operations/deal-desk/#amend-subscription-quote), customer adds users throughout the subscription with no set schedule and pays a pro-rata rate.
-- Ramp deals are limited to multi-year deals, with 12 month ramp periods. See [ARR in Practice](/handbook/sales/sales-term-glossary/arr-in-practice/#calculating-net-arr-for-ramp-deals) for more information.
+- Ramp deals are limited to multi-year deals, with 12 month ramp periods. See [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/) for more information.
 
 ##### How to Create a Ramp Deal
 
@@ -1079,7 +1077,7 @@ Items to Note:
 
 **To supplement these steps, review the [Highspot Page](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49) or the [RISE Course](https://rise.articulate.com/share/HzJgdaWzK1C_SwlMSCwQchgV9PbpRNvi#/) to see each step live for a New Subscription quote.**
 
-For more information on ARR calculation for Ramp Deals, see [ARR in Practice](/handbook/sales/sales-term-glossary/arr-in-practice/#calculating-net-arr-for-ramp-deals).
+For more information on ARR calculation for Ramp Deals, see [ARR in Practice](https://internal.gitlab.com/handbook/sales/annual-recurring-revenue-arr/).
 
 ### **Quotes - Miscellanous**
 
