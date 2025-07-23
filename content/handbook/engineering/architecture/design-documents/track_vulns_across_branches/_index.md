@@ -160,7 +160,7 @@ If a branch is deleted for any reason (manually or due to automation when merged
 
 ### SBOM dependency tracking for package advisories
 
-In order to track vulnerabilities from package advisories on multiple branches, it becomes necessary to track the dependencies present on all branches as well. This has been determined to be an important part of providing a fully realized implementation of vulnerability tracking across all branches.
+In order to track vulnerabilities from package advisories on multiple branches, it becomes necessary to track the dependencies present on all tracked refs as well. This has been determined to be an important part of providing a fully realized implementation of vulnerability tracking across multiple refs.
 
 Expectation of SBOM tracking across branches is that it will closely follow the paradigm of vuln tracking across multiple branches. At a high level,  we intend to separate static SBOM details from branch occurrences related details by dividing the `sbom_occurrences` columns into `sbom_dependencies` and `sbom_occurrences` in a similar way to the `vulnerabilities` and `vulnerability_occurrences` tables are expected to behave for vulnerabilities across multiple branches.
 
