@@ -31,7 +31,7 @@ Document statuses you can use:
 ## Summary
 
 This proposal recommends segmenting our current Self-Managed deployment offerings into two distinct tiers: Self-Managed Foundation (`SMF`) and Self-Managed Scaled (`SMS`),
-and modifying the requirement for a General Availabitiy features launch to include all deployment options in a single milestone to SaaS, Dedicated, and Self-Managed Scaled.
+and modifying the General Availability requirement so that features are not considered GA until they are available across all deployment options (SaaS, Dedicated, and Self-Managed Scaled).
 Launching new features on Self-Managed Foundation would become conditional upon the availability of required components within Foundation. We intend to significantly limit adding new components to Foundation that features might require.
 
 Any future path for Self-Managed must retain a simple initial adoption, once referred to as "Initial Delight", which has built our customer base so successfully over time.
