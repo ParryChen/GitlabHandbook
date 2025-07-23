@@ -160,7 +160,47 @@ If a branch is deleted for any reason (manually or due to automation when merged
 
 ### SBOM dependency tracking for package advisories
 
-In order to track vulnerabilities from package advisories on multiple branches, it becomes necessary to track the dependencies present on all branches as well. Currently there is no architectural consideration for this behaviour in Gitlab, but we may be able to minimally support this by tracking entry/exit points for dependencies in a similar way to how were proposing to use Vulnerability State Transitions to track the same for vulnerabilities. If we know what commits contain a dependency, we can determine what branches have that dependency and then apply the package advisory all applicable branches.
+In order to track vulnerabilities from package advisories on multiple branches, it becomes necessary to track the dependencies present on all branches as well. This has been determined to be an important part of providing a fully realized implementation of vulnerability tracking across all branches.
+
+Expectation of SBOM tracking across branches is that it will closely follow the paradigm of vuln tracking across multiple branches. At a high level,  we intend to separate static SBOM details from branch occurrences related details by dividing the `sbom_occurrences` columns into `sbom_dependencies` and `sbom_occurrences` in a similar way to the `vulnerabilities` and `vulnerability_occurrences` tables are expected to behave for vulnerabilities across multiple branches.
+
+Once this seperation has been completed, it should be possible to begin ingesting dependencies reports per branch when the ref has been set to be tracked in the [`project_vulnerability_tracked_refs`](https://gitlab.com/gitlab-org/gitlab/-/issues/555971) table.
+
+Dependency reports and graphs should then be viewable per tracked ref in the same way as vulnerabilities, and consequent functionalities like package advisories can then loop through this data to provide necessary vuln reports in the same way they currently do for the default branch only model.
+
+If a branch is removed from the vulnerability tracked refs list, the sbom dependencies data will be deleted for that graph. Because SBOM data does not have direct user interactions, it can be treated as ephemeral. Users can regenerate this data on demand by setting the ref to be tracked and then running a pipeline to trigger data ingestion.
+
+#### SBOM model split example
+
+Similar to the vulnerability model split, the below is an example of the data difference expected to be tracked between the newly proposed `sbom_dependencies` table and the existing `sbom_occurrences` graph to represent the relationship between dependency definition, and contextual occurrence information.
+
+This is just an example to represent direction. For the final implementation details, consult the [epic](https://gitlab.com/groups/gitlab-org/-/epics/18587).
+
+---
+
+Sbom Dependency:
+
+- ID: 1
+- Component Name: Active Record
+- UUID: '00000000-0000-0000-0000-000000000000'
+- License: [MIT]
+- Ancestors: [x, y, z]
+
+...
+
+---
+
+SBOM Occurrence
+
+- Dependency ID: 1
+- Input File Path: gemfile.lock
+- Ref: 'development'
+- Commit Sha: xyz
+- Package Manager: Bundler
+- Component Version: 7.1
+...
+
+---
 
 ## Why this approach?
 
