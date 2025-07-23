@@ -56,38 +56,7 @@ Key issues include:
 
 ## Status Quo
 
-There are two solutions for feature flag management in GitLab:
-
-### Feature Flags in GitLab application: Product Feature
-
-- **Scope**:  GitLab.com, GitLab Self-Managed, GitLab Dedicated.
-- **Tech Stack**: offers an [Unleash](https://github.com/Unleash/unleash)-compatible API for feature flags.
-
-#### **Limitations**
-
-- **Implementation Challenges**
-  - Flag quotas: 50-200 flags maximum per project depending on tier.
-  - No automated testing or CI/CD integration.
-
-- **Operational Challenges**
-  - Difficulty tracking and cleaning up obsolete feature flags.
-  - Risk of accumulating technical debt.
-  - Complex permission management for flag modifications.
-
-- **Scalability Challenges**
-  - Connection limits: 500 clients supported with 1-minute polling, 125 clients with 15-second polling.
-
-- **User Experience Gaps**
-  - Limited advanced targeting capabilities.
-  - Basic reporting and analytics.
-  - Minimal A/B testing integration.
-
-- **Advanced Configuration Constraints**
-  - Restricted multi-variant flag support.
-  - Limited programmatic flag management.
-  - Basic percentage-based rollout options.
-
-### Feature Flags in GitLab development: internal only
+### Feature Flags in GitLab development
 
 - **Scope**:  GitLab.com, GitLab Self-Managed.
 - **Tech Stack**: offers an [Flipper](https://github.com/jnunemaker/flipper)-compatible API for feature flags.
