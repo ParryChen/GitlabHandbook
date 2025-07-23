@@ -736,31 +736,38 @@ Customers and partners may wish to transact an add-on opportunity ahead of their
 
 - Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in the above instructions, please review the Ecosystems Program & Quoting Guide for additional detail.
 
-#### Quoting Channel Deals
+#### Quoting Ecosystem Deals
 
-##### Standard Partner/Reseller Quotes
+##### Standard Channel Partner/Reseller Quotes
 
-Creating a reseller-direct (i.e., one-tier reseller) quote is very similar to the process of creating a direct customer quote, where `Sold to Contact` and `Bill to Contact` are still linked to the end-customer account (**Sold to** will receive the license email). The only differences are with the following fields:
+When creating a reseller-direct (i.e., one-tier reseller) quote, the `Sold to Contact` and `Bill to Contact` are still linked to the end-customer account (**Sold to** will receive the license email). There are a few additional requirements specific to reseller-direct quotes:
 
 - **Resale Partner** = Reseller's SFDC account
 - **Distributor** = Blank (do not populate)
 - **Quote Template** = Authorized Reseller Quote Template
 - **Invoice Owner** = Reseller's billing account
 - **Invoice Owner Contact** = Reseller's billing contact (this person will receive the invoice)
-- **Discount** - Programmatic partner discounts for the reseller must be added in addition to any customer discounts applied to the quote. There is a [Partner Discount Cheat Sheet](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing) for use by internal GitLab Team Members for ease of quoting.
+- **SKU Selection** - When created a quote through an Open or Select channel partner, you must select an Ecosystem-specific SKU (the SKU name will include "(Ecosystem)"). These Ecosystem SKUs have two separate lines: (1) the product (just like you’re used to); and (2) the Ecosystem rate discount charge. The Ecosystem rate discount charge will auto-populate based on the partner(s) and SKUs selected - you no longer need to figure out what the appropriate discount is!
+  - Note: AWS CPPO and GCP MCPO quotes are included in this category.
+- **Discounting and Approvals** - While using the new "(Ecosystem)" SKUs, you can provide a customer discount by adding a discount to the top product line. This full discount percentage will be subject to standard discount approvals. On the second line, the Ecosystem rate discount charge will auto-populate dynamically based on the partner(s) and SKUs selected - you no longer need to figure out what the appropriate discount is! Ecosystem team approval will be required to reduce this value. You may not increase this value.
+- **Reviewing the Ecosystem Discount** - If you would like to double check the Ecosystem discount, you may make a copy of [this calculator](https://docs.google.com/spreadsheets/d/1b5oH9LyoGZbAKGkocqx1O7OJdsjGDx3s22XcJLxR2l4/edit?gid=1383050192#gid=1383050192) and enter the specifics of your quote.  Please keep this calculator internal only. Partners may access their price files and calculator by logging into the partner portal under the Assets Library tab or by visiting [this link](https://partners.gitlab.com/px/digital-asset-management/admin/media-library?renderMode=Collection&id=838659).  
+
+##### Hyperscaler Cloud Partner (AWS or GCP) and OEM Partner (IBM OEM) Quotes
+
+- AWS, GCP, and OEM Partner quotes are built similarly to reseller-direct quotes in that the Resale Partner must be populated with the Hyperscaler Cloud Partner's SFDC account and the Invoice Owner/Invoice Owner Contact reflect the Hyperscaler Cloud Partner's billing account/contact. However, these deals do NOT require use of the "(Ecosystem)" SKUs, and the quote template used should be the standard template.
 
 Refer to the [Reseller and Distributor step-by-step quoting guide](https://gitlab.highspot.com/items/6412421bfb9e0fdf947cc90a) for further information.
 
 ##### Distributor Quotes
 
-Creating a distributor (i.e., two-tier distribution) quote is very similar to the process of creating a direct customer and/or reseller-direct quote, where `Sold to Contact` and `Bill to Contact` are still linked to the end-customer account (**Sold to** will receive the license email). The only differences are with the following fields:
+Creating a distributor (i.e., two-tier distribution) quote is very similar to the process of creating a reseller-direct quote, where `Sold to Contact` and `Bill to Contact` are still linked to the end-customer account (**Sold to** will receive the license email). The only differences from reseller-direct quotes are with the following fields:
 
 - **Resale Partner** = Reseller's SFDC account
 - **Distributor** = Distributor's SFDC account
 - **Quote Template** = Distributor Quote template
 - **Invoice Owner** = Distributor's billing account
 - **Invoice Owner Contact** = Distributor's billing contact (this person will receive the invoice)
-- **Discount** - Programmatic partner discounts for distributor and reseller must be added in addition to any customer discounts applied to the quote. There is a [Partner Discount Cheat Sheet](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing) for use by internal GitLab Team Members for ease of quoting.
+
 
 Refer to the [Reseller and Distributor step-by-step quoting guide](https://gitlab.highspot.com/items/6412421bfb9e0fdf947cc90a) for further information.
 
