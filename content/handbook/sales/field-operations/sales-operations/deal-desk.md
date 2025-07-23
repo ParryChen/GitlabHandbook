@@ -172,17 +172,6 @@ The SLAs below are applicable (especially for contract resets and ramp deals) if
 | Contract Reset / Co-Term | 6 Hours | 24 Hours |
 | RFP/Vendor Forms | 6 Hours | Dependent on AM |
 
-##### SLA for EoA Ramp Deal Requests
-
-The Deal Desk team will respond to EoA Ramp requests as quickly as possible. However, due to the complexity involved in building ramp deals, the SLA for an EoA Ramp Deal Order Form creation is as follows:
-
-| Subscription Term Start Date | First Response | Resolution |
-|----- | ----- | ------|
-| < 30 days in the future | 6 Hours | 1 Business Day |
-| > 30 days in the future| 6 Hours | 3 Business Days |
-
-A Deal Desk team member will respond to your case request with an estimate on when the Order Form will be complete. Please let us know if your customer requires the quote in advance due to lengthy procurement cycles or budget planning reasons - exceptions will be considered in cases of urgency, or to meet a customer's needs.
-
 ##### Escalation Path for Case Review
 
 Cases that are urgent, customer impacting, or critical to business may be prioritized upon request. If the case has been submitted after Standard Support hours, you may escalated the case for a different regional team to review in the #sales-support Slack channel. You may also tag regional Deal Desk Managers for review and assistance in delegating the case.
@@ -353,7 +342,7 @@ The below guide is meant to help users determine if they should populate the Non
 
 #### Billing/Payment Schedule
 
-At GitLab, the default billing/payment schedule is full prepayment. In the case of multi-year deals, you may opt to choose Annual Payments. As noted above, you must select" Annual Payments" in the **Payment Schedule** field, which will automatically update the Annual Payments toggle field on the quote to populate language on the order form that commits the order in question to an annual billing/payment schedule.
+At GitLab, the default billing/payment schedule is full prepayment. In the case of multi-year deals, you may opt to choose Annual Payments. As noted above, you must select "Annual Payments" in the **Payment Schedule** field, which will automatically update the Annual Payments toggle field on the quote to populate language on the order form that commits the order in question to an annual billing/payment schedule.
 
 If you choose to add Annual Payments to a quote, please keep in mind the following:
 
@@ -698,7 +687,7 @@ The following is intended as a step-by-step guide for opportunity owners or ISRs
   - Upgrade at Renewal Example: If customer A has purchased a 100 user SaaS - Premium subscription previously, and now at renewal they are upgrading to SaaS - Ultimate, but they also inform you that they overused prior to the renewal by 10 seats, you will need to add the Annual True Up SKU for SaaS - Premium for 10 users, in addition to adding the SaaS - Ultimate SKU for the customer's license going forward. You should also remove the SaaS - Premium license SKU given that the customer is upgrading to SaaS - Ultimate.
 
 - **Add Annual Payments** to a order form by:
-  - Checking "Annual Payments" checkbox on Quote Detail Page and selecting "Annual Payments" in the Payment Schedule field.
+  - Selecting "Annual Payments" in the **Payment Schedule** field, which will automatically update the Annual Payments toggle field on the quote to populate language on the order form that commits the order in question to an annual billing/payment schedule.
   - Updating "Renewal Term" to 24, 36, 48, or 60. **If Renewal Term is not updated correctly, the quote will not generate the correct Total**".
   - **All Multi-Year quotes** must use the 1 - Year Product SKU. You will see an error message if you apply a term length greater than 12 and anything other than the 1 - Year SKU.
 
@@ -734,7 +723,7 @@ Customers and partners may wish to transact an add-on opportunity ahead of their
 
 ##### Quote Creation Changes Effective 2025-08-6 (Ecosystem, Amendment, and Multi-Year Quotes)
 
-- Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in the above instructions, please review the Ecosystems Program & Quoting Guide for additional detail.
+- Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in these quoting instructions, please review the Ecosystems Program & Quoting Guide for additional detail.
 
 #### Quoting Ecosystem Deals
 
@@ -1086,7 +1075,7 @@ Items to Note:
 
 - The Quote Subtotal will reflect the value of the entire multi-year deal.
 - Ramp quotes should always use the "1 Year" Product SKU.
-- Multi-year Ramp Deals are prepaid by default. For Annual Payments, select the "[Language] - Add Annual Payments" checkbox on the quote and update the Payment Schedule field accordingly.
+- Multi-year Ramp Deals are prepaid by default. For Annual Payments, you must select "Annual Payments" in the **Payment Schedule** field, which will automatically update the Annual Payments toggle field on the quote to populate language on the order form that commits the order in question to an annual billing/payment schedule.
 
 **To supplement these steps, review the [Highspot Page](https://gitlab.highspot.com/items/63c04679ce74a0ae63ca5e49) or the [RISE Course](https://rise.articulate.com/share/HzJgdaWzK1C_SwlMSCwQchgV9PbpRNvi#/) to see each step live for a New Subscription quote.**
 
