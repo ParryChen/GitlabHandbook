@@ -12,7 +12,7 @@ We offer tailored training materials and learning paths for multiple roles in yo
 - Technical consulting services certifications
 - Recommended training
 
-These resources empower your team to effectively sell, market and deliver GitLab solutions to customers. Please visit the GitLab University Partner Center via the [Partner Portal.]( https://partners.gitlab.com/English/Partner/home.aspx)_for more information regarding recommended and required training opportunities. 
+These resources empower your team to effectively sell, market and deliver GitLab solutions to customers. Please visit the GitLab University Partner Center via the [Partner Portal.](https://partners.gitlab.com/)_for more information regarding recommended and required training opportunities. 
 
 ## <span style="color: #fc6d26;">Benefits of GitLab Accreditations</span>
 
@@ -42,7 +42,7 @@ This comprehensive training covers:
 
 ## For Channel Partners
 
-To sign up for any of the courses listed on this page, please visit the GitLab University Partner Center via the [Partner Portal.]( https://partners.gitlab.com/English/Partner/home.aspx)_for more information regarding recommended and required training opportunities. 
+To sign up for any of the courses listed on this page, please visit the GitLab University Partner Center via the [Partner Portal.]( https://partners.gitlab.com/)_for more information regarding recommended and required training opportunities. 
 
 ## For Alliance Partners
 
@@ -58,6 +58,6 @@ GitLab uses Credly to award our Technical Certifications and Accreditations. Onc
 
 ## <span style="color: #380d75;">Additional Enablement Resources</span>
 
-- **The [GitLab Partner Portal](https://partners.gitlab.com/English/)** - provides Partners with easy access to additional sales resources, webcast replays, competitive analysis, event calendar, Marketing campaigns, support and more.
+- **The [GitLab Partner Portal](https://partners.gitlab.com/)** - provides Partners with easy access to additional sales resources, webcast replays, competitive analysis, event calendar, Marketing campaigns, support and more.
 - **Newsletter** - sign up [here](https://partnerflash.gitlab.com/registration)
 - **GitLab Handbook** - start your Handbook search on the [Channel Partner Handbook Page](/handbook/resellers/)
