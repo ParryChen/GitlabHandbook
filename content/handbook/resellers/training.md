@@ -25,7 +25,7 @@ GitLab is dedicated to empowering our partners with essential skills needed to s
 
 By investing in GitLab accreditations, partners demonstrate their dedication to providing exceptional service while building the technical foundation necessary for successful customer relationships and implementations.
 
-GitLab has a commitment to enabling our partners with the skills that they need to best support current and future GitLab customers. This includes offering a combination of GitLab Partner Accreditations for Sales, Pre-Sales Technical, and Customer Success roles, as well as offering [GitLab Professional Services Engineer Certification.](hhttps://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path/)
+GitLab has a commitment to enabling our partners with the skills that they need to best support current and future GitLab customers. This includes offering a combination of GitLab Partner Accreditations for Sales, Pre-Sales Technical, and Customer Success roles, as well as offering [GitLab Professional Services Engineer Certification.](https://university.gitlab.com/learning-paths/gitlab-certified-professional-services-engineer-learning-path/)
 
 ## <span style="color: #fc6d26;">GitLab Partner Program Required Training</span>
 
@@ -42,7 +42,7 @@ This comprehensive training covers:
 
 ## For Channel Partners
 
-To sign up for any of the courses listed on this page, please visit the GitLab University Partner Center via the [Partner Portal.]( https://partners.gitlab.com/)_for more information regarding recommended and required training opportunities. 
+To sign up for any of the courses listed on this page, please visit the GitLab University Partner Center via the [Partner Portal.](https://partners.gitlab.com/)_for more information regarding recommended and required training opportunities. 
 
 ## For Alliance Partners
 
