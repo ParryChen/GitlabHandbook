@@ -3,7 +3,7 @@ title: "Diversity, Inclusion & Belonging"
 description: "Diversity, Inclusion & Belonging is fundamental to the success of GitLab. We include it in every way possible and in all that we do."
 ---
 
-<!-* blank line -->
+<<!-- blank line -->
 <div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/947155019?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Get to Know GitLab"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
 
 ## Diversity, Inclusion & Belonging at GitLab
@@ -14,7 +14,8 @@ Diversity complements our other [values](/handbook/values/), specifically Collab
 And diversity in our leadership [supports innovation](https://www.bcg.com/publications/2018/how-diverse-leadership-teams-boost-innovation), [promotes better decision making](https://www.cloverpop.com/hacking-diversity-with-inclusive-decision-making-white-paper) and [improves financial results](https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/why-diversity-matters).
 
 ## GitLab's Diversity Inclusion and Belonging Mission
-* **Mission**: At GitLab, Diversity, Inclusion & Belonging (DIB) is fundamental to our success. We are building an environment where everyone can thrive and contribute through three strategic pillars:
+
+At GitLab, Diversity, Inclusion & Belonging (DIB) is fundamental to our success. We are building an environment where everyone can thrive and contribute through three strategic pillars:
 
 **Pillar 1: Empowering our people**
 
@@ -77,7 +78,7 @@ Embracing inclusion may increase the **sense of belonging**. Team members become
 
 We believe in empowering team members to get their work done efficiently and collaboratively by establishing clear [DRIs](/handbook/people-group/directly-responsible-individuals/) for all our work. [DRIs do not owe anyone an explanation for their decisions](/handbook/people-group/directly-responsible-individuals/#empowering-dris), but DRIs can still acknowledge input by closing an issue and marking it `Won't Do` or commenting on an issue acknowledging that they have read all the comments.
 
-All team members don't have to agree on the best course of action* we can [disagree, commit, and disagree](/handbook/values/#disagree-and-commit)* but everyone can contribute and it is on the DRI to acknowledge those.
+All team members don't have to agree on the best course of action* we can [disagree, commit, and disagree](/handbook/values/#disagree-and-commit)- but everyone can contribute and it is on the DRI to acknowledge those.
 Some other ways we actively cultivate a sense of Belonging at GitLab include creating and cultivating allies, welcoming family members in the background of a call, and sharing [negative feedback in 1-1 settings](/handbook/values/#negative-feedback-is-1-1).
 
 **A good way to look at Diversity, Inclusion & Belonging is:**
@@ -99,21 +100,21 @@ An underrepresented group describes a subset of a population that holds a smalle
 
 At GitLab, we consider the following groups to be *underrepresented groups*:
 
-* Women * Globally
-* Women in [Management](/handbook/company/structure/#organizational-chart) * Globally
-* Women in [Senior Leadership](/handbook/company/structure/#organizational-chart) * Globally
-* Black/African American * United States
-* Black/African American in [Management](/handbook/company/structure/#organizational-chart) * United States
-* Black/African American in [Senior Leadership](/handbook/company/structure/#organizational-chart) * United States
-* Hispanic/Latino * United States
-* Hispanic/Latino in [Management](/handbook/company/structure/#organizational-chart) * United States
-* Hispanic/Latino in [Senior Leadership](/handbook/company/structure/#organizational-chart) * United States
-* Indigenous Peoples/Alaska Native * United States
-* Indigenous Peoples/Alaska Native in [Management](/handbook/company/structure/#organizational-chart) * United States
-* Indigenous Peoples/Alaska Native in [Senior Leadership](/handbook/company/structure/#organizational-chart) * United States
-* Hawaiian/Pacific Islander * United States
-* Hawaiian/Pacific Islander in [Management](/handbook/company/structure/#organizational-chart) * United States
-* Hawaiian/Pacific Islander in [Senior Leadership](/handbook/company/structure/#organizational-chart) * United States
+* Women - Globally
+* Women in [Management](/handbook/company/structure/#organizational-chart) - Globally
+* Women in [Senior Leadership](/handbook/company/structure/#organizational-chart) - Globally
+* Black/African American - United States
+* Black/African American in [Management](/handbook/company/structure/#organizational-chart) - United States
+* Black/African American in [Senior Leadership](/handbook/company/structure/#organizational-chart) - United States
+* Hispanic/Latino - United States
+* Hispanic/Latino in [Management](/handbook/company/structure/#organizational-chart) - United States
+* Hispanic/Latino in [Senior Leadership](/handbook/company/structure/#organizational-chart) - United States
+* Indigenous Peoples/Alaska Native - United States
+* Indigenous Peoples/Alaska Native in [Management](/handbook/company/structure/#organizational-chart) - United States
+* Indigenous Peoples/Alaska Native in [Senior Leadership](/handbook/company/structure/#organizational-chart) - United States
+* Hawaiian/Pacific Islander - United States
+* Hawaiian/Pacific Islander in [Management](/handbook/company/structure/#organizational-chart) - United States
+* Hawaiian/Pacific Islander in [Senior Leadership](/handbook/company/structure/#organizational-chart) - United States
 
 **Due to data and or legal limitations, this is not an exhaustive list of all of our underrepresented groups. Those with disabilities, those that identify as LGBTQIA+, those who choose not to disclose as well as underrepresented ethnicities outside of the US, etc.
 
@@ -125,8 +126,7 @@ Source: GitLab's People Analytics Team, WorkDay
 
 ## Diversity, Inclusion and Belonging Team
 
-* [Sherida McMullan](/handbook/company/team/#sheridam) * Vice President, Diversity, Inclusion and Belonging
-* Manager, Diversity, Inclusion and Belonging
+* [Sherida McMullan](/handbook/company/team/#sheridam) - Vice President, Diversity, Inclusion and Belonging
 * Naomi Johnson * DIB Business Partner
 
 ## Values
@@ -201,7 +201,7 @@ We list our [Pregnancy & Maternity Care](/handbook/total-rewards/benefits/genera
 
 In our [GitLab Values](/handbook/values/#inclusive-language--pronouns) we list: 'Use inclusive language. For example, prefer "Hi everybody" or "Hi people" to "Hi guys".
 
-### TMRGs * Team Member Resource Groups
+### TMRGs - Team Member Resource Groups
 
 We have created several TMRGs and welcome interest in creating new ones. Would you like to sign up for an Team Member Resource Group, start an TMRG, or just learn more?  See our [TMRG Guide](/handbook/company/culture/inclusion/erg-guide/).
 
@@ -261,7 +261,7 @@ If you are a team member on a GitLab Inc or Federal contract and a disabled vete
 **Team members who might use this process include:** DIB and L&D team members, managers creating training for their teams, departments creating required compliance training, team members creating training for their peers or community, Developer Relations creating training for the wider GitLab community
 
 1. When a new training is created or curated open up an issue using the [following template](https://gitlab.com/gitlab-com/people-group/dib-diversity-inclusion-and-belonging/diversity-and-inclusion/-/blob/master/.gitlab/issue_templates/QA_Training_DIB_Check.md). It is best to open this issue *as soon as you've begun building out the learning material** so that the DIB and L&D team can provide early guidance
-1. Assign the issue to a DIB Team Member and a L&D team member * the assignees must not be someone who participated in creating or curating the training
+1. Assign the issue to a DIB Team Member and a L&D team member - the assignees must not be someone who participated in creating or curating the training
 1. The assignees will go through the content of the training and complete the QA process as outlined in the issue.
 1. The content creator and assignees will use the issue to collaborate on and document improvements made to the content that align with quality check list above
 1. When all 3 participants agree that the course has met our inclusion and learning standards, close the issue and proceed with adding the materials or course to GitLab Learn
@@ -281,24 +281,24 @@ We encourage organizers of events that are supported through our [GitLab Diversi
 * [Leadership](/handbook/company/structure/#organizational-chart) is defined as director and above.
 * [Geographically](/handbook/company/culture/inclusion/identity-data/) is defined as those countries we use in our identity data.
 * Women is the term GitLab uses instead of "Female". "Female/Male" are gender terms often designated at birth. "Woman/Man" are gender terms based on self-identification. At GitLab, we define women based on how team members self-identify their gender in Workday.
-* **Race** * To understand our representation, we want to do our best in having categories for race that team members can select where they are able to in some way identify with the options available. These definitions align with the EEOC:
-  * **American Indian or Alaska Native** * A person having origins in any of the original peoples of North and South America (including Central America) and who maintains tribal affiliation or community attachment. This category includes people who indicate their race as American Indian, Alaska Native, Navajo, Blackfeet, Inupiat, Yup'ik, Central American Indian groups or South American Indian groups.
-  * **Asian** * A person having origins in any of the original peoples of the Far East, Southeast Asia, or the Indian subcontinent including but not limited to: Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam. This includes people who indicate their race as Asian Indian, Chinese, Filipino, Korean, Japanese, Vietnamese and or other not mentioned Asian identifies.
-  * **Black** * A person having origins in any of the Black racial groups of Africa. Including people who indicate their race as Black or African American, Cape Coloreds, Carribean, Kenyan, Nigerian, or Haitian.
-  * **Hispanic or LatinX** * A person of Cuban, Mexican, Puerto Rican, South or Central American, or other Spanish culture or origin, regardless of race. The term, "Spanish origin", can be used in addition to "Hispanic or Latino". Although not of Spanish-origin, Brazil is also included in this category due its inclusion in the LatinX definition.
-  * **Native Hawaiian or Other Pacific Islander** * A person having origins in any of the original people of Hawaii, Guam, Samoa, or other Pacific Islands. Included but not limited to people who reported their race as Fijian, Guamanian, Chamorro, Marshallese, Native Hawaiian, Samoan, Tongan or other Pacific Islander.
-  * **Multiracial** * refers to two or more races as described in the listed categories.
-  * **White** * A person having origins in any of the original people of Europe, the Middle East, or North Africa. Included but not limited to people who indicate their race as: White, Irish, German, Italian, Lebanese, Arab, Moroccan, or Caucasian.
+* **Race** - To understand our representation, we want to do our best in having categories for race that team members can select where they are able to in some way identify with the options available. These definitions align with the EEOC:
+  * **American Indian or Alaska Native** - A person having origins in any of the original peoples of North and South America (including Central America) and who maintains tribal affiliation or community attachment. This category includes people who indicate their race as American Indian, Alaska Native, Navajo, Blackfeet, Inupiat, Yup'ik, Central American Indian groups or South American Indian groups.
+  * **Asian** - A person having origins in any of the original peoples of the Far East, Southeast Asia, or the Indian subcontinent including but not limited to: Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam. This includes people who indicate their race as Asian Indian, Chinese, Filipino, Korean, Japanese, Vietnamese and or other not mentioned Asian identifies.
+  * **Black** - A person having origins in any of the Black racial groups of Africa. Including people who indicate their race as Black or African American, Cape Coloreds, Carribean, Kenyan, Nigerian, or Haitian.
+  * **Hispanic or LatinX** - A person of Cuban, Mexican, Puerto Rican, South or Central American, or other Spanish culture or origin, regardless of race. The term, "Spanish origin", can be used in addition to "Hispanic or Latino". Although not of Spanish-origin, Brazil is also included in this category due its inclusion in the LatinX definition.
+  * **Native Hawaiian or Other Pacific Islander** - A person having origins in any of the original people of Hawaii, Guam, Samoa, or other Pacific Islands. Included but not limited to people who reported their race as Fijian, Guamanian, Chamorro, Marshallese, Native Hawaiian, Samoan, Tongan or other Pacific Islander.
+  * **Multiracial** - refers to two or more races as described in the listed categories.
+  * **White** - A person having origins in any of the original people of Europe, the Middle East, or North Africa. Included but not limited to people who indicate their race as: White, Irish, German, Italian, Lebanese, Arab, Moroccan, or Caucasian.
 * **Ethnicity**: Can be more broadly defined as "large groups of people classed according to common racial, national, tribal, religious, linguistic, or cultural origin or background."
   * For example people who are Black/African Descent can have a variety of ethnicities such as African,  African American, Afro-Caribbean, Afro-Latinx etc. Whilst physical characteristics can be similar there could be cultural differences.
 * **Underrepresented Group** This can be defined as a group whose percentage of the population in a given group is lower than their percentage of the population of country, community, organization or otherwise.
   * An example of this at GitLab is: Women within Senior Leadership is still low compared to Men within Senior Leadership. Which meant that GitLab created the goal of 50% of all senior leadership should be women by December 2021 to address the imbalance within this underrepresented group.
-* **TMRG (Team Member Resource Group)** * In other organizations, a TMRG can be an ERG (Employee Resource Group). TMRGs are voluntary, team member-led groups focused on fostering diversity, inclusion and belonging within GitLab. These groups help team members build stronger internal and external connections; offer social, educational, and outreach activities; create development opportunities for future leaders; and increase engagement among team members.
-* **Ally** * A diversity, inclusion and belonging "ally" is someone who is willing to take action in support of another person, in order to remove barriers that impede that person from contributing their skills and talents in the workplace or community.
-* **Allyship** * Is the state of being an ally, supporting or being a member of  groups or associations of the people you are an ally too. An example of this is someone who does not identify as part of the [LGBTQI+](https://socialprotection-humanrights.org/key-issues/disadvantaged-and-vulnerable-groups/lgbtqi/) community being a part of the TMRG and supporting the endeavors.
-* **Unconscious bias** * Unconscious biases are stereotypes about certain groups of people that individuals form outside their own conscious awareness.
+* **TMRG (Team Member Resource Group)** - In other organizations, a TMRG can be an ERG (Employee Resource Group). TMRGs are voluntary, team member-led groups focused on fostering diversity, inclusion and belonging within GitLab. These groups help team members build stronger internal and external connections; offer social, educational, and outreach activities; create development opportunities for future leaders; and increase engagement among team members.
+* **Ally** - A diversity, inclusion and belonging "ally" is someone who is willing to take action in support of another person, in order to remove barriers that impede that person from contributing their skills and talents in the workplace or community.
+* **Allyship** - Is the state of being an ally, supporting or being a member of  groups or associations of the people you are an ally too. An example of this is someone who does not identify as part of the [LGBTQI+](https://socialprotection-humanrights.org/key-issues/disadvantaged-and-vulnerable-groups/lgbtqi/) community being a part of the TMRG and supporting the endeavors.
+* **Unconscious bias** - Unconscious biases are stereotypes about certain groups of people that individuals form outside their own conscious awareness.
 Nearly all our thoughts and actions are influenced, at least in part, by unconscious impulses. There's no reason bias should be out of scope. Categorizing people based on social and other characteristics is a powerful survival mechanism, as it helps to distinguish friends from foes and make quick "life or death" decisions based on "inner feeling". At the same time this is a fertile ground for growing stereotypes, prejudice, discrimination.
-* **Psychological safety** * is defined by Amy Edmondson as a "shared belief held by members of a team that the team is safe for interpersonal risk taking".
+* **Psychological safety** - is defined by Amy Edmondson as a "shared belief held by members of a team that the team is safe for interpersonal risk taking".
 It's not about being warm and fuzzy and sharing your feelings. It's about being comfortable admitting when you are wrong or have made a mistake as well as challenging each other for the better.
 
 ## Performance Indicators
