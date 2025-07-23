@@ -41,7 +41,7 @@ Key issues include:
 
 ## Objectives
 
-- **Ensure environment-specific control and isolation** of feature releases, supporting the unique operational needs of GitLab SaaS, Dedicated, and Self-managed platforms.
+- **Ensure environment-specific control and isolation** of feature releases, supporting the unique operational needs of GitLab SaaS, Dedicated, and self-managed platforms.
 
 - **Enable progressive, data-driven rollouts** through built-in strategies like percentage-based gating, staged enablement, and environment-specific configurations.
 
@@ -150,7 +150,7 @@ Feature Gates consists of the following layers:
   - Integrations with other system
 - All underlying endpoints are versioned and specs are documented on swagger.
 
-### Capablities List
+### Capabilities List
 
 #### Feature Gate Types 
 - The system supports the following gate types:
