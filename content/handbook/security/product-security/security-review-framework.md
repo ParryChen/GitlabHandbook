@@ -302,6 +302,9 @@ When feature are flagged for SPA or Data Security review it will be indicated by
 * **Data Security Review DRI:** Data Security team. _This review is will be conducted on a best effort basis since the team has resource constraints._
 * **SPA Security Review DRI:** SPA team. _This review is will be conducted on a best effort basis since the team has resource constraints._
 
+> [!WARNING]
+> The steps listed in the SDX Design review, SDX Code review, SDX Verify are subject to change based on the out come of https://gitlab.com/groups/gitlab-com/gl-security/product-security/appsec/-/epics/75. 
+
 #### Critical Risk Review
 
 ##### SDX Design review
