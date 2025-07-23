@@ -58,18 +58,9 @@ The DRIs of these three core areas will work collaboratively to ensure the overa
 
 #### Features and future plans
 
-Future plans for what features we will implement must be triaged into one of two buckets: "Foundational" or "Visionary" (see definitions below). In addition, features must be planned for implementation within the next (rolling) 12-month period.
+Future plans for what features we will implement must be planned for implementation within the next (rolling) 18-month period.
 
-Two types of future plans:
-
-1. _Foundational_ features are new capabilities or improvements to existing capabilities (such as SCM, CI, AST, Duo, etc.) that are within our [key investments in the current fiscal year](https://about.gitlab.com/direction/#fiscal-year-product-investment-themes).
-1. _Visionary_ features are completely new capabilities that expand GitLab’s Total Addressable Market (TAM) (for example, Observability, Service Desk, etc.).
-
-{{< note >}}
-Only Foundational features can be tagged for community contributions. Visionary features cannot be tagged for community contributions without approval from both the Product and Engineering functional leaders of the respective part of our platform.
-{{< /note >}}
-
-If we do not have plans to implement the feature within the next 12 months, the issue must be closed with a justification included. If the feature exists in the backlog without a plan to implement in the next 12 months, a justification must be included on why it is remaining open past the 12-month policy.
+If we do not have plans to implement the feature within the next 18 months, the issue must be closed with a justification included. If the feature exists in the backlog without a plan, a justification must be included on why it is remaining open past the 18-month policy.
 
 #### Milestone planning and prioritization
 
