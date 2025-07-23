@@ -109,6 +109,7 @@ Feature Gates consists of the following layers:
 - These SDKs provide consistent interfaces across all major languages used on Client-side and Server-Side (i.e. Ruby, Go, JavaScript, Python, and Rust). 
 - SDKs offer an easier way to access the APIs; abstracting complex logic from Application logic and keeping Developer's focus on the task as hand.
 - SDKS carry out different operations such as handling gate value evaluation, caching, and fallback behavior transparently, lifecycle management, etc.
+  - SDKs collect meaningful metrics about feature gates' use and performance.
 
 #### APIs
 
