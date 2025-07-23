@@ -795,7 +795,9 @@ B. MSP Quote Creation Steps:
   - **Sold to and Bill to Contact** = MSP partner contacts (**Sold to** from the MSP will receive the license email)
   - **Invoice Owner** = Billing Account record of the MSP partner
   - **Invoice Owner Contact** = Billing Account Contact record (this person will receive the invoice) of the MSP partner
-  - **Discount** = Programmatic partner discounts for the MSP must be added to the quote. There is a [Partner Discount Cheat Sheet](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing) for use by internal GitLab Team Members for ease of quoting.
+- **SKU Selection** - When created an MSP quote, you must select an Ecosystem-specific SKU (the SKU name will include "(Ecosystem)"). These Ecosystem SKUs have two separate lines: (1) the product (just like you’re used to); and (2) the Ecosystem rate discount charge. The Ecosystem rate discount charge will auto-populate based on the partner(s) and SKUs selected - you no longer need to figure out what the appropriate discount is!
+- **Discounting and Approvals** - While using the new "(Ecosystem)" SKUs, you can provide a customer discount by adding a discount to the top product line. This full discount percentage will be subject to standard discount approvals. On the second line, the Ecosystem rate discount charge will auto-populate dynamically based on the partner(s) and SKUs selected - you no longer need to figure out what the appropriate discount is! Ecosystem team approval will be required to reduce this value. You may not increase this value.
+- **Reviewing the Ecosystem Discount** - If you would like to double check the Ecosystem discount, you may make a copy of [this calculator](https://docs.google.com/spreadsheets/d/1b5oH9LyoGZbAKGkocqx1O7OJdsjGDx3s22XcJLxR2l4/edit?gid=1383050192#gid=1383050192) and enter the specifics of your quote.  Please keep this calculator internal only. Partners may access their price files and calculator by logging into the partner portal under the Assets Library tab or by visiting [this link](https://partners.gitlab.com/px/digital-asset-management/admin/media-library?renderMode=Collection&id=838659).
 
 Refer to the [MSP step-by-step quoting guide](https://gitlab.highspot.com/items/67c87823e796e70b0f97a0c6?lfrm=srp.0) for further information.
 
@@ -846,48 +848,6 @@ There are 2 types of co-terming:
 1. **Automatic/ Same Subscription:** Creating a co-termed Amendment quote to an existing subscription. The Amendment quote will have the same start date and initial/ renewal term as the related existing subscription by default.
 
 2. **Manual/ Separate Subscriptions:** Customer needs a separate new subscription with the same end date as their existing subscription. In order to create a new co-termed subscription, you will need to use the monthly SKU and also set the start date of the new subscription quote in line with the existing subscription (currently there is no option to create new subscription for a calendar day based prorated period but month based only). For example, if the existing subscription runs from 15 February 2022 to 15 February 2023, and they need another subscription with the same end date but as of April start date, you would create a new subscription quote with 15 April 2022 start date, set the initial term to 10 months and select the monthly product SKU instead of the standard annual one. When creating a new subscription for period < 12 months in order to co-term it with an existing, no approvals are need for a shorter subscription term as per the approval matrix. Additionally, New Business or Renewal Subscriptions with < 12 month term lengths require approval, unless the subscription is meant to co-term with another pre-existing subscription.
-
-#### Quoting Guide: Starter/Bronze End of Availability + Tier Re-naming
-
-**As of 2021-01-26, the following changes have been made to the quoting process in relation to the end of availability of Starter/Bronze:**
-
-- Starter/ Bronze SKUs will no longer be selectable for new subscription quotes.
-- Starter/ Bronze new subscription deals quoted before 2021-01-26 will be honoured and booked through and until the Quote Expiration Date, provided that they have received CRO approval.
-- Starter/ Bronze SKUs will still be selectable for amendment and renewal quotes. Existing Starter/Bronze subscriptions can be amended to add users at the current list price, or renewed for one year at the current list price, until 2022-01-26. Any discounts applied to Starter/Bronze Add-Ons or Renewals will be subject to the [standard discount approval matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?ts=5d6ea430#) and [Starter/Bronze EoA upgrade offer](https://docs.google.com/document/d/19T-ysFuEFWIlAv7Z9o1Q6-kVU9HKFb_nzGZ1uumpMLA/edit) .
-
-**Silver/Premium + Gold/Ultimate Legacy SKU Quoting Guide**
-
-As of 2021-01-26, the following changes have been made to the quoting process in relation to the renaming of Silver and Gold:
-
-Salesforce Guided Selling filters have been updated. Legacy SKUs have been removed where appropriate, resulting in a shorter, cleaner list of products that can be sold. Legacy SKUs from previous product deprecations have also been removed.
-
-- All legacy Premium, Silver, Gold, and Ultimate SKUs will begin the deprecation process. **New SKUs have been created in place of these legacy SKUs:**
-
-| New Rate Plan Name      | Legacy Name |
-|-------------------------|-------------|
-| SaaS - Premium          | Silver      |
-| Self-Managed - Premium  | Premium     |
-| SaaS - Ultimate         | Gold        |
-| Self Managed - Ultimate | Ultimate    |
-
-- **New Business:** New Subscription quotes can only be created using the new SKUs listed above.
-- **Add-Ons:** For existing subscriptions that contain legacy SKUs, all Amend Subscription quotes will use the existing legacy SKU, i.e.; If you upsell an existing Gold subscription, your amendment quote and Order Form will still use the legacy Gold SKU.
-- **Renewals:** For existing subscriptions that contain legacy SKUs, **all Renew Subscription quotes will require that the legacy SKU be removed from the quote, and that the new SKU be added to the quote in its place for the renewal.** When quoting a renewal, _please follow the steps below to change the SKU:_
-  - First, click **Select Products**
-  - On the **Edit Products and Charges** page, select "Add Products"
-  - Click "Select" and then click "Add Base Products"
-  - Select the new SKU. Click Next.
-  - Select the **Remove** drop down button next to the legacy SKU.
-  - On the new SKU, adjust the quantity and pricing as needed. Click "Submit."
-  - Note: On the Order Form, the legacy SKU will appear as "Removed."
-
-- **Legacy SKU Grace Period**: Any quotes/Order Forms created before 2021-01-26, on which a legacy SKU was used, will be accepted for booking. All quotes/Order Forms created on or after 2021-01-26 must follow the applicable quoting requirements for each quote type listed above.
-
-**Quote Discount Approval Module Updates**
-
-- The quote approval module has been updated to recognise the new Premium and Ultimate SKUs referenced in the table above.
-- The quote approval module has been updated to recognise the [Starter/Bronze EoA Option 2 upgrade offer](https://docs.google.com/document/d/19T-ysFuEFWIlAv7Z9o1Q6-kVU9HKFb_nzGZ1uumpMLA/edit) (one year renewal/add-on upgrade).
-
 #### SuperSonics Billing and Subscription Management Experience
 
 GitLab's Cloud Licensing experience allows for the activation and provisioning of Quarterly Subscription Reconciliation and Auto-Renewals, which apply to both SaaS and Self-Managed Subscription plans. In addition, the Cloud Licensing experience introduces Operational Data.
@@ -908,9 +868,10 @@ To learn more about the SuperSonics Billing and Subscription Management experien
 - Standard services are those for which a SKU exists in Zuora CPQ.
 - Standard services can be added to any New Business, Add-On, or Renewal quote alongside subscription product SKUs. (i.e. If you are selling a 12 month SaaS Ultimate deal, you can add a separate SKU on the same quote to sell instructor led training offering(s).)
 - For Standard Services, a signed Order Form is sufficient to book the deal. (Note, some customers may also require issuance of a PO)
+- Effective 2025-08-06, if you are selling services through a Channel Partner, you must use the service SKU with "(Ecosystem)" in the SKU name (i.e. "GitLab CI/CD Training - Onsite (Ecosystem)").
 - More information on [Professional Services SKUs](https://about.gitlab.com/services/catalog/)
 
-##### Before submitting a Scoped/Custom Professional Services Opportunity for Closure
+##### Before submitting a Standard Services Opportunity for Closure
 
 - For [standard professional services SKUs](/handbook/customer-success/professional-services-engineering/SKUs/), only a signed order form is required.
 
