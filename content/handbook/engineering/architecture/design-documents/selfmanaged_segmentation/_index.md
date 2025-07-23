@@ -52,7 +52,7 @@ A strategic segmentation will enable us to deliver cutting-edge features to cust
 Throughout this proposal, we describe implementing a form of [Option 2: Prioritize/favour Hybrid Kubernetes Going Forward](https://docs.google.com/document/d/1f8Ty_AE9IX2cawkyCLsEy7DkjD9zIgcifN7yQBgs2Uo/edit?tab=t.0#bookmark=id.cke52h57bu0i)
 of the Cloud Native GitLab session from FY26 CTO Summit, while facilitating faster delivery through focused priority on cloud-native implementations of
 supplemental enterprise feature requirements. It is focused on the [Omnibus-Adjacent Cluster](https://docs.google.com/document/d/1agZVZkbDrL8Zocp-PLiunQHFNWedEErUy_-fNEAeD2Y/edit?tab=t.0#heading=h.ro7ivridf2pb)
-described in "Navigating a route towards cloud native".
+described in "Navigating a route towards cloud native", though we will refer to "Omnibus-Adjacent Kubernetes" for clarity regarding supported platforms.
 
 The Omnibus GitLab package will not be abandoned, but we will require cloud-native implementation for future optional components of Premium/Ultimate.
 
@@ -492,13 +492,18 @@ The expansion will be necessary to develop in parallel to the engineering work, 
 
 ## User Journeys
 
-1. New Premium Customer, Self-Managed, running in the cloud, looking to onboard with Scaled experience from the outset
-1. New Premium Customer, Self-Managed, on-premise, looking to onboard with Scaled components from the outset
+1. New Premium Customer, Self-Managed, running in the cloud, looking to onboard with OAK experience from the outset.
 1. Existing Premium Customer, Self-Managed, running in the cloud, with Omnibus all-in-one, no GET. Wants to deploy OpenBao, NATS, ClickHouse Cloud.
-1. Existing Premium Customer, Self-Managed, running on-premise, with Omnibus external Postgres instance. Want to deploy Scaled components.
+1. New Premium Customer, Self-Managed, on-premise, looking to onboard with Scaled components from the outset.
+1. Existing Premium Customer, Self-Managed, running on-premise, with Omnibus and an external (non Omnibus) PostgreSQL instance. Want to deploy Scaled components.
 1. Dedicated Environment Automation Engineer experience of deploying Scaled components such as OpenBao.
 
-### Existing Premium Customer, cloud-based Omnibus all-in-one without GET, seeking to deploy OpenBao, NATS, ClickHouse
+### New Customer, cloud-based, looking to onboard with OAK experience from the outset
+
+This case will behave nearly identical to an existing customer looking to deploy Scaled components.
+See that journey.
+
+### Existing Customer, cloud-based, Omnibus all-in-one without GET, seeking to deploy Scaled components
 
 This customer profile would initially qualify as a consumer of Self-Managed Foundation.
 In order for them to deploy the supplemental functionality of Self-Managed Scaled (OpenBao, NATS, ClickHouse),
@@ -509,12 +514,12 @@ As this customer is based within the cloud, they would have a few options:
 - Consume a cloud provider's Kubernetes as a Services such as EKS, GKE, or AKS
 - Provide an Kubernetes cluster of their own provisioning
 - Consume a GitLab deployed embedded distribution of Kubernetes
-    - We are not guaranteed to create this offering, and it would be likely be separated from Omnibus GitLab.
+  - _We are not guaranteed to create this offering, and it would be likely be separated from Omnibus GitLab._
 
-Once a customer has chosen a means to provide an OAK, they would proceed with moving from [Self-Managed Foundation](#self-managed-foundation) the [Early Self-Managed Scaled](#early-self-managed-scaled-sms) model.
+Once a customer has chosen a means to provide an OAK, they would proceed with moving from [Self-Managed Foundation](#self-managed-foundation) to the [Early Self-Managed Scaled](#early-self-managed-scaled-sms) model.
 Experience running Scaled should drive them to transition further towards Cloud Native GitLab over time.
 
-### Existing Premium Customer, on-premise (?), with Omnibus providing external Postgres
+### Existing Customer, on-premise, Omnibus and external PostgreSQL, seeking to deploy Scaled components
 
 ### Dedicated Environment Automation Engineer, deploying Scaled components
 
@@ -523,8 +528,7 @@ GitLab Dedicated's customer environments make use of the current Cloud Native Hy
 An Environment Automation Engineer's experience deploy Scaled's cloud-native componets will be straightforward.
 Dedicated engineers maintain Switchboard, Amp, and Instrumentor in order to build on top of GET and the GitLab Helm chart within.
 
-
-For an example case, we will make use of enabling OpenBao for [GitLab Secrets Manager](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/secret_manager/).
+For an example case, we will make use of enabling OpenBao for [GitLab Secrets Manager](../secret_manager/).
 
 The consumption of GitLab Secrets Manager is a project setting, available to all instances and exposed when the expected level of GitLab license is present alongside the instance's access to an OpenBao deployment.
 A customer would ask to enable OpenBao, [currently as a support ticket](https://docs.gitlab.com/administration/dedicated/configure_instance/).
@@ -546,6 +550,7 @@ Pre-requisite work to this functionality:
 1. [`gitlab/openbao` Helm chart](https://gitlab.com/gitlab-org/cloud-native/charts/openbao) is [integrated into the GitLab Helm chart](https://gitlab.com/groups/gitlab-org/distribution/-/epics/112).
 1. Configuration is implemented via GET, [alongside provisioning](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_provision.md) of the backing PostgreSQL database and any KMS.
 1. Instrumentor updates the wrapped GET, including this fucntionality and the ability to enable it. [gitlab-org/gitlab#473893](https://gitlab.com/gitlab-org/gitlab/-/issues/473893)
+1. Switchboard exposes optional control over deployment.
 
 ## Alternative Solutions
 
