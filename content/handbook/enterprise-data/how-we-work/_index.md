@@ -53,7 +53,7 @@ Here's the process to follow to create a new Data issue:
 
 ### Backlog Management and Prioritization
 
-The Data Team backlog consists of all issues in the `workflow::2 - waiting for prioritization` stage. These issues have been validated during triage and determined to warrant development. 
+The Data Team backlog consists of all issues that the Data team could work on, but have not yet started development work on. This includes issues in the `workflow::2 - waiting for prioritization`, `workflow::3 - refinement`, and `workflow::4 - ready to develop` stages. These issues have been validated during triage and determined to warrant development. 
 
 #### Backlog Definition
 
