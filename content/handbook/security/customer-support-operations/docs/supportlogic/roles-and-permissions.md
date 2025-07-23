@@ -34,7 +34,7 @@ Both areas can be configured under `Settings` → `Control Center` and can be us
 
 ## Restricting access using `User Profiles`
 
-To restrict access using `User Profiles`, go to `Control Center` → `Settings` → `User Profiles`.From there, you can create a new user profile or edit the user profile for each role. Alternatively, `User Profiles` can be modified at a role level via `Control Center`> `Settings` >`Roles & Permissions` then click the dropdown list next to the name of the `Role` you want to modify and select `Edit layout`.
+To restrict access using `User Profiles`, go to `Control Center` → `Settings` → `User Profiles`.From there, you can create a new user profile or edit the user profile for each role. Alternatively, `User Profiles` can be modified at a role level through `Control Center`> `Settings` >`Roles & Permissions` then click the dropdown list next to the name of the `Role` you want to modify and select `Edit layout`.
 
 A full step-by-step guide can be found in [SupportLogic User Profiles](https://support.supportlogic.com/support/solutions/articles/73000645076).
 
