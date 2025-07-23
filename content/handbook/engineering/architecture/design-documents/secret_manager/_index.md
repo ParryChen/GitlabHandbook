@@ -108,10 +108,10 @@ and will consist of two core components:
 flowchart LR
 
 u([User]) --interacts with--> glab[GitLab Rails]
-glab --provisions secrets<br/>internal URL--> o{OpenBao}
+glab --provisions secrets<br/>(internal URL)--> o{OpenBao}
 glab --starts--> p[Pipeline]
 
-p --fetches secrets<br/>external URL--> lb[Load Balancer]
+p --fetches secrets<br/>(external URL)--> lb[Load Balancer]
 lb --routes to--> o
 ```
 
@@ -128,7 +128,7 @@ execution, until we can build multi-tenancy extensions into OpenBao.
 Technically there are two approaches to make OpenBao visible:
 
  1. Directly, making the API address listen globally to the public internet.
- 2. Via GitLab Rails proxying requests on behalf of callers.
+ 2. With GitLab Rails proxying requests on behalf of callers.
 
 In particular, with the latter, while we have the option of replacing the
 backend secret store with a different provider in the future, we incur
@@ -154,7 +154,7 @@ advanced features such as Transit for other solutions inside GitLab Rails.
 Within OpenBao, we'll use two authentication engines:
 
  1. [JWT](https://openbao.org/docs/auth/jwt/), to authenticate Rails to OpenBao
-    and created pipeline jobs to OpenBao. All of these JWTs will will be issued
+    and created pipeline jobs to OpenBao. All of these JWTs will be issued
     by GitLab Rails, using GitLab [OIDC ID Tokens](https://docs.gitlab.com/ee/ci/secrets/id_token_authentication.html)
     supported by the existing [HashiCorp Vault Runner integration](https://docs.gitlab.com/ee/ci/secrets/hashicorp_vault.html).
     Claims on tokens for administrative use by Rails will have different
@@ -235,7 +235,7 @@ proj --in the context of --> g
 ```
 
 Here, an execution of a pipeline can, in the restriction of a set of branch
-or environment match patterns (e.g., `main`, `*`, or `release/*`), can get
+or environment match patterns (for example, `main`, `*`, or `release/*`), can get
 secrets from:
 
  1. A project,
@@ -297,11 +297,11 @@ the ACL policies.
 
 ```yaml
 openbao:
-  url: "https://openbao.example.com:8200"           # External URL for runners
-  internal_host: "http://openbao-internal:8200"      # Internal URL for Rails (optional)
+  url: "https://openbao.example.com:8200"         # External URL for runners
+  internal_host: "http://openbao-internal:8200"   # Internal URL for Rails (optional)
 ```
 
-Fallback behavior: When internal_host is not configured, Rails will use the standard url for all connections.
+Fallback behavior: When internal_host is not configured, Rails will use the standard URL for all connections.
 
 ### Secret and authentication hierarchy
 
