@@ -58,72 +58,68 @@ Key issues include:
 
 There are two solutions for feature flag management in GitLab:
 
-- Feature Flags feature in GitLab application
-- Feature Flags used in GitLab development
+### Feature Flags in GitLab application: Product Feature
 
-### Capabilities
-| Capability                                | GitLab Application                   | GitLab Platform Development                                    |
-| ----------------------------------------- | ------------------------------------ | -------------------------------------------------------------- |
-| **UI Management**                         | Yes – Manage flags via GUI or API    | No native UI – managed via code, YAML, or ChatOps              |
-| **Per-Environment Control**               | ✅ Supported                          | ✅ Supported via environments logic                             |
-| **Targeting by User / Group / % Rollout** | ✅ Supported                          | ⚠️ Limited – manual or scripted targeting                      |
-| **Flag Types**                            | Boolean flags, user/actor targeting  | Mostly boolean flags, some YAML-based config toggles           |
-| **Feature Flag Scopes**                   | Project-level scope                  | Global (codebase-wide), environment-specific                   |
-| **Audit Logs & History**                  | ✅ via Audit Events                   | ❌ Manual tracking via Git or scripts                           |
-| **API Support**                           | ✅ Full CRUD APIs available           | ❌ No formal public API for internal flags                      |
-| **Analytics / Metrics**                   | ⚠️ Basic insights, not real-time     | ❌ No native tracking; external tools like Sentry or Prometheus |
-| **Flag Lifecycle Management**             | ✅ Deprecated flags can be cleaned up | ⚠️ Manual cleanup; technical debt risk                         |
-| **Governance / Ownership**                | Assignable ownership via project     | ⚠️ Often unclear; shared codebase responsibility               |
-| **Testing / Staging Integration**         | ✅ Fully testable via CI/CD           | ✅ GitLab CI pipelines use flags in dynamic envs                |
+- **Scope**:  GitLab.com, GitLab Self-Managed, GitLab Dedicated.
+- **Tech Stack**: offers an [Unleash](https://github.com/Unleash/unleash)-compatible API for feature flags.
 
-### Limitations
-| Limitation                         | GitLab Application                 | GitLab Platform Development                                                      |
-| ---------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------- |
-| **Frontend Independence**          | Partial (JS SDK used)              | Hardcoded flags in Rails & Vue – limited decoupling                              |
-| **Observability**                  | Minimal out-of-the-box metrics     | Lacks consistent observability tooling                                           |
-| **Lifecycle Governance**           | Some guardrails (UI, APIs, audits) | Largely ad hoc, risk of stale flags                                              |
-| **Local Development Alignment**    | ✅ Testable locally                 | ⚠️ Not standardized across contributors                                          |
-| **Cross-SDK Support**              | JS only in application             | ⚠️ Not unified – uses Ruby (Flipper), JS (global JS object), Go (custom toggles) |
-| **Multi-Tenancy / Cell Awareness** | ❌ Not multi-tenant aware           | ❌ No Cell-awareness unless customized per Cell                                   |
-| **Rollout Automation**             | Limited % rollout                  | Manual toggling or scripting in DevOps pipelines                                 |
-| **Incident Workflow Integration**  | ❌ No native incident toggling      | ✅ Used for mitigation, but ChatOps-driven and non-auditable                      |
-| **Tooling**                        | Polished user-facing tools         | Custom scripts, internal ChatOps, YAML configs                                   |
+#### **Limitations**
 
-### Summary
-| Dimension                      | GitLab Application (Feature) | GitLab Platform Development (Internal) |
-| ------------------------------ | ---------------------------- | -------------------------------------- |
-| **Maturity**                   | User-facing, productized     | Custom, fragmented tooling             |
-| **Governance**                 | Project-level policies       | Lacks global policy enforcement        |
-| **Automation & Integration**   | Basic                        | Manual or ChatOps-driven               |
-| **SDK Strategy**               | JavaScript                   | Ruby + JS + Go + YAML (no unification) |
-| **Visibility & Observability** | Moderate                     | Low, ad hoc tracking                   |
-| **Flag Lifecycle**             | Better managed via API/UI    | Risk of flag accumulation & drift      |
+- **Implementation Challenges**
+  - Flag quotas: 50-200 flags maximum per project depending on tier.
+  - No automated testing or CI/CD integration.
 
-## Competitive Landscape
+- **Operational Challenges**
+  - Difficulty tracking and cleaning up obsolete feature flags.
+  - Risk of accumulating technical debt.
+  - Complex permission management for flag modifications.
 
-Comparing Feature Flags feature in GitLab application to top three providers.
+- **Scalability Challenges**
+  - Connection limits: 500 clients supported with 1-minute polling, 125 clients with 15-second polling.
 
+- **User Experience Gaps**
+  - Limited advanced targeting capabilities.
+  - Basic reporting and analytics.
+  - Minimal A/B testing integration.
 
-| Area                          | GitLab Feature Flags         | LaunchDarkly                       | Flagsmith                  | Unleash                    |
-| ----------------------------- | ---------------------------- | ---------------------------------- | -------------------------- | -------------------------- |
-| **SDK Availability**          | ❌ Only JS SDK                | ✅ Comprehensive                    | ✅ Many SDKs                | ✅ OSS SDKs                 |
-| **Observability**             | ❌ No metrics/logs            | ✅ First-class                      | ⚠️ Basic                   | ⚠️ Manual setup            |
-| **Flag Ownership**            | ⚠️ Per-project, no hierarchy | ✅ Ownership roles                  | ✅ Assignable owners        | ⚠️ Tag-based, not enforced |
-| **Multi-Tenant / Cell-Aware** | ❌ Not supported              | ✅ Multi-tenant ready               | ⚠️ Customizable            | ⚠️ Needs custom logic      |
-| **Complex Targeting**         | ⚠️ Basic actor matching      | ✅ Traits, segments, rules          | ✅ Segments + traits        | ⚠️ Strategy-based logic    |
-| **Approvals / Governance**    | ❌ None                       | ✅ Full approval workflows          | ✅ Partial                  | ⚠️ Lacking                 |
-| **Usage in Incidents**        | ⚠️ Manual toggle             | ✅ API + UI toggles                 | ⚠️ Manual                  | ⚠️ Manual                  |
-| **Local Dev Alignment**       | ❌ Hard to test flags locally | ✅ SDK simulation + test modes      | ✅ Local testing via CLI/UI | ✅ Supports dev toggles     |
-| **Feature Flag Debt Cleanup** | ❌ Manual / ad hoc            | ✅ TTL, reminders, orphan detection | ⚠️ Manual                  | ⚠️ Manual                  |
+- **Advanced Configuration Constraints**
+  - Restricted multi-variant flag support.
+  - Limited programmatic flag management.
+  - Basic percentage-based rollout options.
 
-### Summary
-| Dimension                         | GitLab                        | LaunchDarkly                     | Flagsmith          | Unleash                                 |
-| --------------------------------- | ----------------------------- | -------------------------------- | ------------------ | --------------------------------------- |
-| **Maturity**                      | 🟠 Basic                      | 🟢 Enterprise-ready              | 🟢 Advanced        | 🟢 OSS-focused                          |
-| **Governance**                    | 🔴 Poor                       | 🟢 Strong                        | 🟡 Moderate        | 🟡 Basic                                |
-| **Developer Experience**          | 🔴 Minimal                    | 🟢 Rich tooling                  | 🟡 CLI + UI        | 🟢 Dev-friendly                         |
-| **Customization / Extensibility** | 🔴 Limited                    | 🟢 Strong APIs                   | 🟢 API + OSS       | 🟢 OSS-first                            |
-| **Best for**                      | 🟠 GitLab-native, small teams | 🟢 Large-scale, enterprise teams | 🟡 Mid-sized teams | 🟢 OSS-friendly, privacy-sensitive orgs |
+### Feature Flags in GitLab development: internal only
+
+- **Scope**:  GitLab.com, GitLab Self-Managed.
+- **Tech Stack**: offers an [Flipper](https://github.com/jnunemaker/flipper)-compatible API for feature flags.
+
+#### **Limitations**
+
+- **Business Gaps**
+  - No support for GitLab Dedicated development.
+  - Slow incident resolution; lack of error <> feature rollout correlation.
+
+- **Implementation Challenges**
+  - No support for satelite apps; Tight coupling with the monolith.
+  - Only Ruby language supported.
+  - Risk of flag states being overwritten between environments.
+
+- **Operational Challenges**
+  - Difficulty tracking and cleaning up obsolete feature flags.
+  - Risk of accumulating technical debt.
+  - Lack of permission management for flag modifications, esp. on Production.
+  - Support teams often unaware of flag changes affecting users.
+
+- **Scalability Challenges**
+  - Limited support of Cell-architecure.
+
+- **User Experience Gaps**
+  - Basic reporting and analytics.
+  - No auditing or logs.
+  - Minimal A/B testing integration.
+
+- **Advanced Configuration Constraints**
+  - No seperation between Deployment and Release.
+  - Manual percentage-based rollout options.
 
 ## Proposal
 
@@ -468,3 +464,5 @@ With mature capabilities, a well-defined governance and lifecycle management fra
 - [Feature Gate research](https://docs.google.com/document/d/1dd2vo-drmZPrsIk5wUdRmXvIP_AdPjtjk63j4MzLX70/edit?tab=t.aku1f7yj1wwl)
 - [Feature Gates](https://docs.google.com/document/d/19DCi1pTeiNKQPGX1Q0GwZDXbTi5G22IDvB8C0P3nFhg/edit?tab=t.0#heading=h.pcd43qwybjob)
 - [Beyond Feature Gates](https://docs.google.com/document/d/1yqyXcqw21a4hYZjQvjjYm6N_wYb3zY4-UuuD0z3gl6U/edit?tab=t.0#heading=h.gouqe6g6xhle)
+- [Feature Gates - product feature](https://docs.gitlab.com/operations/feature_flags/#:~:text=GitLab%20implements%20a%20single%20backend,for%20various%20languages%20and%20frameworks.)
+- [Feature flags in the development of GitLab](https://docs.gitlab.com/development/feature_flags/)
