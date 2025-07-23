@@ -58,8 +58,8 @@ Not all Fulfillment features are available at the time for all types of customer
 | Ultimate (including Duo Core) | .Com | 30 days | Free, Premium and Ultimate customers | Possible via Support team Internal request |
 | Premium with Duo Enterprise | .Com | Not offered today | Not offered today | Not possible , requires a new $0 quote |
 | Ultimate with Duo Enterprise | .Com | 30 days for free and 60 days for Premium and Ultimate customers | Free EE, Premium and Ultimate customers | Possible via Support team Internal request |
-| Duo Pro | .Com | 30 days | Premium and Ultimate customers | Not possible , requires a new $0 quote |
-| Duo Enterprise | .Com | 30 days | Premium and Ultimate customers | Not possible , requires a new $0 quote |
+| Duo Pro | .Com | 60 days | Premium and Ultimate customers | Not possible , requires a new $0 quote |
+| Duo Enterprise | .Com | 60 days | Premium and Ultimate customers | Not possible , requires a new $0 quote |
 | Ultimate with Duo Enterprise | Dedicated | Not offered | Not offered today | Not possible , requires a new $0 quote |
 
 ### Sales-assisted trials
