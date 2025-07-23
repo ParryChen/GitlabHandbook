@@ -22,8 +22,8 @@ The Dedicate migration team is a team focussed on performing migrations into Git
 |Jessykah Bird |       Engineer | [Migration Engineer](#migration-engineer-ps-eng---execution-of-the-migration-related-work) |
 |Jordan Ng |           Engineer | [Migration Engineer](#migration-engineer-ps-eng---execution-of-the-migration-related-work) |
 |Alex Rosencrans|      Engineer | [Migration Engineer](#migration-engineer-ps-eng---execution-of-the-migration-related-work) |
-|Scott Murray|         Engineer | [Migration Engineer](#migration-engineer-ps-eng---execution-of-the-migration-related-work) |
-|Douglas Alexandre|    Staff Engineer| [Migration Engineer](#migration-engineer-ps-eng---execution-of-the-migration-related-work) |
+|Scott Murray|         Engineer | [Geo Engineer](#geo-engineer-geo-eng---specialized-in-gitlab-geo-replication) |
+|Douglas Alexandre|    Staff Engineer| [Geo Engineer](#geo-engineer-geo-eng---specialized-in-gitlab-geo-replication) |
 |Sampath Ranasinghe|   Senior Product Manager| |
 |Akanksha Joshi|      Senior Technical Program Manager| |
 |Lyle Kozloff| Technical Program Manager | |
