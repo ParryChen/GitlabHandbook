@@ -119,6 +119,7 @@ Feature Gates consists of the following layers:
   - Automation
   - Integrations with other systems
 - All underlying endpoints are versioned and specs are documented on swagger.
+  - All API access encrypted and requires proper authentication and authorization.
 
 ### Capabilities List
 
