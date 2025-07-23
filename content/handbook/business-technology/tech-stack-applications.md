@@ -47,7 +47,7 @@ The historical spreadsheets (deprecated on 2020-10-16 and 2021-03-03) can be fou
 |----------|------------------------------|
 |Business and Technical Owners of Systems|Accountable for completeness and accuracy of Tech Stack data; Process [Tech Stack updates](/handbook/business-technology/tech-stack-applications/#tech-stack-updates); Primary contacts for system-related inquiries and administration.|
 |IT Business Technology| Code Owners of Tech Stack; Advise Business and Technical Owners in supporting systems. |
-|Security Risk|Help facilitate Tech Stack updates, including the [Business Impact Analysis](https://handbook.gitlab.com/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/) for new and existing systems.|
+|Security Risk|Help facilitate Tech Stack updates, including the [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/) for new and existing systems.|
 
 ## Tech Stack Definitions
 
