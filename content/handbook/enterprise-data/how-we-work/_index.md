@@ -66,7 +66,7 @@ The Data Team backlog consists of all issues that the Data team could work on, b
 **What is not part of the backlog:**
 
 - Issues still in `workflow::1 - triage & validation` (not yet validated)
-- Issues that have progressed beyond prioritization (already scheduled or in development)
+- Issues in `workflow::5 - development` or beyond (development work has already started)
 - Issues marked as won't-fix or closed during triage
 
 #### Prioritization Framework
