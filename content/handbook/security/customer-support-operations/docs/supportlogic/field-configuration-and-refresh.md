@@ -6,13 +6,14 @@ canonical_path: "/handbook/security/customer-support-operations/docs/supportlogi
 
 ## Overview
 
-Under `Control Center` > `Settings` > `Fields`, administrators can perform field configuration and refresh for both case or ticket fields and customer fields. 
+Under `Control Center` > `Settings` > `Fields`, administrators can perform field configuration and refresh for both case or ticket fields and customer fields.
 
 ## Refreshing field values
 
 SupportLogic synchronizes field values from Zendesk. When a new value is added to a Zendesk field or an existing field value changes, you may need to refresh the values in SupportLogic to maintain synchronization.
 
 To refresh field values, navigate to `Control Center` > `Settings` > `Fields`. There are two refresh options available:
+
 1. `Last Refresh` (all fields) - Refreshes all fields in the system automatically from top to bottom. Once all fields are refreshed, SupportLogic will display an updated table of field values from Zendesk. **Note:** Separate refresh required for Case fields and Customer fields.
 2. `Refresh` (individual field) - Refreshes specific fields when you need to update only certain fields based on changes in Zendesk. Each field displays the timestamp indicating when it was last refreshed.
 
@@ -22,9 +23,8 @@ When field values from Zendesk should be consolidated for better usability in Su
 
 To create a field value alias:
 
-1. Complete a refresh from Zendesk to ensure all current values are available
-1.  Update the `Your Label` entry for all values you want to consolidate.SupportLogic will then display a bracket to the left of the linked field values to indicate they are aliased.
-1. (optional) Manually re-order the list for optimal UI display
+1. Update the `Your Label` entry for all values you want to consolidate. SupportLogic will then display a bracket to the left of the linked field values to indicate they are aliased.
+1. (optional) Manually re-order the list for optimal UI display.
 
 ## Configuring field display name
 
@@ -61,5 +61,4 @@ Changes made to Fields are considered ad-hoc and take effect immediately after s
 - Consider the impact on both user experience and reporting results.
 - Plan changes carefully as they affect Operational Metrics and quarterly reports.
 
-
-
+All proposed changes must follow the [Customer Support Operations feature request process](/handbook/security/customer-support-operations/#feature-requests).

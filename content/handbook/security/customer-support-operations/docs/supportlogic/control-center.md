@@ -10,7 +10,8 @@ The Control Center is the central administrative console in SupportLogic used to
 
 The Control Center is divided into two primary configuration categories: General Settings and Pages.
 
-#### General Settings: 
+### General Settings
+
 The General section provides foundational configuration tools that allow administrators to tailor the platform to organizational needs. Key capabilities include:
 
 - Defining site-wide defaults, such as user interface `branding`, enabling `CRM writeback` and `in-app tooltips`
@@ -19,7 +20,8 @@ The General section provides foundational configuration tools that allow adminis
 - Enabling or disabling specific `Fields` for use in filters, views, and reports
 - Setting `service level objectives (SLOs)`, including response and resolution time targets
 
-#### Pages: 
+### Pages
+
 The Pages section allows administrators to customize the layout and functionality of specific pages within SupportLogic.
 
 For a detailed overview of each setting and its purpose, refer to SupportLogicâ€™s documentation about [Control Center > Settings](https://support.supportlogic.com/support/solutions/articles/73000569815).
@@ -28,5 +30,4 @@ For a detailed overview of each setting and its purpose, refer to SupportLogicâ€
 
 Changes within `Control Center > Settings` in SupportLogic are considered ad-hoc and take effect immediately after saving. Because these settings affect platform-wide functionality, it is strongly recommended to test all configuration changes in the SupportLogic Sandbox environment first (once available) before applying them to production. 
 
-All proposed changes must follow the [Customer Support Operations change request process](https://handbook.gitlab.com/handbook/security/customer-support-operations/#feature-requests).
-
+All proposed changes must follow the [Customer Support Operations feature request process](/handbook/security/customer-support-operations/#feature-requests).

@@ -14,7 +14,7 @@ SupportLogic offers two ways to control what users can see and do in the platfor
 
 Both areas can be configured under `Settings` → `Control Center` and can be used together to ensure users have only the access they need.
 
-## Creating a role:
+## Creating a role
 
 1. Go to `Control Center` → `Settings` → `Roles and Permissions`
 1. Click `+ Add Role`
@@ -25,14 +25,14 @@ Both areas can be configured under `Settings` → `Control Center` and can be us
     - `Permissions`: Check the boxes for what the role should be able to do (e.g., train ML, edit cases, create alerts, etc)
 1. Click `Save`
 
-## Editing a role:
+## Editing a role
 
 1. Navigate to `Control Center` → `Settings` → `Roles and Permissions`
 1. Click the drop-down option next to the name of the `Role` you want to modify and select `Edit Role`
 1. Modify the role name, scope, ticket owner visibility, and permissions as needed.
 1. Save your changes
 
-## Restricting access using `User Profiles`:
+## Restricting access using `User Profiles`
 
 To restrict access using `User Profiles`, go to `Control Center` → `Settings` → `User Profiles`.From there, you can create a new user profile or edit the user profile for each role. Alternatively, `User Profiles` can be modified at a role level via `Control Center`> `Settings` >`Roles & Permissions` then click the drop-down option next to the name of the `Role` you want to modify and select `Edit layout`.
 
@@ -83,11 +83,12 @@ A full step-by-step guide can be found in [SupportLogic User Profiles](https://s
 | View User Engagement | ✓ | - | - |
 | View Usage & Billing | ✓ | - | - |
 | **User** |  |  |  |
-| Create/Edit User Profiles | ✓ | -
+| Create/Edit User Profiles | ✓ | - | - |
+| Add/Remove Users | ✓ | - | - |
+| View as other user | ✓ | - | - |
 
 ## Change Management
 
 Changes to `Roles & Permissions` and `User Profiles` in SupportLogic are considered ad-hoc. These updates are made directly within the platform and take effect immediately after saving. Always review changes thoroughly before applying them to prevent unintended access or visibility issues.
 
-Any request to modify roles, permissions, or user profiles must follow the process outlined in the [Customer Support Operations handbook](https://handbook.gitlab.com/handbook/security/customer-support-operations/#feature-requests).
-
+Any request to modify roles, permissions, or user profiles must follow the process outlined in the [Customer Support Operations handbook](/handbook/security/customer-support-operations/#feature-requests).
