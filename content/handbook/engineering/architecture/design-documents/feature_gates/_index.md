@@ -69,7 +69,7 @@ Key issues include:
 
 - **Implementation Challenges**
   - No support for satelite apps; Tight coupling with the monolith.
-  - Only Ruby language supported.
+  - Only Ruby language supported and exposed to JavaScript and Go.
   - Risk of flag states being overwritten between environments.
 
 - **Operational Challenges**
