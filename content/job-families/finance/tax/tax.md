@@ -176,7 +176,7 @@ The Multinational Senior Tax Manager (Non US) is a job [grade 9](/handbook/total
 
 ### Multinational Senior Tax Manager (Non US) Requirements
 
-The Multinational Senior Tax Manager (Non US) will have Big-4 or comparable multinational company experience. Specifically, the candidate will have demonstrable, progressive experience in:
+- The Multinational Senior Tax Manager (Non US) will have Big-4 or comparable multinational company experience. Specifically, the candidate will have demonstrable, progressive experience in:
 - Transfer pricing and functional analysis
 - Intermediate ASC 740 knowledge
 - Permanent establishment issues
