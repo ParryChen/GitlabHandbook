@@ -71,7 +71,7 @@ Once you join the incident Zoom call, take note of any updates that have been ma
 
 #### Provide a clear message and path forward
 
-> ![note]
+> [!note]
 > Use the following table as a **guideline**. If there aren't any material updates to post, but we are approaching the update frequency we can ask the incident manager about posting an update that explains that. 
 
 For example, if we are in the process of resolving the issue, and we know the process is going to take some time (for example an hour or two), we can provide the update that explains that, and provide an explanation when the next update is going to be posted.
