@@ -1,6 +1,6 @@
 ---
 title: Knowledge Base
-description: GitLab Support's Knowledge Base
+description: GitLab Knowledge Base
 ---
 
 The knowledge base (KB) is a repository of solutions to commonly-encountered problems, created and maintained by Support Engineers (SE).
@@ -88,13 +88,12 @@ A list of available training can be found in [Knowledge Base Training Resources]
 
 ## Implementation
 
-We use ZenDesk to create, modify, and  publish knowledge base articles.  Follow the [training to create a knowledge article](https://docs.google.com/document/d/1zEJHhkIxdhYFnOEJrzw3uinXhrvKtvA17Gn7AmZR9yg/edit?tab=t.0#heading=h.4d11fzkgmi1w) IN ZenDesk.
+We use **ZenDesk** to create, modify, and  publish knowledge base articles.  
+Follow the [training to create a knowledge article](https://docs.google.com/document/d/1zEJHhkIxdhYFnOEJrzw3uinXhrvKtvA17Gn7AmZR9yg/edit?tab=t.0#heading=h.4d11fzkgmi1w) IN ZenDesk.
 
 If you are NOT a ZenDesk User, and want to create a knowledge article, you can do so externally!  Follow the process below.
 
-### How to create a knowledge article if you are not in ZenDesk 
-
-Anyone can create a knowledge article- even if you are not in ZenDesk! 
+**How to create a knowledge article if you are not in ZenDesk**
 
 1. Go to the [Folder and choose a template](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR)
 2. Create the article using the template and Save the document.
@@ -194,7 +193,7 @@ Technical Reviewers can now also be found under Column 4 (Looking to Help others
 
 Technical Reviewers should be Subject Matter Experts (SMEs) in certain areas (Such as Runner, Authentication, Migrations, etc.). The Technical Reviewers are tasked with **reviewing knowledge articles** based on their knowledge of features.
 
-#### Technical Revier Responsibilities
+#### Technical Reviewer Responsibilities
 
 Technical Reviewers are expected to:
 
