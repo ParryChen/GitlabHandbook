@@ -93,7 +93,6 @@ Not all Fulfillment features are available at the time for all types of customer
 | Ultimate (including Duo Core) | Dedicated | Sales team | Customizable end date | Yes with $0 quote | NA |
 | Ultimate with Duo Pro or Duo Enterprise | Dedicated | Sales team | Customizable end date | Yes with $0 quote | NA |
 
-
 ## Storage Enforcement
 
 > You can access the [internal handbook page](https://internal.gitlab.com/handbook/engineering/fulfillment/namespace-storage-enforcement/) for more details about the storage enforcement.
