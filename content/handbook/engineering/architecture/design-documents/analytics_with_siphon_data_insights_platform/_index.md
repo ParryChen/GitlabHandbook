@@ -1,0 +1,288 @@
+---
+# This is the title of your design document. Keep it short, simple, and descriptive. A
+# good title can help communicate what the design document is and should be considered
+# as part of any review.
+title: Real Time Analytics with Siphon and Data Insights Platform
+status: proposed
+creation-date: "2025-07-22"
+authors: [ "@arun.sori" ]
+coaches: [ "@aheygi" ]
+dris: [ "", "" ]
+owning-stage: "~group::platform insights"
+participating-stages: []
+# Hides this page in the left sidebar. Recommended so we don't pollute it.
+toc_hide: true
+---
+<!-- Design Documents often contain forward-looking statements -->
+<!-- vale gitlab.FutureTense = NO -->
+
+<!-- This renders the design document header on the detail page, so don't remove it-->
+{{< engineering/design-document-header >}}
+
+<!--
+Don't add a h1 headline. It'll be added automatically from the title front matter attribute.
+
+For long pages, consider creating a table of contents.
+-->
+
+## Summary
+
+Within ~group::platform insights we have been building foundational blocks like [Siphon](https://gitlab.com/gitlab-org/analytics-section/siphon) that aims to unlock real time analytics on data generated across Gitlab in a consistent and performant manner.
+
+<!-- TODO: specify scale at which this will be applicable at -->
+
+This proposal aims to outline design and recommended patterns for implmentations that can come together using the foundational pieces to solve our analytical use cases at _scale_.
+It does so using an existing use case to serve as an example and dig into future possibilities.
+
+Several of the blocks like [Siphon](/handbook/engineering/architecture/design-documents/siphon) or [Data Insights Platform(DIP)](/handbook/engineering/architecture/design-documents/data_insights_platform) have their own blueprints regarding partiular details on their design which should be referenced separately.
+
+<!--
+Content to be written
+> we can draft it by starting from an existing use case that we are currently working on like the internal first analytics and how our platform solves this.
+> describes a technical vision, a set of principles and key architectural decisions that will guide implementation, as we move forward. It acts as guardrails to keep team aligned
+
+-->
+## Motivation
+
+The motivation behind building the foundational blocks stem from our work within the [Product Usage Data Unification Effort](https://internal.gitlab.com/handbook/product-usage-data-architecture/) wherein we established a need for [unification](https://gitlab.com/groups/gitlab-org/architecture/gitlab-data-analytics/-/epics/3) of all our current multiple ways of collecting, synchronizing and querying analytical data generated across GitLab into a cohesive abstraction.
+
+While we have successfully built individual components like Siphon for real-time data replication, teams across GitLab still lack clear patterns and examples for combining these pieces into production-ready analytical solutions.
+
+This blueprint addresses the gap between having foundational components and enabling teams to build real-time analytical features efficiently.
+
+An established set of recommended architectural patterns and demonstrating them through a concrete implementation should accelerate the adoption of our unified data platform and provide teams with
+proven blueprints for building scalable analytical workloads.
+
+### Goals
+
+* Define architectural patterns for real-time analytics using Siphon, DIP and ClickHouse
+* Establish reusable components and best practices for teams building analytical features
+* Demonstrate the pattern through a concrete implementation (internal-first analytics use case)
+* Create a foundation for migrating existing analytical workloads to the unified platform
+
+<!-- TODO: maybe remove these -->
+#### Success Metrics:
+
+* Reduction in time-to-market for new analytical features (target: 50% faster development cycles)
+* Improved query performance for analytical workloads (target: sub-second response times for most queries)
+* Decreased operational overhead through infrastructure consolidation
+* Increased developer satisfaction with analytics development experience
+
+<!-- TODO: maybe remove these -->
+#### Secondary Opportunities:
+
+* Establish GitLab as a platform that provides comprehensive real-time insights to customers
+* Create opportunities for advanced AI/ML features built on real-time data
+* Enable new business models through detailed usage analytics and insights
+
+### Non-Goals
+
+* Detailed implementation specifications for individual components (covered in separate blueprints)
+* Migration strategies for existing production analytical workloads
+* Data governance and privacy compliance frameworks (separate initiative)
+
+## Proposal
+<!--
+This is where we get down to the specifics of what the proposal actually is,
+but keep it simple!  This should have enough detail that reviewers can
+understand exactly what you're proposing, but should not include things like
+API designs or implementation. The "Design Details" section below is for the
+real nitty-gritty.
+
+You might want to consider including the pros and cons of the proposed solution so that they can be
+compared with the pros and cons of alternatives.
+
+concrete writing Blocks:
+* start with laying down internal Analytics use case, define it first
+* _maybe_ drawing parrallels with other use cases
+* Pick up each component one by one to show its detail
+* Siphon and ClickHouse
+1. Replicate specific tables via siphon using NATS to individual ClickHouse tables.
+2. Definition of MVs that brings columns together into a analytics-optimized table.
+3. LR that keeps tables up to date.
+4. The "refresh" feature that ensures our analytics optimized MVs are up to date.
+* Query API in DIP / direct rails access / GLQL
+-->
+
+This blueprint proposes **standardized architectural patterns** for building real-time analytics features at scale using our foundational data platform components: Siphon, NATS, ClickHouse, and Data Insights Platform(DIP).
+Rather than each team solving data replication and analytics independently, we establish proven patterns that can be replicated across GitLab.
+
+### Reference Use Case: Issue and Value Stream Analytics
+
+We will demonstrate these patterns through GitLab's analytics use cases, which provides real-time insights into our own development workflows and productivity metrics.
+Also we will be targeting these use cases for our [internal use](https://gitlab.com/groups/gitlab-org/architecture/gitlab-data-analytics/-/epics/57) at first, but it is possible to further extend these to external customers as well.
+
+This covers metrics from [Value Stream Analytics](https://docs.gitlab.com/user/group/value_stream_analytics/), specifically:
+* Group Contributions
+* Work item aggregations (counts, opened/closed in the given time range, lead times)
+* MR rate
+
+and also metrics from [Issue Analytics](https://docs.gitlab.com/user/group/issues_analytics/), such as:
+* Opened/closed issues in the given time range, filterable by authors, labels etc.
+
+<!-- TODO: Add specific details about what internal analytics covers:
+- What are the performance requirements (query latency, data freshness)?
+-->
+
+#### Requirements:
+
+- Offer consistent functionality as available via PostgreSQL
+- Improve query performance for interactive dashboards (sub-second to 5 seconds)
+- Data freshness within minutes of source changes
+- Real-time visibility into work item lifecycle (creation, updates, completion)
+
+<!-- TODO: Are there other specific use cases we should call out that would benefit from this pattern?
+
+**Parallel Use Cases:**
+This pattern applies broadly to other analytical needs across GitLab:
+- Usage-based billing analytics for customer consumption tracking
+- Observability data correlation (metrics, traces, logs with business events)
+- Security analytics for threat detection and compliance reporting
+- Customer success insights for product adoption and health scoring
+-->
+
+### Architectural Components
+
+#### 1. Data Ingestion with Siphon
+
+**Pattern**: Selective table replication from PostgreSQL to ClickHouse via NATS streams
+
+```
+PostgreSQL → Siphon → NATS → ClickHouse Consumer → ClickHouse Tables
+```
+
+<!-- **Implementation Details:** TODO: adjust heading-->
+- Siphon replicates specific tables (`issues`, `merge_requests`, `issue_assignees`, `label_links`, `audit_events`) to dedicated NATS subjects
+- Each replicated table maps to a corresponding ClickHouse table with an identical schema
+- NATS provides ordering guarantees and durability for change events
+- ClickHouse consumer handle batching and error recovery
+
+<!-- TODO: Add details about:
+- Which specific tables are we replicating for internal analytics?
+- How do we handle schema migrations?
+- What are the NATS subject naming conventions?
+- Error handling and dead letter queue strategies?
+-->
+
+#### 2. Analytics-Optimized Storage with Materialized Views
+
+**Pattern**: Transform normalized operational data into analytics-optimized structures
+
+**Materialized View Strategy:**
+1. **Raw Data Tables**: Direct replicas from PostgreSQL maintain referential integrity
+2. **Denormalized Views**: Join related tables into analysis-friendly structures
+3. **Aggregated Views**: Pre-compute common metrics and time-series data
+4. **Incremental Updates**: Use ClickHouse's incremental materialized views for efficiency
+
+<!-- TODO: Provide specific examples:
+- What are the key materialized views for internal analytics?
+- Show example SQL for creating these views
+- How do we handle late-arriving data?
+- What are the refresh strategies and performance characteristics?
+-->
+
+#### 3. Data Consistency with Refresh Mechanisms
+
+**Pattern**: Automated systems ensure materialized views stay current and consistent
+
+**Refresh Architecture:**
+- **Change Detection**: Monitor source tables for updates requiring view refresh
+- **Dependency Tracking**: Manage refresh order based on view dependencies
+- **Batch Processing**: Group related updates for efficient processing
+- **Monitoring**: Track refresh latency and success rates
+
+<!-- TODO: Add specifics about:
+- How frequently do refreshes run?
+- What triggers immediate vs. scheduled refreshes?
+- How do we handle refresh failures?
+- What are the SLAs for data freshness?
+-->
+
+#### 4. Query Interface Options
+
+**Pattern**: Multiple access patterns for different use cases and consumers
+
+**Access Methods:**
+1. **DIP GraphQL API**: Unified, secure access for application features
+2. **Direct ClickHouse**: High-performance queries for dashboards and reports
+3. **GLQL Integration**: Future GitLab Query Language support for advanced analytics
+
+<!-- TODO: Define:
+- When should teams use each access method?
+- What are the security and authorization patterns?
+- How do we handle query optimization and caching?
+- What are the rate limiting and resource management strategies?
+-->
+
+### Implementation Phases
+
+**Phase 1: Foundation** (Current)
+- Siphon replication for core tables
+- Basic ClickHouse table structures
+- Initial materialized views for key metrics
+
+**Phase 2: Production Readiness**
+- Automated refresh mechanisms
+- Monitoring and alerting
+- Performance optimization
+
+**Phase 3: Platform Expansion**
+- DIP GraphQL integration
+- Additional use case implementations
+- Documentation and developer tooling
+
+<!-- TODO: Add timeline estimates and success criteria for each phase -->
+
+### Pros and Cons
+
+**Advantages:**
+- **Reusable Patterns**: Standardized approach reduces development time for new analytical features
+- **Real-time Performance**: Sub-second queries on large datasets through ClickHouse optimization
+- **Operational Efficiency**: Single platform reduces infrastructure complexity
+- **Scalability**: Architecture designed for GitLab.com scale requirements
+
+**Trade-offs:**
+- **Complexity**: Requires understanding multiple technologies (NATS, ClickHouse, Siphon)
+- **Data Consistency**: Eventually consistent model may not suit all use cases
+- **Resource Requirements**: ClickHouse infrastructure needs significant compute/storage resources
+- **Learning Curve**: Teams need training on new patterns and technologies
+
+<!-- TODO: Are there other significant pros/cons we should highlight? -->
+
+
+
+## Design and implementation details
+
+<!--
+This section should contain enough information that the specifics of your
+change are understandable. This may include API specs (though not always
+required) or even code snippets. If there's any ambiguity about HOW your
+proposal will be implemented, this is the place to discuss them.
+
+If you are not sure how many implementation details you should include in the
+document, the rule of thumb here is to provide enough context for people to
+understand the proposal. As you move forward with the implementation, you may
+need to add more implementation details to the document, as those may become
+valuable context for important technical decisions made along the way. A
+document is also a register of such technical decisions. If a technical
+decision requires additional context before it can be made, you probably should
+document this context in a document. If it is a small technical decision that
+can be made in a merge request by an author and a maintainer, you probably do
+not need to document it here. The impact a technical decision will have is
+another helpful information - if a technical decision is very impactful,
+documenting it, along with associated implementation details, is advisable.
+
+If it's helpful to include workflow diagrams or any other related images.
+Diagrams authored in GitLab flavored markdown are preferred. In cases where
+that is not feasible, images should be placed under `images/` in the same
+directory as the `index.md` for the proposal.
+-->
+
+## Alternative Solutions
+
+<!--
+It might be a good idea to include a list of alternative solutions or paths considered, although it is not required. Include pros and cons for
+each alternative solution/path.
+
+"Do nothing" and its pros and cons could be included in the list too.
+-->
