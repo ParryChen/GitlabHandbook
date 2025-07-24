@@ -30,15 +30,14 @@ This phased approach ensures an MVP can be delivered early, with incremental sec
 
 ## Goals
 
-
 - Enable public projects on gitlab.com to achieve [SLSA Build Level 3](https://slsa.dev/spec/v1.1/levels#build-l3) compliance requirements while minimizing disruption to existing workflows.
 - Embed GitLab-specific platform data (pipeline variables, commit IDs) into provenance for traceability.
-- Support out-of-pipeline signing via GitLab's Trusted Control Plane, isolating signing keys from build environments.
+- Support out-of-pipeline signing with GitLab's Trusted Control Plane, isolating signing keys from build environments.
 
 ## Non-Goals
 
 - Collecting dependencies of all possible programming ecosystems (focus on key ecosystems first).
-- Replacing GitLab’s existing artifact storage and distribution mechanisms.
+- Replacing GitLab's existing artifact storage and distribution mechanisms.
 - Supporting all project types and GitLab distribution mechanisms (focus on public projects on gitlab.com first).
 
 ## Terminology/Glossary
@@ -47,7 +46,7 @@ This phased approach ensures an MVP can be delivered early, with incremental sec
 - Provenance predicate: Metadata that describes how an artifact was built, including the source code, dependencies, and environment.
 - Provenance statement: Document that binds a provenance predicate to a software artifact.
 - Provenance attestation: Envelope that combines a provenance statement with a signature.
-- Sigstore: An open-source tool for signing, verifying, and storing software artifacts securely (cosign and gitsign).
+- Sigstore: An open-source tool for signing, verifying, and storing software artifacts securely (`cosign` and `gitsign`).
 - OIDC Token: Short-lived, identity-based tokens issued by GitLab CI for secure signing.
 - Runner: A build agent that executes GitLab CI/CD pipeline jobs.
 - VSA: Verification Summary Attestation, an attestation that an artifact has been verified to meet certain requirements.
@@ -56,11 +55,11 @@ This phased approach ensures an MVP can be delivered early, with incremental sec
 ## Assumptions
 
 - Provenance Generation: Use Sigstore Cosign (CLI, client, or port) to generate provenance attestations.
-- OIDC-based keyless signing: Use Signstore Fulcio for OIDC-base keyless signing.
+- OIDC-based keyless signing: Use Sigstore Fulcio for OIDC-base keyless signing.
 - Transparency log: Use Sigstore Rekor transparency log.
 - Signing Methods:
-  - In-pipeline signing via OIDC-based short-lived credentials in a GitLab Runner job.
-  - Out-of-pipeline signing via GitLab's Trusted Control Plane (GitLab Rails). 
+  - In-pipeline signing with OIDC-based short-lived credentials in a GitLab Runner job.
+  - Out-of-pipeline signing with GitLab's Trusted Control Plane (GitLab Rails). 
 
 ## Design Details
 
@@ -152,14 +151,16 @@ end
 
 - Make attestations discoverable via an Attestations API.
 - Become a Trusted Publisher with external package registries.
-- Add verification capabilities to the glab CLI.
+- Make attestations discoverable with an Attestations API.
+- Become a Trusted Publisher with external package registries.
+- Add verification capabilities to the `glab` CLI.
 
 #### Follow-up Work: Enhanced Data Collection
 
 - Integrate tools to collect granular build metadata (go mod graph for Go, Maven dependency trees for Java).
 - Use GitLab's Virtual Registry (formerly Dependency Proxy) to track resolved dependencies requested by CI/CD build jobs.
 - Update provenance structure to include enriched metadata.
-- Expand support for private project and self-managed instances
+- Expand support for private project and self-managed instances.
 
 ### Implementation Details
 
