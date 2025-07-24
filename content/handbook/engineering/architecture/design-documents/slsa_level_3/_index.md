@@ -67,64 +67,63 @@ This phased approach ensures an MVP can be delivered early, with incremental sec
 
 ```mermaid
 flowchart TD
-    %% Define styles for improved visual appearance
-    classDef componentStyle fill:#e1ebff,stroke:#4b6bdc,stroke-width:1px,rx:5px,ry:5px
-    classDef storageStyle fill:#ffe6cc,stroke:#d79b00,stroke-width:1px,rx:5px,ry:5px
-    classDef signatureStyle fill:#fff2cc,stroke:#d6b656,stroke-width:1px,rx:5px,ry:5px
-    classDef securityStyle fill:#f8cecc,stroke:#b85450,stroke-width:1px,rx:5px,ry:5px
-    classDef controlPlaneStyle fill:#e1d5e7,stroke:#9673a6,stroke-width:1px,rx:5px,ry:5px
+  %% Define styles for improved visual appearance
+  classDef componentStyle fill:#e1ebff,stroke:#4b6bdc,stroke-width:1px,rx:5px,ry:5px
+  classDef storageStyle fill:#ffe6cc,stroke:#d79b00,stroke-width:1px,rx:5px,ry:5px
+  classDef signatureStyle fill:#fff2cc,stroke:#d6b656,stroke-width:1px,rx:5px,ry:5px
+  classDef securityStyle fill:#f8cecc,stroke:#b85450,stroke-width:1px,rx:5px,ry:5px
+  classDef controlPlaneStyle fill:#e1d5e7,stroke:#9673a6,stroke-width:1px,rx:5px,ry:5px
 
-	subgraph SigningWorkflow["Signing Workflow"]
+  subgraph SigningWorkflow["Signing Workflow"]
 
     subgraph BuildEnvironment["Build Environment"]
-        Runner["Runner"]
-        BuildJob["CI/CD Build Job <br/> (on success)"]
-        
+      Runner["Runner"]
+      BuildJob["CI/CD Build Job <br/> (on success)"]
     end
+
     subgraph ControlPlane["Control Plane"]
-        RailsBackend["GitLab Rails Backend"]
-		Artifacts["Job Artifacts"]
-		Sidekiq["Generate Provenance & Sign Attestation via cosign (Sidekiq)"]
-        DB[(GitLab Database)]
-		File[(File Storage)]
-		API["Attestations API"]
+      RailsBackend["GitLab Rails Backend"]
+      Artifacts["Job Artifacts"]
+      Sidekiq["Generate Provenance & Sign Attestation via cosign (Sidekiq)"]
+      DB[(GitLab Database)]
+      File[(File Storage)]
+      API["Attestations API"]
     end
 
-	subgraph Sigstore["Sigstore Infrastructure"]
-		Fulcio["Fulcio - Certificate Authority"]
-		Rekor[(Rekor - Transparency Log)]
-	end
+    subgraph Sigstore["Sigstore Infrastructure"]
+      Fulcio["Fulcio - Certificate Authority"]
+      Rekor[(Rekor - Transparency Log)]
+    end
 
-	API <--> RailsBackend
-     RailsBackend <--> DB
-     RailsBackend <--> File
-	Runner -->|"Request job payload"| RailsBackend
+    API <--> RailsBackend
+    RailsBackend <--> DB
+    RailsBackend <--> File
+    Runner -->|"Request job payload"| RailsBackend
     RailsBackend -->|"Return job payload"| Runner
     Runner -->|"Executes"| BuildJob
     BuildJob -->|"Upload"| Artifacts
-	BuildJob -->|"Generate Provenance"| RailsBackend
+    BuildJob -->|"Generate Provenance"| RailsBackend
 
-	RailsBackend --> |"Trigger"| Sidekiq
-	Sidekiq --> |"Request Certificate"| Fulcio
-	Fulcio --> |"Return Certificate" | Sidekiq
-	Sidekiq --> |"Publish Attestation" | Rekor
-	Sidekiq --> |"Persist Attestation" | File
-	Sidekiq --> |"Persist Metadata" | DB
-end
+    RailsBackend --> |"Trigger"| Sidekiq
+    Sidekiq --> |"Request Certificate"| Fulcio
+    Fulcio --> |"Return Certificate" | Sidekiq
+    Sidekiq --> |"Publish Attestation" | Rekor
+    Sidekiq --> |"Persist Attestation" | File
+    Sidekiq --> |"Persist Metadata" | DB
+  end
 
-	subgraph Verify["Verification Workflow"]
-		Glab["glab CLI or cosign"]
+  subgraph Verify["Verification Workflow"]
+    Glab["glab CLI or cosign"]
+    Glab --> |"Request Attestation"| API
+    API --> |"Return Attestation"| Glab
+    Glab --> |"Verify with Rekor"| Rekor
 
-		Glab --> |"Request Attestation"| API
-        API --> |"Return Attestation"| Glab
-		Glab --> |"Verify with Rekor"| Rekor
+  end
 
-	end
-
-    %% Apply styles
-    class Artifacts,DB,File,Rekor,Dependencies storageStyle
-    class RailsBackend controlPlaneStyle
-    class SigningWorkflow,Verify componentStyle
+  %% Apply styles
+  class Artifacts,DB,File,Rekor,Dependencies storageStyle
+  class RailsBackend controlPlaneStyle
+  class SigningWorkflow,Verify componentStyle
 ```
 
 #### Phase 1: In-Pipeline Provenance Generation and Verification using Sigstore
