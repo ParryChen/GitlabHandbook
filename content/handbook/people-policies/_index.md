@@ -412,7 +412,7 @@ To ensure the physical and mental health and safety of our team members in New Z
 **Workplace Harassment Policy**
 
 - [Anti-Harassment Policy](/handbook/people-group/anti-harassment/#introduction)
-- [Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d)
+- [Code of Business Conduct & Ethics](https://s204.q4cdn.com/984476563/files/doc_downloads/govdoc/GitLab-Code-of-Business-Conduct-Ethics-2024-06-25.pdf)
 
 **Fair Employment Practices Policy**
 

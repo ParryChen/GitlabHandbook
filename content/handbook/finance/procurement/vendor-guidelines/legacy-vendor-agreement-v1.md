@@ -27,7 +27,7 @@ description: "Learn more about the Legacy Vendor Terms and Conditions v1"
 
 1.11  "GitLab" means GitLab Inc. and any GitLab Affiliate identified in a Transaction Document.
 
-1.12  "GitLab Code of Conduct" means the published document titled Code of Business Conduct and Ethics, updated from time to time, found at https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d.
+1.12  "GitLab Code of Conduct" means the published document titled Code of Business Conduct and Ethics, updated from time to time, found at https://s204.q4cdn.com/984476563/files/doc_downloads/govdoc/GitLab-Code-of-Business-Conduct-Ethics-2024-06-25.pdf.
 
 1.13  "GitLab Data" means all GitLab information or data, including without limitation, personal data, used by Vendor in connection with the Agreement.
 
