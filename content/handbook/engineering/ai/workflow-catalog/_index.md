@@ -38,7 +38,7 @@ Here are some links to get us started:
 ### DRIs
 
 When working on a large project, we'll split it into epics and issues.
-The Directly Responsible Individual (DRI) for each epic serves as the technical lead and single point of accountability for that domain.
+The Directly Responsible Individual (DRI) for each epic serves as the single point of accountability for that domain.
 The DRI doesn't necessarily do all the work, but owns the success of their epic.
 
 DRI Responsibilities:
