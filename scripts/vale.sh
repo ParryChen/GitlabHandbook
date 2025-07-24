@@ -14,17 +14,33 @@ if [ "${CI_MERGE_REQUEST_SOURCE_PROJECT_PATH:-}" = "gitlab-com/content-sites/han
 elif [ -n "${CI_PROJECT_ID:-}" ]; then
     # assume otherwise it's a fork
     git fetch origin "${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}"
-    # Add the fork as a remote and fetch the source branch
-    git remote add fork "${CI_MERGE_REQUEST_SOURCE_PROJECT_URL}"
-    git fetch fork "${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}"
-    BRANCH_POINT="$(git merge-base "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}")"
-    MODIFIED_VALE_FILES="$(git diff --name-only "${BRANCH_POINT}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep '^\.vale' || true)"
-    MODIFIED_MD_FILES="$(git diff --name-only "${BRANCH_POINT}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep '^content/.*\.md$' || true)"
-    echo "CI_MERGE_REQUEST_TARGET_BRANCH_NAME: ${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}"
-    echo "CI_MERGE_REQUEST_SOURCE_PROJECT_URL: ${CI_MERGE_REQUEST_SOURCE_PROJECT_URL}"
-    echo "CI_MERGE_REQUEST_SOURCE_BRANCH_NAME: ${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}"
-    echo "BRANCH_POINT: ${BRANCH_POINT}"
-    echo "MODIFIED_MD_FILES: ${MODIFIED_MD_FILES}"
+    
+    # Try to access the fork with authentication
+    FORK_URL_WITH_TOKEN=$(echo "${CI_MERGE_REQUEST_SOURCE_PROJECT_URL}" | sed "s|https://|https://gitlab-ci-token:${CI_JOB_TOKEN}@|")
+    
+    if git ls-remote "${FORK_URL_WITH_TOKEN}" >/dev/null 2>&1; then
+        echo "✓ Fork accessible - using direct source branch comparison"
+        git remote add fork "${FORK_URL_WITH_TOKEN}"
+        git fetch fork "${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}"
+        BRANCH_POINT="$(git merge-base "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}")"
+        MODIFIED_VALE_FILES="$(git diff --name-only "${BRANCH_POINT}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep '^\.vale' || true)"
+        MODIFIED_MD_FILES="$(git diff --name-only "${BRANCH_POINT}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep '^content/.*\.md$' || true)"
+        echo "CI_MERGE_REQUEST_TARGET_BRANCH_NAME: ${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}"
+        echo "CI_MERGE_REQUEST_SOURCE_PROJECT_URL: ${CI_MERGE_REQUEST_SOURCE_PROJECT_URL}"
+        echo "CI_MERGE_REQUEST_SOURCE_BRANCH_NAME: ${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}"
+        echo "BRANCH_POINT: ${BRANCH_POINT}"
+        echo "MODIFIED_MD_FILES: ${MODIFIED_MD_FILES}"
+    else
+        echo "⚠ Fork not accessible - using merge ref comparison (current checkout vs target)"
+        # Current checkout is already the merge result, compare against target branch
+        BRANCH_POINT="$(git merge-base "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}" HEAD)"
+        MODIFIED_VALE_FILES="$(git diff --name-only "${BRANCH_POINT}" HEAD | grep '^\.vale' || true)"
+        MODIFIED_MD_FILES="$(git diff --name-only "${BRANCH_POINT}" HEAD | grep '^content/.*\.md$' || true)"
+        echo "CI_MERGE_REQUEST_TARGET_BRANCH_NAME: ${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}"
+        echo "Using merge ref approach - fork not accessible"
+        echo "BRANCH_POINT: ${BRANCH_POINT}"
+        echo "MODIFIED_MD_FILES: ${MODIFIED_MD_FILES}"
+    fi
 elif [ -n "$1" ]; then
     # if $1 exists, locally specified a branch to check against
     if [[ -z ${STARTING_COMMIT+x} ]]; then
