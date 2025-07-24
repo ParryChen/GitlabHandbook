@@ -203,6 +203,8 @@ To submit an email via PhishArm to GitLab's Security Team using Gmail:
 1. Confirm you are ready to report the Phishing email
 1. Receive a confirmation that the email has been forwarded to GitLab Security Team for further investigation.
 
+![PhishArm](/images/security/security-assurance/governance/phisharm-demo.gif)
+
 ![PhishArm](/images/security/security-assurance/governance/PhishArm-Use.png)
 
 #### Manual submission of phishing email to `phishing@gitlab.com`
