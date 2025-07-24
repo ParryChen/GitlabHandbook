@@ -42,7 +42,7 @@ Group owners have full control over the group. They can freely add and remove me
 
 <div class="w3-panel w3-yellow">
   <h3>Important!</h3>
-  <p>We generally do not assign owner access to avoid groups getting accidentally deleted without approval</p>
+  <p>We generally do not assign owner access to avoid groups getting accidentally deleted without approval.</p>
 </div> 
 
 #### Group Managers
@@ -148,4 +148,4 @@ You have the following options for adding new members
 
 ## Additional Support
 
-For additional support relating to Google Groups, please feel free to reach out to us directly [email](malto:it-help@gitlab.com) or #it_help in Slack.
+For additional support relating to Google Groups, please feel free to reach out to us directly by [email](malto:it-help@gitlab.com) or #it_help in Slack.
