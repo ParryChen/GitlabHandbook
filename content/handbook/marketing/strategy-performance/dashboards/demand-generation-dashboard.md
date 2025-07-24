@@ -7,7 +7,7 @@ description: "The Demand Generation Dashboard is a single pane of glass to under
 
 ## Overview & Purpose
 
-[The Demand Gen Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/WIPMarketingDemandGenFunnelDash/CampaignPerformance) is our central hub for analyzing marketing campaign performance and marketing contribution to company pipeline. This unified dashboard provides comprehensive insights into touchpoints, MQLs, and Marketing Generated Pipeline across all campaigns, channels, and GEOs.
+[The Demand Gen Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/WIPMarketingDemandGenFunnelDash/CampaignPerformance) is our central hub for analyzing marketing campaign performance and marketing contribution to company pipeline. This unified dashboard provides  insights into touchpoints, MQLs, and Marketing Generated Pipeline across all campaigns, channels, and GEOs.
 
 **Who should use this dashboard:**
 
@@ -20,6 +20,8 @@ description: "The Demand Generation Dashboard is a single pane of glass to under
 Currently, the Dahsboard has one tab, Campaign Performance. We plan to add more executive level views in FY26-Q3.
 
 ### Campaign Performance Tab
+
+This tab offers a flexible view in Campaign Performance. The sections below outline its components.
 
 #### Executive Summary
 
@@ -38,9 +40,9 @@ The dashboard is designed to work from top to bottom, allowing for building a pr
 
 Clicking on Offer Type or Marketing Channel will filter the dashboard. From there, the filters on the left side can further refine the data shown on the dashboard. This allows starting with broad questions like the ones below and filtering the dash to quickly gain insight.
 
-- "How are my EMEA email campaigns performing this quarter?"
-- "Which content campaigns are driving the highest MGP per touchpoint?"
-- "What's the pipeline contribution from my recent events?"
+- How are my EMEA email campaigns performing this quarter?
+- Which content campaigns are driving the highest MGP per touchpoint?
+- What's the pipeline contribution from my recent events?
 
 **Understanding Tooltips**
 
@@ -123,17 +125,17 @@ The "Cohort Data on" dropdown changes how the entire dashboard calculates and di
 
 - Data is organized by when the pipeline was created
 - Only shows touchpoints that are associated with pipeline created in your selected date range
-- Touchpoints can occur up to 1 year before the Pipeline was created
+- Touchpoints can occur up to 1 year before the Pipeline was created, but not occur after.
 - Best for understanding: "What marketing activities contributed to pipeline we generated this quarter?"
 
 **MQL Cohort**
 
 - Data is organized by when the MQL occurred
-- Only shows touchpoints associated with people who became MQLs in your selected date range
+- Only shows touchpoints associated with people who became MQLs in the selected date range
 - Best for understanding: "What marketing activities contributed to MQLs we generated this quarter?"
 
 **When to use each cohort:**
 
 - Use **Touchpoint** for campaign performance analysis and general activity reporting
 - Use **MGP** for pipeline attribution and ROI analysis
-- Use **MQL** for lead generation campaign analysis
+- Use **MQL** for MQL generation campaign analysis
