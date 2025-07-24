@@ -47,51 +47,52 @@ Not all Fulfillment features are available at the time for all types of customer
 
 ### Self-serve trials
 
-| Plan for trial | Deployment type | Duration | Restrictions | Extensions |
+| Trial | Deployment type | Duration | Restrictions | Extensions |
 | ------------------- | --------------- | -------- | ------------ | ---------- |
-| Premium (including Duo Core) | SM (online cloud licensing) | 30 days | Premium and Ultimate customers only | Not possible , requires a new $0 quote |
-| Ultimate (including Duo Core) | SM (online cloud licensing) | 30 days | Premium and Ultimate customers only | Not possible , requires a new $0 quote |
-| Premium with Duo Pro | SM (online cloud licensing) | 30 days | Premium and Ultimate customers only | Not possible , requires a new $0 quote |
-| Premium with Duo Enterprise | SM (online cloud licensing) | Not offered today | Not offered today | Not possible, requires a new $0 quote |
-| Ultimate with Duo Enterprise | SM (online cloud licensing) | 60 days | Premium and Ultimate customers only | Not possible , requires a new $0 quote |
-| Premium (including Duo Core) | .Com | 30 days | Free, Premium and Ultimate customers | Possible via Support team Internal request |
+| Premium (including Duo Core) | SM (online cloud licensing) | Not offered today | NA | NA |
+| Ultimate (including Duo Core) | SM (online cloud licensing) | Not offered today | NA | NA |
+| Ultimate (excluding Duo Core)| SM (legacy license) | 30 days | Free, Premium customers, 100 users | Not possible, requires a new $0 quote |
+| Premium with Duo Pro | SM (online cloud licensing) | 30 days | Premium customers only, 100 users | Not possible, requires a new $0 quote |
+| Premium with Duo Enterprise | SM (online cloud licensing) | Not offered today | NA | NA |
+| Ultimate with Duo Enterprise | SM (online cloud licensing) | 60 days | Premium and Ultimate customers only, 100 users | Not possible , requires a new $0 quote |
+| Premium (including Duo Core) | .Com | Not offered today | NA | NA |
 | Ultimate (including Duo Core) | .Com | 30 days | Free, Premium and Ultimate customers | Possible via Support team Internal request |
-| Premium with Duo Enterprise | .Com | Not offered today | Not offered today | Not possible , requires a new $0 quote |
+| Premium with Duo Enterprise | .Com | Not offered today | NA | NA |
 | Ultimate with Duo Enterprise | .Com | 30 days for free and 60 days for Premium and Ultimate customers | Free EE, Premium and Ultimate customers | Possible via Support team Internal request |
-| Duo Pro | .Com | 60 days | Premium and Ultimate customers | Not possible , requires a new $0 quote |
-| Duo Enterprise | .Com | 60 days | Premium and Ultimate customers | Not possible , requires a new $0 quote |
-| Ultimate with Duo Enterprise | Dedicated | Not offered | Not offered today | Not possible , requires a new $0 quote |
+| Ultimate with Duo Enterprise | Dedicated | Not offered | NA | NA |
+
+**Eligibility criteria for Self serve trials:**
+
+- Self serve trials are restricted one trial per customer 
+- For most self serve trials .Com restriction is based on namespace and for Self managed the restriction is based on Subscription number (Exclusion is Ultimate only trial with a legacy license)
+- Duration varies between 30 or 60 day duration with limited seat count during the period of trial
 
 ### Sales-assisted trials
 
-Extensions or trials for customers who need a longer duration is sometimes offered via Sales assisted flows and this requires approval from deal desk and revenue team as it involved setting up a $0 quote in Salesforce.
+- These are the non-standard trials that require extended duration or additional seat count for the customer to complete evaluation.
+- Sales assisted trials are also offered for customers that want to try a product/plan that is not available in the self serve flows for customers (examples : airgapped Offline cloud licensed customers wanting to try Self hosted capabilities, Duo with Amazon Q, Dedicated etc).
+- Most of the Sales assisted trials require a $0 quote and approvals from Deal desk and Revenue teams
 
-Sales assisted trials are also offered for customers that want to try a product/plan that is not available in the self serve flows for customers (examples currently include airgapped Offline cloud licensed customers wanting to try Self hosted capabilities, Duo with Amazon Q, Dedicated etc).
-
-| Plan for trial | Deployment type | Assistance type | Duration | Non-standard trial | Restrictions |
+| Trial | Deployment type | Assistance type | Duration | Trial creation | Restrictions |
 | ------------------- | --------------- | --------------- | -------- | ------------------ | ------------ |
-| Premium (excluding Duo Core) | SM (legacy license) | Requires internal request for Support team (create legacy license) | 30 days | Yes with $0 quote | Free EE, Premium and Ultimate customers |
-| Ultimate (excluding Duo Core) | SM (legacy license) | Requires internal request for Support team (create legacy license) | 30 days | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Premium (excluding Duo Core) | SM (legacy license) | Sales and Support team (Requires internal request for Support team to create legacy license) | 30 days | No $0 quote required | Free EE, Premium and Ultimate customers, 100 users |
+| Ultimate (excluding Duo Core) | SM (legacy license) | Sales and Support team (Requires internal request for Support team to create legacy license) | 30 days | No $0 quote required | Free EE, Premium customers, 100 users |
 | Premium with Duo Pro | SM (online cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
 | Premium with Duo Enterprise | SM (online cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
 | Ultimate with Duo Pro | SM (online cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
 | Ultimate with Duo Enterprise | SM (online cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
 | Premium with Duo Enterprise | SM (offline cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
 | Ultimate with Duo Enterprise | SM (offline cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
-| Premium (including Duo Core) | .Com | Sales (creation) and Support team (extension and cancellation) | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
-| Ultimate (including Duo Core) | .Com | Sales (creation) and Support team (extension and cancellation) | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Premium (including Duo Core) | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Ultimate (including Duo Core) | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
 | Premium with Duo Pro | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
 | Ultimate with Duo Pro | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
-| Duo with Amazon Q | SM | Sales team | 30 days and Requires Leadership approval | Yes with $0 quote | NA |
-| Duo with Amazon Q | Dedicated | Sales team | 30 days and Requires Leadership approval | Yes with $0 quote | NA |
+| Ultimate with Duo Enterprise | .Com | Sales team | Customizable end date | Yes with $0 order | Free EE, Premium and Ultimate customers | 
+| Ultimate with Duo with Amazon Q | SM (online cloud license) | Sales team | 30 days and Requires Leadership approval | Yes with $0 quote | NA |
+| Ultimate with Duo with Amazon Q | Dedicated | Sales team | 30 days and Requires Leadership approval | Yes with $0 quote | NA |
 | Ultimate (including Duo Core) | Dedicated | Sales team | Customizable end date | Yes with $0 quote | NA |
 | Ultimate with Duo Pro or Duo Enterprise | Dedicated | Sales team | Customizable end date | Yes with $0 quote | NA |
 
-**Eligibility criteria:**
-
-- Self serve trials are restricted one trial per customer 
-- For Duo trials .Com restriction is based on namespace and for Self managed the restriction is based on Subscription number
-- Duration varies between 30 or 60 day duration with limited seat count during the period of trial
 
 ## Storage Enforcement
 
