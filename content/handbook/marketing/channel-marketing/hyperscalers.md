@@ -267,6 +267,7 @@ Due to Hyperscaler MDF program definition and GitLab's recent audit requirements
 Determine your payment recipient carefully. Direct payments to partners are not allowed per audit requirements, but you can pay third-party vendors with proper invoices. If using the third-party approach, obtain vendor details from your partner and onboard them if they're not already in the system.
 
 Process two separate transactions: 
+
 1. Follow the standard claim process (link to handbook page section) to receive the Hyperscaler MDF payment to GitLab
 2. Pay the vendor or partner through GitLab MDF with proper invoicing documentation. 
 
@@ -323,10 +324,10 @@ Example: Total Event Cost: $9,000
 
     1. Channel MDF allocadia entries: $3,000 (½ of Channel MDF paid by Partner)
 
-2.  Invoice 2 to Hyperscaler: $6,000 (Hyperscaler reimburses GitLab: $3,000)
+2. Invoice 2 to Hyperscaler: $6,000 (Hyperscaler reimburses GitLab: $3,000)
 
     1. Hyperscaler MDF allocadia entries: +$3,000 (½ of Channel MDF), -$3,000 (Hyperscaler MDF)
-    
+
 3. Final cost distribution: Partner $3,000, GitLab $3,000, Hyperscaler $3,000
 
 ### Understanding Data Flow: From Lead to Opportunity
