@@ -56,5 +56,4 @@ Due to a confirmed internal bug in BeeFree affecting button rendering in Outlook
 </table>
 ```
 
-
 To customize: Update the URL, button text, and colors as needed.
