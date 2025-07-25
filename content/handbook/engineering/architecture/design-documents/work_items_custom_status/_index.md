@@ -521,7 +521,7 @@ For the next release we'll use the feature flag `work_item_status_mvc2`.
 
 The actor always needs to be the root group.
 
-For testing purposes, the all feature flags are enabled in production for the Plan Stage testing
+For testing purposes, all feature flags are enabled in production for the Plan Stage testing
 groups called [gl-demo-premium-plan-stage](https://gitlab.com/gl-demo-premium-plan-stage) and
 [gl-demo-ultimate-plan-stage](https://gitlab.com/gl-demo-ultimate-plan-stage).
 
