@@ -1,0 +1,112 @@
+---
+title: "Process for a Conference Sweepstakes (w/wo a Survey)"
+description: "Process for a Conference Sweepstakes (w/wo a Survey)
+---
+
+## Overview
+
+This process is for use by the Marketing Teams to conduct sweepstakes (with or without a survey), at a Gitlab booth at a non-GitLab sponsored conference. 
+
+This process uses an automated workflow to generate rules. This is accomplished through a Google Form and not through a GitLab issue. Provided that the request satisfies certain pre-determined requirements, the requestor will receive a set of Abbreviated Rules almost immediately (minutes to an hour). If the request does not satisfy the pre-determined requirements, use of the [Promotional Games Legal Template](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=promotional_games_legal_template) will be required.
+
+## Process
+
+1. Review the Eligibility Requirements for proceeding under this Process. Sweepstakes which do not meet the Eligibility Requirements *in full* cannot proceed under this process. Refer to the [mainstream review and approval process](/handbook/legal/marketing-collaboration/#promotional-games) for Promotional Games that do not meet the Eligibility Requirements.
+1. Complete the [Request Rules for a Conference Sweepstakes](https://docs.google.com/forms/d/e/1FAIpQLSftUUweW1GjfoAIZhjP_P3_UbCupbWPD1WV553bjACg5COpDA/viewform) Google form.
+1. You will receive an email with the Abbreviated Rules as an attachment. Please review the Standard Promotional Rules and Abbreviated rules section for details on how the Abbreviated Rules work in connection with the standard set of rules created for this process.
+1. If conducting a survey, create a separate screen/page within the survey where the participant can select to be entered into the Sweepstakes and view the Abbreviated Rules. Follow the guidelines for the proper administration of the Sweepstakes below when creating this screen/page.
+1. Determine eligibility of all entries prior to the selection of the winner(s) as described in the administrative responsibilities.
+1. Validate and verify the proposed winner(s) prior to distributing prizes. Instructions for this are located in the administrative responsibilities section below.
+
+## Eligibility Requirements for Proceeding Under this Process
+
+1. The only type of promotional game permitted under this process is a Sweepstakes/Prize Draw/Game of Chance. Please see this section of the handbook to learn about the types of promotional games permitted at GitLab.
+1. Entry must be via one of the following methods:
+   1. A QR code located at GitLab’s booth. Entrants must scan the QR code to be brought to the Entry Form.
+   1. Visit the URL identified in the Abbreviated Rules, and complete the Entry Form.
+   1. Complete the survey at the URL identified in the Abbreviated Rules. The participant will be given the opportunity to provide their information including their email address at the end of the Survey in order to be entered for a chance to win a prize.
+1. The prize value of each individual prize must be under $600 USD. See #5 c. and d. for exceptions.
+1. The total value of all prizes must be under $1,000 USD.
+1. **Eligible countries for inclusion:**
+   1. Austria
+   1. Canada (excluding Quebec) 
+   1. Ireland 
+   1. Japan 
+   1. Switzerland 
+   1. United Kingdom 
+   1. United States
+   1. France and Germany can be included as long as the rules and all promotional materials are translated into French and German. Legal does not provide translation services.
+   1. Denmark can be included if the individual prize value is under $30.00 USD.
+   1. New Zealand can be included, as long as the total prize value is kept under USD$500.00, to avoid tax obligations.
+   1. The Netherlands can be included under the following guidelines:
+      1. The value of prizes must not exceed USD$500.00, to avoid tax considerations; 
+      1. Advertisements must include organizer’s name and address, # of prizes with clear value descriptions and any special participation conditions, i.e., any marketing materials must include the full Abbreviated Rules.
+   1. Australia can be included under the following guidelines:
+      1. Total prize value must be kept at under USD$1,000.00, otherwise, permits are required in certain states; 
+      1. Winners must be notified within 2 days of the drawing; 
+      1. Records must be kept of entries and winners for 12 months after the promotion ends;  
+      1. Any prize shown must be the actual prize awarded; 
+      1. Prizes cannot be substituted.
+
+1. **Translations:**
+   1. Although some countries do not have specific requirements for translation of sweepstakes-related materials, best practice recommendations are to translate rules, entry forms and all marketing materials into the local language. 
+1. Prohibited Countries: 
+   1. Not allowed due to gambling laws:
+      1. South Korea
+      1. Indonesia
+      1. Belgium
+   1. License, permit or registration required:
+      1. Philippines
+      1. Thailand (also, winner selection by a computer or other automated means is forbidden)
+      1. India
+      1. UAE
+      1. Israel (notification to the Ministry of Finance required)
+      1. Sweden
+   1. Tax witholding requirements:
+      1. Taiwan
+      1. Singapore
+1. Participants in the Sweepstakes must:
+   1. Be Be legal residents of the included countries;
+   1. Be at least 18 years of age on the date of entry;
+   1. Not be an employee of GitLab; and
+   1. Not be a family member or living in the same household as a GitLab team member.
+
+## Proper Administration of the Sweepstakes
+1. **Entry Forms:**
+   1. All Entry Forms must include the Abbreviated Rules with a link to the full Official Rules.
+   1. **Surveys:** Within your survey you will need to add a separate screen/page where the participant can select to be entered into the Sweepstakes. A suggested way to do this is to have the participant tick a box yes/no to enter the sweepstakes, and if they tick “yes” then capture the required information (no boxes should be pre-ticked). To enter, collect the name, email, country and zip/postal code. If someone attempts to enter with a country that is not within the promotional territory, the system collecting entries should automatically flag that entry as ineligible. You are not required to notify the entrant that they are ineligible.
+      1. On the screen/page where the sweepstakes is discussed, certain information must appear prior to any tick box or text field to enter. The participant must be presented with the Abbreviated Rules (not a link to the Abbreviated Rules) after a one sentence summary inviting them to enter. By way of example, it can read as follows:
+
+```plain
+         Thank you for completing the survey. Please indicate if you wish to enter the Sweepstakes described below.
+
+         [insert the Abbreviated Rules as generated from the request]
+
+         [ ] Yes, I want to enter the Sweepstakes after reading and accepting the terms described and linked above.
+
+         [ ] No, I do not want to enter the Sweepstakes.
+
+         Please provide the following information to be entered into the Sweepstkes:
+             Name:
+
+             Email:
+
+             Country of Residence:
+
+             Zip/Postal Code:
+```
+1. You may not advertise the prize draw outside of any email distribution. If you are advertising the prize draw at an in-person event, the abbreviated rules should be a part of the same visual space as the remainder of the advertising message and should not be made available to any person not attending the in-person event. The sweepstakes should not be advertised to attendees of an in-person event ahead of time or after the event has ended.
+1. No changes are permitted to the sweepstakes, the abbreviated rules, or the plan for advertising after the time period to enter has begun. The reason for this is that the countries designated as eligible under this process were selected in part on the basis that sweepstakes are allowed, and for some countries, under specific conditions. If you wish to advertise to additional persons or a broader audience to raise interest in your study or survey using the prize draw as an incentive, then you should not use this process and instead use the regular channel of seeking legal approval for a promotional game.
+
+## Administrative Responsibilities
+1. The DRI for each sweepstakes is responsible for determining the eligibility of entries prior to selecting a winner. This may be done manually or through an automated process and should include the rejection of all entries by an individual who submits more than 1 entry, the rejection of any entries where the participant is not a resident of a country within the promotional territory, and the rejection of any entries which do not meet eligibility requirements.
+1. The DRI for each sweepstakes is also responsible for qualifying every proposed winner prior to distributing prizes. This is accomplished through the use of a Declaration of Eligibility and Release which should be emailed to the proposed winner when they are initially notified. There is a defined window of time for the Declaration to be returned by the proposed winner and failure to do so will result in forfeiture of the Prize. Should a proposed Winner fail to return the Declaration, the DRI may select an alternate winner from the remaining pool of eligible entries, but you are not required to do so. The Declaration of Eligibility and Release will contain personal data of the winner and therefore must be treated in accordance with GitLab standards for the security and protection of personal data. It must also be retained for 24 months after the winner is confirmed.
+   1. Google Drive folder to store the full executed Declarations
+
+## Standard Promotional Rules and Abbreviated Rules
+There is a set of Official Rules which applies for every sweepstakes offered and is permanently hosted here. The Official Rules are structured and formatted so that they apply to every sweepstakes. The details which apply to a specific sweepstakes are outlined in the Abbreviated Rules - generated through the automated workflow of the Google form.
+
+Abbreviated Rules will generate upon submission of the Google Form and will look similar to this:
+
+
+
