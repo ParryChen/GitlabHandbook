@@ -64,21 +64,20 @@ At this stage, you'll also be able to add a description of the group but that is
 This section dictates who can see, join, and even contact the group. Misconfiguration here can potentially expose the group's email address to the internet.
 
 <html>
+<head>
 <style>
-table, td
-{
-  font-weight:bold;
-}
-{
-  border:1px solid black;
+table, td {
+  border: 1px solid grey;
+  border-collapse: collapse;
 }
 </style>
+</head>
 
 <body>
 
 <h3>Access Settings</h3>
 
-<table style="width:50%">
+<table style="display: inline-block;">
   <tr>
     <td></td>
     <td>Group Owners</td>
@@ -116,6 +115,7 @@ table, td
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Who can manage members<br>
@@ -123,11 +123,12 @@ table, td
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
 </body>
-
 </html>
 
 These settings fine-tune the detailed permissions for each group. In general, we do not recommend checking any permissions for `External` unless the group specifically needs to receive emails from outside the company.\
