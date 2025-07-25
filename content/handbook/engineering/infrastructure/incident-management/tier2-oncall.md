@@ -14,6 +14,10 @@ The Pilot Program was cleared with Legal, HR, and the German, Dutch and French W
 
 Before promoting a rotation on the Pilot Program to 24x7 coverage, sign-off is required. If you are considering promoting your rotation, please ask in the Slack channel named [#tier2-sme-rollout](https://gitlab.enterprise.slack.com/archives/C089VUTQLV6) for more details.
 
+## Onboarding
+
+To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 Oncall Onboarding](/handbook/engineering/infrastructure/incident-management/tier2-oncall-onboarding)
+
 ## Expectations for rotation owners
 
 - Maintain a 24/7/365 rotation with reliable coverage across time zones (24x5 for pilot rotations)
@@ -26,10 +30,7 @@ Before promoting a rotation on the Pilot Program to 24x7 coverage, sign-off is r
 
 ## Expectations for rotation members
 
-- Respond when paged by:
-  - Tier-1 SRE EOC
-  - Security
-  - Self-Managed Support
+- Respond when a page is recieved
 - Assist with complex, domain-specific incidents that Tier-1 cannot resolve independently
 - Acknowledge pages within 15 minutes
 - If you feel that you are allocated too many shifts, it is your responsibility to raise this with the rotation owner
@@ -43,26 +44,21 @@ Before promoting a rotation on the Pilot Program to 24x7 coverage, sign-off is r
 - If you are assigned a shift an you can no longer take it, it is your responsibility to find cover. Use your team's slack channel and notify your rotation leader that you are looking for cover.
 - If a personal emergency happens during your shift, in your message to your manager that you will be away you should let them know that you are on-call for this rotation. The manager will take responsibility for finding you cover.
 
-## Escalation Criteria
+## When does Tier 2 get paged?
 
-The Tier-1 Engineering On-Call (EOC) will perform initial triage and use available documentation before escalating to Tier-2 SMEs. The following guidelines help determine when escalation is appropriate:
+### Tier 1 EOC or IM requests
 
-### By Severity Level
+#### Escalation Criteria
 
-- **S1/S2 Incidents**: These typically require escalation when the Tier-1 team cannot resolve them independently. Due to their critical nature, Tier-2 SMEs should expect to be paged for these incidents when domain-specific expertise is needed.
+The Tier-1 Engineering On-Call (EOC) will perform initial triage and use available documentation before escalating to Tier-2 SMEs. The page may also be initiated by the IM supporting the incident. The following guidelines help determine when escalation is appropriate:
+
+#### By Severity Level
+
+- **S1/S2 Incidents**: When the Tier-1 team cannot resolve them independently using runbooks, documentation or other sources. Due to their critical nature, Tier-2 SMEs should expect to be paged for these incidents when domain-specific expertise is needed.
 
 - **S3/S4 Incidents**: These typically do not require escalation to Tier-2 SMEs during weekends. However, Tier-1 may escalate S3/S4 incidents in specific circumstances:
   - When the customer impact is unclear and requires domain expertise to assess
   - When there's uncertainty about whether the issue might develop into a higher severity incident
   - When multiple lower-severity incidents combined create a potentially broader impact
 
-### Customer Impact Assessment
-
-The primary consideration for escalation is actual or potential customer impact, regardless of the initial severity classification:
-
-- If an incident has clear customer impact that Tier-1 cannot mitigate, escalation is appropriate even if initially classified as lower severity
 - If Tier-1 needs help determining whether errors or unusual behavior in a service will affect customers, they may consult with Tier-2 SMEs
-
-### Onboarding
-
-To initiate onboarding of a new tier 2 team, follow the guidelines in [Tier 2 Oncall Onboarding](/handbook/engineering/infrastructure/incident-management/tier2-oncall-onboarding)
