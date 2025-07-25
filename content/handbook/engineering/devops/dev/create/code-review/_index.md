@@ -116,6 +116,12 @@ The agenda for this meeting is set in advance and anyone can contribute topics. 
 
 This meeting is focused on collaboration between UX and PM, though all are welcome to attend and contribute.
 
+### Async standup
+
+{{% include "includes/engineering/create-async-standup.md" %}}
+
+Our team is encouraged to post links to their deliverable issues or merge requests when they are mentioned in relation to the second question. This helps other team members to understand what others are working on, and in the case that they come across something similar in the future, they have a good reference point.
+
 ## Working with product
 
 Weekly calls between the product manager and engineering managers (frontend and backend) are listed in the "Code Review Group" calendar. Everyone is welcome to join and these calls are used to discuss any roadblocks, concerns, status updates, deliverables, or other thoughts that impact the group. Monthly calls occurs under the same calendar where the entire group is encouraged to join, in order to highlight accomplishments/improvements, discuss future iterations, review retrospective concerns and action items, and any other general items that impact the group.
@@ -135,12 +141,6 @@ Since we support such a large feature set, our team often reviews community cont
 #### Tips and Tricks
 
 For tips, tricks, or quick shell scripts that aren't "ready" or sufficient enough to add to our developer documentation or handbook, we use [the Create stage wiki](https://gitlab.com/groups/gitlab-com/create-stage/-/wikis/home).
-
-### Async standup
-
-{{% include "includes/engineering/create-async-standup.md" %}}
-
-Our team is encouraged to post links to their deliverable issues or merge requests when they are mentioned in relation to the second question. This helps other team members to understand what others are working on, and in the case that they come across something similar in the future, they have a good reference point.
 
 ### Retrospectives
 
