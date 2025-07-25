@@ -23,7 +23,7 @@ Depending on the context here are the most appropriate ways to reach out to the 
 ## What we're working on
 
 Right now, we're working on the first iteration of the Workflow Catalog (the MVP).
-You can track this work in the [MVP Epic](https://gitlab.com/groups/gitlab-org/-/epics/17989).
+You can track this work in the [MVP epic](https://gitlab.com/groups/gitlab-org/-/epics/17989).
 
 ## How we work
 
@@ -41,7 +41,7 @@ When working on a large project, we'll split it into epics and issues.
 The Directly Responsible Individual (DRI) for each epic serves as the single point of accountability for that domain.
 The DRI doesn't necessarily do all the work, but owns the success of their epic.
 
-DRI Responsibilities:
+DRI responsibilities:
 
 1. Answer questions about epic status, scope, and technical decisions
 2. Maintain accurate epic and issue descriptions
