@@ -7,26 +7,29 @@ toc_hide: true
 
 ## Summary
 
-This document outlines the design for OAuth applications within GitLab's Organizations and Protocells architecture. The proposed changes scope all OAuth applications to Organizations.
+This document outlines the design for OAuth applications within GitLab Organizations. The proposed changes scope OAuth applications to Organizations.
 
 ## Problem Statement
 
-Currently, all OAuth applications in GitLab are available instance-wide, regardless of whether they are instance-owned, user-owned, or group-owned. With the introduction of Organizations and Protocells, we need to:
+OAuth applications allow third-party applications to securely access resources associated with a GitLab user.
+OAuth applications can be created at different levels: instance-owned, user-owned, and group-owned.
+However, this is only for management purposes — all OAuth applications can authenticate users for the entire instance.
+
+With the addition of GitLab Organizations we will:
 
 1. Enable organization-scoped OAuth applications for better security and tenant isolation
 1. Support future architectural changes including Cells and Authentication architecture improvements
 
-## Current State
+The data flow for OAuth applications is detailed in the following documentation:
 
-### Existing OAuth Application Scopes
+[OAuth 2.0 identity provider API](https://docs.gitlab.com/ee/api/oauth2)
+[GitLab as an OpenID Connect identity provider](https://docs.gitlab.com/ee/integration/openid_connect_provider.html)
+
+### Existing OAuth Applications
 
 - **Instance-owned applications**: Created by administrators, available to all instance users
 - **User-owned applications**: Created by individual users, available to all instance users
 - **Group-owned applications**: Created within groups, available to all instance users
-
-**Key limitation**: Despite different ownership models, all applications are globally accessible to all users across the entire GitLab instance.
-
-## Proposed Solution
 
 ### Organization-Scoped OAuth Applications
 
@@ -38,7 +41,7 @@ Currently, all OAuth applications in GitLab are available instance-wide, regardl
 
 Paths for the default organization will remain global. All other applications endpoints will be scoped to Organization.
 By ensuring that all relevant paths are scoped under the same base path (`/o/my-org/`) we ensure the widest compatibility
-with third-party integrators who may have a single "Base URL" or "Base Path" configuration.
+with third-party integrations that may have a single "Base URL" or "Base Path" configuration.
 
 | Existing path                                                            | Proposed path                                                                                                |
 |--------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
@@ -48,8 +51,5 @@ with third-party integrators who may have a single "Base URL" or "Base Path" con
 
 #### Non-goals
 
-- Creating a solution for backward-compatible, instance-wide/cells-wide Applications.
-  - Users who rely on current GitLab.com OAuth applications will be unable to migrate to an Organization.
-  - Groups, projects or users that have created OAuth applications will only be able to migrate to an Organization if they only intend to authenticate users within their Organization.
-  - Third-party integrations that support GitLab self-managed installations will likely support GitLab.com Organization-scoped OAuth applications.
-  - This may be solved in future iterations or through Auth architecture efforts.
+- Creating a solution for backward-compatible, instance-wide, cross-Organization, cross-Cell applications. These concerns may be solved for Cells but is out of scope for this document.
+- Describing a solution for GitLab as an authentication service provider, for example, with OmniAuth.
