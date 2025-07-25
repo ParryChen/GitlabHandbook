@@ -134,7 +134,7 @@ This pattern applies broadly to other analytical needs across GitLab:
 
 ### Architectural Components
 
-![Overview of the components](/images/handbook/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/PG_Siphon_NATS.png)
+![Overview of the components](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/PG_Siphon_NATS.png)
 
 #### 1. Data Ingestion with Siphon
 
