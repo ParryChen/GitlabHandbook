@@ -156,17 +156,16 @@ Note that consumers will ignore the columns from the events that they don't know
 
 **Pattern**: Transform normalized data into analytics-optimized structure
 
-As the schema in ClickHouse are identical to Postgres version at first, we often need to move the data via materialized views to a more de-normalized and analytics friendly schema.
+As the schema in ClickHouse are identical to Postgres version at first, we often need to move the data via [materialized views](https://clickhouse.com/docs/materialized-view/incremental-materialized-view) to a more de-normalized and analytics friendly schema.
 
-Strict definitions will depend on the underlying schema but we have compiled few optimizations for improved reference lookups via filters like namespaces and projects.
+Materialized View Strategy:
+1. Raw Data Tables: Direct replicas from PostgreSQL maintain referential integrity
+2. Denormalized Views: Join related tables into analysis-friendly structures
+3. Aggregated Views: Pre-compute common metrics and time-series data
 
-<!-- TODO: edit the following and add the list of optimizations like hierarchical path optimization -->
+Key thing to note about the [materialized views](https://clickhouse.com/docs/materialized-view/incremental-materialized-view) here is that they should be think of as insert triggers which only operate on the incoming block of data on which they are defined.
 
-**Materialized View Strategy:**
-1. **Raw Data Tables**: Direct replicas from PostgreSQL maintain referential integrity
-2. **Denormalized Views**: Join related tables into analysis-friendly structures
-3. **Aggregated Views**: Pre-compute common metrics and time-series data
-4. **Incremental Updates**: Use ClickHouse's incremental materialized views for efficiency
+Specific definitions will depend on the underlying schema but we have compiled few optimizations for improved reference lookups via filters like namespaces and projects.
 
 First of these optimization is **improved hierarchical lookup** for gitlab data like merge requests, issues, vulerabilities etc. See this [blueprint]() for more details.
 
@@ -177,6 +176,76 @@ For example `traversal_path='1/9970/55154808/95754906/'` for [Siphon]() project.
 A concrete example of filtering issues down to a particular user:
 
 ```sql
+CREATE TABLE namespace_traversal_paths(
+  `id` Int64 DEFAULT 0,
+  `traversal_path` String DEFAULT '0/',
+  `version` DateTime64(6, 'UTC') DEFAULT now(),
+  `deleted` Bool DEFAULT false
+)
+ENGINE = ReplacingMergeTree(version, deleted)
+ORDER BY id
+SETTINGS index_granularity = 512; -- optimize single-row value lookups
+
+CREATE MATERIALIZED VIEW namespace_traversal_paths_mv TO namespace_traversal_paths
+(
+    `id` Int64,
+    `traversal_path` String,
+    `version` DateTime64(6, 'UTC'),
+    `deleted` Bool
+)
+AS SELECT
+    id,
+    -- concat organization_id and the traversal_ids array
+    if(length(traversal_ids) = 0, concat(toString(ifNull(organization_id, 0)), '/'), concat(toString(ifNull(organization_id, 0)), '/', arrayStringConcat(traversal_ids, '/'), '/')) AS traversal_path,
+    _siphon_replicated_at AS version,
+    _siphon_deleted AS deleted
+FROM gitlab_clickhouse_development.siphon_namespaces
+
+CREATE TABLE IF NOT EXISTS hierarchy_issues
+(
+        traversal_path String,
+        id Int64,
+        title Nullable(String),
+        author_id Nullable(Int64),
+        ...
+        version DateTime64(6, 'UTC') DEFAULT now(),
+        deleted Bool DEFAULT FALSE
+)
+ENGINE = ReplacingMergeTree(version, deleted)
+PRIMARY KEY (traversal_path, id);
+
+CREATE MATERIALIZED VIEW hierarchy_issues_mv TO hierarchy_issues
+AS WITH
+    cte AS
+    (
+        SELECT *
+        FROM siphon_issues
+    ),
+    namespace_paths AS
+    (
+        -- look up `traversal_path` values
+        SELECT
+            id,
+            traversal_path
+        FROM namespace_traversal_paths
+        WHERE id IN (
+            SELECT DISTINCT namespace_id
+            FROM cte
+        )
+    )
+SELECT
+    -- handle the case where namespace_id is null
+    multiIf(cte.namespace_id != 0, namespace_paths.traversal_path, '0/') AS namespace_path,
+    cte.id Int64,
+    cte.title,
+    cte.author_id,
+    cte.project_id,
+    ...
+    cte._siphon_replicated_at AS version,
+    cte._siphon_deleted AS deleted
+FROM cte
+LEFT JOIN namespace_paths ON namespace_paths.id = cte.namespace_id
+
 SELECT *
 FROM hierarchy_issues
 WHERE
@@ -190,7 +259,7 @@ LIMIT 20;
 20 rows in set. Elapsed: 0.034 sec. Processed 780.83 thousand rows
 ```
 
-Additional optimization can be done to improve a particular lookup e.g. for `author_id`, by adding [data skipping indexes](link)
+Additional optimization can be done to improve a particular lookup e.g. for `author_id`, by adding [data skipping indexes](https://clickhouse.com/docs/optimize/skipping-indexes).
 
 ```sql
 ALTER TABLE hierarchy_issues ADD INDEX idx_author_id author_id TYPE set(1000) GRANULARITY 1;
@@ -203,8 +272,6 @@ This reduces the number of processed rows.
 ```
 
 <!-- TODO: Provide specific examples:
-- What are the key materialized views for internal analytics?
-- Show example SQL for creating these views
 - How do we handle late-arriving data?
 - What are the refresh strategies and performance characteristics?
 -->
