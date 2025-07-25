@@ -11,11 +11,11 @@ The Duo Workflow Service is Gitlab owned AI powered agentic platform providing L
 1. Duo Workflow Executor -  twin clients built with TypeScript and GO, that provides integration into external world for an AI agents operating at Duo Workflow Service. Executors both supply additional context information on AI agents demand, as well as takes actions on their behalf (eg: reading and writing files on local file system). Executors can be spawned either on a local user machine, or on a CI runner virtual machine.
 1. LSP (Language Server) - GitLab Language Server integrating Duo Workflow Executor (among other features) into IDEs
 
-The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) that defines a standardized way of integrating LLMs with external environment. Since its announcement plethora of official [MCP servers](https://github.com/modelcontextprotocol/servers?tab=readme-ov-file#%EF%B8%8F-official-integrations) has been built, which offer broad range of available intergration that AI agents can harness to increase their functionalities. Understanding improtance of MCP Duo Workflow engineers has already started pilot implementaitons ([1](https://gitlab.com/gitlab-org/gitlab/-/issues/519938), [2](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp/-/merge_requests/1764/), [3](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/2611/)) for integration of MCP support with Duo Workflow platform.
+The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) defines a standardized way of integrating LLMs with external services. Since its inception, many official [MCP servers](https://github.com/modelcontextprotocol/servers?tab=readme-ov-file#%EF%B8%8F-official-integrations) have been built. AI Agents can use these servers to increase their effectiveness. Understanding the importance of MCP, Duo Workflow engineers have already started pilot implementations ([1](https://gitlab.com/gitlab-org/gitlab/-/issues/519938), [2](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp/-/merge_requests/1764/), [3](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/merge_requests/2611/)) for integration of MCP support within Duo Workflow platform.
 
-## Promblem
+## Problem
 
-Due to the fact that Duo Workflow has been designed and built prior to introcuditon of MCP, it core integrations (including GitLab API, local filesystem, and terminal access) do not follow MCP protocol, creating disparity between GitLab owned Duo Workflow integrations, and external MCP servers. This situation increase complexity of resulting system, causing higher maintainance burden, and increase risk of defects.
+Duo Workflow was designed prior to introduction of MCP. As a result, its core integrations (including GitLab API, local filesystem, and terminal access) do not follow MCP protocol. This creates disparity between GitLab owned Duo Workflow integrations and external MCP servers. Supporting MCP and non-MCP integrations results in a system that is more expensive to maintain and more likely to be error-prone.
 
 ## Proposal
 
@@ -29,7 +29,7 @@ Convert GitLab owned Duo Workflow integrations built into Executors into MCP ser
 ### Implementation
 
 
-Tools that integrates with environment external to Duo Workflow service should being implemented as stand alone MCP servers.
+Tools that integrate with environment external to Duo Workflow service should being implemented as stand alone MCP servers.
 Those MCP servers can group different tools into packages when it is reasonbale and practical, for example: all tools that interact with a local file system could be 
 implemented as a single _file system_ MCP Server.
 
@@ -39,7 +39,7 @@ implemented as a single _file system_ MCP Server.
 
 1. Developers assigning requested tools to agents during a graph implementation via `Toolset`s
 2. Users define available tools buckets via agent privileges
-3. Users defnie pre approved tools buckets via pre approved agent privileges
+3. Users define pre[approved tools buckets through pre-approved agent privileges
 4. Workflow at runtime intersect sets of tools that are being defined by agent privileges with requested agent's `Toolset`s to constitue resulting `Toolset`
 5. The resulting `Toolset` is being split between pre approved tools allow list, and all other tools
 6. Tools from pre approved allowlist are being skipped when resolving tool approval requirements
