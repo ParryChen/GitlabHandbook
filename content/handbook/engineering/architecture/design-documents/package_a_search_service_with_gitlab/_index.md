@@ -97,7 +97,7 @@ For the initial implementation, we will propose to include a search service with
 
 1. **Packaging method considerations**:
    - For Omnibus: Include as a new optional [metapackage](https://gitlab.com/groups/gitlab-org/distribution/-/epics/74)
-   - For Kubernetes: Build custom Helm charts
+   - For Kubernetes: Build custom Helm charts, or consume community works
    - For Docker: Include in [gitlab/gitlab-ee Docker image](https://hub.docker.com/r/gitlab/gitlab-ee/)
    - For GET: Include as a configurable component (GET already supports OpenSearch)
    - Follow the progress of the [Self-Managed Basic and Advanced (SMB/SMA) blueprint](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/14414) as it impacts the technical approach.
