@@ -858,8 +858,7 @@ and resume the workflow.
 
 ### Overview
 
-Agent Platform supports dynamic model selection, allowing GitLab instances to configure AI models at the instance level.
-This feature reuses model selection logic from self hosted models, AI Gateway and supports both GitLab-hosted models and self-hosted OpenAI-compatible endpoints.
+Agent Platform supports dynamic model selection, allowing GitLab instances to configure AI models at the instance level. This feature reuses model selection logic from self-hosted model infrastructure and AI Gateway, supporting both GitLab-hosted models and self-hosted OpenAI-compatible endpoints. The model metadata is not exposed to users, making it safe to transmit sensitive data like API keys for self-hosted models.
 
 ### Architecture
 
@@ -868,6 +867,8 @@ The model selection feature consists of three key components:
 1. **Rails Model Metadata Service**: Extracts model configuration from instance-level `Ai::FeatureSetting`
 2. **Header Injection**: Passes model metadata via `x-gitlab-self-hosted-models-metadata` header through Workhorse
 3. **Agent Platform Service Integration**: Intercepts headers and configures LLM requests accordingly
+
+This architecture ensures that self-hosted model metadata (including API keys) is not exposed to users, making it safe to transmit sensitive authentication data between services.
 
 #### Rails Architecture
 
@@ -892,29 +893,33 @@ graph TD
 ```mermaid
 sequenceDiagram
     participant User
-    participant Rails as GitLab Rails
     participant WH as Workhorse
+    participant Rails as GitLab Rails
     participant AP as Agent Platform Service
     participant LLM as LLM Provider
 
-    User->>Rails: Agent Platform Request
-    Rails->>Rails: Check feature flag
+    User->>WH: Establish WebSocket connection
+    WH->>Rails: Auth HTTP request to /ws endpoint
+    Rails->>Rails: Check feature flag & query Ai::FeatureSetting
 
     alt Model Selection Enabled
-        Rails->>Rails: Query Ai::FeatureSetting
         Rails->>Rails: Generate model metadata JSON
-        Rails->>Rails: Add x-gitlab-self-hosted-models-metadata header
+        Rails->>WH: Return headers with x-gitlab-self-hosted-models-metadata
+    else
+        Rails->>WH: Return standard auth headers
     end
 
-    Rails->>WH: Request with headers
-    WH->>AP: gRPC with model metadata header
-    AP->>AP: Extract & parse model metadata
-    AP->>AP: Configure LLM client
-    AP->>LLM: Request with selected model
-    LLM-->>AP: Response
-    AP-->>WH: Agent response
-    WH-->>Rails: Response
-    Rails-->>User: Final response
+    WH->>AP: Establish gRPC connection with model metadata
+    AP->>AP: Extract & configure model from headers
+
+    loop Agent Platform Communication
+        User->>WH: WebSocket message
+        WH->>AP: Proxy to gRPC
+        AP->>LLM: Request with selected model
+        LLM-->>AP: Response
+        AP-->>WH: gRPC response
+        WH-->>User: WebSocket message
+    end
 ```
 
 #### Model Configuration
