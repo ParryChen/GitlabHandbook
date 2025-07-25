@@ -143,24 +143,21 @@ This pattern applies broadly to other analytical needs across GitLab:
 
 ### Architectural Components
 
+![Overview of the components](/images/handbook/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/PG_Siphon_NATS.png)
+
 #### 1. Data Ingestion with Siphon
 
-**Pattern**: Selective table replication from PostgreSQL to ClickHouse via NATS streams
+**Pattern**: Selective table replication from PostgreSQL to ClickHouse via Siphon and NATS streams
 
-```
-PostgreSQL → Siphon → NATS → ClickHouse Consumer → ClickHouse Tables
-```
-
-<!-- **Implementation Details:** TODO: adjust heading-->
-- Siphon replicates specific tables (`issues`, `merge_requests`, `issue_assignees`, `label_links`, `audit_events`) to dedicated NATS subjects
-- Each replicated table maps to a corresponding ClickHouse table with an identical schema
+- Siphon replicates specific tables data (`issues`, `merge_requests`, `issue_assignees`, `label_links`, `audit_events`) as Logical Replication (LR) Events to dedicated NATS subjects
 - NATS provides ordering guarantees and durability for change events
-- ClickHouse consumer handle batching and error recovery
+- Each replicated table maps to a corresponding ClickHouse table with an identical schema
+- ClickHouse consumer reads the LR events from NATS and converts them into applicable rows which are inserted in batches
+
+Note that consumers will ignore the columns from the events that they don't know about so it is important to keep the clickhouse schema in sync. See this [decision](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/decisions/009_downstream_db_schema_management.md?ref_type=heads) for more details.
 
 <!-- TODO: Add details about:
-- Which specific tables are we replicating for internal analytics?
 - How do we handle schema migrations?
-- What are the NATS subject naming conventions?
 - Error handling and dead letter queue strategies?
 -->
 
