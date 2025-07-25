@@ -108,12 +108,12 @@ As with using pytest for testing, we use python logging for logging, with the sa
 ### Secure
 
 Everything we build should be secure, which means we implement the best security practices and resources available to us, which include, but are not limited to.
+
 - Each pipeline has it's own access granted at the source, stored in our secure vaults.
 - Snowflake Authentication are done through [key-pair](https://docs.snowflake.com/en/user-guide/key-pair-auth)
 - Secrets are always[masked and hidden in CI](https://docs.gitlab.com/ci/variables/#hide-a-cicd-variable)
 - Service account users are [typed as such](https://docs.snowflake.com/en/user-guide/admin-user-management#types-of-users) and restriced with a [network policy](https://docs.snowflake.com/en/user-guide/network-policies)
 - Accessed only by approved parties with special attention to [SAFE Framework](/handbook/legal/safe-framework/) and [Data Classification Standards](/handbook/security/standards/data-classification-standard/) and governed by [Snowflake Object Tagging](https://docs.snowflake.com/en/user-guide/object-tagging/introduction). 
-
 
 ### Performant
 
@@ -148,8 +148,8 @@ Though often done in subsequent iterations of a pipeline, as we did with Postgre
 This page is prescriptive and we hope generally descriptive as well. The following is our plan to bring our legacy pipelines into alignment with this strategy.
 
 1. Deprecate redundant solutions
-  * Meltano 
-  * Stitch 
+  1. Meltano 
+  1. Stitch 
 1. Standardize Development and Staging Environments
 1. Simplify Existing critical pipelines for easier contributions
 1. Implement Self-Healing for pipelines with frequent errors and outages
