@@ -526,6 +526,7 @@ groups called [gl-demo-premium-plan-stage](https://gitlab.com/gl-demo-premium-pl
 [gl-demo-ultimate-plan-stage](https://gitlab.com/gl-demo-ultimate-plan-stage).
 
 We're using these rollout issues:
+
 1. `work_item_status_feature_flag` [rollout issue](https://gitlab.com/gitlab-org/gitlab/-/issues/521286).
 1. `work_item_status_mvc2` [rollout issue](https://gitlab.com/gitlab-org/gitlab/-/issues/555531).
 
