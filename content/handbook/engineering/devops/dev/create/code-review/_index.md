@@ -40,6 +40,10 @@ For more urgent items, feel free to use [#g_create_code_review](https://gitlab.s
 
 [Take a look at the features we support per category here.](/handbook/product/categories/features/#code-review)
 
+### Workflow labels
+
+{{% engineering/workflow-labels "group::code review" %}}
+
 ## Metrics of success
 
 The metrics by which we measure the success of the Code Review category are aligned with our goals for code review, specifically ease of use, love-ability, and efficiency.
@@ -135,10 +139,6 @@ For tips, tricks, or quick shell scripts that aren't "ready" or sufficient enoug
 ### Middle of milestone check-in
 
 {{% include "includes/engineering/midmilestone.md" %}}
-
-### Workflow labels
-
-{{% engineering/workflow-labels "group::code review" %}}
 
 ### Async standup
 
