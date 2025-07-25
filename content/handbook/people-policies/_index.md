@@ -4,6 +4,8 @@ description: "GitLab's People policies support all GitLab team members and ensur
 controlled_document: true
 ---
 
+<!-- markdownlint-disable MD049 -->
+
 ## Purpose
 
 All of the policies listed below are important for GitLab team members to read and understand as they deal with people benefits, entity specific issues, and procedures and requirements of the company. If you have any questions around the internal policies, please reach out to People Operations via HelpLab.
@@ -57,6 +59,7 @@ GitLab (“The Company”) complies with all applicable laws, which make it unla
 A reasonable accommodation (or reasonable adjustment) refers to any change or modification made to the work environment, job duties, or application process that enables a qualified individual with a disability to perform the essential functions of their job.
 
 These accommodations are implemented unless they would:
+
 - Create an undue hardship or disproportionate burden for the company
 - Pose a direct threat to health or safety
 - Conflict with local legal requirements*
