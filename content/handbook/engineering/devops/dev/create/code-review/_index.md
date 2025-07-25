@@ -108,7 +108,7 @@ We record our meetings and upload them to the [Create Code Review Playlist](http
 
 #### Code Review Weekly
 
-This is a chance for all members of the Code Review Group to meet to discuss current priorities, blockers, planning, and discuss the [middle of milestone check-in](#middle-of-milestone-check-in).
+This is a chance for all members of the Code Review Group to meet to discuss current priorities, blockers, planning.
 
 The agenda for this meeting is set in advance and anyone can contribute topics. If there are no items on the agenda 30 minutes before the meeting is scheduled to start, we cancel the meeting.
 
@@ -118,7 +118,7 @@ This meeting is focused on collaboration between UX and PM, though all are welco
 
 ## Working with product
 
-Weekly calls between the product manager and engineering managers (frontend and backend) are listed in the "Code Review Group" calendar. Everyone is welcome to join and these calls are used to discuss any roadblocks, concerns, status updates, deliverables, or other thoughts that impact the group. Every 2 weeks (in the middle of a release), a [mid-milestone check-in](#middle-of-milestone-check-in) occurs, to report on the current status of ~"Deliverable"s. Monthly calls occurs under the same calendar where the entire group is encouraged to join, in order to highlight accomplishments/improvements, discuss future iterations, review retrospective concerns and action items, and any other general items that impact the group.
+Weekly calls between the product manager and engineering managers (frontend and backend) are listed in the "Code Review Group" calendar. Everyone is welcome to join and these calls are used to discuss any roadblocks, concerns, status updates, deliverables, or other thoughts that impact the group. Monthly calls occurs under the same calendar where the entire group is encouraged to join, in order to highlight accomplishments/improvements, discuss future iterations, review retrospective concerns and action items, and any other general items that impact the group.
 
 ### Collaborating with other counter parts
 
@@ -135,10 +135,6 @@ Since we support such a large feature set, our team often reviews community cont
 #### Tips and Tricks
 
 For tips, tricks, or quick shell scripts that aren't "ready" or sufficient enough to add to our developer documentation or handbook, we use [the Create stage wiki](https://gitlab.com/groups/gitlab-com/create-stage/-/wikis/home).
-
-### Middle of milestone check-in
-
-{{% include "includes/engineering/midmilestone.md" %}}
 
 ### Async standup
 
