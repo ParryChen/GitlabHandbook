@@ -122,6 +122,24 @@ This meeting is focused on collaboration between UX and PM, though all are welco
 
 Our team is encouraged to post links to their deliverable issues or merge requests when they are mentioned in relation to the second question. This helps other team members to understand what others are working on, and in the case that they come across something similar in the future, they have a good reference point.
 
+### Retrospectives
+
+We have 1 regularly scheduled "Per Milestone" retrospective, and can have ad-hoc "Per Feature" retrospectives more focused at analyzing a specific case, usually looking into the Iteration approach.
+
+#### Per Milestone
+
+{{% engineering/create-retrospectives group-label="Code Review" group-slug="code-review" %}}
+
+#### Per Project
+
+If a particular issue, feature, or other sort of project turns into a particularly useful learning experience, we may hold a synchronous or asynchronous retrospective to learn from it. If you feel like something you're working on deserves a retrospective:
+
+1. [Create an issue](https://gitlab.com/gl-retrospectives/create-stage/code-review/issues) explaining why you want to have a retrospective and indicate whether this should be synchronous or asynchronous
+1. Include your EM and anyone else who should be involved (PM, counterparts, etc)
+1. Coordinate a synchronous meeting if applicable
+
+All feedback from the retrospective should ultimately end up in the issue for reference purposes.
+
 ## Working with product
 
 Weekly calls between the product manager and engineering managers (frontend and backend) are listed in the "Code Review Group" calendar. Everyone is welcome to join and these calls are used to discuss any roadblocks, concerns, status updates, deliverables, or other thoughts that impact the group. Monthly calls occurs under the same calendar where the entire group is encouraged to join, in order to highlight accomplishments/improvements, discuss future iterations, review retrospective concerns and action items, and any other general items that impact the group.
@@ -141,24 +159,6 @@ Since we support such a large feature set, our team often reviews community cont
 #### Tips and Tricks
 
 For tips, tricks, or quick shell scripts that aren't "ready" or sufficient enough to add to our developer documentation or handbook, we use [the Create stage wiki](https://gitlab.com/groups/gitlab-com/create-stage/-/wikis/home).
-
-### Retrospectives
-
-We have 1 regularly scheduled "Per Milestone" retrospective, and can have ad-hoc "Per Feature" retrospectives more focused at analyzing a specific case, usually looking into the Iteration approach.
-
-#### Per Milestone
-
-{{% engineering/create-retrospectives group-label="Code Review" group-slug="code-review" %}}
-
-#### Per Project
-
-If a particular issue, feature, or other sort of project turns into a particularly useful learning experience, we may hold a synchronous or asynchronous retrospective to learn from it. If you feel like something you're working on deserves a retrospective:
-
-1. [Create an issue](https://gitlab.com/gl-retrospectives/create-stage/code-review/issues) explaining why you want to have a retrospective and indicate whether this should be synchronous or asynchronous
-1. Include your EM and anyone else who should be involved (PM, counterparts, etc)
-1. Coordinate a synchronous meeting if applicable
-
-All feedback from the retrospective should ultimately end up in the issue for reference purposes.
 
 ## Merge Request Report Widgets shared responsibility
 
