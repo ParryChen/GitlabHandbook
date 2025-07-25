@@ -17,6 +17,7 @@ Consider providing training material to confirm that participants are subject ma
 The recommendation is to create three groups of team members: AMER, EMEA and APAC
 
 For example, the Tier 1 EOC rotation uses the following times for shifts (all times UTC):
+
 - EMEA 07:00 to 15:00
 - AMER 15:00 to 23:00
 - APAC 23:00 to 07:00
@@ -30,6 +31,7 @@ Use the [team onboarding template](https://gitlab.com/gitlab-com/gl-infra/produc
 Consider what should happen if the on-call team member does not respond to a page.
 
 Options include:
+
 1. Setting the page to round-robin all team members after 15 minuntes
 2. Creating an escalation schedule of a smaller group
 3. Creating a shared escalation schedule consisting of rotation leaders
