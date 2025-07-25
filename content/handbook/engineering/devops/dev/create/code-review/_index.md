@@ -100,19 +100,19 @@ It can be hard to figure out where to get started, so here's a handy list of pla
 1. [Performance](https://gitlab.com/gitlab-org/gitlab/-/boards/706619?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=group%3A%3Acode%20review&label_name[]=performance) and [Performance Refinement](https://gitlab.com/gitlab-org/gitlab/-/boards/706619?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=group%3A%3Acode%20review&label_name[]=performance-refinement) issues
 1. [Easy wins](https://gitlab.com/gitlab-org/gitlab/-/issues?scope=all&utf8=%E2%9C%93&state=opened&label_name[]=group%3A%3Acode%20review&label_name[]=%F0%9F%8D%8E)
 
-### Meetings
+## Meetings
 
 Whenever possible, we prefer to communicate asynchronously using issues, merge requests, and Slack. However, face-to-face meetings are useful to establish personal connection and to address items that would be more efficiently discussed synchronously such as blockers.
 
 We record our meetings and upload them to the [Create Code Review Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KpxYDEB9t5231bq775u_Ia3) on GitLab Unfiltered.
 
-#### Code Review Weekly
+### Code Review Weekly
 
 This is a chance for all members of the Code Review Group to meet to discuss current priorities, blockers, planning.
 
 The agenda for this meeting is set in advance and anyone can contribute topics. If there are no items on the agenda 30 minutes before the meeting is scheduled to start, we cancel the meeting.
 
-#### Code Review UX Sync
+### Code Review UX Sync
 
 This meeting is focused on collaboration between UX and PM, though all are welcome to attend and contribute.
 
