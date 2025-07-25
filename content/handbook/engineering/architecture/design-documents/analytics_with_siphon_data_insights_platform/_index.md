@@ -83,15 +83,6 @@ proven blueprints for building scalable analytical workloads.
 
 ## Proposal
 <!--
-This is where we get down to the specifics of what the proposal actually is,
-but keep it simple!  This should have enough detail that reviewers can
-understand exactly what you're proposing, but should not include things like
-API designs or implementation. The "Design Details" section below is for the
-real nitty-gritty.
-
-You might want to consider including the pros and cons of the proposed solution so that they can be
-compared with the pros and cons of alternatives.
-
 concrete writing Blocks:
 * start with laying down internal Analytics use case, define it first
 * _maybe_ drawing parrallels with other use cases
@@ -163,13 +154,53 @@ Note that consumers will ignore the columns from the events that they don't know
 
 #### 2. Analytics-Optimized Storage with Materialized Views
 
-**Pattern**: Transform normalized operational data into analytics-optimized structures
+**Pattern**: Transform normalized data into analytics-optimized structure
+
+As the schema in ClickHouse are identical to Postgres version at first, we often need to move the data via materialized views to a more de-normalized and analytics friendly schema.
+
+Strict definitions will depend on the underlying schema but we have compiled few optimizations for improved reference lookups via filters like namespaces and projects.
+
+<!-- TODO: edit the following and add the list of optimizations like hierarchical path optimization -->
 
 **Materialized View Strategy:**
 1. **Raw Data Tables**: Direct replicas from PostgreSQL maintain referential integrity
 2. **Denormalized Views**: Join related tables into analysis-friendly structures
 3. **Aggregated Views**: Pre-compute common metrics and time-series data
 4. **Incremental Updates**: Use ClickHouse's incremental materialized views for efficiency
+
+First of these optimization is **improved hierarchical lookup** for gitlab data like merge requests, issues, vulerabilities etc. See this [blueprint]() for more details.
+
+In short each row is attached with a `traversal_path`  which contains all ancestors for the given namespace record. This improves lookups for specific projects, namespaces or groups significantly.
+
+For example `traversal_path='1/9970/55154808/95754906/'` for [Siphon]() project.
+
+A concrete example of filtering issues down to a particular user:
+
+```sql
+SELECT *
+FROM hierarchy_issues
+WHERE
+  startsWith(traversal_path, '1/9970/') AND
+  author_id = 4156052
+ORDER BY created_at, id
+LIMIT 20;
+```
+
+```plaintext
+20 rows in set. Elapsed: 0.034 sec. Processed 780.83 thousand rows
+```
+
+Additional optimization can be done to improve a particular lookup e.g. for `author_id`, by adding [data skipping indexes](link)
+
+```sql
+ALTER TABLE hierarchy_issues ADD INDEX idx_author_id author_id TYPE set(1000) GRANULARITY 1;
+```
+
+This reduces the number of processed rows.
+
+```plaintext
+20 rows in set. Elapsed: 0.022 sec. Processed 421.14 thousand rows
+```
 
 <!-- TODO: Provide specific examples:
 - What are the key materialized views for internal analytics?
