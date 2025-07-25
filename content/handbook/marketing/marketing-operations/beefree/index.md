@@ -36,7 +36,7 @@ Due to a confirmed internal bug in BeeFree affecting button rendering in Outlook
 1. Drag an HTML block onto your canvas
 2. Insert this code:
 
-```
+```html
 <table border="0" cellspacing="0" cellpadding="0" width="100%" style="text-align: left;">
   <tr>
     <td style="padding-left: 25px; padding-top: 10px; text-align: left;">
