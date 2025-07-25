@@ -34,7 +34,7 @@ management.
 
 ## Timeline & status updates
 
-1. Custom Status is the Plan Stage's highest priority in FY26Q2, and we successfully delivered the General Availability release in the 18.2 milestone.
+1. Custom Status was the Plan Stage's highest priority in FY26Q2, and we successfully delivered the General Availability release in the `18.2` milestone.
 1. The team is currently working on the MVC2 release which is scheduled for the `18.5` milestone.
 1. Status updates can be derived from the [custom statuses epic](https://gitlab.com/groups/gitlab-org/-/epics/5099)
    and the iteration child epics.
