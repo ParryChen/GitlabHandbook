@@ -32,6 +32,8 @@ The Code Review group is responsible for the following product categories:
 
 ## Work
 
+### How we work
+
 In general, we use the standard GitLab [engineering workflow](/handbook/engineering/workflow/). To get in touch with the Create:Code Review team, it's best to create an issue in the relevant project (typically [GitLab](https://gitlab.com/gitlab-org/gitlab)) and add the `~"group::code review"` label, along with any other appropriate labels (`~devops::create`, `~section::dev`). Then, feel free to ping the relevant Product Manager and/or Engineering Manager as listed above.
 
 For more urgent items, feel free to use [#g_create_code_review](https://gitlab.slack.com/archives/g_create_code-review) on Slack.
