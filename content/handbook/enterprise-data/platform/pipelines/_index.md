@@ -112,7 +112,7 @@ Everything we build should be secure, which means we implement the best security
 - Snowflake Authentication are done through [key-pair](https://docs.snowflake.com/en/user-guide/key-pair-auth)
 - Secrets are always[masked and hidden in CI](https://docs.gitlab.com/ci/variables/#hide-a-cicd-variable)
 - Service account users are [typed as such](https://docs.snowflake.com/en/user-guide/admin-user-management#types-of-users) and restriced with a [network policy](https://docs.snowflake.com/en/user-guide/network-policies)
-- Accessed only by approved parties with special attention to [SAFE Framework](https://handbook.gitlab.com/handbook/legal/safe-framework/) and [Data Classification Standards](handbook/security/standards/data-classification-standard/). 
+- Accessed only by approved parties with special attention to [SAFE Framework](https://handbook.gitlab.com/handbook/legal/safe-framework/) and [Data Classification Standards](handbook/security/standards/data-classification-standard/) and governed by [Snowflake Object Tagging](https://docs.snowflake.com/en/user-guide/object-tagging/introduction). 
 
 
 ### Performant
