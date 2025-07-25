@@ -1,5 +1,5 @@
 ---
-title: "Work Items Custom Status"
+title: "Configurable Work Item Statuses"
 status: ongoing
 creation-date: "2025-02-25"
 authors: [ "@msaleiko" ]
