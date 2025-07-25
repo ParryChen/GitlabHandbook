@@ -140,7 +140,9 @@ If a particular issue, feature, or other sort of project turns into a particular
 
 All feedback from the retrospective should ultimately end up in the issue for reference purposes.
 
-## Working with product
+## Collaboration
+
+### Working with product
 
 Weekly calls between the product manager and engineering managers (frontend and backend) are listed in the "Code Review Group" calendar. Everyone is welcome to join and these calls are used to discuss any roadblocks, concerns, status updates, deliverables, or other thoughts that impact the group. Monthly calls occurs under the same calendar where the entire group is encouraged to join, in order to highlight accomplishments/improvements, discuss future iterations, review retrospective concerns and action items, and any other general items that impact the group.
 
