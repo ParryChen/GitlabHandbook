@@ -28,6 +28,27 @@ Prerequisites:
 - Search for firebox license key from 1password. 
 
 
+## Setting up the Gitlab AI Gateway
+
+Following is a summary from the how to configure the [Gitlab AI Gateway](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/gitlab_ai_gateway.md):
+
+- In the gdk folder run `gdk rake setup_ai_gateway`
+
+The prompts are:
+
+1. Enter your Anthropic API key: The key you enter will be used to authenticate requests to Anthropic's AI services. It's essential for accessing their API and using their AI models.
+1. Enter your Fireworks API key: The key you enter will be used to authenticate requests to Fireworks's API services. This key is currently available on 1Password, in the (Engineering) Folder, under the name (Fireworks development key)
+1. Set additional environment variables for debugging: It will set additional environment variables that provide more detailed logs and information, useful for troubleshooting and development.
+1. Enable AI Gateway in SaaS: Option to enable the AI Gateway in a SaaS configuration. Answer with (`Y`) it needs to run SASS mode. If you answer no (N), the GDK runs in self-managed mode.
+1. Enable hot reload: It will enable hot reloading, which allows the application to update in real-time as you make code changes, without requiring a full restart
+
+Once the install is done move to the `gdk/gitlab` and run the following commands:
+- `gdk config set duo_workflow.enabled true`
+- `gdk reconfigure`
+- `gdk restart duo-workflow-service rails`
+
+Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `A`I Gateway URL: http://127.0.0.1:5052 `. For debugging use  `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
+
 ### Step through execution chains
 
 If you want to see the code executed as part of a web or API request, an interactive debugger may be a useful tool. Here's how to [configure Pry & Thin](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/pry.md#using-thin)
