@@ -118,7 +118,6 @@ As part of reviewing and supporting the team activities, SA Managers should meet
 4. **Team Quarterly Enablements** aka Quarterlies: Highly recommended as a region to conduct a team quarterly enablement to conduct [deliberate practices](/handbook/solutions-architects/sa-manager/#deliberate-practice), conduct retros, allow for SAs to demonstrate great practices with each other, and invite others such as PS, partners, PMs to speak with the SAs
 5. **Team Retros**
 6. [**Quarterly Deliberate Practice**](/handbook/solutions-architects/sa-manager/#deliberate-practice)
-7. [**Quarterly cognitive bias training**](/handbook/solutions-architects/sa-manager/#cognitive-bias-sessions)
 
 ### Semi-Annually
 
