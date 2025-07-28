@@ -443,7 +443,7 @@ This is [relatively easy](https://docs.gitlab.com/charts/advanced/internal-tls/)
 outside of Kubernetes, but it does still require manual action.
 It would be valuable to investigate appropriate auto-configuration of TLS via an mTLS coordination service, but this
 should not be considered a blocking item, due to available existing documentation.
-Any option which is investigated *must* be evaluated by our security teams, and for usability within FIPS and FedRAMP environments.
+Any option which is investigated must be evaluated by our security teams, and for usability within FIPS and FedRAMP environments.
 
 #### Implement Service Disovery and mTLS Automation
 
