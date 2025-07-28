@@ -49,7 +49,7 @@ If you can't find what you're looking for, please ask in `#it_help`.
     - [Laptops](/handbook/security/corporate/end-user-services/laptop-management)
       - **New Laptops**
         - 👀 [Onboarding Hardware Ordering Guide](/handbook/security/corporate/end-user-services/laptop-management/laptop-ordering/)
-        - 👀 [Onboarding Software Setup Guide](/handbook/security/corporate/end-user-services/onboarding101/)
+        - 👀 [Onboarding Laptop Setup Guide](/handbook/security/corporate/end-user-services/onboarding101/)
         - 👀 [Apple macOS Setup Guide](/handbook/security/corporate/systems/macos/setup/)
         - [Linux Setup Guide](/handbook/security/corporate/systems/linux)
       - **Laptop Replacement and Repairs**
