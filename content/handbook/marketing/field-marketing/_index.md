@@ -1046,9 +1046,9 @@ The complete list of Marketing Channel Partners are identified in SFDC [here](ht
 | Region | FMM | ESM |
 | ------ | ------ | -------------- |
 | AMER FinServ| Beth Parker | Jay Bahar |
-| AMER Northeast and Southeast| Jonathan Santiago | Jay Bahar |
+| AMER Northeast and Southeast| Amy Moy | Jay Bahar |
 | AMER North and Canada | Julie Wyatt | Jay Bahar |
-| AMER West Coast | Amy Moy | Lisa Cartagena |
+| AMER West Coast | Em Liberato | Lisa Cartagena |
 | AMER Public Sector | Annatasia DeAngelis and Micaila Gardiner | David LaTour |
 | AMER LATAM | Amy Moy | Rodrigo Rios |
 | APJ APAC | Kate Baker and Catherine Chien | SJ Lim |
