@@ -72,7 +72,8 @@ If you have any questions or require assistance with completing an access review
 | **Red Data Systems** | Annual | All users with access to Red data systems |
 | **[SOX In-Scope Applications](https://gitlab.com/groups/gitlab-com/internal-audit/-/wikis/IT-General-Controls)** | Quarterly | All users - entitlement reviews |
 | **PCI In-Scope Applications** | Bi-Annual (6 months) | All entitlements/Account inactivity reviews |
-| **[External Certification Systems](https://handbook.gitlab.com/handbook/security/security-assurance/security-compliance/certifications/)** | Quarterly | Entitlement Reviews |
+| **[External Certification Systems](/handbook/security/security-assurance/security-compliance/certifications/)** | Quarterly | Entitlement Reviews |
+
 
 ### Access Removals
 
