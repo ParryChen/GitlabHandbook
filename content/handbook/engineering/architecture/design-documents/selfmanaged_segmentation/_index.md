@@ -30,7 +30,7 @@ Document statuses you can use:
 
 ## Summary
 
-This proposal recommends segmenting our current Self-Managed deployment offerings into two distinct tiers: Self-Managed Foundation (`SMF`) and Self-Managed Scaled (`SMS`),
+This proposal recommends segmenting our Self-Managed offerings into two distinct tiers of components: Self-Managed Foundation (`SMF`) and Self-Managed Scaled (`SMS`),
 and modifying the General Availability requirement so that features are not considered GA until they are available across all deployment options (SaaS, Dedicated, and Self-Managed Scaled).
 Launching new features on Self-Managed Foundation would become conditional upon the availability of required components within Foundation. We intend to significantly limit adding new components to Foundation that features might require.
 
@@ -45,9 +45,9 @@ Customers, paid or unpaid, expect the same simple, reliable experience they've a
 
 The current approach to adding components for consumption by Self-Managed customers is hindering the rate at which we can deliver features to our customers.
 This is made clear by the current backlog of components that are yet to be supported by our current Omnibus + Cloud Native GitLab architecture.
-While we do not expect our components to expand indefinitely, the backlog is highly impacted by the complexity of the services which need to be configured, and the highly manual nature of configurations and inter-connections.
+While we do not expect our components list to expand indefinitely, the backlog is highly impacted by the complexity of the services which need to be configured, and the highly manual nature of configurations and inter-connections.
 We must consider what methods are available to us today which provide us a means to accelerate and unplug the backlog of inbound components in service of feature delivery.
-A strategic segmentation will enable us to deliver cutting-edge features to customers with modern infrastructure on SMS, while maintaining support for current customers with traditional deployment requirements through SMF.
+A strategic segmentation will enable us to deliver cutting-edge features to customers with modern infrastructure through SMS, while maintaining support for current customers with traditional deployment requirements through SMF.
 
 Throughout this proposal, we describe implementing a form of [Option 2: Prioritize/favour Hybrid Kubernetes Going Forward](https://docs.google.com/document/d/1f8Ty_AE9IX2cawkyCLsEy7DkjD9zIgcifN7yQBgs2Uo/edit?tab=t.0#bookmark=id.cke52h57bu0i)
 of the Cloud Native GitLab session from FY26 CTO Summit, while facilitating faster delivery through focused priority on cloud-native implementations of
@@ -76,7 +76,7 @@ These limitations and efficiency concerns have become a common focal point in cu
 GitLab.com has already demonstrated that cloud-native deployments enable scaling GitLab with significantly more efficiency.
 Our customers that are making use of the Reference Architectures in the Cloud Native Hybrid forms have experienced this first-hand.
 To service our customers of higher complexity and larger scale, we should focus our Premium/Ultimate feature releases to SMS, which is cloud-native first.
-To service our customers who continue to thrive with the Omnibus, we must continue to support them through SMF, while also providing evidence of the value-add SMS brings.
+To service our customers who continue to thrive with the Omnibus, we must continue to support them through Foundational components, while also providing evidence of the value-add Scaled components bring.
 Through SMS, we incentivise a conversion of all customers to fully cloud native architectures.
 
 ### Goals
@@ -95,7 +95,7 @@ In particular, this aims to:
 
 We aim to explicitly avoid:
 
-- Deprecating Premium/Ultimate GitLab running on Omnibus. This product will remain for the foreseeable future, and the only reason to revisit the existing functionality is to ensure that it can scale effectively. However, new optional SMS components, such as OpenBao and ClickHouse, would not be supported in Omnibus, only as cloud native components.
+- Deprecating Premium/Ultimate GitLab running on Omnibus. This product will remain for the foreseeable future, and the only reason to revisit the existing functionality is to ensure that it can scale effectively. However, new optional Scaled components, such as OpenBao and ClickHouse, would not be supported in Omnibus, only as cloud native components.
 - Forcibly converting traditional Omnibus into cloud native "under the hood". We would rather encourage consumers to expand their skillsets by incentivising internal transformation to cloud-native.
 - Unexpectedly increase customer infrastructure costs and consumption. We must communicate these changes well.
 - Alienate consumers of any kind, by forcing large architectural refactors upon them. We should rather show them the value of the shift to cloud-native instead.
@@ -111,18 +111,19 @@ We intend to keep those separate, as they are important but not directly impacte
 - Omnibus GitLab meta-packaging initiatives.
 - Per-component versioning, and tracking of aligned versions.
 - Discussions about new Premium/Ultimate components as separate paid SKUs are out of scope for this proposal.
+- Deciding on a particular method of deploying a Kubernetes cluster for a customer, or to require the customer to bring their own for OAK.
 
 ## Proposal
 
 The implementation of this segmentation has practical implications. We do not aim to enfoce
-cloud native deployments in order for SMS to have value. In order to address this concern,
+cloud native deployments in order for Scaled to have value. In order to address this concern,
 we must faciliate mixed environments, where the existing monolith provides services already
 present and can be attached to supplemental components deployed in Kubernetes. This would
-serve as a bridge between SMF and SMS, such that a customer can expand their existing SMF into
-an SMS capable environment by providing necessary platform access, and deploying the extended
-feature components.
+serve as a bridge between Foundation and Scaled, such that a customer can expand their existing
+Omnibus into an Scaled capable environment by providing necessary platform (kubernetes),
+and deploying the extended Scaled feature components into that.
 
-Segment the Self-Managed option into two distinct tiers:
+Segment the Self-Managed options into two distinct tiers of components, thus features:
 
 |    | Self-Managed Foundation (SMF) | Self-Managed Scaled (SMS) |
 | :- | :---------------------- | :-------------------------- |
@@ -134,7 +135,7 @@ Segment the Self-Managed option into two distinct tiers:
 
 It should be noted that no part of this proposal prevents features being added within existing components from being delivered to either tier.
 If a new feature requires no changes or additions to components, such as some combination of Rails, frontend, and Sidekiq jobs, there will be no blocking these rollouts.
-If a new component is required to be deployed in GitLab Core, then it will still be required to be included in Omnibus packaging, GET and Cloud Native GitLab.
+If a new component is required to be deployed in GitLab (Foundation component), then it will still be required to be included in Omnibus packaging, GET and Cloud Native GitLab.
 
 Here is an outline of a potential workflow for new features, considering an assumption that Runway can operate on Kubernetes for Self-Managed.
 Until that is possible, a similar flow will be described around the choices of "Premium only?" and "Stateless?", as applicable to SMF/SMS.
@@ -148,13 +149,13 @@ We explored several paths after the discussions of the FY26 CTO Summit, within [
 facilitated this proposal, presenting a plan to expect a single tenant Kubernetes cluster adjacent to an existing Omnibus.
 We believe that this pattern can form the basis of the Self-Managed Scaled for customers not yet operating their instances with cloud native patterns.
 
-Essentially, existing functionality and core features will be easily available to these customers in their current infrastructure design.
+Essentially, existing functionality and foundational features will be easily available to these customers in their current infrastructure design.
 As they seek to consume new Premium and Ultimate features, they will implement and familiarize themselves with cloud native infrastructure as they bring Kubernetes into play for the auxiliary services of GitLab.
 Over time, they will see the benefits to cloud native infrastructure and begin to transition away from the Omnibus entirely.
 
 For those customers who are already operating with cloud native patterns, but are not operating their GitLab instance(s) within them, this will encourage them to transition their GitLab instances to cloud native.
 
-In practical summary, we use SMF and SMS to transition customers to fully cloud-native over time, incentivizing the transition while simplifying our engineering and support experience.
+In practical summary, we use Foundation and Scaled to encourage customer conversion to fully cloud-native over time, incentivizing the transition while simplifying our engineering and support experience.
 
 ```mermaid
 %%{ init: { 'flowchart': { 'curve': 'linear' } } }%%
@@ -163,32 +164,38 @@ flowchart LR
     obglf["Omnibus GitLab"]
   end
 
-  subgraph SMS["Scaled (SMS)"]
+  subgraph SMS["Scaled (SMF+SMS)"]
     direction TB
     obgls[Omnibus GitLab]
     oak[Omnibus Adjacent Kubernetes]
     obgls <-.-> oak
   end
 
-  subgraph cng["Cloud Native GitLab"]
+  subgraph cnh["Cloud Native Hybrid"]
+    cnh_k[Kubernetes] <-.-> obglh["Gitaly (via Omnibus)"]
+  end
+
+  subgraph cng["Cloud Native"]
     Kubernetes
   end
 
   foundation --> SMS
-  SMS --> cng
+  SMS --> cnh
+  cnh --> cng
 ```
 
-### Omnibus (SMF)
+### Omnibus (Foundation only)
 
-Omnibus's existing scope should grow in an an extremely limited fashion, while new services and functionality are added primarily via Kubernetes deployments.
+Omnibus's existing scope should grow in an an extremely limited fashion, incorporating only Foundation components.
+New services and functionality via new components are to be added primarily via Kubernetes deployments, as Scaled.
 
 In the future, we will investigate moving advanced set ups such as High Availability, Geo, and Zero Downtime deployments from Omnibus to cloud-native methods, with the intent
 to significantly simplify the Omnibus' feature set to the SMF ideal of smaller, less complex instances.
 This is in alignment with [Project Flow](https://docs.google.com/document/d/10f7i-y9aJKo1Lo1IW106ov-OuUXAywNGQg7uPYGOP44/edit?tab=t.0#heading=h.rci2kr8welcp),
 aiming to drive the Reference Architectures to a simplified, cloud-native first future.
 
-An important note: Features delivered to SMS will often require configuration of clients within Omnibus.
-Implementation of that configuration will still occur, as that facilitates the use of the feature, not the operation of the feature itself.
+An important note: Features delivered to Scaled will often require configuration of clients within Omnibus.
+Implementation of that configuration will still occur, as that facilitates the _use_ of the feature, not the _operation_ of the feature itself.
 
 ### Omnibus-Adjacent Kubernetes (OAK)
 
@@ -230,6 +237,7 @@ flowchart LR
         runsvc --> redis
         runsvc --> gitaly
         runsvc --> gitlab-shell
+        runsvc --> nginx
     end
 ```
 
@@ -243,7 +251,7 @@ All inbound, web-based services come through Foundation _exclusively_ and are di
 %%{ init: { 'flowchart': { 'curve': 'linear' } } }%%
 flowchart TB
 
-    subgraph OAK
+    subgraph OAK["Scaled via OAK"]
         direction LR
 
         subgraph k8s[Kubernetes]
@@ -270,6 +278,7 @@ flowchart TB
 
         obgl -- "Existing Povisioning" --> runsvc
 
+        runsvc --> nginx
         runsvc --> puma
         runsvc --> sidekiq
         runsvc --> registry
@@ -287,6 +296,7 @@ flowchart TB
         postgres -->localstore
     end
 
+    traffic((traffic)) --> nginx
     obgl <-. discovery & sync .-> k8s
 ```
 
@@ -295,7 +305,11 @@ flowchart TB
 Transitional phase where most client-accessible services have been moved into the OAK.
 Disk based storage has been transitioned to object storage, as necessitated.
 We move all inbound, web-based services to OAK _exclusively_.
-Demonstrated here is keeping Sidekiq, a known noisy-neighbor workload, within Foundation until customers understand their load well.
+
+Demonstrated here:
+
+- Keeping Sidekiq, a known noisy-neighbor workload, within Foundation until customers understand their load well.
+- Operating stateful data services via Omnibus before migration to external providers.
 
 ```mermaid
 %%{ init: { 'flowchart': { 'curve': 'linear' } } }%%
@@ -315,7 +329,7 @@ flowchart TB
         redis -->localstore
     end
 
-    subgraph OAK
+    subgraph OAK["Scaled via OAK"]
         direction LR
 
         k8s[Kubernetes]
@@ -327,8 +341,10 @@ flowchart TB
         k8s --> ob[OpenBao]
         k8s --> siphon
         k8s --> ns["New, unnamed service"]
+        k8s --> ingress
 
         helm --> k8s
+
     end
 
     subgraph esvc[External Services]
@@ -338,6 +354,7 @@ flowchart TB
     end
 
     obgl <-. discovery & sync .-> k8s
+    traffic((traffic)) --> ingress
 
     sidekiq --> esvc
     puma --> esvc
@@ -349,13 +366,14 @@ flowchart TB
 
 The final stage is the Cloud Native Hybrid Reference Architecture deployments of today.
 All state is on the Omnibus and/or external provider, and all stateless services are operated in Kubernetes.
-Future: Gitaly is also within Kubernetes, pending GA of Gitaly on Kubernetes.
+
+Future: Gitaly is also within Kubernetes, pending GA of Gitaly on Kubernetes, removing the need for Omnibus.
 
 ```mermaid
 %%{ init: { 'flowchart': { 'curve': 'linear' } } }%%
 flowchart TB
 
-    subgraph Kubernetes
+    subgraph Kubernetes["Foundation and Scaled"]
         direction LR
         k8s[Kubernetes]
         k8s --> puma
@@ -368,10 +386,11 @@ flowchart TB
         k8s --> ob[OpenBao]
         k8s --> siphon
         k8s --> ns["New, unnamed service"]
+        k8s --> ingress
         helm --> k8s
     end
 
-    subgraph Foundation
+    subgraph Foundation["Foundation (optional)"]
         direction LR
         obgl[Omnibus GitLab]
         obgl -.  If used .-> gitaly
@@ -396,7 +415,7 @@ flowchart TB
 
 ### Interconnection of Mixed Environments
 
-A consequence of implementing OAK will be the need to further ensure inter-component communication is easy to configure, and properly secured.
+A consequence of implementing Scaled components via OAK will be the need to further ensure inter-component communication is easy to configure, and properly secured.
 Care must be taken in the architecture and design to facilitate reducing the load of both of these concerns.
 
 Configuring the many components of GitLab to speak to each other is a very manual process today which is facilitated greatly for Omnibus based architecture by the GitLab Environment Toolkit (GET), and highly simplified by the Kubernetes platform on which Cloud Native GitLab operates.
@@ -405,10 +424,10 @@ We must solve these problems at a lower level than GET, knowing that not all cus
 #### Service Endpoint Configuration
 
 GitLab's architecture is often described in a [greatly simplified](https://docs.gitlab.com/development/architecture/#simplified-component-overview) manner.
-In reality, the size and complexity of our total application stack is [large](https://docs.gitlab.com/development/architecture/#component-diagram).
-A common complexity across GitLab instances is the need to configure endpoints across scaled, distributed architectures.
+In reality, the size and complexity of our total application stack is quite [large](https://docs.gitlab.com/development/architecture/#component-diagram).
+A common complexity of GitLab instances is the need to configure endpoints across scaled, distributed architectures.
 This is quite simple on a single node Omnibus, where all services could talk over localhost or even UNIX sockets.
-The complexity of the interconnections grows with the size of the instance, complicating the configuration.
+The complexity of component interconnections grows with the size of the instance, complicating the configuration.
 GET handles a signficant on behalf of consumers, masking this complexity through automation.
 When all components are in Kubernetes, we simply configure all endpoints to consume the Service object names and rely upon DNS within the Kubernetes cluster to "solve" this problem for us.
 
@@ -424,7 +443,7 @@ This is [relatively easy](https://docs.gitlab.com/charts/advanced/internal-tls/)
 outside of Kubernetes, but it does still require manual action.
 It would be valuable to investigate appropriate auto-configuration of TLS via an mTLS coordination service, but this
 should not be considered a blocking item, due to available existing documentation.
-Any option which is investigated must be evaluated by our security teams, and for usability within FIPS and FedRAMP environments.
+Any option which is investigated *must* be evaluated by our security teams, and for usability within FIPS and FedRAMP environments.
 
 #### Implement Service Disovery and mTLS Automation
 
@@ -453,6 +472,12 @@ We will need to define a company-wide description of supported versions on which
 We should be careful to note the difference between support by components and the support of operating the application itself.
 In order to examine what that timeline should be, we must first look to the customer experience of Kubernetes as a platform.
 
+The below points indicate that our customers may expect GitLab to function on a Kubernetes version for _up to_ 2 years, but we largely focus upon supporting any Kubernetes version for just over 1 year.
+This indicates we should follow the Kubernetes release schedule closely, and any offerings should clearly note that supported range.
+We should not look to expand past 4 versions, without extensive validation of return on investment and risk.
+
+#### Investigating Kubernetes Versions to Support
+
 Kubernetes releases happen [3 times per year](https://kubernetes.io/releases/release/#the-release-cycle), and offically receive [1 year of patch support](https://kubernetes.io/releases/).
 
 Major cloud providers often support K8s versions for another year beyond the official release of the Kubernetes project itself:
@@ -470,13 +495,12 @@ This indicates 1-2 years of Kubernetes releases are currently to be supported, i
 GitLab components such as GitLab Agent for Kubernetes ("KAS") clearly define [their supported versions](https://docs.gitlab.com/user/clusters/agent/#supported-kubernetes-versions-for-gitlab-features)
 as aligned with the upstream Kubernetes release cycle, though slightly behind for the sake of testing.
 
-The above points indicate that our customers may expect GitLab to function on a Kubernetes version for _up to_ 2 years, but we largely focus upon supporting any Kubernetes version for just over 1 year.
-
 ### Considerations of GET and Dedicated Platforms
 
 [GitLab Dedicated](https://docs.gitlab.com/subscriptions/gitlab_dedicated/) operates upon GET as a stepping stone, deploying cloud-native hybrid environments.
 These Dedicated environments can quickly implement supplemental functionality through the use of cloud-native components, provided that the support for them has been integrated into GET.
-Generally speaking, Dedicated can enabled and scale components in alignment with customer usage. It is important to the Dedicated use case that cloud-native is a distinct focus of product delivery.
+Generally speaking, Dedicated can enabled and scale components in alignment with customer usage.
+It is important to the Dedicated use case that cloud-native is a distinct focus of product delivery.
 
 [GitLab Dedicated for Government](https://docs.gitlab.com/subscriptions/gitlab_dedicated_for_government/) takes this one step further,
 by implementing controls and configuration appropriate to operating within our FedRAMP certification.
@@ -564,18 +588,17 @@ of possible ways. We looked specifically into a [strangler fig pattern](https://
 by way of packaging a micro-distribution of Kubernetes into the Omnibus, then slowly switching
 all components to be deployed into that cluster. While this was a worthwhile exercise, we acknowledge
 that the impact on complexity, resource requirements, and supplemental customer experience
-requirements give us pause. Implementing a strangler fig pattern into the Omnibus GitLab in this
-way would certainly specifically cause several of the problems that this proposal aims to prevent.
+requirements give us pause. Compound that with the onus and risk placed upon GitLab to deliver regular
+builds, security patches, security hardening, and functional FIPS validation.
+
+Implementing a strangler fig pattern into the Omnibus GitLab in this
+way would specifically cause several of the problems that this proposal aims to prevent,
+as well place signficant onus and risk upon GitLab for maintenance.
 
 Instead of pursuing this route, we aim to use a similar concept to _encourage_ customers to
 migrate their architecture over time, incentivizing building or obtaining experience
 in operating Cloud Native environments for GitLab to operate within. That can be done through the use
 of Omnibus-Adjacent Kubernetes cluster, as a goal of this proposal.
-
-> TODO: Expand with details and concerns from investigation.
-
-- Engineering concerns: size, license
-- Risks: legal & federal requirements
 
 ### Change nothing
 
