@@ -302,7 +302,6 @@ Check the Status column for details on why the import may have failed.
 
 ## Troubleshooting MDF Page Access 
 
-Troubleshooting MDF Page Access (404 Error)
 If a partner encounters a 404 error when trying to access the MDF page, this indicates insufficient permissions. To resolve this issue, verify the following requirements are met:
 Account Level:
 
@@ -312,4 +311,4 @@ User Level:
 
 - Administrative Privileges must include "MDF Administrator" access
 
-Both conditions must be satisfied for successful MDF page access. If the 404 error persists after confirming these settings, escalate to the technical support team for further investigation.
+Both conditions must be satisfied for successful MDF page access. If the 404 error persists after confirming these settings, escalate to the #MktgOps slack channel for further investigation.
