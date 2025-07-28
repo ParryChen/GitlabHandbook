@@ -278,13 +278,16 @@ This reduces the number of processed rows.
 
 #### 3. Data Consistency with Refresh Mechanisms
 
-**Pattern**: Automated systems ensure materialized views stay current and consistent
+**Pattern**: Automated systems ensure data remains current and consistent via Materialized views
 
-**Refresh Architecture:**
-- **Change Detection**: Monitor source tables for updates requiring view refresh
-- **Dependency Tracking**: Manage refresh order based on view dependencies
-- **Batch Processing**: Group related updates for efficient processing
-- **Monitoring**: Track refresh latency and success rates
+Refresh Architecture:
+- Change Detection: Add source tables that see updates to materialized views that triggers re-inserts
+- Dependency Tracking: Manage refresh order based on dependencies
+
+While the replication streams correctly mirrors the updates, it does only for the normalized versions of the configured tables. As we move to de-normalize the tables for analytical purposes, separate efforts have to be made to make sure that designed tables remains consistent with updates.
+
+This is better illustrated via an example:
+
 
 <!-- TODO: Add specifics about:
 - How frequently do refreshes run?
