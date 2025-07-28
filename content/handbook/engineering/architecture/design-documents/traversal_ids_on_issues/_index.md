@@ -3,7 +3,7 @@ title: "Traversal IDs on issues"
 status: draft
 creation-date: "2025-04-22"
 authors: ["@dgruzd", "@nicolasdular"]
-coach: ["TBD"]
+coach: ["@ahegyi"]
 approvers: []
 owning-stage: "~plan::product planning"
 participating-stages: []
