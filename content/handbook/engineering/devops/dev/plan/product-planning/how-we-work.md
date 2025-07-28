@@ -56,7 +56,7 @@ Once the issue is created, Product Manager fills out initial information (i.e. b
 Beginning with [17.8](https://gitlab.com/groups/gitlab-org/-/milestones/107#tab-issues), we have altered the way issues are scheduled for milestones. Refer to following steps on how it is done;
 
 1. Product Manager, in collaboration with Engineering Manager and Product Designer, identifies list of issues that are candidates for upcoming milestone.
-    - Number of issues, along with weight and effort is determined based on rolling capacity (i.e. work carried over from previous milestones), available capacity from the team in upcoming milestone, as well as potential time-off and holidays.
+    - Number of issues, along with effort is determined based on rolling capacity (i.e. work carried over from previous milestones), available capacity from the team in upcoming milestone, as well as potential time-off and holidays.
     - These issues have `~workflow::planning breakdown` label present along with the assigned milestone, implying that they're ready to be triaged by engineering.
 2. Identified candidate issues list is posted in the Milestone Planning issue by PM by last week of the calendar month.
 3. Engineering Manager then assigns these issues to all the team members **two weeks before** the start of upcoming milestone.
@@ -65,14 +65,13 @@ Beginning with [17.8](https://gitlab.com/groups/gitlab-org/-/milestones/107#tab-
 4. Along with assignment of issues, EM also includes a comment to notify assignees (and SMEs, if included) that they allocate some time during the week to triage the issues by following [Definition of Ready](#definition-of-ready), and wrap it up before the last week of current milestone.
     - The goal of this triage exercise is to ensure that assignees know what they'll be working on in the next milestone, ensuring they have all the information needed to begin implementation, and eventually move the issue to `~workflow::ready for development` state.
     - There can be multiple outcomes during triaging of the issue as follows;
-         - Issue is too big as a single issue (eg; Weight 4 or higher), in this case, we break down that issue into either sub-tasks (if shipping in the same milestone) or multiple issues (if shipping in multiple milestones).
+         - Issue is too big as a single issue, in this case, we break down that issue into either sub-tasks (if shipping in the same milestone) or multiple issues (if shipping in multiple milestones).
          - Issue has a blocking dependency that either doesn't have a tracking issue or the issue is present in the backlog or future milestone. In this case, we ensure that the relevant issue is brought up in the upcoming milestone to unblock the dependency and is triaged similarly and the original issue is moved out of the milestone in coordination with the Product Manager as per the schedule of blocking issue.
          - Issue is not feasible to be implemented at this point, in this case, raise it mentioning PM and EM in the issue so that appropriate steps can be taken.
 5. At the end of triaging an issue, if it was determined that issue is ready to be worked on, ensure that issue has following attributes present;
     - Workflow label changed to `~workflow::ready for development`.
     - An implementation plan present within the issue description (this may include technical details too).
     - Child tasks or related issues in case original issue was broken down.
-    - Appropriate weight representing approximate effort.
 6. In a week prior to the start of the upcoming milestone, EM's responsibility is to ensure that all candidate issues have either moved to `~workflow::ready for development` as per guidance in point 5, or an appropriate triage action is taken as outlined in point 4.
 
 ## Capacity Planning
