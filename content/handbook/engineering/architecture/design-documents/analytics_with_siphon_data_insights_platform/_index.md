@@ -276,18 +276,23 @@ This reduces the number of processed rows.
 - What are the refresh strategies and performance characteristics?
 -->
 
-#### 3. Data Consistency with Refresh Mechanisms
+#### 3. Data Consistency with Refresh Mechanisms in Siphon
 
-**Pattern**: Automated systems ensure data remains current and consistent via Materialized views
+**Pattern**: Automated systems ensure data remains current and consistent via Materialized views and Siphon
 
 Refresh Architecture:
-- Change Detection: Add source tables that see updates to materialized views that triggers re-inserts
-- Dependency Tracking: Manage refresh order based on dependencies
+- Change Detection: Add source tables that see updates to materialized views
+- Dependency Tracking: Manage refresh order based on dependencies in Siphon config and trigger re-inserts on changes
 
 While the replication streams correctly mirrors the updates, it does only for the normalized versions of the configured tables. As we move to de-normalize the tables for analytical purposes, separate efforts have to be made to make sure that designed tables remains consistent with updates.
 
 This is better illustrated via an example:
 
+![Issue-> Assignee->Work Items Overview](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/siphon_issue.png)
+
+In this example, the hierarchy_work_items pulls `id` via a MV on `siphon_issues` and also assignees using JOINs on the source table.
+
+However, when a related table like `siphon_issue_assignees` change, those changes are not automatically reflected in `hierarchy_work_items` because the MV can only listens to changes on its source table `siphon_issues`.
 
 <!-- TODO: Add specifics about:
 - How frequently do refreshes run?
