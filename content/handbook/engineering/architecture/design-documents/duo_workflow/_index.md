@@ -946,7 +946,7 @@ Models are configured at the instance level through `Ai::FeatureSetting` records
 }
 ```
 
-The feature is controlled by the `agent_platform_model_selection` development flag and uses the `duo_agent_platform` feature setting (ID: 15) for configuration storage.
+The feature is controlled by the `agent_platform_model_selection` development flag and uses the `duo_agent_platform` feature setting (ID: 16) for configuration storage.
 
 ## POC - Demos
 
