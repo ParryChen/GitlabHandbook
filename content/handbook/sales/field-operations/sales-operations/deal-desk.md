@@ -31,6 +31,7 @@ The Deal Desk team's mission is to streamline the opportunity management process
   - [Quote Approval Matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?ts=5d6ea430#heading=h.ag75fqu12pf0)
   - [Billing FAQs and Useful Tips](https://gitlab.com/gitlab-com/finance/-/wikis/Billing-Team-FAQs-&-Useful-Tips)
   - [Sample Order Form](https://gitlab.my.salesforce.com/0698X00000EvCuE)
+  - [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1)
 
 ### What We Do
 
@@ -365,7 +366,7 @@ If you choose to add Annual Payments to a quote, please keep in mind the followi
 
 #### Term Requirements
 
-- Populate **"Initial Term"** in months. (i.e. for a two-year deal, enter "24"). Effective 2025-08-06, all multi-year deals (i.e. quotes with a term >12) will be structured as ramp quotes, and must use the "1 Year" SKU. Leverage the "Payment Schedule" quote field to request full prepayment or another non-standard payment schedule. You can learn more about these changes by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
+- Populate **"Initial Term"** in months. (i.e. for a two-year deal, enter "24"). Effective 2025-08-06, all multi-year deals (i.e. quotes with a term >12) will be structured as ramp quotes, and must use the "1 Year" SKU. Leverage the "Payment Schedule" quote field to request full prepayment or another non-standard payment schedule. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) and/or watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
   - Previous State: In the previous state, you would use the "1 Year" SKU for annual payments on multi-year deals, and the multi-year SKU (i.e. SaaS - Premium - 2 Year) for prepayment on multi-year deals.
   - New State as of 2025-08-06: Regardless of payment schedule, multi-year deals should leverage the "1 Year" SKU (i.e. SaaS - Premium - 1 Year"). Always dictate the payment schedule (i.e. prepayment vs. annual payments) using the Payment Schedule field.
 
@@ -471,7 +472,7 @@ D.  **To Add Products to your quote,** locate the search bar between "Subscripti
 
 E.  For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click "Submit" at the top of the screen.**
 
-- For **Channel deals**, review the [GitLab Channel Partner Program Discounts and Incentive Guide](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=srp.0#1) to confirm the correct ecosystem discounts. These Ecosystem Open and Select partner discounts will be applied to the SKU automatically by the system once you've selected the appropriate "(Ecosystem)" SKU. Ecosystem team approval will be required to reduce the Ecosystem rate/discount - if you would like to add a customer discount, do so on the top product line, in the editable "Discount" field. You can learn more about these changes by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
+- For **Channel deals**, review the [GitLab Channel Partner Program Discounts and Incentive Guide](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=srp.0#1) to confirm the correct ecosystem discounts. These Ecosystem Open and Select partner discounts will be applied to the SKU automatically by the system once you've selected the appropriate "(Ecosystem)" SKU. Ecosystem team approval will be required to reduce the Ecosystem rate/discount - if you would like to add a customer discount, do so on the top product line, in the editable "Discount" field. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
 F.  **Add Annual Payments** to a order form by:
 
@@ -492,7 +493,7 @@ H.  **Order Form Generation**
 
 H.  **Quote Creation Changes Effective 2025-08-6 (Ecosystem, Amendment, and Multi-Year Quotes)**
 
-- Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in the above instructions, please review the Ecosystems Program & Quoting Guide for additional detail. You can learn more about these changes by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
+- Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in the above instructions, please review the Ecosystems Program & Quoting Guide for additional detail. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
 #### Amend Subscription Quote
 
@@ -545,7 +546,7 @@ In addition to the step-by-step quoting guides that follow this paragraph, check
 
 - **To add or remove Product SKUs on the quote,** locate the search bar between "Subscription" and "Browse Products" at the bottom of the page, and search for the Product SKU you would like to add. Once you have located the correct Product SKU, click the circular + button to add that product to the quote. Repeat this process to add additional Product SKUs. You can also remove a Product SKU by clicking on the trash can icon under the SKU name.
 
-Note: **Effective 2025-08-06, you must add a new charge to the quote to add additional users - you may no longer edit an existing (previous) charge to increase quantity. You may only add or remove charges. This process change applies regardless of pricing.**
+Note: **Effective 2025-08-06, you must add a new charge to the quote to add additional users - you may no longer edit an existing (previous) charge to increase quantity. You may only add or remove charges. This process change applies regardless of pricing.** Learn more here: [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1)
 
 - For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click "Submit" at the top of the screen.**
 
@@ -613,7 +614,7 @@ It's important to note that the term's billing schedule should not be changed mi
 
 ##### Quote Creation Changes Effective 2025-08-6 (Ecosystem, Amendment, and Multi-Year Quotes)
 
-Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in the above instructions, please review the Ecosystems Program & Quoting Guide for additional detail. You can learn more about these changes by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
+Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in the above instructions, please review the Ecosystems Program & Quoting Guide for additional detail. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
 #### Renew Subscription Quote
 
@@ -668,7 +669,7 @@ The following is intended as a step-by-step guide for opportunity owners or ISRs
   - If there is a **signed MSA** between the customer and GitLab, the **"MSA Effective Date"** field should be populated with the date of the MSA's signature.
   - Note: Non-standard payment terms (Net 30 = standard) should be reflected on the quote object, and will require approval per the approval matrix.
 
-- **To add, remove, or edit Product SKUs on the quote,** locate the search bar between "Subscription" and "Browse Products" at the bottom of the page, and search for the Product SKU you would like to add. Note: As of 2025-08-25, if you are selling via Open or Select channel partner, you must select an Ecosystem-specific SKU (the SKU name will include "(Ecosystem)"). This includes AWS CPPO and GCP MCPO quotes, but does not include standard Hyperscaler Cloud partner (AWS/GCP) or OEM partner (IBM OEM) quotes. Once you have located the correct Product SKU, click the circular + button to add that product to the quote. Repeat this process to add additional Product SKUs. You can also remove a Product SKU by clicking on the trash can icon under the SKU name. You can learn more about these changes by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
+- **To add, remove, or edit Product SKUs on the quote,** locate the search bar between "Subscription" and "Browse Products" at the bottom of the page, and search for the Product SKU you would like to add. Note: As of 2025-08-25, if you are selling via Open or Select channel partner, you must select an Ecosystem-specific SKU (the SKU name will include "(Ecosystem)"). This includes AWS CPPO and GCP MCPO quotes, but does not include standard Hyperscaler Cloud partner (AWS/GCP) or OEM partner (IBM OEM) quotes. Once you have located the correct Product SKU, click the circular + button to add that product to the quote. Repeat this process to add additional Product SKUs. You can also remove a Product SKU by clicking on the trash can icon under the SKU name. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
 - For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click "Submit" at the top of the screen.**
 
@@ -723,7 +724,7 @@ Customers and partners may wish to transact an add-on opportunity ahead of their
 
 ##### Quote Creation Changes Effective 2025-08-6 (Ecosystem, Amendment, and Multi-Year Quotes)
 
-- Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in these quoting instructions, please review the Ecosystems Program & Quoting Guide for additional detail. You can learn more about these changes by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
+- Effective 2025-08-06, we have launched a series of changes to the quote creation process that impact Ecosystem quotes, amendment quotes, and multi-year quotes. While the relevant updates have been included in these quoting instructions, please review the Ecosystems Program & Quoting Guide for additional detail. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
 #### Quoting Ecosystem Deals
 
@@ -739,7 +740,9 @@ When creating a reseller-direct (i.e., one-tier reseller) quote, the `Sold to Co
 - **SKU Selection** - When created a quote through an Open or Select channel partner, you must select an Ecosystem-specific SKU (the SKU name will include "(Ecosystem)"). These Ecosystem SKUs have two separate lines: (1) the product (just like you’re used to); and (2) the Ecosystem rate discount charge. The Ecosystem rate discount charge will auto-populate based on the partner(s) and SKUs selected - you no longer need to figure out what the appropriate discount is!
   - Note: AWS CPPO and GCP MCPO quotes are included in this category.
 - **Discounting and Approvals** - While using the new "(Ecosystem)" SKUs, you can provide a customer discount by adding a discount to the top product line. This full discount percentage will be subject to standard discount approvals. On the second line, the Ecosystem rate discount charge will auto-populate dynamically based on the partner(s) and SKUs selected - you no longer need to figure out what the appropriate discount is! Ecosystem team approval will be required to reduce this value. You may not increase this value.
-- **Reviewing the Ecosystem Discount** - If you would like to double check the Ecosystem discount, you may make a copy of [this calculator](https://docs.google.com/spreadsheets/d/1b5oH9LyoGZbAKGkocqx1O7OJdsjGDx3s22XcJLxR2l4/edit?gid=1383050192#gid=1383050192) and enter the specifics of your quote.  Please keep this calculator internal only. Partners may access their price files and calculator by logging into the partner portal under the Assets Library tab or by visiting [this link](https://partners.gitlab.com/px/digital-asset-management/admin/media-library?renderMode=Collection&id=838659).  
+- **Reviewing the Ecosystem Discount** - If you would like to double check the Ecosystem discount, you may make a copy of [this calculator](https://docs.google.com/spreadsheets/d/1b5oH9LyoGZbAKGkocqx1O7OJdsjGDx3s22XcJLxR2l4/edit?gid=1383050192#gid=1383050192) and enter the specifics of your quote.  Please keep this calculator internal only. Partners may access their price files and calculator by logging into the partner portal under the Assets Library tab or by visiting [this link](https://partners.gitlab.com/px/digital-asset-management/admin/media-library?renderMode=Collection&id=838659).
+
+Learn more by reviewing the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1).
 
 ##### Hyperscaler Cloud Partner (AWS or GCP) and OEM Partner (IBM OEM) Quotes
 
