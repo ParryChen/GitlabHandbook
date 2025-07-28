@@ -25,7 +25,9 @@ Most new MacBooks supplied by GitLab are automatically enrolled in Jamf, there a
 
 ### Step 2: Enrollment
 
-1. Open Google Chrome and go to https://gitlab.jamfcloud.com/enroll
+1. Open Google Chrome and **ensure that you are not signed into a Google** profile by clicking on the profile picture on the top-right
+    1. To add a new profile, follow the steps [here](https://support.google.com/chrome/answer/2364824?hl=en&co=GENIE.Platform%3DDesktop) and select `Continue without an account`
+1. Go to https://gitlab.jamfcloud.com/enroll
 1. Sign in with your Okta credentials
 1. Click the `Install` button to downlaod the `enrollmentProfile.mobileconfig` file
 1. Click on the downloaded file in your Chrome window or from your downloads folder. You will see a notification pop up in the top right of your screen indicating that a new profile needs to be installed.
