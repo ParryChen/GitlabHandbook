@@ -145,7 +145,7 @@ On the last week's weekly sync meeting every month.
 ## Priority definition
 
 Operate team uses [infrastructure-wide priority labels](/handbook/product-development/how-we-work/issue-triage/#priority)
-to determine the position in the Kandban columns.
+to determine the position in the Kanban columns.
 
 | Priority | Label | Position in Kanban | Action Required |
 |----------|-------|--------------------|-----------------|
