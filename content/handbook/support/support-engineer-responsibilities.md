@@ -267,7 +267,7 @@ Intermediate, Senior and Staff Support Engineers participate in one of these rot
 1. Responding to alerts within the required time before the alert is escalated
 1. Successfully carrying out the on-call communication processes for .com incidents or self-managed emergencies
 
-See the handbook for more details on [Expectations for on-call](/handbook/support/on-call/#expectations-for-on-call).
+See the handbook for more details on [Expectations for on-call](/handbook/support/on-call/#expectations-for-support-on-call).
 
 Be sure to highlight notable incidents in your 1:1 notes doc.
 
@@ -300,7 +300,7 @@ Reducing future customer problems is an important part of being a Support Engine
 | Associate    | Collaborate with other support engineers and s with description completed and appropriate labels | 1-2 per month |
 | Intermediate | Create issues with description completed and appropriate labels | 1-4 per month |
 | Senior       | Additionally drive fix/enhancement when appropriate based on expertise and customer interactions | 1-4 per month |
-| Staff       | Review [Request for Help issues](handbook/support/workflows/how-to-get-help/#how-to-formally-request-help-from-the-gitlab-development-team) and drive fix/enhancement when appropriate based on expertise and customer interactions | 1-4 per month |
+| Staff       | Review [Request for Help issues](/handbook/support/workflows/how-to-get-help/#how-to-formally-request-help-from-the-gitlab-development-team) and drive fix/enhancement when appropriate based on expertise and customer interactions | 1-4 per month |
 
 ## Improve documentation, knowledge base and publicly share knowledge (Weekly)
 
