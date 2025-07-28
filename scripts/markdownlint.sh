@@ -2,26 +2,38 @@
 
 echo "[]" > markdownlint-cli2-codequality.json
 
-# diff differently depending on if CI environment, fork, or local
-if [ -n "$CI_PROJECT_ID" ]; then
-    # if CI_MERGE_REQUEST_SOURCE_PROJECT_PATH matches the current project, then it's not a fork
-    # if CI_PROJECT_ID matches the current project and CI_PIPELINE_SOURCE is not from a merge request, then it is not a fork
-    if [ "${CI_MERGE_REQUEST_SOURCE_PROJECT_PATH:-}" = "gitlab-com/content-sites/handbook" ] || ([ "${CI_PROJECT_ID:-}" = "42817607" ] && [ "${CI_PIPELINE_SOURCE:-}" != "merge_request_event" ]); then
-        BRANCH_POINT=$(git merge-base origin/$CI_MERGE_REQUEST_TARGET_BRANCH_NAME origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME)
-        MODIFIED_MARKDOWN_CONFIG=$(git diff --name-only --diff-filter=d $BRANCH_POINT origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep 'markdownlint-cli2.jsonc')
-        MODIFIED_MD_FILES=$(git diff --name-only --diff-filter=d $BRANCH_POINT origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep '\.md$')
-    else
-        # assume otherwise it's a fork
-        git fetch origin $CI_MERGE_REQUEST_TARGET_BRANCH_NAME
-        # Add the fork as a remote and fetch the source branch
-        git remote add fork $CI_MERGE_REQUEST_SOURCE_PROJECT_URL
+
+# if CI_MERGE_REQUEST_SOURCE_PROJECT_PATH matches the current project, then it's not a fork
+# if CI_PROJECT_ID matches the current project and CI_PIPELINE_SOURCE is not from a merge request, then it is not a fork
+if [ "${CI_MERGE_REQUEST_SOURCE_PROJECT_PATH:-}" = "gitlab-com/content-sites/handbook" ] || ([ "${CI_PROJECT_ID:-}" = "42817607" ] && [ "${CI_PIPELINE_SOURCE:-}" != "merge_request_event" ]); then
+    BRANCH_POINT=$(git merge-base origin/$CI_MERGE_REQUEST_TARGET_BRANCH_NAME origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME)
+    MODIFIED_MARKDOWN_CONFIG=$(git diff --name-only --diff-filter=d $BRANCH_POINT origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep 'markdownlint-cli2.jsonc')
+    MODIFIED_MD_FILES=$(git diff --name-only --diff-filter=d $BRANCH_POINT origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep '\.md$')
+elif [ -n "${CI_PROJECT_ID:-}" ]; then
+    # assume otherwise it's a fork
+    git fetch origin $CI_MERGE_REQUEST_TARGET_BRANCH_NAME
+    
+    # Try to access the fork with authentication
+    FORK_URL_WITH_TOKEN=$(echo "${CI_MERGE_REQUEST_SOURCE_PROJECT_URL}" | sed "s|https://|https://gitlab-ci-token:${CI_JOB_TOKEN}@|")
+    
+    if git ls-remote "${FORK_URL_WITH_TOKEN}" >/dev/null 2>&1; then
+        echo "✓ Fork accessible - using direct source branch comparison"
+        git remote add fork "${FORK_URL_WITH_TOKEN}"
         git fetch fork $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME
         BRANCH_POINT=$(git merge-base origin/$CI_MERGE_REQUEST_TARGET_BRANCH_NAME fork/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME)
         MODIFIED_MARKDOWN_CONFIG=$(git diff --name-only $BRANCH_POINT fork/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep 'markdownlint-cli2.jsonc')
         MODIFIED_MD_FILES=$(git diff --name-only $BRANCH_POINT fork/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep '\.md$')
         printf "CI_MERGE_REQUEST_TARGET_BRANCH_NAME: $CI_MERGE_REQUEST_TARGET_BRANCH_NAME\nCI_MERGE_REQUEST_SOURCE_PROJECT_URL: $CI_MERGE_REQUEST_SOURCE_PROJECT_URL\nCI_MERGE_REQUEST_SOURCE_BRANCH_NAME: $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME\nBRANCH_POINT: $BRANCH_POINT\n"
         echo "MODIFIED_MD_FILES: $MODIFIED_MD_FILES"
-   fi
+    else
+        echo "⚠ Fork not accessible - using merge ref comparison (current checkout vs target)"
+        # Current checkout is already the merge result, compare against target branch
+        BRANCH_POINT=$(git merge-base origin/$CI_MERGE_REQUEST_TARGET_BRANCH_NAME HEAD)
+        MODIFIED_MARKDOWN_CONFIG=$(git diff --name-only $BRANCH_POINT HEAD | grep 'markdownlint-cli2.jsonc')
+        MODIFIED_MD_FILES=$(git diff --name-only $BRANCH_POINT HEAD | grep '\.md$')
+        printf "CI_MERGE_REQUEST_TARGET_BRANCH_NAME: $CI_MERGE_REQUEST_TARGET_BRANCH_NAME\nUsing merge ref approach - fork not accessible\nBRANCH_POINT: $BRANCH_POINT\n"
+        echo "MODIFIED_MD_FILES: $MODIFIED_MD_FILES"
+    fi
 elif [ -n "$1" ]; then
     # if $1 exists, locally specified a branch to check against
     if [[ -z ${STARTING_COMMIT+x} ]]; then
