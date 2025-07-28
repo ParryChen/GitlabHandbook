@@ -16,7 +16,7 @@ Explore our team’s structure in the [organization chart](https://internal.gitl
 
 ## <i class="fas fa-users" id="biz-tech-icons"></i> Our Services
 
-## IT EntApps Portfolio Planning & Prioritization: A 6-Step Framework
+## IT EntApps Portfolio Planning & Prioritization: A 5-Step Framework
 
 ![it-pmo](/images/business-technology/enterprise-applications/pmo/it-pmo-planning.png)
 
@@ -151,7 +151,7 @@ There are several activities that take place to prepare for new commits and repo
 - **IT EntApps PMO & Leadership - Upcoming Priorities Review**: The PMO team reviews the business projects and priorities with IT EntApps Leadership to add initiatives to the upcoming commits tracker.
 - **Cross Functional Meeting - Commits Review**: The IT EntApps PMO team hosts the `IT EntApps Portfolio Planning` mmeetings to review the list of projects and priorities with Business stakeholders.
 - **Commits - Corporate Rank**: The IT EntApps Leadership works with the business leaders to rank the initiatives in order of priority for the company.
-- **Upcoming Commits Shared with the Business**: IT EntApps PMO team shares the upcoming quarter commits with the Business stakeholders.
+- **Upcoming Commits Shared with the Business**: IT EntApps PMO team shares the upcoming commits with the Business stakeholders.
 
 ### FY25 Q4 Calendar
 
