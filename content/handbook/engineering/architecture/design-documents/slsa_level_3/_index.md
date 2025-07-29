@@ -65,65 +65,72 @@ This phased approach ensures an MVP can be delivered early, with incremental sec
 
 ### High Level Architecture
 
+The sequence diagrams below show the interactions that take place during both the Signing and Verification workflows. The diagrams also show the various systems involved and grouped in the following areas:
+
+* `Build Environment` is the GitLab Runner infrastructure and can be either GitLab SaaS, Dedicated or Self-Managed.
+* `Control Plane` is the GitLab Backend and includes Sidekiq, DB, and Object Storage
+* `Sigstore Infrastructure` is the Sigstore services like Fulcio and Rekor, and can be either the Public Good instance, or self-hosted.
+* `Verification Environment` is any system performing the verification. It could be an external build system, another GitLab CI job, or user's personal computer.
+
+#### Signing Workflow
+
 ```mermaid
-flowchart TD
-  %% Define styles for improved visual appearance
-  classDef componentStyle fill:#e1ebff,stroke:#4b6bdc,stroke-width:1px,rx:5px,ry:5px
-  classDef storageStyle fill:#ffe6cc,stroke:#d79b00,stroke-width:1px,rx:5px,ry:5px
-  classDef signatureStyle fill:#fff2cc,stroke:#d6b656,stroke-width:1px,rx:5px,ry:5px
-  classDef securityStyle fill:#f8cecc,stroke:#b85450,stroke-width:1px,rx:5px,ry:5px
-  classDef controlPlaneStyle fill:#e1d5e7,stroke:#9673a6,stroke-width:1px,rx:5px,ry:5px
-
-  subgraph SigningWorkflow["Signing Workflow"]
-
-    subgraph BuildEnvironment["Build Environment"]
-      Runner["Runner"]
-      BuildJob["CI/CD Build Job <br/> (on success)"]
-    end
-
-    subgraph ControlPlane["Control Plane"]
-      RailsBackend["GitLab Rails Backend"]
-      Artifacts["Job Artifacts"]
-      Sidekiq["Generate Provenance & Sign Attestation via cosign (Sidekiq)"]
-      DB[(GitLab Database)]
-      File[(File Storage)]
-      API["Attestations API"]
-    end
-
-    subgraph Sigstore["Sigstore Infrastructure"]
-      Fulcio["Fulcio - Certificate Authority"]
-      Rekor[(Rekor - Transparency Log)]
-    end
-
-    API <--> RailsBackend
-    RailsBackend <--> DB
-    RailsBackend <--> File
-    Runner -->|"Request job payload"| RailsBackend
-    RailsBackend -->|"Return job payload"| Runner
-    Runner -->|"Executes"| BuildJob
-    BuildJob -->|"Upload"| Artifacts
-    BuildJob -->|"Generate Provenance"| RailsBackend
-
-    RailsBackend --> |"Trigger"| Sidekiq
-    Sidekiq --> |"Request Certificate"| Fulcio
-    Fulcio --> |"Return Certificate" | Sidekiq
-    Sidekiq --> |"Publish Attestation" | Rekor
-    Sidekiq --> |"Persist Attestation" | File
-    Sidekiq --> |"Persist Metadata" | DB
+sequenceDiagram 
+  box LightGrey Build Environment
+    participant Runner
+  end
+  box LightGreen Control Plane
+    participant Rails Backend
+    participant Sidekiq
+    participant Database
+    participant File Storage
+    participant Artifact Storage
+  end
+  box LightYellow Sigstore Infrastructure
+    participant Fulcio
+    participant Rekor
   end
 
-  subgraph Verify["Verification Workflow"]
-    Glab["glab CLI or cosign"]
-    Glab --> |"Request Attestation"| API
-    API --> |"Return Attestation"| Glab
-    Glab --> |"Verify with Rekor"| Rekor
+  Runner ->> Rails Backend: Request Job Payload
+  Rails Backend ->> Runner: Return Job Payload
+  Runner ->> Runner: Execute CI Job
+  Runner ->> Rails Backend: Report Job Success
+  Runner ->> Artifact Storage: Uploads Job Artifact	
+  Rails Backend ->> Sidekiq: Trigger Sidekiq Job
+  Sidekiq ->> Sidekiq: Generate Provenance
+  Sidekiq ->> Fulcio: Request Certificate
+  Fulcio ->> Sidekiq: Return Certificate
+  Sidekiq ->> Sidekiq: Generate & Sign Attestation
+  Sidekiq ->> Rekor: Publish Attestation
+  Sidekiq ->> Database: Persist Metadata
+  Sidekiq ->> File Storage: Persist Attestation
+```
 
+#### Verification Workflow
+
+```mermaid
+sequenceDiagram 
+  box LightPink Verification<br> Environment
+    participant Verification System
+  end
+  box LightGreen Control Plane
+    participant Rails Backend
+    participant Database
+    participant File Storage
+    participant Artifact Storage
   end
 
-  %% Apply styles
-  class Artifacts,DB,File,Rekor,Dependencies storageStyle
-  class RailsBackend controlPlaneStyle
-  class SigningWorkflow,Verify componentStyle
+  box LightYellow Sigstore Infrastructure
+    participant Rekor
+  end
+
+  Verification System ->> Rails Backend: Request Attesatation
+  Rails Backend ->> Database : Lookup Attestaion
+  Rails Backend ->> File Storage: Fetch Attestation
+  Rails Backend ->> Verification System: Return Attestation
+  Verification System ->> Rekor: Search for Signature Entry
+  Rekor ->> Verification System: Return Inclusion Proof
+  Verification System ->> Verification System: Verify Attestation
 ```
 
 #### Phase 1: In-Pipeline Provenance Generation and Verification using Sigstore
@@ -150,7 +157,7 @@ flowchart TD
 
 - Make attestations discoverable via an Attestations API.
 - Become a Trusted Publisher with external package registries.
-- Make attestations discoverable with an Attestations API.
+- Make attestations discoverable with an Attestations API and UI.
 - Become a Trusted Publisher with external package registries.
 - Add verification capabilities to the `glab` CLI.
 
