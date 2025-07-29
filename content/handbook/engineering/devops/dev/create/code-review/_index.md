@@ -111,8 +111,8 @@ If non-trivial Support requests reach us via Slack, kindly direct the reporter t
 
 The RFH workflow is as follows:
 
-1. Follow the commong guidance on responsiveness and labelling documented in the [RFH project](https://gitlab.com/gitlab-com/request-for-help).
-1. When an RFH issue is created, the frontend and backend EMs are automaticaly mentioned. The EMs must triage the issue promptly. The PM may also support with triaging these.
+1. Follow the common guidance on responsiveness and labelling documented in the [RFH project](https://gitlab.com/gitlab-com/request-for-help).
+1. When an RFH issue is created, the frontend and backend EMs are automatically mentioned. The EMs must triage the issue promptly. The PM may also support with triaging these.
 1. To triage an issue:
    1. Ask clarifying questions to the issue author.
    1. Identify if there is any relevant open or closed issue in `gitlab-org/gitlab`.
