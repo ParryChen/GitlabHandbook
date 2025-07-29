@@ -55,6 +55,7 @@ Customers can opt in via Security Configurations. Once enabled, discovered token
 ## Decisions
 
 - [001: Use Sidekiq worker approach for token status checking](decisions/001_use_sidekiq_worker_approach_for_token_status_checking.md)
+- [002: Use REST over gRPC for SDRS communication](decisions/002_use_rest_over_grpc_for_sdrs_communication.md)
 
 ## Challenges
 
