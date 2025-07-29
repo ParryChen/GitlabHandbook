@@ -325,6 +325,15 @@ Newly broken (only in "linkcheck.json", 3 issues):
    1. If you're linking to a heading, does it exists? Check the file in the repository instead of on the website. The links are checked pre-build, so generated content (from shortcodes and includes) don't "exist" for the link checker.
       - If the page you're linking to has a large amount of generated content (such as performance indicator pages), you can [add an exclusion to `hugolint`](https://gitlab.com/gitlab-com/content-sites/handbook-tools/hugolint/#configuration) in the relevant configuration file.
 
+#### Community contributions
+
+At the moment, when community contributions are submitted to the handbook, the pipeline may fail.
+
+1. Hugolint can't find artifact: should be resolved. See [issue#428](https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/428#note_2341584351) for additional information.
+   - While this should be resolved, to unblock, run a new pipeline as team members can access the existing artifacts.
+1. Private fork: contributors should use a public fork, or the community fork.
+
+
 ### Fixing default branch errors
 
 MR pipelines should catch almost all errors before they are merged into the relevant repository.
