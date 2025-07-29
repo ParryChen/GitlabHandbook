@@ -95,7 +95,7 @@ sequenceDiagram
   Rails Backend ->> Runner: Return Job Payload
   Runner ->> Runner: Execute CI Job
   Runner ->> Rails Backend: Report Job Success
-  Runner ->> Artifact Storage: Uploads Job Artifact	
+  Runner ->> Artifact Storage: Uploads Job Artifact
   Rails Backend ->> Sidekiq: Trigger Sidekiq Job
   Sidekiq ->> Sidekiq: Generate Provenance
   Sidekiq ->> Fulcio: Request Certificate
