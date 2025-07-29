@@ -283,9 +283,9 @@ extended community:
   previous version thereof are still fresh in the minds. Furthermore, patch
   series that show a lot of activity are likely to draw more attention from
   other contributors, as well.
-- Respond to feedback that you have received as fast as possible. A fast
-  exchange is a prerequisite for a fruitful discussion and ensures that you
-  keep momentum.
+- Respond to feedback that you have received soon, ideally within two or three
+  working days. A fast exchange is a prerequisite for a fruitful discussion and
+  ensures that you keep momentum.
 - On the other hand, it shouldn't be necessary to respond to every small typo
   correction in case you will send out the next version soon anyway. If it will
   take a while before you send the next version though it is nice to acknowledge
