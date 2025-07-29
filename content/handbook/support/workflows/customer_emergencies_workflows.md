@@ -40,13 +40,18 @@ An example DRI schedule is below. Note that AMER 2 is DRI for 30 minutes longer 
 
 ### Emergencies
 
-Emergencies can be raised by GitLab customers by submitting reports on the [Emergency Support form](https://about.gitlab.com/support/#how-to-engage-emergency-support) for the following:
+Emergencies have historically been critical production issue reported by self-managed GitLab customers that requires immediate assistance from GitLab Support. These are customer-initiated requests where their GitLab instance is experiencing severe degradation or complete failure. With the growth in demand in other areas, GitLab customers can also submit reports on the [Emergency Support form](https://about.gitlab.com/support/#how-to-engage-emergency-support) for the following:
 
 - [Self-managed Emergencies](#handling-self-managed-emergencies)
 - [License Emergencies](#license-emergencies)
 - [SaaS (GitLab.com) Emergencies](#saas-emergencies)
 - [GitLab Dedicated Emergencies](#gitlab-dedicated-emergencies)
 - [Advanced or Signature Success Tier Emergencies](#supporting-247-coverage-for-customers-on-the-advanced-or-signature-success-tier----phase-1)
+
+### Incidents
+
+An Incident is an unplanned service disruption or degradation affecting GitLab.com or GitLab Dedicated infrastructure, detected and managed by GitLab's internal teams. These are platform-wide issues that impact multiple users on GitLab.com or GitLab Dedicated instance. In some cases, Emergencies reported by customers might reveal wider platform issues and trigger incidents.
+
 
 ### PagerDuty
 
