@@ -40,7 +40,7 @@ An example DRI schedule is below. Note that AMER 2 is DRI for 30 minutes longer 
 
 ### Emergencies
 
-Emergencies have historically been critical production issue reported by self-managed GitLab customers that requires immediate assistance from GitLab Support. These are customer-initiated requests where their GitLab instance is experiencing severe degradation or complete failure. With the growth in demand in other areas, GitLab customers can also submit reports on the [Emergency Support form](https://about.gitlab.com/support/#how-to-engage-emergency-support) for the following:
+Emergencies have historically been critical production issue reported by self-managed GitLab customers that requires immediate assistance from GitLab Support. These are customer-initiated requests where their GitLab instance is experiencing severe degradation or complete failure. With the growth in demand in other areas, GitLab customers can now submit reports on the [Emergency Support form](https://about.gitlab.com/support/#how-to-engage-emergency-support) for the following other [forms of emergencies](#other-forms-of-emergencies):
 
 - [Self-managed Emergencies](#handling-self-managed-emergencies)
 - [License Emergencies](#license-emergencies)
@@ -50,8 +50,10 @@ Emergencies have historically been critical production issue reported by self-ma
 
 ### Incidents
 
-An Incident is an unplanned service disruption or degradation affecting GitLab.com or GitLab Dedicated infrastructure, detected and managed by GitLab's internal teams. These are platform-wide issues that impact multiple users on GitLab.com or GitLab Dedicated instance. In some cases, Emergencies reported by customers might reveal wider platform issues and trigger incidents.
+An Incident is an unplanned service disruption or degradation affecting GitLab.com or GitLab Dedicated infrastructure, detected and managed by GitLab's internal teams. These are platform-wide issues that impact multiple users on GitLab.com or GitLab Dedicated instance. In some cases, Emergencies reported by customers might reveal wider platform issues and trigger incidents. The DRI for incidents would be:
 
+- [Communications Manager on Call (CMOC)](/handbook/support/workflows/cmoc_workflows.md) - GitLab.com Incidents
+- [GitLab Dedicated Communications Manager on Call (GDCMOC)](/handbook/support/workflows/dedicated_cmoc.md) - GitLab Dedicated Incidents
 
 ### PagerDuty
 
