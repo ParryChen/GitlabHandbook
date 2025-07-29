@@ -28,7 +28,7 @@ Use the [team onboarding template](https://gitlab.com/gitlab-com/gl-infra/produc
 
 ### Escalation paths
 
-Consider what should happen if the on-call team member does not respond to a page.
+Define the escalation procedures for when an on-call team member doesn't respond to a page. These escalation paths are encoded in Incident.io for each rotation. Some options are below:
 
 Options include:
 
