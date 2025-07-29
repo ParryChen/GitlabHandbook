@@ -147,10 +147,13 @@ This pattern applies broadly to other analytical needs across GitLab:
 
 Note that consumers will ignore the columns from the events that they don't know about so it is important to keep the clickhouse schema in sync. See this [decision](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/decisions/009_downstream_db_schema_management.md?ref_type=heads) for more details.
 
-<!-- TODO: Add details about:
-- How do we handle schema migrations?
-- Error handling and dead letter queue strategies?
+<!-- TODO: Steps to enable from eng pov
+1. Add tables to siphon and dip
+2. Construct queries - with migrations
+3.
 -->
+
+#### TODO: Add steps from engineering POV on how to enable replication with siphon and next steps regarding enablement of querying from DIP
 
 #### 2. Analytics-Optimized Storage with Materialized Views
 
@@ -281,10 +284,10 @@ This reduces the number of processed rows.
 **Pattern**: Automated systems ensure data remains current and consistent via Materialized views and Siphon
 
 Refresh Architecture:
-- Change Detection: Add source tables that see updates to materialized views
+- Change Detection: Recognize source tables that see updates via materialized views
 - Dependency Tracking: Manage refresh order based on dependencies in Siphon config and trigger re-inserts on changes
 
-While the replication streams correctly mirrors the updates, it does only for the normalized versions of the configured tables. As we move to de-normalize the tables for analytical purposes, separate efforts have to be made to make sure that designed tables remains consistent with updates.
+While the replication streams correctly mirrors the updates, it does only for the normalized versions of the configured tables. As we move to de-normalize the tables for analytical purposes, separate efforts have to be made to make sure that designed tables remains consistent with updates. See [issue](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/148) for more details.
 
 This is better illustrated via an example:
 
@@ -294,14 +297,94 @@ In this example, the hierarchy_work_items pulls `id` via a MV on `siphon_issues`
 
 However, when a related table like `siphon_issue_assignees` change, those changes are not automatically reflected in `hierarchy_work_items` because the MV can only listens to changes on its source table `siphon_issues`.
 
-<!-- TODO: Add specifics about:
-- How frequently do refreshes run?
-- What triggers immediate vs. scheduled refreshes?
-- How do we handle refresh failures?
-- What are the SLAs for data freshness?
--->
+Siphon solves this problem by introducing a mechanism that automatically re-inserts a row in the final table by tracking updates on its depenedent table.
 
-#### 4. Query Interface Options
+It is controlled via configuration:
+
+```yaml
+clickhouse:
+  host: localhost
+  ...
+  refresh_on_change:
+    - stream_identifier: siphon_issue_assignees # which stream to trigger refresh
+      filters: # optional, filter for specific events
+        - column: target_type
+          value: Issue
+      target_keys: # foreign key value columns within the current stream
+        - target_id
+      target_stream_identifier: 'siphon_issues' # which stream to submit the refresh package
+      source_keys:
+        - id
+```
+
+
+##### How it works (WIP, to be re-worded)
+When we receive a change event on the issue_assignees subject, the ClickHouse consumer:
+
+Inserts the rows into siphon_issue_assignees as usual.
+Before acknowledging the message, it emits a logical replication event to the issues subject with a special event type (e.g., type = 2).
+This event only contains the primary key values for the related parent rows.
+
+The goroutine processing the issues subject picks up this event.
+      It recognizes the special type.
+      For each primary key:
+      It selects the latest row from siphon_issues.
+      It re-inserts that row with a new version value.
+
+As a result, the hierarchy_work_items MV sees an update for the parent row, triggering a fresh JOIN — so labels and assignees stay in sync.
+
+#### 4. Consistent access optimized tables (WIP, to be re-worded)
+
+In ClickHouse materialized views act as an INSERT trigger. For all Siphon tables we use the ReplacingMergeTree engine where row updates would also arrive as INSERT statements.
+This can cause data consistency issues in case we use a materialized view to optimize for a different table access method.
+
+Example
+Source table:
+
+```sql
+      CREATE TABLE IF NOT EXISTS siphon_label_links
+      (
+        id Int64,
+        label_id Nullable(Int64),
+        target_id Nullable(Int64),
+        target_type Nullable(String),
+        created_at DateTime64(6, 'UTC') DEFAULT now(),
+        updated_at DateTime64(6, 'UTC') DEFAULT now(),
+        _siphon_replicated_at DateTime64(6, 'UTC') DEFAULT now(),
+        _siphon_deleted Bool DEFAULT FALSE
+      )
+      ENGINE = ReplacingMergeTree(_siphon_replicated_at, _siphon_deleted)
+      PRIMARY KEY id
+```
+
+MV table, optimizing access via target_id:
+
+```sql
+      CREATE TABLE IF NOT EXISTS work_item_label_links
+      (
+        id Int64,
+        label_id Int64,
+        target_id Int64,
+        created_at DateTime64(6, 'UTC'),
+        updated_at DateTime64(6, 'UTC'),
+        version DateTime64(6, 'UTC') DEFAULT now(),
+        deleted Bool DEFAULT FALSE
+      )
+      ENGINE = ReplacingMergeTree(version, deleted)
+      PRIMARY KEY (target_id, label_id, id)
+```
+When the target_id value (old: 1, new: 2) of a label_links record with id=2 in PostgreSQL changes, the change would be properly applied on the source table.
+In the work_item_label_links we would end up with the old row and the new row. No deduplication would happen.
+Proposal
+
+Rework the ClickHouse consumer to handle inserts and updates: instead of inserting a new row version, we should insert 2 rows (delete+insert).
+      Locate the most recent row via the primary keys and re-insert them with the delete flag set to true.
+
+This would "cascade" delete the row in downstream materialized views where different primary key configuration is used.
+
+      Insert the row.
+
+#### 5. Query Interface Options
 
 **Pattern**: Multiple access patterns for different use cases and consumers
 
