@@ -452,7 +452,8 @@ We have many customers who have implemented these, and several that can example 
 One such option, which customers sought explicit support for was [Istio](https://istio.io/latest/docs/).
 It can [blend the two deployment types](https://istio.io/latest/docs/ops/deployment/vm-architecture/), facilitate the interconnection, and secure the communication as described within the projects documentation.
 
-There are several other works ongoing at GitLab, such as Cells and "CYCP", which are likely to involve mTLS and service discovery.
+There are several other works ongoing at GitLab, such as [the new authentication stack](https://gitlab.com/groups/gitlab-org/-/epics/17711),
+which are likely to involve mTLS and service discovery.
 This work may be best left to those projects, and observed closely by this proposal.
 
 ### Consistency Across GitLab Produced Helm Charts
