@@ -17,16 +17,15 @@ When evaluating security issues or MRs, it can be useful to have a way to reprod
 1. Apply the license, either via [admin/settings/addlicense](http://localhost:3333/admin/application_settings/general#js-add-license-toggle) or using the [rails console(https://docs.gitlab.com/administration/license_file/#add-a-license-through-the-console)].
 1. Check if the licese was applied correctly in admin/subscription(http://localhost:3000/admin/subscription)
 
-
 ## Enable Gitlab Duo in GDK
 
 Prerequisites: 
+
 - working GDK intall 
 - GCP console access. Log in to [gcp console](https://console.cloud.google.com) if you have access to `ai-enablement-dev-69497ba7` project. If access is needed, submit an AR with [this](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/new?issuable_template=gcp_group_account_iam_update_request)
 - gcloud CLI is installed. Run `glcoud init` to setup the default configuration
 - Anthropic license key. Submit an access request here using the `Anthropic_Console_Access_Request`. [This link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Anthropic_Console_Access_Request) should start a new issue with the template applied.
 - Search for firebox license key from 1password. 
-
 
 ## Setting up the Gitlab AI Gateway
 
@@ -43,13 +42,14 @@ The prompts are:
 1. Enable hot reload: It will enable hot reloading, which allows the application to update in real-time as you make code changes, without requiring a full restart
 
 Once the install is done move to the `gdk/gitlab` and run the following commands:
+
 - `gdk config set duo_workflow.enabled true`
 - `gdk reconfigure`
 - `gdk restart duo-workflow-service rails`
 
 - Login with the admin user and you should see a new group named gitlab-duo `http://localhost:3000/gitlab-duo`. Add users to this group to get access to AI features
 
-Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `A`I Gateway URL: http://127.0.0.1:5052 `. For debugging use  `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
+Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `AI Gateway URL: http://127.0.0.1:5052 `. For debugging use  `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
 
 ## Enable Duo with VS code
 
