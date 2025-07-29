@@ -284,7 +284,7 @@ To get access to snowflake support portal, please follow the below steps.
 
 * For each update on your case, you will be informed by email
 
-### Snowflake Warehouse Access
+### Warehouse Access
 
 To gain access to Snowflake:
 
@@ -330,7 +330,6 @@ If for whatever reason a user needs to be provisioned outside of Okta and Lumos 
 * Ensure the user is assigned to the `okta-snowflake-users` [Google Group](https://groups.google.com/my-groups)
 
 </details>
-
 
 Finally, are the proper steps for deprovisioning existing users which are not managed by Okta or have been given permissions beyond defaults:
 
