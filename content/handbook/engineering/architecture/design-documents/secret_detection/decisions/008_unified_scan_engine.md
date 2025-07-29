@@ -1,5 +1,5 @@
 ---
-title: "GitLab Secret Detection ADR 008: Unified SD Scan Engine"
+title: "GitLab Secret Detection ADR 008: Unified Scanner"
 ---
 
 ## Context
@@ -14,16 +14,20 @@ Currently, the Secret Detection scans are running for different scan target type
 
 ## Proposal
 
-The proposal is to build a unified Secret Detection core scanning engine that will be used for all the scan target types. The engine's core responsibility will be to run a Secret Detection scan for a given set of payload(s) against the provided scan configuration. The pre-processing (gathering/structuring payload into a scannable format) and the post-processing steps(validity checks etc) will be managed on the caller side. This setup will ensure the reusability of the core scanning logic across all the implementation layers of scan target types.
+The proposal is to build a unified Secret Detection Scanner that will be used for all the scan target types. Its core responsibility is to run Secret Detection scan on a given set of payload(s) against the provided scan configuration. The Scanner may contain one or more underlying `Scan Engine` and possibly run the scan using multiple scan engines simultaneously to obtain accurate findings.
 
-### Characteristics of the unified scan engine
+The Scanner internally uses Processors that run before and after the scan operation to either facilitate the scanning process or enhance the findings (more details [below](#processors)). This approach ensures that the core scanning logic can be reused across all scan target implementations.
 
-* The engine is portable. This is crucial considering some scan target types(source code/artifacts) running in an isolated environment like GitLab CI.
-* The engine can run transactional or streaming-based scan.
-* The engine is cross-platform compatible.
-* The engine is stateless by nature.
-* The engine is highly resource efficient to be able to run in a resource-constrained environment (like in client IDE or small CI environment).
-* The engine is to tweak the scan behavior by accepting user inputs (with defaults):
+Domain-specific preprocessing (such as gathering and structuring data into a scannable format) and postprocessing steps (including validity checks) fall outside the scope of the Scanner module and they are instead handled by the calling application.
+
+### Characteristics
+
+* The Scanner is portable. This is crucial considering some scan target types(source code/artifacts) running in an isolated environment like GitLab CI.
+* The Scanner can run transactional or streaming-based scan.
+* The Scanner is cross-platform compatible.
+* The Scanner is stateless by nature.
+* The Scanner is highly resource efficient to be able to run in a resource-constrained environment (like in client IDE or small CI environment).
+* The Scanner is to tweak the scan behavior by accepting user inputs (with defaults):
   * exclusions (rule/path/value)
   * custom ruleset
   * ruleset version
@@ -31,19 +35,19 @@ The proposal is to build a unified Secret Detection core scanning engine that wi
   * payload size limit
   * payloads acceptable via file-path/dir-path/stdin (binary executable)
   * configurable resource(memory/cpu cores) limit (binary executable)
-* The engine is able to run as a binary executable in air-gapped environments.
+* The Scanner is able to run as a binary executable in air-gapped environments.
 
 ### Pre-requisite
 
-The idea of unified engine could hold true only if we have a scan engine that is highly efficient yet portable by nature. As per the [decision](007_switch_to_go_scan_engine.md), we need to have Vectorscan-based Go scan engine implemented.
+The idea of unified Scanner could hold true only if we have an efficient yet portable Scan Engine. As per the [decision](007_switch_to_go_scan_engine.md), we need to have Vectorscan-based Go scan engine implemented.
 
-### Mode of using the Scan Engine
+### Mode of using Scanner
 
-The minimalistic scope and the stateless nature of the proposed scan engine will open up the _portability_ advantage, which is a necessity for certain target scan types (source code or job artifacts running in CI env). Therefore, the scan engine could be adopted in one of the following three modes depending on the nature of the scan target type (traffic,size,etc.):
+The minimalistic scope and the stateless nature of the proposed Scanner will open up the _portability_ advantage, which is a necessity for certain target scan types (source code or job artifacts running in CI env). Therefore, the scan engine could be adopted in one of the following three modes depending on the nature of the scan target type (traffic,size,etc.):
 
-* **As a Distributed Service**: The scan engine will be wrapped with a REST/gRPC layer having scan API endpoints. The caller makes the scan request over the network. This mode is suitable for SD features having high traffic with lightweight payloads (\<1MB). Example: Scanning Work Items via [Secret Detection Service](https://gitlab.com/gitlab-org/security-products/secret-detection/secret-detection-service)
+* **As a Distributed Service**: The Scanner will be wrapped with a REST/gRPC layer having scan API endpoints. The caller makes the scan request over the network. This mode is suitable for SD features having high traffic with lightweight payloads (\<1MB). Example: Scanning Work Items via [Secret Detection Service](https://gitlab.com/gitlab-org/security-products/secret-detection/secret-detection-service)
 
-* **As an Embedded module**: The core engine in this mode is _embedded_ within the same host as the caller application. The caller invokes the scan for a scannable payload. This mode is transactional by nature. We are already using this mode for the Push Protection feature where the engine is embedded as a Ruby Gem and installed in the Rails monolith. The Rails monolith makes the scan request (including `git diff` data as a scannable payload) to the gem.
+* **As an Embedded module**: The Scanner in this mode is _embedded_ within the same host as the caller application. The caller invokes the scan for a scannable payload. This mode is transactional by nature. We are already using this mode for the Push Protection feature where the engine is embedded as a Ruby Gem and installed in the Rails monolith. The Rails monolith makes the scan request (including `git diff` data as a scannable payload) to the gem.
 
 ![Embedded Mode](/images/engineering/architecture/design-documents/secret_detection/008_scan_mode_embedded.png "Embedded Scan Mode")
 
@@ -51,47 +55,57 @@ The minimalistic scope and the stateless nature of the proposed scan engine will
 
 ![Batch Mode](/images/engineering/architecture/design-documents/secret_detection/008_scan_mode_batch.jpg "Batch Scan Mode")
 
-#### Adapters
+These modes are implemented as Scanner Clients. A `Scanner Client` is an adapter that allows callers to invoke the `Scanner` module. Scanner Clients can be either gRPC service (for distributed processing) or CLI application (for embedded/batch processing).
 
-The engine's minimalistic scope of running the scan for the given payload implies that the caller should implement pre-processing and post-processing steps of the scan. Since the scan target types are located at different sources (ex: Rails/CI/Gitaly), it is important to have a consistent implementation approach across all target types for better maintainability. In addition, there is a decent amount of common logic that exist in the pre-processing and post-processing steps across different scan target types which could be reused between Adapters.
+### Components
 
-We will follow the concept of `Adapters` where an `Adapter` sits between the caller and scan engine abstracting the implementation details, similar to [Language Servers](https://en.wikipedia.org/wiki/Language_Server_Protocol) for IDE. `Adapters` are primarily used in Embedded or Batch mode. 
+The unified Scanner architecture introduces the following components:
 
-![Workflow representing Adapters and Scan engine responsibilities](/images/engineering/architecture/design-documents/secret_detection/008_adapters.png "Workflow representation")
+* **Scanner**: The core component that orchestrates secret detection scans. It receives scannable payloads from Scanner Clients along with Scan configuration, applies preprocessing, invokes the underlying Scan Engine(s), and performs postprocessing on the findings. It is designed to be portable and stateless.
 
-**Example Scenario**: We're currently using `gitleaks` scan engine in Pipeline SD scan. Though `gitleaks` offer a lot of functionalities we don't needed, there are three of them needed for this usecase:
+* **Scan Engine**: The actual engine that performs secret detection logic. This can be a regex-based engine (like Vectorscan), an AI-based engine, or a combination of multiple engines. The Scanner abstracts away engine specifics, allowing different engines to be plugged in seamlessly.
 
-1. To traverse through the git commit tree and retrieve diff data for each commit
-2. Run secret detection scan on the retrieved content(scannable payload) efficiently (ex: scan parallelly, early-exit through keyword-based match, filter noise/FP on the detected findings through entropy etc.)
-3. Create a consumable response as requested by the client via scan params
+* **Processors**: Modular components that run before (`Pre-Processor`) or after (`Post-Processor`) the core scan operation to enhance the scanning process or refine findings.
+  * **Pre-Processors**: Prepare input payloads or provide additional metadata for the scan engine (e.g., AST generation, sanitization).
+  * **Post-Processors**: Refine scan results (e.g., false positive reduction, entropy matching).
 
-The above process typically the same for any scan target type where the `Step 1` represents pre-processing phase of the scan, `Step 2` represents the SD Scan operation itself, and finally the `Step 3` represents the post-processing phase of the scan. The pre-processing and post-processing logic are generally scan target type dependent whereas the scan logic is common across.
+* **Scanner Clients**: Scanner wrappers that allow caller applications to interact with the `Scanner` module. Examples include gRPC services and CLI applications.
 
-If we replicate the above process keeping the context of Adapters + Unified scan engine in mind, we would have an `Adapter` (say `SourceCodeAdapter`) responsible for handling pre-processing and post-processing logic whereas the `Scan engine` responsible for running the SD scan for the given scannable payloads. 
+* **Analyzers**: Applications that invoke the `Scanner` module to scan payloads. They transform payloads into scannable formats and provide scan configurations. Each Analyzer is responsible for a specific scan target type (e.g., Push Protection, Source Code CI, etc).
 
-Here's the comprehensive view of unified scan engine with the different Adapters, each for a scan target type.
+* **Configuration**: Defines Scanner operation parameters, including exclusions, custom rules, and timeout constraints. This is provided by the `Analyzer` to the `Scanner` via the `Scanner Client`.
 
-![High-level Design for unified scan engine with Adapters](/images/engineering/architecture/design-documents/secret_detection/008_high_level_design.png "High-level Design for unified scan engine with Adapters")
+#### Component Hierarchy
 
-### Scan Engine Component Internals
+Here's a high-level view of how these components interact:
 
-As we plan to introduce additional engines (such as [AI-based](https://gitlab.com/groups/gitlab-org/-/epics/17886) or RE2 WASM-based for portability) to detect secrets, the Scanner API should decouple itself from the underlying scan engine. This allows regex-based, AI-based, or multiple scan engines to be plugged in depending on the use case.
+![Component Hierarchy](/images/engineering/architecture/design-documents/secret_detection/008_component_hierarchy.png "Component Hierarchy")
 
-#### Interceptors
+### High-level Design
 
-The Scan Engine component contains Scan Interceptors that intercept before (`Pre-Interceptor`) and after (`Post-Interceptor`) the scan operation performed by the internal engine.
+Here's the comprehensive view of unified Secret Detection Scanner with the different Analyzers, each for a scan target type.
 
-* `Pre-Interceptor` intercepts input payloads and executes specific operations to return either modified payloads or the original payloads with additional metadata. Examples include AST generation for payloads, sanitizing payload data for inline exclusions, etc.
+![High-level Design for unified Secret Detection Scanner](/images/engineering/architecture/design-documents/secret_detection/008_high_level_design.png "High-level Design for unified Secret Detection")
 
-* `Post-Interceptor` intercepts findings detected by the internal engine(s) and returns either hints to discard certain detections due to false positives or runs domain-specific criteria to generate new metadata. Examples include AI-based false positive reduction, entropy matching, etc.
+### Scanner Internals
 
-Interceptors can be either generic (running on every scan) or conditional (triggered by specific criteria such as engine type, customer tier, etc.). They can operate in a chained pipeline where one interceptor's output becomes another's input, or function independently. In both cases, the Scanner API collects the results from all interceptors to determine the final output.
+As we plan to introduce additional scan engines (such as [AI-based](https://gitlab.com/groups/gitlab-org/-/epics/17886) or RE2 WASM-based for portability) to detect secrets, the Scanner API should decouple itself from a single underlying Scan Engine. This allows regex-based, AI-based, or multiple scan engines to be plugged in depending on the use case.
 
-Here's the illustration representing the internals of the Scan Engine Component:
+#### Processors
 
-![Scan Engine Component Internals](/images/engineering/architecture/design-documents/secret_detection/008_scan_engine_internals.png "Scan Engine Component Internals")
+The Scan Engine component contains Processors that intercept before (`Pre-Processor`) and after (`Post-Processor`) the scan operation performed by the internal engine.
 
-## Distribution
+* `Pre-Processor`: Input payloads are passed through pre-processors to execute specific operations. They either return modified payloads or the original payloads with additional metadata helpful for the scan engine. Examples include AST generation for payloads, sanitizing payload data for inline exclusions, etc.
+
+* `Post-Processor` intercepts findings detected by the internal engine(s) and returns either hints to discard certain detections due to false positives or runs domain-specific criteria to generate new metadata. Examples include AI-based false positive reduction, entropy matching, etc.
+
+Processors can be either generic (running on every scan) or conditional (triggered by specific criteria such as engine type, customer tier, etc.). They can operate in a chained pipeline where one processor's output becomes another's input, or function independently. In both cases, the Scanner API collects the results from all processors to determine the final output.
+
+Here's the illustration representing the internal components of the Scanner:
+
+![Scanner Internals](/images/engineering/architecture/design-documents/secret_detection/008_scan_engine_internals.png "Scanner Internals")
+
+### Distribution
 
 Given there are different modes of using the scan engine and the Vectorscan regex engine being platform-dependent, it is important to identify how the engine is made accessible within GitLab applications.
 
