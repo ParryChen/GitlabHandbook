@@ -50,7 +50,9 @@ As part of our transparency value, most Google Docs should be transparent to all
 
 {{% alert title="Employees only vs GitLab" color="warning" %}}
 
-General access controls who a linked file can be shared to using a link. `Employees only` makes the file linkable only to GitLab permanent team members. `GitLab` makes the file linkable to all internal audiences.
+**General access** controls who a linked file can be shared to using a link. `Employees only` makes the file linkable only to GitLab permanent team members. `GitLab` makes the file linkable to all internal audiences.
+
+    <img src="/images/security/corporate/systems/google/drive/internal-sharing/google_drive_file_general_access.png" alt="Google Drive File General Access with Link" width="500"/><br>
 
 {{% /alert %}}
 
