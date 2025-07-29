@@ -27,7 +27,7 @@ Domain-specific preprocessing (such as gathering and structuring data into a sca
 * The Scanner is cross-platform compatible.
 * The Scanner is stateless by nature.
 * The Scanner is highly resource efficient to be able to run in a resource-constrained environment (like in client IDE or small CI environment).
-* The Scanner is to tweak the scan behavior by accepting user inputs (with defaults):
+* The Scanner allows customization the scan behavior by accepting user inputs (with defaults):
   * exclusions (rule/path/value)
   * custom ruleset
   * ruleset version
@@ -36,6 +36,8 @@ Domain-specific preprocessing (such as gathering and structuring data into a sca
   * payloads acceptable via file-path/dir-path/stdin (binary executable)
   * configurable resource(memory/cpu cores) limit (binary executable)
 * The Scanner is able to run as a binary executable in air-gapped environments.
+
+Some of the above characteristics are achieved through Scanner Clients (more details below).
 
 ### Pre-requisite
 
@@ -55,7 +57,7 @@ The minimalistic scope and the stateless nature of the proposed Scanner will ope
 
 ![Batch Mode](/images/engineering/architecture/design-documents/secret_detection/008_scan_mode_batch.jpg "Batch Scan Mode")
 
-These modes are implemented as Scanner Clients. A `Scanner Client` is an adapter that allows callers to invoke the `Scanner` module. Scanner Clients can be either gRPC service (for distributed processing) or CLI application (for embedded/batch processing).
+These modes are implemented as Scanner Clients. A `Scanner Client` is a wrapper interface that allows callers to invoke the `Scanner` module. Scanner Clients can be either gRPC service (for distributed processing) or CLI application (for embedded/batch processing).
 
 ### Components
 
