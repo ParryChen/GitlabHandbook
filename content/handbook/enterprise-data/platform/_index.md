@@ -284,7 +284,7 @@ To get access to snowflake support portal, please follow the below steps.
 
 * For each update on your case, you will be informed by email
 
-### Warehouse Access
+### Snowflake Warehouse Access
 
 To gain access to Snowflake:
 
@@ -307,11 +307,42 @@ If access beyond the default `snowflake_analyst` and `snowflake_analyst_safe`, i
 * When asking to mirror an existing account, please note that access to restricted SAFE data will **not** be provisioned/mirrored (currently provided via `restricted_safe` role).
 * Snowflake is part of the [Access Review Procedure](/handbook/security/security-assurance/security-compliance/access-reviews/) and manager will be asked on a quarterly basis to review the access their team members have in Snowflake. It is expected from the manager to understand the available roles(structure) in Snowflake if approving an AR or reviewing their team member access.
   * In the access review, only the first level of Snowflake roles are reported (the ones that are directly attached to the user). I.e. If a team member does have the `analyst_marketing` role, only the `analyst_marketing` is reported and all inherited roles in the `analyst_marketing` are not.
-    * Roles could be distinguished between functional roles and object roles
+    * Roles could be distinguished between functional roles and object roles (See permissions paradigm below)
       * See this list of functional roles in Snowflake and object roles.
       * Object roles are directly related to systems and gives Team Members access to **all** of the data we extract from those upstream source systems.
       * To know in all detail what a role entails check the [`roles.yml` file](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml).
       * If unsure, during AR process or Access Review, please reach out to a Data Platform Team Member to understand in detail what a specific role entails.
+
+If for whatever reason a user needs to be provisioned outside of Okta and Lumos we have historically use the following process:
+
+<details>
+<summary>Manually Managing Users and Roles for Snowflake</summary>
+
+* Make sure we have an issue in the GitLab Data Team project linking the original access request with the `Provisioning` label applied
+* Login to Snowflake and switch to `securityadmin` role
+  * All roles should be under `securityadmin` ownership
+* Copy the [`user_provision.sql`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/snowflake_provisioning_automation/provision_users/sql_templates/provision_user.sql?ref_type=heads) script and replace the email, firstname, and lastname values in the initial block
+* Document in Snowflake [roles.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml) permifrost config file (this file is automatically loaded every day at 12:00a.m. UTC)
+  * Add the user and user role you created
+  * Assign the user role to new user
+  * Assign any additional roles to user
+* Ensure the user is assigned the application in Okta
+* Ensure the user is assigned to the `okta-snowflake-users` [Google Group](https://groups.google.com/my-groups)
+
+</details>
+
+
+Finally, are the proper steps for deprovisioning existing users which are not managed by Okta or have been given permissions beyond defaults:
+
+* Snowflake deprovision should be done via an offboarding issue or access request issue.
+* Make sure we have an issue in the GitLab Data Team project linking the original source request with the `Deprovisioning` label applied.
+* Login to Snowflake and switch to `securityadmin` role
+  * All roles should be under `securityadmin` ownership.
+* Copy the [`user_deprovision.sql`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/snowflake_provisioning_automation/provision_users/sql_templates/deprovision_user.sql?ref_type=heads) script and replace the USER_NAME. The reason for not removing and leaving the user in snowflake and setting disabled = TRUE is to have a record of when the user lost access.
+* Remove the user from `okta-snowflake-users` [Google Group](https://groups.google.com/my-groups)
+* Remove the user records in Snowflake [roles.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml) permifrost config file (this file is automatically loaded every day at 12:00a.m. UTC)
+
+For more information, watch this [recorded pairing session](https://youtu.be/-vpH0aSeO9c) (must be viewed as GitLab Unfiltered).
 
 ### Snowflake Permissions Paradigm
 
@@ -423,35 +454,6 @@ graph LR
     A([User: ssichak]) -->|Member of| B[User Role: ssichak]
     A -->|Member of| C[Privileged Role: securityadmin]
 ```
-
-#### **Managing Roles for Snowflake**
-
-Here are the proper steps for provisioning a new user and user role:
-
-* Make sure we have an issue in the GitLab Data Team project linking the original request with the `Provisioning` label applied
-* Login to Snowflake and switch to `securityadmin` role
-  * All roles should be under `securityadmin` ownership
-* Copy the [`user_provision.sql`](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/user_provision.sql) script and replace the email, firstname, and lastname values in the initial block
-* If a password is needed, use [Password Generator](https://www.avast.com/random-password-generator#mac) to create one
-  * Send username and password credentials to user with [One Time Secret](https://onetimesecret.com/) or via Slack
-* Document in Snowflake [roles.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml) permifrost config file (this file is automatically loaded every day at 12:00a.m. UTC)
-   Add the user and user role you created
-  * Assign the user role to new user
-  * Assign any additional roles to user
-* Ensure the user is assigned the application in Okta
-* Ensure the user is assigned to the `okta-snowflake-users` [Google Group](https://groups.google.com/my-groups)
-
-Here are the proper steps for deprovisioning existing user:
-
-* Snowflake deprovision should be done via an offboarding issue or access request issue.
-* Make sure we have an issue in the GitLab Data Team project linking the original source request with the `Deprovisioning` label applied.
-* Login to Snowflake and switch to `securityadmin` role
-  * All roles should be under `securityadmin` ownership.
-* Copy the [`user_deprovision.sql`](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/user_deprovision.sql) script and replace the USER_NAME. The reason for not removing and leaving the user in snowflake and setting disabled = TRUE is to have a record of when the user lost access.
-* Remove the user from `okta-snowflake-users` [Google Group](https://groups.google.com/my-groups)
-* Remove the user records in Snowflake [roles.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml) permifrost config file (this file is automatically loaded every day at 12:00a.m. UTC)
-
-For more information, watch this [recorded pairing session](https://youtu.be/-vpH0aSeO9c) (must be viewed as GitLab Unfiltered).
 
 ## Snowflake Provisioning Automation
 
