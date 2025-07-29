@@ -147,13 +147,16 @@ This pattern applies broadly to other analytical needs across GitLab:
 
 Note that consumers will ignore the columns from the events that they don't know about so it is important to keep the clickhouse schema in sync. See this [decision](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/decisions/009_downstream_db_schema_management.md?ref_type=heads) for more details.
 
-<!-- TODO: Steps to enable from eng pov
-1. Add tables to siphon and dip
-2. Construct queries - with migrations
-3.
--->
 
-#### TODO: Add steps from engineering POV on how to enable replication with siphon and next steps regarding enablement of querying from DIP
+##### How to enable replication with siphon and enable querying from DIP/ClickHouse
+
+Steps for including respective Gitlab tables for replication via Siphon and available for querying:
+
+0. Recognize the tables that should be optimized for analytical use cases
+1. Add tables configuration to siphon
+2. Define correspoding schema for the tables in ClickHouse
+3. Define queries by applying the patterns that reflects the usage of the data
+4. Query the data available on ClickHouse
 
 #### 2. Analytics-Optimized Storage with Materialized Views
 
