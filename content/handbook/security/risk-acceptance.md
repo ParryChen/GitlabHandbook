@@ -113,12 +113,14 @@ Who: Appropriate Program Review Team member (see Program Review Team Assignments
 
 #### Approval Authority Matrix
 
-| Risk Severity| Program Review Team| Department Management| Director/VP| CISO|
-|--|--|--|--| --|
-| Low| :checkmark: Approve| - | -| -|
-|Medium| Review and recommend| :checkmark: Approve| -| -|
-|High| Review and recommend| Review | :checkmark: Approve| -|
-|Critical| Review and recommend| Review | :checkmark: Approve| Notify|
+Based on the assessed risk severity, approval should be received from the designated level.
+
+|Program| Low| Medium| High| Critical|
+|--|--|--|--|--|
+| Observation Management| Program Review Team| Department Management| Director/VP| Director/VP + CISO Notification|
+| Penetration Testing| Program Review Team| Department Management| Director/VP| Director/VP + CISO Notification|
+| TPRM Security Notices| - | Program Review Team + VP| Program Review Team + VP| Program Review Team + VP|
+| Vulnerability Management| Program Review Team|  Department Management| Director/VP| Director/VP + CISO Notification|
 
 ### Step 3: Review and Approval
 
