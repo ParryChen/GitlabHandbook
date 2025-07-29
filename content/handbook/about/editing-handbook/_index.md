@@ -333,7 +333,6 @@ At the moment, when community contributions are submitted to the handbook, the p
    - While this should be resolved, to unblock, run a new pipeline as team members can access the existing artifacts.
 1. Private fork: contributors should use a public fork, or the community fork.
 
-
 ### Fixing default branch errors
 
 MR pipelines should catch almost all errors before they are merged into the relevant repository.
