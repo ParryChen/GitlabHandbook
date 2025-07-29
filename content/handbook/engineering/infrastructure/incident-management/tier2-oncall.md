@@ -30,7 +30,7 @@ To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 On
 
 ## Expectations for rotation members
 
-- Respond when a page is recieved
+- Complete all mandatory onboarding training materials
 - Assist with complex, domain-specific incidents that Tier-1 cannot resolve independently
 - Acknowledge pages within 15 minutes
 - If you feel that you are allocated too many shifts, it is your responsibility to raise this with the rotation owner
