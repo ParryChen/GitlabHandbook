@@ -155,7 +155,7 @@ Our team requires flexible and responsive data infrastructure to support **rapid
 
 #### Current State Analysis
 
-| Requirement | Our Expectation | Why We Need This | Snowflake | Internal Events* | BigQuery + Grafana |
+| Requirement | Our Expectation | Why We Need This | Snowflake | Internal Events (Snowflake)* | BigQuery + Grafana |
 |-------------|-----------------|------------------|-----------|-------------------|-------------------|
 | **Data Latency** | < 30 minutes | Real-time incident detection, master-broken monitoring | ❌ 24 hours | ❌ 24 hours | ✅ < 5 minutes |
 | **Self-service Access** | No approval workflows | Rapid experimentation without delays | ❌ Approval needed | ✅ MR review only | ✅ Available |
