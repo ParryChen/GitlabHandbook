@@ -143,6 +143,7 @@
 /handbook/engineering/infrastructure/projects/ /handbook/engineering/infrastructure-platforms/projects/ 301
 /handbook/engineering/infrastructure/release-tools/ /handbook/engineering/infrastructure-platforms/release-tools/ 301
 /handbook/engineering/infrastructure/service-maturity-model/ /handbook/engineering/infrastructure-platforms/service-maturity-model/ 301
+/handbook/engineering/testing/risk-mapping/ /handbook/engineering/infrastructure/engineering-productivity/ 301
 
 # AI reorg - remove 2025-09-30
 /handbook/engineering/ai/data-science/ /handbook/engineering/ai/ 301

@@ -167,7 +167,7 @@ Upon approval, the maintainer who merges the MR will:
 
 [`gitlab-quality`](https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa)
 
-- Choose which Quality project(s) you would like to become a maintainer for:
+- Choose which DevEx project(s) you would like to become a maintainer for:
   - [`GitLab (/qa)`](https://gitlab.com/gitlab-org/gitlab/-/tree/master/qa)
   - [`GitLab-QA`](https://gitlab.com/gitlab-org/gitlab-qa)
   - [`GitLab Triage`](https://gitlab.com/gitlab-org/gitlab-triage/)
@@ -175,7 +175,6 @@ Upon approval, the maintainer who merges the MR will:
   - [`GitLab CustomersDot (/qa)`](https://gitlab.com/gitlab-org/customers-gitlab-com/-/tree/staging/qa/)
   - [`GitLab Environment Toolkit (GET)`](https://gitlab.com/gitlab-org/gitlab-environment-toolkit)
   - [`GitLab Performance Tool (GPT)`](https://gitlab.com/gitlab-org/quality/performance)
-- The requirements for each project is different, please make sure to read the [maintainer section in the Quality handbook](/handbook/engineering/infrastructure/engineering-productivity/project-management/#reviewers-and-maintainers).
 
 #### Project maintainer process for `gitlab-secure-analyzers`
 
