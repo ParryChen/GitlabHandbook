@@ -111,6 +111,10 @@ To page a Tier 2 team, use `/inc escalate` in Slack and choose the team you'd li
 
 Some systems use a best-effort rotation rather than an on-call system. For example, the Release Managers rotation is best effort where a pair of engineers are on duty for a week at a time.
 
+Best effort rotations do not have an SLA and lack of response will not lead to an incident. 
+
+The decision to use a best effort rotation should center around the on-call requirements rather than the size or nature of the team.
+
 ## Role-Team Mapping
 
 This table shows which teams typically fulfill which roles during incident response:
