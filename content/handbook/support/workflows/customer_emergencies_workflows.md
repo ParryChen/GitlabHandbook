@@ -210,8 +210,8 @@ As the CEOC you will work with the customer along with other Support Engineers t
 ### Stage 5: Close
 
 1. After working with the customer, based on the progress you can:
-    - Close the emergency if the issue is [resolved](#when-the-customer-incident-is-resolved).
-    - Reconvene at a later point and ask customer to raise a [follow up emergency](#when-the-customer-incident-is-not-resolved) if the issue is not resolved and
+    - Close the emergency if the issue is [resolved](#when-the-customer-emergency-is-resolved).
+    - Reconvene at a later point and ask customer to raise a [follow up emergency](#when-the-customer-emergency-is-not-resolved) if the issue is not resolved and
       additional information or resources are needed.
     - [Ask help if you don't know what to do](#what-to-do-if-you-dont-know-what-to-do).
 2. For some emergencies, it would be beneficial to conduct a [retrospective](/handbook/support/workflows/customer-emergency-retro) after the issue is resolved,
@@ -379,9 +379,9 @@ Remember that as the DRI, you maintain ownership of the ticket until one of thes
 - You've properly handed off DRI responsibility to another engineer during your shift change
 - A new emergency ticket is created for follow-up (in which case, link the tickets and ensure the new ticket has a DRI assigned)
 
-#### When the customer incident is not resolved
+#### When the customer emergency is not resolved
 
-Situations may arise where a customer incident has not been resolved, but they need to step away for an extended time period, such as overnight to get rest. Before ending the call in this situation, explain to the customer that they need to create a *new* emergency for follow-up. Creating a new emergency ensures that there is a DRI when the customer is available again.
+Situations may arise where a customer emergency has not been resolved, but they need to step away for an extended time period, such as overnight to get rest. Before ending the call in this situation, explain to the customer that they need to create a *new* emergency for follow-up. Creating a new emergency ensures that there is a DRI when the customer is available again.
 
 For example:
 
@@ -394,9 +394,9 @@ When the call has ended:
 1. Tag the next on-call engineer in the emergency's Slack thread.
 1. Merge into non-emergency ticket to consolidate and link everything.
 
-#### When the customer incident is resolved
+#### When the customer emergency is resolved
 
-As soon as the customer incident is resolved, mark the emergency ticket as solved. Consider whether an emergency summary is necessary to add in an internal comment. Any follow up work should be **in a separate ticket** – do **NOT** continue work within the emergency ticket.
+As soon as the customer emergency is resolved, mark the emergency ticket as solved. Consider whether an emergency summary is necessary to add in an internal comment. Any follow up work should be **in a separate ticket** – do **NOT** continue work within the emergency ticket.
 
 - **Option 1: A related ticket already exists:**
    1. Add an internal comment linking to the (solved) emergency ticket.
@@ -424,7 +424,7 @@ Another option to consider is creating a [pairing issue](https://gitlab.com/gitl
 
 ## What to do if you don't know what to do
 
-First, remember that your primary role is incident management. You are not expected to have all the answers personally and immediately.
+First, remember that your primary role is emergency management. You are not expected to have all the answers personally and immediately.
 
 Your primary job is to coordinate the emergency response. That could mean:
 
@@ -674,7 +674,7 @@ If a non-24x7 eligible customer submits an emergency case outside the [working h
 
 ##### Responding to after hours emergencies
 
-Team members who are working after the 12x5 hours may opt to provide support for customers who are having a production incident at the engineer's own discretion. When addressing these it is important to ensure the following is clear with the customer:
+Team members who are working after the 12x5 hours may opt to provide support for customers who are having a production emergency at the engineer's own discretion. When addressing these it is important to ensure the following is clear with the customer:
 
 - They are not entitled to 24x7 support based on their subscription
 - Emergency support is being provided as a one off exception based on the engineer's availability and future after hours support is not guaranteed
