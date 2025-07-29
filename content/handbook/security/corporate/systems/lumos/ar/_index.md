@@ -41,8 +41,6 @@ We are migrating tech stack applications to Lumos iteratively and not all apps a
 
 {{% alert title="Can you change the level of access being granted before approval?" color="warning" %}}
 
-Can you change the level of access being granted before approval?
-
 Yes! Click the “Edit” button on the Slack approval request, or click on the approval request in Lumos, then change the groups to which the user requested.
 
 You might need to do this if someone is being added to an “admin” group and shouldn’t be in that group. If the user shouldn’t have access at all, just deny the request!
