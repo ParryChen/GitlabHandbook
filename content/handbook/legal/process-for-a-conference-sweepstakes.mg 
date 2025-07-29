@@ -101,12 +101,29 @@ This process uses an automated workflow to generate rules. This is accomplished 
 ## Administrative Responsibilities
 1. The DRI for each sweepstakes is responsible for determining the eligibility of entries prior to selecting a winner. This may be done manually or through an automated process and should include the rejection of all entries by an individual who submits more than 1 entry, the rejection of any entries where the participant is not a resident of a country within the promotional territory, and the rejection of any entries which do not meet eligibility requirements.
 1. The DRI for each sweepstakes is also responsible for qualifying every proposed winner prior to distributing prizes. This is accomplished through the use of a [Declaration of Eligibility and Release](https://drive.google.com/drive/folders/1KzA3c232H146VvJjXChMqkTaLrY9pK9m/view?usp=sharing) which should be emailed to the proposed winner when they are initially notified. There is a defined window of time for the Declaration to be returned by the proposed winner and failure to do so will result in forfeiture of the Prize. Should a proposed Winner fail to return the Declaration, the DRI may select an alternate winner from the remaining pool of eligible entries, but you are not required to do so. The Declaration of Eligibility and Release will contain personal data of the winner and therefore must be treated in accordance with GitLab standards for the security and protection of personal data. It must also be retained for 24 months after the winner is confirmed.
-   1. Google Drive folder to store the full executed Declarations
+   - *[Google Drive folder](https://drive.google.com/drive/u/0/folders/1N_QWaMBUhaaXaO0_zDeoIM7fqb7RuhvV) to store the full executed Declarations. Please create a separate folder for each sweepstakes.*
+
 
 ## Standard Promotional Rules and Abbreviated Rules
 There is a set of Official Rules which applies for every sweepstakes offered and is permanently hosted here. The Official Rules are structured and formatted so that they apply to every sweepstakes. The details which apply to a specific sweepstakes are outlined in the Abbreviated Rules - generated through the automated workflow of the Google form.
 
 Abbreviated Rules will generate upon submission of the Google Form and will look similar to this:
 
+```plain
+         **The The 2025 GitLab Sweepstakes at X Conference** begins on 8/18/2025 at 12:00:00 PM
+         UTC, and ends on 8/22/2025 at 12:00:00 PM, UTC (the “Promotion Period”). **NO PURCHASE
+         NECESSARY TO ENTER OR WIN.** Enter for a chance to win during the Promotion Period by
+         visiting the GitLab Booth at the conference and scan the QR code at the booth to access the
+         Entry Form, which must be completed at the GitLab Booth. Any Form not completed by
+         accessing it at the GitLab Booth will not be accepted. You will be entered for a chance to win
+         One (1) GitLab-branded thermos. Approximate Retail Value of the prize is USD $30.00; one (1)
+         prize(s) total, and the total value of all prizes is USD $30.00 The winner(s) will be drawn at
+         random on 8/25/2025. Sweepstakes is only open to legal residents of United States. Open only
+         to residents within the Promotional Territory defined above, who are at the age majority in their
+         locale and who meet the Eligibility Requirements for the Promotional Game. All entries must be
+         received within the Promotion Period. Sponsor is GitLab, Inc., 268 Bush Street, #350, San
+         Francisco, CA 94104.
+         For the complete Official Rules, click [Here].
+```
 
 
