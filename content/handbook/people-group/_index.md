@@ -1,6 +1,7 @@
 ---
 title: People Group
 description: "The People Group at GitLab supports all GitLab team members through the complete team member lifecycle."
+date: 2025-07-08
 ---
 
 ## Welcome
