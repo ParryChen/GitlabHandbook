@@ -223,3 +223,4 @@ The team follows [GitLab meeting practices and standards](/handbook/company/cult
 ### IT EntApps PMO Slack Channels
 
 - [#entapps-portfolio-planning](https://gitlab.enterprise.slack.com/archives/C05FHBPU3NJ) is the primary channel for all EntApps Portfolio related conversations. This is where GitLab team members can link to their issues, ask for help, direction, and get general feedback from members of the PMO team.
+
