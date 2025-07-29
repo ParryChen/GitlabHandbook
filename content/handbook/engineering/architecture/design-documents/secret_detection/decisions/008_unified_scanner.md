@@ -91,7 +91,7 @@ Here's the comprehensive view of unified Secret Detection Scanner with the diffe
 
 ### Scanner Internals
 
-As we plan to introduce additional scan engines (such as [AI-based](https://gitlab.com/groups/gitlab-org/-/epics/17886) or RE2 WASM-based for portability) to detect secrets, the Scanner API should decouple itself from a single underlying Scan Engine. This allows regex-based, AI-based, or multiple scan engines to be plugged in depending on the use case.
+As we plan to introduce additional scan engines (such as [AI-based (internal)](https://gitlab.com/groups/gitlab-org/-/epics/17886) or RE2 WASM-based for portability) to detect secrets, the Scanner API should decouple itself from a single underlying Scan Engine. This allows regex-based, AI-based, or multiple scan engines to be plugged in depending on the use case.
 
 #### Processors
 
@@ -99,7 +99,7 @@ The Scan Engine component contains Processors that intercept before (`Pre-Proces
 
 * `Pre-Processor`: Input payloads are passed through pre-processors to execute specific operations. They either return modified payloads or the original payloads with additional metadata helpful for the scan engine. Examples include AST generation for payloads, sanitizing payload data for inline exclusions, etc.
 
-* `Post-Processor` intercepts findings detected by the internal engine(s) and returns either hints to discard certain detections due to false positives or runs domain-specific criteria to generate new metadata. Examples include AI-based false positive reduction, entropy matching, etc.
+* `Post-Processor` processes findings detected by the internal engine(s) and returns either hints to discard certain detections due to false positives or runs domain-specific criteria to generate new metadata. Examples include AI-based false positive reduction, entropy matching, etc.
 
 Processors can be either generic (running on every scan) or conditional (triggered by specific criteria such as engine type, customer tier, etc.). They can operate in a chained pipeline where one processor's output becomes another's input, or function independently. In both cases, the Scanner API collects the results from all processors to determine the final output.
 

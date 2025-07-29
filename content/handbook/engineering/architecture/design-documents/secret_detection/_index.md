@@ -153,7 +153,7 @@ as self-managed instances.
 - [005: Use Runway for service deployment](decisions/005_use_runway_for_deployment)
 - [006: Unified SD Support for all GitLab Environments](decisions/006_support_for_all_environments)
 - [007: Switch to Vectorscan-based Go scan engine](decisions/007_switch_to_go_scan_engine)
-- [008: Unified SD Scanner](decisions/008_unified_scan_engine)
+- [008: Unified SD Scanner](decisions/008_unified_scanner)
 
 ## Challenges
 
@@ -377,7 +377,7 @@ A single Secret Detection scanner for all scan target types. The overall design 
 
 ![High-level Design for unified SD Scanner](/images/engineering/architecture/design-documents/secret_detection/008_high_level_design.png "High-level Design for unified SD Scanner")
 
-Read more details about unified SD Scanner [here](decisions/008_unified_scan_engine.md).
+Read more details about unified SD Scanner [here](decisions/008_unified_scanner.md).
 
 #### High-level SD detection flow for Work Items
 
