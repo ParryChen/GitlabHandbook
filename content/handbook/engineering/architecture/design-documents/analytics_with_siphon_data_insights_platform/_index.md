@@ -61,7 +61,7 @@ proven blueprints for building scalable analytical workloads.
 * Create a foundation for migrating existing analytical workloads to the unified platform
 
 <!-- TODO: maybe remove these -->
-#### Success Metrics:
+#### Success Metrics
 
 * Reduction in time-to-market for new analytical features (target: 50% faster development cycles)
 * Improved query performance for analytical workloads (target: sub-second response times for most queries)
@@ -69,7 +69,7 @@ proven blueprints for building scalable analytical workloads.
 * Increased developer satisfaction with analytics development experience
 
 <!-- TODO: maybe remove these -->
-#### Secondary Opportunities:
+#### Secondary Opportunities
 
 * Establish GitLab as a platform that provides comprehensive real-time insights to customers
 * Create opportunities for advanced AI/ML features built on real-time data
@@ -111,7 +111,7 @@ This covers metrics from [Value Stream Analytics](https://docs.gitlab.com/user/g
 and also metrics from [Issue Analytics](https://docs.gitlab.com/user/group/issues_analytics/), such as:
 * Opened/closed issues in the given time range, filterable by authors, labels etc.
 
-#### Requirements:
+#### Requirements
 
 - Offer consistent functionality as available via PostgreSQL
 - Improve query performance for interactive dashboards (sub-second to 5 seconds)
@@ -325,13 +325,10 @@ When we receive a change event on the `siphon_issue_assignees` subject, the cons
 
 As a result, the `hierarchy_work_items` will see an update on `siphon_issue`, triggering a fresh JOIN — so assignees will stay in sync with upstream.
 
-#### 4. Consistent access optimized tables (WIP, to be re-worded)
+#### 4. Consistent access for optimized tables
 
-In ClickHouse materialized views act as an INSERT trigger. For all Siphon tables we use the ReplacingMergeTree engine where row updates would also arrive as INSERT statements.
-This can cause data consistency issues in case we use a materialized view to optimize for a different table access method.
-
-Example
-Source table:
+All replicated tables in Siphon initially use the `ReplacingMergeTree` engine with ordering keys that are intially based on how the original table is designed.
+It is possible to create an optimized view with a different set of ordering key, for e.g.
 
 ```sql
       CREATE TABLE IF NOT EXISTS siphon_label_links
@@ -339,17 +336,13 @@ Source table:
         id Int64,
         label_id Nullable(Int64),
         target_id Nullable(Int64),
-        target_type Nullable(String),
-        created_at DateTime64(6, 'UTC') DEFAULT now(),
-        updated_at DateTime64(6, 'UTC') DEFAULT now(),
-        _siphon_replicated_at DateTime64(6, 'UTC') DEFAULT now(),
-        _siphon_deleted Bool DEFAULT FALSE
+        ...
       )
-      ENGINE = ReplacingMergeTree(_siphon_replicated_at, _siphon_deleted)
+      ENGINE = ReplacingMergeTree(version, deleted)
       PRIMARY KEY id
 ```
 
-MV table, optimizing access via target_id:
+to optimize access via target_id, this can be duplicated with the help of materialized view as:
 
 ```sql
       CREATE TABLE IF NOT EXISTS work_item_label_links
@@ -357,24 +350,18 @@ MV table, optimizing access via target_id:
         id Int64,
         label_id Int64,
         target_id Int64,
-        created_at DateTime64(6, 'UTC'),
-        updated_at DateTime64(6, 'UTC'),
-        version DateTime64(6, 'UTC') DEFAULT now(),
-        deleted Bool DEFAULT FALSE
+        ...
       )
       ENGINE = ReplacingMergeTree(version, deleted)
       PRIMARY KEY (target_id, label_id, id)
 ```
-When the target_id value (old: 1, new: 2) of a label_links record with id=2 in PostgreSQL changes, the change would be properly applied on the source table.
-In the work_item_label_links we would end up with the old row and the new row. No deduplication would happen.
-Proposal
 
-Rework the ClickHouse consumer to handle inserts and updates: instead of inserting a new row version, we should insert 2 rows (delete+insert).
-      Locate the most recent row via the primary keys and re-insert them with the delete flag set to true.
+One thing to note here is that row updates are treated as INSERT statements(to work with ClickHouse and underlying table engine).
 
-This would "cascade" delete the row in downstream materialized views where different primary key configuration is used.
+So in cases like these, this can result in data consistency issues when the values in the original table `siphon_label_links` are updated correctly with the deduplication mechanism of `ReplacingMergeTree` but the optimized table would end up with copies of both the old and the new row.
 
-      Insert the row.
+Siphon will take care of this with the consumer listening on the subject for the upstream table will instead of inserting a new row version, inserts 2 rows one for deleting the old row and one for inserting the new version.
+This will work as a delete cascade for the row in the downstream table based on materialized view.
 
 #### 5. Query Interface Options
 
