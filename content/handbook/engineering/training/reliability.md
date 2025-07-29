@@ -70,16 +70,6 @@ This material is available as a [learning pathway on GitLab's Level Up](https://
 
 [Limiting the impact of far-reaching work](/handbook/engineering/devops/#reducing-the-impact-of-far-reaching-work)
 
-## Overview of Risk Mapping
-
-<!-- blank line -->
-<figure class="video_container">
-  <iframe src="https://www.youtube.com/embed/-i0bFAznPGI" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
-<!-- blank line -->
-
-[Developer Experience Risk Mapping](/handbook/engineering/testing/risk-mapping/)
-
 ## MR acceptance checklist
 
 <!-- blank line -->
