@@ -829,6 +829,9 @@ The default setting of showing the previous (older) message is usually preferred
 
 <img src="https://about.gitlab.com/images/press/logo/png/gitlab-logo-gray-rgb.png" alt="GitLab Logo" width="98" height="37">
 
+<!-- The linked file is in static/images/press/logo/png/gitlab-logo-gray-rgb.png -->
+<!-- Up to date logos are at https://about.gitlab.com/press/press-kit/ -->
+
 #### Email signature if employed by our German entity
 
 During onboarding you may have been asked to set up your GitLab Gmail and your email signature using the [following example as a guideline](/handbook/tools-and-tips/#email-signature). If you are employed by our German entity, you will need to add some company related details to the end of your email signature as set out [here](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-and-compliance/germany/germany-works-council/#email-signature-if-employed-by-our-german-entity) (*accessible internally to GitLab only*).
