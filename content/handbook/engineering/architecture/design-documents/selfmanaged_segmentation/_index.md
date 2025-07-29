@@ -578,7 +578,7 @@ Pre-requisite work to this functionality:
 ### GitLab Development team, seeking to add a feature requiring a new component
 
 For this Journey, we will represent a development team within GitLab seeking to add a component to GitLab.
-We will examine OpenBao, for [GitLab Secrets Manager](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/secret_manager/).
+We will examine OpenBao, for [GitLab Secrets Manager](../secret_manager/).
 
 This follows the flow as presented in the [proposal outline](#proposal) above.
 
@@ -617,7 +617,7 @@ means of deploying all items within Kubernetes. This could have been accomplishe
 of possible ways. We looked specifically into a [strangler fig pattern](https://en.wikipedia.org/wiki/Strangler_fig_pattern)
 by way of packaging a micro-distribution of Kubernetes into the Omnibus, then slowly switching
 all components to be deployed into that cluster.
-While that [exploration](https://docs.google.com/document/d/1a_3GAdXnCB0l8f6OR-bSft6BPZ5pWuCyw76ShsKpgfM/edit?tab=t.0) 
+While that [exploration](https://docs.google.com/document/d/1a_3GAdXnCB0l8f6OR-bSft6BPZ5pWuCyw76ShsKpgfM/edit?tab=t.0)
 was a worthwhile exercise, we acknowledge that the impact on complexity, resource requirements,
 and supplemental customer experience requirements give us pause. This is concern is compounded when
 accounting for the maintenance burden's onus and risk placed upon GitLab to deliver regular builds,
