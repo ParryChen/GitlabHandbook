@@ -30,7 +30,7 @@ This phased approach ensures an MVP can be delivered early, with incremental sec
 
 ## Goals
 
-- Enable public projects on gitlab.com to achieve [SLSA Build Level 3](https://slsa.dev/spec/v1.1/levels#build-l3) compliance requirements while minimizing disruption to existing workflows.
+- Enable public projects to achieve [SLSA Build Level 3](https://slsa.dev/spec/v1.1/levels#build-l3) compliance requirements while minimizing disruption to existing workflows.
 - Embed GitLab-specific platform data (pipeline variables, commit IDs) into provenance for traceability.
 - Support out-of-pipeline signing with GitLab's Trusted Control Plane, isolating signing keys from build environments.
 
@@ -38,7 +38,7 @@ This phased approach ensures an MVP can be delivered early, with incremental sec
 
 - Collecting dependencies of all possible programming ecosystems (focus on key ecosystems first).
 - Replacing GitLab's existing artifact storage and distribution mechanisms.
-- Supporting all project types and GitLab distribution mechanisms (focus on public projects on gitlab.com first).
+- Supporting all project types (focus will be on public projects initially).
 
 ## Terminology/Glossary
 
