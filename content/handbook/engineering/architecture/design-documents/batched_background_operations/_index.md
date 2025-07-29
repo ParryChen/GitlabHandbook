@@ -66,16 +66,11 @@ to reuse them in BBO framework.
 
 New operations will be created in `batched_background_operations` table. It has ['active', 'paused', 'failed', 'finished'] statuses and below partitions.
 
-1. batched_background_operations_executable (active or paused)
-2. batched_background_operations_failed
-3. batched_background_operations_finished
+1. batched_background_operations_failed (status: failed)
+2. batched_background_operations_finished (status: finished)
 
-Ideally we want `batched_background_operations_executable` to be hash partitioned to reduce table writes load and help out vacuum operation, but since our existing partition manager
-does not support nested partition yet, we will have proper indexes on this table and extend when [issue#557874](https://gitlab.com/gitlab-org/gitlab/-/issues/557874) gets completed.
-
-`drop_failed_batched_background_operations` and `drop_finished_batched_background_operations` crons will be running every `14 days` which will DROP failed and finished partitions respectively.
-
-The above crons can be replaced with time decay (nested)partitions once [issue#557874](https://gitlab.com/gitlab-org/gitlab/-/issues/557874) gets completed.
+Both the partitions will be further partitioned based on the created timestamp with a retention of 14 days. This will make sure
+finished/failed operations are getting dropped in a regular interval.
 
 #### batched_background_operation_jobs
 
@@ -84,14 +79,14 @@ _batched_background_migration_jobs_ and _batched_background_migration_transition
 
 To avoid this issue in BBO, as `batched_background_migration_jobs` holds the batched job information and only last job's `max_cursor` is used to create the next job, we can safely delete the operation_jobs by storing last job's max-cursor info in `batched_background_operations` table itself.
 
-It has ['pending', 'running', 'failed', 'succeeded'] statuses, and to avoid a bulk deletes we can create a new partition `batched_background_migration_jobs_executed` to hold failed/succeeded jobs which can then be dropped by a cron.
-So that `batched_background_operations` deletes don't have to cascade to jobs table.
+It has ['pending', 'running', 'failed', 'succeeded'] statuses, and to avoid a bulk deletes we can create a new partition `batched_background_migration_jobs_executed` to hold failed/succeeded jobs with a retention of 7 days.
+So that `batched_background_operations` deletes don't have to cascade to the jobs table.
 
 #### batched_background_operation_transition_logs
 
 There is an ongoing [discussion](https://gitlab.com/gitlab-org/gitlab/-/issues/434089#note_2653929336) around not having this table (in BBM framework) and handle exceptions elsewhere.
 
-We will try to avoid this additional table, if not this will be partitioned with a retention period.
+We will try to avoid this additional table, if not this will be partitioned based on the created timestamp with a retention period similar to BBM framework.
 
 ### Specifications
 
