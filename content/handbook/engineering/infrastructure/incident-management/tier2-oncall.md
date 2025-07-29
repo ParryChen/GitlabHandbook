@@ -34,7 +34,7 @@ To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 On
 - Assist with complex, domain-specific incidents that Tier-1 cannot resolve independently
 - Acknowledge pages within 15 minutes
 - If you feel that you are allocated too many shifts, it is your responsibility to raise this with the rotation owner
-- If you will be on-leave, you need to find cover for your on-call shifts
+- If you will be out of office for any reason (leave, holidays, etc.), you must arrange coverage for your on-call shifts.
 - If you will be on extended leave, you need to contact your rotation owner to adjust the on-call schedule
 
 ### Practical aspects of being on-call
