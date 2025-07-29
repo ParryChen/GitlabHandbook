@@ -199,7 +199,7 @@ This is to ensure that [GitLab Bot auto-labeling](/handbook/engineering/infrastr
 
 Upon approval, tag the group Technical Writer in the merge request to ensure [documentation metadata](https://docs.gitlab.com/development/documentation/#stage-and-group-metadata) is updated after the category change is merged.
 
-Ensure that relevant slack channels are updated following our [slack channel naming convention](/handbook/communication/chat/#channel-categories), open an [access request](/handbook/security/corporate/end-user-services/onboarding-access-requests/access-requests/) to have slack channel names updated as they can no longer be updated by creators.
+Ensure that relevant slack channels are updated following our [slack channel naming convention](/handbook/communication/chat/#channel-categories), open an [access request](/handbook/security/corporate/end-user-services/access-requests/access-requests/) to have slack channel names updated as they can no longer be updated by creators.
 
 ### Examples
 
@@ -343,12 +343,6 @@ Maybe we should make our features easier to search to replace the section below.
 
 [Monitor stage](/handbook/product/categories/#monitor-stage)
 
-### Other functionality in Engineering Productivity
-
-[Engineering Productivity](/handbook/engineering/infrastructure/engineering-productivity/)
-
-- [GDK](/handbook/engineering/infrastructure/engineering-productivity/gdk/)
-
 ### Other functionality in Developer Experience
 
 [Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience/)
@@ -358,6 +352,7 @@ Maybe we should make our features easier to search to replace the section below.
 - [GitLab Performance Tool (GPT)](https://gitlab.com/gitlab-org/quality/performance)
 - [Performance Test Data](https://gitlab.com/gitlab-org/quality/performance-data)
 - [Zero Downtime Testing Tool](https://gitlab.com/gitlab-org/quality/zero-downtime-testing-tool)
+- [GitLab Development Kit (GDK)](https://gitlab.com/gitlab-org/gitlab-development-kit)
 
 Internal Customers: [Gitaly](/handbook/engineering/infrastructure-platforms/data-access/gitaly/), [SaaS Platforms section](/handbook/engineering/infrastructure/platforms/), [Infrastructure Department](/handbook/engineering/infrastructure/), [Support Department](/handbook/support/), [Customer Success](/handbook/customer-success/)
 

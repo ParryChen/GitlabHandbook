@@ -31,7 +31,7 @@ In that case, you can [upload it to YouTube](#uploading-conversations-to-youtube
 
 ### Considerations for livestreams
 
-1. Please remember to [follow the guidelines on starting a recorded video](/handbook/tools-and-tips/zoom/#recording-in-zoom).
+1. Please remember to [follow the guidelines on starting a recorded video](/handbook/security/corporate/end-user-services/supported-apps/zoom/zoom-recording).
 1. If you're not a host, you can't livestream direct from zoom, but the current host can promote another attendee to host.
 1. If there is more than one host for the meeting **the host that joins the meeting first** is the only host that can livestream direct from zoom. From the Zoom meeting, the host can promotion someone else to host if another team member has been designated to start the live stream. Instructions to change the host:
     - Host will mover over the name of the participant you are passing host controls to
@@ -39,7 +39,7 @@ In that case, you can [upload it to YouTube](#uploading-conversations-to-youtube
     - Click 'Make Host' and select 'Yes'
     - The new host will now have the ability to livestream the call from Zoom
 1. Generally, for a livestream, it's helpful to have a separate person handling [promoting people to panelist](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063276).
-1. To improve accessibility, [enable live transcription](/handbook/tools-and-tips/zoom/#enable-captions-and-live-transcription).
+1. To improve accessibility, [enable live transcription](/handbook/security/corporate/end-user-services/supported-apps/zoom/zoom-additional-config/#enable-captions-and-live-transcription).
 1. **Please don't include any confidential information in the description of your YouTube video since there is a bug that can cause [private video descriptions to propagate over to public ones](https://gitlab.com/gitlab-com/business-ops/team-member-enablement/issue-tracker/-/issues/809)**
 
 ### Livestream with Zoom
@@ -62,7 +62,7 @@ In that case, you can [upload it to YouTube](#uploading-conversations-to-youtube
 
 ![grant permissions](/images/marketing/marketing-operations/youtube/grant_permissions.png)
 
-1. Follow the instructions for [starting a recorded video](/handbook/tools-and-tips/zoom/#recording-in-zoom).
+1. Follow the instructions for [starting a recorded video](/handbook/security/corporate/end-user-services/supported-apps/zoom/zoom-recording).
 
 ![configure stream](/images/marketing/marketing-operations/youtube/stream_settings.png)
 
@@ -233,8 +233,8 @@ Check out [this video](https://www.youtube.com/watch?v=dZtCuOf5aGk) for a visual
 
 ## Access
 
-1. GitLab branded channel: To request access, create a [Single Person Access Request issue](/handbook/security/corporate/end-user-services/onboarding-access-requests/access-requests/#individual-or-bulk-access-request) and assign the listed provisioner (column G) from the [Tech Stack YAML](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).
-1. GitLab Unfiltered: Everyone should get access to YouTube Unfiltered during onboarding. If you do not see an invitation in your Inbox, please check the [Pending Invitations](https://myaccount.google.com/brandaccounts) section of your Google Workspace account. If your invitation is not there, please request a new invitation with the People Operations Team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d).
+1. GitLab branded channel: To request access, create a [Single Person Access Request issue](/handbook/security/corporate/end-user-services/access-requests/#individual-or-bulk-access-request) and assign the listed provisioner (column G) from the [Tech Stack YAML](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).
+1. GitLab Unfiltered: Everyone should get access to YouTube Unfiltered during onboarding. If you do not see an invitation in your Inbox, please check the [Pending Invitations](https://myaccount.google.com/brandaccounts) section of your Google Workspace account. If your invitation is not there, please request a new invitation with the People Connect Team via HelpLab.
 
 For People Operations troubleshooting:
 
@@ -316,7 +316,7 @@ The below instructions apply to livestreams to YouTube.
 <iframe width="560" height="315" src="https://www.youtube.com/embed/xGwX9zjNr2E?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 1. Default to [public or private streaming](#public-or-private-streaming) instead of uploading.
-1. Please follow the process for [starting the recorded video](/handbook/tools-and-tips/zoom/#recording-in-zoom).
+1. Please follow the process for [starting the recorded video](/handbook/security/corporate/end-user-services/supported-apps/zoom/zoom-recording).
 1. Unless stated or arranged otherwise, our expected behavior is that the meeting organizer is responsible for distributing the video after the meeting.
 1. Log in to the [Zoom](https://zoom.us/) account of the meeting and go to the menu on the right and choose "My Recordings" (it can take up to 30 minutes before the recording is available to be shared).
 1. Select the meeting and download the recording to your computer (if you can't find the recording because it was a while ago check "Trash" in the menu on the top left and "Recover" the recording).

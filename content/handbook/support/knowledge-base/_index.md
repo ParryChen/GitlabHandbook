@@ -1,6 +1,6 @@
 ---
 title: Knowledge Base
-description: GitLab Support's Knowledge Base
+description: GitLab Knowledge Base
 ---
 
 The knowledge base (KB) is a repository of solutions to commonly-encountered problems, created and maintained by Support Engineers (SE).
@@ -88,13 +88,12 @@ A list of available training can be found in [Knowledge Base Training Resources]
 
 ## Implementation
 
-We use ZenDesk to create, modify, and  publish knowledge base articles.  Follow the [training to create a knowledge article](https://docs.google.com/document/d/1zEJHhkIxdhYFnOEJrzw3uinXhrvKtvA17Gn7AmZR9yg/edit?tab=t.0#heading=h.4d11fzkgmi1w) IN ZenDesk.
+We use **ZenDesk** to create, modify, and  publish knowledge base articles.  
+Follow the [training to create a knowledge article](https://docs.google.com/document/d/1zEJHhkIxdhYFnOEJrzw3uinXhrvKtvA17Gn7AmZR9yg/edit?tab=t.0#heading=h.4d11fzkgmi1w) IN ZenDesk.
 
 If you are NOT a ZenDesk User, and want to create a knowledge article, you can do so externally!  Follow the process below.
 
-### How to create a knowledge article if you are not in ZenDesk 
-
-Anyone can create a knowledge article regardless of being in ZenDesk or not (or if you are a Light Agent). To create an article you will:
+**How to create a knowledge article if you are not in ZenDesk**
 
 1. Go to the [Folder and choose a template](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR)
 2. Create the article using the template and Save the document.
@@ -121,7 +120,7 @@ If you are a Light Agent in ZenDesk and would like to **create knowledge article
 - Streamline "Knowledge Centered Service" (KCS), adopting knowledge into the workflow
 Note: Knowledge base articles are dynamically suggested to a user while submitting a ticket.
 
-Knowledge base articles can be found at:
+**Knowledge base articles can be found at**
 
 - [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
 - [US Government support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
@@ -148,7 +147,7 @@ Most Knowledge Base tasks are performed within the Zendesk platform (Support and
 
 {{% /card %}}
 
-{{% card header="**Knowledge Champions (Technical Reviewers)**" %}}
+{{% card header="**Technical Reviewers**" %}}
 
 | Task | Executed In |
 |------|---------|
@@ -184,16 +183,17 @@ Most Knowledge Base tasks are performed within the Zendesk platform (Support and
 Everyone can contribute to knowledge! The most important thing is to capture the knowledge you've created while solving a problem.
 The review process will ensure the content is technically accurate and clear.
 
-### Technical Reviewers (Knowledge Champions)
+### Technical Reviewers
 
 There will be Support Engineers and Support Managers trained as technical reviewers for knowledge articles across the globe.
 
-[Available Technical Reviewers (by Geo)](https://docs.google.com/spreadsheets/d/14CIIVup-tS5HdLyl0wInf-2m50AptauyhG-ZW5uhs-I/edit?gid=0#gid=0)
+[Available Technical Reviewers (by region and subject)](https://docs.google.com/spreadsheets/d/14CIIVup-tS5HdLyl0wInf-2m50AptauyhG-ZW5uhs-I/edit?gid=0#gid=0)
+
+Technical Reviewers can now also be found under Column 4 (Looking to Help others) on the [Skills by Subject Page](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html)
 
 Technical Reviewers should be Subject Matter Experts (SMEs) in certain areas (Such as Runner, Authentication, Migrations, etc.). The Technical Reviewers are tasked with **reviewing knowledge articles** based on their knowledge of features.
-Technical Reviewers perform the following actions.
 
-#### Responsibilities
+#### Technical Reviewer Responsibilities
 
 Technical Reviewers are expected to:
 
