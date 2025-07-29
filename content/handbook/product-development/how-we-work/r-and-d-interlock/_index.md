@@ -549,7 +549,7 @@ Work proposed via the R&D Interlock process will benefit from:
 
 Utilize the [R&D Interlock Dashboard](https://gitlab.com/groups/gitlab-org/-/wikis/CXO-Operational-Dashboards/R&D-Interlock-Dashboard) to view interlocked commitments by quarter.
 
-Reach out to @amandarueda if you'd like help creating a custom GLQL view for your group, stage or section.
+Reach out to `@amandarueda` if you'd like help creating a custom GLQL view for your group, stage, or section.
 
 ### Changes after commitment
 
