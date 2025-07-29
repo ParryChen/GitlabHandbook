@@ -329,7 +329,7 @@ flowchart TB
         redis -->localstore
     end
 
-    subgraph OAK["Scaled via OAK"]
+    subgraph OAK["Scaled and Foundation via OAK"]
         direction LR
 
         k8s[Kubernetes]
@@ -518,12 +518,6 @@ The expansion will be necessary to develop in parallel to the engineering work, 
 
 ## User Journeys
 
-1. New Premium Customer, Self-Managed, running in the cloud, looking to onboard with OAK experience from the outset.
-1. Existing Premium Customer, Self-Managed, running in the cloud, with Omnibus all-in-one, no GET. Wants to deploy OpenBao, NATS, ClickHouse Cloud.
-1. New Premium Customer, Self-Managed, on-premise, looking to onboard with Scaled components from the outset.
-1. Existing Premium Customer, Self-Managed, running on-premise, with Omnibus and an external (non Omnibus) PostgreSQL instance. Want to deploy Scaled components.
-1. Dedicated Environment Automation Engineer experience of deploying Scaled components such as OpenBao.
-
 ### New Customer, cloud-based, looking to onboard with OAK experience from the outset
 
 This case will behave nearly identical to an existing customer looking to deploy Scaled components.
@@ -546,6 +540,9 @@ Once a customer has chosen a means to provide an OAK, they would proceed with mo
 Experience running OAK for Scaled components should drive them to transition further towards Cloud Native GitLab over time.
 
 ### Existing Customer, on-premise, Omnibus and external PostgreSQL, seeking to deploy Scaled components
+
+This customer profile is nearly identical to a cloud-based customer in the same position.
+The distinct difference here is that their choices are reduced, as no cloud provider services for Kubernetes are available.
 
 ### Dedicated Environment Automation Engineer, deploying Scaled components
 
@@ -578,6 +575,39 @@ Pre-requisite work to this functionality:
 1. Instrumentor updates the wrapped GET, including this fucntionality and the ability to enable it. [gitlab-org/gitlab#473893](https://gitlab.com/gitlab-org/gitlab/-/issues/473893)
 1. Switchboard exposes optional control over deployment.
 
+### GitLab Development team, seeking to add a feature requiring a new component
+
+For this Journey, we will represent a development team within GitLab seeking to add a component to GitLab.
+We will examine OpenBao, for [GitLab Secrets Manager](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/secret_manager/).
+
+This follows the flow as presented in the [proposal outline](#proposal) above.
+
+Walking the decision tree, we get the following:
+
+- GitLab Secrets Manager wishes to consume OpenBao, which we do not currently provide.
+- OpenBao is thus deemed a new component to be added.
+- GitLab Secrets Manager is deemed to be a Premium feature.
+- OpenBao can be deployed on Runway, but Runway is not yet viable for Self-Managed.
+- The OpenBao application is stateless, as it stores data within a PostgreSQL database.
+  - Caveat: OpenBao does manage state, but not within itself - This will require provisioning, replication, and resiliency concerns to be addressed.
+- The component will be services via Scaled, as a stateless Helm chart.
+- The component will then be enabled for operate for GitLab.com as Experimental maturity, before proceeding through the feature development lifecycle to General Availability.
+
+Work to be done, progressing through [feature maturity](https://docs.gitlab.com/policy/development_stages_support/):
+
+1. Development
+    - Engage with the [Readiness Workflow](https://gitlab.com/gitlab-org/architecture/readiness#about-this-checklist)
+    - An OpenBao contaienr is made, with distroless UBI, and a FIPS build.
+    - An OpenBao Helm chart is made, consuming the new container.
+1. Experimental
+    - Integrate the Helm chart with the [GitLab Helm chart](https://gitlab.com/gitlab-org/charts/gitlab) for GitLab.com to consume.
+1. Beta
+    - Integrate the configuration and provisioning with the [GitLab Environment Toolkit](https://gitlab.com/gitlab-org/gitlab-environment-toolkit)
+    - Coordinate with GitLab Dedicated teams to implement appropriate assessments and enablement within Dedicated, Cells, and USPubSec environments.
+1. General Availability
+
+### TODO: INSERT AI
+
 ## Alternative Solutions
 
 ### Strangler Fig
@@ -586,17 +616,19 @@ In FY26Q1's CTO Summit, we considered the possibility of slowly converting the O
 means of deploying all items within Kubernetes. This could have been accomplished in a number
 of possible ways. We looked specifically into a [strangler fig pattern](https://en.wikipedia.org/wiki/Strangler_fig_pattern)
 by way of packaging a micro-distribution of Kubernetes into the Omnibus, then slowly switching
-all components to be deployed into that cluster. While this was a worthwhile exercise, we acknowledge
-that the impact on complexity, resource requirements, and supplemental customer experience
-requirements give us pause. Compound that with the onus and risk placed upon GitLab to deliver regular
-builds, security patches, security hardening, and functional FIPS validation.
+all components to be deployed into that cluster.
+While that [exploration](https://docs.google.com/document/d/1a_3GAdXnCB0l8f6OR-bSft6BPZ5pWuCyw76ShsKpgfM/edit?tab=t.0) 
+was a worthwhile exercise, we acknowledge that the impact on complexity, resource requirements,
+and supplemental customer experience requirements give us pause. This is concern is compounded when
+accounting for the maintenance burden's onus and risk placed upon GitLab to deliver regular builds,
+security patches, security hardening, and functional FIPS validation.
 
 Implementing a strangler fig pattern into the Omnibus GitLab in this
 way would specifically cause several of the problems that this proposal aims to prevent,
 as well place signficant onus and risk upon GitLab for maintenance.
 
 Instead of pursuing this route, we aim to use a similar concept to _encourage_ customers to
-migrate their architecture over time, incentivizing building or obtaining experience
+migrate their architecture over time, _incentivizing_ building or obtaining experience
 in operating Cloud Native environments for GitLab to operate within. That can be done through the use
 of Omnibus-Adjacent Kubernetes cluster, as a goal of this proposal.
 
