@@ -111,10 +111,6 @@ This covers metrics from [Value Stream Analytics](https://docs.gitlab.com/user/g
 and also metrics from [Issue Analytics](https://docs.gitlab.com/user/group/issues_analytics/), such as:
 * Opened/closed issues in the given time range, filterable by authors, labels etc.
 
-<!-- TODO: Add specific details about what internal analytics covers:
-- What are the performance requirements (query latency, data freshness)?
--->
-
 #### Requirements:
 
 - Offer consistent functionality as available via PostgreSQL
@@ -211,7 +207,6 @@ CREATE TABLE IF NOT EXISTS hierarchy_issues
 (
         traversal_path String,
         id Int64,
-        title Nullable(String),
         author_id Nullable(Int64),
         ...
         version DateTime64(6, 'UTC') DEFAULT now(),
@@ -243,7 +238,6 @@ SELECT
     -- handle the case where namespace_id is null
     multiIf(cte.namespace_id != 0, namespace_paths.traversal_path, '0/') AS namespace_path,
     cte.id Int64,
-    cte.title,
     cte.author_id,
     cte.project_id,
     ...
@@ -321,20 +315,15 @@ clickhouse:
 ```
 
 
-##### How it works (WIP, to be re-worded)
-When we receive a change event on the issue_assignees subject, the ClickHouse consumer:
+##### How it works
 
-Inserts the rows into siphon_issue_assignees as usual.
-Before acknowledging the message, it emits a logical replication event to the issues subject with a special event type (e.g., type = 2).
-This event only contains the primary key values for the related parent rows.
+When we receive a change event on the `siphon_issue_assignees` subject, the consumer listening on it and responsbile for writing into ClickHouse:
 
-The goroutine processing the issues subject picks up this event.
-      It recognizes the special type.
-      For each primary key:
-      It selects the latest row from siphon_issues.
-      It re-inserts that row with a new version value.
+1. Inserts the rows into `siphon_issue_assignees` as usual.
+2. Before acknowledging the message, it emits a logical replication event to the `siphon_issues` subject with a special event type marking it as a refresh event. This only contains the primary key values for the related rows in upstream(`siphon_issue_assignees`).
+3. The goroutine processing the `issues` subject will picks up this event and after recognising that it is a special event it will: select the latest row from `siphon_issues` for each primary key and will re-insert that row with a new version.
 
-As a result, the hierarchy_work_items MV sees an update for the parent row, triggering a fresh JOIN — so labels and assignees stay in sync.
+As a result, the `hierarchy_work_items` will see an update on `siphon_issue`, triggering a fresh JOIN — so assignees will stay in sync with upstream.
 
 #### 4. Consistent access optimized tables (WIP, to be re-worded)
 
