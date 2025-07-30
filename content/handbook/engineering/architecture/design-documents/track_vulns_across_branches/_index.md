@@ -166,7 +166,7 @@ Expectation of SBOM tracking across branches is that it will closely follow the 
 
 Once this seperation has been completed, it should be possible to begin ingesting dependencies reports per branch when the ref has been set to be tracked in the [`project_vulnerability_tracked_refs`](https://gitlab.com/gitlab-org/gitlab/-/issues/555971) table.
 
-Dependency reports and graphs should then be viewable per tracked ref in the same way as vulnerabilities, and consequent functionalities like package advisories can then loop through this data to provide necessary vuln reports in the same way they currently do for the default branch only model.
+Dependency reports and graphs should then be viewable per tracked ref in the same way as vulnerabilities, and consequent functionalities like package advisories can then loop through the sbom occurrences that exist per ref to provide necessary vuln reports per branch in the same way they currently do for the default branch.
 
 If a branch is removed from the vulnerability tracked refs list, the sbom dependencies data will be deleted for that graph. Because SBOM data does not have direct user interactions, it can be treated as ephemeral. Users can regenerate this data on demand by setting the ref to be tracked and then running a pipeline to trigger data ingestion.
 
