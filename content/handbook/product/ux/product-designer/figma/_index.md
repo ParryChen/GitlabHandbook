@@ -27,7 +27,7 @@ Figma has four levels of access, also called Permissions, for Professional teams
 
 [View complete permission details](https://help.figma.com/hc/en-us/articles/360039970673-Viewer-Editor-and-Admin-team-permissions)
 
-For more on using Figma or sharing Figma artifacts, [view Figma guidance in Pajamas](https://design.gitlab.com/get-started/uik-sharing).
+View guidance in Pajamas for more on using Figma [Components](https://design.gitlab.com/get-started/uik-components), [Libraries](https://design.gitlab.com/get-started/uik-libraries), and [Annotations](https://design.gitlab.com/get-started/uik-annotation), or for [sharing Figma artifacts](https://design.gitlab.com/get-started/uik-sharing).
 
 ### File backup
 
