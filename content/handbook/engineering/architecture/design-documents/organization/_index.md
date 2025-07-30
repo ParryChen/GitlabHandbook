@@ -188,7 +188,7 @@ gantt
 
 ### Milestones
 
-#### FY26 Q3
+#### FY26 Q3 - Dog fooding
 
 ##### Dogfooding of Organizations
 
@@ -196,21 +196,62 @@ We plan to release an internal-only preview of existing Organizations features t
 all GitLab team members by means of feature flags. Team members will be able to
 use the following Organizations features:
 
-- Create an Organization
+- Create an Organization (not intended for GA)
 - Toggle between Organizations using the dropdown switcher (not intended for GA)
 - Create a new Group scoped to an Organization
 - Create a new Project scoped to an Organization
-- Navigate between Organizations and preserve scope via Context
+- Navigate between Organizations and preserve scope via Organization Context
 - Preserve isolation between Organizations via base policy changes
 
 Team members can opt out of the experience in case of emergency.
 
-##### Organization Isolation
+##### Organization Context and Isolation
 
-We aim to complete [database table sharding](https://gitlab.com/groups/gitlab-org/-/epics/11670)
-to link tables back to an Organization where possible. We also aim to [prevent reads/writes from extending beyond the boundary of an Organization](https://gitlab.com/groups/gitlab-org/-/epics/17388).
+Define Organization Context for web requests to a moderate degree.
+Specifically this will apply to Routable models, GraphQL queries, and some Organization scoped routes.
 
-#### FY26 Q4
+We will continue to perform [database table sharding](https://gitlab.com/groups/gitlab-org/-/epics/11670)
+to link tables back to an Organization where possible.
+
+We also aim to [prevent reads from extending beyond the boundary of an Organization](https://gitlab.com/groups/gitlab-org/-/epics/17388).
+Our focus will be on the primary pages for group and project creation, as well as the users dashboards.
+
+#### FY26 Q4 - Minimum fully isolated Organization
+
+The target is to have a fully isolated Organization locked in read only mode.
+The Organization will have the smallest Organization footprint possible. This
+means the Organization will have a single user, who has registered, and never
+returned to their account.
+
+In order to get data off the Legacy Cell and onto the Protocell we must transfer a
+top-level group and it's associated data into a new Organization. Before we
+transfer the top-level group we must deem it to be isolated and enforce
+isolation to maintain the integrity of that designation. At this point you have
+a fully isolated Organization. In order to move the Organization to the
+Protocell you must prevent writes to the Organization's data graph.
+
+This breaks down into the following milestone components for this quarter:
+
+Organization scoped paths
+: All necessary paths that don't define an Organization Context within the path,
+params, or headers will be modified to do so.
+
+Organization isolation and enforcement
+: Calculate and enforce isolation levels for top-level groups.
+
+Transfer of top-level group to Organization
+: Once a top-level group is determined to be isolated, we will be able to transfer
+the group to a new Organization.
+
+Organization Management
+: Port selected admin pages to Organization level (e.g. users)
+
+Organization read only mode
+: We will focus on preventing HTTP requests from accessing a read only
+Organization. We will also handle git requests if we have capacity.
+
+Database sharding
+: We will continue to shard database tables.
 
 ##### Spin out top-level groups to Organizations
 
