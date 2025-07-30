@@ -97,7 +97,7 @@ You should [apply](https://job-boards.greenhouse.io/gitlab) if:
 
 ### You'll be able to thrive at GitLab
 
-- You can successfully complete a background check -- see the [GitLab Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d).
+- You can successfully complete a background check -- see the [GitLab Code of Business Conduct and Ethics](https://s204.q4cdn.com/984476563/files/doc_downloads/govdoc/GitLab-Code-of-Business-Conduct-Ethics-2024-06-25.pdf).
 - you can demonstrate excellent spoken and written English.
 - you have the ability to use GitLab.
 - our [values](/handbook/values/) of collaboration, results, efficiency, diversity, iteration, and transparency resonate with you.
