@@ -75,7 +75,7 @@ Payments, gifts, favors, or entertainment for officials, employees, or represent
 - Where the Team Member has already received approval from the manager, that approval should be attached as a receipt on the claim transaction.
 - Any claim made which does not fall into the policy is not reimbursable.  If an item is out of policy and approved by your manager, then please obtain and attach your manager's approval email prior to submitting the expense. This will then be reviewed by the Expense team Admin and could need further approval from VP or higher in the Accounting Organization.
 - There will be occasions where if you have claimed an item and it needs to be reimbursed back to GitLab, you will need to follow the repayment process in Navan for submission of the funds.
- - If you have any questions regarding a rejected expense due to being out of policy, submit a request under the `Expenses -> General Expenses` tile  [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/), ensuring that you tag your Manager , and adding any other additional documentation so this can be reviewed.
+- If you have any questions regarding a rejected expense due to being out of policy, submit a request under the `Expenses -> General Expenses` tile  [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/), ensuring that you tag your Manager , and adding any other additional documentation so this can be reviewed.
 
 ### 3.2 Trip Purpose Guidance
 
