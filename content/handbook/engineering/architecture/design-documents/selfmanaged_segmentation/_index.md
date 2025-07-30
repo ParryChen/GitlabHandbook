@@ -115,12 +115,12 @@ We intend to keep those separate, as they are important but not directly impacte
 
 ## Proposal
 
-The implementation of this segmentation has practical implications. We do not aim to enfoce
+The implementation of this segmentation has practical implications. We do not aim to enforce
 cloud native deployments in order for Scaled to have value. In order to address this concern,
-we must faciliate mixed environments, where the existing monolith provides services already
+we must facilitate mixed environments, where the existing monolith provides services already
 present and can be attached to supplemental components deployed in Kubernetes. This would
 serve as a bridge between Foundation and Scaled, such that a customer can expand their existing
-Omnibus into an Scaled capable environment by providing necessary platform (kubernetes),
+Omnibus into a Scaled capable environment by providing the necessary platform (Kubernetes),
 and deploying the extended Scaled feature components into that.
 
 Segment the Self-Managed options into two distinct tiers of components, thus features:
@@ -428,7 +428,7 @@ In reality, the size and complexity of our total application stack is quite [lar
 A common complexity of GitLab instances is the need to configure endpoints across scaled, distributed architectures.
 This is quite simple on a single node Omnibus, where all services could talk over localhost or even UNIX sockets.
 The complexity of component interconnections grows with the size of the instance, complicating the configuration.
-GET handles a signficant on behalf of consumers, masking this complexity through automation.
+GET handles a significant amount of complexity on behalf of consumers, masking this through automation.
 When all components are in Kubernetes, we simply configure all endpoints to consume the Service object names and rely upon DNS within the Kubernetes cluster to "solve" this problem for us.
 
 We can greatly simplify the complexity if we implemented a service discovery mechanism for all components of GitLab.
@@ -445,7 +445,7 @@ It would be valuable to investigate appropriate auto-configuration of TLS via an
 should not be considered a blocking item, due to available existing documentation.
 Any option which is investigated must be evaluated by our security teams, and for usability within FIPS and FedRAMP environments.
 
-#### Implement Service Disovery and mTLS Automation
+#### Implement Service Discovery and mTLS Automation
 
 The combination of concerns could be addressed by a service mesh and proxy orchestration tool, capable of automated mTLS.
 We have many customers who have implemented these, and several that can example their use with our Cloud Native GitLab today.
@@ -463,7 +463,7 @@ We should settle on, and converge towards, a set of patterns to be expected acro
 We must implement guidelines and best practices across all our works, following consistent patterns and styles.
 These should be informed by maintainability, flexibility, and customer experience.
 
-Many of these immediate concerns can be implemented through [a set of standardized tooling for Helm charts](https://gitlab.com/gitlab-com/gl-infra/mstaff/-/issues/460), and implementaiton of automation through CI components.
+Many of these immediate concerns can be implemented through [a set of standardized tooling for Helm charts](https://gitlab.com/gitlab-com/gl-infra/mstaff/-/issues/460), and implementation of automation through CI components.
 We will also need to lay out a set of style guides and patterns for components to follow, with the existing GitLab Helm chart
 [development documentation](https://docs.gitlab.com/charts/development/) being a reasonable start.
 
@@ -479,7 +479,7 @@ We should not look to expand past 4 versions, without extensive validation of re
 
 #### Investigating Kubernetes Versions to Support
 
-Kubernetes releases happen [3 times per year](https://kubernetes.io/releases/release/#the-release-cycle), and offically receive [1 year of patch support](https://kubernetes.io/releases/).
+Kubernetes releases happen [3 times per year](https://kubernetes.io/releases/release/#the-release-cycle), and officially receive [1 year of patch support](https://kubernetes.io/releases/).
 
 Major cloud providers often support K8s versions for another year beyond the official release of the Kubernetes project itself:
 
@@ -573,7 +573,7 @@ Pre-requisite work to this functionality:
 
 1. [`gitlab/openbao` Helm chart](https://gitlab.com/gitlab-org/cloud-native/charts/openbao) is [integrated into the GitLab Helm chart](https://gitlab.com/groups/gitlab-org/distribution/-/epics/112).
 1. Configuration is implemented via GET, [alongside provisioning](https://gitlab.com/gitlab-org/gitlab-environment-toolkit/-/blob/main/docs/environment_provision.md) of the backing PostgreSQL database and any KMS.
-1. Instrumentor updates the wrapped GET, including this fucntionality and the ability to enable it. [gitlab-org/gitlab#473893](https://gitlab.com/gitlab-org/gitlab/-/issues/473893)
+1. Instrumentor updates the wrapped GET, including this functionality and the ability to enable it. [gitlab-org/gitlab#473893](https://gitlab.com/gitlab-org/gitlab/-/issues/473893)
 1. Switchboard exposes optional control over deployment.
 
 ### GitLab Development team, seeking to add a feature requiring a new component
@@ -598,7 +598,7 @@ Work to be done, progressing through [feature maturity](https://docs.gitlab.com/
 
 1. Development
     - Engage with the [Readiness Workflow](https://gitlab.com/gitlab-org/architecture/readiness#about-this-checklist)
-    - An OpenBao contaienr is made, with distroless UBI, and a FIPS build.
+    - An OpenBao container is made, with distroless UBI, and a FIPS build.
     - An OpenBao Helm chart is made, consuming the new container.
 1. Experimental
     - Integrate the Helm chart with the [GitLab Helm chart](https://gitlab.com/gitlab-org/charts/gitlab) for GitLab.com to consume.
