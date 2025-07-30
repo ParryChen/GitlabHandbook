@@ -140,4 +140,3 @@ The primary goal of Code Purple is to advance specific technology capabilities o
 ### Timeline
 
 Long-term strategic focus: 6-12 months. Can go up to 18 months in rare situations.
-
