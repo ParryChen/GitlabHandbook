@@ -104,6 +104,7 @@ GitLab Duo extends beyond just code generation. GitLab Duo can support you throu
        - go run main.go
 
    ```
+
 1. From the left sidebar, select **Source Control**.
 
 1. Enter any commit message and select the **Commit** button to commit the code changes.
