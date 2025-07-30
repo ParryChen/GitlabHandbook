@@ -272,9 +272,11 @@ The Technical Writing team gets assistance with the `docs-gitlab-com` project fr
 
 ## Docs site stats and analytics
 
-The technical writing team supports a large amount of content in five primary projects (GitLab, Omnibus, Charts, Operator, and Runner).
+The technical writing team tracks documentation performance across three key areas: satisfaction, findability, and usefulness. We use a combination of metrics, including user surveys, Google Analytics, user feedback, content audits, and site availability.
 
-- There are over 2,600 documentation pages and 3,800,00 words in the documentation projects. 
+We track statistics in the five primary projects: GitLab, Omnibus, Charts, Operator, and Runner.
+
+- There are over 2,600 documentation pages and 3,800,00 words in the documentation projects.
 - Since May 2020, the page count has increased by over 125%, and the word count by over 220%.
 - The majority of pages (over 30%) and words (over 28%) are in the **Use GitLab** section of the left navigation.
 
