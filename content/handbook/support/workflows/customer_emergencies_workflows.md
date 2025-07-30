@@ -486,7 +486,7 @@ We as a company want to treat High Priority tickets, especially from customers w
 In cases where:
 
 - An [assigned support engineer](/handbook/support/enhanced-support-offerings/offering-assigned-support-engineer/) has opted to automatically assign their customer's tickets to themselves; and
-- The customer creates a Sev 2 ticket on a weekend.
+- The customer creates a Severity 2 ticket on a weekend.
 
 This will:
 
