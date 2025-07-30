@@ -8,13 +8,13 @@ The Priority Code system provides a sophisticated approach to strategic resource
 
 ## Approval Process
 
-**Who Can Declare Priority Codes:**
+**Who Can Declare Priority Codes?**
 - Any department leader within the Engineering Division has the authority to call a color code
 - Other divisions (e.g., Security, Product) can suggest calling a color code
 - Department leaders must collaborate with their department peers before declaration
 - The CTO (Division Leader) has the final authority to approve all color code projects
 
-**Accountability:**
+**Accountability**
 - The department leader who called the color code (or their designated delegate) is accountable for the execution of the project
 - This includes ensuring deliverables, timelines, and success criteria are met
 
