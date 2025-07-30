@@ -141,7 +141,3 @@ The primary goal of Code Purple is to advance specific technology capabilities o
 
 Long-term strategic focus: 6-12 months. Can go up to 18 months in rare situations.
 
-## Current Relevant Structures
-
-- **Rapid Actions** - will be replaced by Code Red or Code Yellow depending on the scope and urgency
-- **Technical Exploration Spikes** - Continue - complementary to Priority Codes
