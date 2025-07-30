@@ -46,6 +46,7 @@ A project requires a Strategic Priority Code when it demands large cross-functio
 ### Priority Hierarchy
 
 When multiple codes are active, the following priority order applies:
+
 1. **Code Red** takes absolute priority - all other work may be paused or deprioritized
 2. **Code Yellow** takes priority over regular roadmap work and Code Purple projects
 3. **Code Purple** projects continue unless resources are needed for higher-priority codes

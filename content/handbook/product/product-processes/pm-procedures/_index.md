@@ -140,7 +140,6 @@ In addition to making the appropriate changes listed above to ensure that the ca
 
 **Note: The Rapid Action process has been replaced by the [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/) framework for critical situations requiring immediate attention from various stakeholders across the Engineering Division.**
 
-
 ### Borrow
 
 Borrow is used when team members are shifted from one team to another temporarily. Team members complete assignment when the work is done. Borrows are meant to align management structures into a single group for coordination and logistics of the effort. It is important to define the work upfront so that it is bounded. We prefer borrows to be for a milestone, but generally can extend to multiple milestones. Any borrow more than 3 months should be reviewed carefully for scope and minimized to the extent possible. Where the ask likely extends beyond 6 months, a realignment should generally be used instead.
