@@ -6,6 +6,41 @@ title: Strategic Priority Codes
 
 The Priority Code system provides a sophisticated approach to strategic resource allocation and innovation acceleration. Rather than reactive crisis management, these codes enable proactive competitive positioning and breakthrough achievement.
 
+## Approval Process
+
+**Who Can Declare Priority Codes:**
+- Any department leader within the Engineering Division has the authority to call a color code
+- Other divisions (e.g., Security, Product) can suggest calling a color code
+- Department leaders must collaborate with their department peers before declaration
+- The CTO (Division Leader) has the final authority to approve all color code projects
+
+**Accountability:**
+- The department leader who called the color code (or their designated delegate) is accountable for the execution of the project
+- This includes ensuring deliverables, timelines, and success criteria are met
+
+## Concurrent Projects and Priority Management
+
+**Project Limits:**
+- **Code Red**: Maximum of 1 active project at any time due to complete resource mobilization requirements
+- **Code Yellow**: Maximum of 2 active projects simultaneously, depending on scope and resource requirements
+- **Code Purple**: Multiple projects can run concurrently as they use targeted teams with specialized expertise
+
+**Priority Hierarchy:**
+When multiple codes are active, the following priority order applies:
+1. **Code Red** takes absolute priority - all other work may be paused or deprioritized
+2. **Code Yellow** takes priority over regular roadmap work and Code Purple projects
+3. **Code Purple** projects continue unless resources are needed for higher-priority codes
+
+**Resource Allocation Rules:**
+- Code Red projects can pull resources from any other initiative, including active Code Yellow and Purple projects
+- Code Yellow projects can reallocate team members from regular roadmap work and Code Purple projects
+- Code Purple projects operate within their designated resource allocation and cannot pull from other strategic initiatives
+
+**Conflict Resolution:**
+- The CTO will consider existing active codes when approving new ones
+- If resource conflicts arise, the declaring department leader must work with affected teams to resolve capacity issues
+- Escalation to CTO is required if conflicts cannot be resolved at the department level
+
 ## Code Red: Mission-Critical Initiatives
 
 ### Definition
@@ -45,7 +80,7 @@ Code Yellow projects take priority over other work and can be used to drive fast
 
 ### Execution Framework
 
-- Code Yellow is declared by a member of division leadership team (e.g., CxO of Engineering, Product, or Security)
+- Code Yellow is declared by an Engineering Division department leader with CTO approval (other divisions such as Security or Product can suggest calling the code)
 - Strategic leader receives authority to reallocate team members across teams
 - Cross-divisional collaboration regardless of existing commitments
 - Division level involvement and weekly oversight
@@ -70,7 +105,7 @@ The primary goal of Code Purple is to advance specific technology capabilities o
 
 ### Execution Framework
 
-- Code Purple is declared by a member of division leadership team (Engineering, Product, or Security)
+- Code Purple is declared by an Engineering Division department leader with CTO approval (other divisions such as Security or Product can suggest calling the code)
 - Targeted team formation with specialized expertise
 - Structured innovation methodology with defined milestones
 - Cross-functional collaboration within defined scope
