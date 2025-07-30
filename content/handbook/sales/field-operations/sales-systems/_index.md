@@ -156,6 +156,7 @@ All Merge Requests created from Gearset will undergo final approval from Salesfo
 ### Destructive Changes to Salesforce Fields Configration
 
 Destructive field changes, as in removal of fields, require being raised via a Systems Issue. 
+
 - The CRM Systems Team will work to identify the impact of the field in question and its percentage of usage.
 - The Data team will be looped in as a secondary check to make sure the field is not implicated in any Snowflake tables.
 - If the field is deemed acceptable for removal or has previously been marked `[Deprecated]` and viable for removal, it can be removed via the Gearset pipeline.
@@ -163,6 +164,7 @@ Destructive field changes, as in removal of fields, require being raised via a S
 ### Destructive Changes to Salesforce Code
 
 These types of changes require sign-off from the **Senior Director of CRM Systems**. These changes will be completed via the Gearset pipeline once approved.
+
 - In this way, the integrity of our pipeline will remain sound and the code in question will be removed from all long-lived environment branches, as well as `master`.
 
 ### Milestone Compliance Check Process
