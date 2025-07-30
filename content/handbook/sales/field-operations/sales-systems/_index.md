@@ -51,7 +51,9 @@ We have defined the following ending Label stages for the CRM Systems workflow. 
 2. The most common use cases are questions or research issues.
 3. Data changes as part of a backfill for other operations teams fall into this category.
 
-### Changes that cannot be made (Unsupported Metadata Types) or are impractical to complete via the Salesforce Metadata API
+### Changes that cannot be made or are impractical to complete via the Salesforce Metadata API
+
+This is more commonly known as Unsupported Metadata Types.
 
 | Field | Details |
 |-------|---------|
@@ -85,6 +87,7 @@ Changes that are technically possible, but should be handled manually for practi
 | **Package Additions** | Managed packages<br>Unmanaged packages |
 
 > **Important Notes about Unsupported Metadata Types:**
+
 > - The metadata types that aren't supported by the Metadata API are not commonly used by Orgs, so this isn't a concern for the vast majority of users.
 > - With every release of Salesforce, Salesforce supports more and more metadata types, and in time, they hope to have everything supported.
 > - **Manual Recreation Required:** Any changes to these metadata types must be recreated by hand in each org. They can't be automatically deployed.
@@ -117,23 +120,29 @@ This list is an example that pertains to common GitLab changes. Further types ca
 
 ### Process Requirements
 
+
 #### Deployment Tool
+
 All changes will use Gearset. Every issue with a metadata change will include a linked Merge Request.
 
 #### Change Control
+
 Developers and Administrators will proceed through the pipeline as outlined, but will be inhibited (via permissions) from deploying to Production. Salesforce Release Management will validate and deploy all changes via Gearset. The rule of **'No Self Deploys'** will continue to be adhered to.
 
 #### Code Changes Additional Requirements
+
 Merge Requests containing Apex Code, Apex Triggers, or Visualforce Pages require approval from at least one (1) additional Salesforce Engineer to pass through to deployment.
 
 For more information, please review our CONTRIBUTING file.
 
 #### Documentation
+
 - Gearset Deployment screenshot required
 - Courtesy post-implementation review of changes
 - Review that all issues are linked to an MR
 
 #### Issue Sign-offs
+
 Issue Sign-Offs require **three (3) sign-offs**:
 
 1. **Business DRI:** Business User Acceptance Testing Complete with Evidence
@@ -141,6 +150,7 @@ Issue Sign-Offs require **three (3) sign-offs**:
 3. **Systems Owner:** Systems Owner sign-off
 
 #### Release Management Sign Off
+
 All Merge Requests created from Gearset will undergo final approval from Salesforce Release Management to ensure all Issue sign-offs have been received, CAB approval is provided and any outstanding conflicts have been resolved.
 
 > **Note:** This final Release Management step is an operational review to ensure all "checklist" items have been completed and an issue is ready for deployment.
