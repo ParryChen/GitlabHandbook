@@ -135,7 +135,7 @@ External communications should be issued once the scope and impact of the incide
 
 After formalizing the business continuity plan, or BCP,  the next important step is to test the plan. Testing verifies the effectiveness of the plan, trains plan participants on what to do in a real scenario, and identifies areas where the plan needs to be strengthened. A test of the plan must be conducted at least annually, and should have clearly defined test objectives and success criteria prior to the test.
 
-GitLab's first test of the business continuity plan was performed in April 2020 and testing is conducted at least annually or when significant business changes occur.
+Note that by nature of GitLab’s operating structure as a fully remote company, the Incident Response Process and its testing encompass the traditional function of a Business Continuity Plan. Incident Response activities have been expanded to include relevant parties that could be impacted by an incident.
 
 ### Why Business continuity testing is important
 
@@ -152,7 +152,6 @@ Testing can present a lot of challenges and requires time and resource investmen
 
 The below criteria must be met when performing the BCP test:
 
-- All tabletop exercises must include activation of the business continuity plan. Failing to test the plan will put both the business and customer confidence at risk. 
 - Tests should include an assessment of financial, operational and reputational impacts of disruptions.
 - Testing should include engagement of key vendors, suppliers, and partners when necessary. 
 - Metrics should be in place to gauge effectiveness of the plan and identify weaknesses.
