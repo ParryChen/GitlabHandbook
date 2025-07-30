@@ -115,7 +115,7 @@ We intend to keep those separate, as they are important but not directly impacte
 
 ## Related Initiatives
 
-- [Component Ownership Model](https://handbook.gitlab.com/handbook/engineering/infrastructure/production/component-ownership-model/)
+- [Component Ownership Model](../../../infrastructure/production/component-ownership-model/)
 - [Technical Strategy for Self-Managed Runway](https://gitlab.com/gitlab-com/gl-infra/platform/runway/team/-/issues/413)
 - [Cloud Native First Reference Architectures](https://gitlab.com/groups/gitlab-com/gl-infra/software-delivery/framework/-/epics/36)
 - [Navigating a path towards Cloud Native: Approach Evaluation](https://gitlab.com/groups/gitlab-org/-/epics/17606)
@@ -535,7 +535,7 @@ As this customer is based within the cloud, they would have a few options:
 - Consume a GitLab deployed embedded distribution of Kubernetes
   - _We are not guaranteed to create this offering, and it would be likely be separated from Omnibus GitLab._
 
-Once a customer has chosen a means to provide an OAK, they would proceed with moving from [Self-Managed Foundation](#self-managed-foundation) to the [Early Self-Managed Advanced](#early-self-managed-advanced-sms) model.
+Once a customer has chosen a means to provide an OAK, they would proceed with moving from [Self-Managed Foundation](#self-managed-foundation) to the [Early Self-Managed Advanced](#early-self-managed-advanced-sma) model.
 Experience running OAK for Advanced components should drive them to transition further towards Cloud Native GitLab over time.
 
 ### Existing Customer, on-premise, Omnibus and external PostgreSQL, seeking to deploy Advanced components
