@@ -78,13 +78,11 @@ Beginning with [17.8](https://gitlab.com/groups/gitlab-org/-/milestones/107#tab-
 
 ### Estimating effort
 
-When estimating the effort involved in upcoming work, we use the same approach and numerical scale as other groups in the Plan stage.
+When estimating the effort involved in upcoming work, we assess the size of the issues only for fit on the milestone. 
+Instead of using weights, we assess if the overall effort of the issue, feature or bug, would fit in the planned milestone together with the
+other issues we're working on.
 
-{{% include "includes/engineering/plan/estimating-effort.md" %}}
-
-### Weighing bugs
-
-{{% include "includes/engineering/plan/weighing-bugs.md" %}}
+To improve the visibility and help the assessment, we can break issues down on tasks before assigning the planned milestone to the issue.
 
 ### Consider a Spike
 
