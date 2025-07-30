@@ -142,7 +142,7 @@ ORDER BY
 ### Delay of syncing traversal_ids when moving namespaces
 
 When moving issues from one namespace to another, we need to update all of the `traversal_ids`. This means that there is a timeframe where issues would not show up as this is done
-in a background job. Based on the Workers for updating `vulnerability_reads`, the P95 execution time of these jobs is within an acceptable range (<3 seconds) [[0](https://log.gprd.gitlab.net/app/lens?_g=%28filters%3A%21%28%28%27%24state%27%3A%28store%3AappState%29%2Cmeta%3A%28alias%3A%21n%2Cdisabled%3A%21f%2Cindex%3AAWNABDRwNDuQHTm2tH6l%2Ckey%3Ajson.class%2Cnegate%3A%21f%2Cparams%3A%28query%3A%27Sbom%3A%3ASyncProjectTraversalIdsWorker%27%29%2Ctype%3Aphrase%29%2Cquery%3A%28match_phrase%3A%28json.class%3A%27Sbom%3A%3ASyncProjectTraversalIdsWorker%27%29%29%29%2C%28%27%24state%27%3A%28store%3AappState%29%2Cmeta%3A%28alias%3A%21n%2Cdisabled%3A%21f%2Cindex%3AAWNABDRwNDuQHTm2tH6l%2Ckey%3Ajson.job_status.keyword%2Cnegate%3A%21f%2Cparams%3A%28query%3Adone%29%2Ctype%3Aphrase%29%2Cquery%3A%28match_phrase%3A%28json.job_status.keyword%3Adone%29%29%29%29%2Ctime%3A%28from%3Anow-1w%2Cto%3Anow%29%29#/?_g=h@97e8101)], [[1](https://log.gprd.gitlab.net/app/lens?_g=%28filters%3A%21%28%28%27%24state%27%3A%28store%3AappState%29%2Cmeta%3A%28alias%3A%21n%2Cdisabled%3A%21f%2Cindex%3AAWNABDRwNDuQHTm2tH6l%2Ckey%3Ajson.class%2Cnegate%3A%21f%2Cparams%3A%28query%3A%27Vulnerabilities%3A%3AUpdateNamespaceIdsOfVulnerabilityReadsWorker%27%29%2Ctype%3Aphrase%29%2Cquery%3A%28match_phrase%3A%28json.class%3A%27Vulnerabilities%3A%3AUpdateNamespaceIdsOfVulnerabilityReadsWorker%27%29%29%29%2C%28%27%24state%27%3A%28store%3AappState%29%2Cmeta%3A%28alias%3A%21n%2Cdisabled%3A%21f%2Cindex%3AAWNABDRwNDuQHTm2tH6l%2Ckey%3Ajson.job_status.keyword%2Cnegate%3A%21f%2Cparams%3A%28query%3Adone%29%2Ctype%3Aphrase%29%2Cquery%3A%28match_phrase%3A%28json.job_status.keyword%3Adone%29%29%29%29%2Ctime%3A%28from%3Anow-1w%2Cto%3Anow%29%29#/?_g=h@97e8101)]
+in a background job. Based on the Workers for updating `vulnerability_reads`, the P95 execution time of these jobs is within an acceptable range (<3 seconds) [[0](https://log.gprd.gitlab.net/app/lens?_g=%28filters%3A%21%28%28%27%24state%27%3A%28store%3AappState%29%2Cmeta%3A%28alias%3A%21n%2Cdisabled%3A%21f%2Cindex%3AAWNABDRwNDuQHTm2tH6l%2Ckey%3Ajson.class%2Cnegate%3A%21f%2Cparams%3A%28query%3A%27Sbom%3A%3ASyncProjectTraversalIdsWorker%27%29%2Ctype%3Aphrase%29%2Cquery%3A%28match_phrase%3A%28json.class%3A%27Sbom%3A%3ASyncProjectTraversalIdsWorker%27%29%29%29%2C%28%27%24state%27%3A%28store%3AappState%29%2Cmeta%3A%28alias%3A%21n%2Cdisabled%3A%21f%2Cindex%3AAWNABDRwNDuQHTm2tH6l%2Ckey%3Ajson.job_status.keyword%2Cnegate%3A%21f%2Cparams%3A%28query%3Adone%29%2Ctype%3Aphrase%29%2Cquery%3A%28match_phrase%3A%28json.job_status.keyword%3Adone%29%29%29%29%2Ctime%3A%28from%3Anow-1w%2Cto%3Anow%29%29#/?_g=h@97e8101)], [1](https://log.gprd.gitlab.net/app/lens?_g=%28filters%3A%21%28%28%27%24state%27%3A%28store%3AappState%29%2Cmeta%3A%28alias%3A%21n%2Cdisabled%3A%21f%2Cindex%3AAWNABDRwNDuQHTm2tH6l%2Ckey%3Ajson.class%2Cnegate%3A%21f%2Cparams%3A%28query%3A%27Vulnerabilities%3A%3AUpdateNamespaceIdsOfVulnerabilityReadsWorker%27%29%2Ctype%3Aphrase%29%2Cquery%3A%28match_phrase%3A%28json.class%3A%27Vulnerabilities%3A%3AUpdateNamespaceIdsOfVulnerabilityReadsWorker%27%29%29%29%2C%28%27%24state%27%3A%28store%3AappState%29%2Cmeta%3A%28alias%3A%21n%2Cdisabled%3A%21f%2Cindex%3AAWNABDRwNDuQHTm2tH6l%2Ckey%3Ajson.job_status.keyword%2Cnegate%3A%21f%2Cparams%3A%28query%3Adone%29%2Ctype%3Aphrase%29%2Cquery%3A%28match_phrase%3A%28json.job_status.keyword%3Adone%29%29%29%29%2Ctime%3A%28from%3Anow-1w%2Cto%3Anow%29%29#/?_g=h@97e8101)
 
 ## Table Size Challenge
 
@@ -162,7 +162,7 @@ The table has the following columns + indexes that use 60% of the table size:
 
 The `title` and `title_html` are around 3% of the table size. However, since the access pattern of querying a list of work items with their title is common,
 and the gains are minimal to decompose them.
-All the other columns make are <=1% of the total table size.
+Each other other uses <=1% of the total table size.
 
 **Combining issue_search_data**
 
@@ -174,7 +174,7 @@ Since we moved to epic work items, which live in groups, this is a good opportun
 Due to the size of the table, we also aim to partition the new `work_item_descriptions` table using the `root_namespace_id`. The reason for `root_namespace_id` instead of `namespace_id` is due to the access patterns
 when listing work items within a group with its description. If we'd use `namespace_id` as partitioning key, we'd need to lookup the data in multiple partitions, instead of just one.
 
-The downside of `root_namespace_id` as a partitioning key, is that we need to keep it up to date when moving issues across namespaces.
+The downside of `root_namespace_id` as a partitioning key, is that we need to keep it up to date when moving issues across root namespaces.
 
 **New work_item_descriptions table**
 
@@ -185,7 +185,7 @@ This leaves us with the following data for the `work_item_descriptions` table.
 - The `search_vector` also encodes the `title` from the `issues` table. This is not a perfect separation, but it provides us the ability to simplify our full-text search queries.
 
 ```sql
-                                                     Table "public.work_items_descriptions"
+                                                     Table "public.work_item_descriptions"
                 Column                 |            Type             | Collation | Nullable |              Default
 ---------------------------------------+-----------------------------+-----------+----------+------------------------------------
  work_item_id                          | bigint                      |           | not null |
@@ -205,10 +205,47 @@ This leaves us with the following data for the `work_item_descriptions` table.
 For the new `work_item_descriptions` table, we also keep using the same indexes we had before:
 
 ```sql
-CREATE INDEX idx_work_item_descriptions_on_description_trigram ON issues_metadata USING gin (description gin_trgm_ops) WHERE description IS NOT NULL;
-CREATE INDEX idx_work_item_descriptions_on_search_vector ON ONLY issue_search_data USING gin (search_vector);
-
+CREATE INDEX idx_work_item_descriptions_on_description_trigram ON work_item_descriptions USING gin (description gin_trgm_ops) WHERE description IS NOT NULL;
+CREATE INDEX idx_work_item_descriptions_on_search_vector ON ONLY work_item_descriptions USING gin (search_vector);
+CREATE INDEX idx_work_item_descriptions_on_last_edited_by_id ON work_item_descriptions USING btree (last_edited_by_id);
 ```
+
+### Moving more columns out of the issues table
+
+The following columns are not used for filtering or sorting, but all require an index because they have a foreign key constraint:
+These columns will be moved to a separate table (name to be defined)
+
+- `external_key`
+- `moved_to_id`
+- `duplicated_to_id`
+- `promoted_to_id`
+
+```sql
+                                                      Table "public.work_item_mapping_references"
+                Column                 |            Type             | Collation | Nullable |              Default
+
+---------------------------------------+-----------------------------+-----------+----------+------------------------------------
+ work_item_id                          | bigint                      |           | not null |
+ moved_to_id                           | bigint                      |           |          |
+ duplicated_to_id                      | bigint                      |           |          |
+ promoted_to_epic_id                   | bigint                      |           |          |
+ external_key                          | character varying(255)      |           |          |
+```
+
+### New and removed indexes on the issues table
+
+With the decomposition work, we can remove the following indexes from the `issues` table
+
+1. `index_issues_on_duplicated_to_id`
+2. `index_issues_on_moved_to_id`
+3. `index_issues_on_promoted_to_epic_id`
+4. `index_issues_on_project_id_and_external_key`
+5. `index_issues_on_last_edited_by_id`
+6. `index_issues_on_description_trigram_non_latin`
+
+In addition to that, we found that we can remove `idx_issues_on_health_status_not_null`. We're also exploring more unused indexes that could be removed.
+
+For the `traversal_ids`, we need four more indexes (three for `traversal_ids[0]` sorting options, and one for `traversal_ids`). Which means it is s a net negative of 3 indexes on the table.
 
 ## Why not partition the issues table?
 
