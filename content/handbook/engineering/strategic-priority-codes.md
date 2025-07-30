@@ -6,37 +6,58 @@ title: Strategic Priority Codes
 
 The Priority Code system provides a sophisticated approach to strategic resource allocation and innovation acceleration. Rather than reactive crisis management, these codes enable proactive competitive positioning and breakthrough achievement.
 
+The three colors:
+
+- **Code Red**: Mission-critical incidents (max 3 months, 24/7 staffing, complete resource mobilization)
+- **Code Yellow**: High-impact critical initiatives (max 6 months, focused cross-team collaboration)
+- **Code Purple**: Strategic technology advancement (max 18 months, targeted specialized teams)
+
+### Threshold for Priority Codes
+
+A project requires a Strategic Priority Code when it demands large cross-functional investment, spans inter and cross-department or division collaboration, or when the situation is impeding or putting other business priorities at risk.
+
+### Examples
+
+- **Code Yellow**: Protocells - a systematic improvement requiring cross-team collaboration on complex technical challenges
+- **Code Purple**: Auth system redesign - a strategic technology advancement initiative requiring coordinated effort over extended timeframes
+
 ## Approval Process
 
-**Who Can Declare Priority Codes?**
+### Who Can Declare Priority Codes
+
 - Any department leader within the Engineering Division has the authority to call a color code
 - Other divisions (e.g., Security, Product) can suggest calling a color code
 - Department leaders must collaborate with their department peers before declaration
 - The CTO (Division Leader) has the final authority to approve all color code projects
 
-**Accountability**
+### Accountability
+
 - The department leader who called the color code (or their designated delegate) is accountable for the execution of the project
 - This includes ensuring deliverables, timelines, and success criteria are met
 
 ## Concurrent Projects and Priority Management
 
-**Project Limits:**
+### Project Limits
+
 - **Code Red**: Maximum of 1 active project at any time due to complete resource mobilization requirements
 - **Code Yellow**: Maximum of 2 active projects simultaneously, depending on scope and resource requirements
 - **Code Purple**: Multiple projects can run concurrently as they use targeted teams with specialized expertise
 
-**Priority Hierarchy:**
+### Priority Hierarchy
+
 When multiple codes are active, the following priority order applies:
 1. **Code Red** takes absolute priority - all other work may be paused or deprioritized
 2. **Code Yellow** takes priority over regular roadmap work and Code Purple projects
 3. **Code Purple** projects continue unless resources are needed for higher-priority codes
 
-**Resource Allocation Rules:**
+### Resource Allocation Rules
+
 - Code Red projects can pull resources from any other initiative, including active Code Yellow and Purple projects
 - Code Yellow projects can reallocate team members from regular roadmap work and Code Purple projects
 - Code Purple projects operate within their designated resource allocation and cannot pull from other strategic initiatives
 
-**Conflict Resolution:**
+### Conflict Resolution
+
 - The CTO will consider existing active codes when approving new ones
 - If resource conflicts arise, the declaring department leader must work with affected teams to resolve capacity issues
 - Escalation to CTO is required if conflicts cannot be resolved at the department level
