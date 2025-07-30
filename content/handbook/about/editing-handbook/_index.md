@@ -327,11 +327,8 @@ Newly broken (only in "linkcheck.json", 3 issues):
 
 #### Community contributions
 
-At the moment, when community contributions are submitted to the handbook, the pipeline may fail.
-
-1. Hugolint can't find artifact: should be resolved. See [issue#428](https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/428#note_2341584351) for additional information.
-   - While this should be resolved, to unblock, run a new pipeline as team members can access the existing artifacts.
-1. Private fork: contributors should use a public fork, or the community fork.
+Pipelines for community contributions to the handbook from private forks will fail.
+Contributors should use a public fork, or preferably [the community fork](https://gitlab.com/gitlab-community/meta#gitlab-community-forks).
 
 ### Fixing default branch errors
 
