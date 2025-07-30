@@ -517,7 +517,9 @@ statuses, we refrain from doing so in the forseable future. Specifically we've e
 ### Feature flags and licensed feature
 
 We use the feature flag `work_item_status_feature_flag` throughout the development of the GA release of the feature.
-For the next release we'll use the feature flag `work_item_status_mvc2`.
+This flag is enabled by default in the `18.2` release and is scheduled for removal in `18.4`.
+
+For the next release we'll use the feature flag `work_item_status_mvc2` which is disabled by default.
 
 The actor always needs to be the root group.
 
@@ -569,9 +571,10 @@ The target milestone for this release is `18.5`.
    - Support status on work item lists, including status badges, filtering, and bulk edit
    - Advanced search support for faster filtering on work item list
    - Autocomplete for `/status` quick action
+   - Support status in `gitlab-triage` gem and our internal `triage-ops` automation tooling. This involves adding status to REST APIs.
+
 2. [Iteration 4 (multiple lifecycles)](https://gitlab.com/groups/gitlab-org/-/epics/14795)
    - Lifecycle management (create, update, assign work item types, delete)
-   - Support status in `gitlab-triage` gem and our internal `triage-ops` automation tooling. This involves adding status to REST APIs.
    - Status filtering available on dashboards (more complex because they can be fed by different root namespaces)
 
 #### Future iterations
