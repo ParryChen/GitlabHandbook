@@ -32,7 +32,7 @@ For example, if a Docker `build` step builds a Docker image, a subsequent `relea
 build-and-release:
   run:
     - name: build
-      step: steps/library/docker/build
+      step: steps/library/docker/build # this step has an output called 'image_ref', the repository and tag of the Docker image
       inputs:
         work_dir: .
         Dockerfile: ./Dockerfile
@@ -82,8 +82,12 @@ A review of existing expression languages and libraries didn't find anything sui
 
 ### Out-of-scope
 
-- This proposal does not outline which functions should be defined, only that functions can be called
-- This proposal does not change the CI Components Expression Language
+This proposal does not:
+
+- Outline which functions should be defined, only that functions can be called
+- Outline which namespaces/scopes/contexts/variables should be defined, only that they can be used
+- Change the CI Components Expression Language
+- Propose ways to implement control flow
 
 ## Example use-cases
 
