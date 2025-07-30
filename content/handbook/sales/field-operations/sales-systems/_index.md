@@ -87,7 +87,6 @@ Changes that are technically possible, but should be handled manually for practi
 | **Package Additions** | Managed packages<br>Unmanaged packages |
 
 > **Important Notes about Unsupported Metadata Types:**
-
 > - The metadata types that aren't supported by the Metadata API are not commonly used by Orgs, so this isn't a concern for the vast majority of users.
 > - With every release of Salesforce, Salesforce supports more and more metadata types, and in time, they hope to have everything supported.
 > - **Manual Recreation Required:** Any changes to these metadata types must be recreated by hand in each org. They can't be automatically deployed.
@@ -119,7 +118,6 @@ This list is an example that pertains to common GitLab changes. Further types ca
 | **Other Metadata** | Custom Labels<br>Static Resources<br>Quick Actions<br>Global Value Sets |
 
 ### Process Requirements
-
 
 #### Deployment Tool
 
@@ -158,14 +156,14 @@ All Merge Requests created from Gearset will undergo final approval from Salesfo
 ### Destructive Changes to Salesforce Fields Configration
 
 Destructive field changes, as in removal of fields, require being raised via a Systems Issue. 
-* The CRM Systems Team will work to identify the impact of the field in question and its percentage of usage.
-* The Data team will be looped in as a secondary check to make sure the field is not implicated in any Snowflake tables.
-* If the field is deemed acceptable for removal or has previously been marked `[Deprecated]` and viable for removal, it can be removed via the Gearset pipeline.
+- The CRM Systems Team will work to identify the impact of the field in question and its percentage of usage.
+- The Data team will be looped in as a secondary check to make sure the field is not implicated in any Snowflake tables.
+- If the field is deemed acceptable for removal or has previously been marked `[Deprecated]` and viable for removal, it can be removed via the Gearset pipeline.
 
 ### Destructive Changes to Salesforce Code
 
 These types of changes require sign-off from the **Senior Director of CRM Systems**. These changes will be completed via the Gearset pipeline once approved.
-* In this way, the integrity of our pipeline will remain sound and the code in question will be removed from all long-lived environment branches, as well as `master`.
+- In this way, the integrity of our pipeline will remain sound and the code in question will be removed from all long-lived environment branches, as well as `master`.
 
 ### Milestone Compliance Check Process
 
