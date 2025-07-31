@@ -56,6 +56,9 @@ want to authenticate with the same OAuth application.
 [GitLab's implementation of an OpenID/OAuth provider](https://docs.gitlab.com/integration/oauth_provider/) depends on the
 [Doorkeeper](https://github.com/doorkeeper-gem/doorkeeper) gem and it's [OpenID extension](https://github.com/doorkeeper-gem/doorkeeper-openid_connect).
 
+<details>
+<summary>Current Flow - Sequence Diagram</summary>
+
 ```mermaid
 sequenceDiagram
     participant User as User/Browser
@@ -135,6 +138,8 @@ sequenceDiagram
     Client->>Client: Clear local session
 ```
 
+</details>
+
 ## Proposal
 
 This proposal builds on the [**Cluster-wide OAuth applications approach**](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/13019).
@@ -159,6 +164,9 @@ along with product.
 - Access grants and access tokens will be [routable](../cells/routable_tokens.md).
 - Each cell will have it's own OpenID keys, but the [keys endpoint](https://gitlab.com/oauth/discovery/keys) will
 include keys from all cells, so these keys are also synced to the Topology service.
+
+<details open>
+<summary>Proposed Flow - Sequence Diagram</summary>
 
 ```mermaid
 sequenceDiagram
@@ -243,6 +251,8 @@ sequenceDiagram
     Client->>Client: Create user session
     Client->>Browser: User logged in successfully
 ```
+
+</details>
 
 ### Open Questions
 
