@@ -75,9 +75,9 @@ When a Secret Detection scan is executed and its report is ingested, a Sidekiq w
 - Process all GitLab tokens discovered during the scan
 - Check each token's current status in the Database
 - Assign one of three status values to the corresponding vulnerability finding:
-    - Unknown: Status check could not be completed
-    - Active: Token is currently active
-    - Inactive: Token is no longer active
+  - Unknown: Status check could not be completed
+  - Active: Token is currently active
+  - Inactive: Token is no longer active
 
 ```mermaid
 sequenceDiagram
