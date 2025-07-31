@@ -61,7 +61,7 @@ Our target is to respond to incoming requests within 2 working days, although we
 
 To contact the Code Review BE team in GitLab, you can use the `@code-review-be` handle.
 
-#### Follow-up issues
+### Follow-up issues
 
 You will begin to collect follow-up issues when you've worked on something in a release but have tasks leftover, such as technical debt, feature flag rollouts or removals, or non-blocking work for the issue. For these, you can address them in at least 2 ways:
 
@@ -72,7 +72,7 @@ You should generally take on follow-up work that is part of our [definition of d
 
 If there are many follow-up issues, consider creating an epic.
 
-#### Backend and Frontend issues
+### Backend and Frontend issues
 
 Many issues require work on both the backend and frontend, but the weight of that work may not be the same. Since an issue can only have a single weight set on it, we use scoped labels instead when this is the case: `~backend-weight::<number>` and `~frontend-weight::<number>`.
 
