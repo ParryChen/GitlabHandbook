@@ -172,6 +172,13 @@ assigned to it, and consider sharing it in [#g_create_code-review](https://gitla
 The Create:Code Review BE team is responsible for keeping some API endpoints and
 controller actions available (i.e. not emitting errors/500s) and performant (i.e. below our latency targets).
 
+#### Availability dashboards
+
+We use the following dashboards to monitor and identify issues impacting our error budget and users of our features:
+
+- [(Grafana) Code Review: group error budget detail](https://dashboards.gitlab.net/d/stage-groups-detail-code_review) (internal only)
+- [(Sentry) Code Review Workflow - Users experiencing errors](https://new-sentry.gitlab.net/organizations/gitlab/dashboard/27/?dataset=events&project=3&statsPeriod=24h) (internal only)
+
 #### Peformance dashboards
 
 Kibana dashboards grouped by the endpoint/action and sorted by P90 (slowest first):
