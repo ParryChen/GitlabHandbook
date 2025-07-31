@@ -38,7 +38,7 @@ We will use the **Sidekiq worker approach**, checking token status after report 
 
 **Drawbacks:**
 
-- Token status is not immediately available when reports are first processed, although this time delay is generallly not noticable to users
+- Token status is not immediately available when reports are first processed, although this time delay is generally not noticable to users
 
 ## Alternatives Considered
 
