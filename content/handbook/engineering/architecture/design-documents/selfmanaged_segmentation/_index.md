@@ -513,7 +513,7 @@ It is important to the Dedicated use case that cloud-native is a distinct focus 
 by implementing controls and configuration appropriate to operating within our FedRAMP certification.
 Some components may not meet the criteria for operating within this environment upon their initial inclusion as a part of a GitLab release.
 
-### Upskill needs of the Support and Customer Success Organizations
+### Upskill Needs of the Support and Customer Success Organizations
 
 Our Support Engineers, CSM teams, and possibly thousands of third-party consultancies in the wider GitLab ecosystem, have intricate knowledge using Omnibus.
 We know that we and our partners need to be able to provide the same level of support that our customers have come to expect when using the Omnibus GitLab.
@@ -613,7 +613,7 @@ Work to be done, progressing through [feature maturity](https://docs.gitlab.com/
     - Coordinate with GitLab Dedicated teams to implement appropriate assessments and enablement within Dedicated, Cells, and USPubSec environments.
 1. General Availability
 
-## Impacts on Product development
+## Impacts on Product Development
 
 If a feature on any component of GitLab depends on an Advanced component, then that feature should gracefully handle that component not being present.
 This is especially true of the Rails monolith.
@@ -656,7 +656,7 @@ migrate their architecture over time, _incentivizing_ building or obtaining expe
 in operating Cloud Native environments for GitLab to operate within. That can be done through the use
 of Omnibus-Adjacent Kubernetes cluster, as a goal of this proposal.
 
-### Change nothing
+### Change Nothing
 
 Continuing as-is with our current behaviors and the challenges they present, would leave us
 open to stagnation of a growing backlog. While we have several ongoing efforts to streamline the means
