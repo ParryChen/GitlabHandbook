@@ -6,7 +6,7 @@ authors: [ "@WarheadsSE" ]
 coaches: [ "@andrewn" ]
 dris: [ "@WarheadsSE", "@mbruemmer", "@mbursi", "@nolith" ]
 owning-stage: "~devops::gitlab delivery"
-participating-stages: []
+participating-stages: [~"devops::analytics", ~"devops::ai-powered", ~"devops::software supply chain security", ~"devops::application security testing"]
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
 toc_hide: true
 ---
