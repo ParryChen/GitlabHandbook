@@ -78,7 +78,7 @@ Many issues require work on both the backend and frontend, but the weight of tha
 
 ### What to work on
 
-The primary source for things to work on is the [Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?milestone_title=Upcoming)
+The primary source for things to work on is the [Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?milestone_title=Started)
 for the current iteration cycle, which
 lists all of the Deliverable and Stretch issues scheduled for this cycle.
 
@@ -88,7 +88,7 @@ with input from the team and other stakeholders.
 The iteration cycle start on the Monday before the 3rd Thursday of the month,
 and is identified by the GitLab version set to be released.
 
-There is also the [Code Review backend _assignment_ issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Upcoming),
+There is also the [Code Review backend _assignment_ issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Started),
 which shows the same Deliverable
 and Stretch issues, now grouped by assignee, with the left-most list listing
 issues not currently assigned to any backend engineer.
@@ -103,7 +103,7 @@ These top priority issues are assigned to engineers on or ahead of the start of 
 milestone, and it is their responsibility
 to make a best effort to get them done during that cycle, and to inform their
 engineering manager if anything is standing in the way of their success.
-You can find the issues assigned to you on the [Code Review backend assignment issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Upcoming).
+You can find the issues assigned to you on the [Code Review backend assignment issue board](https://gitlab.com/groups/gitlab-org/-/boards/2142016?milestone_title=Started).
 
 Many things can happen during a month that can result in a deliverable
 not actually being completed by the end of a cycle, and while this usually
@@ -143,7 +143,7 @@ case of technical debt, bugs related to work someone did recently, or issues
 someone started on before but hasn't had a chance to finish yet.
 
 If no Stretch issues are assigned to you yet, you can find new ones to pick up
-by [filtering the Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?&assignee_id=None&milestone_title=Upcoming)
+by [filtering the Code Review Release board](https://gitlab.com/groups/gitlab-org/-/boards/2159734?&assignee_id=None&milestone_title=Started)
 
 If anything is blocking you from getting started on an issue immediately,
 like unanswered questions or unclear requirements, you can skip it and consider
