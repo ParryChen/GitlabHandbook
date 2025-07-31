@@ -250,8 +250,5 @@ sequenceDiagram
 
 ### Open Questions
 
-- When a user who is not logged into GitLab already attempts to login with this flow, the request needs to be routed to
-the user's home cell and all the OAuth context needs to be transferred. This problem is not specific to the OAuth flow,
-so it is not tackled here.
 - How do we propagate the deletion of a realm-level OAuth application to the individual cells so that they can clean up
 the associated authorization grants and tokens?
