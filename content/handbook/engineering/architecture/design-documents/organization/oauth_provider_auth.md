@@ -148,7 +148,7 @@ At it's core, it depends on the `oauth_applications` being available for queryin
 with some caveats - we introduce the concept of realm-level and organization-level OAuth applications - and only realm-
 level applications will be queryable globally.
 
-There will be no breaking changes to any of the currently used endpoints, including the `well-known` endpoints.
+There will be no breaking changes to any of the currently used endpoints, including the `.well-known` endpoints.
 
 ### Key Changes
 
@@ -159,7 +159,7 @@ they are queried several times in the flow.
 - All current OAuth applications will be relam-level, to ensure backward compatibility.
 - All new OAuth applications will be organization-level by default, this includes group and user level applications.
 - The decision on whether this setting should be visible to the customer and modifiable by the customer should be taken
-along with product.
+along with Product.
 - Access grants and access tokens will be scoped to an organization.
 - Access grants and access tokens will be [routable](../cells/routable_tokens.md).
 - Each cell will have it's own OpenID keys, but the [keys endpoint](https://gitlab.com/oauth/discovery/keys) will
