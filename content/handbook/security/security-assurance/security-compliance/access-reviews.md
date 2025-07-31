@@ -24,6 +24,7 @@ Security Compliance performs Access Reviews for in-scope systems based on a subs
 
 1. Orgin: External certification impact, Red Data System
 2. Criticality: Mission Critical
+3. Business Critical if Lumos connector available
 
 - See the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) for a current listing of all GitLab Systems and Vendors and their associated critical system tier.
 
