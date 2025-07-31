@@ -50,7 +50,18 @@ To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 On
 
 #### Escalation Criteria
 
-The Tier-1 Engineering On-Call (EOC) will perform initial triage and use available documentation before escalating to Tier-2 SMEs. The page may also be initiated by the IM supporting the incident. The following guidelines help determine when escalation is appropriate:
+The Tier-1 Engineer On-Call (EOC) will perform initial triage and use available documentation before escalating to Tier-2 SMEs. Pages may also be initiated by the Incident Manager (IM) supporting the incident.
+
+##### Before Escalating to Tier-2
+
+Tier-1 must:
+
+1. Follow all recommendations in runbooks and playbooks for the affected area
+2. Document attempted solutions and outcomes in the incident issue
+
+###### Resource Locations
+- [Runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs)  
+- [Playbooks](https://internal.gitlab.com/handbook/engineering/tier2-oncall/playbooks/)
 
 #### By Severity Level
 
