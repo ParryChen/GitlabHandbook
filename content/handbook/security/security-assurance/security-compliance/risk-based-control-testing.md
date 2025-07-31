@@ -62,11 +62,11 @@ Please see the [Program Readme](https://gitlab.com/gitlab-com/gl-security/securi
 
 ### 2. Create a Security Compliance Intake Issue
 
-(to be updated - https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance/team/-/issues/267)
+Create a [Recommendation Issue](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance/risk-based-control-testing/-/issues/new?description_template=Risk-based%20Control%20Testing%20Recommendation).
 
 ### 3. Security Compliance completes the following workflow
 
 - Confirms current state of testing via GAS
-- Reviews the control based on the criteria above and feedback provided in issue
+- Reviews the control based on the criteria above and details provided in recommedation issue
 - Provides feedback to requester in issue
 - Updates the quarterly testing schedule as needed
