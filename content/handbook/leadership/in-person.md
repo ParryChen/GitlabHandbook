@@ -26,7 +26,6 @@ The People Group has created a number of resources to support you in planning yo
 1. [Event Planning Templates](/handbook/leadership/in-person/\#ready-to-get-planning)  
  
 ## Prepare
-
 Consider the following as you start planning your onsite:
 ### Set a goal
 
@@ -87,8 +86,8 @@ Make the most of onsites with intentional time to get to know one another.
 1. **Personality assessments:** Increased awareness of our own strengths and working styles helps us work more collaboratively with others. Use a framework like [Clifton Strengths Assessment](https://www.gallup.com/cliftonstrengths/en/). Assign the assessment as prework then have a discussion to share results.  
 1. **Ice Breakers:** Don’t cringe \- ice breakers don’t have to be super cheesy or put people on the spot. A great ice breaker gets authentic conversation started. Here are a few ideas to get you started. Be mindful of how underrepresented groups and neurodiverse team members might feel during these activities.  
    * Conversation Deck: Purchase a deck like [The Teamwork Game](https://www.theschooloflife.com/shop/teamwork-game/). Pick a card to start a conversation in small groups, then share.  
-    * Temperature Check: ask folks to share how they are feeling to start the day on a color or number scale. Give space to elaborate if comfortable.  
-1. **Incorporate flexible social time:** Plan team lunch or dinner, exercise classes, group walks, cooking classes, or tours to explore the city where you’re meeting. Be mindful of mobility limitations and your team members’ individual needs.1.1. **Balance team building with independent time:** We all need space to recharge. Avoid booking each day solid with activities. Ensure there is time for folks to return to their hotel room or spend time alone to feel ready for each day’s activities.
+   * Temperature Check: ask folks to share how they are feeling to start the day on a color or number scale. Give space to elaborate if comfortable.
+1. **Incorporate flexible social time:** Plan team lunch or dinner, exercise classes, group walks, cooking classes, or tours to explore the city where you’re meeting. Be mindful of mobility limitations and your team members’ individual needs.1. **Balance team building with independent time:** We all need space to recharge. Avoid booking each day solid with activities. Ensure there is time for folks to return to their hotel room or spend time alone to feel ready for each day’s activities.
 1. **Give back to the community:** Turn your team onsite into an opportunity to strengthen bonds while supporting local communities by volunteering through the [GiveLab program](/handbook/legal/esg/#givelab). Corporate volunteerism has been proven to boost engagement and help team members develop new skills, all while living our CREDIT values. Whether it's participating in a neighborhood cleanup, supporting a local food bank or animal shelter, or teaching coding workshops to local students, these activities create meaningful impact. Check out our [Team Volunteer Guide](https://docs.google.com/presentation/d/1YAhDFOxI1rYdGKC4U0dJwteaTOj6Y2be8JizoQhirdQ/edit?usp=sharing) for a walkthrough of available options, including custom offerings, then open a [Volunteer Event Issue](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?description_template=volunteer_support) to get started.
 
 ### Consider Utilizing Design Thinking Exercises
@@ -103,7 +102,7 @@ Regardless of what your team is working on during time in person \- whether it b
 
 1. [Roses, Buds, Thorns activity](https://easyretro.io/templates/rose-bud-thorn/): Gather feedback on what is and isn’t working, then identify new opportunities.  
 1. [Eisenhower Matrix](https://asana.com/resources/eisenhower-matrix): Map top priorities to set realistic goals.  
-1. [Empathy Map](https://web.archive.org/web/20240718170452/https://www.accenture.com/us-en/blogs/software-engineering-blog/what-is-an-empathy-map): Apply [emotional intelligence](https://handbook.gitlab.com/handbook/leadership/emotional-intelligence/) skills to understand the root cause of a problem.  
+1. [Empathy Map](https://web.archive.org/web/20240718170452/https://www.accenture.com/us-en/blogs/software-engineering-blog/what-is-an-empathy-map): Apply [emotional intelligence](/handbook/leadership/emotional-intelligence/) skills to understand the root cause of a problem.  
 1. [Structured Brainstorming](https://www.innovationtraining.org/online-templates-for-brainstorming/): Focus discussion on a specific topic or problem to solve. Set [brainstorming norms](https://www.innovationtraining.org/brainstorming-rules/) to stay efficient.
 
 ## Logistics
@@ -132,14 +131,12 @@ The content and suggestions from this page are neatly captured in 2 planning tem
 
 Customize the templates as needed. We suggest you start with the Onsite Planning Guide to plan, then use the Onsite Attendee Guide to communicate plans to your team.
 
- 
-
 ## Additional Resources
 
-1. [Travel Guidelines](https://handbook.gitlab.com/handbook/finance/travel/)  
-1. [Travel support for nursing mothers](https://handbook.gitlab.com/handbook/finance/expenses/#supporting-nursing-mothers)  
-1. [Expense Guidelines](https://handbook.gitlab.com/handbook/finance/expenses/)  
-1. [Considerations for working while traveling](https://handbook.gitlab.com/handbook/company/culture/all-remote/working-while-traveling/)
+1. [Travel Guidelines](/handbook/finance/travel/)
+1. [Travel support for nursing mothers](/handbook/finance/expenses/#supporting-nursing-mothers)
+1. [Expense Guidelines](/handbook/finance/expenses/)
+1. [Considerations for working while traveling](/handbook/company/culture/all-remote/working-while-traveling/)
 
 ## Contribute
 
