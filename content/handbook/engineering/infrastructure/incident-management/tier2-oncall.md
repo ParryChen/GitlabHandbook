@@ -44,27 +44,27 @@ To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 On
 - If you are assigned a shift an you can no longer take it, it is your responsibility to find cover. Use your team's slack channel and notify your rotation leader that you are looking for cover.
 - If a personal emergency happens during your shift, in your message to your manager that you will be away you should let them know that you are on-call for this rotation. The manager will take responsibility for finding you cover.
 
-## When does Tier 2 get paged?
+## Tier 2 Services available to GitLab.com and Dedicated
 
-### Tier 1 EOC or IM requests
+Tier-1 EOCs and Incident Managers may page the Tier-2 SMEs in situations described below.
 
-#### Escalation Criteria
+### Escalation Criteria
 
 The Tier-1 Engineer On-Call (EOC) will perform initial triage and use available documentation before escalating to Tier-2 SMEs. Pages may also be initiated by the Incident Manager (IM) supporting the incident.
 
-##### Before Escalating to Tier-2
+#### Before Escalating to Tier-2
 
 Tier-1 must:
 
 1. Follow all recommendations in runbooks and playbooks for the affected area
 2. Document attempted solutions and outcomes in the incident issue
 
-###### Resource Locations
+##### Resource Locations
 
 - [Runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs)
 - [Playbooks](https://internal.gitlab.com/handbook/engineering/tier2-oncall/playbooks/)
 
-#### By Severity Level
+### By Severity Level
 
 - **S1/S2 Incidents**: When the Tier-1 team cannot resolve them independently using runbooks, documentation or other sources. Due to their critical nature, Tier-2 SMEs should expect to be paged for these incidents when domain-specific expertise is needed.
 
@@ -72,5 +72,3 @@ Tier-1 must:
   - When the customer impact is unclear and requires domain expertise to assess
   - When there's uncertainty about whether the issue might develop into a higher severity incident
   - When multiple lower-severity incidents combined create a potentially broader impact
-
-- If Tier-1 needs help determining whether errors or unusual behavior in a service will affect customers, they may consult with Tier-2 SMEs
