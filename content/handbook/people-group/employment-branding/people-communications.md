@@ -4,6 +4,8 @@ description: "Our approach to communications and team member engagement at GitLa
 twitter_image: "/images/tweets/gitlab-first-look-twitter-card.png"
 ---
 
+Mr - confidentiality test
+
 ## Introduction
 
 "Internal communication" is the connective tissue that keeps everything and everyone in the company moving forward in the same direction. It's a broad term and is an aspect of our culture that every team contributes to in some form.
