@@ -38,7 +38,7 @@ See the [Verify validity/liveness of Secret Detection findings epic](https://git
 #### What is out of scope for this blueprint?
 
 - Cross Scanner Integration (extend to DAST)
-- Extended Object Support beyond Secret Detection findings
+- Extending support to other [target types](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/secret_detection/#target-types)
 
 ## Proposal
 
