@@ -67,6 +67,6 @@ Create a [Recommendation Issue](https://gitlab.com/gitlab-com/gl-security/securi
 ### 3. Security Compliance completes the following workflow
 
 - Confirms current state of testing via GAS
-- Reviews the control based on the criteria above and details provided in recommedation issue
+- Reviews the control based on the criteria above and details provided in recommendation issue
 - Provides feedback to requester in issue
 - Updates the quarterly testing schedule as needed
