@@ -23,14 +23,11 @@ The People Group has created a number of resources to support you in planning yo
 
 1. [People Safety & Security guidance](https://docs.google.com/presentation/d/1kuTqZ5YjF1fFMYvRArDQC-ub-SFjeE8SF1lOJm9KzGk/edit?usp=sharing)  
 1. [Diversity, Inclusion, and Belonging considerations for events](https://docs.google.com/document/d/19gEA7sYmDZt7I6hIy2VTPvqrCC4IVJH2xvPJfraebEM/edit?tab=t.0\#heading=h.w5uwrnc7jpx5)  
-1. [Event Planning Templates](https://handbook.gitlab.com/handbook/leadership/in-person/\#ready-to-get-planning)  
+1. [Event Planning Templates](/handbook/leadership/in-person/\#ready-to-get-planning)  
  
-
-
 ## Prepare
 
 Consider the following as you start planning your onsite:
-
 ### Set a goal
 
 An onsite requires an investment in time and money. You should have a clear business case for why you are having one. And, this business case should have a clear, outcome-oriented goal. This goal should be communicated to and understood by your E-Group Leader, direct manager, and all participants. There should be agreement that this goal is the right goal and that this meeting is needed. 
@@ -38,25 +35,37 @@ An onsite requires an investment in time and money. You should have a clear busi
 Sample goals:
 
 1. Achieve interlock across leaders on a top company objective.   
-2. Develop a 3 year vision and clarify individual opportunities for contribution and growth within that vision.  
-3. Collaborate on a solution for a challenging and persistent issue our team faces.  
-4. Build trust and get to know each other when a team has expanded or hired a number of new team members and greater alignment is needed.
+1. Develop a 3 year vision and clarify individual opportunities for contribution and growth within that vision.  
+1. Collaborate on a solution for a challenging and persistent issue our team faces.  
+1. Build trust and get to know each other when a team has expanded or hired a number of new team members and greater alignment is needed.
 
 ### Plan transparently
 
 Be transparent in your planning to maximize both attendance and engagement:
 
 1. **Ask for input from your team early and often:** What do folks on your team want to do during their time together? What are they not interested in?  
-2. **Set expectations:** Leave nothing as a surprise. Build psychological safety by planning out in the open so folks know what to expect.  
-3. **Share resources:** Share resources like our [expense handbook](https://handbook.gitlab.com/handbook/finance/expenses/), [travel handbook](https://handbook.gitlab.com/handbook/finance/travel/), [support for nursing mothers](https://handbook.gitlab.com/handbook/finance/expenses/#supporting-nursing-mothers), and [considerations for working while traveling](https://handbook.gitlab.com/handbook/company/culture/all-remote/working-while-traveling/).  
-4. **Plan in advance:** Some functions and roles at GitLab are accustomed to work travel \- others are not. Give time to plan and organize schedules to maximize attendance and presence.
+1. **Set expectations:** Leave nothing as a surprise. Build psychological safety by planning out in the open so folks know what to expect.  
+1. **Share resources:** Share resources like our [expense handbook](/handbook/finance/expenses/), [travel handbook](/handbook/finance/travel/), [support for nursing mothers](/handbook/finance/expenses/#supporting-nursing-mothers), and [considerations for working while traveling](/handbook/company/culture/all-remote/working-while-traveling/).  
+1. **Plan in advance:** Some functions and roles at GitLab are accustomed to work travel \- others are not. Give time to plan and organize schedules to maximize attendance and presence.
 
 ### Develop a shared reality
 
 Spending time during a team meeting to set norms for your onsite will begin to develop shared expectations for your time together.
 
 1. **Assign prework:** Depending on the goals you’ve set and the activities you’ve planned, assign prework to help your team prepare. This might be a video, article, or activity to complete prior to meeting in person.  
-2. **Clarify expectations around attendance:** Make it clear that remote participation will be offered, but in person attendance is preferred whenever possible.
+1. **Clarify expectations around attendance:** Make it clear that remote participation will be offered, but in person attendance is preferred whenever possible.
+
+### Integrate sustainability
+
+GitLab is committed to minimizing our environmental impact. When planning team onsites, you have an opportunity to contribute directly to this commitment by incorporating sustainability considerations into your planning process, while creating meaningful experiences for your team. 
+
+The following guidelines will help you integrate environmental responsibility into your onsite planning:
+
+1. **Transportation:** Create a shared channel or spreadsheet for coordinating ride-shares to/from the airport.
+1. **Walkability:** Choose locations where team members can walk between the hotel, activities, and restaurants. This reduces transportation needs and encourages team interaction.
+1. **Hotels:** Select accomdations with sustainability commitments such as LEED certification or green building standards, renewable energy programs, water conservation and waste reduction initiatives, and local sourcing policies.
+1. **Carbon footprint analysis:** Use this prompt with Claude to compare destination options:
+"I'm planning a team onsite for [NUMBER] people traveling from [DEPARTURE CITIES, COUNTRIES, OR STATES] to [POTENTIAL DESTINATIONS]. Please estimate total CO2 emissions for round-trip flights to each destination and rank them from lowest to highest carbon impact."
 
 ### Close the loop
 
@@ -75,27 +84,27 @@ Review the resources below for guidance on what to prioritize when your team is 
 Make the most of onsites with intentional time to get to know one another.
 
 1. **Set and iterate group norms:** Spend 5-10 minutes at the start of each day to set and review group norms. Decide together things like work you’re going to set aside, if/when you’ll take breaks as a group, and how you’ll communicate during each activity. These might be similar to norms your team follows on all-remote team meetings, but recognize that it might be different \- like making sure everyone knows where the restroom is and that everyone has a comfortable seat or space to work.  
-2. **Personality assessments:** Increased awareness of our own strengths and working styles helps us work more collaboratively with others. Use a framework like [Clifton Strengths Assessment](https://www.gallup.com/cliftonstrengths/en/). Assign the assessment as prework then have a discussion to share results.  
-3. **Ice Breakers:** Don’t cringe \- ice breakers don’t have to be super cheesy or put people on the spot. A great ice breaker gets authentic conversation started. Here are a few ideas to get you started. Be mindful of how underrepresented groups and neurodiverse team members might feel during these activities.  
+1. **Personality assessments:** Increased awareness of our own strengths and working styles helps us work more collaboratively with others. Use a framework like [Clifton Strengths Assessment](https://www.gallup.com/cliftonstrengths/en/). Assign the assessment as prework then have a discussion to share results.  
+1. **Ice Breakers:** Don’t cringe \- ice breakers don’t have to be super cheesy or put people on the spot. A great ice breaker gets authentic conversation started. Here are a few ideas to get you started. Be mindful of how underrepresented groups and neurodiverse team members might feel during these activities.  
    * Conversation Deck: Purchase a deck like [The Teamwork Game](https://www.theschooloflife.com/shop/teamwork-game/). Pick a card to start a conversation in small groups, then share.  
-   * Temperature Check: ask folks to share how they are feeling to start the day on a color or number scale. Give space to elaborate if comfortable.  
-4. **Incorporate flexible social time:** Plan team lunch or dinner, exercise classes, group walks, cooking classes, or tours to explore the city where you’re meeting. Be mindful of mobility limitations and your team members’ individual needs.  
-5. **Balance team building with independent time:** We all need space to recharge. Avoid booking each day solid with activities. Ensure there is time for folks to return to their hotel room or spend time alone to feel ready for each day’s activities.
+    * Temperature Check: ask folks to share how they are feeling to start the day on a color or number scale. Give space to elaborate if comfortable.  
+1. **Incorporate flexible social time:** Plan team lunch or dinner, exercise classes, group walks, cooking classes, or tours to explore the city where you’re meeting. Be mindful of mobility limitations and your team members’ individual needs.1.1. **Balance team building with independent time:** We all need space to recharge. Avoid booking each day solid with activities. Ensure there is time for folks to return to their hotel room or spend time alone to feel ready for each day’s activities.
+1. **Give back to the community:** Turn your team onsite into an opportunity to strengthen bonds while supporting local communities by volunteering through the [GiveLab program](/handbook/legal/esg/#givelab). Corporate volunteerism has been proven to boost engagement and help team members develop new skills, all while living our CREDIT values. Whether it's participating in a neighborhood cleanup, supporting a local food bank or animal shelter, or teaching coding workshops to local students, these activities create meaningful impact. Check out our [Team Volunteer Guide](https://docs.google.com/presentation/d/1YAhDFOxI1rYdGKC4U0dJwteaTOj6Y2be8JizoQhirdQ/edit?usp=sharing) for a walkthrough of available options, including custom offerings, then open a [Volunteer Event Issue](https://gitlab.com/gitlab-com/www-gitlab-com/-/issues/new?description_template=volunteer_support) to get started.
 
 ### Consider Utilizing Design Thinking Exercises
 
-Design thinking is a non-linear, iterative process that teams use to understand users, challenge assumptions, redefine problems and create innovative solutions to prototype and test. (Source: [Interaction Design](https://www.interaction-design.org/literature/topics/design-thinking)). What makes design thinking unique is that it’s a user-centric, solution-based approach to problem solving. The focus is on the solution, rather than the problem. Design thinking gives opportunity for [everyone to contribute](https://handbook.gitlab.com/handbook/company/mission/#mission) and can help develop a [growth mindset](https://handbook.gitlab.com/handbook/values/#growth-mindset).
+Design thinking is a non-linear, iterative process that teams use to understand users, challenge assumptions, redefine problems and create innovative solutions to prototype and test. (Source: [Interaction Design](https://www.interaction-design.org/literature/topics/design-thinking)). What makes design thinking unique is that it’s a user-centric, solution-based approach to problem solving. The focus is on the solution, rather than the problem. Design thinking gives opportunity for [everyone to contribute](/handbook/company/mission/#mission) and can help develop a [growth mindset](/handbook/values/#growth-mindset).
 
-Design thinking directly supports our GitLab values of Results, Collaboration, and Efficiency. We balance being [ambitious](https://handbook.gitlab.com/handbook/values/#set-ambitious--measurable-goals) along with a focus on [boring solutions](https://handbook.gitlab.com/handbook/values/#boring-solutions) \- both of which are solutions-oriented.
+Design thinking directly supports our GitLab values of Results, Collaboration, and Efficiency. We balance being [ambitious](/handbook/values/#set-ambitious--measurable-goals) along with a focus on [boring solutions](/handbook/values/#boring-solutions) \- both of which are solutions-oriented.
 
 Listen to [Tim Brown speak about the Design Thinking process in this TedTalk](https://www.ted.com/talks/tim_brown_designers_think_big/transcript).
 
 Regardless of what your team is working on during time in person \- whether it be long term planning, high stakes problem solving, or new idea generation \- you can apply design thinking activities to achieve results. Here are some suggested activities you can explore:
 
 1. [Roses, Buds, Thorns activity](https://easyretro.io/templates/rose-bud-thorn/): Gather feedback on what is and isn’t working, then identify new opportunities.  
-2. [Eisenhower Matrix](https://asana.com/resources/eisenhower-matrix): Map top priorities to set realistic goals.  
-3. [Empathy Map](https://web.archive.org/web/20240718170452/https://www.accenture.com/us-en/blogs/software-engineering-blog/what-is-an-empathy-map): Apply [emotional intelligence](https://handbook.gitlab.com/handbook/leadership/emotional-intelligence/) skills to understand the root cause of a problem.  
-4. [Structured Brainstorming](https://www.innovationtraining.org/online-templates-for-brainstorming/): Focus discussion on a specific topic or problem to solve. Set [brainstorming norms](https://www.innovationtraining.org/brainstorming-rules/) to stay efficient.
+1. [Eisenhower Matrix](https://asana.com/resources/eisenhower-matrix): Map top priorities to set realistic goals.  
+1. [Empathy Map](https://web.archive.org/web/20240718170452/https://www.accenture.com/us-en/blogs/software-engineering-blog/what-is-an-empathy-map): Apply [emotional intelligence](https://handbook.gitlab.com/handbook/leadership/emotional-intelligence/) skills to understand the root cause of a problem.  
+1. [Structured Brainstorming](https://www.innovationtraining.org/online-templates-for-brainstorming/): Focus discussion on a specific topic or problem to solve. Set [brainstorming norms](https://www.innovationtraining.org/brainstorming-rules/) to stay efficient.
 
 ## Logistics
 
