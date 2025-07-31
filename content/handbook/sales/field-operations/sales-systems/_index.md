@@ -87,6 +87,7 @@ Changes that are technically possible, but should be handled manually for practi
 | **Package Additions** | Managed packages<br>Unmanaged packages |
 
 > **Important Notes about Unsupported Metadata Types:**
+>
 > - The metadata types that aren't supported by the Metadata API are not commonly used by Orgs, so this isn't a concern for the vast majority of users.
 > - With every release of Salesforce, Salesforce supports more and more metadata types, and in time, they hope to have everything supported.
 > - **Manual Recreation Required:** Any changes to these metadata types must be recreated by hand in each org. They can't be automatically deployed.
