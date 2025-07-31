@@ -47,7 +47,7 @@ The current approach to adding components for consumption by Self-Managed custom
 This is made clear by the current backlog of components that are yet to be supported by our current Omnibus + Cloud Native GitLab architecture.
 While we do not expect our components list to expand indefinitely, the backlog is highly impacted by the complexity of the services which need to be configured, and the highly manual nature of configurations and inter-connections.
 We must consider what methods are available to us today which provide us a means to accelerate and unplug the backlog of inbound components in service of feature delivery.
-A strategic segmentation will enable us to deliver cutting-edge features to customers with modern infrastructure through SMS, while maintaining support for current customers with traditional deployment requirements through SMF.
+A strategic segmentation will enable us to deliver cutting-edge features to customers with modern infrastructure through Advanced, while maintaining support for current customers with traditional deployment requirements through Foundation.
 
 Throughout this proposal, we describe implementing a form of [Option 2: Prioritize/favour Hybrid Kubernetes Going Forward](https://docs.google.com/document/d/1f8Ty_AE9IX2cawkyCLsEy7DkjD9zIgcifN7yQBgs2Uo/edit?tab=t.0#bookmark=id.cke52h57bu0i)
 of the Cloud Native GitLab session from FY26 CTO Summit, while facilitating faster delivery through focused priority on cloud-native implementations of
@@ -149,7 +149,7 @@ Until that is possible, a similar flow will be described around the choices of "
 
 ![deployment options workflow](/images/handbook/engineering/architecture/design-documents/selfmanaged_segmentation/lucid_deployment_options.svg)
 
-## Design and implementation details
+## Design and Implementation Details
 
 We explored several paths after the discussions of the FY26 CTO Summit, within [Navigating a route towards cloud native](https://docs.google.com/document/d/1agZVZkbDrL8Zocp-PLiunQHFNWedEErUy_-fNEAeD2Y/) (future, `NRTCN`).
 [That exploration](https://docs.google.com/document/d/1a_3GAdXnCB0l8f6OR-bSft6BPZ5pWuCyw76ShsKpgfM/edit?tab=t.0)
@@ -610,7 +610,12 @@ Work to be done, progressing through [feature maturity](https://docs.gitlab.com/
     - Coordinate with GitLab Dedicated teams to implement appropriate assessments and enablement within Dedicated, Cells, and USPubSec environments.
 1. General Availability
 
-### TODO: INSERT AI
+## Impacts on Product development
+
+If a feature on any component of GitLab depends on an Advanced component, then that feature should gracefully handle that component not being present.
+This is especially true of the Rails monolith.
+
+Components should be always designed with supported skew of GitLab Minor +/-1, and with appropriate feature gating and graceful handling in mind.
 
 ## Alternative Solutions
 
