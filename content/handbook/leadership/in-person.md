@@ -23,10 +23,12 @@ The People Group has created a number of resources to support you in planning yo
 
 1. [People Safety & Security guidance](https://docs.google.com/presentation/d/1kuTqZ5YjF1fFMYvRArDQC-ub-SFjeE8SF1lOJm9KzGk/edit?usp=sharing)  
 1. [Diversity, Inclusion, and Belonging considerations for events](https://docs.google.com/document/d/19gEA7sYmDZt7I6hIy2VTPvqrCC4IVJH2xvPJfraebEM/edit?tab=t.0\#heading=h.w5uwrnc7jpx5)  
-1. [Event Planning Templates](/handbook/leadership/in-person/\#ready-to-get-planning)  
+1. [Event Planning Templates](/handbook/leadership/in-person/#ready-to-get-planning)  
  
 ## Prepare
+
 Consider the following as you start planning your onsite:
+
 ### Set a goal
 
 An onsite requires an investment in time and money. You should have a clear business case for why you are having one. And, this business case should have a clear, outcome-oriented goal. This goal should be communicated to and understood by your E-Group Leader, direct manager, and all participants. There should be agreement that this goal is the right goal and that this meeting is needed. 
