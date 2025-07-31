@@ -165,8 +165,7 @@ along with product.
 - Each cell will have it's own OpenID keys, but the [keys endpoint](https://gitlab.com/oauth/discovery/keys) will
 include keys from all cells, so these keys are also synced to the Topology service.
 
-<details open>
-<summary>Proposed Flow - Sequence Diagram</summary>
+### Proposed Flow - Sequence Diagram
 
 ~~~mermaid
 sequenceDiagram
@@ -251,8 +250,6 @@ sequenceDiagram
     Client->>Client: Create user session
     Client->>Browser: User logged in successfully
 ~~~
-
-</details>
 
 ### Open Questions
 
