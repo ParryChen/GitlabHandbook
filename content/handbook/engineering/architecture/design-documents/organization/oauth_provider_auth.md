@@ -59,7 +59,7 @@ want to authenticate with the same OAuth application.
 <details>
 <summary>Current Flow - Sequence Diagram</summary>
 
-```mermaid
+~~~mermaid
 sequenceDiagram
     participant User as User/Browser
     participant Client as Grafana
@@ -136,7 +136,7 @@ sequenceDiagram
 
     Gitlab->>User: Redirect after logout
     Client->>Client: Clear local session
-```
+~~~
 
 </details>
 
@@ -168,7 +168,7 @@ include keys from all cells, so these keys are also synced to the Topology servi
 <details open>
 <summary>Proposed Flow - Sequence Diagram</summary>
 
-```mermaid
+~~~mermaid
 sequenceDiagram
     participant Browser as User/Browser
     participant Client as Grafana
@@ -250,7 +250,7 @@ sequenceDiagram
     Router->>Client: Return user profile info
     Client->>Client: Create user session
     Client->>Browser: User logged in successfully
-```
+~~~
 
 </details>
 
