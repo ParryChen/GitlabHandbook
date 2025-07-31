@@ -60,7 +60,8 @@ Tier-1 must:
 2. Document attempted solutions and outcomes in the incident issue
 
 ###### Resource Locations
-- [Runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs)  
+
+- [Runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs)
 - [Playbooks](https://internal.gitlab.com/handbook/engineering/tier2-oncall/playbooks/)
 
 #### By Severity Level
