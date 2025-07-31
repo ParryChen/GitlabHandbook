@@ -16,18 +16,17 @@ toc_hide: true
 
 ## Summary
 
-This design details how the authentication flow where GitLab acts as the OpenID/OAuth provider will work with
-organizations.
+This design details how the authentication flow where GitLab acts as the OpenID/OAuth provider will work with organizations.
 
 ## Motivation
 
-With the introduction of the Cells Architecture and the Organizations concept, all features that work at an instance
-level need to be adapted to be compatible with the new architecture.
+With the introduction of the [Cells Architecture](../cells/_index.md) and the [Organizations](../_index.md), all features
+that work at an instance level need to be adapted to be compatible with the new architecture.
 Authentication is a key impacted area as several flows currently work instance-wide.
 
 The aim of this proposal is to provide details on how the GitLab as OpenID/OAuth provider flow works.
 
-This flow depends on `OAuth applications` that represent OAuth clients that rely on GitLab as the provider. These
+This flow depends on OAuth applications that represent OAuth clients that rely on GitLab as the provider. These
 applications can currently be classifed as:
 
 - **Instance-level applications**: Created by administrators, available to all instance users
@@ -35,14 +34,14 @@ applications can currently be classifed as:
 - **User-level applications**: Created by individual users, available to all instance users
 
 Regardless of the level at which the applications are created, any user with a GitLab account is allowed to login with
-GitLAB as the OAuth provider. This poses a problem in the new architecture when users that live on different cells
+GitLab as the OAuth provider. This poses a problem in the new architecture when users that live on different cells
 want to authenticate with the same OAuth application.
 
 ### Goals
 
-- Define how the GitLab as OpenID/OAuth provider flow works in conjunction with Cells and Organizations.
+- Define how the GitLab as an OpenID/OAuth provider flow works in conjunction with Cells and Organizations.
 - Specify how routing of requests will work.
-- Ensure backward compatibility with existing authentication integrations.
+- Ensure backward compatibility with no breaking changes for customers.
 - Enable seamless user experience before and after migration.
 
 ### Non-Goals
@@ -54,8 +53,8 @@ want to authenticate with the same OAuth application.
 
 ### Current State
 
-GitLab's implementation of an OpenID/OAuth provider depends on the [Doorkeeper](https://github.com/doorkeeper-gem/doorkeeper)
-gem and it's [OpenID extension](https://github.com/doorkeeper-gem/doorkeeper-openid_connect).
+[GitLab's implementation of an OpenID/OAuth provider](https://docs.gitlab.com/integration/oauth_provider/) depends on the
+[Doorkeeper](https://github.com/doorkeeper-gem/doorkeeper) gem and it's [OpenID extension](https://github.com/doorkeeper-gem/doorkeeper-openid_connect).
 
 ```mermaid
 sequenceDiagram
@@ -149,15 +148,15 @@ There will be no breaking changes to any of the currently used endpoints, includ
 ### Key Changes
 
 - OAuth applications can be configured as realm-level and organization-level applications.
-- All realm-level applications will be published/synced to the Topology service and will be available for querying.
-globally. Cells may choose to cache some of the realm-level application details since they are queried several times in
-the flow.
-- All current OAuth applications will be relam-level.
+- All realm-level applications will be [published/synced to the Topology service](../cells/topology_service.md#claim-service)
+and will be available for querying globally. Cells may choose to cache some of the realm-level application details since
+they are queried several times in the flow.
+- All current OAuth applications will be relam-level, to ensure backward compatibility.
 - All new OAuth applications will be organization-level by default, this includes group and user level applications.
 - The decision on whether this setting should be visible to the customer and modifiable by the customer should be taken
-along with product inputs.
-- Access grants and access Tokens will be scoped to an organization.
-- Access grants and access tokens will be routable.
+along with product.
+- Access grants and access tokens will be scoped to an organization.
+- Access grants and access tokens will be [routable](../cells/routable_tokens.md).
 - Each cell will have it's own OpenID keys, but the [keys endpoint](https://gitlab.com/oauth/discovery/keys) will
 include keys from all cells, so these keys are also synced to the Topology service.
 
@@ -187,6 +186,8 @@ sequenceDiagram
     Cell1->>TS: Lookup OAuth app by client id
     TS->>Cell1: Return application details
     Cell1->>Cell1: Validate OAuth Request parameters
+
+    alt Consent is required
     Cell1->>Cell1: Store OAuth request in session
     Cell1->>Router: Redirect to Consent page content
     Note right of Router: /oauth/authorize?<br/>response_type=code&redirect_uri=...
@@ -198,7 +199,7 @@ sequenceDiagram
         note right of Router : Routing based on user session cookie
     end
     Cell1->>Cell1: Retrieve OAuth request from session
-    Cell1->>DB: Lookup OAuth application in local DB
+        Cell1->>DB: Lookup OAuth application in local DB
     Cell1->>Cell1: Fetch OAuth application from cache?
     Cell1->>Cell1: Verify redirect_uri
     Cell1->>DB: Store code in `oauth_access_grants` table
@@ -206,6 +207,15 @@ sequenceDiagram
     Cell1->>Router: Redirect to Grafana with authorization code
     Note left of Cell1: redirect_uri?code=AUTH_CODE&state=...
     Router->>Browser: Redirect to Grafana with authorization code
+    else Application is trusted
+    Cell1->>DB: Fetch existing OAuth Access token
+    Cell1->>DB: Store code in `oauth_access_grants` table
+    Note right of Cell1: Authorization code is routable.<br/> `application_id` refers to the global `application_id`
+    Cell1->>Router: Return `redirect` view contents with authorization code
+    Router->>Browser: Return `redirect` view contents with authorization code
+    Browser->>Browser: Redirect to Grafana with authorization code
+    end
+
     Browser->>Client: Browser follows redirect with code
 
     Client->>Client: Validate state parameter
