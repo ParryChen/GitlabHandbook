@@ -61,10 +61,6 @@ Our target is to respond to incoming requests within 2 working days, although we
 
 To contact the Code Review BE team in GitLab, you can use the `@code-review-be` handle.
 
-### Meeting Schedule
-
-[Team members](/handbook/engineering/devops/dev/create/code-review/backend/#group-members) meet monthly and are encouraged to join in order to interact with peers, solve technical challenges, and discuss freely with each other. You can check for the next meeting on the [Code Review Group calendar](https://calendar.google.com/calendar/embed?src=c_bt3jpkj6afr7321vpg9ra1191s%40group.calendar.google.com&ctz=America%2FChicago).
-
 #### Follow-up issues
 
 You will begin to collect follow-up issues when you've worked on something in a release but have tasks leftover, such as technical debt, feature flag rollouts or removals, or non-blocking work for the issue. For these, you can address them in at least 2 ways:
