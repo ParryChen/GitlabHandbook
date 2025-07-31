@@ -985,7 +985,6 @@ FMMs will need to keep a close eye on the time. Notify the team and the next pre
 
 - Per the instructions in the Asana project, the FMC will upload the workshop recording to the [Virtual Workshop Recordings gdrive](https://drive.google.com/drive/u/0/folders/1JRy7d-_9iPhOd9KaDyHFVVIjY9twYR3U) for future internal team reference.
 
-
 #### Closing out Workshops
 
 **DRI: FMM**
