@@ -63,7 +63,10 @@ This creates significant engineering complexity as we try to deliver advanced fe
 As a specific example, we have several features in the pipeline that will require ClickHouse being available. ClickHouse is not implemented within the Omnibus today due to inherent complexities of scale.
 Our customers love the simplicity of Omnibus, but this has started to impede our ability to drive change quickly and cohesively. All this in an effort to integrate and manage everything in service to our customers' experience.
 
-Cloud-native deployments enable critical capabilities we desire: auto-scaling, self-healing, and efficient resource sharing. These are not efficiently supported by traditional OS-level installations. We do not have the engineering bandwidth to deliver to all deployment methods, at the expected quality, within an appropriate span of time.
+Cloud-native deployments enable critical capabilities we desire: auto-scaling, self-healing, and efficient resource sharing.
+These are not efficiently supported by traditional OS-level installations.
+We do not have the engineering bandwidth to deliver to all deployment methods, at the expected quality, within an appropriate span of time.
+The Omnibus monolithic package can not continue to grow in size (already over 1.5 GB compressed), and the complexity and burden of maintaining its contents compounds with every addition.
 
 Traditional Omnibus-based architectures face fundamental scalability challenges, requiring dedicated system resources and separate process management for each component.
 Unlike modern containerized workloads that efficiently share resources and scale dynamically, the Linux package model forces static resource allocation and cannot adapt well to load patterns.
@@ -75,9 +78,9 @@ These limitations and efficiency concerns have become a common focal point in cu
 
 GitLab.com has already demonstrated that cloud-native deployments enable scaling GitLab with significantly more efficiency.
 Our customers that are making use of the Reference Architectures in the Cloud Native Hybrid forms have experienced this first-hand.
-To service our customers of higher complexity and larger scale, we should focus our Premium/Ultimate feature releases to SMS, which is cloud-native first.
+To service our customers of higher complexity and larger scale, we should focus our Premium/Ultimate feature releases to Advanced, which is cloud-native first.
 To service our customers who continue to thrive with the Omnibus, we must continue to support them through Foundational components, while also providing evidence of the value-add Advanced components bring.
-Through SMS, we incentivize a conversion of all customers to fully cloud native architectures.
+Through Advanced, we incentivize a conversion of all customers to fully cloud native architectures.
 
 ### Goals
 
@@ -196,7 +199,7 @@ flowchart LR
 Omnibus's existing scope should grow in an an extremely limited fashion, incorporating only Foundation components.
 New services and functionality via new components are to be added primarily via Kubernetes deployments, as Advanced.
 
-In the future, we will investigate moving advanced set ups such as High Availability, Geo, and Zero Downtime deployments from Omnibus to cloud-native methods, with the intent
+In the future, we will investigate moving advanced configurations such as High Availability, Geo, and Zero Downtime deployments from Omnibus to cloud-native methods, with the intent
 to significantly simplify the Omnibus' feature set to the SMF ideal of smaller, less complex instances.
 This is in alignment with [Project Flow](https://docs.google.com/document/d/10f7i-y9aJKo1Lo1IW106ov-OuUXAywNGQg7uPYGOP44/edit?tab=t.0#heading=h.rci2kr8welcp),
 aiming to drive the Reference Architectures to a simplified, cloud-native first future.
@@ -615,7 +618,19 @@ Work to be done, progressing through [feature maturity](https://docs.gitlab.com/
 If a feature on any component of GitLab depends on an Advanced component, then that feature should gracefully handle that component not being present.
 This is especially true of the Rails monolith.
 
-Components should be always designed with supported skew of GitLab Minor +/-1, and with appropriate feature gating and graceful handling in mind.
+Components must always be designed with supported skew of dependency Minor +/-1, and with
+appropriate feature gating and graceful handling in mind.
+This supports the capability of independent deployment and decoupling of component versioning,
+allowing de-risking of upgrade processes in complex environments like Cells.
+
+### Expansion on Component Classification
+
+The most simplistic way to describe determining if a given component is Foundation or Advanced:
+Will this component be a core, mandatory function of the product?
+
+Foundation components will need implementation in Omnibus.
+All Advanced are explicitly targeted for cloud native, first.
+Implementation of Advanced components within Omnibus should be a rare occasion, and doing so will be predicated on executing on Omnibus meta-packaging.
 
 ## Alternative Solutions
 
