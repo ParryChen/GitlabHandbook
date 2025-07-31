@@ -45,7 +45,6 @@ During these times, the rotation leader needs to plan for how to continue to pro
 
 #### Specifics regarding the Pilot Program
 
-Individual team members are not required to work on public holidays in their region, even if they fall on a weekday. Team members must notify the rotation leader of their holidays and the team member should arrange their own coverage swap.
-During these times, the rotation leader needs to plan for how to continue to provide coverage.
+Team members are not required to work on public holidays in their region, even if they fall on a weekday. Team members must notify the rotation leader of their holidays and the team member should arrange their own coverage swap.
 
 To clarify, the Pilot program does not need to provide weekend or public holiday cover. But if you have team members available in regions where it is not a public holiday, you should arrange your rotation to take this into account.
