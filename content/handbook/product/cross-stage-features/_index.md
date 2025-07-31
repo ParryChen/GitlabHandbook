@@ -104,19 +104,19 @@ The tables below show the ownership of integrations living in the GitLab codebas
 
 | Integration | DRI Group | Rationale |
 |---|---|---|
-| [Slack Notifications](https://docs.gitlab.com/ee/user/project/integrations/slack.html) (deprecated) | [TO BE ASSIGNED] | Team communication with incident management capabilities |
-| [Discord](https://docs.gitlab.com/ee/user/project/integrations/discord_notifications.html) | under Category:Notifications | Team communication and alerting notifications |
-| [Google Chat](https://docs.gitlab.com/ee/user/project/integrations/hangouts_chat.html) | under Category:Notifications | Enterprise team communication and incident alerting |
-| [Irker](https://docs.gitlab.com/ee/user/project/integrations/irker.html) | under Category:Notifications | IRC-based communication for alerts and notifications |
-| [Mattermost notifications](https://docs.gitlab.com/ee/user/project/integrations/mattermost.html) | under Category:Notifications | Team communication platform with incident management features |
-| [Microsoft Teams](https://docs.gitlab.com/ee/user/project/integrations/microsoft_teams.html) | under Category:Notifications | Enterprise team communication with operational alerting |
-| [Pumble](https://docs.gitlab.com/ee/user/project/integrations/pumble.html) | under Category:Notifications | Team communication platform for notifications |
-| [Unify Circuit](https://docs.gitlab.com/ee/user/project/integrations/unify_circuit.html) | under Category:Notifications | Team communication platform for operational alerts |
-| [Webex Teams](https://docs.gitlab.com/ee/user/project/integrations/webex_teams.html) | under Category:Notifications | Enterprise team communication with incident response features |
-| [Telegram](https://docs.gitlab.com/ee/user/project/integrations/telegram.html) | under Category:Notifications | Mobile-focused team communication for alerting |
-| Campfire | [TO BE ASSIGNED] | Chat/notification integration |
-| Flowdock | [TO BE ASSIGNED] | Chat/notification integration |
-| Pushover | [TO BE ASSIGNED] | Notification integration |
+| [Slack Notifications](https://docs.gitlab.com/ee/user/project/integrations/slack.html) (deprecated) | group Plan:Project Management | Team communication with incident management capabilities |
+| [Discord](https://docs.gitlab.com/ee/user/project/integrations/discord_notifications.html) | group Plan:Project Management | Team communication and alerting notifications |
+| [Google Chat](https://docs.gitlab.com/ee/user/project/integrations/hangouts_chat.html) | group Plan:Project Management | Enterprise team communication and incident alerting |
+| [Irker](https://docs.gitlab.com/ee/user/project/integrations/irker.html) | under group Plan:Project Management | IRC-based communication for alerts and notifications |
+| [Mattermost notifications](https://docs.gitlab.com/ee/user/project/integrations/mattermost.html) | group Plan:Project Management | Team communication platform with incident management features |
+| [Microsoft Teams](https://docs.gitlab.com/ee/user/project/integrations/microsoft_teams.html) | group Plan:Project Management | Enterprise team communication with operational alerting |
+| [Pumble](https://docs.gitlab.com/ee/user/project/integrations/pumble.html) | group Plan:Project Management | Team communication platform for notifications |
+| [Unify Circuit](https://docs.gitlab.com/ee/user/project/integrations/unify_circuit.html) | group Plan:Project Management | Team communication platform for operational alerts |
+| [Webex Teams](https://docs.gitlab.com/ee/user/project/integrations/webex_teams.html) | group Plan:Project Management | Enterprise team communication with incident response features |
+| [Telegram](https://docs.gitlab.com/ee/user/project/integrations/telegram.html) | group Plan:Project Management | Mobile-focused team communication for alerting |
+| Campfire | group Plan:Project Management | Chat/notification integration |
+| Flowdock | group Plan:Project Management | Chat/notification integration |
+| Pushover | group Plan:Project Management | Notification integration |
 
 #### Other Integrations
 
