@@ -48,7 +48,6 @@ want to authenticate with the same OAuth application.
 
 - Designing other authentication flows, these will follow later.
 - Defining how an unauthenticated request will be routed to the correct cell, this will also follow later.
-- Detailing flows after successful authentication.
 - Addressing authorization or permission management.
 
 ### Current State
@@ -142,11 +141,9 @@ sequenceDiagram
 
 ## Proposal
 
-This proposal builds on the [**Cluster-wide OAuth applications approach**](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/13019).
-
-At it's core, it depends on the `oauth_applications` being available for querying cluster-wide, but this will be done
-with some caveats - we introduce the concept of realm-level and organization-level OAuth applications - and only realm-
-level applications will be queryable globally.
+This proposal depends on the `oauth_applications` being available for querying cluster-wide, but this will be done with
+some caveats - we introduce the concept of realm-level and organization-level OAuth applications - and only realm-level
+applications will be queryable globally.
 
 There will be no breaking changes to any of the currently used endpoints, including the `.well-known` endpoints.
 
