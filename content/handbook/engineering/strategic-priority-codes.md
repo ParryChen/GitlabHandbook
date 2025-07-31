@@ -25,15 +25,14 @@ A project requires a Strategic Priority Code when it demands large cross-functio
 
 ### Who Can Declare Priority Codes
 
-- Any department leader within the Engineering Division has the authority to call a color code
-- Other divisions (e.g., Security, Product) can suggest calling a color code
-- Department leaders must collaborate with their department peers before declaration
-- The CTO (Division Leader) has the final authority to approve all color code projects
+- Only department leaders within the Engineering Division have the authority to call a color code
+- Department leaders must collaborate with their department peers before requesting a code color be called. Collaboration includes peers of dependency groups and groups that will be impacted by the code
+- The CTO (Division Leader) has the final authority to declare a code if the impacted and dependency groups all reside within Engineering. For programs of broader reach, the peer Division Leader(s) in e-group must also approve before the code can be declared
 
 ### Accountability
 
 - The department leader who called the color code (or their designated delegate) is accountable for the execution of the project
-- This includes ensuring deliverables, timelines, and success criteria are met
+- This includes ensuring deliverables, timelines, all internal communication to the appropriate leadership forums with regular progress updates as well as when the success criteria are met
 
 ## Concurrent Projects and Priority Management
 
@@ -59,7 +58,7 @@ When multiple codes are active, the following priority order applies:
 
 ### Conflict Resolution
 
-- The CTO will consider existing active codes when approving new ones
+- The CTO and their peers will consider existing active codes when approving new ones
 - If resource conflicts arise, the declaring department leader must work with affected teams to resolve capacity issues
 - Escalation to CTO is required if conflicts cannot be resolved at the department level
 
@@ -102,7 +101,7 @@ Code Yellow projects take priority over other work and can be used to drive fast
 
 ### Execution Framework
 
-- Code Yellow is declared by an Engineering Division department leader with CTO approval (other divisions such as Security or Product can suggest calling the code)
+- Code Yellow is declared by an Engineering Division department leader with CTO (and any impacted e-group leaders joint) approval
 - Strategic leader receives authority to reallocate team members across teams
 - Cross-divisional collaboration regardless of existing commitments
 - Division level involvement and weekly oversight
@@ -127,7 +126,7 @@ The primary goal of Code Purple is to advance specific technology capabilities o
 
 ### Execution Framework
 
-- Code Purple is declared by an Engineering Division department leader with CTO approval (other divisions such as Security or Product can suggest calling the code)
+- Code Purple is declared by an Engineering Division department leader with CTO (and any impacted e-group leaders joint) approval
 - Targeted team formation with specialized expertise
 - Structured innovation methodology with defined milestones
 - Cross-functional collaboration within defined scope
