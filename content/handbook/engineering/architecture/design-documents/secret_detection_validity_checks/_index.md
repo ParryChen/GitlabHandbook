@@ -38,7 +38,7 @@ See the [Verify validity/liveness of Secret Detection findings epic](https://git
 #### What is out of scope for this blueprint?
 
 - Cross Scanner Integration (extend to DAST)
-- Extending support to other [target types](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/secret_detection/#target-types)
+- Extending support to other [target types](../secret_detection/#target-types)
 
 ## Proposal
 
@@ -50,7 +50,7 @@ We will automate the verification process for tokens discovered during security 
 - Work for cloud and self-managed/air-gapped instances
 - Include telemetry to measure usage and effectiveness
 
-Customers can opt in via Security Configurations. Once enabled, discovered tokens will be automatically verified against issuing services, with status information displayed in the Vulnerability details page and Security Dashboard, allowing security teams to prioritize remediation of active credentials.
+Customers can opt in using Security Configurations. Once enabled, discovered tokens will be automatically verified against issuing services, with status information displayed in the Vulnerability details page and Security Dashboard, allowing security teams to prioritize remediation of active credentials.
 
 ## Decisions
 

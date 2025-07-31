@@ -34,11 +34,11 @@ We will use the **Sidekiq worker approach**, checking token status after report 
 - Faster delivery since SDRS authentication challenges don't block the experiment or beta phases
 - Immediately available to self-managed customers without requiring SDRS connectivity
 - Manual refresh functionality naturally fits within the worker pattern
-- Can efficiently batch process GitLab tokens via direct database queries without exposing API endpoints
+- Can efficiently batch process GitLab tokens using direct database queries without exposing API endpoints
 
 **Drawbacks:**
 
-- Token status is not immediately available when reports are first processed, although this time delay is generally not noticable to users
+- Token status is not immediately available when reports are first processed, although this time delay is generally not noticeable to users
 
 ## Alternatives Considered
 
