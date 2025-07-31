@@ -31,8 +31,8 @@ Document statuses you can use:
 ## Summary
 
 This proposal recommends segmenting our Self-Managed offerings into two distinct tiers of components: Foundation (`SMF`) and Advanced (`SMA`),
-and modifying the General Availability requirement so that features are not considered GA until they are available across all deployments (SaaS, Dedicated, and Self-Managed).
-We intend to significantly limit adding new components to Omnibus, which implementing only Foundation components that features might require.
+and modifying the General Availability requirement so that only Foundation components will be included in Omnibus.
+We intend to significantly limit the addition of new components to Omnibus, implementing only Foundation components that new features might require.
 
 Any future path for Self-Managed must retain a simple initial adoption, once referred to as "Initial Delight", which has built our customer base so successfully over time.
 [Analysis of Usage Ping data](https://docs.google.com/presentation/d/1iIDrMYXrw48A6Kj3PK9AeZ6x3YKYmes4mu2jXm5H8us/edit?slide=id.g35e93cc924b_0_58#slide=id.g35e93cc924b_0_58)
