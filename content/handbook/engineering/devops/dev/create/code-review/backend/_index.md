@@ -167,28 +167,21 @@ assigned to it, and consider sharing it in [#g_create_code-review](https://gitla
 
 {{% include "includes/engineering/create/deep-dives.md" %}}
 
-### Performance Monitoring
+### Monitoring availability and performance
 
 The Create:Code Review BE team is responsible for keeping some API endpoints and
-controller actions performant (e.g. below our target speed index).
+controller actions available (i.e. not emitting errors/500s) and performant (i.e. below our latency targets).
 
-There are Grafana and Kibana dashboards available that the team can check to
-ensure we are meeting these targets.
+#### Peformance dashboards
 
-Here are the Kibana dashboards that give a quick overview on how they perform:
+Kibana dashboards grouped by the endpoint/action and sorted by P90 (slowest first):
 
 - [Create::Code Review Controller Actions](https://log.gprd.gitlab.net/app/visualize#/edit/f21d2820-8643-11eb-966b-2361593353f9?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A0)%2Ctime%3A(from%3Anow-7d%2Cto%3Anow))) (internal only)
 - [Create::Code Review: API Endpoints](https://log.gprd.gitlab.net/app/visualize#/edit/89f9a6f0-8644-11eb-a990-d72c312ff8e9?_g=(filters%3A!()%2CrefreshInterval%3A(pause%3A!t%2Cvalue%3A0)%2Ctime%3A(from%3Anow-7d%2Cto%3Anow))) (internal only)
 - [Create::Code Review: Sidekiq Workers](https://log.gprd.gitlab.net/goto/b73a4a65e136eeedfa00b404a009e31f) (internal only)
 
-These tables are filtered by the endpoints and controller actions that the group
-handles and sorted by P90 (slowest first) for the last 7 days by default.
-
 The [Grafana dashboard](https://dashboards.gitlab.net/d/stage-groups-code_review/stage-groups-group-dashboard-create-code-review?orgId=1)
 shows more specific details about each actions and endpoints.
-
-To see the specific details for certain actions/endpoints, it can be filtered
-by `action` and/or `controller`.
 
 We also have a dashboard specifically for monitoring AI features: [Create: Code Review: AI Features](https://log.gprd.gitlab.net/app/dashboards#/view/f959393c-82c1-4b69-a4d3-2446aab9476c?_g=(refreshInterval%3A(pause%3A!t%2Cvalue%3A60000)%2Ctime%3A(from%3Anow-7d%2Cto%3Anow))) (internal only). This dashboard monitors the performance of code review AI features, specifically tracking P50 (median) duration for both Sidekiq and GraphQL operations.
 
