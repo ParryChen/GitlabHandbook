@@ -35,7 +35,7 @@ This onboarding still adheres to the sentiments of [self directed and continuous
 
 Since GitLab is a [handbook first](/handbook/company/culture/all-remote/handbook-first/) organization, the answer to any question you may have particularly throughout your first thirty days should be documented and readily available as this is our [Single Source of Truth (SSoT)](/handbook/values/#single-source-of-truth).
 
-If you are unable to find the information you are looking for, please be sure to reach out to your Manager; Onboarding Buddy; People Connect Team member or the Field Enablement team for support by tagging them in the comments section of this [SA onboarding feedback issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/2635). If you need to troubleshoot specific issues with tools, you can add a screenshot of the issue directly in the comment to help them diagnose the problem.
+If you are unable to find the information you are looking for, please be sure to reach out to your Manager; Onboarding Buddy; People Operations Team member or the Field Enablement team for support by tagging them in the comments section of this [SA onboarding feedback issue](https://gitlab.com/gitlab-com/sales-team/field-operations/enablement/-/issues/2635). If you need to troubleshoot specific issues with tools, you can add a screenshot of the issue directly in the comment to help them diagnose the problem.
 
 Alternatively once you are active on [Slack](/handbook/communication/chat), which is used solely for informal communication, you will notice that you have been automatically added to a handful of useful support channels such #questions, #cs-questions, #solutions-architects, #it-help, etc.
 
@@ -62,7 +62,6 @@ In addition to the SQS learning objectives, your onboarding is intended to fulfi
 - List the different approaches and activities to achieve a technical win
 - Demonstrate understand of the Value Stream Workshop
 - Deliver a Positioning a Value Stream Workshop
-- Differentiate between the Technical Close Plan and Mutual Customer Success Plan
 - Outline the steps for building a Customer Success Plan
 - Acquire certification in GitLab CI/CD Associate
 
@@ -86,7 +85,6 @@ In addition to the SQS learning objectives, your onboarding is intended to fulfi
   - Proof of Value (POV)
   - Strategic Solution Selling
   - Selling professional services
-  - Technical Close Plan
   - Mutual Customer Success Plan
   - Business Value Consulting
   - Value Stream Discovery

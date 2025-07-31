@@ -123,7 +123,7 @@ If all of the automated checks succeed, the user will receive a set of [Verifica
 
 At this stage, do the following:
 
-1. If the account in question is a `FREE` account, add the `account-deletion::personal` label to the issue. If the account is tied to a paid namespace with a signed contract in Salesforce (a corporate request), add the `account-deletion::corporate` label to the issue. If the user has added comments in their form submission that reference lost 2FA or loss of access to the email address connected to the account, add the `RequestReason::lost_2fa` or `RequestReason::lost_access` labels, as appropriate.
+1. If the account in question is a `FREE` account, add the `account-deletion::personal` label to the issue. If the account is tied to a paid namespace with a signed contract in Salesforce (a corporate request), add the `account-deletion::corporate` label to the issue. If the user has added comments in their form submission that reference lost 2FA or loss of access to the email address connected to the account, add the `RequestReason::lost_2fa` or `RequestReason::lost_email_access` labels, as appropriate.
 1. Add the `Awaiting::Challenge Answers` label and wait for the user to reply with the answers to the questions. If they do not reply within **7** calendar days, proceed to [No Response](#no-response). If they do reply within 7 calendar days, proceed to [**Step 2:** Evaluate](#step-2-evaluate).
 
 ###### No Response
@@ -169,13 +169,14 @@ For all other blocked or banned reasons, proceed to [step 2](#step-2-evaluate) f
 
 Evaluate the answers to the challenge questions that the user has provided using the [Account Verification](/handbook/support/workflows/account_verification/#step-2-checking-challenge-answers) workflow with a data classification of `RED` along with the [Risk Factor](https://internal.gitlab.com/handbook/support/#risk-factors-for-account-ownership-verification) (GitLab internal) for data and privacy requests to confirm if the verification passes or fails.
 
-- If the verification passes, proceed to [**Step 3:** Create Meta Issue](#step-3-create-meta-issue).
+- **If verification passes**:
+  - Request a peer review of your verification decision in Slack (`#support_gitlab-com`). Once peer-reviewed:
+    - If the account is **active**, proceed to [**Step 3:** Create Meta Issue](#step-3-create-meta-issue).
+    - If the account is **blocked/banned**, proceed to [**Step 2.5:** Verification Passed - Unblock User](#step-25-verification-passed---unblock-user).
 
-- If the verification passes, but the account is blocked/banned, proceed to [**Step 2.5:** Verification Passed - Unblock User](#step-25-verification-passed---unblock-user).
-
-- If the verification fails and the user **is not** the sole owner of the groups and projects in their account, proceed to [Verification Failed](#verification-failed).
-
-- If the verification fails and the user **is** the sole owner of the groups and projects on their account, proceed to [Verification Failed (Sole Owner Exception)](#verification-failed---sole-owner-exception).
+- **If verification fails**:
+  - If the user is **not** the sole owner of the groups and projects in their account, proceed to [Verification Failed](#verification-failed).
+  - If the user **is** the sole owner of the groups and projects on their account, proceed to [Verification Failed (Sole Owner Exception)](#verification-failed---sole-owner-exception).
 
 ###### Account already deleted
 
@@ -332,11 +333,11 @@ Proceed with processing the request by doing the following:
       <p>Regards,</p>
     </details>
 
-1. Create a new **confidential** issue in the [Personal Account Requests Service Desk](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new) using one of the following templates, depending on the request type, and populate the issue title with the email address of the original request:
+1. Create a new **confidential** issue in the [Personal Account Requests Service Desk](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new) using one of the following templates, depending on the request type:
 
-   - [Deletion Meta Issue - Full](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new?issuable_template=Deletion%20Meta%20Issue%20-%20Full) for **Full Deletion** requests.
+   - [Deletion Meta Issue - Full](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new?description_template=Deletion%20Meta%20Issue%20-%20Full&%5Bissue%5Dtitle=%5BMETA%20Issue%5D%20Account%20Deletion%20%28Full%29%20-%20EMAIL) for **Full Deletion** requests.
 
-   - [Deletion Meta Issue - GitLab-com](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new?issuable_template=Deletion%20Meta%20Issue%20-%20GitLab-com) for **GitLab.com Account Deletion** requests.
+   - [Deletion Meta Issue - GitLab-com](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new?description_template=Deletion%20Meta%20Issue%20-%20GitLab-com&%5Bissue%5Dtitle=%5BMETA%20Issue%5D%20Account%20Deletion%20%28GitLab-com%29%20-%20EMAIL) for **GitLab.com Account Deletion** requests.
 
 1. Follow the instructions in the top of the template, then complete each step in the issue that begins with `Support Engineer:` in order.
 
@@ -398,7 +399,7 @@ IMPORTANT NOTE: If at any point you are unsure of next steps or have any questio
 
 Use this workflow for requests to delete user data from the Portal (customers.gitlab.com).
 
-1. In the [Personal Account Requests Service Desk](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new), create a new confidential issue using the [Deletion Meta Issue - Customers Portal](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new?issuable_template=Deletion%20Meta%20Issue%20-%20Customers%20Portal) template, populating the title with the email address of the original request.
+1. In the [Personal Account Requests Service Desk](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new), create a new confidential issue using the [Deletion Meta Issue - Customers Portal](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new?description_template=Deletion%20Meta%20Issue%20-%20Customers%20Portal&%5Bissue%5Dtitle=%5BMETA%20Issue%5D%20Account%20Deletion%20%28Customer%20Portal%29%20-%20EMAIL) template, populating the title with the email address of the original request.
 1. **Follow the instructions in the top of the template**, then complete each step in the issue that begins with `Support Engineer:` in order.
 
 ##### **Marketing or Sales Account Deletion**
@@ -406,7 +407,7 @@ Use this workflow for requests to delete user data from the Portal (customers.gi
 Use this workflow for requests to delete user data from Sales or Marketing systems.
 
 1. No confirmation or verification is required for this request type under data privacy laws. Unless the user responds back in the issue that they did not submit the request, proceed with the workflow.
-1. In the [Personal Account Requests Service Desk](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new), create a new confidential issue using the [Deletion Meta Issue - Marketing](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new?issuable_template=Deletion%20Meta%20Issue%20-%20Marketing) template, populating the title with the email address of the original request.
+1. In the [Personal Account Requests Service Desk](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new), create a new confidential issue using the [Deletion Meta Issue - Marketing](https://gitlab.com/gitlab-com/gdpr-request/-/issues/new?description_template=Deletion%20Meta%20Issue%20-%20Marketing&%5Bissue%5Dtitle=%5BMETA%20Issue%5D%20Marketing%20Account%20Deletion%20-%20EMAIL) template, populating the title with the email address of the original request.
 1. **Follow the instructions in the top of the template**, then complete each step in the issue that begins with `Support Engineer:` in order.
 1. Let the requester know the deletion process is complete by leaving a comment on the original issue with the following snippet.
 
