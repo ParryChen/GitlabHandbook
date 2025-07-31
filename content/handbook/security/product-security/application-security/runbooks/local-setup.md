@@ -25,7 +25,7 @@ Prerequisites:
 - GCP console access. Log in to [gcp console](https://console.cloud.google.com) if you have access to `ai-enablement-dev-69497ba7` project. If access is needed, submit an AR with [this](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/new?issuable_template=gcp_group_account_iam_update_request)
 - gcloud CLI is installed. Run `glcoud init` to setup the default configuration
 - Anthropic license key. Submit an access request here using the `Anthropic_Console_Access_Request`. [This link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Anthropic_Console_Access_Request) should start a new issue with the template applied.
-- Search for firebox license key from 1password. 
+- Search for Fireworks license key from 1password. 
 
 ## Setting up the Gitlab AI Gateway
 
@@ -36,7 +36,7 @@ Following is a summary from the how to configure the [Gitlab AI Gateway](https:/
 The prompts are:
 
 1. Enter your Anthropic API key: The key you enter will be used to authenticate requests to Anthropic's AI services. It's essential for accessing their API and using their AI models.
-1. Enter your Fireworks API key: The key you enter will be used to authenticate requests to Fireworks's API services. This key is currently available on 1Password, in the (Engineering) Folder, under the name (Fireworks development key)
+1. Enter your Fireworks API key: The key you enter will be used to authenticate requests to Fireworks's API services. This key is currently available on 1Password, in the Engineering or the Security Folder, under the name (Fireworks development key)
 1. Set additional environment variables for debugging: It will set additional environment variables that provide more detailed logs and information, useful for troubleshooting and development.
 1. Enable AI Gateway in SaaS: Option to enable the AI Gateway in a SaaS configuration. Answer with (`Y`) it needs to run SASS mode. If you answer no (N), the GDK runs in self-managed mode.
 1. Enable hot reload: It will enable hot reloading, which allows the application to update in real-time as you make code changes, without requiring a full restart
@@ -47,7 +47,8 @@ Once the install is done move to the `gdk/gitlab` and run the following commands
 - `gdk reconfigure`
 - `gdk restart duo-workflow-service rails`
 
-- Login with the admin user and you should see a new group named gitlab-duo `http://localhost:3000/gitlab-duo`. Add users to this group to get access to AI features
+- Login with the admin user and you should see a new group named gitlab-duo `http://localhost:3000/gitlab-duo`. Add users to this group to get access to AI features.
+- Note: if you are testing GitLab Duo in GDK with multiple users, after inviting an user to GitLab Duo group, (as the admin) go to Settings > GitLab Duo > Assign seats and enable the "GitLab Duo Enterprise" option for that user.
 
 Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `AI Gateway URL: http://127.0.0.1:5052 `. For debugging use  `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
 
