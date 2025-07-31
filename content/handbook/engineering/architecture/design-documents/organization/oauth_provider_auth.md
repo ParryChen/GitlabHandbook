@@ -1,5 +1,5 @@
 ---
-title: Organizations: Authentication - OpenID/OAuth Provider
+title: Organizations - Authentication - OpenID/OAuth Provider
 status: proposed
 creation-date: "2025-07-31"
 authors: [ "@skundapur" ]
@@ -21,20 +21,21 @@ organizations.
 
 ## Motivation
 
-With the introduction of the Cells Architecture and the Organizations concept, all features that work at an instance 
+With the introduction of the Cells Architecture and the Organizations concept, all features that work at an instance
 level need to be adapted to be compatible with the new architecture.
 Authentication is a key impacted area as several flows currently work instance-wide.
 
-The aim of this proposal is to provide details on how the GitLab as OpenID/OAuth provider flow works. 
+The aim of this proposal is to provide details on how the GitLab as OpenID/OAuth provider flow works.
 
-This flow depends on `OAuth applications` that represent OAuth clients that rely on GitLab as the provider. These 
+This flow depends on `OAuth applications` that represent OAuth clients that rely on GitLab as the provider. These
 applications can currently be classifed as:
+
 - **Instance-level applications**: Created by administrators, available to all instance users
 - **Group-level applications**: Created within groups, available to all instance users
 - **User-level applications**: Created by individual users, available to all instance users
 
 Regardless of the level at which the applications are created, any user with a GitLab account is allowed to login with
-GitLAB as the OAuth provider. This poses a problem in the new architecture when users that live on different cells 
+GitLAB as the OAuth provider. This poses a problem in the new architecture when users that live on different cells
 want to authenticate with the same OAuth application.
 
 ### Goals
@@ -81,16 +82,16 @@ sequenceDiagram
     Note right of User: GET /oauth/authorize?response_type=code&client_id=...<br/>&redirect_uri=...&scope=openid profile email&state=...&nonce=...
     User->>Gitlab: Grant permissions
     Note right of User: POST /oauth/authorize?response_type=code&client_id=...&redirect_uri=...<br/>&scope=openid profile email&state=...&nonce=...&authenticity_token=...
-    
+
     Gitlab->>Gitlab: Retrieve OAuth request from session
     Gitlab->>DB: Verify against Doorkeeper::Application (redirect_uri)
     Gitlab->>DB: Store code in `oauth_access_grants` table
     Gitlab->>User: Redirect with authorization code
     Note left of Gitlab: redirect_uri?code=AUTH_CODE&state=...
-    
+
     User->>Client: Browser follows redirect with code
     Client->>Client: Validate state parameter
-    
+
     Client->>Gitlab: Exchange code for tokens
     Note right of Client: POST /oauth/token grant_type=authorization_code <br/> code=AUTH_CODE client_id=... client_secret=...
     Gitlab->>DB: Fetch Doorkeeper Application and Access Grant
@@ -98,30 +99,30 @@ sequenceDiagram
     Gitlab->>DB: Store tokens in `oauth_access_tokens` table
     Gitlab->>DB: Set `revoked_at` on Access Grant
     Gitlab->>Client: Return tokens
-    
+
     Client->>Client: Validate & decode ID token
     Note right of Client: Verify JWT signature, iss, aud, exp, nonce claims
-    
+
     Client->>Client: Extract user identity
     Note right of Client: Get sub, email, name from ID token claims
-    
+
     Client->>Gitlab: Get additional user info (optional)
     Note right of Client: GET /oauth/userinfo Authorization: Bearer ACCESS_TOKEN
-    
+
     Gitlab->>Client: Return user profile
-    
+
     Client->>Client: Create user session
     Client->>User: User logged in successfully
-    
+
     Note over User, DB: Making API calls with access token
-    
+
     User->>Client: Request protected resource
     Client->>Gitlab: API call with access token
     Note right of Client: Authorization: Bearer ACCESS_TOKEN
-    
+
     Gitlab->>DB: Validate access token
     Note right of Gitlab: Also verify JWT signature
-    
+
     Gitlab->>Client: Return protected data
     Client->>User: Display content
 
@@ -130,7 +131,7 @@ sequenceDiagram
     User->>Client: Logout request
     Client->>Gitlab: End session (optional)
     Note right of Client: GET /oauth/logout? id_token_hint=...& post_logout_redirect_uri=...
-    
+
     Gitlab->>User: Redirect after logout
     Client->>Client: Clear local session
 ```
@@ -145,20 +146,20 @@ level applications will be queryable globally.
 
 There will be no breaking changes to any of the currently used endpoints, including the `well-known` endpoints.
 
-### Key Changes:
+### Key Changes
+
 - OAuth applications can be configured as realm-level and organization-level applications.
-- All realm-level applications will be published/synced to the Topology service and will be available for querying 
+- All realm-level applications will be published/synced to the Topology service and will be available for querying.
 globally. Cells may choose to cache some of the realm-level application details since they are queried several times in
 the flow.
 - All current OAuth applications will be relam-level.
 - All new OAuth applications will be organization-level by default, this includes group and user level applications.
-- The decision on whether this setting should be visible to the customer and modifiable by the customer should be taken 
-along with product inputs. 
+- The decision on whether this setting should be visible to the customer and modifiable by the customer should be taken
+along with product inputs.
 - Access grants and access Tokens will be scoped to an organization.
 - Access grants and access tokens will be routable.
-- Each cell will have it's own OpenID keys, but the [keys endpoint](https://gitlab.com/oauth/discovery/keys) will 
+- Each cell will have it's own OpenID keys, but the [keys endpoint](https://gitlab.com/oauth/discovery/keys) will
 include keys from all cells, so these keys are also synced to the Topology service.
-
 
 ```mermaid
 sequenceDiagram
@@ -233,9 +234,10 @@ sequenceDiagram
     Client->>Browser: User logged in successfully
 ```
 
-### Open Questions:
+### Open Questions
+
 - When a user who is not logged into GitLab already attempts to login with this flow, the request needs to be routed to
 the user's home cell and all the OAuth context needs to be transferred. This problem is not specific to the OAuth flow,
 so it is not tackled here.
-- How do we propagate the deletion of a realm-level OAuth application to the individial cells so that they can clean up
+- How do we propagate the deletion of a realm-level OAuth application to the individual cells so that they can clean up
 the associated authorization grants and tokens?
