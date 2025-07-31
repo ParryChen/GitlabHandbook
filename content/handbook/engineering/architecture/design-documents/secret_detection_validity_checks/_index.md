@@ -72,13 +72,12 @@ The validity checks capability relies on a three-phase rollout: Experiment, Beta
 The experiment phase focuses on GitLab tokens only and implements token status checking using a Sidekiq worker approach.
 When a Secret Detection scan is executed and its report is ingested, a Sidekiq worker will be triggered automatically. This worker will:
 
-Process all GitLab tokens discovered during the scan
-Check each token's current status in the Database
-Assign one of three status values to the corresponding vulnerability finding:
-
-- Unknown: Status check could not be completed
-- Active: Token is currently active
-- Inactive: Token is no longer active
+- Process all GitLab tokens discovered during the scan
+- Check each token's current status in the Database
+- Assign one of three status values to the corresponding vulnerability finding:
+    - Unknown: Status check could not be completed
+    - Active: Token is currently active
+    - Inactive: Token is no longer active
 
 ```mermaid
 sequenceDiagram
