@@ -50,6 +50,8 @@ Once the install is done move to the `gdk/gitlab` and run the following commands
 - Login with the admin user and you should see a new group named gitlab-duo `http://localhost:3000/gitlab-duo`. Add users to this group to get access to AI features.
 - Note: if you are testing GitLab Duo in GDK with multiple users, after inviting an user to GitLab Duo group, (as the admin) go to Settings > GitLab Duo > Assign seats and enable the "GitLab Duo Enterprise" option for that user.
 
+![Screenshot_2025-07-31_at_3.24.46_pm](/uploads/c633e0b425b4f738aa64300c832ea534/Screenshot_2025-07-31_at_3.24.46_pm.png)
+
 Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `AI Gateway URL: http://127.0.0.1:5052 `. For debugging use  `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
 
 ## Enable Duo with VS code
