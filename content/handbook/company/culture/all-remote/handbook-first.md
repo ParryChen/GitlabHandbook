@@ -111,7 +111,7 @@ This enables anyone at the company, even those who have just joined, to propose 
 
 The beauty of using a tool like [GitLab](https://about.gitlab.com/stages-devops-lifecycle/) to build and evolve a company handbook is that you don't have to have the full table of contents mapped out in advance. Tools like [Notion](https://www.notion.com), and [Guru](https://www.getguru.com) can be used as well. Consider the following as an initial guide for top-level organization, but don't hesitate to deviate based on the size, scope, and needs of your firm.
 
-1. **Company / Building Blocks**: This section houses policies, [values](/handbook/values/), [KPIs](/handbook/company/kpis/)/[OKRs](/handbook/company/okrs), and [cultural principles](/handbook/company/culture) that apply to most or all departments in the organization. The suggested list below was curated by [Luke Thomas](https://twitter.com/lukethomas14) in his book [The Anywhere Operating System](https://www.lukethomas.com/anywhere/).
+1. **Company / Building Blocks**: This section houses policies, [values](/handbook/values/), [KPIs](/handbook/company/kpis/)/OKRs, and [cultural principles](/handbook/company/culture) that apply to most or all departments in the organization. The suggested list below was curated by [Luke Thomas](https://twitter.com/lukethomas14) in his book [The Anywhere Operating System](https://www.lukethomas.com/anywhere/).
    - Founding story/history of the company
    - Mission, vision, and values
    - Who we serve (customer personas)
@@ -170,7 +170,7 @@ To whatever degree you legally can, consider making your company handbook [publi
 
 This allows the public as well as companies in your industry to replicate processes and make suggestions for improvement. Remember, this doesn't mean that those who provide input [have a right to feel heard or considered](/handbook/people-group/directly-responsible-individuals#empowering-dris); it simply opens wide the gate for improvements you'd never consider in your own bubble.
 
-This also creates a more welcoming environment for applicants and new hires. By [sharing](/handbook/hiring/candidate-faq/) processes, culture, and strategy, your [hiring teams](hiring/) are likely to field inbounds which are more qualified, put forth by individuals who have already investigated your company and believe that they align with your [goals and mission](/handbook/company/strategy).
+This also creates a more welcoming environment for applicants and new hires. By [sharing](/handbook/hiring/candidate-faq/) processes, culture, and strategy, your [hiring teams](hiring/) are likely to field inbounds which are more qualified, put forth by individuals who have already investigated your company and believe that they align with your goals and mission.
 
 ## Not just handbook-first... website-first is even more efficient
 

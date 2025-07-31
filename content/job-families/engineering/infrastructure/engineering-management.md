@@ -43,7 +43,7 @@ The Manager, Infrastructure is a [grade 8](/handbook/total-rewards/compensation/
 
 ### Performance Indicators
 
-The Manager, Infrastructure contributes to the success of [Infrastructure Performance Indicators](/handbook/engineering/infrastructure/performance-indicators).
+The Manager, Infrastructure contributes to the success of Infrastructure Performance Indicators.
 
 ## Specialties
 
@@ -89,7 +89,7 @@ In addition to the same requirements, responsibilities, and performance indicato
 
 ### Manager, Infrastructure (Switchboard)
 
-The Manager, Infrastructure (Switchboard) leads [a Fullstack team](/handbook/engineering/starting-new-teams/#fullstack-teams) responsible for the GitLab Dedicated customer-facing control panel referred to as "Switchboard".
+The Manager, Infrastructure (Switchboard) leads a Fullstack team responsible for the GitLab Dedicated customer-facing control panel referred to as "Switchboard".
 
 The team consists of [Backend Engineers](/job-families/engineering/backend-engineer/) and [Frontend Engineers](/job-families/engineering/development/frontend/).
 
@@ -277,7 +277,7 @@ The VP of Infrastructure is a [grade 12](/handbook/total-rewards/compensation/co
 
 #### VP of Infrastructure Performance Indicators
 
-The VP Infrastructure, is responsible for ensuring [Infrastructure Performance Indicators](/handbook/engineering/infrastructure/performance-indicators).
+The VP Infrastructure, is responsible for ensuring Infrastructure Performance Indicators.
 
 ## Career Ladder
 

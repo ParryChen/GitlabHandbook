@@ -352,7 +352,7 @@ It makes the most sense when there are multiple people who have very similar job
 
 ##### Functional Role Assignment
 
-This list of functional roles gives a high level understanding of what the role entails. If missing or to know in all detail what a role entails check this YAML [file](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml).
+This list of functional roles gives a high level understanding of what the role entails. If missing or to know in all detail what a role entails check this YAML [file](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml).
 
 | Functional Role | Description | SAFE Data Y/N |
 | --- | --- | --- |
@@ -431,7 +431,7 @@ Here are the proper steps for provisioning a new user and user role:
 * Login to Snowflake and switch to `securityadmin` role
   * All roles should be under `securityadmin` ownership
 * Copy the [`user_provision.sql`](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/user_provision.sql) script and replace the email, firstname, and lastname values in the initial block
-* If a password is needed, use [Password Generator](https://passwordsgenerator.net/) to create one
+* If a password is needed, use [Password Generator](https://www.avast.com/random-password-generator#mac) to create one
   * Send username and password credentials to user with [One Time Secret](https://onetimesecret.com/) or via Slack
 * Document in Snowflake [roles.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml) permifrost config file (this file is automatically loaded every day at 12:00a.m. UTC)
    Add the user and user role you created
@@ -454,7 +454,9 @@ For more information, watch this [recorded pairing session](https://youtu.be/-vp
 
 ## Snowflake Provisioning Automation
 
-In FY25-Q1, we are moving towards semi-automating the above `Managing Roles for Snowflake` process, [OKR epic](https://gitlab.com/groups/gitlab-data/-/epics/1128). This will enable **all GitLab Team Members** to create a Snowflake user themselves with minimal support by the Data Platform Team. This will speed up the provisioning process and shorten the time a GitLab Team member can get access to Snowflake.
+In FY25-Q1, we are moving towards semi-automating the above `Managing Roles for Snowflake` process, [OKR epic](https://gitlab.com/groups/gitlab-data/-/epics/1128).
+
+The main driver for this change was that there was anticipated increase for access by Engineering teams, and we needed a process to allow provisioning multiple members at once. Furthermore, this will enable **all GitLab Team Members** to create a Snowflake user themselves with minimal support by the Data Platform Team. This will speed up the provisioning process and shorten the time a GitLab Team member can get access to Snowflake.
 
 All GitLab Team Members are encouraged to open a MR following this [runbook](https://gitlab.com/gitlab-data/runbooks/-/blob/main/snowflake_provisioning_automation/snowflake_provisioning_automation.md) if they need access to Snowflake.
 
@@ -603,6 +605,28 @@ The workaround is that at the bottom of `snowflake_users.yml`, it has this comme
 ```yml
 #### do not insert users below this line ####
 ```
+
+### Local Testing
+
+Both `update_roles_yaml` and `provision_users` can be run locally for faster testing compared to CI jobs.
+
+**Setup for `provision_users`:**
+
+1. Export required environment variables:
+
+   ```bash
+   export EMAIL_DOMAIN='gitlab.com'
+   export PERMISSION_BOT_USER="bot_user_123"
+   export PERMISSION_BOT_PASSWORD="random_pass_456"
+   export SNOWFLAKE_ACCOUNT="xy12345.us-east-1"
+   export PERMISSION_BOT_WAREHOUSE="COMPUTE_WH"
+   ```
+
+2. Python test run (no Snowflake user creation):
+
+   ```bash
+   python provision_users.py --users-to-add some-user1 user2 --test-run
+   ```
 
 ### Snowflake Deprovisioning Users
 
@@ -902,42 +926,67 @@ In order to keep Snowflake up and running, we perform administrative work.
 
 In order for Snowflake to access the files in GCS bucket, the files must be copied into a Snowflake `external stage`.
 
-To create the external stage, the new path to the bucket must be included (included means **appended** to the existing list of storage locations) in the `STORAGE_ALLOWED_LOCATIONS` attribute. If it is not appended, but **overwritten** to the existing attributes, all existing storage locations will be **erased** and stop many pipelines to run. Follow these instructions to append the new external stage:
+To create the external stage, the new path to the bucket must be included (included means **appended** to the existing list of storage locations) in the `STORAGE_ALLOWED_LOCATIONS` attribute. If it is not appended, but **overwritten** to the existing attributes, all existing storage locations will be **erased** and stop many pipelines from running.
 
-The `GCS_INTEGRATION` is Snowflake storage integration for `gitlab-analysis` project in GCP. If the bucket is in different project, a new integration would need to be created.
+Follow these instructions to append the new external stage:
+*(Note: The `GCS_INTEGRATION` is Snowflake storage integration for `gitlab-analysis` project in GCP. If the bucket is in a different project, a new integration would need to be created.)*
 
-1. use role `ACCOUNTADMIN`, if you don't have access to this role, you cannot proceed
-1. get all *current* storage locations by running this:
+1. Get all *current* storage locations by running this:
 
     ```sql
     DESC INTEGRATION GCS_INTEGRATION;
     ```
 
-1. From the output, copy the value  under `property_value` where property=`STORAGE_ALLOWED_LOCATIONS`. It will look something like: `gcs://postgres_pipeline/,gcs://snowflake_backups,..`.
-1. Update the Storage Integration, instructions:
-    * take the 'current_paths' that you just copied and combine it with the 'new_path' that you want to add.
-        * Each path needs to be separated by a `,`
-        * Each path needs to have it's own pair of  `''`, These need to be added manually
-    * ALTER statement template:
+2. From the output, copy the value under `property_value` where `property=STORAGE_ALLOWED_LOCATIONS`. It will look something like: `gcs://postgres_pipeline/,gcs://snowflake_backups/,..`.
+
+3. Update the Claude prompt below with your specific values and paste it into Claude:
+   * Replace `<paste full output here>` with the DESC INTEGRATION output from step 1
+   * Replace `<your new gcs://bucket-path/>` with your new bucket path
+   * Replace `<database.schema.stage_name>` with your desired stage name
+
+   **Prompt to paste into Claude:**
+
+    ```shell
+    Paste output of DESC INTEGRATION GCS_INTEGRATION: <paste full output here>
+
+    New bucket path to add: <your new gcs://bucket-path/>
+    Stage name: <database.schema.stage_name>
+
+    Above are existing storage locations, can you please output the correct ALTER STORAGE INTEGRATION and CREATE STAGE commands?
+
+    It should be done like:
+    1. Update the Storage Integration instructions:
+        * Take the 'current_paths' that you just copied and combine it with the 'new_path' that you want to add.
+            * Each path needs to be separated by a `,`
+            * Each path needs to have its own pair of `''`, these need to be added manually
+        * ALTER statement template:
+
+            ```sql
+            ALTER STORAGE INTEGRATION GCS_INTEGRATION
+            SET STORAGE_ALLOWED_LOCATIONS = ('current_path1','current_path2','new_path');
+            ```
+
+        * ALTER statement example:
+
+            ```sql
+            ALTER STORAGE INTEGRATION GCS_INTEGRATION
+            SET STORAGE_ALLOWED_LOCATIONS = ('gcs://postgres_pipeline/','gcs://snowflake_backups/','gcs://snowflake_exports/');
+            ```
+
+    2. After you run the ALTER statement, the new stage can now be created, like so:
 
         ```sql
-        ALTER STORAGE INTEGRATION GCS_INTEGRATION
-        SET STORAGE_ALLOWED_LOCATIONS = ('current_path1','current_path2','new_path');
+        CREATE STAGE "RAW"."PTO".pto_load
+        STORAGE_INTEGRATION = GCS_INTEGRATION URL = 'bucket location';
         ```
 
-    * ALTER statement example:
-
-        ```sql
-        ALTER STORAGE INTEGRATION GCS_INTEGRATION
-        SET STORAGE_ALLOWED_LOCATIONS= ('gcs://postgres_pipeline/','gcs://snowflake_backups','gcs://snowflake_exports');
-        ```
-
-1. After you run the ALTER statement, the new stage can now be created, like so:
-
-    ```sql
-    CREATE STAGE "RAW"."PTO".pto_load
-    STORAGE_INTEGRATION = GCS_INTEGRATION URL = 'bucket location';
     ```
+
+4. Take the output from Claude and run the `ALTER STORAGE INTEGRATION` using `ACCOUNTADMIN` role
+
+5. Take the output from Claude and run the `CREATE STAGE` command using `LOADER` role
+
+6. If `COPY INTO` fails later, go to the GCS bucket in GCP Console, navigate to the Permissions tab, and grant the service account `dxglbtbppc@sfc-prod1-1-lu5.iam.gserviceaccount.com` the `Storage Object Viewer` role
 
 ## Create new Snowflake external stage for **AWS S3** storage bucket
 
@@ -1211,6 +1260,7 @@ A Data Spigot is a concept/methodology to give external systems, access to Snowf
 * A dedicated view (or views) only exposing the minimum required data. No Personally Identifiable Information (PII) may be disclosed.
 * A dedicated role (or equivalent) with access to only the specified tables/views.
 * A dedicated XS warehouse to limit and monitor costs.
+* A network security policy to limit network traffic to a specific IP (range)
 
 The process for setting up a new Data Spigot is as follows:
 

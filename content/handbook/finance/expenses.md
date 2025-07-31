@@ -342,8 +342,8 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 #### Business Cards
 
-- Business cards are ordered from Moo as per the instructions provided by the People Connect team.
-- To be ordered via Moo, attach a receipt from Moo. Refer to the [Ordering Business Cards](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/frequently_requested/#ordering-business-cards) handbook page.
+- Business cards are ordered from Moo as per the instructions provided by the People Operations team.
+- To be ordered via Moo, attach a receipt from Moo. Refer to the [Ordering Business Cards](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/frequently_requested/#ordering-business-cards) handbook page.
 - Limit is set at $150 per quarter.
 - Expenses higher than this limit require manager's approval via email. The email should be attached to the expense transaction as an additional receipt.
 
@@ -457,7 +457,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 ### Laptops, insurance and repairs
 
 - All laptops are purchased through GitLab unless a Team Member is in a region where GitLab cannot deliver a laptop.
-- Team Member laptops can be refreshed after three years of employment. If a Team Member needs a replacement laptop due to damage, they must reach out to IT via an issue before purchasing a new one. See [Laptop handbook page](/handbook/it/end-user-services/onboarding-access-requests/) for your reference.
+- Team Member laptops can be refreshed after three years of employment. If a Team Member needs a replacement laptop due to damage, they must reach out to IT via an issue before purchasing a new one. See [Laptop handbook page](/handbook/security/corporate/end-user-services/access-requests/) for your reference.
 
 #### Repairs to company issued equipment
 
@@ -695,7 +695,7 @@ Below is some more information to help you get set up with your [Navan](https://
 
 - Even as an all-remote company, GitLab recognizes that some travel is necessary. These considerations aim to reduce the environmental impact of travel:
 - Prefer virtual meetings and attendance over personal meetings, except when the event's objective is enhanced by meeting in real life.
-- For short-distance travel, consider ground travel over air travel for information on short distance travel recommendations visit these examples from the University of Bern, University of Lund.
+- For short-distance travel, consider ground travel over air travel for information on short distance travel recommendations visit these examples from the [University of Bern](https://klima.unibe.ch/abatement/environmental_tip/tip_2_travel/index_eng.html), [University of Lund](https://www.lucsus.lu.se/sites/lucsus.lu.se/files/lucsus_travel_policy.pdf).
 - Select trips with lower carbon emissions. When booking travel through Navan Tripactions you can view the total CO2 footprint for at the checkout screen.
 - If you organize an in-person meeting, aim for a location that allows as many people as possible to travel in a sustainable way.
 - Carbon offsets offered by airlines have dubious value, so aim to avoid air travel where it makes sense.

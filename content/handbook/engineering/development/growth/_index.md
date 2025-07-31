@@ -73,9 +73,9 @@ The following members of other functional teams are our stable counterparts:
 
 ## How We Work
 
-Our team follows the [Product Development Flow](/handbook/product-development/product-development-flow/#workflow-summary) utilizing all labels from `~workflow::start` to `~workflow::complete`.
+Our team follows the [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/#workflow-summary) utilizing all labels from `~workflow::start` to `~workflow::complete`.
 
-We adhere to the **Completion Criteria** and **Who Transitions Out** outlined in the [Product Development Flow](/handbook/product-development/product-development-flow/#workflow-summary) to progress issues from one stage to the next.
+We adhere to the **Completion Criteria** and **Who Transitions Out** outlined in the [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/#workflow-summary) to progress issues from one stage to the next.
 
 ### Labels and Workflow Boards
 
@@ -341,21 +341,6 @@ The Growth stage tracks number of experiments deployed as a development metric. 
 
 New experiments added to the codebase using [experiment feature flags](https://docs.gitlab.com/ee/development/feature_flags/#experiment-type) are tracked until removal.
 Current experiments shows the total number of experiments in the codebase (pending, active, or concluded and ready to be removed).
-
-{{< tableau height="600px" toolbar="hidden" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/Experimentscadenceandcurrentexperimentsdeployed/Experimentscadenceandcurrentexperimentsdeployed" >}}
-{{< /tableau >}}
-
-#### Growth Section Metrics
-
-Complete list of [Growth Section engineering metrics](/handbook/product/groups/product-analysis/engineering/dashboards/growth/).
-
-{{< tableau height="600px" toolbar="hidden" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/TopEngineeringMetrics/TopEngineeringMetricsDashboard" >}}
-  {{< tableau/filters "SECTION_LABEL"="growth" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/MergeRequestMetrics/OverallMRsbyType_1" >}}
-  {{< tableau/filters "SECTION_LABEL"="growth" >}}
-{{< /tableau >}}
 
 ## Team Days
 

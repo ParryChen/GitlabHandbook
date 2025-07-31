@@ -45,16 +45,13 @@ The following members of other functional teams are our stable counterparts:
 
 ## Metrics and KPIs
 
-These KPIs are a subset of the [Development Department Performance Indicators](/handbook/engineering/development/performance-indicators/).
-
 You can find our dashboards here:
 
 - [Centralized Engineering Metrics](https://10az.online.tableau.com/#/site/gitlab/views/TopEngineeringMetrics_16989570521080/TopEngineeringMetricsDashboard)
-- [Development Department Performance Indicators](/handbook/engineering/development/performance-indicators/)
 
 ## Team OKRs
 
-Objectives and Key Results (OKRs) help align our team towards what really matters. These happen quarterly, align up through the stage. We check in on the status of our progress routinely throughout the quarter, at least on a monthly basis, to determine whether we are on track or need to pivot in order to accomplish or change these goals.
+[Objectives and Key Results (OKRs)](/handbook/company/okrs/) help align our team towards what really matters. These happen quarterly, align up through the stage. We check in on the status of our progress routinely throughout the quarter, at least on a monthly basis, to determine whether we are on track or need to pivot in order to accomplish or change these goals.
 
 [For a list of current and past OKRs for our team, use this link.](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=title_asc&state=opened&label_name%5B%5D=group%3A%3Acode%20review&first_page_size=20)
 
@@ -215,7 +212,7 @@ We also have a dashboard specifically for monitoring AI features: [Create: Code 
 
 #### Priority and Severity
 
-More details can be found in the handbook for [severity](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/#severity) and [priority](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/#priority)
+More details can be found in the handbook for [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [priority](/handbook/product-development/how-we-work/issue-triage/#priority)
 
 #### Calendar Invites
 

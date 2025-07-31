@@ -24,7 +24,7 @@ See guidance on [seeking wider community contributions](/handbook/marketing/deve
 
 ### Community issues workflow manual process
 
-See the [partial issue triage checklist](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/#partial-triage-checklist).
+See the [partial issue triage checklist](/handbook/product-development/how-we-work/issue-triage/#partial-triage-checklist).
 
 ## Merge Requests
 
@@ -112,6 +112,10 @@ To be completed by a GitLab team member:
 - The support form, when submitted, gives the user a link to the pipeline that "creates" the request in Zendesk. Save the link to this pipeline in an internal comment in case there are any issues that need investigating later.
 
 The Support team will respond following [this workflow](/handbook/support/license-and-renewals/workflows/self-managed/creating-wider-community-license) within 24 hours.
+
+{{% alert title="Note" color="primary" %}}
+(GitLab team members) You can find a video of this by searching Google Drive [here](https://drive.google.com/drive/u/0/search?q=Wider_EE_Developer_License_Renewal.mov)
+{{% /alert %}}
 
 #### Close
 

@@ -23,7 +23,7 @@ You can see who reports to whom in the most up-to-date organization chart by log
 | Director/ Distinguished   | [Director of Customer Success Operations](/job-families/sales/director-customer-operations/)                                                                                      | Sub-department/multiple teams | Drives the framework, strategy and plans |
 | Senior Manager/Principal  | [Principal Engineer](/job-families/engineering/development/management/principal-engineer/)                                                                                        | Across Sub-departments        | Fosters                                  |
 | Manager/Staff             | [Engineering Manager](/job-families/engineering/development/management/engineering-manager/)                                                                                            | Across Teams                  | Implements                               |
-| Senior                    | [Senior People Connect Specialist](/job-families/people-group/people-connect/#senior-people-connect-specialist)                                                            | Cross functional work         | Models                                   |
+| Senior                    | [Senior People Operations Specialist](/job-families/people-group/people-connect/#senior-people-connect-specialist)                                                            | Cross functional work         | Models                                   |
 | Intermediate              | [Intermediate Backend Engineer](/job-families/engineering/development/backend/intermediate/)                                                                                      | Work within team              | Grows/Acts                               |
 | Associate                 | [Junior Data Analyst](/job-families/marketing/enterprise-data/data-analyst/#junior-data-analyst)                                                    | Own work                      | Learns/Develops                          |
 
@@ -307,7 +307,7 @@ Each Directs-Group will have at least one cohort project. Cohort projects should
 Cohort Projects:
 
 1. **2022-01 to 2022-10** : [Stop Initiative](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/109602/diffs), Internal Handbook updates
-1. **2022-11 to 2023-08** : [Strategic plan refresh](/handbook/company/strategy/#big-bet-process)
+1. **2022-11 to 2023-08** : Strategic plan refresh
 
 ## VP-Directs Group
 
