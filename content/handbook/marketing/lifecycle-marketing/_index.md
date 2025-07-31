@@ -23,7 +23,6 @@ For more information on email marketing at GitLab, please visit the following pa
 * [Best practices](/handbook/marketing/lifecycle-marketing/email-best-practices/),
 * [Email processes and requests](/handbook/marketing/lifecycle-marketing/email-processes-requests/)
 
-
 ## Communication
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
