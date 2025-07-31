@@ -21,4 +21,3 @@ The Tax function has a career ladder represented below:
 
 | Role                                                | Grade |
 |-----------------------------------------------------|-------|
-
