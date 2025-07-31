@@ -50,7 +50,7 @@ While the Security-Compliance will perform risk-based control testing on a quart
 
 ## How do we report on results of risk-based control testing?
 
-Currently, we provide updates via the epic overview issue and slack at the end of each quarter. We are exploring meaningful metrics to demonstrate results over time. 
+Currently, we provide updates via the epic overview issue and slack at the end of each quarter. We are exploring meaningful metrics to demonstrate results over time.
 
 ## Risk-based Control Testing Requests
 
@@ -58,7 +58,7 @@ If you have a process, system, or control that you think should be tested based 
 
 ### 1. Confirm that the controls are not already tested
 
-Please see the [Program Readme](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance/risk-based-control-testing/-/blob/main/README.md?ref_type=heads) for the schedule to confirm testing is not already planned the process, system, or control.  
+Please see the [Program Readme](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance/risk-based-control-testing/-/blob/main/README.md?ref_type=heads) for the schedule to confirm testing is not already planned the process, system, or control.
 
 ### 2. Create a Security Compliance Intake Issue
 
@@ -66,7 +66,7 @@ Create a [Recommendation Issue](https://gitlab.com/gitlab-com/gl-security/securi
 
 ### 3. Security Compliance completes the following workflow
 
-- Confirms current state of testing via GAS
+- Confirms current state of testing in GAS
 - Reviews the control based on the criteria above and details provided in recommendation issue
 - Provides feedback to requester in issue
 - Updates the quarterly testing schedule as needed
