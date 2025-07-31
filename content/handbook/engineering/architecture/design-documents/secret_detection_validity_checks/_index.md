@@ -44,7 +44,7 @@ See the [Verify validity/liveness of Secret Detection findings epic](https://git
 
 We will automate the verification process for tokens discovered during security scans. This feature will:
 
-- Verify token status (Active, Inactive, Possibly Active) and display results on vulnerability pages
+- Verify token status (Active, Inactive, Unknown) and display results on vulnerability pages
 - Enable sorting and filtering findings by token status
 - Support GitLab and partner platform tokens
 - Work for cloud and self-managed/air-gapped instances
