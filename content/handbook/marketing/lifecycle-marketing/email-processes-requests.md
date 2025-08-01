@@ -448,7 +448,6 @@ It's virtually impossible to support all the calendar applications available. To
 
   [https://www.eventable.com/info/add-to-calendar-marketo/](https://www.eventable.com/info/add-to-calendar-marketo/)
 
-
 ## Action Streams
 
 Currently available Action Streams. Please use the values below to populate the Marketo `{{my.Action Stream}}` token. These must be exactly as written:
