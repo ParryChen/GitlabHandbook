@@ -93,7 +93,9 @@ Also we will be targeting these use cases for our [internal use](https://gitlab.
 
 This covers metrics from [Value Stream Analytics](https://docs.gitlab.com/user/group/value_stream_analytics/), specifically:
 * Group Contributions
+
 * Work item aggregations (counts, opened/closed in the given time range, lead times)
+
 * MR rate
 
 and also metrics from [Issue Analytics](https://docs.gitlab.com/user/group/issues_analytics/), such as:
@@ -101,10 +103,13 @@ and also metrics from [Issue Analytics](https://docs.gitlab.com/user/group/issue
 
 #### Requirements
 
-- Offer consistent functionality as available via PostgreSQL
-- Improve query performance for interactive dashboards (sub-second to 5 seconds)
-- Data freshness within minutes of source changes
-- Real-time visibility into work item lifecycle (creation, updates, completion)
+* Offer consistent functionality as available via PostgreSQL
+
+* Improve query performance for interactive dashboards (sub-second to 5 seconds)
+
+* Data freshness within minutes of source changes
+
+* Real-time visibility into work item lifecycle (creation, updates, completion)
 
 <!-- TODO: Are there other specific use cases we should call out that would benefit from this pattern?
 
@@ -118,7 +123,7 @@ This pattern applies broadly to other analytical needs across GitLab:
 
 ### Architectural Components
 
-![Overview of the components](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/PG_Siphon_NATS.png)
+![Overview of the components](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/pg_siphon_nats.png)
 
 #### 1. Data Ingestion with Siphon
 
@@ -130,7 +135,6 @@ This pattern applies broadly to other analytical needs across GitLab:
 - ClickHouse consumer reads the LR events from NATS and converts them into applicable rows which are inserted in batches
 
 Note that consumers will ignore the columns from the events that they don't know about so it is important to keep the clickhouse schema in sync. See this [decision](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/decisions/009_downstream_db_schema_management.md?ref_type=heads) for more details.
-
 
 ##### How to enable replication with siphon and enable querying from DIP/ClickHouse
 
@@ -259,6 +263,7 @@ This reduces the number of processed rows.
 ```plaintext
 20 rows in set. Elapsed: 0.022 sec. Processed 421.14 thousand rows
 ```
+
 </details>
 
 #### 3. Data Consistency with Refresh Mechanisms in Siphon
@@ -266,8 +271,9 @@ This reduces the number of processed rows.
 **Pattern**: Automated systems ensure data remains current and consistent via Materialized views and Siphon
 
 Refresh Architecture:
-- Change Detection: Recognize source tables that see updates via materialized views
-- Dependency Tracking: Manage refresh order based on dependencies in Siphon config and trigger re-inserts on changes
+* Change Detection: Recognize source tables that see updates via materialized views
+
+* Dependency Tracking: Manage refresh order based on dependencies in Siphon config and trigger re-inserts on changes
 
 While the replication streams correctly mirrors the updates, it does only for the normalized versions of the configured tables. As we move to de-normalize the tables for analytical purposes, separate efforts have to be made to make sure that designed tables remains consistent with updates. See [issue](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/148) for more details.
 
@@ -387,21 +393,27 @@ This will work as a delete cascade for the row in the downstream table based on 
 
 ### Pros and Cons
 
-**Advantages:**
-- **Reusable Patterns**: Standardized approach reduces development time for new analytical features
-- **Real-time Performance**: Sub-second queries on large datasets through ClickHouse optimization
-- **Operational Efficiency**: Single platform reduces infrastructure complexity
-- **Scalability**: Architecture designed for GitLab.com scale requirements
+Pros:
 
-**Trade-offs:**
-- **Complexity**: Requires understanding multiple technologies (NATS, ClickHouse, Siphon)
-- **Data Consistency**: Eventually consistent model may not suit all use cases
-- **Resource Requirements**: ClickHouse infrastructure needs significant compute/storage resources
-- **Learning Curve**: Teams need training on new patterns and technologies
+* **Reusable Patterns**: Standardized approach reduces development time for new analytical features
+
+* **Real-time Performance**: Sub-second queries on large datasets through ClickHouse optimization
+
+* **Operational Efficiency**: Single platform reduces infrastructure complexity
+
+* **Scalability**: Architecture designed for GitLab.com scale requirements
+
+Cons:
+
+* **Complexity**: Requires understanding multiple technologies (NATS, ClickHouse, Siphon)
+
+* **Data Consistency**: Eventually consistent model may not suit all use cases
+
+* **Resource Requirements**: ClickHouse infrastructure needs significant compute/storage resources
+
+* **Learning Curve**: Teams need training on new patterns and technologies
 
 <!-- TODO: Are there other significant pros/cons we should highlight? -->
-
-
 
 ## Design and implementation details
 
