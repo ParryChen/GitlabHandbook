@@ -4,7 +4,7 @@ title: Security Division Risk Management Procedure
 
 ## Purpose
 
-This document establishes division-wide standards for security risk management across all Security Division teams at GitLab. The standard ensures consistent identification, documentation, prioritization, treatment, and tracking of security recommendations and findings to improve efficiency, enable holistic visibility, and increase adoption rates of security recommendations. 
+This document establishes division-wide standards for security risk management across all Security Division teams at GitLab. The standard ensures consistent identification, documentation, prioritization, treatment, and tracking of security recommendations and findings to improve efficiency, enable holistic visibility, and increase adoption rates of security recommendations.
 
 ## Scope
 
@@ -26,7 +26,7 @@ This standard applies to all Security Division risk sources and teams responsibl
 | 12 | [GitLab vulnerabilities](https://gitlab.com/gitlab-org/gitlab/-/issues/?sort=created_date&state=opened&label_name%5B%5D=bug%3A%3Avulnerability&first_page_size=100) | AppSec/Multiple |
 | 13 | Data Security Recommendations (~DataSec::consult) | DataSec |
 | 14 | Corp Sec Recommendations (~corpsec-metric::consult and ~corpsys-gitlab-com) | CorpSec |
-| 15 | Trust and Safety Contributions (~"Trust and Safety contribution") | T&S | 
+| 15 | Trust and Safety Contributions (~"Trust and Safety contribution") | T&S |
 
 ## Roles and Responsibilities
 
@@ -45,6 +45,7 @@ Each team in Security has their own defined workflows. One of the outputs of the
 Once identified, the risk should be opened in a issue following the team's standard format and issue templates. The risk identifier is responsible for opening an issue in the related gitLab project. The risk identifier fills out all necessary risk information, remediation recommendations and submits the risk to the remediation owner for validation. The Risk Manager is responsible for managing the risk through the risk lifecycle. This includes linking the risk to the associated issues/epics, validating the risk with the Remediation Owner, tracking all remediation progress and updating the GitLab issue with current information and status updates. Each risk will be assigned a risk rating, which should drive the priority of remediation.
 
 #### Drafting Risk Description Guidance
+
 The description should include the who, what, when, where, why, and how related to the risk. As a review step, if you knew nothing about this risk could you understand the finding, how it was identified, and the effect it has on objectives? Consider leveraging the 4C’s model:
 
 - Condition - current state
@@ -59,7 +60,7 @@ Required labels need to be applied to enable prioritization and reporting and me
 | Label Category | Options | Usage |
 |----------------|---------|-------|
 | **Workflow Status** | Use [GitLab work item status](https://docs.gitlab.com/user/work_items/status/) | Process tracking |
-| **Department::department**|(or do we want to do product group?) Department that is responsible for remediation|
+| **Department**|`Department::[department-name]`|(or do we want to do product group?) Department that is responsible for remediation|
 | **Divison**| `Divison:: Security`| To identify the security division issues|
 | **Priority** | `priority::1`, `priority::2`, `priority::3`, `priority::4` | Aligns with GitLab standard priority framework |
 | **Severity** | `severity::1`, `severity::2`, `severity::3`, `severity::4` | Aligns with GitLab standard severity framework |
@@ -89,7 +90,6 @@ Required labels need to be applied to enable prioritization and reporting and me
 | **Observations** | `Observation Workflow::` | `Observation Workflow::Identified`, `Observation Workflow::Validated` |
 | **Risk Management** | `RiskRating::` | `RiskRating::Critical`, `RiskRating::High` |
 
-
 ### Risk Rating
 
 Use the standardized GitLab [priority](https://docs.gitlab.com/development/labels/#priority-labels) and [severity](https://docs.gitlab.com/development/labels/#severity-labels) framework, adapted for security division requirements:
@@ -117,12 +117,14 @@ Use the standardized GitLab [priority](https://docs.gitlab.com/development/label
 When assigning priority and severity ratings, consider these factors:
 
 **Priority Assessment Factors**:
+
 - **Business Impact**: Effect on operations, customers, and revenue
 - **Regulatory Requirements**: Compliance deadlines and obligations
 - **Stakeholder Urgency**: Leadership and customer expectations
 - **Resource Availability**: Team capacity and competing priorities
 
 **Severity Assessment Factors**:
+
 - **Technical Impact**: System functionality and security posture
 - **Scope of Affected Systems**: Number and criticality of impacted assets
 - **Exploitability**: Ease of exploitation or occurrence
@@ -133,26 +135,31 @@ When assigning priority and severity ratings, consider these factors:
 Develop detailed reccomendations/remediation plans following this structure:
 
 ```markdown
+
 ## Remediation Plan
 
 ### Immediate Actions (if applicable for Critical/High risks)
+
 - List urgent steps to reduce immediate risk
 - Assign responsible individuals
 - Set short-term deadlines (24-72 hours)
 
 ### Short-term Actions (Current Quarter)
+
 - Primary remediation activities
 - Resource requirements and assignments
 - Milestone dates and deliverables
 - Testing and validation procedures
 
 ### Long-term Actions (Multi-quarter if needed)
+
 - Strategic improvements or large-scale changes
 - Project planning requirements
 - Budget and resource planning
 - Success metrics and monitoring
 
 ### Contingency Planning
+
 - Alternative approaches if primary plan fails
 - Compensating controls for interim protection
 - Risk acceptance criteria if remediation not feasible
@@ -169,15 +176,15 @@ Develop detailed reccomendations/remediation plans following this structure:
 
 ### Support Channels
 
-Please reach out to `#security-help` in slack, or tag the team managing the issue in the respective issue. 
+Please reach out to `#security-help` in slack, or tag the team managing the issue in the respective issue.
 
 ### Internal Documentation
+
 - [Unified Security Risk Management Epic #153](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/-/epics/153)
-- [Standardization Epic #342](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/-/epics/342)
 - [Security Risk Sources](https://internal.gitlab.com/handbook/security/#security-risk-sources)
-- [GitLab Issue Triage Guidelines](https://handbook.gitlab.com/handbook/product-development/how-we-work/issue-triage/)
-- [StORM Program Procedures](https://handbook.gitlab.com/handbook/security/security-assurance/security-risk/storm-program/)
-- [Observation Management Procedure](https://handbook.gitlab.com/handbook/security/security-assurance/observation-management-procedure/)
-- [Vulnerability Resolution SLAs](https://handbook.gitlab.com/handbook/security/product-security/vulnerability-management/sla/)
-- [GitLab Security Handbook](https://handbook.gitlab.com/handbook/security/)
+- [GitLab Issue Triage Guidelines](/handbook/product-development/how-we-work/issue-triage/)
+- [StORM Program Procedures](/handbook/security/security-assurance/security-risk/storm-program/)
+- [Observation Management Procedure](/handbook/security/security-assurance/observation-management-procedure/)
+- [Vulnerability Resolution SLAs](/handbook/security/product-security/vulnerability-management/sla/)
+- [GitLab Security Handbook](/handbook/security/)
 
