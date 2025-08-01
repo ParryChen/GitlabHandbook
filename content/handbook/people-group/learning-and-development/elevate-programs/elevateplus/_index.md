@@ -20,19 +20,19 @@ Individual coaching sessions (4-5 sessions, 60 minutes each, flexible scheduling
 
 Workshop Topics:
        
-      1. Communicating the Vision
+1. Communicating the Vision
 
         
-      2. Inclusive Leadership in Action
+2. Inclusive Leadership in Action
 
         
-      3. Managing Up to the C-Suite
+3. Managing Up to the C-Suite
 
         
-      4. Crafting Successful Strategies
+4. Crafting Successful Strategies
 
         
-      5. Mobilizing Teams Around Strategy
+5. Mobilizing Teams Around Strategy
 
 
 Workshop Detail:
