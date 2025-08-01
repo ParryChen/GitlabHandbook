@@ -8,16 +8,18 @@ The Knowledge Workflow is the process of how information flows through - from cr
 
 **Create a Knowledge article**
 
+Before Creating a new article, Search the existing knowledge articles to make sure one does not already exist for the issue.
+
 - Draft article is created (using a template)
 - Knowledge Article is **in Progress**
 - The Knowledge Team then reviews the article for accuracy. (Is the formatting correct, are there any spelling errors, do the links work)
-- The article is then ready to be "Reviewed" by a "Technical Reviewer". 
+- The article is then ready to be "Reviewed" by a "Technical Reviewer". (assign the article to a technical reviewer and move to **Awaiting Review**) 
 - The article is Published
 
 Note: 
 
 - When Creating the knowledge article it should always be in **In Progress** Status. 
-- **Ready for Review** status will be used when assigning to a Technical Reviewer
+- **Awaiting Review** status will be used when assigning to a Technical Reviewer
 - **Ready to Publish** status will ONLY be used for articles that are to be reviewed and ready to be published on a specific date (Example: articles set for product releases)
 
 **Modify a Knowledge article**

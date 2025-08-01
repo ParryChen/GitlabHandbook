@@ -72,10 +72,11 @@ The purpose of the advisory committee is to create cross-functional alignment on
 
 ### Compliance & Reporting
 
-Like all functions at GitLab, transparency is a core focus. Every year GitLab publishes an annual ESG report where we share our approach to managing our key ESG focus areas, provide updates on programs and policies, achievements to date, metrics and targets, and plans for the future.
+Like all functions at GitLab, transparency is a core focus. Every year GitLab publishes an annual sustainability report where we share our approach to managing our key sustainability focus areas, provide updates on programs and policies, achievements to date, metrics and targets, and plans for the future.
 
-* [FY23 ESG Report](/handbook/legal/esg/fy23-esg-report/)
+* [FY25 Sustainability Report](https://res.cloudinary.com/about-gitlab-com/image/upload/v1753130195/cbvd3rruki1ahfl0l9ur.pdf)
 * [FY24 ESG Report](/handbook/company/esg/)
+* [FY23 ESG Report](/handbook/legal/esg/fy23-esg-report/)
 
 The Sustainability team works cross-functionally to prepare GitLab for compliance with ESG regulations.
 
@@ -190,7 +191,7 @@ Team member participation is voluntary, should not interfere with work commitmen
 
 #### How to Request Volunteer Time Off
 
-Team Members taking time off to volunteer should communicate time off in advance with their manager. To request volunteer time off, follow the [Paid Time Off](/handbook/people-group/paid-time-off/#paid-time-off) procedures outlined in our handbook and reach out to People Connect via HelpLab should you have any concerns. A step-by-step guide on how to request paid time off can be found [here](https://docs.google.com/document/d/1CZvTbPfvCOHDqA9riifMNNN0wsZyaxIql14cj_M5TK8/edit?tab=t.0). Note that volunteer time off should be used towards acceptable volunteer activities and in adherence with our [GitLab Philanthropy Policy](/handbook/legal/philanthropy-policy/).
+Team Members taking time off to volunteer should communicate time off in advance with their manager. To request volunteer time off, follow the [Paid Time Off](/handbook/people-group/paid-time-off/#paid-time-off) procedures outlined in our handbook and reach out to People Operations via HelpLab should you have any concerns. A step-by-step guide on how to request paid time off can be found [here](https://docs.google.com/document/d/1CZvTbPfvCOHDqA9riifMNNN0wsZyaxIql14cj_M5TK8/edit?tab=t.0). Note that volunteer time off should be used towards acceptable volunteer activities and in adherence with our [GitLab Philanthropy Policy](/handbook/legal/philanthropy-policy/).
 
 #### Expenses and Reimbursements for Participation
 

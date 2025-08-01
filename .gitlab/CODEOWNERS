@@ -122,8 +122,8 @@
 /content/handbook/engineering/devops/dev/ @m_gill
 /content/handbook/engineering/devops/dev/create/ @dsatcher
 /content/handbook/engineering/devops/dev/create/remote-development/ @adebayo_a
-/content/handbook/engineering/devops/dev/plan/ @donaldcook @timzallmann @johnhope @kushalpandya @blabuschagne @vshushlin
-/content/handbook/engineering/devops/dev/plan/knowledge.md @vshushlin
+/content/handbook/engineering/devops/dev/plan/ @donaldcook @m_gill @johnhope @acroitor @blabuschagne @vshushlin
+/content/handbook/engineering/devops/dev/plan/knowledge.md @acroitor
 /content/handbook/engineering/devops/dev/plan/product-planning/ @vshushlin
 /content/handbook/engineering/devops/dev/plan/project-management.md @donaldcook
 /content/handbook/engineering/development/fulfillment/ @jeromezng @courtmeddaugh
@@ -260,7 +260,7 @@
 /content/job-families/finance/ @brobins @cbednarz @dparsonage @glucchesi @carlierussell @mwilkins
 
 [Finance required approvals]
-/content/handbook/finance/expenses.md @brobins @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/finance/expenses.md @brobins @RendiMiller @juliemalloy @gitlab-com/egroup @gitlab-com/content-sites
 
 ^[Infrastructure-Standards]
 /content/handbook/company/infrastructure-standards/ @gitlab-com/gl-security/identity/infra
@@ -452,7 +452,7 @@
 /content/job-families/product/technical-writing-manager.md @dianalogan @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @kbullock1 @JennyBurns @jessdurbin @ltepper @david
 /content/job-families/product/ux-fullstack-engineer.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @kbullock1 @JennyBurns @jessdurbin @ltepper @david
 /content/job-families/product/ux-research-manager.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @kbullock1 @JennyBurns @jessdurbin @ltepper
-/content/job-families/product/ux-research-operations-coordinator.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @kbullock1 @JennyBurns @jessdurbin @ltepper
+/content/job-families/product/ux-research-operations-specialist.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @kbullock1 @JennyBurns @jessdurbin @ltepper
 /content/job-families/product/ux-researcher.md @cbednarz @glucchesi @carlierussell @mwilkins @bmcdonald5 @kbullock1 @JennyBurns @jessdurbin @ltepper
 
 [product-ai]
@@ -689,8 +689,8 @@
 /content/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan.md @brobins @james.shen @NabithaRao @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/gitlab-com/policies/backup/ @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/gitlab-com/policies/monitoring/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/infrastructure/database/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
-/content/handbook/engineering/infrastructure/database/disaster-recovery.md @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/infrastructure-platforms/database/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/engineering/infrastructure-platforms/database/disaster-recovery.md @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure/production/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure/production/architecture/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/security/corporate/end-user-services/access-requests/_index.md @NabithaRao @mbeee @gitlab-com/egroup @gitlab-com/content-sites @smanzuik
