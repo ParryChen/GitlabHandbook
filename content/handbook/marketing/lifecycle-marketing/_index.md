@@ -13,7 +13,8 @@ twitter_creator: '@gitlab'
 
 [Lifecycle Marketing](/job-families/marketing/marketing-campaign-manager/#user-lifecycle-marketing) is responsible for strategizing, executing, and optimizing a data-driven user lifecycle communications strategy and overall email marketing plan, including ongoing nurture email campaigns.
 
-This role works closely across Marketing for all things email, and directly with the Product Growth, Data, and Self-service Teams to collaborate, plan, and prioritize communication to better engage GitLab users and progress them through the buyer and customer lifecycle. The lifecycle marketing manager will focus on user paths to revenue, including engaging free .com users, trial users, and paid users of GitLab.
+This role works closely across Marketing for all things email, and directly with the Product Growth, Data, and Self-service Teams to collaborate, plan, and prioritize communication to better engage GitLab users and progress them through the buyer and customer lifecycle. Our goal is to showcase GitLab’s value, empower effective product use, and drive meaningful connections through touchpoints like sales meetings, events, and webinars.
+
 
 [Read the job family here >>](/job-families/marketing/marketing-campaign-manager/#user-lifecycle-marketing)
 
@@ -26,9 +27,7 @@ For more information on email marketing at GitLab, please visit the following pa
 ## Communication
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-In line with GitLab's overall [communication guidelines](/handbook/communication/), lifecycle marketing managers work through MRs first and issues second (in order to preserve documentation), and our slack channel [#lifecycle-marketing](https://gitlab.slack.com/archives/C02A0MT93DL) is used for team updated and quick questions.
-
-The [#marketing_integratedmarketing](https://gitlab.slack.com/archives/C03HJQW0DLZ) channel is used for weekly check-ins and interaction with the larger integrated marketing team.
+Looking to get in contact with the Lifecycle Marketing team? Send a message in our slack channel [#lifecycle-marketing](https://gitlab.slack.com/archives/C02A0MT93DL) or create an issue with us using one of the templates below. 
 
 In between bi-weekly Lifecycle Marketing Team calls:
 
@@ -47,61 +46,7 @@ In between bi-weekly Lifecycle Marketing Team calls:
 * Bi-weekly - Lifecycle Marketing Team sync (lifecycle marketing)
 * Weekly - Email Stakeholder call
 * Bi-weekly - Digital Strategy sync
-* Bi-weekly - Integrated Marketing sync
 * Monthly - Marketing All-Hands (all marketing)
-
-### The Handbook
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-Is our single source of truth (SSoT) for processes and relevant links
-
-* Individual teams should link back to these SSoT sections to avoid confusion
-* Collaborative tactics contain their own handbook pages
-* The handbook will be iterated on as we establish and optimize processes for optimal efficiency
-
-## Project Management
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-### Prioritization
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-1. [Lifecycle Marketing - Prioritization](https://gitlab.com/groups/gitlab-com/marketing/demand-generation/-/boards/2532209?&label_name[]=mktg-demandgen)
-   * At start of milestone, ensure that issues are in the proper category of prioritization. Align them to the [priority definitions](/handbook/marketing/lifecycle-marketing/#prioritization-labels).
-   * Consider the time you have available in a 2 week period, recognizing meeting commitments and planned PTO.
-   * Only add issues to account for 70% of your available work hours. Don't max out at 100% since there will likely be things that arise and need immediate attention throughout milestone.
-   * _Ask yourself: considering realistic time this milestone, am I overcommitting? The first to drop from a milestone should be "Low" priority issues based on [definitions](/handbook/marketing/demand-generation/campaigns/#prioritization-labels)._
-   * Discuss milestone with Jackie and if you need help determining what to drop and how to communicate (potentially) to issue requestors.
-1. [Lifecycle Marketing - Current Milestone](https://gitlab.com/groups/gitlab-com/marketing/demand-generation/-/boards/2574635?milestone_title=%23started&)
-   * Minimize the "Low" and "Medium" columns. Your focus should first be on the "Top" and "High" priority issues.
-   * Prioritize completion of "Top" priority issues, then "High" priority issues.
-
-### Labels
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-#### Prioritization labels
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-* `DG-Priority::Top`: Immediate action needed, aligned to OKRs. This category will be limited because not everything can be a priority. Timeframe: Immediate action needed.
-* `DG-Priority::High`: Not requiring immediate action, but aligned to OKRs, intelligent nurture, or free user journey. Timeframe: Within weeks.
-* `DG-Priority::Med`: Requests submitted that align to OKRs, intelligent nurture, or free user journey. Process improvements to fix broken processes, or improve lifecycle marketing team efficiency. Timeframe: Within months.
-* `DG-Priority::Low`: Requests submitted that would be helpful, but can be pushed for higher priority issues. Nice-to-have improvements for lifecycle marketing team processes. Timeframe: No specific timeline.
-* `DG-Priority::ToBePrioritized`: Requests that have not yet been prioritized by the team.
-
-#### Team labels
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-* `mktg-demandgen`: DRI is in Demand Gen team
-* `dg-lifecycle`: DRI is in Lifecycle Marketing
-* `dg-campaigns`: DRI is in Campaigns Team
-* `dg-request`: Issue requesting Lifecycle Marketing support (did not originate from DRI team)
-
-#### Status labels
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-* `mktg-status::blocked`: there were insufficient details in the issue for work to be completed
-* `mktg-status::wip`: the issue is assigned and moved into appropriate time-based milestone
-* `mktg-status::plan`: this is used for work that is in an earlier stage of planning and a specific request has not been made
-  * This will likely be used mainly by campaign managers on issues that are not high priority but there is a desire to capture the idea/notes.
 
 ### Issue Templates
 <!-- DO NOT CHANGE THIS ANCHOR -->
