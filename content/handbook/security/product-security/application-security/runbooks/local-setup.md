@@ -66,6 +66,9 @@ Once the install is done you can confirm it is working by looking into `http://<
 1. In VS code, open the Command Palette (Command + Shift + P) and select "GitLab Select Account for this Workspace" to switch to your GDK account. PAT should be added here
 1. Gitlab Agent should be added on left tool bar
 
+
+
+
 ### Step through execution chains
 
 If you want to see the code executed as part of a web or API request, an interactive debugger may be a useful tool. Here's how to [configure Pry & Thin](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/pry.md#using-thin)
@@ -89,3 +92,13 @@ When testing requires using multiple users, an Incognito / Private tab is an eas
 ## Mocking Servers / tunnels
 
 Making your local machine accessible from the internet is [not permitted](/handbook/security/corporate/systems/#other-servicesdevices), which precludes tools like `ngrok` or `localtunnel`. Use GitLab's [Sandbox Cloud](/handbook/company/infrastructure-standards/realms/sandbox) to host mock servers instead. Refer to [Secure Cloud testing environments](/handbook/support/workflows/test_env/#securing-cloud-testing-environments) for advice on how to secure your Sandbox Cloud test environments.
+
+
+## Debugging and GDK tips
+
+- `gdk update` Pull application changes from Git
+- `gdk tail` Tail logs for all services
+- `gdk tail gitlab-ai-gateway` Tail logs for AI services
+- `gdk doctor` Run diagnostics on GDK
+- `gdk kill` Forcibly kills services - usefull when a service hangs a port or when to upgrade
+- [Feature flags](https://docs.gitlab.com/operations/feature_flags/) can be enabled via `http://127.0.0.1:3000/rails/features`
