@@ -98,7 +98,7 @@ The Data Team backlog consists of all issues that the Data team could work on, b
 
 **Scheduling Process:**
 
-- Scheduled on an ongoing basis by Data Team Members
+- Scheduled on an ongoing basis by Data Team Members (team members may use the `quarter::` label to loosely indicate which Business Operations issues they plan to work on in a given quarter, knowing that the tactical nature of Business Operations work means that this label is not a final commitment and issues may have this label added/removed throughout the quarter as new information/priorities arise)
 - Coordinated with relevant Business Partners when appropriate
 - Can be prioritized and picked up as team member capacity allows
 - Should align with team member expertise and current workload
