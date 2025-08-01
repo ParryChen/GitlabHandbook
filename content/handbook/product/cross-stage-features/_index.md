@@ -62,7 +62,7 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | Sourcegraph | group Source Code | Code search integration |
 | Beyond Identity | group Source Code | Identity integration |
 | GitGuardian | group Source Code | Security scanning integration |
-| [Gitpod integration](https://docs.gitlab.com/ee/integration/gitpod.html) | group IDE | Development environment integration |
+| [Gitpod integration](https://docs.gitlab.com/ee/integration/gitpod.html) | group Remote Development | Development environment integration |
 | [Visual Studio Code extension](https://docs.gitlab.com/ee/user/project/repository/vscode.html) | group Editor Extensions | IDE integration |
 
 #### Project Management Integrations
