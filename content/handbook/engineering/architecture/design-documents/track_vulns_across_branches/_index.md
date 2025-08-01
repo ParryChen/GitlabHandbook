@@ -40,8 +40,8 @@ Additionally we will need to update a substantial amount of code to account for 
 
 The key changes necessary to make this possible can be sumarised as:
 
-- A new table called `project_vulnerability_tracked_refs` will be created. This table will act as the join relationship between a project and the ref names in it for which vulns will be tracked. It's ID will then be the context by which other tables will define their branch/tag relationship.
-- The `vulnerability_occurrences` table will become a representation of a vulnerability, as it occurs on a specific branch. As such, it will get a reference to the the `project_vulnerability_tracked_refs` table.
+- A new table called `security_project_refs` will be created. This table will act as the join relationship between a project and the ref names in it for which vulns will be tracked. It's ID will then be the context by which other tables will define their branch/tag relationship.
+- The `vulnerability_occurrences` table will become a representation of a vulnerability, as it occurs on a specific branch. As such, it will get a reference to the the `security_project_refs` table.
 - The `vulnerabilities` table will become a higher level representation of the concept of a vulnerability, which may then exist in various forms across multiple branches.
 - Supporting information tables, such as `vulnerability_severity_overrides` and `vulnerability_state_transitions` will be related to the `vulnerability_occurrence`, not the `vulnerability`, as these details are specific to the context of where the vulnerabilty occurs.
 - Information that is/is not specific to vulnerabilities will be moved between `vulnerabilities` and `vulnerability_occurrences` will be moved between the tables to reflect this paradigm shift.
@@ -162,9 +162,9 @@ If a branch is deleted for any reason (manually or due to automation when merged
 
 In order to track vulnerabilities from package advisories on multiple branches, it becomes necessary to track the dependencies present on all tracked refs as well. This has been determined to be an important part of providing a fully realized implementation of vulnerability tracking across multiple refs.
 
-Expectation of SBOM tracking across branches is that it will closely follow the paradigm of vuln tracking across multiple branches. At a high level,  we intend to separate static SBOM details from branch occurrences related details by dividing the `sbom_occurrences` columns into `sbom_dependencies` and `sbom_occurrences` in a similar way to the `vulnerabilities` and `vulnerability_occurrences` tables are expected to behave for vulnerabilities across multiple branches.
+Expectation of SBOM tracking across branches is that it will closely follow the paradigm of vuln tracking across multiple branches. At a high level,  sbom dependencies are represented by by `sbom_components` and `sbom_occurrences` in a similar way to the `vulnerabilities` and `vulnerability_occurrences` tables are expected to behave for vulnerabilities across multiple branches. Components are the name of the dependency, and an occurrence will represent a specific occurrence of a specific version of that component, on a specific branch.
 
-Once this seperation has been completed, it should be possible to begin ingesting dependencies reports per branch when the ref has been set to be tracked in the [`project_vulnerability_tracked_refs`](https://gitlab.com/gitlab-org/gitlab/-/issues/555971) table.
+Once this seperation has been completed, it should be possible to begin ingesting dependencies reports per branch when the ref has been set to be tracked in the [`security_project_refs`](https://gitlab.com/gitlab-org/gitlab/-/issues/555971) table.
 
 Dependency reports and graphs should then be viewable per tracked ref in the same way as vulnerabilities, and consequent functionalities like package advisories can then loop through the sbom occurrences that exist per ref to provide necessary vuln reports per branch in the same way they currently do for the default branch.
 
@@ -172,20 +172,18 @@ If a branch is removed from the vulnerability tracked refs list, the sbom depend
 
 #### SBOM model split example
 
-Similar to the vulnerability model split, the below is an example of the data difference expected to be tracked between the newly proposed `sbom_dependencies` table and the existing `sbom_occurrences` graph to represent the relationship between dependency definition, and contextual occurrence information.
+Similar to the vulnerability model split, the below is an example of the data difference expected to be tracked between `sbom_components` and `sbom_occurrences` to represent the relationship between dependency definition, and contextual occurrence information.
 
 This is just an example to represent direction. For the final implementation details, consult the [epic](https://gitlab.com/groups/gitlab-org/-/epics/18587).
 
 ---
 
-Sbom Dependency:
+Sbom Component:
 
 - ID: 1
 - Component Name: Active Record
-- UUID: '00000000-0000-0000-0000-000000000000'
 - License: [MIT]
 - Ancestors: [x, y, z]
-
 ...
 
 ---
@@ -198,6 +196,7 @@ SBOM Occurrence
 - Commit Sha: xyz
 - Package Manager: Bundler
 - Component Version: 7.1
+- UUID: '00000000-0000-0000-0000-000000000000'
 ...
 
 ---
