@@ -269,6 +269,7 @@ This reduces the number of processed rows.
 **Pattern**: Automated systems ensure data remains current and consistent via Materialized views and Siphon
 
 Refresh Architecture:
+
 * Change Detection: Recognize source tables that see updates via materialized views
 
 * Dependency Tracking: Manage refresh order based on dependencies in Siphon config and trigger re-inserts on changes
@@ -348,7 +349,10 @@ Important thing to note here is that row updates are treated as INSERT statement
 
 So in cases like above, this can result in data consistency issues when the values in the original table `siphon_label_links` are updated correctly with the deduplication mechanism of `ReplacingMergeTree` but the optimized table would end up with copies of both the old and the new row.
 
-Siphon will also have an system to fix this.
+Siphon will also have a mechanism to account for this.
+
+##### How it works
+
 The consumer listening for events on the upstream table will not plainly insert a new row version as is.
 Instead it will insert 2 rows, one for deleting the old row and one for inserting the new version.
 This will work as a delete cascade for the row in the downstream table based on materialized view.
