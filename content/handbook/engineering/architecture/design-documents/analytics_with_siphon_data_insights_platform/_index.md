@@ -82,18 +82,6 @@ proven blueprints for building scalable analytical workloads.
 * Data governance and privacy compliance frameworks (separate initiative)
 
 ## Proposal
-<!--
-concrete writing Blocks:
-* start with laying down internal Analytics use case, define it first
-* _maybe_ drawing parrallels with other use cases
-* Pick up each component one by one to show its detail
-* Siphon and ClickHouse
-1. Replicate specific tables via siphon using NATS to individual ClickHouse tables.
-2. Definition of MVs that brings columns together into a analytics-optimized table.
-3. LR that keeps tables up to date.
-4. The "refresh" feature that ensures our analytics optimized MVs are up to date.
-* Query API in DIP / direct rails access / GLQL
--->
 
 This blueprint proposes **standardized architectural patterns** for building real-time analytics features at scale using our foundational data platform components: Siphon, NATS, ClickHouse, and Data Insights Platform (DIP).
 Rather than each team solving data replication and analytics independently, we establish proven patterns that can be replicated across GitLab.
@@ -175,7 +163,8 @@ In short, each row is attached with a `traversal_path`  which contains all ances
 
 For example `traversal_path='1/9970/55154808/95754906/'` for [Siphon]() project.
 
-A concrete example of filtering issues down to a particular user:
+<details>
+<summary>A concrete example of filtering issues down to a particular user</summary>
 
 ```sql
 CREATE TABLE namespace_traversal_paths(
@@ -270,11 +259,7 @@ This reduces the number of processed rows.
 ```plaintext
 20 rows in set. Elapsed: 0.022 sec. Processed 421.14 thousand rows
 ```
-
-<!-- TODO: Provide specific examples:
-- How do we handle late-arriving data?
-- What are the refresh strategies and performance characteristics?
--->
+</details>
 
 #### 3. Data Consistency with Refresh Mechanisms in Siphon
 
