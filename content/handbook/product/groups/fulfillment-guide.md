@@ -8,29 +8,20 @@ description: "The Fulfillment Sub-department is responsible for the infrastructu
 | Resource  | Areas Covered |
 | --------  | ------------- |
 | [Fulfillment Direction](https://about.gitlab.com/direction/fulfillment/) | Fulfillment vision and what we are working on next. |
-| [docs.gitlab.com Subscription](https://docs.gitlab.com/ee/subscriptions/) | Customer-facing documentation around GitLab subscriptions, including Customer Portal (customers.gitlab.com) information. |
+| [docs.gitlab.com Subscription](https://docs.gitlab.com/subscriptions/) | Customer-facing documentation around GitLab subscriptions, including Customer Portal (customers.gitlab.com) information. |
 | Fulfillment Guide (this page) | Documentation around CustomersDot Admin tools and process documentation that is not part of the docs.gitlab.com Subscription documentation above. |
 | [Fulfillment Development Sub-Department](/handbook/engineering/development/fulfillment/) | Team members, stable counterparts (PM, UX, Quality, Security, EntApps, Field Ops, Sales, Billing, Customer Success, Support Engineering), project management processes, and more. |
 | [Internal Handbook - Fulfillment](https://internal.gitlab.com/handbook/product/fulfillment/) | Documentation that can't be in the public handbook. Minimize this to only [Not Public](/handbook/communication/confidentiality-levels/#not-public) information. |
 | [Cloud Licesing Overview (External)](https://about.gitlab.com/pricing/licensing-faq/cloud-licensing/) | Why Cloud Licensing, data collected, customer pre-requisites |
-| [Cloud Licensing (Internal)](https://internal.gitlab.com/handbook/product/fulfillment/cloudlicensing/cloud-licensing/) | Internal handbook information about Cloud Licensing |
-| [Deal Desk Handbook](/handbook/sales/field-operations/sales-operations/deal-desk/) | Standard Quote Configuration (new subscription, amend subscription, add-on quote creation, upgrade or product switch during subscription term, renewal, channel deals, true-ups, co-terms, Starter/Bronze End of Availability, SuperSonics, Professional Services), Non-Standard Quotes (Contract Resets, Concurrent Subscriptions, Multi-year Deals, Ramp deals), Alliance Marketplace Private Offers, and more.  |
-| [Sales Order Processing](/handbook/sales/field-operations/order-processing/) | Account and opportunity creation, quote configuration, approvals process, opportunity booking requirements, closing an opportunity. |
-| [Internal Support](/handbook/support/internal-support/) | Submitting all requests around licensing, subscription, trials, and grace periods. |
 | [Licensing FAQ](https://about.gitlab.com/pricing/licensing-faq/) | Common questions around purchasing, licensing, billing, contacting sales, and more |
-| [Finance and Legal Authorization Matrix](/handbook/finance/authorization-matrix/) | |
-| [Trade Compliance](/handbook/legal/trade-compliance/) | |
-| [Billing, invoice and payment requests](/handbook/support/license-and-renewals/workflows/billing_contact_change_payments/) | Zuora contact change, Zuora entity change and effects on SM/SaaS subscriptions, cancellations, downgrades, refunds, invoices, payments, credit card removals, renewal reversals, split payment requests |
-| [Troubleshooting: True Ups, licenses + EULAs](/handbook/business-technology/enterprise-applications/quote-to-cash/troubleshooting/) | |
-| [Quote-to-Cash systems documentation (EntApps)](/handbook/business-technology/enterprise-applications/quote-to-cash/) | Overview of systems, EntApps Architecture, Process Flow Diagrams, Entity Relationship Diagrams |
-| [Quote-to-Cash process](/handbook/business-technology/enterprise-applications/quote-to-cash/#quote-to-cash-introduction) | EntApps documentation including systems and process diagrams. |
+| [Inventory of Fulfillment Emails](https://docs.google.com/spreadsheets/d/1SwEYmLD5Eoa5wM399frPoNGPQ3OUTGBKOOs9z6nB2tc/edit#gid=0) | List of all Fulfillment emails |
+| [GitLab Company Quote-to-Cash documentation](/handbook/company/quote-to-cash/) | Company-wide quote-to-cash documentation |
 
 ## How to connect with us
 
 If your question is not answered by the key links above or this guide:
 
-- For help with a license error, resending a license or other support requests, [create an internal issue for the support team](/handbook/support/internal-support).
-- For general product questions, try the [#Questions](https://gitlab.slack.com/archives/C0AR2KW4B) Slack channel.
+- For help with a license error, resending a license or other customer-specific support requests, [create an internal issue for the support team](/handbook/support/internal-support).
 - Reach out to [#s_fulfillment](https://gitlab.slack.com/archives/CMJ8JR0RH) with non-customer specific purchasing or provisioning questions, or to escalate an outage in our purchasing workflow.
 
 ## Fulfillment Feature Availability
@@ -52,40 +43,21 @@ Not all Fulfillment features are available at the time for all types of customer
 | GitLab for Education, Open Source and Startups Customers | No | No | No | No |
 | Free Tier Users | No | No | No | No |
 
-## Initial Purchase Flows
-
-- [Screenshots](https://gitlab.com/gitlab-org/fulfillment-meta/-/issues/1430) of initial purchase flows
-
 ## Storage Enforcement
 
 > You can access the [internal handbook page](https://internal.gitlab.com/handbook/engineering/fulfillment/namespace-storage-enforcement/) for more details about the storage enforcement.
 
-## User cap for groups on SaaS
+## Internal GitLab Duo license requests
 
-On GitLab.com, this feature is now available for all groups. For more information, see [User cap for groups](https://docs.gitlab.com/ee/user/group/manage.html#user-cap-for-groups).
+The [team member license process](/handbook/security/customer-support-operations/docs/team_member_licenses/) handled by Support Operations allows for generation of a legacy license file for team members looking to test or use GitLab Premium or Ultimate on a Self-managed instance. This license type is not compatible with GitLab Duo.
 
-## Experience for customers that purchased through a reseller
-
-As of 2023-06-28, customers who have purchased a GitLab subscription through an authorized reseller (including GCP and AWS marketplaces) have access to the Customers Portal.
-
-- [Customer documentation in GitLab Docs](https://docs.gitlab.com/ee/subscriptions/customers_portal.html#customers-that-purchased-through-a-reseller)
-- [Internal video demo](https://youtu.be/LVhG8JzD8oY)
-- [Related epic](https://gitlab.com/groups/gitlab-org/-/epics/8941)
-
-Please keep in mind:
-
-- Customers do not have access to the invoices, because those are owned by the reseller.
-- Resellers do not have access to the Customers Portal or to their customers' accounts.
+- For testing of GitLab Duo, a staging cloud license can be provided to team members. Please submit a request in the Slack channel [#g_provision](https://gitlab.enterprise.slack.com/archives/C01BPM66KNE).
+- In specific situations only, if a production cloud license is required for testing GitLab Duo, a $0 subscription may be created. Please reach out to the Order Management team to discuss in the Slack channel [#sales-support](https://gitlab.enterprise.slack.com/archives/CNLBL40H4).
+- Please note that legacy licenses are valid until expiration but a cloud license will require active staging or production data within Zuora and CustomersDot. If you have lost access during a staging refresh, please reach out in #g_provision.
 
 ## Temporary renewal extensions
 
-*Last updated on 2024-09-20*
-
-Temporary extensions for **Self-Managed** & **SaaS** renewals are now generally available for eligible renewal opportunities
-
-In the event that a renewal process takes longer then intended (e.g. customer takes longer than average to sign renewal deal), customers run into a problem when their license expires at the subscription term end and they lose complete access to their GitLab instance (Self-managed or SaaS).
-
-Temporary Renewal Extension is an internal feature built in SFDC, and is accessible from a Renewal Opportunity. It enables any Sales Rep to generate the extension on their own, without contacting Support. Extension can be generated 1-15 days before subscription end date or 1-13 days after subscription end date, with a default expiration date of 21 days after subscription end date (followed by the [grace period of 14 days for SaaS extensions only](https://docs.gitlab.com/ee/subscriptions/self_managed/#subscription-expiry)).
+Sales Rep can generate a temporary extension via SFDC for one of the approved reasons. Extension can be generated 1-15 days before subscription end date or 1-13 days after subscription end date, with a default expiration date of 21 days after subscription end date (followed by the [grace period of 14 days for SaaS extensions only](https://docs.gitlab.com/subscriptions/self_managed/#subscription-expiry)).
 
 Please note for Self Managed extensions:
 
@@ -119,7 +91,7 @@ The process of creating the temporary renewal extension from SFDC is also descri
    1. For SaaS, the new temporary extension (once effective) is visible on the gitlab.com group billing page.
    1. An email is sent to the customer with the subject line `[GitLab Transactions] GitLab Temporary Renewal Extension`. For self-managed, a license key is included in the email.
       - This email is also sent to the Revenue Team, as well as copied to SFDC and displayed under Contact Activity.
-   1. `Access temporarily extended until YYYY-MM-DD` badge is displayed on the related subscription in the [Customers Portal](https://docs.gitlab.com/ee/subscriptions/customers_portal.html).
+   1. `Access temporarily extended until YYYY-MM-DD` badge is displayed on the related subscription in the [Customers Portal](https://docs.gitlab.com/subscriptions/customers_portal/).
 
 ### Viewing and using the extension
 
@@ -127,7 +99,7 @@ Once the temporary renewal extension is created, the evidence of it can be seen 
 
 - SFDC Renewal Opportunity has `Temporary License Extension End Date` field populated with a date when the extension expires.
 - [CustomersDot Admin > Temporary Extensions](https://customers.gitlab.com/admin/temporary_extension_history) page lists all of the temporary extensions.
-- Customer can see the `Access temporarily extended until YYYY-MM-DD` badge on the related subscription in the [Customers Portal](https://docs.gitlab.com/ee/subscriptions/customers_portal.html).
+- Customer can see the `Access temporarily extended until YYYY-MM-DD` badge on the related subscription in the [Customers Portal](https://docs.gitlab.com/subscriptions/customers_portal/).
   - For self-managed, customer can download the license key and apply it to their instance.
   - For SaaS, the new expiration date is automatically synced to gitlab.com.
 
@@ -170,33 +142,31 @@ List of features managed by the [subscription management group](https://about.gi
 
 ### Subscription Renewal and Auto-Renewal
 
-Customers can renew their SaaS or Self-managed subscriptions using either auto-renewal or manual renewal. By default, subscriptions are set to auto-renew. Customers who are not eligible for auto-renew or do not want to auto-renew their subscription can manually renew their subscription through the `Renew` button on the subscription card in the [Customers Portal](https://customers.gitlab.com/).
+Customers can renew their GitLab.com or self-managed subscriptions through either auto-renewal or manual renewal. By default, subscriptions are set to auto-renew, which means they automatically renew at midnight UTC on the expiration date with no service interruption. If the billing account has `Auto-Pay = Yes`, payment is processed using the default payment method. Otherwise, an invoice is generated and sent to the customer.
+
+Customers who are either ineligible for auto-renewal or prefer not to use it can manually renew their subscription by clicking the **Renew** button on the subscription card in the [Customers Portal](https://customers.gitlab.com/).
 
 #### Auto-Renewal eligibility
-
-As of 2023-01-21, almost all of the subscriptions enrolled in auto-renewal (identified in Zuora as `Subscription.TurnOnAutoRenew = Yes`) will be scheduled for auto-renewal and processed. Certain exceptions exist:
 
 We will not attempt to auto-renew if:
 
 - Self-Managed customer is not on Cloud Licensing
 - Customer is not on QSR
 - Customer is on QSR, but QSR failed and there's overage
-- Customer's credit card is expired
+- Customer's credit card is expired (if billing account has `Auto-Pay = Yes`)
 
 Auto-renewal will fail if:
 
 - Credit card payment failed
-- EoA subscription has more than 25 users
+- GitLab.com subscription is not assigned to a group
 - Another system error that wasn't accounted for previously
 
 Accounts and Subscriptions excluded from auto-renewal:
 
-1. Subscriptions purchased via a Reseller or another Channel partner (where the customer didn't transact with GitLab directly).
-1. Subscriptions for Education, OSS, or Startup (i.e. Community Programs).
-1. Subscriptions with non-standard term (not in 12 month term increments).
-1. Multi-year subscriptions (with term greater than 12 months).
-1. Subscriptions with multiple (same) rate plans. This is a temporary measure until [this epic](https://gitlab.com/groups/gitlab-org/-/epics/11916) is done.
-1. Subscriptions with GitLab Duo Pro, GitLab Duo Enterprise, or Enterprise Agile Planning products. This is a temporary measure until [this epic](https://gitlab.com/groups/gitlab-org/-/epics/11869) is done.
+1. Subscriptions purchased through a Reseller or another Channel partner (where the customer didn't transact with GitLab directly).
+1. Subscriptions for Education, OSS, or Startup (Community Programs).
+1. Subscriptions with non-standard term (not a 12-month term).
+1. Subscriptions with an Enterprise Agile Planning product.
 1. Accounts with the following settings in Zuora:
    1. `Account.PO Required = Yes` (customer notifies GitLab they have a "no PO, no Pay policy", booking requirement and pre-billing).
    1. `Account.Portal Required = Yes` (customer notifies GitLab that they require invoices to be manually uploaded to a billing portal, and includes non-PO, PO, contract, or SOW).
@@ -207,20 +177,20 @@ There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnAuto
 
 #### GitLab Docs for SaaS (public)
 
-- [Preparing for renewal](https://docs.gitlab.com/ee/subscriptions/gitlab_com/index.html#prepare-for-renewal-by-reviewing-your-account)
-- [Renewing a subscription](https://docs.gitlab.com/ee/subscriptions/gitlab_com/index.html#renew-or-change-a-gitlab-saas-subscription)
-- [Automatic subscription renewal](https://docs.gitlab.com/ee/subscriptions/gitlab_com/#automatic-subscription-renewal)
+- [Preparing for renewal](https://docs.gitlab.com/subscriptions/gitlab_com/#prepare-for-renewal-by-reviewing-your-account)
+- [Renewing a subscription](https://docs.gitlab.com/subscriptions/gitlab_com/#renew-or-change-a-gitlab-saas-subscription)
+- [Automatic subscription renewal](https://docs.gitlab.com/subscriptions/gitlab_com/#automatic-subscription-renewal)
 
 #### GitLab Docs for Self-managed (public)
 
-- [Preparing for renewal](https://docs.gitlab.com/ee/subscriptions/self_managed/#prepare-for-renewal-by-reviewing-your-account)
-- [Renewing a subscription](https://docs.gitlab.com/ee/subscriptions/self_managed/#renew-subscription-manually)
-- [Automatic subscription renewal](https://docs.gitlab.com/ee/subscriptions/self_managed/#automatic-subscription-renewal)
+- [Preparing for renewal](https://docs.gitlab.com/subscriptions/self_managed/#prepare-for-renewal-by-reviewing-your-account)
+- [Renewing a subscription](https://docs.gitlab.com/subscriptions/self_managed/#renew-subscription-manually)
+- [Automatic subscription renewal](https://docs.gitlab.com/subscriptions/self_managed/#automatic-subscription-renewal)
 
 #### Other public docs
 
 - [Auto-renewals FAQ](https://about.gitlab.com/pricing/faq-improved-billing-and-subscription-management/#auto-renewals)
-- [Community programs renewal workflow](/handbook/marketing/developer-relations/community-programs/automated-community-programs/#renewal)
+- [Community programs renewal workflow](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#renewal)
 
 #### Developer docs
 
@@ -233,31 +203,23 @@ There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnAuto
 
 #### Related terminology
 
-- [QSR](https://docs.gitlab.com/ee/subscriptions/quarterly_reconciliation.html)
-- [True-up](https://docs.gitlab.com/ee/subscriptions/quarterly_reconciliation.html)
-- [Seat usage](https://docs.gitlab.com/ee/subscriptions/gitlab_com/index.html#how-seat-usage-is-determined)
-- [Seats owed](https://docs.gitlab.com/ee/subscriptions/gitlab_com/index.html#seats-owed)
+- [QSR](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/)
+- [True-up](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/)
+- [Seat usage](https://docs.gitlab.com/subscriptions/gitlab_com/#how-seat-usage-is-determined)
+- [Seats owed](https://docs.gitlab.com/subscriptions/gitlab_com/#seats-owed)
 
 #### Quarterly Subscription Reconciliation (QSR)
 
-With QSR, paying for the seat overages is easy to understand, saves precious time, and results in a fairer billing model for our customers. SaaS and Self-Managed customers have their seat usage reviewed on quarterly basis, and receive an invoice for any overages. Some customers may choose to opt out of QSR (via Contract amendment), in which case they will default to the existing Annual true-up process. Using operational data around seat utilization, we aim to automate as much as possible for the seat overage billing process. This allow us to:
-
-1. Drive sales efficiency at renewal: minimize the friction at renewal of dealing with seat overages. For smaller accounts, this is the foundation for fully automated renewals, which completely frees up sales capacity to focus on larger accounts.
-2. Improved customer satisfaction: quarterly reconciliation reduces customer billing surprises and also helps reduce customer costs for users added later into the annual term.
+See [public QSR documentation](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/).
 
 ##### QSR eligibility
 
-Accounts and Subscriptions excluded from QSR:
+In addition to [documented elibiligy cases](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#quarterly-reconciliation-eligibility), we exclude from QSRs any subscription where the Account has any of the following settings in Zuora:
 
-1. Subscriptions purchased via a Reseller or another Channel partner (where the customer didn't transact with GitLab directly).
-2. Subscriptions for Education, OSS, or Startup (i.e. Community Programs).
-3. Subscriptions with non-standard term (not in 12 month term increments).
-4. Multi-year subscriptions (with term greater than 12 months). This is a temporary measure until [this epic](https://gitlab.com/groups/gitlab-org/-/epics/9591) is done.
-5. Accounts with the following settings in Zuora:
-   1. `Account.PO Required = Yes` (customer notifies GitLab they have a "no PO, no Pay policy", booking requirement and pre-billing).
-   2. `Account.Portal Required = Yes` (customer notifies GitLab that they require invoices to be manually uploaded to a billing portal, and includes non-PO, PO, contract, or SOW).
-   3. `Account.Support Hold = Yes` (customers are placed on support hold when accounts become >90 days past due without payment commitment).
-   4. `Account.Credit Hold = Yes` (customers are placed on credit hold when any balance is written off to bad debt)
+1. `Account.PO Required = Yes` (customer notifies GitLab they have a "no PO, no Pay policy", booking requirement and pre-billing).
+2. `Account.Portal Required = Yes` (customer notifies GitLab that they require invoices to be manually uploaded to a billing portal, and includes non-PO, PO, contract, or SOW).
+3. `Account.Support Hold = Yes` (customers are placed on support hold when accounts become >90 days past due without payment commitment).
+4. `Account.Credit Hold = Yes` (customers are placed on credit hold when any balance is written off to bad debt)
 
 There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnSeatReconciliation__c` to No for the use cases listed above.
 
@@ -266,12 +228,9 @@ There's an automated process (Zuora Workflow) that sets `Subscription.TurnOnSeat
 1. When a new subscription is purchased or an existing subscription renewed, it is opted into Quarterly Reconciliation.
    1. `Subscription.TurnOnSeatReconciliation__c` variable is set to Yes.
    2. `Subscription.ContractSeatReconciliation__c` variable is set to Yes.
-2. Usage data is gathered daily
-   1. SaaS: Usage data is collected directly from GitLab.com using the namespace API.
-   2. Self-Managed: Data is gathered via Cloud Licensing.
-3. Seven days prior to reconciliation, an alert displayed to the customer informing them of the overage and a process to be taken place ([SaaS](https://gitlab.com/gitlab-org/gitlab/-/issues/215187/), [Self-Managed](https://gitlab.com/gitlab-org/gitlab/-/issues/332041)).
-4. 3 / 6 / 9 months after Subscription Start Date, an automated reconciliation occurs. Any overage incurred during Q4 is forgiven.
-5. 12 months after Subscription Start Date - [renewal occurs](#subscription-renewal-and-auto-renewal).
+2. Usage data is gathered daily via Cloud Licensing (SM/Dedicated) of the namespace API (gitlab.com)
+
+Other details available in [QSR invoicing and payment docs](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/#quarterly-invoicing-and-payment).
 
 **How individual automated reconciliation works:**
 
@@ -325,7 +284,7 @@ As of 2023-05-22, SFDC Opportunities created for QSR have 2 new fields populated
 
 ##### Additional documentation
 
-- [Customer-facing documentation](https://docs.gitlab.com/ee/subscriptions/quarterly_reconciliation.html)
+- [Customer-facing documentation](https://docs.gitlab.com/subscriptions/quarterly_reconciliation/)
 - [Finance team's documentation about QSR refunds and escalations](https://gitlab.com/gitlab-com/Finance-Division/finance/-/wikis/WIP%20Quarterly%20Subscription%20Reconciliation%20Escalation#quarterly-subscription-reconciliation-process-post-billing)
 - [Process illustrations](https://gitlab.com/groups/gitlab-org/-/epics/5560#illustration)
 
@@ -335,7 +294,7 @@ As of 2023-05-22, SFDC Opportunities created for QSR have 2 new fields populated
 
 ## CustomersDot Admin Panel
 
-The target audience is the internal GitLab team, and covers the [admin panel](https://customers.gitlab.com/admin/) of the [Customers Portal](https://customers.gitlab.com). Customers or subscription managers should refer to the [Customers](https://docs.gitlab.com/ee/subscriptions/) section of GitLab's user documentation for help in using the portal, or the [licensing FAQ](https://about.gitlab.com/pricing/licensing-faq/) for questions on subscriptions such as how users are counted.
+The target audience is the internal GitLab team, and covers the [admin panel](https://customers.gitlab.com/admin/) of the [Customers Portal](https://customers.gitlab.com). Customers or subscription managers should refer to the [Customers](https://docs.gitlab.com/subscriptions/) section of GitLab's user documentation for help in using the portal, or the [licensing FAQ](https://about.gitlab.com/pricing/licensing-faq/) for questions on subscriptions such as how users are counted.
 
 ### Log in
 
@@ -378,7 +337,7 @@ If you want to update the physical address of the customer or other details, you
 
 1. In the  desired customer's detail view, click on `Impersonate`.
 1. You are now get redirected to impersonate the user.
-1. Follow the [user documentation on updating details](https://docs.gitlab.com/ee/subscriptions/#change-your-personal-details).
+1. Follow the [user documentation on updating details](https://docs.gitlab.com/subscriptions/#change-your-personal-details).
 
 #### Deactivate login for a customer
 
@@ -632,7 +591,7 @@ This [video tutorial](https://gitlab.edcast.com/insights/card-e7589a95-0229-4d20
 
 ### License Seat Links
 
-The `License seat links` page in CustomersDot provides visibility into current usage and version data for Self Managed customers on [Cloud Licensing](https://about.gitlab.com/pricing/licensing-faq/cloud-licensing/) or [Offline Cloud Licensing](https://about.gitlab.com/pricing/licensing-faq/cloud-licensing/#offline-cloud-licensing). One record is created for each data sync, representing point-in-time data that can help to show changes in usage over time or the date that a customer exceeded a certain seat count. For Cloud License enabled customers, a record will be created once per day as part of [License Sync](https://docs.gitlab.com/ee/subscriptions/self_managed/#subscription-data-synchronization). For Offline License enabled customers, a record is created whenever the customer manually submits their usage data to GitLab, which is requested at a cadence of once per month.
+The `License seat links` page in CustomersDot provides visibility into current usage and version data for Self Managed customers on [Cloud Licensing](https://about.gitlab.com/pricing/licensing-faq/cloud-licensing/) or [Offline Cloud Licensing](https://about.gitlab.com/pricing/licensing-faq/cloud-licensing/#offline-cloud-licensing). One record is created for each data sync, representing point-in-time data that can help to show changes in usage over time or the date that a customer exceeded a certain seat count. For Cloud License enabled customers, a record will be created once per day as part of [License Sync](https://docs.gitlab.com/subscriptions/self_managed/#subscription-data-synchronization). For Offline License enabled customers, a record is created whenever the customer manually submits their usage data to GitLab, which is requested at a cadence of once per month.
 
 On this page, you can search by `Company`, `Subscription name`, or `Hostname` to see all license usage for a specific customer. The following metrics are reported with each sync:
 
@@ -684,8 +643,175 @@ It is important to know who received the license for further troubleshooting as 
 
 ##### References
 
-- [Troubleshooting: Licenses](/handbook/business-technology/enterprise-applications/quote-to-cash/troubleshooting/#licenses)
-- [Changing License Owner (Contact Support)](/handbook/business-technology/enterprise-applications/quote-to-cash/troubleshooting/#how-do-i-change-the-license-owner-for-self-managed-instances-with-licensegitlab)
+- [Troubleshooting: Licenses](/handbook/business-technology/enterprise-applications/entapps-crm/quote-to-cash/troubleshooting/#licenses)
+- [Changing License Owner (Contact Support)](/handbook/business-technology/enterprise-applications/entapps-crm/quote-to-cash/troubleshooting/#how-do-i-change-the-license-owner-for-self-managed-instances-with-licensegitlab)
+
+## Fulfillment Support Admin Tooling
+
+*Last updated: May 21, 2025*
+
+### Overview
+
+This document describes the Support Admin features that have been migrated from [mechanizer](https://gitlab.com/gitlab-com/support/toolbox/mechanizer) to the CustomersDot admin dashboard. These tools provide essential functionality for the Support Licensing & Renewals (L&R) team.
+
+**Current Status**: Migration is nearly complete, with the final function ([extend soon-to-expire SaaS subscriptions](https://gitlab.com/groups/gitlab-org/-/epics/17745)) being implemented in production.
+
+- For detailed information on the phased migration approach, see [Epic #14169](https://gitlab.com/groups/gitlab-org/-/epics/14169)
+
+### Access Requirements
+
+The Support Admin features are currently limited to select members of the L&R support team, with plans to expand access.
+
+#### Required Permissions
+
+To access these functions, you need to be part of the following Google group:
+
+- **Production environment**: `okta-cdot-prod-support-admins`
+- **Staging environment**: `okta-cdot-stg-support-admins`
+
+#### How to Request Access
+
+1. Submit an [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=role_support-CDot-full-access-request-template)
+2. Select template `role_support-CDot-full-access-request-template` (above link auto-applies the template)
+3. Obtain approval from Support team managers
+4. Obtain approval from Fulfillment team managers (`@jameslopez` / `@rhardarson` / `@dzubova`)
+5. For access to Production, please add yourself to `okta-cdot-stg-support-admins` Google group, and `okta-cdot-prod-support-admins` for access to Staging
+
+**Note**: With the Support role, admins will get access to edit and extend SaaS trials, create self-managed emergency licenses and perform various controls on SaaS paid namespaces as listed in the section below.
+Customer and License write access is not required to use the Support admin functionalities. The admins will get read-only access to other resources, by default.
+
+### Feature Navigation
+
+All Support Admin features are accessible via the **Support** menu in the CustomersDot admin interface:
+
+- Production: https://customers.gitlab.com/admins/sign_in
+- Staging: https://customers.staging.gitlab.com/admins/sign_in
+
+### Available Features
+
+#### 1. Trial Management (SaaS)
+
+Location: `Support` → `Trial changes (SaaS)`
+
+This feature replaces the UpdateGitlabplan function in Mechanizer for .com trials and supports:
+
+1. Editing plan type and expiration date for active/expired trials
+2. Canceling active trial plans
+
+##### Edit a SaaS Trial
+
+1. Click the pencil icon to open the edit view for a trial
+2. Modify the trial end date (if applicable)
+3. Select a different trial type from the dropdown list (if applicable)
+4. Enter the Zendesk ticket link
+5. Click 'Save'
+
+##### Cancel a SaaS Trial
+
+1. Click the no-entry icon to open the cancel view for a trial
+2. Enter the Zendesk ticket link
+3. Click 'Confirm'
+
+#### 2. Self-Managed Trial Licenses
+
+Location: `Support` → `Trials for SM`
+
+This feature replaces the Emergency license function in Mechanizer for SM trials.
+
+##### Generate a Self-Managed Legacy Trial License
+
+1. Click on the `Add new License` tab
+2. Enter the required details:
+    - User email
+    - User count
+    - Start date
+    - End date
+    - Zendesk ticket link
+3. Click 'Save'
+4. An email containing the legacy license will be sent to the provided email address
+
+#### 3. Namespace Controls
+
+Location: `Support` → `Namespace controls (SaaS)`
+
+This section provides various namespace management features:
+
+##### 3.1 Set Extra CI Minutes
+
+**Purpose**: Set a specific number of extra shared runners CI minutes for a GitLab namespace
+
+**Important**: The value entered will be the new total, not added to the existing value
+
+**Steps:**
+
+1. Select `Set extra CI minutes` tab
+2. Enter Namespace ID or Path
+3. Enter the new total for extra minutes
+4. Enter the Zendesk ticket link
+5. Click 'Submit'
+
+##### 3.2 Set Additional Storage
+
+**Purpose**: Set additional storage capacity for a GitLab namespace
+
+**Steps:**
+
+1. Select `Set additional storage` tab
+2. Enter Namespace ID or Path
+3. Enter the additional storage in MiB
+4. Enter the Zendesk ticket link
+5. Click 'Submit'
+
+##### 3.3 Clear Subscription
+
+**Purpose**: Unlink a subscription from its namespace and downgrade the namespace to Free tier
+
+**Steps:**
+
+1. Select `Clear subscription` tab
+2. Enter Zuora Subscription ID or Name
+3. Enter the Zendesk ticket link
+4. Click 'Submit'
+
+##### 3.4 Force Re-associate
+
+**Purpose**: Re-associate a subscription with a different namespace (the previous namespace will be downgraded to Free tier)
+
+**Steps:**
+
+1. Select `Force re-associate` tab
+2. Enter target Namespace ID or Path
+3. Enter Zuora Subscription ID or Name
+4. Enter the Zendesk ticket link
+5. Click 'Submit'
+
+##### 3.5 Reset Max Seats
+
+**Purpose**: Reset the maximum seat count for a namespace
+
+**Steps:**
+
+1. Select `Reset max seats` tab
+2. Enter Namespace ID or Path
+3. Enter new maximum seat count
+4. Enter the Zendesk ticket link
+5. Click 'Submit'
+
+##### 3.6 Extend Subscription
+
+**Purpose**: Temporarily extend soon-to-expire subscriptions
+
+**Current Limitation**: If the namespace has been associated with a trial, you'll be redirected to extend the trial to provision a temporary extension
+
+**Future Development**: Support for extending subscriptions for namespaces without previous trials is being implemented in [Issue #12874](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/12874)
+
+### Future improvements / Bug fixes
+
+For future improvements or bug fixes, please create issues in [CustomersDot project](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/new), and tag the appropriate team:
+
+1. Trial, license & namespace tooling > Provision
+2. Consumables & max seat tooling > Utilization
+3. Billing account/contact & QSR tooling > Subscription management
 
 ## Action plan for Fulfillment-impacting bugs
 
@@ -719,13 +845,13 @@ The following individuals should be looped into the issue, depending on the impa
 
 **What type of connection does the GitLab instance require to activate Cloud Licensing?**
 
-The instance would need to have a 443 port connection to customers.gitlab.com in order to activate. This is also used for license synchronization as outlined in [our documentation here](https://docs.gitlab.com/ee/subscriptions/self_managed/#subscription-data-synchronization).
+The instance would need to have a 443 port connection to customers.gitlab.com in order to activate. This is also used for license synchronization as outlined in [our documentation here](https://docs.gitlab.com/subscriptions/self_managed/#subscription-data-synchronization).
 
 ### Data collection
 
 **Can customers opt out of telemetry or sharing license sync data?**
 
-The data transmitted with Cloud License is covered in [this documentation](https://docs.gitlab.com/ee/subscriptions/self_managed/#license-sync). In short, it's aggregate user counts and some license metadata. This data is required for Cloud Licensing. It's intended to only include necessary data to support our needs for administering a license, supporting future renewals, supporting add-ons, and any seat reconciliations.
+The data transmitted with Cloud License is covered in [this documentation](https://docs.gitlab.com/subscriptions/self_managed/#license-sync). In short, it's aggregate user counts and some license metadata. This data is required for Cloud Licensing. It's intended to only include necessary data to support our needs for administering a license, supporting future renewals, supporting add-ons, and any seat reconciliations.
 
 You can look at sample code that generates the counts by searching for `subscription` events in [metrics.gitlab.com](https://metrics.gitlab.com/).
 
@@ -734,7 +860,7 @@ You can look at sample code that generates the counts by searching for `subscrip
 Our [service usage data](/handbook/legal/privacy/customer-product-usage-information/) primarily aggregate counts from your instance (e.g. counts of issues or MRs) and is sent to GitLab on a weekly (or slower) cadence.
 
 1. Operational Data: This is the data that is tied to your subscription account/license. Our goal with this data is to capture aggregate counts to help the GitLab Customer Success and Sales teams help customers better adopt GitLab and get value out of their investment. Those counters can be viewed on metrics.gitlab.com by searching for "operational" and looking for the operational category. These operational events are agnostic of how you've activated your instance.
-2. Optional Data: [Optional Data](https://metrics.gitlab.com/?q=optional) is a similar type of metric (aggregate counts) but a much larger set than the Operational metrics. This is configured/opted-out by you, in your instance, and has nothing to do with your subscription. If you choose to share that data our Product teams would appreciate the insights to understand where to invest R&D resources to continue to mature our platform. Otherwise, you can ignore for your renewal and follow the opt-out steps documented [here](https://docs.gitlab.com/ee/development/internal_analytics/service_ping/#disable-service-ping).
+2. Optional Data: [Optional Data](https://metrics.gitlab.com/?q=optional) is a similar type of metric (aggregate counts) but a much larger set than the Operational metrics. This is configured/opted-out by you, in your instance, and has nothing to do with your subscription. If you choose to share that data our Product teams would appreciate the insights to understand where to invest R&D resources to continue to mature our platform. Otherwise, you can ignore for your renewal and follow the opt-out steps documented [here](https://docs.gitlab.com/development/internal_analytics/service_ping/#disable-service-ping).
 
 **Can a customer send subscription data ad-hoc, while keeping their GitLab instance airgapped/not connected to the internet?**
 
@@ -882,43 +1008,3 @@ Reviewing OKRs:
 Finalizing and closing OKRs:
 
 At the end of the quarter, stage leaders score the OKRs and leave a comment in the top level objective summarizing it. ([FY25 Q1 example](https://gitlab.com/gitlab-com/gitlab-OKRs/-/work_items/5573#note_1883160327)). This final step is critical since it helps us reflect and hold ourselves accountable, as well as celebrate what we accomplished which otherwise often goes unnoticed. We cross-post this last update to Slack for more visibility in our #s_fulfillment_fyi channel.
-
-### Common Provisioning Bugs
-
-This section outlines top provisioning bugs and when they were resolved or are expected to be fixed. You can also refer to the `group::provision` [bug board](https://gitlab.com/groups/gitlab-org/-/boards/5164901?label_name[]=group%3A%3Aprovision&label_name[]=type%3A%3Abug) for a quick view of planned bug work by milestone.
-
-#### Resolved Bugs
-
-| SM or GitLab.com? |  Category    | Description of Bug         | Related Issue Link(s) |  Version Resolved |
-|---------|--------------|----------|--------------------------------|--------------------|
-| GitLab.com | Add-on Provisioning | Sales assisted Compute Minute purchases not being provisioned. | [7737](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/7737) `severity::4` | 16.8 |
-| GitLab.com | Deprovisioning | Paid features are not deprovisioned upon transfer to subgroup. | [351780](https://gitlab.com/gitlab-org/gitlab/-/issues/351780) `severity::4` | 16.7 |
-| GitLab.com | Add-on Provisioning | Purchased CI Minutes are not synced to instance. | [6340](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/6340) `severity::2` | 16.5 |
-| GitLab.com | Subscription Cancellations | Scheduled subscription cancellation downgrades namespace directly. | [6153](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/6153) | 16.2 |
-| GitLab.com | Deprovisioning | SaaS subscriptions can be deprovisioned if within grace period with add-on refunded. | [4777](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/4777) | 16.0 |
-| Self Managed | Cloud Licensing | Multi year cloud license was generated with conflicting trueup_from/to and previous_user_count values. | [5520](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/5520) |  16.0 |
-| Self Managed | Cloud Licensing | Self Managed instance generating new cloud license each sync. | [5041](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/5041)  | 15.10 |
-| Self Managed | Cloud Licensing | Self Managed instance activations created even when the activation fails. | [5232](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/5232) | 15.10 |
-| Self Managed | Legacy Licenses | Licenses generated during years 2 or 3 of a MY legacy subscription have expired dates. | [3421](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/3421) |  15.10 |
-| Self Managed | Cloud Licensing | Cloud License activation failure when future dated renewal and past subscription trueups. | [4874](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/4874) | 15.10 |
-| Both | True-Ups | True-up validation fails when no previous_users_count is present. | [361345](https://gitlab.com/gitlab-org/gitlab/-/issues/361345) |  15.9 |
-| Self Managed | Cloud Licensing | CustomersDot Admin Cloud Activations tab lists multiple activation codes when zuora_id is blank. | [4580](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/4580) |  15.9 |
-| GitLab.com | Add-Ons Provisioning | GitLab group storage quota is overwritten by the last syncd Zuora subscription's storage. | [4687](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/4687) | 15.8 |
-| GitLab.com | SaaS Provisioning | SaaS subscriptions with multiple product line items do not provision seats correctly. | [3956](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/3956) | 15.8 |
-| Self Managed | Cloud Licensing | License sync does now work with IPv4. | [354839](https://gitlab.com/gitlab-org/gitlab/-/issues/354839) | 15.7 |
-| Self Managed | Cloud Licensing  |  Multi-year subscription licenses have incorrect term dates (already expired license, 1-year only term). | [4815](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/4815), [3421](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/3421), [4816](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/4816) | 15.7 |
-| Self Managed | Offline Cloud Licensing | Some mime types are not supported when a customer emails their offline usage file. | [4812](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/4812) | 15.6 |
-| Self Managed | Cloud Licensing | Cloud license valid from dates show prior year's term after applying new subscription. | [3651](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/3651) | 15.5 |
-| Both | Banners | Subscription expiration alert is still shown after customer activates renewal subscription. | [372119](https://gitlab.com/gitlab-org/gitlab/-/issues/372119), [4507](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/4507) | 15.5 |
-| Self Managed | License Creation | Using Optional "Customer" field causes licenses to generate using customer portal data instead of details entered. | [3566](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/3566) | 15.5 |
-| Both | License Display | License overview shows 'Expired: Never' for expired licenses. | [372230](https://gitlab.com/gitlab-org/gitlab/-/issues/372230) | 15.5 |
-| Self Managed | Cloud Licensing | Activation error messages do not indicate the problem accurately. | [355794](https://gitlab.com/gitlab-org/gitlab/-/issues/355794) | 15.4 |
-| Self Managed | Cloud Licensing | Some customers are not receiving activation codes in welcome mailer. | [4741](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/4741), [4599](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/4599) | 15.4 |
-|  Both       | User Count | Previous user count is incorrect when changing products and seat count during renewal. | [3346](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/3346) | 15.3 |
-|  Both       | Provisioning | After applying a license, a restart is required | [377489](https://gitlab.com/gitlab-org/gitlab/-/issues/377489),[388063](https://gitlab.com/gitlab-org/gitlab/-/issues/388063) | 15.4.3 |
-
-#### Open Bugs
-
-| SM or GitLab.com? | Category    | Description of Bug         | Related Issue Link(s) |  Priority | Expected Release |
-|---------------|------------|--------------------------------|--------------------|--------------|-------------|
-| GitLab.com | Compute minutes not provisioned when effective date is before created date. | [7565](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/7565) | `severity::3` | 17.0 | |

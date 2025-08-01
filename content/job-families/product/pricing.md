@@ -63,7 +63,7 @@ The Pricing Analyst is a [grade 6](/handbook/total-rewards/compensation/compensa
 
 Candidates for this position can expect the hiring process to follow the order below. Please keep in mind that candidates can be declined from the position at any stage of the process.
 
-- Selected candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/interviewing/#screening-call) with one of our Global Recruiters
+- Selected candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/candidate-faq/#screening-call) with one of our Global Recruiters
 - Next, candidates will be invited to schedule an interview with the Principal Pricing Manager
 - Next, candidates will be invited to schedule a deep dive interview with a member of the Data Team
 - Next, candidates will be invited to schedule an interview with the Director of Pricing
@@ -86,11 +86,11 @@ The Senior Pricing Analyst is a [grade 7](/handbook/total-rewards/compensation/c
 
 ### Senior Pricing Manager
 
-The Senior Pricing Manager brings pricing and packaging domain expertise, contributing to the overall success of the monetization strategy of GitLab.  This role reports to the [VP of Product Monetization](//job-families/product/product-management-leadership/#senior-director-of-product-monetization)
+The Senior Pricing Manager brings pricing and packaging domain expertise, contributing to the overall success of the monetization strategy of GitLab.  This role reports to the [VP of Product Monetization](/job-families/product/product-management-leadership/#senior-director-of-product-monetization)
 
 #### Senior Pricing Manager Responsibilities
 
-- Develop and implement effective pricing strategies for our individal product offerings
+- Develop and implement effective pricing strategies for our individual product offerings
 - Analyze market trends, competitor pricing, and customer data to inform pricing decisions
 - Conduct regular pricing reviews to help create plans for optimization
 - Monitor performance of ongoing initiatives and pricing and packaging changes.
@@ -102,8 +102,8 @@ The Senior Pricing Manager brings pricing and packaging domain expertise, contri
 - Experience in financial analysis and modeling
 - Familiarity in pricing research methodologies, such as conjoint, Van Westendorp, and max diff analysis
 - Strong analytical skills with the ability to interpret complex data and provide actionable insights
-- Comfortable working in an environment of ambiguity, driving towards clarity to acheive results
-- Successful track record of maintaing alignment across key cross functional stakeholders
+- Comfortable working in an environment of ambiguity, driving towards clarity to achieve results
+- Successful track record of maintaining alignment across key cross functional stakeholders
 
 #### Senior Pricing Manager Job Grade
 
@@ -113,7 +113,7 @@ The Senior Pricing Manager is a [grade 8](/handbook/total-rewards/compensation/c
 
 Candidates for this position can expect the hiring process to follow the order below. Please keep in mind that candidates can be declined from the position at any stage of the process.
 
-- Selected candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/interviewing/#screening-call) with one of our Global Recruiters
+- Selected candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/candidate-faq/#screening-call) with one of our Global Recruiters
 - Next, candidates will be invited to schedule an interview with a Principal Pricing Manager
 - Next, candidates will be initied to schedule an interview with a member of the Product Organization
 - Next, candidates will be invited to schedule an interview with a member of the Finance Organization
@@ -122,7 +122,7 @@ Candidates for this position can expect the hiring process to follow the order b
 
 ### Principal Pricing Manager
 
-The Principal Pricing Manager role builds upon the Senior Pricing Manager role by bringing additional expertise in pricing and packaging strategies, increased influence over strategic pricing decisions, and leading larger cross functional company wide pricing iniatives. This role reports to the [VP of Product Monetization](/job-families/product/product-management-leadership/#senior-director-of-product-monetization).
+The Principal Pricing Manager role builds upon the Senior Pricing Manager role by bringing additional expertise in pricing and packaging strategies, increased influence over strategic pricing decisions, and leading larger cross functional company wide pricing initiatives. This role reports to the [VP of Product Monetization](/job-families/product/product-management-leadership/#senior-director-of-product-monetization).
 
 #### Principal Pricing Manager Responsibilities
 
@@ -150,7 +150,7 @@ The Principal Pricing Manager is a [grade 9](/handbook/total-rewards/compensatio
 
 Candidates for this position can expect the hiring process to follow the order below. Please keep in mind that candidates can be declined from the position at any stage of the process.
 
-- Selected candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/interviewing/#screening-call) with one of our Global Recruiters
+- Selected candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/candidate-faq/#screening-call) with one of our Global Recruiters
 - Next, candidates will be invited to schedule an interview with the Director of Pricing
 - Next, candidates will be invited to schedule an interview with a leader from the Sales Organization (VP of Sales Ops, VP of Sales or CRO)
 - Next, candidates will be invited to schedule an interview with a leader from the Marketing Organization (Sr. Director of Strategic Marketing or CMO)
@@ -192,7 +192,7 @@ The Director of Pricing is a [grade 10](/handbook/total-rewards/compensation/com
 
 Candidates for this position can expect the hiring process to follow the order below. Please keep in mind that candidates can be declined from the position at any stage of the process.
 
-- Selected candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/interviewing/#screening-call) with one of our Global Recruiters
+- Selected candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/candidate-faq/#screening-call) with one of our Global Recruiters
 - Next, candidates will be invited to schedule an interview with the Sr Director, Product Monetization
 - Next, candidates will be invited to schedule a deep-dive interview with a Principal Pricing Manager
 - Next, candidates will be invited to schedule an interview with the Director of Product, Fulfillment

@@ -1,5 +1,5 @@
 ---
-title: "GitLab People Operations"
+title: "GitLab People Operations Team"
 ---
 
 ## <i class="far fa-paper-plane"></i> Connect with Us
@@ -12,7 +12,7 @@ If you are external to GitLab but have a question for our team be sure to email 
 
 ### Introduction
 
-People Operations is GitLab's centralized team member support model that provides a single point of contact (SPOC) for all people-related questions and requests - taking the guesswork out of finding answers that may not be immediately apparent in the handbook, while creating space for team members to remain productive and focused on what they do best.
+The People Operations team is GitLab's centralized team member support model that provides a single point of contact (SPOC) for all people-related questions and requests - taking the guesswork out of finding answers that may not be immediately apparent in the handbook, while creating space for team members to remain productive and focused on what they do best.
 
 Moving away from a multi-channel support model team members can now route all people-centric questions and requests directly to the People Operations team.
 
@@ -20,9 +20,7 @@ Moving away from a multi-channel support model team members can now route all pe
 
 Team Members are encouraged to reach out to People Operations around any topic that could be considered 'employment related' such as compensation and benefits; leave accruals; onboarding processes; bonus nominations; country hiring; relocations; name changes etc.
 
-People Operations provides team member support for all of the functional areas within the [People Group](/handbook/people-group/) including Total Rewards; Diversity Inclusion and Belonging; People Operations; the People Business Partners and Global Workforce Management.
-
-Additionally our team of generalists are equally able to support queries and requests that are external but in many ways still related to the People Group such as Expense Reporting (Accounts Payable) and Payroll.
+People Operations provides team member support for all of the functional areas within the [People Group](/handbook/people-group/) including Total Rewards; Diversity Inclusion and Belonging; the People Business Partners and Global Workforce Management.
 
 ### Interacting with People Operations
 
@@ -57,9 +55,9 @@ GitLab remains a [Handbook First]({{< ref "handbook-usage#why-handbook-first" >}
 
 #### What to Expect (SLA)
 
-Once a team member has submitted a question or request using HelpLab, they can anticipate acknowledgement in the thread of their case within 24 hours.
+Once a team member has submitted a question or request using HelpLab, they can anticipate acknowledgement of their case within 24 hours.
 
-People Operations rests on a tiered model which categorizes inbound queries and requests according to nature and complexity this in turn should guide the anticipated resolution time unless otherwise specified by the responding generalist.
+People Operations works on a tiered model which categorizes inbound queries and requests according to nature and complexity this in turn should guide the anticipated resolution time unless otherwise specified by the responding generalist.
 
 On occasion team member interactions i.e. ≤ 1% require the direct input of a Subject Matter Expert (SME), calling for complete hand-off to a Center of Expertise (COE) - in such instances the interaction will be categorized as a Tier 03 with the responding generalist initiating the hand-off in a period ≤ 24 hours.
 

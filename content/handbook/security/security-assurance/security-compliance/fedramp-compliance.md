@@ -6,7 +6,7 @@ title: "GitLab FedRAMP Authorization Program"
 
 The Federal Risk and Authorization Management Program (FedRAMP) is a United States government-wide program that standardizes security requirements for the authorization and ongoing cybersecurity of cloud services in accordance with the [FedRAMP Authorization Act](https://www.congress.gov/117/bills/hr7776/BILLS-117hr7776enr.pdf#page=1055), [FISMA](https://www.congress.gov/bill/113th-congress/senate-bill/2521), and [OMB Circular A-130](https://www.cio.gov/policies-and-priorities/circular-a-130/). In short, Federal Agencies are required to procure FedRAMP-authorized cloud services, and cloud service providers are required to be FedRAMP authorized in order to sell to federal agencies and handle their data. [FedRAMP.gov](https://www.fedramp.gov/program-basics/) has more information about the program including the authorization process, the marketplace, and other helpful resources.
 
-FedRAMP authorization has three levels (low, moderate, and high) based upon the sensitivity of the data that is stored, processed, or transmitted in the cloud service. These levels have varying degrees of controls (security requirements) that must be implemented. The controls are selected from [NIST 800-53](https://csrc.nist.gov/Projects/risk-management/sp800-53-controls/release-search#/controls?version=5.1).
+FedRAMP authorization has three levels (low, moderate, and high) based upon the sensitivity of the data that is stored, processed, or transmitted in the cloud service. These levels have varying degrees of controls (security requirements) that must be implemented. The controls are selected from [NIST 800-53](https://csrc.nist.gov/projects/cprt/catalog#/cprt/framework/version/SP_800_53_5_1_1/home).
 
 ## FedRAMP Authorization Process
 
@@ -18,7 +18,7 @@ graph TD
         P(Post-Authorization) --> Q(Ongoing Continuous Monitoring Deliverables)
         P --> R(Annual Assessment)
     end
-    
+
     subgraph Agency Authorization Phase
         I(Agency Review of Security Authorization Package) --> J(SAR Debrief)
         J -->|Remediation| K(Agency Final Review)
@@ -55,6 +55,7 @@ FedRAMP Authorization is very challenging and requires prescriptive security con
 
 - [FIPS 140-2 validated cryptography](https://csrc.nist.gov/projects/cryptographic-module-validation-program) for all data at rest and in transit (to/from/within) the system
 - Vulnerability Scanning of all hosts, web applications, containers, and databases
+- [SCAP](/handbook/security/security-assurance/security-compliance/scap-scanning.md) scanning of host OS and containers for CIS and STIG compliance
 - Remediation of all vulnerabilities within prescribed SLAs and a deviation request process
 - Reporting of vulnerability posture, complete asset inventory, and significant changes to the system or product
 - Timely application of security updates/patches
@@ -78,9 +79,9 @@ FedRAMP has similarities with other security compliance "certifications" in that
 
 Let's look at some examples: TO BE DEVELOPED
 
-## How do FedRAMP authorized infrastructure-as-a-service (IaaS) providers fit in? Is it enough to host our system there?
+## How do FedRAMP authorized IaaS providers fit in? Is it enough to host our system there?
 
-SaaS offerings can inherit (partially or fully) some of the required controls from a FedRAMP authorized IaaS provider. These are typically limited to physical and environmental controls, physical media protection, and local maintenance controls. It is possible to transfer additional responsibility for control implementation by leveraging other managed services from the IaaS providers (such as database-as-a-service, serverless compute, managed security services, etc.) however even these will only partially fulfill the full set of requirements. The vast majority of the requirements must still be implemented by the SaaS provider and cannot be inherited.
+SaaS offerings can inherit (partially or fully) some of the required controls from a FedRAMP authorized infrastructure-as-a-service (IaaS) provider. These are typically limited to physical and environmental controls, physical media protection, and local maintenance controls. It is possible to transfer additional responsibility for control implementation by leveraging other managed services from the IaaS providers (such as database-as-a-service, serverless compute, managed security services, etc.) however even these will only partially fulfill the full set of requirements. The vast majority of the requirements must still be implemented by the SaaS provider and cannot be inherited.
 
 ## Who to contact
 

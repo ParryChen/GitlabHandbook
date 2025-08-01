@@ -8,7 +8,7 @@ The Production Readiness Review is a process that helps identify the reliability
 It loosely follows the [production readiness review](https://sre.google/sre-book/evolving-sre-engagement-model/) from the SRE book.
 
 The goal of the readiness review is to make sure we have enough documentation, observability, and reliability for the feature, change, or service to run at GitLab.com production scale.
-The readiness review process should be started as early as possible as features progress through our [product maturity levels](https://docs.gitlab.com/ee/policy/experiment-beta-support.html).
+The readiness review process should be started as early as possible as features progress through our [product maturity levels](https://docs.gitlab.com/ee/policy/development_stages_support.html).
 
 **Completing a readiness review doesn't necessarily mean that the Infrastructure teams will take over on-call responsibilities or ownership from the service team. If required, this should be discussed in the merge request.**
 
@@ -16,7 +16,7 @@ This review is meant to facilitate collaboration between Service Owners, Securit
 The review document will serve as a snapshot of what is being deployed and the discussions that surround it.
 It is not intended to be constantly updated.
 
-The **readiness review MR** will go through a single review for every [maturity level](https://docs.gitlab.com/ee/policy/experiment-beta-support.html).
+The **readiness review MR** will go through a single review for every [maturity level](https://docs.gitlab.com/ee/policy/development_stages_support.html).
 We require an MR because it allows for inline comments, threaded discussions and explicit approval.
 Once an MR has been approved by the stakeholders and merged it is considered approved for corresponding level.
 
@@ -26,17 +26,36 @@ The **readiness review issue** is used to coordinate among stakeholders who will
 |--------------|-------------|
 | [Readiness Planning Board](https://gitlab.com/gitlab-com/gl-infra/readiness/-/boards/7418781) | [Readiness Status Board](https://gitlab.com/gitlab-com/gl-infra/readiness/-/boards/5177836) |
 | Readiness currently being prepared. | Readiness actively in review. |
-| ![Triage](../../team/scalability/img/label-triage.png)    <br/>![Proposal](../../team/scalability/img/label-proposal.png) <br/>![Ready](../../team/scalability/img/label-ready.png) | ![Ready](../../team/scalability/img/label-ready.png) <br/>![In Progress](../../team/scalability/img/label-in_progress.png) <br/>![Stalled](../../team/scalability/img/label-stalled.png) <br/>![Blocked](../../team/scalability/img/label-blocked.png) <br/>![Cancelled](../../team/scalability/img/label-cancelled.png) <br/>![Done](../../team/scalability/img/label-done.png)|
+| ![Triage](/images/engineering/infrastructure/team/scalability/project-management/label-triage.png)    <br/>![Proposal](/images/engineering/infrastructure/team/scalability/project-management/label-proposal.png) <br/>![Ready](/images/engineering/infrastructure/team/scalability/project-management/label-ready.png) | ![Ready](/images/engineering/infrastructure/team/scalability/project-management/label-ready.png) <br/>![In Progress](/images/engineering/infrastructure/team/scalability/project-management/label-in_progress.png) <br/>![Stalled](/images/engineering/infrastructure/team/scalability/project-management/label-stalled.png) <br/>![Blocked](/images/engineering/infrastructure/team/scalability/project-management/label-blocked.png) <br/>![Cancelled](/images/engineering/infrastructure/team/scalability/project-management/label-cancelled.png) <br/>![Done](/images/engineering/infrastructure/team/scalability/project-management/label-done.png)|
 
 ## Criteria for starting a Production Readiness Review
 
-Production Readiness should start as early as possible and is required for all [product maturity levels](https://docs.gitlab.com/ee/policy/experiment-beta-support.html) that meet any of the following criteria:
+Production Readiness should start as early as possible and is required for all [product maturity levels](https://docs.gitlab.com/ee/policy/development_stages_support.html) that meet any of the following criteria:
 
 - New infrastructure components, or significant changes to existing components that have dependencies on the GitLab application.
 - Changes to our application architecture that change how the infrastructure scales, or how data is processed or stored.
 - New services or changes to existing services that will factor into the availability of the GitLab application.
 
 If none of the above criteria is met, it will be unlikely that a Production Readiness review is necessary.
+
+## Paved Path to Production Readiness
+
+For teams introducing new infrastructure components that cannot use [Runway](https://docs.runway.gitlab.com/),
+the [Component Ownership Model](component-ownership-model.md) provides an opinionated paved path that significantly accelerates the Production Readiness process.
+The Component Ownership Model is not an alternative to the Production Readiness process, but offers a faster smoother means to achieve Production Readiness.
+
+This streamlined approach offers several key advantages:
+
+- **Faster cycle times**: Pre-built templates, standardized CI components, and automated policy enforcement reduce manual review overhead and eliminate common delays.
+- **Clear ownership boundaries**: Teams maintain full ownership of their components from development through production operations, enabling autonomous decision-making and rapid iteration.
+- **Built-in compliance**: Policy-as-code validation and automated testing ensure components meet GitLab's infrastructure standards from day one, reducing back-and-forth during reviews.
+- **Self-service infrastructure**: Teams work independently within established guardrails, removing Infrastructure teams from the critical path while maintaining operational excellence.
+
+The Component Ownership Model is particularly valuable for components requiring Self-Managed deployment compatibility or advanced stateful Kubernetes features not yet supported by Runway.
+By following this paved path, teams can expect significantly reduced review times and smoother progression through the Production Readiness stages.
+
+Teams considering this approach should review the [Component Ownership Model documentation](component-ownership-model.md) to understand the process,
+requirements, and benefits of this accelerated path to production.
 
 ## Process
 

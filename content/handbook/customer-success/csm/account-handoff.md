@@ -48,6 +48,7 @@ Many of our internal processes rely on accurate assignments in our CRMs. This in
 | CSM Compensation Pool | Gainsight C360| SFDC Account Page | Assigns the account to a compensation pool. This is the "live" version of the pool |
 | Compensation Pool Team | SFDC Opportunity | N/A | This field is updated by the CSM Compensation Pool team field on the SFDC Account and is stamped at opportunity closure. It then represents the Compensation Pool who will receive credit for the opportunity. |
 | Compensation Pool Team Override | SFDC Opportunity | N/A | When the Compensation Pool Team field is stamped with the incorrect pool the process outlined below uses this field to override the stamped value. |
+
 <br>
 
 ### Types of Coverage Transfers and How to Handle Them
@@ -73,7 +74,7 @@ DRI: CSM/A that the customer is transferring away from
     1. CSE_APAC_1
     1. CSE_PUBSEC_1
 
-Generally speaking there is no direct assigment to a specific CSE like an account was assigned to a CSM. The CSE team will be best involved by letting the AE or SA opening a [CSE help request](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/#cse-engagement-request-process), in which the CSE can introduce their role to the customer and how CSE team works. Going forward, CSE help requests should be used again and again by the AE / SA / RM, when a situation at the customer arises, which needs help by a CSE team member.
+Generally speaking there is no direct assigment to a specific CSE like an account was assigned to a CSM. The CSE team will be best involved by letting the AE or SA opening a [CSE help request](/handbook/customer-success/csm/segment/cse/cse-operating-rhythm/), in which the CSE can introduce their role to the customer and how CSE team works. Going forward, CSE help requests should be used again and again by the AE / SA / RM, when a situation at the customer arises, which needs help by a CSE team member.
 
 **CSE Organization to CSM/A**
 

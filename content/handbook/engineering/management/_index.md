@@ -26,7 +26,7 @@ confidence with your manager:
 - [1-1s](/handbook/leadership/1-1/)
 - [Providing regular feedback](/handbook/leadership/#giving-feedback)
 - [Dealing with underperformance](/handbook/leadership/underperformance/)
-- [Engineering manager role explained](/handbook/engineering/development/training/em-role/)
+- [Engineering manager role explained](/handbook/engineering/training/em-role/)
 
 ## Engineering Manager Onboarding
 
@@ -78,7 +78,6 @@ information, and process to follow.
 - [Career Development](/handbook/engineering/management/career-development/)
 - [Project Management](/handbook/engineering/management/project-management/)
 - [Team Retrospectives](/handbook/engineering/management/group-retrospectives/)
-- [Development department metrics](/handbook/engineering/development/performance-indicators/)
 
 ## Management Roles
 

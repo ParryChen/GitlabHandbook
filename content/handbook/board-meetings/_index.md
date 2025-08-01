@@ -2,18 +2,18 @@
 title: "Board of Directors and Corporate Governance"
 ---
 
-**This page is intended to capture GitLab Board practices, but we evolve these over time and the page may not capture all changes. The source of truth for Board details is GitLab's [Investor Relations site](https://ir.gitlab.com/corporate-governance/documents-charters).**
+**This page is intended to capture GitLab Board practices, but we evolve these over time and the page may not capture all changes. The source of truth for Board details is GitLab's [Investor Relations site](https://ir.gitlab.com/governance/governance-documents/default.aspx).**
 
 ## Board and Committee Composition
 
 ### Board of Directors
 
-1. [Current members of the Board of Directors](https://ir.gitlab.com/corporate-governance/board-of-directors-grid)
+1. [Current members of the Board of Directors](https://about.gitlab.com/company/team/board-of-directors/)
 1. [Board of Directors Job Description](/job-families/board-of-directors/board_member)
 
 ### Audit Committee
 
-> [Audit Committee Charter](https://ir.gitlab.com/static-files/f8d37e2d-d022-4194-996f-6d194cd02173)
+> [Audit Committee Charter](https://ir.gitlab.com/governance/governance-documents/default.aspx)
 
 **Meeting Process**
 
@@ -34,7 +34,7 @@ Audit Committee meetings are attended by:
 
 ### Compensation and Leadership Development Committee
 
-> [Compensation and Leadership Development Committee Charter](https://ir.gitlab.com/static-files/d9cd5181-7886-4cac-8fcf-3bb9b69ce71f)
+> [Compensation and Leadership Development Committee Charter](https://ir.gitlab.com/governance/governance-documents/default.aspx)
 
 **Meeting Process**
 
@@ -55,7 +55,7 @@ Compensation and Leadership Development Committee meetings are attended by:
 
 ### Nominating and Corporate Governance Committee
 
-> [Nominating and Corporate Governance Committee Charter](https://ir.gitlab.com/static-files/549b448d-bfd0-47cc-aa47-373121eff49e)
+> [Nominating and Corporate Governance Committee Charter](https://ir.gitlab.com/governance/governance-documents/default.aspx)
 
 **Meeting Process**
 
@@ -155,18 +155,18 @@ The Staff EBA to the CEO shall ensure that there are separate calendar invites f
 
 This section is updated after every Board Meeting by the Staff EBA to the CFO for the next Board Meeting.
 
-1. Meeting is scheduled for 2024-12-12.
-1. 2024-10-21 - The Lead Independent Director will reach out to the Board to discuss agenda items.
-1. 2024-10-29 - The Lead Independent Director, CEO, and CFO finalize the agenda. [At least 6 weeks before BoD Meeting]
-1. 2024-11-19 - The CFO adds another reminder to the E-Group during the weekly E-Group call. [A week before pencils down]
-1. 2024-11-27 - The E-Group has completed all materials by 12pm Pacific time for review by the CLO and CFO. [A week before BoD Meeting materials distribution]
-1. 2024-12-05 - Once approved by the CLO, CFO and CEO, the CFO authorizes the Corporate Paralegal to upload the materials into NBV and attach them to the corresponding NBV Meeting. The CFO then notifies the Board via email that materials are ready for review in NBV 7 days before the meeting. The Staff EBA to the CFO is responsible for sharing settings on all materials linked in the Google doc BOD Agenda. Materials should be shared with the E-Group, the board members, and the outside legal firm. Any exceptions must be confirmed by the CLO and relayed to the Corporate Paralegal before shipping.
-1. 2024-12-05 - The Staff EBA to the CFO is responsible for linking all materials in the Google document agendas for each session of the board meeting. Materials should always be linked in the agenda and shared with the appropriate attendees.
-1. 2024-12-05 - The Staff EBA to the CFO ensures that the Introduction and Materials section of the agenda is up to date with the latest attendees.
-1. 2024-12-12 - Board of Directors Meeting; CFO ensures the meeting runs according to the time allotted.
-1. 2024-12-16 - The CLO ensures that PDF versions of the materials including presentations, exhibits, approved Minutes, and Administrative materials are securely stored in NBV and on Google Drive labeled with the date of the meeting.
-1. 2024-12-16 - The Staff EBA to the CFO updates this section of the Handbook page with the timeline for the next Board meeting in April 2025.
-1. 2024-12-16 - The E-Group debriefs in the first E-Group Meeting after the Board Meeting.
+1. Meeting is scheduled for 2025-06-27.
+1. 2025-05-05 - The Lead Independent Director will reach out to the Board to discuss agenda items.
+1. 2025-05-12 - The Lead Independent Director, CEO, and CFO finalize the agenda. [At least 6 weeks before BoD Meeting] *TBD pending Godfrey’s availability
+1. 2025-06-04 - The CFO adds another reminder to the E-Group. [A week before pencils down]
+1. 2025-06-11 - The E-Group has completed all materials by 12pm Pacific time for review by the CLO and CFO. [A week before BoD Meeting materials distribution]
+1. 2025-06-18 - Once approved by the CLO, CFO and CEO, the CFO authorizes the Corporate Paralegal to upload the materials into NBV and attach them to the corresponding NBV Meeting. The CFO then notifies the Board via email that materials are ready for review in NBV 7 days before the meeting. The Staff EBA to the CFO is responsible for sharing settings on all materials linked in the Google doc BOD Agenda. Materials should be shared with the E-Group, the board members, and the outside legal firm. Any exceptions must be confirmed by the CLO and relayed to the Corporate Paralegal before shipping.
+1. 2025-06-18 - The Staff EBA to the CFO is responsible for linking all materials in the Google document agendas for each session of the board meeting. Materials should always be linked in the agenda and shared with the appropriate attendees.
+1. 2025-06-18 - The Staff EBA to the CFO ensures that the Introduction and Materials section of the agenda is up to date with the latest attendees.
+1. 2025-06-27 - Board of Directors Meeting; CFO ensures the meeting runs according to the time allotted.
+1. 2025-06-30 - The CLO ensures that PDF versions of the materials including presentations, exhibits, approved Minutes, and Administrative materials are securely stored in NBV and on Google Drive labeled with the date of the meeting.
+1. 2025-06-30 - The Staff EBA to the CFO updates this section of the Handbook page with the timeline for the next Board meeting in April 2025.
+1. 2025-07-01 - The E-Group debriefs in the first E-Group Meeting after the Board Meeting.
 
 #### Board Materials
 
@@ -196,11 +196,11 @@ Each quarter, E-Group can choose to invite an additional team member as a Key Ta
 1. High performance
 1. Clear results
 1. Function (should have representation across functions throughout the year)
-1. Diversity (participation from members in [GitLab Team Member Resource Groups]({{< ref "erg-guide" >}}))
+1. Diversity (participation from members in [GitLab Team Member Resource Groups](/handbook/company/culture/inclusion/erg-guide/))
 
 Once the Key Talent Guest has been identified, it is the relevant E-Group team member's responsibility to ensure that managers of this person are aware of the invite. The EBA to the CEO will then confirm that the guest is able to join. If not, the invite will go to the runner up. Once a Key Talent Guest is confirmed, the EBA to the CEO should enter their name in the [Key Talent Board Dinner Guests](#key-talent-board-dinner-guests).
 
-GitLab will cover this person's travel expenses. A person's location will not be considered in the selection criteria though the person's travel must be allowed under GitLab's [travel policies and guidelines](/handbook/finance/travel/#policy-and-guidelines).
+GitLab will cover this person's travel expenses. A person's location will not be considered in the selection criteria though the person's travel must be allowed under GitLab's [travel policies and guidelines](/handbook/finance/travel/).
 
 As part of joining the dinner, the Key Talent Guest should come prepared to discuss:
 
@@ -227,7 +227,7 @@ Past and future Key Talent Dinner Guests are listed below.
 
 ### Roles and Responsibilities
 
-- [Nominating and Corporate Governance Committee](https://ir.gitlab.com/static-files/549b448d-bfd0-47cc-aa47-373121eff49e) - Collaborate on Board evolution. Provide recommendations for potential new GitLab BoD members; meet and vet potential new board members; provide feedback on candidates.
+- [Nominating and Corporate Governance Committee](https://ir.gitlab.com/governance/governance-documents/default.aspx) - Collaborate on Board evolution. Provide recommendations for potential new GitLab BoD members; meet and vet potential new board members; provide feedback on candidates.
 - CEO and Selected Members of E-Group also meet and vet potential new Board members; provide feedback on candidates.
 - [CLO](/job-families/legal-and-corporate-affairs/chief-legal-officer) - Nominating and Corporate Governance Committee DRI.
 - [CEO's Staff Executive Business Administrator](/job-families/people-group/executive-business-administrator) - DRI for Board and Committee scheduling.
@@ -301,11 +301,9 @@ New Director will be provided with:
 1. Corporate Strategy (CEO) - 50 mins
 
    - Materials for meeting: Most recent Board of Directors meeting presentation, Key Review slides, current quarter OKRs. Please do not generate new content. The Staff EBA to the CEO sends material to the new Director at least 72 hours in advance. The meeting is centered around the new Director's questions
-   - [GitLab Strategy](/handbook/company/strategy/)
-   - [3 year strategy](/handbook/company/strategy/#three-year-strategy)
+   - GitLab Strategy
+   - [3 year strategy](https://internal.gitlab.com/handbook/company/three-year-strategy/)
    - [Company KPI's](/handbook/company/kpis/)
-   - [Quarterly OKRs](/handbook/company/okrs/)
-   - [Yearlies](/company/yearlies/)
    - [Mitigating Concerns](https://internal.gitlab.com/handbook/leadership/mitigating-concerns/)
 
 1. Finance (CFO) - 80 minutes suggested
@@ -335,7 +333,7 @@ New Director will be provided with:
    - Compensation Committee Overview
 1. Sales (CRO) - 80 minutes suggested
    - The Staff EBA to the CRO sends material to the new Director at least 72 hours in advance.
-   - Materials and key topics include: Sales Key Review slides, Sales KPI dashboard, most recent CRO Board Appendix slides and Sales section of the BOD deck, market definiton, current organization design, current sales motion, customer motion, sales philosophy and current CRO priorities.
+   - Materials and key topics include: Sales Key Review slides, Sales KPI dashboard, most recent CRO Board Appendix slides and Sales section of the BOD deck, market definition, current organization design, current sales motion, customer motion, sales philosophy and current CRO priorities.
 1. Marketing (CMO) - 50 minutes suggested
 1. Product Overview (EVP, Product, EVP, Engineering, CEO) - 80 minutes suggested
    - Product review

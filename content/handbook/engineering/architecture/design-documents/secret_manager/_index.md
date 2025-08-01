@@ -10,7 +10,7 @@ participating-stages: []
 toc_hide: true
 ---
 
-{{< design-document-header >}}
+{{< engineering/design-document-header >}}
 
 ## Summary
 
@@ -81,9 +81,11 @@ This blueprint does not cover the following:
 
 ## Decisions
 
-- [ADR-004: Use OpenBao as the secrets management service](decisions/004_openbao/)
 - [ADR-005: Non-hierarchical key structure for secrets in OpenBao](decisions/005_secrets_key_structure/)
-- [ADR-006: Use AppRole authentication method between Rails and OpenBao](decisions/006_approle_authentication_rails/)
+- [ADR-007: Use OpenBao as the secrets management service](decisions/007_openbao/)
+- [ADR-008: Redesigning secrets manager without a Rails database table](decisions/008_no_database.md)
+- [ADR-009: Request Flow & Architecture Diagrams](decisions/009_request_flows.md)
+- [ADR-010: Using Rails ActiveRecord for Secret Rotation Metadata](decisions/010_secret_rotation_metadata_storage.md)
 
 ### Superseded
 
@@ -92,6 +94,8 @@ These documents are part of the initial iteration of this blueprint.
 - [ADR-001: Use envelope encryption](decisions/001_envelop_encryption/)
 - [ADR-002: Use GCP Key Management Service](decisions/002_gcp_kms/)
 - [ADR-003: Build Secrets Manager in Go](decisions/003_go_service/)
+- [ADR-004: Stateless Key Management Service](decisions/004_stateless_kms/)
+- [ADR-006: Use AppRole authentication method between Rails and OpenBao](decisions/006_approle_authentication_rails/)
 
 ## Proposal
 
@@ -149,24 +153,21 @@ advanced features such as Transit for other solutions inside GitLab Rails.
 
 Within OpenBao, we'll use two authentication engines:
 
- 1. [AppRole](https://openbao.org/docs/auth/approle/), to authenticate GitLab
-    Rails to OpenBao Server for privileged access. This will be done through
-    the [Auto-Authing Proxy](https://openbao.org/docs/agent-and-proxy/proxy/),
-    allowing GitLab Rails to connect with transparent authentication.
- 1. [JWT](https://openbao.org/docs/auth/jwt/), to authenticate created
-    pipeline jobs to OpenBao. These will be issued by GitLab Rails,
-    using GitLab [OIDC ID Tokens](https://docs.gitlab.com/ee/ci/secrets/id_token_authentication.html)
+ 1. [JWT](https://openbao.org/docs/auth/jwt/), to authenticate Rails to OpenBao
+    and created pipeline jobs to OpenBao. All of these JWTs will will be issued
+    by GitLab Rails, using GitLab [OIDC ID Tokens](https://docs.gitlab.com/ee/ci/secrets/id_token_authentication.html)
     supported by the existing [HashiCorp Vault Runner integration](https://docs.gitlab.com/ee/ci/secrets/hashicorp_vault.html).
+    Claims on tokens for administrative use by Rails will have different
+    values than those issued for GitLab's OIDC ID tokens.
 
 ```mermaid
 flowchart LR
 
 glab[GitLab Rails]
-op{OpenBao Proxy}
 o{OpenBao}
 p[Pipeline]
 
-glab --secrets management--> op --authenticated secrets management-->o
+glab --authenticated secrets management-->o
 
 glab --issues JWT--> p --authenticated secrets fetch-->o
 ```
@@ -247,31 +248,6 @@ provisioned up a level and the branch and/or environment restricted
 appropriately, ensuring that the relevant environment does not conflict
 across projects it should not be visible in.
 
-<details>
-
-<summary> Digression on restricting access to exclusively shared secrets </summary>
-
-While there is presently no expected way of sharing specific
-secrets across projects (and not having them be visible to all projects
-within that scope), we can update the hierarchy [defined below](#secret-and-authentication-hierarchy)
-to include a `/shared_{scopeid}` moniker and provision a unique scope identifier
-to allow access to secrets in mounts under that path and grant additional
-path grants to identify scopes which a pipeline execution has access to
-(broadening ACL policies as appropriate).
-
-To avoid too much complexity, it is suggested to add these at the top-most
-level and use explicit visibility permissions on users (e.g., not allow
-groups to have their own shared secrets but instead allow them only at the
-organization-wide level and have specific teams be added to specific shared
-secrets for that group at the organization level).
-
-As discussed below (on the secret hierarchy) on the need for hierarchy-free
-secrets in the future, this could exist at various levels in the organization,
-or even globally (in the event of a self-managed customer) and allow
-Rails-defined permissions and delegation.
-
-</details>
-
 Similarly, in the context of user access and management of secrets, the
 following hierarchy applies:
 
@@ -304,33 +280,50 @@ orgTeam -- granted --> sm
 A team at any level (project, group, or organization) can be given permission
 to manage all secrets at or below its level ("Secrets Management capability"
 above). However, on an individual secret, a user or team can also be given
-direct access to a particular secret, even if they don't otherwise have
-secrets management capabilities.
+direct access even if they don't otherwise have secrets management
+capabilities.
 
 Initially, users will manage secrets through GitLab Rails and its broader
-AppRole token, but the intent longer-term is to using per-user JWTs. The
+privileged JWT tokens, but the intent longer-term is to use per-user JWTs. The
 current design necessitates that GitLab Rails sees the value of the secret,
 proxying it on behalf of the Browser UI to OpenBao. By using a per-user JWT
 issued to the browser session in LocalStorage, the UI can directly contact
 the public OpenBao instance and GitLab Rails will not have access to the
-secret during provisioning and thus, risk inadvertently logging it.
+secret during provisioning and thus, risk inadvertently logging it. However,
+the privileged JWT token will still be used to safely limit changes to
+the ACL policies.
 
 ### Secret and authentication hierarchy
 
 Design of OpenBao's mount path will greatly affect available security
-parameters. When encoding user values (`{value}`), we'll use URL-safe
-Base64: this lets us have a unique, canonical transformation of
-potentially non-path-safe components into individual path segments. For
-components with dynamic names (like user, organization, and group names),
-which aren't glob-aware and which are subject to renaming, we'll use their
-internal integer database identifiers to prevent having to rename the
-underlying mounts.
+parameters. When encoding user values (`{value}`), we'll use hex: this
+lets us have a unique, canonical transformation of potentially
+non-path-safe components into individual path segments. For components with
+dynamic names (like user, organization, and group names), which aren't
+glob-aware and which are subject to renaming, we'll use their internal
+integer database identifiers to prevent having to rename the underlying
+mounts if their human-readable path or name changes.
 
 #### Tenant definition
 
 We assume every project has a parent component: this is either a user, a
 group, or an organization. In the event of legacy groups with `org_id=1`
 we will use the owning group instead.
+
+To separate tenants, we will use [OpenBao namespaces](https://github.com/openbao/openbao/issues/787).
+These will be at the following levels:
+
+- `/{tenant}_{tenantid}`, to separate each tenant from the others as mentioned
+  below, and
+- `/{tenant}_{tenantid}/{scope}_{scopeid}`, to separate individual
+  secret scopes (such as groups or projects) within a tenant.
+
+At the top tenant level, namespaces may in the future have per-namespace
+[seal mechanisms](https://github.com/openbao/openbao/issues/1170), allowing
+multi-tenant crypto-key separation.
+
+The additional per-scope namespace allows us to achieve mount splitting and
+moving for [Cells](#cells).
 
 #### Secrets
 
@@ -342,23 +335,27 @@ We propose the following structure for mounts for user-owned projects:
 And for organization-owned projects:
 
 - `/org_{orgid}/secrets`
-- `/org_{orgid}/namespace_{nsid}/secrets`
+- `/org_{orgid}/{namespace}_{nsid}/secrets`
 - `/org_{orgid}/proj_{projectid}/secrets`
 
 For groups which use the existing group-based system, the top-level entity
 would be the parent group:
 
 - `/group_{groupid}/secrets`
-- `/group_{groupid}/namespace_{nsid}/secrets`
+- `/group_{groupid}/{namespace}_{nsid}/secrets`
 - `/group_{groupid}/proj_{projectid}/secrets`
 
 Here, the first `group_{groupid}` would be the top-most group-id, but would
 not be repeated for the nested sub-group secrets.
 
-`namespace_{nsid}` indicates a nested entity (whether a group, subgroup, or
+`{namespace}_{nsid}` indicates a nested entity (whether a group, subgroup, or
 user namespace within a top-level organization or group). With the eventual
 introduction of top-level organizations, if groups belong to orgid=1 meta-org,
 we'll use group-based tenant separation for these.
+
+Collectively, this path structure is referred to in the general template sense
+as `{tenant}_{tenantid}/{scope}_{scopeid}`, where `group`, `user`, and `org`
+are examples of tenants and `proj` and `group` are examples of scopes.
 
 Within each `secrets` folder, we'll initially mount a K/V secrets engine at
 `/kv`; eventually other types of secrets engines can also be mounted to
@@ -384,36 +381,86 @@ or environment), we suggest using `env-` and `branch-` as prefixes.
 
 #### Authentication
 
-Authentication uses five sets of mounts:
+Authentication uses three sets of mounts:
 
-- `/auth/user_{userid}/pipeline_jwt`
-- `/auth/group_{groupid}/pipeline_jwt`
-- `/auth/org_{orgid}/pipeline_jwt`
-- `/auth/user_jwt`
-- `/auth/gitlab_approle`
+- `/auth/{tenant}_{tenantid}/{scope}_{scopeid}/pipeline_jwt`
+- `/auth/{tenant}_{tenantid}/{scope}_{scopeid}/user_jwt`
+- `/auth/gitlab_jwt`
 
 In particular, because pipelines may need access to nested secrets, but
-won't need access to anything outside the tenant's scope, we will provision
-ACL policies and authentication at the top-most tenant namespace (`user_`,
-`group_` or `org_`). With namespaces, this will help with restricting the
-pipeline from escaping its sandbox and accessing other tenant's secrets.
+won't need access to anything outside the particular scope, we will provision
+ACL policies and authentication at the scope namespace (`proj_` or `group_`).
+With namespaces, this will help with restricting the pipeline from escaping its
+sandbox and accessing other tenant's or scope's secrets.
 
-Later, user authentication can be added to each tenant
-(`/auth/org_{orgid}/jwt_user` or `/auth/group_{groupid}/jwt_user`) and the
-user can request scoped JWTs (and subsequent OpenBao tokens) so that they
-aren't requesting tokens with broad access beyond the scope they are modifying
-the secrets of.
+Later, user authentication can be added to each scope as well (such as at
+`/auth/org_{orgid}/project_{projectid}/user_jwt`) and the user can request
+scoped JWTs (and subsequent OpenBao tokens) so that they aren't requesting
+tokens with broad access beyond the scope they are modifying the secrets of.
 
 Aside: presently the order is auth and then tenant segment, but when adding
 proper namespace support, auth mounts could be inside of a tenant and thus
-the order will be swapped to e.g., `/user_{userid}/auth/pipeline_jwt`.
+the order will be swapped to e.g., `/user_{userid}/proj_{projectid}/auth/pipeline_jwt`.
 
-#### Pipeline ACL
+##### GitLab Privileged JWT
+
+Initially using the same JWT issuer, though potentially migrating to a
+purpose-built issuer, GitLab will issue itself JWTs to authenticate against
+the privileged `/auth/gitlab_jwt` path. The subject of this token and other
+fields will be uniquely different than the OIDC ID tokens issued to pipelines,
+preventing them from successfully authenticating against this endpoint.
+
+Long-term, we'll attempt to tie inbound GitLab Rails requests to outbound,
+user-initiated management actions via custom claims on these JWTs, allowing
+auditing and attribution from source request through to OpenBao.
+
+Using JWTs instead of AppRole removes the need for additional, external
+secrets management in the operational side of GitLab Rails: it already has
+access to the provisioned JWT issuer and thus can self-issue JWTs to auth
+against OpenBao as it remains in a privileged place in the design.
+
+#### ACL design
+
+We propose a group-based approach to ACL policies: each scope (for a pipeline)
+and role (for users, when not using explicit grants) will grant access to
+specific subsets of secrets. These policies are maintained and stored in
+OpenBao, but GitLab Rails is tasked with managing and provisioning them.
+
+Notably, no Rails-initiated [operations](decisions/008_no_database.md#types-of-operations)
+are expected to span multiple tenant contexts. This allows us to add
+per-namespace ACLs in the future and create smaller `path->policy` indices in
+the future. Furthermore, we can use nested paths to segment different policies
+and build per-segment indices, reducing the list operation overhead as well.
+
+For each policy, we'll present create a [group alias](https://openbao.org/api-docs/secret/identity/group-alias/)
+to allow a `groups_claim` on the Rails-issued JWT to select applicable ACL
+policies based. A [future enhancement](decisions/008_no_database.md#jwt-direct-profiles)
+will allow us to get rid of all but
+[glob-based group matches](decisions/008_no_database.md#group-alias-glob-matching).
+
+##### Hierarchy of policies
+
+Policies will be placed in their respective tenant (e.g., `user_{id}/`)
+and scope namespace (e.g., `user_{userid}/proj_{projectid}/`).
+
+In the future, hierarchical secrets can be supported by also supporting
+`group_{id}` and other constructs as top-level categories. With multi-tenant
+support, we'll have fewer top-level items (as they'll be explicitly bounded
+by the tenant and scope), making iterating over all such items easier.
+However, we'll usually have fairly few items within each scope. Hierarchical
+secrets will require the pipeline JWT be valid in multiple contexts (e.g.,
+at both the group and project level).
+
+Note that these do not necessary reflect the secret's path (the contents of
+the ACL policy) and only notate _where_ ACL policies exist in OpenBao.
+
+##### Pipeline ACL
 
 To restrict a pipeline's JWT token to only allowed paths, we'll use GitLab
-Rail to provision a just-in-time ACL policy for the pipeline and a JWT
-role tightly scoping to the [expected claims](https://docs.gitlab.com/ee/ci/secrets/id_token_authentication.html#token-payload)
-from the existing CI/CD OIDC ID token integration.
+Rail to provision an ACL policy for the pipeline and a JWT role which allows
+templating of policies based on [token metadata](https://openbao.org/api-docs/auth/jwt/#acl-policy-templating-examples).
+In the future more granular authentication decisions can occur via use of
+the [CEL JWT policy engine](https://openbao.org/docs/rfcs/cel-jwt/).
 
 OpenBao's ACLs are directly [stored on disk](https://github.com/openbao/openbao/blob/7fca5c0baebd3f55254da06d26bc160f465a7e1a/vault/policy_store.go#L287-L345),
 with a [moderate cache](https://github.com/openbao/openbao/blob/7fca5c0baebd3f55254da06d26bc160f465a7e1a/vault/policy_store.go#L28-L29)
@@ -422,94 +469,82 @@ for recently-used policies. Policies are loaded and evaluated at
 meaning that if a pipeline ACL name is modified and reused, the latest
 version (at the time of the request) will win.
 
-Likewise, the [JWT auth method's login](https://openbao.org/api-docs/auth/jwt/#jwt-login)
-will require a role parameter to select the correct role for authentication.
+For naming roles, we suggest identifier `all-pipelines` as the because the
+auth mount is within the project scope.
 
-For naming ACLs and roles, we suggest the format:
+###### Layout
 
-- `project_{projid}_job_{jobid}`
+Within the `project_{id}/` scoped namespace, we'll provision an additional
+path segment, `pipelines/`, to separate pipeline-related policies for a
+project from other types of access.
 
-The ACL will contain a list of explicit grants of secret paths for the
-pipeline as determined by GitLab Rails. For example:
+We create the following types of pipeline policies with Rails:
+
+- `global`: secrets any pipeline can access
+- `env/{context}`: environment restriction policies
+- `branch/{context}`: branch restriction policies
+- `combined/env/{context}/branch/{context}`: combined environment and branch restrictions (`AND`)
+
+A full path of an ACL would thus look like the following examples:
+
+- `pipelines/global`,
+- `pipelines/env/prod-*`,
+- `pipelines/branch/release/*`, or
+- `pipelines/combined/env/prod-*/branch/release/*`.
+
+These would be accessible under the namespace policy store at (for the sake
+of this example) `user_2341/project_12345/sys/policies/acl/:path`.
+
+Notably, the direct encoding of restriction to path allows for us to create
+groups with [the same encoding](decisions/008_no_database.md#group-alias-glob-matching), reducing the
+need for GitLab Rails to query the set of restrictions before issuing the
+JWT. Use of `combined` as a prefix ensures we cannot have confusion attacks
+with poorly named environments and branches.
+
+In the future, explicit grants could also occur: stages could have a path
+segment and policies (`stages/{name}/global`) and each job in a stage could
+also have direct secret access (`stages/{name}/job/{name}/global`). Or, we
+could even support ANDing between stage, name, and the above restrictions
+(environment/branch) to support rather granular execution contexts for these
+jobs. Note that this information (stage/job name) does not yet exist on the
+id token and thus cannot be used for ACLing. However, this can easily be
+added as the information exists on the `Ci::Build` object (`stage` and
+`name` fields).
+
+###### Contents
+
+Each ACL policy will be an explicit grant of capabilities over a path. We
+will set these with GitLab Rails and will not use globbing (`+` or `*`) to
+grant access to multiple secrets; only access to specific secrets will be
+allowed.
+
+For example, if any pipeline running with an `env/prod-<DATE>` context is to
+have access to the production database credentials, we will create a policy
+named `pipelines/env/prod-*` with the contents:
 
 ```hcl
-path "user_12345/project_54321/secrets/kv/data/explicit/DB_PASS" {
-    capabilities = [ "read " ]
-}
-
-path "users_12345/project_54321/secrets/kv/data/explicit/GITLAB_TOKEN" {
-    capabilities = [ "read " ]
+path "secrets/kv/data/explicit/PROD_DB_PASS" {
+    capabilities = [ "read" ]
 }
 ```
 
-Similarly, the JWT role will be configured as follows:
+as the path to the namespace is
+[implicitly appended by OpenBao](https://github.com/openbao/openbao/blob/fork-point/vault/policy.go#L401-L402).
 
-```json
-{
-    "name": "project_{projid}_job_{jobid}",
-    "role_type": "jwt",
-    "bound_claims": {
-        "job_id": {jobid},
-        "project_id" {projid}
-    },
-    "user_claim": "job_id",
-    "token_policies": "project_{projid}_job_{jobid}"
-}
-```
+Notably, because a pipeline will have multiple contexts which might provision
+different ACL policies, we'll eventually want to implement something similar
+to [policy unions](decisions/008_no_database.md#policy-unions) or a similar
+solution [with CEL](https://openbao.org/docs/rfcs/cel-best-practices/).
 
-Note that we do not use the OIDC role type as that does not support using
-existing access or ID tokens to authenticate, only starting fresh OIDC auth
-flows.
-
-In this way, only explicit permissions granted by GitLab Rails to the pipeline
-are ever used by the token, and other tokens issued by the CI/CD OIDC issuer
-will not be granted login against this mount.
-
-#### User ACL
+##### User ACL
 
 While the user wouldn't initially contact OpenBao directly (and instead have
-secrets management operations proxied through GitLab Rails), we want to first
-switch GitLab Rails to using scoped user-level JWTs and then ultimately to
-the client having direct access to OpenBao (without necessarily contacting
-GitLab Rails), so that no user-confusion attacks are viable and so that GitLab
-Rails does not see the secrets during provisioning, preventing them from
-accidentally being logged in the future.
-
-In that scope, we'd also like to have GitLab Rails manage the ACL policies for
-users. Because OpenBao uses a [default deny policy](https://openbao.org/docs/concepts/policies/#policy-syntax),
-we know it is safe to provision policies incrementally and for them to be
-out-of-sync from the server, except in cases where revocation of access
-happens. In particular if policies need to be recreated, GitLab Rails
-refresh all of the policies.
-
-We suggest creating per-user policies with a prefixed name similar to the
-approach suggested above (`user_{userid}`). These policies will contain
-wildcard access (read/write) for mounts within a particular scope a user has
-full permissions in. For instance, if a user has organization-level secrets
-management scope, they might get the following rule:
-
-```hcl
-path "org_{id for openbao}/*" {
-    capabilities = [ "sudo", "create", "update", "patch", "delete", "list" ]
-}
-```
-
-and on their own projects, they'll have:
-
-```hcl
-path "user_{id for cipherboy-gitlab}/*" {
-    capabilities = [ "sudo", "create", "update", "patch", "delete", "list" ]
-}
-```
-
-Similarly, if a user is granted permissions on a particular secret in a
-project, they might get a more scoped rule added as well:
-
-```hcl
-path "org_{id for gitlab-org}/proj_{id for gitlab}/secrets/kv/data/explicit/THE_ONE_KEY" {
-    capabilities = [ "sudo", "create", "update", "patch", "delete", "list" ]
-}
-```
+secrets management operations proxied through GitLab Rails), we want to switch
+GitLab Rails to using scoped user-level JWTs and then ultimately to the client
+having direct access to OpenBao (without necessarily contacting GitLab Rails),
+so that no user-confusion attacks are viable and so that GitLab Rails does
+not see the secrets during provisioning, preventing them from accidentally
+being logged in the future.
 
 Notably, a user token would be rather privileged: it would have complete
 access to all secrets within the users' purview and thus should be suitably
@@ -523,18 +558,100 @@ granted in a given view and expand OpenBao to allow templating of profiles
 user). This would be rather involved but would help scope user JWTs more
 specifically.
 
-The upgrade path (from global AppRole token using the auto-authing proxy to
-incrementally using these policies) would simply be changing the Rails code
-to generate a user JWT and updating the Ruby client's request to authenticate
-and use the subsequent token for a particular request. The auto-authing proxy
-will not replace existing auth tokens on requests, so this change could be
-rolled out incrementally.
+The upgrade path (from privileged JWT token to incrementally using tightly
+scoped policies) would simply be changing the Rails code to generate a user
+JWT and updating the Ruby client's request to authenticate and use the
+subsequent token for a particular request instead of the privileged JWT token.
 
 Note that users lack read permissions on the actual secret; they can only set
 the value. When rolling out dynamic secrets, users would be granted full
 permissions on the role, but no permissions on the dynamic secret endpoint
 (e.g., for PKI, they could have full permissions on `pki/roles/:name`, but
 none on `pki/issue/:name`).
+
+###### Layout
+
+Similar to pipelines, we'll create policies under the relevant top-level
+path, with a `roles/` or `direct/` subcomponent. Here, `roles/` will have
+various default or custom roles which get access to secrets at various
+levels. For instance, `roles/maintainers` and `roles/owners`: this allows
+each project to control what scope of access these roles get, if the defaults
+are not ideal.
+
+Further, with `direct/user_{id}` roles, users will be given explicit grants
+to certain secrets, beyond what they might normally see given their role.
+
+###### Contents
+
+For both roles and direct access, there are two types of grants:
+
+1. Broad grants to the entire category of secrets.
+2. Specific grants to individual secrets.
+
+For the former, the policies might look like:
+
+```hcl
+path "secrets/kv/data/explicit/+" {
+    capabilities = [ "sudo", "create", "update", "patch", "delete", "list" ]
+}
+```
+
+for read-write access and
+
+```hcl
+path "secrets/kv/data/explicit/+" {
+    capabilities = [ "list" ]
+}
+```
+
+for view-only access.
+
+For the latter (specific grants), the policies might look like the above,
+just with explicit names in them (e.g., `DB_PASS_PROD`).
+
+When accessing a secrets management page, GitLab Rails will internally issue
+a JWT with the associated user's details which will contain the relevant
+`groups_claims` to groups with specific policies within the project. Rails
+will subsequently use this JWT internally for access to OpenBao, effectively
+limiting the scope of access to just what the user can see. In the future,
+since OpenBao is externally accessible, this token could be given to the user
+for direct provisioning of the underlying secret without GitLab Rails needing
+access to it.
+
+##### Modifying ACL policies
+
+Notably, ACL policies are written in HCL: this presents a problem since
+[Ruby lacks good HCL support](https://rubygems.org/search?query=hcl).
+However, [HCL is JSON-compatible](https://developer.hashicorp.com/vault/tutorials/policies/policies#hashicorp-configuration-language-hcl).
+
+This means that, for any given ACL policy above, we can construct its
+equivalent in JSON, giving GitLab Rails native capabilities to edit it
+without pulling in another dependency or building our own parser.
+
+For example, the policy in HCL:
+
+```hcl
+path "secrets/kv/data/explicit/+" {
+    capabilities = [ "list" ]
+}
+```
+
+would be equivalent to the following JSON:
+
+```json
+{
+    "path": {
+        "secrets/kv/data/explicit/+": {
+            "capabilities": [
+                "list"
+            ]
+        }
+    }
+}
+```
+
+This becomes much easier for GitLab Rails to query and update. See relevant
+[OpenBao documentation](https://openbao.org/docs/concepts/policies/#policy-syntax).
 
 ### Static vs Dynamic Secrets
 
@@ -569,17 +686,18 @@ more secure and don't have long-term data retention and security concerns.
 
 GitLab Rails is the source of truth for:
 
-- Definitions of secrets
-  - Locations in OpenBao
-  - Ownership information (direct access and team membership)
-  - Scope of pipeline access
-  - Any textual description of the secret available to operators
 - JWT issuance via OIDC
   - Pipeline issuance
   - User-level issuance (eventually)
 
 OpenBao is the source of truth for:
 
+- Definitions of secrets
+  - Canonical locations inferable from the pipeline definition and contextual
+    information like project, namespace, &c.
+  - Ownership information (direct access, role access, &c)
+  - Scope of pipeline access (environments, branches, &c)
+  - Any textual description of the secret available to operators
 - Values of secrets
 - ACL policies; these will be pushed from GitLab Rails based on ownership
   information (just before usage in the case of pipelines).
@@ -589,11 +707,7 @@ OpenBao is the source of truth for:
 ### GitLab Rails
 
 GitLab Rails would be the main interface that users would interact with when
-managing secrets using the Secrets Manager feature. We would not provision
-direct user access to the underlying OpenBao instance and thus OpenBao's
-[lack of a UI](https://openbao.org/docs/release-notes/2-0-0/#200) would not
-impact us: we wish to provide a more native, integrated UI than indirection
-through OpenBao's UI would provide.
+managing secrets using the Secrets Manager feature.
 
 This component is a facade to OpenBao server, initiating several requests and
 workflows to OpenBao:
@@ -604,15 +718,14 @@ flowchart LR
 gl[GitLab Rails]
 u{{User}}
 p(Pipeline)
-obp[OpenBao Auto-Auth Proxy]
 ob{OpenBao}
 
 
-gl -- CRUD secret --> obp -- with auth --> ob
-gl -- manage mounts --> obp
-gl -- manage auth roles --> obp
-gl -- manage ACLs --> obp
-gl-. issue user JWT .->u-. CRUD secret .->ob
+gl -- CUD secret (no Read) --> ob
+gl -- manage mounts --> ob
+gl -- manage auth roles --> ob
+gl -- manage ACLs --> ob
+gl-. issue user JWT .->u-. CUD secret (no Read) .->ob
 gl -- issue pipeline JWT --> p
 
 p -- JWT auth --> ob
@@ -621,12 +734,13 @@ p -- fetch secrets --> ob
 ob -- audit --> gl
 ```
 
-Initially all operations will through GitLab Rails including CRUD operations
-on secrets, but not requests for secrets from pipelines (though this action is
-of course initiated by a pipeline job starting from GitLab Rails). Eventually
-the privileged token for CRUD operations will be replaced with a user JWT
-and subsequently directly by the user (through a JavaScript OpenBao client
-running in the context of the GitLab UI).
+Initially all operations will through GitLab Rails including CUD operations
+on secrets, but not requests for secrets from pipelines (hence, excluding the
+R in CRUD -- though this action is of course initiated by a pipeline job
+started from, and with a JWT issued by, GitLab Rails). Eventually the
+privileged token for CUD operation will be replaced with a user JWT and
+subsequently directly by the user (through a JavaScript OpenBao client running
+in the context of the GitLab UI).
 
 Within the [GitLab Rails monolith](https://docs.gitlab.com/ee/development/architecture.html#component-diagram),
 two components will need access to the secrets manager: [Puma](https://docs.gitlab.com/ee/development/architecture.html#puma),
@@ -635,11 +749,13 @@ where the majority of the GitLab backend code executes; and
 a background job processor to allow long-lived background operations (such
 as initial provisioning of OpenBao and secret engine mounts).
 
+See [ADR 009](decisions/009_request_flows.md) for more request flow diagrams.
+
 #### Management of secrets
 
-GitLab will maintain records for secrets created and managed by OpenBao,
-including access scope. This will allow the UI to query secrets associated
-with various stages: project, group, organization, and user.
+Because OpenBao remains the source of truth for many decisions, GitLab can
+retain only a minimum table indicating the enablement status of secrets on
+projects.
 
 In `SQL`, this could look like:
 
@@ -647,70 +763,38 @@ In `SQL`, this could look like:
 CREATE TABLE secrets (
     id bigint NOT NULL,
 
-    // Tenant information; only one is set.
-    tenant_user_id bigint,
-    tenant_organization_id bigint,
-    tenant_group_id bigint,
-
-    // Scope information; only one is set.
-    user_id bigint,
-    organization_id bigint,
-    group_id bigint,
+    // Scope information; only one is set. Currently only project-level
+    // secrets are allowed.
+    // user_id bigint,
+    // organization_id bigint,
+    // group_id bigint,
     project_id bigint,
 
-    // Global pipeline access restrictions
-    environments_scope text,
-    branches_scope text,
-
-    // User-specified metadata
-    name text,
-    description text,
-
-    // GitLab-maintained metadata
-    type text DEFAULT "kv-v2",
-    created_at timestamp with time zone NOT NULL,
-    updated_at timestamp with time zone NOT NULL,
-    revoked_at timestamp with time zone,
-);
-
-CREATE TABLE secret_permission_assignments (
-    secret_id bigint NOT NULL,
-
-    // Target of grant; only one is set.
-    user_id bigint,
-    organization_id bigint,
-    group_id bigint,
-    project_id bigint,
-
-    // Capabilities
-    create boolean,
-    read boolean DEFAULT false,
-    update boolean,
-    patch boolean,
-    delete boolean,
-    list boolean,
+    // enablement status: provisioning, active, or disabled.
+    status state_machine,
 );
 ```
 
-Here, `group_id` references the closet-most subgroup that owns the secret or
-project. Nested subgroups can then be queried. `secret_permission_assignments`
-handles granting particular groups or users direct access to secrets (in
-structures which their role wouldn't otherwise; e.g., a user with Guest
-access to a project could be directly added to a secret to help manage it).
+Here, `group_id` references the closet-most subgroup that owns the secret
+instance. Parent subgroups and the namespace can then be queried.
 
 #### Management of authentication
 
-GitLab Rails needs to issue two types of JWTs:
+GitLab Rails needs to issue three types of JWTs:
 
 1. JWTs within the scope of a project for a particular pipeline execution.
 1. JWTs for user authentication.
+1. JWTs for its own privileged operations, such as creating policies or
+   mounts.
 
 GitLab already supports issuance of both JWT types through its OIDC
 for [CI/CD](https://docs.gitlab.com/ee/ci/secrets/id_token_authentication.html)
 and as an [Identity Provider (IDP)](https://docs.gitlab.com/ee/integration/openid_connect_provider.html).
 Within each [auth method](#authentication), we'll need to ensure that we
 create the necessary roles to ensure OIDC tokens get exchanged for OpenBao
-tokens with appropriate policies attached.
+tokens with appropriate JWT-specific policies attached. As discussed in
+[ADR-008: Redesigning secrets manager without a Rails database table](decisions/008_no_database.md),
+this will require simple extensions to OpenBao to do.
 
 #### Necessary cleanup hooks
 
@@ -741,24 +825,24 @@ In summary, storage is encrypted with a root key, which in turn encrypts a
 barrier keyring, which in turn encrypts storage. Access to the root key is
 protected through either a [Shamir's derived AES key](https://openbao.org/docs/concepts/seal/#shamir-seals)
 (which requires a quorum present to unseal) or an automatic unseal mechanism
-(such as [GCP KMS](https://openbao.org/docs/configuration/seal/gcpckms)).
+(such as [GCP KMS](https://openbao.org/docs/configuration/seal/gcpckms/)).
 
 #### Storage backend
 
-OpenBao on Runway will initially be deployed with the Postgres engine. This
-is a sane default for self-hosted as well, as GitLab Rails already requires
-a database and can create tables in it. However, support for the more widely
-deployed Raft backend can also be added in the future fairly easily.
+OpenBao on Runway will initially be deployed with the
+[PostgreSQL engine](https://openbao.org/docs/configuration/storage/postgresql/).
+This is a sane default for self-hosted as well, as GitLab Rails already
+requires a database and can create tables in it. However, support for the
+more widely deployed Raft backend can also be added in the future fairly
+easily.
 
 #### Seal mechanisms
 
-For GitLab.Com deployments, OpenBao will use the GCP KMS auto-unseal
-mechanism. For self-hosted environments, if an existing supported KMS
-mechanism is not provided, we can use the Shamir seal for MVC. Later
-improvements might include tying into the existing
-[secrets file](https://docs.gitlab.com/ee/administration/backup_restore/troubleshooting_backup_gitlab.html#when-the-secrets-file-is-lost)
-as an auto-unseal mechanism for OpenBao, supporting PKCS#11 seals,
-and multi-unseal capabilities (discussed below).
+For GitLab.Com deployments, OpenBao will use the
+[GCP KMS auto-unseal mechanism](https://openbao.org/docs/configuration/seal/gcpckms/).
+For self-hosted environments, if an existing supported KMS mechanism is not
+provided, we can use the [static seal](https://openbao.org/docs/configuration/seal/static/)
+tying into an environment-provided secrets manager like in Kubernetes.
 
 #### Audit logging
 
@@ -791,52 +875,76 @@ not performing any operations except forwarding requests to the primary.
 
 Notably, the semantics of Geo and OpenBao roughly align. We propose that Geo
 will need no additional enhancements to support GitLab Secrets Manager and
-that replication will be handled by the latter when using Raft.
+that replication will be handled by Geo when using PostgreSQL.
 
 On all front-end service nodes, we'll start the self-hosted OpenBao server
-instance. One node will be designated primary by OpenBao HA election:
-initially this will be a random node, but in the future we could let Geo
-inform OpenBao which site is designated primary and the leader election
-process could be changed. This node will use OpenBao's native HA
-capabilities: standby nodes will proxy all operations (initially, later
-serving read requests) to the active OpenBao instance.
-
-With the Raft storage backend, each front-end node will have local storage
-it can use for placing Raft's underlying [`bbolt`](https://openbao.org/docs/internals/integrated-storage/#writing-logs)
-K/V store. In the event of an even number of nodes in the primary site, we
-will proactively designate one node to be a [non-voter node](https://github.com/openbao/openbao/issues/578).
-From Geo's information, we'll populate all node's [`retry_join`](https://openbao.org/docs/configuration/storage/raft/#retry_join-stanza)
-configurations with reference to the other nodes for discoverability.
-In the future, we can also designate non-primary sites to be non-voter nodes
-as well. The number of sites or latency of replication will thus not impact
-the latency of writes in the general case.
-
-With the PostgreSQL storage backend, we can rely on Geo's existing replication
-of the PostgreSQL backend and no additional changes will be necessary.
+instance. One node will be designated primary by OpenBao HA election: this
+is a random node on the primary site as the secondary Geo sites will have
+a read-only PostgreSQL replica which cannot acquire the OpenBao lock.
 
 When runners contact the OpenBao instance, if their request does not hit the
 active node, OpenBao will route the request through its GRPC request forwarding
-mechanism.
+mechanism. This means it should work with the existing OpenBao HA support
+regardless of whether it hits a Geo Primary or Secondary site.
 
 In the event of a failover, Geo will be able to bring up the new site
-designated as primary and data will already have been replicated, either
-through PostgreSQL's replication or through Raft's synchronization process.
-In the future and in the case of the latter, Rails, via Geo's indication, will
-update the node's Raft configuration to no longer be non-voter and restart the
-node so a new leader is elected. In the event of later improvements to
-Postgres backend to indicate desired leadership status, a similar change could
-be applied there as well when a site's status changes. This will also help to
-align the definitions of primary sites between Geo and OpenBao.
+designated as primary (due to the PostgreSQL database being marked writable)
+and data will already have been replicated (via PostgreSQL replication)
+without configuration changes to OpenBao.
 
-The net result is that Geo is not responsible for data replication for
-OpenBao, but is still used as a source of leadership data so that a consistent
-customer experience is achieved.
+The net result is that Geo is responsible for data replication for OpenBao
+using a known PostgreSQL database (unless the customer brings their own
+database) and OpenBao should integrate with Geo semantics.
 
-#### Cells and multi-replication zones
+#### Cells
 
-Initially we will support one logical OpenBao cluster per instance. In the
+Initially we will support one global OpenBao cluster per instance. In the
 future [with cells](/handbook/engineering/architecture/design-documents/cells/),
-we'd expect each tenant to cluster affinity:
+we'd expect each tenant to have cluster affinity. Each GitLab cell will have
+its own OpenBao cluster, as each cell will have its own local database (whether
+part of the central database or a secondary PostgreSQL instance for secrets
+manager). From an engineering PoV, all data is currently isolated within a
+project or group, which will live on exactly one Cell, so no cross-cell data
+access patterns exist. Cells integration is thus mostly operational.
+
+The biggest issue thus is supporting the ability to
+[migrate](/handbook/engineering/architecture/design-documents/cells/iterations/cells-1.5/)
+customers into the Cells architecture, to allow operators to rebalance Cells.
+This requires two pieces:
+
+1. Being able to [split](https://gitlab.com/gitlab-org/gitlab/-/issues/543014)
+   an existing organization or set of repositories with secrets.
+2. Being able to [move](https://gitlab.com/gitlab-org/gitlab/-/issues/543001)
+   an organization across various Cells.
+
+From discussion with the Tenant Scale team, we've opted to push this
+functionality into OpenBao; this spawned two upstream
+[RFCs](https://gist.github.com/cipherboy/d658f06b871d5bee0d9a5cd130b1173b)
+(federation of namespaces and cross-cluster namespace moves) to allow for
+near-zero-downtime migrations.
+
+Currently we focus just on running pipelines: as the organization is moving
+between Cells, [Org Mover](https://gitlab.com/groups/gitlab-org/-/epics/12859)
+can first set up federation on all namespaces in the destination Cell,
+pointing back to the namespaces on the existing parent cell. This allows
+pipelines to seamlessly execute across either Cell and Rails to maintain
+read-only access to OpenBao via the use of
+[inline authentication](https://openbao.org/docs/rfcs/inline-auth/).
+
+After the rest of the organization has moved, Org Mover can then trigger the
+OpenBao data move. This will be handled by OpenBao via the cross-cluster
+namespace move RFC mentioned above. When completed, Org Mover or Rails will
+then be able to finalize the move, enabling the cloned namespace on the
+destination Cell's OpenBao instance and removing the namespace off of the
+original source Cell's OpenBao instance (potentially leaving reverse
+federation intact on the source cell instance to allow any straggling jobs to
+continue to talk to the namespace on the new OpenBao instance).
+
+To support splitting, we introduce additional namespaces in OpenBao: rather
+than a single namespace at the GitLab tenant level, each scope of secrets
+(project or group) will also have its own namespace, meaning namespaces are
+never split and are kept atomic. This approach is reflected in the above
+hierarchy.
 
 #### Required enhancements
 
@@ -866,6 +974,12 @@ secrets encrypted using a combination of mechanisms, as they only encrypted
 entry is the root key.
 
 ##### Multi-tenancy through namespaces
+
+This landed [in OpenBao v2.3.0](https://github.com/openbao/openbao/releases/tag/v2.3.0).
+
+<details>
+
+<summary>Legacy explanation of OpenBao namespaces</summary>
 
 In the current design document, separate tenants' secrets would be encrypted
 using the same barrier encryption keys. This means compromise of a single
@@ -904,23 +1018,38 @@ plugin multiplexing within a namespace. When coupled with external runners
 for plugins, such as a container or cgroups, we could further isolate tenants
 data in memory.
 
-##### Chosen leader and Raft updates
+</details>
+
+##### Chosen leader
 
 When working in a Geo cluster, we'd ideally like the OpenBao primary node
 to align with the Geo cluster's definition of the primary site. We'll want
-update OpenBao to give a suggested leader or add non-leader/voter status to
-nodes on secondary sites.
+update OpenBao to give non-voting status on a PostgreSQL read-only replica
+so that the secondary site's OpenBao does not attempt to become the leader.
 
-### Packaging and deployment
+This is proposed in [an upstream PR](https://github.com/openbao/openbao/pull/1284).
 
-OpenBao maintains an upstream [Helm chart](https://github.com/openbao/openbao-helm)
-that can be used for deploying OpenBao in a Kubernetes environment. This can
-be referenced and configured from the [GitLab Helm chart](https://docs.gitlab.com/charts/)
-as required. In Kubernetes deployments, Proxy can be used in a sidecar
-container in the Rails monolith.
+### Backup and Restore
 
-For self-hosted, OpenBao server will also be executed by GitLab Rails in
-addition to the proxy.
+Backup and restore of this solution boils down to two aspects:
+
+1. Database
+2. Seal mechanism
+
+Because of [our choice of PostgreSQL](#storage-backend) as the storage
+backend, refer to your database provider's [documentation](https://www.postgresql.org/docs/current/backup.html)
+for backup and restore of the database. For instance, on Runway this
+[is performed automatically](https://docs.runway.gitlab.com/runtimes/cloud-run/reference/blueprints/cloudsql-for-postgres/#backup-for-an-instance).
+
+In the case of an external auto-unseal mechanism, refer to the provider's
+documentations. For the case of using the `static` auto-unseal mechanism
+transparently with Kubernetes secrets, refer to your Kubernetes secrets
+manager provider documentation.
+
+The combination of database and seal backup is sufficient to backup and
+restore OpenBao due to the use of [transactions](https://openbao.org/docs/rfcs/transactions/).
+
+After a restore, restart the OpenBao service to pick up the new data.
 
 ### Use case studies
 
@@ -930,14 +1059,11 @@ addition to the proxy.
 
 1. Authentication of clients other than GitLab Runner.
    GitLab Runner authenticates using JWT, for other types of clients, we need a secure and reliable method to authenticate requests to decrypt a secret.
-1. How to namespace data, roles, and policies to specific tenant.
-1. How to allow organizations to seal/unseal secrets vault on demand.
 1. Infrastructure setup, including how OpenBao will be installed for self-managed instances.
 1. How to best implement sharing of secrets between multiple groups in GitLab.
 1. Establish our protocol and processes for incidents that may require sealing the secrets vault.
 1. How to support protected and environment specific rules for secrets.
 1. How to audit secret changes. Do we want to use [audit socket](https://openbao.org/docs/audit/socket/)?
-1. Do we want to structure project secret paths to be under namespaces to increase isolation between tenants?
 1. Should the secrets be revoked if a project or subgroup is moved under a different top-level group/organization?
 
 ## Alternative solutions
