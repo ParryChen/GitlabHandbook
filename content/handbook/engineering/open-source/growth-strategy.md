@@ -21,6 +21,7 @@ graph BT;
   id3(More Features)-->id1(More Users);
   id4(More Contributions)-.->id3(More Features);
 ```
+
 ### KPIs and Responsible departments
 
 | Part of flywheel | Key Performance Indicator (KPI) | Department |
@@ -28,7 +29,7 @@ graph BT;
 | More Users | Stage Monthly Active Users | Product |
 | More Contributions | Unique Wider Community & Customer Contributors per month | Developer Relations and Engineering |
 | More Features | Merge Requests per release per engineer in product development | Engineering and Product |
-| More Revenue | Sales and Marketing |
+| More Revenue | IACV vs. plan | Sales and Marketing |
 
 ### Flywheel with two turbos
 
