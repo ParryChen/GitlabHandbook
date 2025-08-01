@@ -100,6 +100,7 @@ Upon submission, a GitLab Account Executive will:
 
 ### Service Attached Registrations
 
+#### How Service Attached Registrations Work
 Service attached registrations are for professional or advisory services that partners deliver for GitLab customers. These registrations may qualify for quarterly rebates and help meet Professional Services Partner program compliance requirements.
 
 The partner does not have to be the GitLab license seller of record and only one service attach registration qualifies per opportunity.  Each SOW can only be applied to one Service Attached Registration (i.e., one SOW cannot be used for multiple registrations). However, exceptions may be considered on a case-by-case basis for multi-phase projects that drive an add-on or upsell opportunity. An overview of the Service Attach program and available incentives are available in the [GitLab Partner Program Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/vtktpfdn20l5/_view). 
