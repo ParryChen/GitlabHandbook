@@ -51,7 +51,7 @@ ServiceNow is a SaaS Enterprise Service Management Platform that enables organiz
 | **Internal**: Inquiry is from a current GitLab team member | [HelpLab](/handbook/business-technology/enterprise-applications/guides/helplab-guide/#how-do-i-use-helplab) or via email people_operations@gitlab.com |
 | **External**: Inquiry is from a former GitLab team member or External party | people_operations@gitlab.com |
 
-GitLab remains a [Handbook First]({{< ref "handbook-usage#why-handbook-first" >}}) organization. However, in instances where the answer to a people-related question is not apparent, the next port of call would be People Operations.
+GitLab remains a [Handbook First](/handbook/about/handbook-usage/#why-handbook-first) organization. However, in instances where the answer to a people-related question is not apparent, the next port of call would be People Operations.
 
 #### What to Expect (SLA)
 
