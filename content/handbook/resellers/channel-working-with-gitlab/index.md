@@ -34,6 +34,7 @@ Professionals from authorized GitLab channel partner organizations can register 
 #### Portal Resources
 
 Once logged in, partners can access valuable resources including:
+
 - Partner registration and account management
 - Deal registration and opportunity management 
 - Training accreditation and learning modules 
