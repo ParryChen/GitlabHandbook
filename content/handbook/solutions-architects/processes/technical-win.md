@@ -37,7 +37,7 @@ A Technical Win is achieved when the customer's key technical stakeholders (e.g.
 
 Stick to the definition above. The most effective way to validate a technical win is to ask the customer direcly.  For example:
 
-- Can you confirm that we our solution and provides the required capabilities to achieve your goals?
+- Can you confirm that our solution provides the required capabilities needed to achieve your goals?
 - Is GitLab your preferred solution?
 - Are there any outstanding objections or technical concerns that would prevent you from adopting the solution?
 - Do you have confidence in GitLab as a partner to help you achieve your goals?
