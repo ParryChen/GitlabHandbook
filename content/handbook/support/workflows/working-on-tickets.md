@@ -208,7 +208,6 @@ List of responsibilities to cover during your shift (Hours to cover is the same 
 1. Document common issues and solutions to build knowledge base
 1. Work on Next Response Times (NRT) for existing tickets adding internal comments (no public replies allowed)
 
-
 ## FAQ
 
 ### How many new tickets should I pick up each week?
