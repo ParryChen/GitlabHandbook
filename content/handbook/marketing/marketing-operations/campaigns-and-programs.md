@@ -985,7 +985,7 @@ It is critical that any reference to asset number in Marketo automation (not tok
   - Move the new asset number to the bottom of the list (to keep the numbers in order).
 - `Not added to SFDC` - This isn't a campaign to activate, but this report will help you track issues with leads being added to SFDC.
   - **Smart List**: In filter 2 - `Member of SFDC Campaign` add the specific SFDC campaigns for this program. Click on green plus sign, then start typing. A list of SFDC campaigns will come up and you can click on them to add them to the list. Click OK.
-- If your assets are for Finserv or PubSec, you need to add the SFDC campaigns to nurture processing to make sure people go into the current nurture program. 
+- If your assets are for Finserv or PubSec, you need to add the SFDC campaigns to nurture processing to make sure people go into the current nurture program.
   - For Finserv: Update the Smart Lists for [00d - Add to Finserv nurture](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC62869A1ZN19) and [Vertical check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64233B2ZN19)
   - For PubSec: Update the Smart Lists for [Nurture - PubSec check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64118A1ZN19), [00 - Add to PUBSEC](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC24342A1ZN19), and [PubSec - Action Stream check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64194A1ZN19)
 
@@ -1317,7 +1317,7 @@ _e.g.: 2020_Social_AutomatedSoftwareDelivery_autoSD_LinkedIn Lead Gen_
 - If your new form promotes an asset that [qualifies for an action stream](/handbook/marketing/lifecycle-marketing/email-processes-requests/#action-streams), click on the [Action Stream tagging: (LinkedIn) Check Asset](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC58851A1ZN19) program. Otherwise, skip this step.
 - Smart List: Add the name of the LinkedIn Lead Gen form in filter 1.
 - Flow: Add the name of the LinkedIn Lead Gen form in filter 1.
-- If your assets are for Finserv or PubSec, you need to add the SFDC campaigns to nurture processing to make sure people go into the current nurture program. 
+- If your assets are for Finserv or PubSec, you need to add the SFDC campaigns to nurture processing to make sure people go into the current nurture program.
   - For Finserv: Update the Smart Lists for [00d - Add to Finserv nurture](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC62869A1ZN19) and [Vertical check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64233B2ZN19)
   - For PubSec: Update the Smart Lists for [Nurture - PubSec check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64118A1ZN19), [00 - Add to PUBSEC](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC24342A1ZN19), and [PubSec - Action Stream check](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC64194A1ZN19)
 

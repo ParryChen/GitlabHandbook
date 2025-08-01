@@ -251,13 +251,13 @@ Due to Hyperscaler MDF program definition and GitLab's recent audit requirements
 
 #### Step 1: Transfer Budget to Hyperscaler Allocadia Activity
 
-1. Go to Allocadia Channel MDF 
+1. Go to Allocadia Channel MDF
 2. Click the purple "Request Transfer" button
 3. Fill out the transfer request form
 
 #### Step 2: Allocadia Setup
 
-1. In the Hyperscaler activity plan, create event sub-category 
+1. In the Hyperscaler activity plan, create event sub-category
 2. Add two line items under the sub-category:
     1. Line Item 1: "Channel MDF" - Positive amount (e.g., +$3,000)
     2. Line Item 2: "Hyperscaler MDF" - Negative amount (e.g., -$3,000)
@@ -266,10 +266,10 @@ Due to Hyperscaler MDF program definition and GitLab's recent audit requirements
 
 Determine your payment recipient carefully. Direct payments to partners are not allowed per audit requirements, but you can pay third-party vendors with proper invoices. If using the third-party approach, obtain vendor details from your partner and onboard them if they're not already in the system.
 
-Process two separate transactions: 
+Process two separate transactions:
 
 1. Follow the standard claim process (link to handbook page section) to receive the Hyperscaler MDF payment to GitLab
-2. Pay the vendor or partner through GitLab MDF with proper invoicing documentation. 
+2. Pay the vendor or partner through GitLab MDF with proper invoicing documentation.
 
 #### Step 4: GitLab Issue
 
@@ -293,11 +293,11 @@ Process two separate transactions:
 
 #### Third Play Involvement
 
-When Triple Play events involve both GitLab Channel MDF and Hyperscaler MDF, costs are divided into equal thirds among all participating parties: Partner pays 1/3, GitLab pays 1/3, Hyperscaler reimburses 1/3. 
+When Triple Play events involve both GitLab Channel MDF and Hyperscaler MDF, costs are divided into equal thirds among all participating parties: Partner pays 1/3, GitLab pays 1/3, Hyperscaler reimburses 1/3.
 
 ##### Invoice Allocadia Setup
 
-1. Invoice 1 - Channel MDF 
+1. Invoice 1 - Channel MDF
 
     1. Partner receives Invoice 1 for their 1/3 of total event cost
     2. Partner follows standard MDF process for their portion (if using MDF)
@@ -306,7 +306,7 @@ When Triple Play events involve both GitLab Channel MDF and Hyperscaler MDF, cos
 
     3. Alternative option: Partner may choose to self-fund their portion without MDF
 
-2. Invoice 2 - Hyperscaler MDF 
+2. Invoice 2 - Hyperscaler MDF
 
     1. GitLab receives Invoice 2 for remaining 2/3 of total event cost
     2. Process through standard Coupa workflow with outside vendor
@@ -318,7 +318,7 @@ When Triple Play events involve both GitLab Channel MDF and Hyperscaler MDF, cos
     4. Hyperscaler reimburses GitLab for 1/3 (half of the 2/3 GitLab receives)
     5. Net result: GitLab pays 1/3, Hyperscaler effectively pays 1/3 through reimbursement
 
-Example: Total Event Cost: $9,000 
+Example: Total Event Cost: $9,000
 
 1. Invoice 1 to Partner: $3,000 (Partner handles via their MDF or self-funding)
 
