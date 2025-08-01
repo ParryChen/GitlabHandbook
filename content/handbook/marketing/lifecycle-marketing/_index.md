@@ -11,15 +11,14 @@ twitter_creator: '@gitlab'
 ## Overview
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-[Lifecycle Marketing](/job-families/marketing/marketing-campaign-manager/#user-lifecycle-marketing) is responsible for strategizing, executing, and optimizing a data-driven user lifecycle communications strategy and overall email marketing plan, including ongoing nurture email campaigns.
+Lifecycle Marketing is responsible for strategizing, executing, and optimizing a data-driven user lifecycle communications strategy and overall email marketing plan, including ongoing nurture email campaigns.
 
 This role works closely across Marketing for all things email, and directly with the Product Growth, Data, and Self-service Teams to collaborate, plan, and prioritize communication to better engage GitLab users and progress them through the buyer and customer lifecycle. Our goal is to showcase GitLab’s value, empower effective product use, and drive meaningful connections through touchpoints like sales meetings, events, and webinars.
 
-[Read the job family here >>](/job-families/marketing/marketing-campaign-manager/#user-lifecycle-marketing)
-
 For more information on email marketing at GitLab, please visit the following pages:
 
-* [Nurture programs](/handbook/marketing/lifecycle-marketing/emails-nurture/)
+* [Internal handbook overview](https://internal.gitlab.com/handbook/marketing/lifecycle-marketing/)
+* [Nurture programs](https://internal.gitlab.com/handbook/marketing/lifecycle-marketing/email-nurtures/)
 * [Best practices](/handbook/marketing/lifecycle-marketing/email-best-practices/),
 * [Email processes and requests](/handbook/marketing/lifecycle-marketing/email-processes-requests/)
 
