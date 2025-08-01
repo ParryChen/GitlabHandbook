@@ -6,7 +6,7 @@ title: Real Time Analytics with Siphon and Data Insights Platform
 status: proposed
 creation-date: "2025-07-22"
 authors: [ "@arun.sori" ]
-coaches: [ "@aheygi" ]
+coaches: [ "@ahegyi" ]
 dris: [ "", "" ]
 owning-stage: "~group::platform insights"
 participating-stages: []
@@ -27,7 +27,7 @@ For long pages, consider creating a table of contents.
 
 ## Summary
 
-Within ~group::platform insights we have been building foundational blocks like [Siphon](https://gitlab.com/gitlab-org/analytics-section/siphon) that aims to unlock real time analytics on data generated across Gitlab in a consistent and performant manner.
+Within ~group::platform insights we have been building foundational blocks like [Siphon](https://gitlab.com/gitlab-org/analytics-section/siphon) that aims to unlock real-time analytics on data generated across GitLab in a consistent and performant manner.
 
 <!-- TODO: specify scale at which this will be applicable at -->
 
@@ -95,7 +95,7 @@ concrete writing Blocks:
 * Query API in DIP / direct rails access / GLQL
 -->
 
-This blueprint proposes **standardized architectural patterns** for building real-time analytics features at scale using our foundational data platform components: Siphon, NATS, ClickHouse, and Data Insights Platform(DIP).
+This blueprint proposes **standardized architectural patterns** for building real-time analytics features at scale using our foundational data platform components: Siphon, NATS, ClickHouse, and Data Insights Platform (DIP).
 Rather than each team solving data replication and analytics independently, we establish proven patterns that can be replicated across GitLab.
 
 ### Reference Use Case: Issue and Value Stream Analytics
@@ -138,7 +138,7 @@ This pattern applies broadly to other analytical needs across GitLab:
 
 - Siphon replicates specific tables data (`issues`, `merge_requests`, `issue_assignees`, `label_links`, `audit_events`) as Logical Replication (LR) Events to dedicated NATS subjects
 - NATS provides ordering guarantees and durability for change events
-- Each replicated table maps to a corresponding ClickHouse table with an identical schema
+- Each replicated table maps to a corresponding ClickHouse table with a mostly identical schema
 - ClickHouse consumer reads the LR events from NATS and converts them into applicable rows which are inserted in batches
 
 Note that consumers will ignore the columns from the events that they don't know about so it is important to keep the clickhouse schema in sync. See this [decision](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/decisions/009_downstream_db_schema_management.md?ref_type=heads) for more details.
@@ -149,7 +149,7 @@ Note that consumers will ignore the columns from the events that they don't know
 Steps for including respective Gitlab tables for replication via Siphon and available for querying:
 
 0. Recognize the tables that should be optimized for analytical use cases
-1. Add tables configuration to siphon
+1. Add tables configuration to Siphon
 2. Define correspoding schema for the tables in ClickHouse
 3. Define queries by applying the patterns that reflects the usage of the data
 4. Query the data available on ClickHouse
@@ -161,8 +161,8 @@ Steps for including respective Gitlab tables for replication via Siphon and avai
 As the schema in ClickHouse are identical to Postgres version at first, we often need to move the data via [materialized views](https://clickhouse.com/docs/materialized-view/incremental-materialized-view) to a more de-normalized and analytics friendly schema.
 
 Materialized View Strategy:
-1. Raw Data Tables: Direct replicas from PostgreSQL maintain referential integrity
-2. Denormalized Views: Join related tables into analysis-friendly structures
+1. Raw Data Tables: Direct replicas from PostgreSQL maintain data integrity
+2. Denormalized Views: Join related tables into analysis-friendly structures, optimized for specific access patterns
 3. Aggregated Views: Pre-compute common metrics and time-series data
 
 Key thing to note about the [materialized views](https://clickhouse.com/docs/materialized-view/incremental-materialized-view) here is that they should be think of as insert triggers which only operate on the incoming block of data on which they are defined.
@@ -171,7 +171,7 @@ Specific definitions will depend on the underlying schema but we have compiled f
 
 First of these optimization is **improved hierarchical lookup** for gitlab data like merge requests, issues, vulerabilities etc. See this [blueprint]() for more details.
 
-In short each row is attached with a `traversal_path`  which contains all ancestors for the given namespace record. This improves lookups for specific projects, namespaces or groups significantly.
+In short, each row is attached with a `traversal_path`  which contains all ancestors for the given namespace record. This improves lookups for specific projects, groups or organizations significantly.
 
 For example `traversal_path='1/9970/55154808/95754906/'` for [Siphon]() project.
 
