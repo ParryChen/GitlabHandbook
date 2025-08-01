@@ -15,7 +15,6 @@ twitter_creator: '@gitlab'
 
 This role works closely across Marketing for all things email, and directly with the Product Growth, Data, and Self-service Teams to collaborate, plan, and prioritize communication to better engage GitLab users and progress them through the buyer and customer lifecycle. Our goal is to showcase GitLab’s value, empower effective product use, and drive meaningful connections through touchpoints like sales meetings, events, and webinars.
 
-
 [Read the job family here >>](/job-families/marketing/marketing-campaign-manager/#user-lifecycle-marketing)
 
 For more information on email marketing at GitLab, please visit the following pages:
