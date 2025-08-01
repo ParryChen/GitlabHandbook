@@ -153,7 +153,7 @@ There will be no breaking changes to any of the currently used endpoints, includ
 - All realm-level applications will be [published/synced to the Topology service](../cells/topology_service.md#claim-service)
 and will be available for querying globally. Cells may choose to cache some of the realm-level application details since
 they are queried several times in the flow.
-- All current OAuth applications will be relam-level, to ensure backward compatibility.
+- All current OAuth applications will be realm-level, to ensure backward compatibility.
 - All new OAuth applications will be organization-level by default, this includes group and user level applications.
 - The decision on whether this setting should be visible to the customer and modifiable by the customer should be taken
 along with Product.
