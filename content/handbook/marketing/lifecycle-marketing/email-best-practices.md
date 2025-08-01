@@ -65,6 +65,7 @@ Preview text guidelines:
 * Complement, don't repeat the subject line
 * Include a clear benefit or action
 * Avoid default text like "View in browser"
+* Preview text should end with a period or exclamation point
 
 ### Email content best practices
 <!-- DO NOT CHANGE THIS ANCHOR -->
