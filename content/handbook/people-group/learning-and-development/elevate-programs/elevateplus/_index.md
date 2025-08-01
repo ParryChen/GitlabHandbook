@@ -85,9 +85,3 @@ We're committed to working with you to find a solution that let's you successful
 ### When I complete this program will I earn a certificate?
 
 Yes! Upon successful completion of the program, including attendance to all required live sessions, asynchronous learning participation, and Executive coaching sessions, participants will be awarded the GitLab Elevate+ certification.
-
-### Is there opportunity to participate in the program if I am an aspiring manager?
-
-Due to our priority to certify people leaders, participation by aspiring managers is not currently an option. We've put together a Level Up course available to all GitLab Team Members, to share the self-paced training content for each Elevate (please note, there is not yet an async option for Elevate+). You can check it out here: [Elevate Learning Materials](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/learning-path/elevate-learning-materials)
-
-
