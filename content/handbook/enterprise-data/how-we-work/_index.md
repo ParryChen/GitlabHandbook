@@ -118,6 +118,9 @@ Data Team Members are empowered to make scheduling decisions independently for B
 Priorities can shift based on changing business needs, urgent issues, or new strategic initiatives. Our approach to backlog management recognizes this reality and empowers team members to adapt dynamically while maintaining transparency and accountability.
 
 When higher priority work emerges (either by identifying by themselves, by Business Partners or their manager), team members should pause ongoing initiatives in favor of more critical items. However, the approach to priority changes differs based on the type of work:
+##### "Just Do It Now" Approach:**
+
+For tasks that are simple and direct enough to be completed immediately with little disruption to other work or need guidance from other team members, team members are empowered to use the "just do it now" approach. This builds on our empowerment principles and provides a streamlined way to address straightforward issues, helping to reduce backlog buildup. Examples include quick documentation updates, simple configuration changes, or minor bug fixes.
 
 **KRs and Strategic Projects:**
 For KRs, which are generally larger multi-quarter spanning work, priority changes should require broad alignment. KRs typically require contributions from multiple teams, and if one team member gets pulled into higher priority work, it must be discussed based on the overall impact to the KR and other team members' work. Before pausing or deprioritizing KR-related work, team members should consult with their manager and relevant stakeholders to assess the broader implications.
