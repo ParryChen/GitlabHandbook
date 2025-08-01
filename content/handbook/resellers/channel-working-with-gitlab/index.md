@@ -3,17 +3,17 @@ title: "Channel Partners: Working with GitLab"
 description: "How channel Partners can work with GitLab."
 ---
 
-_This guide is primarily for existing GitLab Services and Reseller Partners. Prospective channel partners should learn about GitLab partner programs and sign up [here](https://handbook.gitlab.com/handbook/resellers/)._
+_This guide is primarily for existing GitLab Services and Reseller Partners. Prospective channel partners should learn about GitLab partner programs and sign up [here](/handbook/resellers/)._
 
 ## Introduction
 
- This handbook serves as a companion to the program definitions, guidelines, and key information found in the [GitLab Channel Program](https://handbook.gitlab.com/handbook/resellers/channel-program-guide/) and Incentive Guides. It contains step-by-step processes for the most commonly used GitLab partner program elements, including: 
- - Partner portal registration and access 
- - Deal registrations 
- - Transacting GitLab products (quotes, orders, etc.) 
- - Service registrations
- - Not for Resale (NFR) licenses
- - Partner marketing resources 
+ This handbook serves as a companion to the program definitions, guidelines, and key information found in the [GitLab Channel Program](/handbook/resellers/channel-program-guide/) and Incentive Guides. It contains step-by-step processes for the most commonly used GitLab partner program elements, including: 
+- Partner portal registration and access
+- Deal registrations 
+- Transacting GitLab products (quotes, orders, etc.) 
+- Service registrations
+- Not for Resale (NFR) licenses
+- Partner marketing resources 
 
  ---
 
@@ -21,8 +21,9 @@ _This guide is primarily for existing GitLab Services and Reseller Partners. Pro
 
 #### First-Time Setup 
 
-Professionals from authorized GitLab channel partner organizations can register for portal access in a few simple steps: 
-1. Visit the [GitLab Partner Portal](https://partners.gitlab.com/) 
+Professionals from authorized GitLab channel partner organizations can register for portal access in a few simple steps:
+ 
+1. Visit the [GitLab Partner Portal](https://partners.gitlab.com/)
 2. Select "Register" in the top right corner 
 3. Confirm your organization affiliation 
 4. Click "Next" and complete your information 
@@ -33,7 +34,7 @@ Professionals from authorized GitLab channel partner organizations can register 
 #### Portal Resources
 
 Once logged in, partners can access valuable resources including:
-- Partner registration and account management 
+- Partner registration and account management
 - Deal registration and opportunity management 
 - Training accreditation and learning modules 
 - Sales, services, program, and marketing resources 
@@ -53,9 +54,9 @@ Partners should provide detailed information about their capabilities, alliances
 
 GitLab training programs are available through the [GitLab Partner Portal](https://partners.gitlab.com/) by visiting GitLab University. Partners will find accreditation courses and testing required to meet GitLab program requirements for sales, pre-sales, technical, and professional services training. 
 
-Visit the [Channel Partner Training and Certifications](https://handbook.gitlab.com/handbook/resellers/training/) handbook page for additional information, including different accreditation requirements for Open Partner and Select Partner tracks. 
+Visit the [Channel Partner Training and Certifications](/handbook/resellers/training/) handbook page for additional information, including different accreditation requirements for Open Partner and Select Partner tracks. 
 
---- 
+---
 
 ### Deal Registrations 
 
@@ -75,8 +76,8 @@ To promote partner growth and profitability, manage channel conflict, and provid
 2. Choose "Add a Registration" 
 3. Select "GitLab" from the vendor list 
 4. Choose your program type:
-  1. **Deal Registration**: For standard licensing sales (Referral, Resale, or MSP)
-  2. **Service Attached Registration**: For services delivery rebate program participation
+   1. **Deal Registration**: For standard licensing sales (Referral, Resale, or MSP)
+   2. **Service Attached Registration**: For services delivery rebate program participation
 5. Complete all required information thoroughly
 6. Select "Submit the deal" 
 7. Proceed through the review and approval process 
@@ -84,6 +85,7 @@ To promote partner growth and profitability, manage channel conflict, and provid
 #### Licensing Registration Requirements
 
 Upon submission, a GitLab Account Executive will:
+
 - Review the application
 - Confirm if you're first to register the opportunity
 - Work with you to verify it's a qualified sales opportunity
@@ -106,6 +108,7 @@ The partner does not have to be the GitLab license seller of record and only one
 **Approved - Qualifies for Rebate and PSP**
 
 Requirements:
+
 - Completion of associated software opportunity (closed-won)
 - Partner must be a GitLab Professional Services (PSP) partner
 - Fully executed Statement of Work (SOW) submitted to partnersupport@gitlab.com. Partner may alternatively provide written customer acknowledgement of completed work descriptions for customers in regulated industries (e.g., Public Sector), provided all criteria noted below are met
@@ -135,11 +138,13 @@ Requirements:
 #### Direct Transactions (Select Partners)
 
 Select Partners and partners in areas without active distributors purchase directly through GitLab. To receive a quote:
-1. [Register a deal](https://handbook.gitlab.com/handbook/resellers/channel-working-with-gitlab/#submitting-a-deal-registration) or contact your Ecosystem Sales Manager
+
+1. Register a deal or contact your Ecosystem Sales Manager
 2. Work with the assigned sales team throughout the opportunity
 3. Submit purchase orders to your assigned sales team
 
 **Important Notes**:
+
 - GitLab quotes reflect reseller pricing exclusive of incentive rebates
 - Discounts are not meant for end customers to see
 - Generate your own customer quotes with appropriate discounts
@@ -149,6 +154,7 @@ Select Partners and partners in areas without active distributors purchase direc
 #### Distribution Partners 
 
 Open Partners must purchase through distribution partners in territories with active distributors:
+
 - **North America**: [Climb CS](https://www.climbcs.com/) - sales@climbcs.com (US), sales@climbcs.ca (Canada)
 - **EMEA**: [Amazic](https://distribution.amazic.com/) - gitlab@amazic.com
 - **Japan**: [Networld](https://www.networld.co.jp/product/gitlab/) - gitlab-info@networld.co.jp or [SB C&S](https://cas.softbank.jp/) - SBCASGRP-DevOps+gitlabdisti@g.softbank.co.jp
@@ -170,6 +176,7 @@ Once an order is invoiced and the customer accepts the EULA, they can activate t
 For technical support needs or subscription changes, partners should submit support tickets on behalf of customers. Access detailed instructions in the [Partner Portal Guide](https://partners.gitlab.com/prm/api/objects/v1/asset/hugkbmggdhtg/_view).
 
 To submit support tickets:
+
 1. Navigate to Common Requests in the Partner Portal
 2. Review the Technical Support for Customers content on the “Technical Readiness” page 
 3. Select the relevant support ticket
@@ -177,7 +184,8 @@ To submit support tickets:
 
 #### End User License Agreement (EULA)
 
-All orders require an executed [EULA](https://handbook.gitlab.com/handbook/legal/subscription-agreement/) for new subscriptions or add-ons:
+All orders require an executed [EULA](/handbook/legal/subscription-agreement/) for new subscriptions or add-ons:
+
 1. **License Key Deployment** (default): Customer receives download link and accepts terms to get key
 2. **Physical Signature**: Fully countersigned document for customers requiring it
 
@@ -217,11 +225,13 @@ The GitLab Not-for-Resale (NFR) Program offers qualified GitLab partners with fr
 #### License Allocation
 
 **Select Partners**:
+
 - Up to 25 Ultimate users per license type (50 total: 25 Self-Managed, 25 SaaS)
 - Up to 5 Duo product users
 - Additional licenses available with business justification
 
 **Open Partners**:
+
 - Up to 10 Ultimate users per license type (20 total: 10 Self-Managed, 10 SaaS)
 
 **[AWS DevOps Competency Partners**](https://aws.amazon.com/devops/partner-solutions/?blog-posts-cards.sort-by=item.additionalFields.createdDate&blog-posts-cards.sort-order=desc&partner-case-studies-cards.sort-by=item.additionalFields.sortDate&partner-case-studies-cards.sort-order=desc&ams%23interactive-card-vertical%23pattern-data--1779552283.filter=%257B%2522filters%2522%253A%255B%255D%257D&ams%23interactive-card-vertical%23pattern-data-536548140.filter=%257B%2522filters%2522%253A%255B%255D%257D&ams%23interactive-card-vertical%23pattern-data-1402826068.filter=%257B%2522filters%2522%253A%255B%255D%257D):
@@ -272,7 +282,7 @@ Channel Partners are expected to have a GitLab landing page on their organizatio
 - "What Is GitLab?" paragraph from [press kit](https://about.gitlab.com/press/press-kit/})
 - Links to corresponding [about.gitlab.com](https://about.gitlab.com/) pages for product mentions
 
---- 
+---
 
 ### Partner Communications
 
@@ -293,12 +303,12 @@ GitLab communicates with partners through multiple channels:
 
 **Not receiving communications?** Contact the Partner Help Desk at PartnerSupport@GitLab.com to be re-added to communications.
 
---- 
+---
 
 ### Contact Information
 
 For assistance, contact:
+
 - Your GitLab Ecosystem Sales Manager
 - PartnerSupport@GitLab.com 
-
 
