@@ -157,14 +157,14 @@ Key thing to note about the [materialized views](https://clickhouse.com/docs/mat
 
 Specific definitions will depend on the underlying schema but we have compiled few optimizations for improved reference lookups via filters like namespaces and projects.
 
-First of these optimization is **improved hierarchical lookup** for gitlab data like merge requests, issues, vulerabilities etc. See this [blueprint]() for more details.
+First of these optimization is **improved hierarchical lookup** for gitlab data like merge requests, issues, vulerabilities etc. See this [blueprint](/handbook/engineering/architecture/design-documents/data_insights_platform_hierarchical_data_retrieval_optimization) for more details.
 
 In short, each row is attached with a `traversal_path`  which contains all ancestors for the given namespace record. This improves lookups for specific projects, groups or organizations significantly.
 
-For example `traversal_path='1/9970/55154808/95754906/'` for [Siphon]() project.
+For example `traversal_path='1/9970/55154808/95754906/'` for [Siphon](https://gitlab.com/gitlab-org/analytics-section/siphon/) project.
 
 <details>
-<summary>A concrete example of filtering issues down to a particular user</summary>
+<summary>A concrete example showing the SQL definitions and using the filter down to a particular user</summary>
 
 ```sql
 CREATE TABLE namespace_traversal_paths(
@@ -275,9 +275,9 @@ This is better illustrated via an example:
 
 ![Issue-> Assignee->Work Items Overview](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/siphon_issue.png)
 
-In this example, the hierarchy_work_items pulls `id` via a MV on `siphon_issues` and also assignees using JOINs on the source table.
+In this example,`hierarchy_work_items` pulls `id` via a MV on `siphon_issues` and also assignees by JOINing on table `siphon_issue_assignees`.
 
-However, when a related table like `siphon_issue_assignees` change, those changes are not automatically reflected in `hierarchy_work_items` because the MV can only listens to changes on its source table `siphon_issues`.
+However, when a related table like `siphon_issue_assignees` changes, those changes are not automatically reflected in `hierarchy_work_items` because the MV can only listens to changes on its source table `siphon_issues`.
 
 Siphon solves this problem by introducing a mechanism that automatically re-inserts a row in the final table by tracking updates on its depenedent table.
 
@@ -302,18 +302,18 @@ clickhouse:
 
 ##### How it works
 
-When we receive a change event on the `siphon_issue_assignees` subject, the consumer listening on it and responsbile for writing into ClickHouse:
+When we receive a change event on the `siphon_issue_assignees` subject, the consumer responsbile for writing the events into ClickHouse:
 
 1. Inserts the rows into `siphon_issue_assignees` as usual.
 2. Before acknowledging the message, it emits a logical replication event to the `siphon_issues` subject with a special event type marking it as a refresh event. This only contains the primary key values for the related rows in upstream(`siphon_issue_assignees`).
 3. The goroutine processing the `issues` subject will picks up this event and after recognising that it is a special event it will: select the latest row from `siphon_issues` for each primary key and will re-insert that row with a new version.
 
-As a result, the `hierarchy_work_items` will see an update on `siphon_issue`, triggering a fresh JOIN — so assignees will stay in sync with upstream.
+As a result, the `hierarchy_work_items` will see an update on `siphon_issue`, triggering a fresh JOIN — so assignees will stay in sync with upstream table.
 
 #### 4. Consistent access for optimized tables
 
 All replicated tables in Siphon initially use the `ReplacingMergeTree` engine with ordering keys that are intially based on how the original table is designed.
-It is possible to create an optimized view with a different set of ordering key, for e.g.
+It is possible to create a view optimized for a separate access pattern with a different set of ordering key, for e.g.
 
 ```sql
       CREATE TABLE IF NOT EXISTS siphon_label_links
@@ -338,14 +338,16 @@ to optimize access via target_id, this can be duplicated with the help of materi
         ...
       )
       ENGINE = ReplacingMergeTree(version, deleted)
-      PRIMARY KEY (target_id, label_id, id)
+      PRIMARY KEY (target_id, label_id, id) -- notice the change in keys
 ```
 
-One thing to note here is that row updates are treated as INSERT statements(to work with ClickHouse and underlying table engine).
+Important thing to note here is that row updates are treated as INSERT statements(to work with ClickHouse and underlying table engine).
 
-So in cases like these, this can result in data consistency issues when the values in the original table `siphon_label_links` are updated correctly with the deduplication mechanism of `ReplacingMergeTree` but the optimized table would end up with copies of both the old and the new row.
+So in cases like above, this can result in data consistency issues when the values in the original table `siphon_label_links` are updated correctly with the deduplication mechanism of `ReplacingMergeTree` but the optimized table would end up with copies of both the old and the new row.
 
-Siphon will take care of this with the consumer listening on the subject for the upstream table will instead of inserting a new row version, inserts 2 rows one for deleting the old row and one for inserting the new version.
+Siphon will also have an system to fix this.
+The consumer listening for events on the upstream table will not plainly insert a new row version as is.
+Instead it will insert 2 rows, one for deleting the old row and one for inserting the new version.
 This will work as a delete cascade for the row in the downstream table based on materialized view.
 
 #### 5. Query Interface Options
