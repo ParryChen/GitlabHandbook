@@ -404,6 +404,49 @@ For the following, you can update 1 issue then drag it down (at least for email 
 8. Upload issue to the campaigns project using the import button. https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/uploads/c644b04f8460d6f1007e731093ff16fc/Screen_Shot_2022-08-11_at_2.10.56_PM.png
 9. Check to make sure your issues uploaded correctly and are in the right epic!
 
+## Adding "add to calendar" links in our emails without using 3rd party tools
+<!-- DO NOT CHANGE THIS ANCHOR -->
+Example:
+
+[Add to google calendar](https://gitlab.com/) | [Add to other calendar](https://gitlab.com/)
+
+**Note:** gmail inboxes a majority of our sends, according to litmus analytics pixel data. Outlook makes up 3-15% of our recipients. This is exactly what Limus did:
+
+It's virtually impossible to support all the calendar applications available. To help us understand what calendar tools to focus on, we took a look at our Email Analytics data. The most popular email clients our subscribers use are Apple Mail, Gmail, and Outlook. Using this data, we focused our efforts on creating a "add to calendar" button that would be compatible with iCalendar, Google's calendar, and Outlook's calendar.
+[Learn More Here](https://www.litmus.com/blog/how-to-create-an-add-to-calendar-link-for-your-emails)
+
+### Steps to manually creating "add to calendar" links in our emails
+<!-- DO NOT CHANGE THIS ANCHOR -->
+* Create google calendar link for your events
+  * Use this tool to generate your event information: [https://kalinka.tardate.com/](https://kalinka.tardate.com/)
+  * You would have to copy and paste the information for the event from marketo to the tool above, this takes about 2 minutes
+    * Location should be formatted as follows to show up as an address in the google calendar invite:
+
+      **747 Howard St, San Francisco, CA 94103, USA**
+    * Make sure time zone is correct
+
+  * Create link [Example Here](https://www.google.com/calendar/event?action=TEMPLATE&dates=20200406T150000Z%2F20200409T030000Z&text=Google%20Next%202020&location=747%20Howard%20St%2C%20San%20Francisco%2C%20CA%2094103%2C%20USA&details=https%3A%2F%2Fcloud.withgoogle.com%2Fnext%2Fsf%2F) and paste into correct template in Marketo as follows:
+
+    ```html
+    <a href="https://www.google.com/calendar/event?action=TEMPLATE&dates=20200206T035000Z%2F20200206T065000Z&text=Nouts%20test%20event&location=5107%20Oakbrook%20Drive%2C%20Durham%2C%20NC&details=nout's%20test%20event%20">Add to Google calendar</a>
+    ```
+
+* Create ICS file for all other calendars (mostly Outlook and Apple)
+  * Marketo can create an ICS file
+  * Add "Calendar File" Token to local tokens section
+  * Paste all necessary information (same as above)
+  * Add token to the email as follows:
+
+      `<a href="link goes here">Add to other calendar</a>`
+
+### Additional option for "add to calendar": APIs
+<!-- DO NOT CHANGE THIS ANCHOR -->
+* Use AddEvent API (available for $19/month billed annually for up to 50 events/month).
+
+  [https://www.addevent.com/c/plans-and-pricing](https://www.addevent.com/c/plans-and-pricing)
+* Use Eventable in Marketo (not sure about price)
+
+  [https://www.eventable.com/info/add-to-calendar-marketo/](https://www.eventable.com/info/add-to-calendar-marketo/)
 
 
 ## Action Streams
