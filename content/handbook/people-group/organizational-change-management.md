@@ -27,6 +27,7 @@ Change Management at GitLab is a structured, iterative approach to guiding teams
 - **Transparent**: Open communication throughout the process
 
 ## When to Use Our Change Management Framework
+
 At GitLab, there are many use cases for applying our change management framework. Consider it a methodology to apply when rolling out major initiatives that impact our people and ways of working.
 
 **Examples of when to use change management include:**
@@ -43,6 +44,7 @@ At GitLab, there are many use cases for applying our change management framework
 - Significant team restructures
 
 **Examples of when the full change management framework may not be necessary:**
+
 - Announcing new GitLab product features
 - Communicating executive-level updates that come directly from leadership
 - Implementing iterative changes that have a track record of team member input
