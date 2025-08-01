@@ -327,7 +327,6 @@ You can remove specific recurrences of scheduled sales nominated deployments. Th
 
 To cancel a send, follow [these directions](/handbook/marketing/marketing-operations/campaigns-and-programs/#canceling-an-email-send).
 
-
 #### Adding an A/B test Nurture Emails
 
 Because our nurture is setup calling to programs, we cannot use Marketo's Champion/Challenger to A/B test emails.
@@ -343,7 +342,6 @@ Instead, we should take the following steps:
 4. Document results on [A/B testing tracker](https://docs.google.com/spreadsheets/d/1BaGJbiYIG8187nnXXy2tvNtJyKXLV4CenCAZMYJbmeI/edit#gid=2079991889)
 
 Please see the [A/B testing section](/handbook/marketing/lifecycle-marketing/email-best-practices/#ab-testing-best-practices) below for best practices for conducting an A/B test.
-
 
 ## Newsletter
 <!-- DO NOT CHANGE THIS ANCHOR -->
