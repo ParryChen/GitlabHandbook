@@ -129,7 +129,7 @@ The tables below show the ownership of integrations living in the GitLab codebas
 | [Pipeline status emails](https://docs.gitlab.com/ee/user/project/integrations/pipeline_status_emails.html) | group Verify:Pipeline Execution | CI/CD pipeline notification integration |
 | [Emails on push](https://docs.gitlab.com/ee/user/project/integrations/emails_on_push.html) | group Create:Source Code | Source code event notification integration |
 | [Gmail Actions Buttons](https://docs.gitlab.com/ee/integration/gmail_action_buttons_for_gitlab.html) | [TO BE ASSIGNED] | Email integration with operational response capabilities |
-| [Squash TM](https://docs.gitlab.com/ee/user/project/integrations/squash_tm.html) | group Verify:Pipeline Testing | Test management integration |
+| [Squash TM](https://docs.gitlab.com/ee/user/project/integrations/squash_tm.html) | [TO BE ASSIGNED] | Test management integration |
 | Shimo | [TO BE ASSIGNED] | Documentation integration |
 | [Datadog integration](https://docs.gitlab.com/ee/integration/datadog.html) | group Runner | Monitoring integration |
 
