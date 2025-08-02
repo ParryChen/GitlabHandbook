@@ -268,3 +268,19 @@ The manager will inform the team and relevant stakeholders about the temporary d
 Conduct a Debriefing: The manager will meet with the team member to review the progress made, any challenges encountered, and the outcomes of decisions made in their absence.
 
 For more tips, check [returning from pto](/handbook/people-group/paid-time-off/#returning-from-pto).
+
+## Shift Engineer Time Off
+
+### Planning Coverage for Time Off
+
+Before their time off, Shift Engineers should find coverage for their weekend shifts. The following people should be considered first for covering shifts:
+
+1. Other Shift Engineers.
+1. Support Engineers in the CEOC role leading up to the weekend.
+1. Other Support Engineers, or ask a Manager for assistance finding coverage.
+
+Coverage is only required for weekends days being taken off. All other days can follow the normal time off recommendations.
+
+### Guidelines for Covering a Weekend Shift
+
+If you are covering for a Shift Engineer, be mindful of what tickets are allowed to have [public replies](/handbook/support/workflows/working-on-tickets/#weekend-focus-for-shift-engineers) posted during a weekend.
