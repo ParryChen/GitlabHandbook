@@ -11,4 +11,4 @@ Find the following communications around Knowledge Articles:
 
 2. Communications are added in the dedicated [#spt_knowledge-base](https://gitlab.enterprise.slack.com/archives/C07QDCG4AGH) Slack channel.
 
-3. Coomunity https://about.gitlab.com/community/ (TBD) 
+3. Coomunity https://about.gitlab.com/community/
