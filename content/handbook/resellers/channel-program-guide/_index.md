@@ -26,30 +26,30 @@ The most successful GitLab partners take a consultative, outcome-based approach 
 
 #### Why DevSecOps?
 
-DevSecOps is a large market with significant favorable trends. The DevSecOps Total Available Market (TAM) is estimated to be $40b, based on a GitLab internal assessment of market data.  This represents both the software and services opportunity that partners can pursue together with Gitlab.
+DevSecOps is a large market with significant favorable trends. The DevSecOps Total Available Market (TAM) is estimated to be $40b, based on a GitLab internal assessment of market data.  This represents both the software and services opportunity that partners can pursue together with GitLab.
 
 _“By 2027, 75% of organizations will have switched from multiple point solutions to DevOps platforms to streamline application delivery, up from 25% 
-in 2023.”_ Source: Gartner®, Optimize Your Selection of DevOps Toolchains and Platforms, Hassan Ennaciri, Chris Saunderson, Manjunath Bhat, Daniel 
-Betts, March 2024. GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally and is 
+in 2023.”_ Source: Gartner®, Optimize Your Selection of DevOps Toolchains and Platforms, Hassan Ennaciri, Chris Saunderson, Manjunath Bhat, Daniel
+Betts, March 2024. GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally and is
 used herein with permission. All rights reserved.
 
 #### Why GitLab?
 
-GitLab enables our customers to deliver better, more secure software faster with one platform for their entire software delivery lifecycle. Customers can boost efficiency and reduce cycle times of every user with the help of AI in every phase of the software development lifecycle - from planning and code creation to testing, security, and monitoring. 
+GitLab enables our customers to deliver better, more secure software faster with one platform for their entire software delivery lifecycle. Customers can boost efficiency and reduce cycle times of every user with the help of AI in every phase of the software development lifecycle - from planning and code creation to testing, security, and monitoring.
 
 GitLab customers gain clear & measurable benefits like 7x faster cycle times, along with improved uptimes, scalability, and security postures. Enterprise customers see over 400% ROI, as documented in the [Forrester® Consulting GitLab Ultimate's total economic impact](https://about.gitlab.com/blog/2024/11/13/gitlab-ultimates-total-economic-impact-483-roi-over-3-years/) report.  GitLab named a Leader in the [2024 Gartner® Magic Quadrant™ for DevOps Platforms](https://about.gitlab.com/gartner-magic-quadrant/) for the second consecutive year and also a Leader in the [2024 Gartner® Magic Quadrant™ for AI Code Assistants](https://about.gitlab.com/gartner-mq-ai-code-assistants/).
 
-To learn more about the GitLab platform,visit the [customer success stories](https://about.gitlab.com/customers/) page and [resources page](https://about.gitlab.com/resources/?topic=All+topics) for industry recognitions on https://about.gitlab.com/. 
+To learn more about the GitLab platform,visit the [customer success stories](https://about.gitlab.com/customers/) page and [resources page](https://about.gitlab.com/resources/?topic=All+topics) for industry recognitions on https://about.gitlab.com/.
 
 #### Building a Successful Business with GitLab
 
 GitLab focuses on working with partners who offer value-added DevSecOps Professionals Services to our joint customers, creating an opportunity for building profitable service practices that leverage GitLab as a strategic element to onboard customers and support their DevSecOps practices across technology stacks. The GitLab Ecosystem of partners is positioned to grow revenue through:
 
-- Professional services including implementions, migrations, integrations, managed services, training and DevOps optimization for customers.  Also, GitLab aligns to  broader opportunities such as app modernization, cloud migration and digital transformation initiatives.
+- Professional services including implementations, migrations, integrations, managed services, training and DevOps optimization for customers.  Also, GitLab aligns to  broader opportunities such as app modernization, cloud migration and digital transformation initiatives.
 - Rebates for partners delivering their own services to our customers. This helps our customers with deployment and adoption, and offers partners an additional source of services revenue and investment funds.
 - Annual GitLab software subscription resale margins. With the GitLab platform, partners can create a foundation for add on product sales as well as long-term recurring revenue.
 - Referrals for identifying new GitLab subscription opportunities.
-- Marketplace transactions through the AWS and/or GCP marketplaces, enabling partners to deliver broader, more integrated offerings with the hyperscalers and GitLab. 
+- Marketplace transactions through the AWS and/or GCP marketplaces, enabling partners to deliver broader, more integrated offerings with the hyperscalers and GitLab.
 
 ---
 
@@ -71,15 +71,16 @@ For complete details, additional resources, and step-by-step guides, visit the [
 
 Partners in the GitLab Partner Program are included in one of two tracks; Select and Open.  Additionally, partners can earn a separate services designation for developing a GitLab professional services practice.
 
+#### GitLab Open and Select Partner Requirements & Benefits
 #### Open Track
 
-The Open track is designed for resellers, integrators, and other sales and services partners committed to investing in their DevSecOps practice buildout and GTM efforts. Open resale partners transact via [GitLab Authorized Distributors active in their region](/handbook/sales/field-operations/channel-operations/#distributor-requirements-and-coverage-by-geo-and-market). There is no revenue requirement for Open partners. Partners in the business of delivering professional services are also encouraged to consider earning the GitLab Professional Services (PSP) designation. 
+The Open track is designed for resellers, integrators, and other sales and services partners committed to investing in their DevSecOps practice buildout and GTM efforts. Open resale partners transact via [GitLab Authorized Distributors active in their region](/handbook/sales/field-operations/channel-operations/#distributor-requirements-and-coverage-by-geo-and-market). There is no revenue requirement for Open partners. Partners in the business of delivering professional services are also encouraged to consider earning the GitLab Professional Services (PSP) designation.
 
 **Benefits for Open Partners:**
 
 - Broad sales and services enablement
 - Margins and referral fees
-- Deal Registration after the partner meets the required training as outlined below. 
+- Deal Registration after the partner meets the required training as outlined below.
 - GitLab badges
 - Field support
 
@@ -88,7 +89,7 @@ The Open track is designed for resellers, integrators, and other sales and servi
 To earn program benefits, Open partners must apply for the program, agree to the Master Partner Agreement, and complete the following minimum training requirements:
 
 - Two (2) employees completing the Professional Sales Accreditation for Partner course
-- One (1) employee completing Solutions Architect Verified Associate course 
+- One (1) employee completing Solutions Architect Verified Associate course
 
 #### Select Track _(by invitation only)_
 
@@ -112,15 +113,15 @@ Select partners can maintain their program compliance through either sales (reve
 
 **Requirements for Select partners:**
 
-Training requirements: 
+Training requirements:
 
 - A minimum of $300K Net ARR (growth) bookings per year - OR - earning the GitLab Professional Services Partner (PSP) designation
 - Training
-  - Four (4) employees completing the Accredited [GitLab Sales Professional course](/handbook/resellers/training/#span-stylecolor-fc6d26training-for-sales-professionalsspan)
-  - Two (2) employees completing [Solutions Architect Verified Associate course](/handbook/resellers/training/#span-stylecolor-380d75gitlab-verified-solutions-architect-core-associatespan)
+  - Four (4) employees completing the Accredited GitLab Sales Professional course
+  - Two (2) employees completing Solutions Architect Verified Associate course
   - One (1) completion of GitLab Certified Service Engineer (PSE)
 - An executive-sponsored joint business plan to drive sales growth
-- Sales focus and resources for DevSecOps sales 
+- Sales focus and resources for DevSecOps sales
 - Invitation from the GitLab Ecosystem team
 
 ### The GitLab Professional Services Partner (PSP) Program
@@ -131,17 +132,17 @@ Open and Select Partners with existing services practices in one or more of the 
 - App modernization
 - Digital transformation
 - Container & Kubernetes
-- Google Cloud, especially partners with the “Application Development – Services” Specialization 
+- Google Cloud, especially partners with the “Application Development – Services” Specialization
 - AWS, especially partners with the AWS Migration and Modernization, DevOps or Generative AI Competencies.
 
 #### PSP Program Benefits
 
 GitLab rewards Professional Services Partners for their investment in developing a GitLab services practice. PSP benefits include:
 
-- Service Delivery Rebates for services attached to a GitLab transaction 
+- Service Delivery Rebates for services attached to a GitLab transaction
 - Priority engagement with the GitLab Field teams
 - Priority listing in the [GitLab Partner Locator](https://about.gitlab.com/partners/channel-partners/#/)
-- Discounted and limited free vouchers for the GitLab PSE exam 
+- Discounted and limited free vouchers for the GitLab PSE exam
 - Differentiation with customers seeking GitLab related expertise and services based on their specific priorities on their journey for DevSecOps platform success
 
 #### PSP Program Requirements
@@ -149,8 +150,8 @@ GitLab rewards Professional Services Partners for their investment in developing
 - Authorized GitLab partner in good standing
 - Be in the business of designing, building, and operating a DevSecOps professional service practice
 - Meet the following competency and delivery requirements:
-  - **Competency Requirements:** Employ a minimum of three (3) GitLab Certified Service Engineers [(PSEs)](/handbook/resellers/training/#span-stylecolor-380d75gitlab-professional-services-engineer-psespan). This can be achieved by employees completing PSE, or hiring full-time employees with a valid/existing GitLab PSE certification.**
-  - **Service Delivery Requirements:** Submit an average of two (2) [Service Attach registrations](/handbook/resellers/channel-working-with-gitlab/#how-services-attached-registrations-work) (a breadth of implementation and adoption services qualify) or two (2) [Managed Services Deal Registrations](/handbook/resellers/channel-working-with-gitlab/#submitting-a-deal-registration) per GitLab [fiscal quarter](/handbook/finance/#fiscal-year).
+  - **Competency Requirements:** Employ a minimum of three (3) GitLab Certified Service Engineers [(PSEs)](/handbook/resellers/training/). This can be achieved by employees completing PSE, or hiring full-time employees with a valid/existing GitLab PSE certification.**
+  - **Service Delivery Requirements:** Submit an average of two (2) Service Attach registrations or two (2) [Managed Services Deal Registrations](/handbook/resellers/channel-working-with-gitlab/#submitting-a-deal-registration) per GitLab [fiscal quarter](/handbook/finance/#fiscal-year).
 
 When partners complete the competency requirements and their first two service attach registrations, and/or Managed Services Deal Registrations in a single GitLab Fiscal Quarter, they will receive their PSP designation within 7 business days.
 
@@ -172,7 +173,7 @@ For detailed deal registration rules and transactional instructions, please visi
 
 GitLab provides incentives for Select partners and Designated Professional Services Partners (PSP) that sell and deliver their own professional services for GitLab customers. This is intended to encourage partners to drive greater GitLab adoption and value for customers. Services that qualify include:
 
-- Implementation 
+- Implementation
 - Integration with other tools in the customer’s DevSecOps toolchain
 - Migration from other DevSecOps tools
 - DevOps optimization and transformation - creating scalable, repeatable and efficient DevOps processes
@@ -181,22 +182,22 @@ GitLab provides incentives for Select partners and Designated Professional Servi
 - Adoption workshops and advisory
 - Assessments and planning
 - Application Development
-- DevSecOps AI integration 
+- DevSecOps AI integration
 - Support and/or Success Services
 
 Another benefit of service attach registrations is that they help meet partners’ Professional Services Program (PSP) compliance and help the GitLab Sales and Services teams learn more about partner capabilities and customers. This makes it easier to match customer services needs to partner’s capabilities.
 
 To qualify for the rebate incentive, Select partners and/or PSPs must submit a qualifying Service Attach deal registrations. This is separate from the Partner Sourced Deal Registration for the license sale. Partners with approved Service Attached Registrations qualify for quarterly back-end rebates. In addition, approved and accepted Service Attached Registrations count towards partners' PSP qualifications.
 
-For instructions on how to register a deal and other program requirements, please visit the [Working with GitLab page](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) in the GitLab Handbook. 
+For instructions on how to register a deal and other program requirements, please visit the [Working with GitLab page](/handbook/resellers/channel-working-with-gitlab/#how-service-attached-registrations-work) in the GitLab Handbook.
 
 #### Training and Enablement
 
-GitLab offers partners comprehensive training, enablement and certifications to help partners sell, demonstrate and provide services around GitLab solutions. GitLab also offers valuable resources to help partners develop deep sales and services relationships with customers.  
+GitLab offers partners comprehensive training, enablement and certifications to help partners sell, demonstrate and provide services around GitLab solutions. GitLab also offers valuable resources to help partners develop deep sales and services relationships with customers.
 
 For more information on training, as well as access to resources, visit the:
 
-- [Partner Training, Accreditations, and Enablement](/handbook/resellers/training/) page in the GitLab Handbook 
+- [Partner Training, Accreditations, and Enablement](/handbook/resellers/training/) page in the GitLab Handbook
 - The GitLab Partner Portal and
 - [Partner Technical Presales Enablement](/handbook/resellers/partner-enablement/)
 
@@ -216,7 +217,7 @@ To participate in the NFR program, partners must:
 
 - Be Open or Select partners in good standing
 - Have at least one employee that has completed one of the following GitLab technical trainings:
-  - GitLab Solution Architect 
+  - GitLab Solution Architect
   - Partner Technical Associate
   - Professional Services Engineer Certification training, lab and exam (with a passing score).
 
@@ -228,7 +229,7 @@ The GitLab Partner Champions Program will empower, support, reward, and recogniz
 
 **GitLab Champions: Advocating for Shared Success**
 
-GitLab Champions enlists, supports, rewards, and recognizes members of the GitLab Partner community who make outstanding contributions to GitLab and our community around the globe. 
+GitLab Champions enlists, supports, rewards, and recognizes members of the GitLab Partner community who make outstanding contributions to GitLab and our community around the globe.
 
 [Become a GitLab Champion](https://docs.google.com/forms/d/e/1FAIpQLSdLonA8F4Msz8wujNeOYKwkC0ohjUamgv4ZH3FNgC2MQHgBzA/viewform?subject=GitLab%20Heroes%20Application&body).
 
