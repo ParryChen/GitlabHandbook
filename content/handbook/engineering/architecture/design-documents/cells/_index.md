@@ -216,6 +216,7 @@ The Tenant Scale team sees an opportunity to use GitLab Dedicated as a base for 
 - [ADR 015: Cloud Spanner Region Configuration for Topology Service](decisions/015_spanner_multiregional.md)
 - [ADR 016: Cross Cloud Dependencies](decisions/016_cross_cloud_dependecies.md)
 - [ADR 017: Container Registry Routing Service](decisions/017_container_registry.md)
+- [ADR 018: Topology Service Transactional Behavior](decisions/018_topology_service_transactional_behavior.md)
 
 ## Links
 

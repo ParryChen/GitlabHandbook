@@ -1,6 +1,6 @@
 ---
 title: "Topology Service Transactional Behavior"
-status: proposed
+status: accepted
 creation-date: "2025-07-02"
 authors: [ "@ayufan" ]
 toc_hide: true
