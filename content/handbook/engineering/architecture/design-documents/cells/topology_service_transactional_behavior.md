@@ -12,6 +12,10 @@ This document outlines the design goals and architecture of Topology Service imp
 
 This document does simplify some concepts (intentionally or unintentionally), so it is not reflective of the actual implementation. The API presented should be considered as an example to present the concepts, not the final state.
 
+> Note:
+The protobuf and database structures used in this document are only for presenting the behavior
+and does not represent the final data structures used. 
+
 ## Essential Concepts
 
 ### **Distributed Lease-Based Coordination**
@@ -51,7 +55,7 @@ Leases are time-bounded through the reconciliation process:
 
 #### **4. Lease Exclusivity**
 
-**Critical Rule**: Objects with active leases (`lease_id != NULL`) cannot be claimed by other operations:
+**Critical Rule**: Objects with active leases (`lease_id != NULL AND lease_op != NULL`) cannot be claimed by other operations:
 
 - **Create Operations**: Will fail with primary key constraint if object already exists
 - **Destroy Operations**: Will fail with conditional update if object has active lease
@@ -68,9 +72,9 @@ Leases are time-bounded through the reconciliation process:
 
 ## System Participants
 
-### **Rails Client (User-Initiated)**
+### **Rails Concern: Claim Attributes**
 
-- **Primary Role**: Handles user actions that modify globally unique attributes
+- **Primary Role**: Handles application actions (create, update or destroy) that modify claimable attributes
 - **Responsibilities**:
   - Validates models locally before claiming
   - Collects all claims from multiple models into batch requests
@@ -79,11 +83,7 @@ Leases are time-bounded through the reconciliation process:
   - Handles immediate commit/rollback after local operations
   - Retries reasonable amount of times network failures
 
-### **Background Reconciliation Processes**
-
-**Rails-based** runs as part of GitLab Rails.
-
-#### **Lost Transaction Recovery**
+### **Sidekiq Worker or Cron Job: Lost Transaction Recovery**
 
 - **Frequency**: Every minute
 - **Operation**: Reconciles leases that exist in Topology Service and in Rails (or vice versa)
@@ -93,6 +93,17 @@ Leases are time-bounded through the reconciliation process:
   - Separate stale and active leases based on creation time and staleness threshold
   - Commit active leases that exist locally, rollback stale leases
   - Clean up orphaned local lease records
+
+### **Sidekiq Cron Job: Data Verification Process**
+
+- **Frequency**: A few times a day. The cron job execution should be best randomizes between cells to avoid creating spiky workload. This might mean limiting concurrency globally via Topology Service.
+- **Operation**: Validates the consistency of claims between Rails and Topology Service
+- **Strategy**: Rails-driven validation process
+- **Process**: 
+  - Iterate information stored on Topology Service
+  - Compare with information stored in Rails DB
+  - Process all claims defined in Rails codebase
+  - Correct information stored in Topology Service (Create, Update or Destroy)
 
 ### **Topology Service**
 
@@ -119,15 +130,15 @@ sequenceDiagram
     Note over Rails: Step 1: Pre-flight Claims Acquisition
     Rails->>Rails: Validate all models
     Rails->>Rails: Collect claims from all models
-    Rails->>Rails: Generate batch ExecuteRequest
+    Rails->>Rails: Generate batch BeingUpdateRequest
     
     Note over Rails: BEFORE Rails DB Transaction
     Rails->>TopologyService: BeginUpdate(batched creates, destroys)
     
-    TopologyService->>CloudSpanner: BEGIN Transaction
-    TopologyService->>CloudSpanner: Insert lease in leases_outstanding
-    TopologyService->>CloudSpanner: Insert claims with lease_id + lease_op='create'
-    TopologyService->>CloudSpanner: UPDATE claims SET lease_id=@id WHERE lease_id IS NULL (destroys)
+    TopologyService->>CloudSpanner: BEGIN
+    TopologyService->>CloudSpanner: INSERT INTO leases_outstanding SET lease_id=@id
+    TopologyService->>CloudSpanner: INSERT INTO claims SET claim_attributes, lease_id=@id,<br/>lease_op='create', cell_id=@id
+    TopologyService->>CloudSpanner: UPDATE claims SET lease_id=@id, lease_op='destroy'<br/>WHERE lease_id IS NULL AND cell_id=@id (destroys)
     Note over CloudSpanner: Primary key constraints + conditional updates enforce exclusivity
     CloudSpanner-->>TopologyService: Success - All constraints satisfied
     TopologyService->>CloudSpanner: COMMIT Transaction
@@ -146,9 +157,9 @@ sequenceDiagram
     Rails->>TopologyService: CommitUpdate(lease_id)
     
     TopologyService->>CloudSpanner: BEGIN Transaction
-    TopologyService->>CloudSpanner: DELETE claims WHERE lease_op='destroy'
-    TopologyService->>CloudSpanner: UPDATE claims SET lease_id=NULL WHERE lease_op='create'
-    TopologyService->>CloudSpanner: DELETE lease from leases_outstanding
+    TopologyService->>CloudSpanner: DELETE claims WHERE lease_op='destroy' AND lease_id=@id, cell_id=@id
+    TopologyService->>CloudSpanner: UPDATE claims SET lease_id=NULL, lease_op='no-ip'<br/>WHERE lease_op='create' AND lease_id=@id AND cell_id=@id
+    TopologyService->>CloudSpanner: DELETE FROM leases_outstanding WHERE lease_id=@id
     TopologyService->>CloudSpanner: COMMIT Transaction
     
     TopologyService-->>Rails: CommitUpdateResponse()
@@ -204,9 +215,10 @@ BeginUpdate() → Single transaction → Database constraints + lease exclusivit
 5. **Lease Exclusivity**: Only objects not being leased (`lease_id IS NULL`) are open for new operations
 6. **Atomic Success/Failure**: If any operation fails, entire transaction automatically rolls back
 
-**Critical Lease Rule**: 
+**Ownership Rule**: 
 
 - **Only unlocked objects** (where `lease_id IS NULL`) can be claimed
+- **Owned by Cell** only claims that belong to the cell can be modified
 - **This prevents concurrent modifications** and ensures operation isolation
 
 **Why this approach:**
@@ -228,7 +240,7 @@ Lease acquired → Rails DB transaction → Save all models → Create lease rec
 
 1. **Transaction Start**: Begin Rails database transaction
 2. **Model Saves**: Save all the model changes that generated the claims
-3. **Lease Tracking**: Create `leases_outstanding` record with lease_id and creation date
+3. **Lease Tracking**: Create `leases_outstanding` record with `lease_id` and creation date
 4. **Transaction Commit**: Commit all changes together
 
 **Why after lease acquisition:**
@@ -236,7 +248,7 @@ Lease acquired → Rails DB transaction → Save all models → Create lease rec
 - **Safety**: Local changes only happen after global coordination succeeds
 - **Tracking**: Inserting `lease_id` into `leases_outstanding` ensures that local transaction was properly committed
 - **Immediate Cleanup**: Lease record in Rails DB enables prompt cleanup after transaction completion
-- **Rollback Capability**: If local DB fails, we have lease_id to clean up
+- **Rollback Capability**: If local DB fails, we have `lease_id` to clean up
 
 #### **Phase 4: Lease Commitment**
 
@@ -252,9 +264,9 @@ Local success → CommitUpdate() → Finalize claims → Remove lease
 
 **What happens in Topology Service during `CommitUpdate()`:**
 
-1. **Destroy Processing**: DELETE claims where lease_op='destroy' 
-1. **Create Finalization**: UPDATE claims SET lease_id=NULL, lease_op='no-op' where lease_op='create'
-1. **Lease Cleanup**: DELETE from leases_outstanding
+1. **Destroy Processing**: `DELETE claims WHERE lease_op='destroy' AND lease_id=@id`
+1. **Create Finalization**: `UPDATE claims SET lease_id=NULL, lease_op='no-op' WHERE lease_op='create' AND lease_id=@id`
+1. **Lease Cleanup**: `DELETE FROM leases_outstanding WHERE lease_id=@id`
 1. **Rails Cleanup**: Rails deletes its leases_outstanding record
 
 **Why this two-phase approach:**
@@ -318,7 +330,7 @@ end
 #### **Operations**
 
 - **Claim Generation**: Extract unique attributes from model changes into create/destroy claims
-- **Batch Collection**: Aggregate claims from multiple models into single ExecuteRequest
+- **Batch Collection**: Aggregate claims from multiple models into single BeingUpdateRequest
 - **Batch Validation**: Ensure creates and destroys within a batch reference different claims to avoid modeling conflicts
 - **Lease Tracking**: Store lease_id locally for reconciliation and cleanup
 - **Immediate Cleanup**: Remove lease records after successful commit/rollback
@@ -428,6 +440,9 @@ flowchart TD
 
 The system uses cursor-based pagination to fetch claims from TS in ID ranges, then compares them with local records using efficient hash-based matching. Three types of discrepancies are detected: missing claims in TS, different claim values, and extra claims in TS. Recent records (within 1 hour) are skipped to avoid correcting transient changes.
 
+Optionally, the gRPC streaming can be used to fetch records live,
+but allowing the streaming replication to resume from the specific cursor.
+
 ### **Verification Service Implementation**
 
 ```ruby
@@ -504,10 +519,12 @@ class ClaimsVerificationService
 
       # Execute corrections in batches
       if missing_ts_claims.present?
+        # TODO: This can fail if it's already claimed by the other cell. Need manual intervene.
         begin_update_and_commit(creates: missing_ts_claims)
       end
 
       if different_ts_claims.present?
+        # TODO: This can fail if it's already claimed by the other cell. Need manual intervene.
         # Non-atomic update: destroy then create
         begin_update_and_commit(destroys: different_ts_claims)
         begin_update_and_commit(creates: different_local_claims)
@@ -609,7 +626,7 @@ CREATE TABLE claims (
   table_name INT64 NOT NULL,                       -- Database table name (maps to protobuf TableName enum)
   table_record_id INT64 NOT NULL,                  -- Record ID in the source table
   lease_id STRING(36),                             -- NULL for committed claims, UUID for leased claims
-  lease_op STRING(10) NOT NULL DEFAULT 'no-op',   -- 'no-op', 'create', 'destroy'
+  lease_op INT NOT NULL DEFAULT 0,                 -- 0: 'no-op', 1: 'create', 2: 'destroy'
   created_at TIMESTAMP NOT NULL OPTIONS (allow_commit_timestamp=true),
   updated_at TIMESTAMP NOT NULL OPTIONS (allow_commit_timestamp=true),
 ) PRIMARY KEY (claim_type, claim_value);
@@ -795,8 +812,8 @@ message ListClaimsResponse {
   - **Validation**: Ensures creates and destroys reference different claims within the same batch
   - **Create Processing**: Inserts new claims that don't exist in the system
   - **Destroy Processing**: Updates existing claims owned by the requesting cell
-- **CommitUpdate()**: Finalize claims (DELETE destroys, clear lease_id from creates) and remove leases
-- **RollbackUpdate()**: Revert claims (DELETE creates, clear lease_id from destroys) and remove leases
+- **CommitUpdate()**: Finalize claims (delete destroys, clear lease_id from creates) and remove leases
+- **RollbackUpdate()**: Revert claims (delete creates, clear lease_id from destroys) and remove leases
 - **ListOutstandingLeases()**: Retrieve leases for reconciliation with cursor-based pagination
 - **ListClaims()**: Retrieve claims by table for verification with range information
 
@@ -904,9 +921,9 @@ sequenceDiagram
     Rails->>TopologyService: RollbackUpdate(lease_id)
     
     TopologyService->>CloudSpanner: BEGIN Transaction
-    TopologyService->>CloudSpanner: DELETE claims WHERE lease_op='create'
-    TopologyService->>CloudSpanner: UPDATE claims SET lease_id=NULL WHERE lease_op='destroy'
-    TopologyService->>CloudSpanner: DELETE lease from leases_outstanding
+    TopologyService->>CloudSpanner: DELETE FROM claims WHERE lease_op='create' AND lease_id=@id
+    TopologyService->>CloudSpanner: UPDATE claims SET lease_id=NULL, lease_op='no-op'<br/>WHERE lease_op='destroy' AND lease_id=@id
+    TopologyService->>CloudSpanner: DELETE FROM leases_outstanding WHERE lease_id=@id
     TopologyService->>CloudSpanner: COMMIT Transaction
     
     TopologyService-->>Rails: RollbackUpdateResponse()
@@ -946,9 +963,9 @@ sequenceDiagram
     Reconciliation->>TopologyService: RollbackUpdate(lease_id)
     TopologyService->>CloudSpanner: Process rollback operation
     TopologyService->>CloudSpanner: BEGIN Transaction
-    TopologyService->>CloudSpanner: DELETE claims WHERE lease_op='create'
-    TopologyService->>CloudSpanner: UPDATE claims SET lease_id=NULL WHERE lease_op='destroy'
-    TopologyService->>CloudSpanner: DELETE lease from leases_outstanding
+    TopologyService->>CloudSpanner: DELETE claims WHERE lease_op='create' AND lease_id=@id
+    TopologyService->>CloudSpanner: UPDATE claims SET lease_id=NULL, lease_op='no-op'<br/>WHERE lease_op='destroy' AND lease_id=@id
+    TopologyService->>CloudSpanner: DELETE FROM leases_outstanding WHERE lease_id=@id
     TopologyService->>CloudSpanner: COMMIT Transaction
     TopologyService-->>Reconciliation: Success
 ```
@@ -992,7 +1009,7 @@ sequenceDiagram
     Reconciliation->>TopologyService: CommitUpdate(lease_id)
     TopologyService->>CloudSpanner: Process commit operation
     TopologyService-->>Reconciliation: Success
-    Reconciliation->>RailsDB: DELETE lease from leases_outstanding
+    Reconciliation->>RailsDB: DELETE FROM leases_outstanding WHERE lease_id=@id
 ```
 
 **Recovery**: Background reconciliation commits the lease
@@ -1320,3 +1337,7 @@ Use traditional distributed transactions across cells:
 - **Performance Overhead**: Multiple network round-trips and blocking phases
 - **Operational Complexity**: Requires distributed transaction coordinator management
 - **Recovery Complexity**: Manual intervention often needed for failed transactions
+
+## Documents
+
+- [AIP-158](https://google.aip.dev/158) - Google guidance on implementing cursor-based pagination
