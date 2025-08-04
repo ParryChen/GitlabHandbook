@@ -39,6 +39,7 @@ Crafting Successful Strategies: This executive-level discussion explores effecti
       
 Mobilizing Teams around Strategies: This executive-level session empowers senior leaders to close the gap between strategy and execution by effectively mobilizing their teams. Participants will explore what true mobilization looks like—and why it’s essential for driving business results, boosting engagement, and sustaining momentum. Using a guided self-audit, leaders will assess their current practices across four key pillars: gaining buy-in, securing commitment, managing resources, and driving aligned execution.
 ## Frequently Asked Questions
+
 ### What does success in Elevate+ look like?
 
 To earn the final Elevate certification, participants must:
