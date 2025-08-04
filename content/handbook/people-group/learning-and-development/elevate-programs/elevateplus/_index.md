@@ -11,9 +11,7 @@ This page outlines the current format of Elevate+,
 
 Duration & Format:
             
-5 Executive Discussion Workshops (60 minutes each)
-
-        
+5 Executive Discussion Workshops (60 minutes each)    
       
 Individual coaching sessions (4-5 sessions, 60 minutes each, flexible scheduling)
 
