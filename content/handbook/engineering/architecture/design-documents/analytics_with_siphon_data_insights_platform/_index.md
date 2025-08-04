@@ -278,7 +278,7 @@ While the replication streams correctly mirrors the updates, it does only for th
 
 This is better illustrated via an example:
 
-![Issue-> Assignee->Work Items Overview](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/siphon_issue.png)
+![Issue-> Assignee->Work Items Overview](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/erd_siphon_issues.png)
 
 In this example,`hierarchy_work_items` pulls `id` via a MV on `siphon_issues` and also assignees by JOINing on table `siphon_issue_assignees`.
 
