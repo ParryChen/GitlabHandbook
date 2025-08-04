@@ -15,10 +15,13 @@ toc_hide: true
 ## Summary
 
 We need a scalable way of storing and injecting analyzer configuration between security analyzers
-and the Gitlab monolith. By introducing persisted configuration profiles we can provide an explicit and injectable
+and Gitlab Rails. By introducing persisted configuration profiles we can provide an explicit and injectable
 list of configuration options to be used when executing a security scan.
 
 ## Motivation
+
+Configuration is a comprehensive categorical definition of all user-modifiable behavior around execution of GitLab's scanners.
+This includes log levels, file path exclusions, number of cores utilized, and the rules under test.
 
 Analyzer configuration was first designed for CI-based scans, but increasingly, GitLab security
 analyzers are moving outside of pipelines. For CI-based analyzers, we have traditionally relied on exposing
@@ -40,11 +43,12 @@ Provide GitLab users with a way to:
 
 - Securely store default analyzer configurations within GitLab
 - Securely store user-defined analyzer configurations within GitLab
-- Manage multiple stored configuration profiles
+- Manage multiple configuration profiles
 - Inject configuration profiles into all possible scan contexts
 - Validate all possible configuration values for each supported scanner
 - Manage configuration profiles at a group and project level
-- Get visibility into what has been configured, and where that configuration has been applied
+  - Excludes organization profiles
+- Get visibility into what has been configured, and to which projects that configuration has been applied
 
 #### Use cases
 
@@ -68,14 +72,20 @@ a scan is ran (i.e. within CI, upon registry push, upon git push, etc..) is out 
 
 ## Proposal
 
-1. Define JSON schema encompassing all supported analyzer configuration options
-1. Develop API for persisting and managing user preferences as configuration profiles (validated against schema)
-1. Develop UI for persisting and managing user preferences as configuration profiles (validated against schema)
-1. Inject chosen** configuration profile into scan contexts (starting with CI)
-1. Update analyzers to prefer injected configuration settings, prioritizing over ENV and defaults
-1. Update analyzers to provide `configuration` used to execute each scan
-1. Generate audit events on configuration profile changes
-1. Create both a new default and new custom role for scan configuration profile modification
+1. Scanner configuration settings
+    1. Define JSON schema encompassing all supported analyzer configuration options
+    1. Develop API for persisting and managing user preferences as configuration profiles (validated against schema)
+    1. Develop UI for persisting and managing user preferences as configuration profiles (validated against schema)
+    1. Inject chosen** configuration profile into scan contexts (starting with CI)
+    1. Update analyzers to prefer injected configuration settings, prioritizing over ENV and defaults
+    1. Update analyzers to provide `configuration` used to execute each scan
+    1. Generate audit events on configuration profile changes
+    1. Create both a new default and new custom role for scan configuration profile modification
+1. Scanner rule management
+    1. Define data model for persisting group-level configuration profiles
+        1. Associate path and value-based exclusions with configuration profiles
+        1. Associate rule customization with configuration profiles
+    1. Define syncing mechanism for persisting analyzer rules to GitLab Rails
 
 ### Configuration JSON schema
 
@@ -114,20 +124,30 @@ Example schema:
 classDiagram
     class namespaces {
         id: bigint
-        name: text
         path: text
         ...
     }
+
     class projects {
-        id: bigint,
-        name: text
+        id: bigint
         path: text
         ...
+    }
+
+    class security_scan_configuration_profile_projects {
+        project_id: bigint
+        profile_id: bigint
     }
 
     class security_scan_configuration_profiles {
         id: bigint,
         ...
+    }
+
+    note for security_configuration_profile_exclusions "migration from group_security_exclusions"
+    class security_configuration_profile_exclusions {
+        id: bigint
+        profile_id: bigint
     }
 
     class security_scans {
@@ -141,9 +161,12 @@ classDiagram
         build_id: bigint (nullable)
     }
 
-    security_scan_configuration_profiles --> security_scans : has_many
-    security_scan_configuration_profiles <-- projects : has_many
     projects <-- namespaces : has_many
-    namespaces --> security_scan_configuration_profiles : has_many
     projects --> security_scans : has_many
+
+    security_scan_configuration_profiles --> security_scans : has_many
+    security_scan_configuration_profiles --> security_configuration_profile_exclusions : has_many
+    security_scan_configuration_profile_projects <-- projects : has_many-TODO
+    security_scan_configuration_profile_projects <-- security_scan_configuration_profiles : has_many
+    namespaces --> security_scan_configuration_profiles : has_many
 ```
