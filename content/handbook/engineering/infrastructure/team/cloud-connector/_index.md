@@ -51,10 +51,10 @@ The following chart may help guide you to the right team.
 flowchart TD
     A[Cloud Connector Question/Issue] --> B{What type of issue?}
     
-    B --> C{Related to permissions or licensing}
-    B --> D{Related to tokens or signing keys}
-    B --> E{Related to Duo configuration & health checking}
-    B --> F{Related to infrastructure or network edge}
+    B --> C{Related to permissions\nor licensing}
+    B --> D{Related to tokens\nor signing keys}
+    B --> E{Related to Duo configuration\n& health checking}
+    B --> F{Related to infrastructure\nor network edge}
        
     C --> H1[Fulfillment:Provision]
     D --> L1[SSCS:Authentication]
