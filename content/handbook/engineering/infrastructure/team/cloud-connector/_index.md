@@ -55,45 +55,12 @@ flowchart TD
     B --> D{Related to tokens or signing keys}
     B --> E{Related to Duo configuration & health checking}
     B --> F{Related to infrastructure or network edge}
-    
-    C --> H{License tiers & add-ons}
-    C --> I{Unit Primitive configuration}
-    C --> J{Entitlement storage and synchronization}
-    
-    H --> H1[Fulfillment:Provision]
-    I --> I1[Fulfillment:Provision]
-    J --> J1[Fulfillment:Provision]
-    
-    D --> L{Token/key creation and storage}
-    D --> M{Token/key rotation/invalidation}
-    D --> N{Token/key synchronization}
-    
-    L --> L1[SSCS:Authentication]
-    M --> M1[SSCS:Authentication]
-    N --> N1[SSCS:Authentication]
-    
-    E --> O{Duo Health Check}
-    E --> P{Self-hosted models}
-    O --> O1[Custom Models]
-    P --> O2[Custom Models]
-    
-    F --> Q{Cloudflare routing & rate limiting}
-    F --> R{Runway service deployments}
-    
-    Q --> Q1[Infra:Runway]
-    R --> R1[Infra:Runway]
-    
-    B --> Z{Something else}
-    Z --> slack[Ask in #f_cloud_connector]
+       
+    C --> H1[Fulfillment:Provision]
+    D --> L1[SSCS:Authentication]
+    E --> O1[Custom Models]    
+    F --> Q1[Infra:Runway]
 
-    style H1 fill:#e1f5fe
-    style I1 fill:#e1f5fe
-    style J1 fill:#e1f5fe
-    style L1 fill:#fff3e0
-    style M1 fill:#fff3e0
-    style N1 fill:#fff3e0
-    style O1 fill:#f3e5f5
-    style O2 fill:#f3e5f5
-    style Q1 fill:#e8f5e8
-    style R1 fill:#e8f5e8
+    B --> Z{Something else}
+    Z --> Z1[Ask in #f_cloud_connector]
 ```
