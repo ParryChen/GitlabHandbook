@@ -7,7 +7,7 @@ description: "GitLab Channel partner program guide."
 
 ## GitLab Services and Resale Partner Program Guide
 
-This guide documents the components, benefits and requirements of the GitLab Partner Program.  For existing partners that require detailed information on how to work with GitLab on transactions, enablement and program elements, please refer to the [Working with GitLab page](https://handbook.gitlab.com/handbook/resellers/channel-working-with-gitlab/) of the GitLab Handbook.
+This guide documents the components, benefits and requirements of the GitLab Partner Program.  For existing partners that require detailed information on how to work with GitLab on transactions, enablement and program elements, please refer to the [Working with GitLab page](/handbook/resellers/channel-working-with-gitlab/) of the GitLab Handbook.
 
 ### The GitLab Ecosystem Strategy
 
@@ -41,7 +41,6 @@ GitLab customers gain clear & measurable benefits like 7x faster cycle times, al
 
 To learn more about the GitLab platform,visit the [customer success stories](https://about.gitlab.com/customers/) page and [resources page](https://about.gitlab.com/resources/?topic=All+topics) for industry recognitions on https://about.gitlab.com/. 
 
-
 #### Building a Successful Business with GitLab
 
 GitLab focuses on working with partners who offer value-added DevSecOps Professionals Services to our joint customers, creating an opportunity for building profitable service practices that leverage GitLab as a strategic element to onboard customers and support their DevSecOps practices across technology stacks. The GitLab Ecosystem of partners is positioned to grow revenue through:
@@ -52,7 +51,7 @@ GitLab focuses on working with partners who offer value-added DevSecOps Professi
 - Referrals for identifying new GitLab subscription opportunities.
 - Marketplace transactions through the AWS and/or GCP marketplaces, enabling partners to deliver broader, more integrated offerings with the hyperscalers and GitLab. 
 
---- 
+---
 
 ## The GitLab Partner Program
 
@@ -118,7 +117,7 @@ Training requirements:
 - A minimum of $300K Net ARR (growth) bookings per year - OR - earning the GitLab Professional Services Partner (PSP) designation
 - Training
   - Four (4) employees completing the Accredited [GitLab Sales Professional course](/handbook/resellers/training/#span-stylecolor-fc6d26training-for-sales-professionalsspan)
-  - Two (2) employees completing [Solutions Architect Verified Associate course](handbook/resellers/training/#span-stylecolor-380d75gitlab-verified-solutions-architect-core-associatespan)
+  - Two (2) employees completing [Solutions Architect Verified Associate course](/handbook/resellers/training/#span-stylecolor-380d75gitlab-verified-solutions-architect-core-associatespan)
   - One (1) completion of GitLab Certified Service Engineer (PSE)
 - An executive-sponsored joint business plan to drive sales growth
 - Sales focus and resources for DevSecOps sales 
@@ -151,7 +150,7 @@ GitLab rewards Professional Services Partners for their investment in developing
 - Be in the business of designing, building, and operating a DevSecOps professional service practice
 - Meet the following competency and delivery requirements:
   - **Competency Requirements:** Employ a minimum of three (3) GitLab Certified Service Engineers [(PSEs)](/handbook/resellers/training/#span-stylecolor-380d75gitlab-professional-services-engineer-psespan). This can be achieved by employees completing PSE, or hiring full-time employees with a valid/existing GitLab PSE certification.**
-  - **Service Delivery Requirements:** Submit an average of two (2) [Service Attach registrations](handbook/resellers/channel-working-with-gitlab/#how-services-attached-registrations-work) (a breadth of implementation and adoption services qualify) or two (2) [Managed Services Deal Registrations](/handbook/resellers/channel-working-with-gitlab/#submitting-a-deal-registration) per GitLab [fiscal quarter](/handbook/finance/#fiscal-year).
+  - **Service Delivery Requirements:** Submit an average of two (2) [Service Attach registrations](/handbook/resellers/channel-working-with-gitlab/#how-services-attached-registrations-work) (a breadth of implementation and adoption services qualify) or two (2) [Managed Services Deal Registrations](/handbook/resellers/channel-working-with-gitlab/#submitting-a-deal-registration) per GitLab [fiscal quarter](/handbook/finance/#fiscal-year).
 
 When partners complete the competency requirements and their first two service attach registrations, and/or Managed Services Deal Registrations in a single GitLab Fiscal Quarter, they will receive their PSP designation within 7 business days.
 
@@ -255,11 +254,12 @@ GitLab Select and Distribution partners have access to the proposal-based GitLab
 - Drive demand within an existing mutual customer base
 
 To receive MDF, partners must:
+
 - Submit a proposal to GitLab via the GitLab Partner Portal
 - Have an authorized GitLab Marketing Manager review and approve the proposal
 - Promptly submit the required proof of performance documentation to GitLab 30 days following the activity
 
-Activities planned with cloud partners, AWS and Google will be prioritized for funding. For additional information about the GitLab MDF program, please visit the Marketing Development Funds of the [GitLab Handbook](https://handbook.gitlab.com/handbook/resellers/channel-program-guide/mdf/).
+Activities planned with cloud partners, AWS and Google will be prioritized for funding. For additional information about the GitLab MDF program, please visit the Marketing Development Funds of the [GitLab Handbook](/handbook/resellers/channel-program-guide/mdf/).
 
 ## Contact Us
 
