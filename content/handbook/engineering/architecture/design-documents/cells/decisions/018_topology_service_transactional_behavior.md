@@ -108,16 +108,19 @@ Requires coordination between Cells when making change.
 ## Failure Recovery Scenarios
 
 ### Network Failures
+
 - **During Lease Acquisition**: Safe to retry, no resources allocated
 - **During Local Transaction**: Automatic rollback through reconciliation
 - **During Commit**: Background reconciliation completes operation
 
 ### Application Crashes
+
 - **Before Local Commit**: Reconciliation rolls back orphaned leases
 - **After Local Commit**: Reconciliation commits pending operations
 - **During Cleanup**: Background processes handle eventual consistency
 
 ### Topology Service Outages
+
 - **Graceful Degradation**: Operations fail fast with appropriate user feedback
 - **Recovery**: Automatic resume when service becomes available
 - **Data Consistency**: Reconciliation ensures no data loss
@@ -125,12 +128,14 @@ Requires coordination between Cells when making change.
 ## Monitoring and Operational Considerations
 
 ### Key Metrics
+
 - **Lease Conflict Rates**: Indicates contention levels
 - **Reconciliation Frequency**: Health of failure recovery
 - **Stale Lease Counts**: System health indicator
 - **Operation Latencies**: Performance monitoring
 
 ### Administrative Interfaces
+
 - **Outstanding Lease Inspection**: Debugging failed operations
 - **Manual Lease Cleanup**: Emergency procedures for edge cases
 - **Cell Decommissioning**: Administrative claim cleanup
