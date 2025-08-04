@@ -72,6 +72,7 @@ For complete details, additional resources, and step-by-step guides, visit the [
 Partners in the GitLab Partner Program are included in one of two tracks; Select and Open.  Additionally, partners can earn a separate services designation for developing a GitLab professional services practice.
 
 #### GitLab Open and Select Partner Requirements & Benefits
+
 #### Open Track
 
 The Open track is designed for resellers, integrators, and other sales and services partners committed to investing in their DevSecOps practice buildout and GTM efforts. Open resale partners transact via [GitLab Authorized Distributors active in their region](/handbook/sales/field-operations/channel-operations/#distributor-requirements-and-coverage-by-geo-and-market). There is no revenue requirement for Open partners. Partners in the business of delivering professional services are also encouraged to consider earning the GitLab Professional Services (PSP) designation.
