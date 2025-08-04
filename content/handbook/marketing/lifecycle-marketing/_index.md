@@ -11,9 +11,9 @@ twitter_creator: '@gitlab'
 ## Overview
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-[Lifecycle Marketing](/job-families/marketing/marketing-campaign-manager/#user-lifecycle-marketing) is responsible for strategizing, executing, and optimizing a data-driven user lifecycle communications strategy and overall email marketing plan, including ongoing nurture email campaigns.
+[Lifecycle Marketing](/job-families/marketing/marketing-campaign-manager/#user-lifecycle-marketing) is responsible for strategizing, executing, and optimizing data-driven user lifecycle communications and our overall email marketing strategy. We create and manage nurture campaigns that guide users through their journey from prospect to customer and beyond.
 
-This role works closely across Marketing for all things email, and directly with the Product Growth, Data, and Self-service Teams to collaborate, plan, and prioritize communication to better engage GitLab users and progress them through the buyer and customer lifecycle. The lifecycle marketing manager will focus on user paths to revenue, including engaging free .com users, trial users, and paid users of GitLab.
+This role works closely across Marketing for all things email, and directly with the Product Growth, Data, and Self-service Teams to collaborate, plan, and prioritize communication to better engage GitLab users and progress them through the buyer and customer lifecycle. We focus on the entire user journey - from initial awareness through trial, purchase, and expansion.
 
 [Read the job family here >>](/job-families/marketing/marketing-campaign-manager/#user-lifecycle-marketing)
 
@@ -26,7 +26,21 @@ For more information on email marketing at GitLab, please visit the following pa
 ## Communication
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-In line with GitLab's overall [communication guidelines](/handbook/communication/), lifecycle marketing managers work through MRs first and issues second (in order to preserve documentation), and our slack channel [#lifecycle-marketing](https://gitlab.slack.com/archives/C02A0MT93DL) is used for team updated and quick questions.
+In line with GitLab's overall [communication guidelines](/handbook/communication/), lifecycle marketing managers work through issues first and Asana second (in order to preserve documentation). Our slack channel [#lifecycle-marketing](https://gitlab.slack.com/archives/C02A0MT93DL) is used for team updated and quick questions.
+
+## Contacting the Team
+<!-- DO NOT CHANGE THIS ANCHOR -->
+For new requests or questions:
+
+* Preferred: Submit an issue using our request templates (see below)
+* Quick questions: Message us in our team Slack channel #lifecycle-marketing
+* Documentation: Always create an issue or MR to preserve important information
+
+Response times:
+
+* Urgent requests: Same day response
+* Standard requests: Within 2 business days
+* Email campaigns: Minimum 5 business days lead time required
 
 The [#marketing_integratedmarketing](https://gitlab.slack.com/archives/C03HJQW0DLZ) channel is used for weekly check-ins and interaction with the larger integrated marketing team.
 
@@ -66,7 +80,7 @@ Is our single source of truth (SSoT) for processes and relevant links
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
 1. [Lifecycle Marketing - Prioritization](https://gitlab.com/groups/gitlab-com/marketing/demand-generation/-/boards/2532209?&label_name[]=mktg-demandgen)
-   * At start of milestone, ensure that issues are in the proper category of prioritization. Align them to the [priority definitions](/handbook/marketing/lifecycle-marketing/#prioritization-labels).
+   * At start of milestone, ensure that issues are in the proper category of prioritization. Align them to the priority definitions.
    * Consider the time you have available in a 2 week period, recognizing meeting commitments and planned PTO.
    * Only add issues to account for 70% of your available work hours. Don't max out at 100% since there will likely be things that arise and need immediate attention throughout milestone.
    * _Ask yourself: considering realistic time this milestone, am I overcommitting? The first to drop from a milestone should be "Low" priority issues based on [definitions](/handbook/marketing/demand-generation/campaigns/#prioritization-labels)._
@@ -77,15 +91,6 @@ Is our single source of truth (SSoT) for processes and relevant links
 
 ### Labels
 <!-- DO NOT CHANGE THIS ANCHOR -->
-
-#### Prioritization labels
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-* `DG-Priority::Top`: Immediate action needed, aligned to OKRs. This category will be limited because not everything can be a priority. Timeframe: Immediate action needed.
-* `DG-Priority::High`: Not requiring immediate action, but aligned to OKRs, intelligent nurture, or free user journey. Timeframe: Within weeks.
-* `DG-Priority::Med`: Requests submitted that align to OKRs, intelligent nurture, or free user journey. Process improvements to fix broken processes, or improve lifecycle marketing team efficiency. Timeframe: Within months.
-* `DG-Priority::Low`: Requests submitted that would be helpful, but can be pushed for higher priority issues. Nice-to-have improvements for lifecycle marketing team processes. Timeframe: No specific timeline.
-* `DG-Priority::ToBePrioritized`: Requests that have not yet been prioritized by the team.
 
 #### Team labels
 <!-- DO NOT CHANGE THIS ANCHOR -->
@@ -143,17 +148,6 @@ The following issue templates are used by the campaigns team to organize their w
 * [campaigns-pathfactory-track](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=campaigns-pathfactory-track)
 * [campaigns-pf-buyer-journey](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=campaigns-pf-buyer-journey)
 * [campaigns-sdr-enablement](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=campaigns-sdr-enablement)
-
-#### Fundamental principles of issue requests
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-The following issue templates are used by the campaigns team to organize their work, with appropriate labels applied for project management.
-
-* `/assign @` - issues should have only DRI based on who will complete the work in the issue. If work needs to be completed by multiple people, consider breaking into separate issues with clear deliverables and due dates. (example: `/assign @aklatzkin`)
-* `/due 2021-` - add due date based on workback schedules (example: `/due 2020-07-13` or `/due tomorrow` or `/due 07/13/2020`)
-* `/milestone %` - add milestone based on the due date of the issue (example: `/milestone %"Mktg:` )
-* `/weight` - add weight between 1-5, with 1 being easiest (between 1-4 hours of time) and 5 being most complex (a full week of work). The majority of issues should fall into 1-2. If estimation is weight of 3+, break into separate issues for more manageable pieces to fit into milestones. (example: `/weight 1`)
-* `/epic` - add epic of the overarching campaign or project to keep things organized. In almost all cases, there is a larger initiative that the issue relates to, so it is best practice to associate issues to the most relevant epic for visibility. (example: `/epic [https://gitlab.com/groups/gitlab-com/marketing/-/epics/370](https://gitlab.com/groups/gitlab-com/marketing/-/epics/370)`)
 
 #### Intake process daily/weekly steps
 <!-- DO NOT CHANGE THIS ANCHOR -->
