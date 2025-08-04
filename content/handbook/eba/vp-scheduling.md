@@ -5,22 +5,15 @@ description: "Discover how to schedule meetings with VPs at GitLab"
 
 When scheduling for VPs or Directors at GitLab, please check the scheduling preferences below.
 
-## Scheduling for Rob Allen, VP, Talent Acquisition
+## Scheduling for People Group VPs
 
-- Please schedule all meetings through the People Function's EBA, Julia Nishioki
+**Karen Iacobucci (VP People Ops & Tech), Allia McCrank (VP Total Rewards), Sherida McMullan (VP DIB)
+
+- Please schedule all meetings through the People Function's EBA, Annette Ramirez
 - Keep meetings to 25 or 50 minutes unless otherwise specified
 - Direct Report 1:1's occur weekly
 - Skip level 1:1's occur every other month
 - Calendar color coding: Confirmed meetings- Dark green, Manager meetings- light green, Important meetings NOT to be moved are in red, Personal meetings- Orange
-- Do not schedule over DNB: Focus Time blocks without consulting the EBA of the People Group.
-- Scheduling should ideally be kept between 8:00 am and 4:00 pm PT
-
-## Scheduling for Sherida McMullan VP, Diversity, Inclusion and Belonging
-
-- Please schedule all meetings through the People Function's EBA, Julia Nishioki
-- Keep meetings to 25 or 50 minutes unless otherwise specified
-- Direct Report 1:1's occur weekly
-- Calendar color coding: Confirmed meetings- Dark green, Manager meetings- light green, Important meetings NOT to be moved are in red, Personal meetings- Brown or Purple
 - Do not schedule over DNB: Focus Time blocks without consulting the EBA of the People Group.
 - Scheduling should ideally be kept between 8:00 am and 4:00 pm PT
 
