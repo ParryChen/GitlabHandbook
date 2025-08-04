@@ -25,18 +25,21 @@ For more information on email marketing at GitLab, please visit the following pa
 ## Communication
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-Looking to get in contact with the Lifecycle Marketing team? Send a message in our slack channel [#lifecycle-marketing](https://gitlab.slack.com/archives/C02A0MT93DL) or create an issue with us using one of the templates below. 
+In line with GitLab's overall [communication guidelines](/handbook/communication/), lifecycle marketing managers work through issues first and Asana second (in order to preserve documentation). Our slack channel [#lifecycle-marketing](https://gitlab.slack.com/archives/C02A0MT93DL) is used for team updated and quick questions.
 
-In between bi-weekly Lifecycle Marketing Team calls:
+## Contacting the Team
+<!-- DO NOT CHANGE THIS ANCHOR -->
+For new requests or questions:
 
-* **Updates** should be added to MRs when possible
-  * Add to #lifecycle-marketing Slack
-  * Begin with `UPDATE: <brief description>` (i.e. `UPDATE: Marketo segmentation live for sales segment`)
-  * Include link to MR (preferred) or issue
-* **Topics** that need input should be added as an MR when possible, with issues as a secondary option, and pinged in Slack with `DISCUSS`
-  * Add to #lifecycle-marketing Slack
-  * Begin with `DISCUSS: <brief description>` (i.e. `DISCUSS: Marketing tool champions`)
-  * Include link to MR (preferred) or issue
+* Preferred: Submit an issue using our request templates (see below)
+* Quick questions: Message us in our team Slack channel #lifecycle-marketing
+* Documentation: Always create an issue or MR to preserve important information
+
+Response times:
+
+* Urgent requests: Same day response
+* Standard requests: Within 2 business days
+* Email campaigns: Minimum 5 business days lead time required
 
 ### Meeting Cadence
 <!-- DO NOT CHANGE THIS ANCHOR -->
@@ -63,7 +66,6 @@ Below are the issue templates to make a lifecycle request. For processes, please
 * [request-email-newsletter](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-email-newsletter)
 * [request-email-reminder](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-email-reminder)
 * [request-email](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-email) - _only for general email requests_ _For customer communications, please work with Marketing Ops._
-* [idea-campaign](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=idea-campaign)
 * [request-corp-conference-email](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-corp-conference-email)
 
 #### Campaign Team Issue Templates
@@ -82,40 +84,11 @@ The following issue templates are used by the campaigns team to organize their w
 * [lifecycle-reporting](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=lifecycle-reporting)
 * [lifecycle-abtest](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=lifecycle-ab-test)
 
-* [campaigns-mural](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=campaigns-mural)
 * [campaigns-pathfactory-track](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=campaigns-pathfactory-track)
 * [campaigns-pf-buyer-journey](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=campaigns-pf-buyer-journey)
-* [campaigns-sdr-enablement](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=campaigns-sdr-enablement)
-
-#### Intake process daily/weekly steps
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-Team manager completes daily review of [lifecycle marketing issues in triage](https://gitlab.com/groups/gitlab-com/marketing/-/issues/?sort=milestone_due_desc&state=opened&label_name%5B%5D=lifecycle-mktg&label_name%5B%5D=mktg-status%3A%3Atriage&first_page_size=20) assessing the following standards:
-
-* Are all details in the `Submitter Checklist` sufficiently complete in order to begin work?
-  * if yes, check that due date is at least 5 business days from date submitter details provided, move to `mktg-status::wip`, assign based on triage diagram, and put in current milestone (to be adjusted as needed by assignee)
-  * if no, comment to requester and move to `mktg-status::blocked`
-* Does the request align to OKRs and key projects?
-  * if no, consider realistic timeline given priorities (and share with requester in comments, set up time to discuss if needed)
-
-#### Shortcut issue comments for project management
-<!-- DO NOT CHANGE THIS ANCHOR -->
-
-**When a team member is picking up an issue from the backlog:**
-
-```text
-/label ~"mktg-status::wip"
-/assign @
-/milestone %Mktg:2023-
-```
-
-This will change the status to wip (work in progress), allow quick assignment and add to the appropriate milestone.
 
 ### Key Resources
 
 * [Overall Epic for Lifecycle Marketing](https://gitlab.com/groups/gitlab-com/marketing/-/epics/4795)
-* [FY25 Trial](https://gitlab.com/groups/gitlab-com/marketing/-/epics/4797)
-* [FY25 Persona Nurture](https://gitlab.com/groups/gitlab-com/marketing/-/epics/4798)
-* [FY25 Email Template Work](https://gitlab.com/groups/gitlab-com/marketing/-/epics/5125)
 * [Email UTM generator](https://docs.google.com/spreadsheets/d/12jm8q13e3-JNDbJ5-DBJbSAGprLamrilWIBka875gDI/edit?gid=2078854818#gid=2078854818)
 * [Nurture documentation](https://docs.google.com/spreadsheets/d/1ra3jTCzYSZIE5nL_PsbDBSl9Bab9_Amr_sjLOJ-W1Ik/edit?usp=sharing)
