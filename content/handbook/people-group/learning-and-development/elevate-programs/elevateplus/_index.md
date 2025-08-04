@@ -15,7 +15,6 @@ Duration & Format:
       
 Individual coaching sessions (4-5 sessions, 60 minutes each, flexible scheduling)
 
-
 Workshop Topics:
        
 1. Communicating the Vision
