@@ -45,12 +45,14 @@ The $250.00 USD is reimbursable for a meal only, other items do not qualify.
 
 Team members can nominate a peer for an award using [this submission form](https://forms.gle/CEBWJwgSNhp9PDi68) at any time. 
 You may nominate as many people as you wish, provided the meet the selection criteria:
-1. The team member operates within GitLab and in their particular area of achievement in concordance with [GitLab Values](/handbook/values/)
-1. The team member has not won a Quarterly Achiever award within the current fiscal year
+
+1. The team member operates within GitLab and in their particular area of achievement in concordance with [GitLab Values](/handbook/values/) 
+1. The team member has not won a Quarterly Achiever award within the current fiscal year 
 
 Add all relevant information to the text of your nomination – adding a link as SSOT is great, but ideally a nomination shouldn't require clicking through to anything to be understood and evaluated. Be aware that the text (but not your name!) may be shared with the nominee.
 
 ### Winners Announcement
+
 Winners will be announced at the Engineering All Hands. The program DRI Liki Simonot will also reach out individually to each winner, providing details on the winners chat, and guidelines on when / how to expense their dinner. If a team member is on leave during this process, they can communicate with Liki on joining a future winners chat, and when to expense their meal. 
 
 ### Categories
@@ -83,10 +85,10 @@ In total, 15 team members from across the Engineering organization will be recog
 
 Categories are reevaluated by CTO leadership and changed as necessary.
 
-
 ## Engineering Quarterly Achievers Past Winners
 
 These are the past award winners. The quarter indicated covers work completed that quarter. 
+
 ### FY26-Q1
 
 | Quarter | Category | Award | Winner |
