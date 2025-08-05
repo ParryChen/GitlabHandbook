@@ -58,7 +58,7 @@ When multiple codes are active, the following priority order applies:
 
 ### Conflict Resolution
 
-- The CTO and their peers will consider existing active codes when approving new ones
+- The CTO and their eGroup peers will consider existing active codes when approving new ones
 - If resource conflicts arise, the declaring department leader must work with affected teams to resolve capacity issues
 - Escalation to CTO is required if conflicts cannot be resolved at the department level
 
