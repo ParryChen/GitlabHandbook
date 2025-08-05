@@ -151,7 +151,7 @@ This is to check the content of an email sent:
 1. Follow the steps from the section [Checking Mailgun logs](#checking-mailgun-logs) to locate an email in Mailgun - The email subject must be "Verify your identity".
 1. Access the log details by clicking on the ellipsis `...` icon at the right end of the log entry.
 1. In the log details, go to the third tab named "quick view" to display the full email.
-![Mailgun email body](static/images/support/workflows/assets/Mailgun_email_quick_view.png)
+![Mailgun email body](static/images/support/workflows/assets/mailgun_email_view.png)
 
 To resend an email:
 
@@ -159,7 +159,7 @@ To resend an email:
 
 1. On the ellipsis `...` icon at the right end of the log entry, click on the "Resend message" button.
 1. From there you can enter an email address and press "Send".
-![Mailgun resend email](static/images/support/workflows/assets/Mailgun_ellipsis_menu.png)
+![Mailgun resend email](static/images/support/workflows/assets/mailgun_ellipsis_menu.png)
 
 ### Identifying Multiple Suppressions on a Single Domain
 
