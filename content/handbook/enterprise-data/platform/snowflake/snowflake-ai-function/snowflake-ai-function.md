@@ -42,6 +42,13 @@ Snowflake provides several AI functions through the CORTEX namespace:
 | `SNOWFLAKE.CORTEX.TRANSLATE` | Translate between languages | Built-in translation | Internationalization analysis |
 | `SNOWFLAKE.CORTEX.COMPLETE` | Text completion/generation | Various LLMs | Content generation, data enrichment |
 
+### Available Models
+
+Common models available in our Snowflake instance:
+
+- `mistral-7b` - Efficient for most tasks, lower token consumption
+- `llama3.1-70b` - Higher accuracy, higher token consumption  
+- `mixtral-8x7b` - Balanced performance and cost
 
 ## Understanding Token-Based Billing
 
@@ -88,6 +95,7 @@ FROM your_table;
 Use shorter prompts and limit input data size wherever possible.
 
 Regularly review token usage reports:
+
 ```sql
 SELECT START_TIME, END_TIME, FUNCTION_NAME, TOKENS, TOKEN_CREDITS
 FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_FUNCTIONS_USAGE_HISTORY
@@ -153,7 +161,6 @@ Always start with a small sample to understand function behavior and token consu
 -- Test sentiment analysis on sample data
 SELECT 
     email,
-    
     SNOWFLAKE.CORTEX.SENTIMENT(email) as sentiment_score,
     SNOWFLAKE.CORTEX.COUNT_TOKENS('mistral-7b', email) as tokens_used
 FROM RAW.AIRFLOW_STITCH.AB_USER
@@ -204,7 +211,7 @@ SELECT
         'mistral-7b',
         'Categorize this GitLab issue: ' || title || '. Categories: bug, feature, documentation'
     ) as issue_category
-FROM  RAW.AIRFLOW_STITCH.AB_USER
+FROM RAW.AIRFLOW_STITCH.AB_USER
 WHERE date_day = '2024-01-01'  -- Process one day at a time
 ORDER BY issue_id;
 ```
@@ -273,7 +280,8 @@ Choose models based on your accuracy vs. cost requirements:
 
 ![Red Button - Emergency Access Control](image.png)
 
-1. Immediately Revoke Public Access
+### Immediately Revoke Public Access
+
 ```sql
 -- Run this NOW as ACCOUNTADMIN
 USE ROLE ACCOUNTADMIN;
