@@ -58,7 +58,7 @@ There are three different options for these migrations.
 
 ### 1. Direct transfer
 
-[Direct transfer](https://docs.gitlab.com/user/group/import/) is a built-in feature of GitLab for moving customer data between instances. This is the recommended default way of doing migrations. For further insights about how to best prepare for using this feature, please refer to the [blog post announcing its general availability](https://about.gitlab.com/blog/migrating-by-direct-transfer-is-generally-available/).
+[Direct transfer](https://docs.gitlab.com/user/group/import/) is the built-in feature of GitLab for moving customer data between instances. This is the recommended way of doing migrations. For further insights about how to best use this feature, please refer to the [blog post announcing its general availability](https://about.gitlab.com/blog/migrating-by-direct-transfer-is-generally-available/).
 
 #### GitLab Log Analysis Tool
 
@@ -84,7 +84,9 @@ For cases that direct transfer can't or won't cover. A good example would be air
 
 ### 3. Congregate
 
-[Congregate](https://gitlab-org.gitlab.io/professional-services-automation/tools/migration/congregate/) - used by [GitLab Professional Services](https://about.gitlab.com/services/) - is GitLab's most mature migration solution and supports many options. **Note that migrations to SaaS require the involvement of GitLab PS due to restricted access to GitLab SaaS (multi-tenant) data.** More information about the latter can be found [here](/handbook/customer-success/csm/risk-mitigation/self-managed-vs-saas/).
+Similarly to file exports, for cases that direct transfer can't or won't cover, there's [Congregate](https://gitlab-org.gitlab.io/professional-services-automation/tools/migration/congregate/).
+
+It is used by [GitLab Professional Services](#gitlab-professional-migration-services) and it's GitLab's most mature migration solution and supports many options. **Note that migrations to SaaS require the involvement of GitLab PS due to restricted access to GitLab SaaS (multi-tenant) data.** More information about the latter can be found [here](/handbook/customer-success/csm/risk-mitigation/self-managed-vs-saas/).
 
 Important to note about Congregate:
 
@@ -106,6 +108,6 @@ In case the migration of old packages is also required, the [packages importer t
 
 ## GitLab Professional Migration Services
 
-The GitLab Professional Services team has a [full-service catalog of offerings available](https://about.gitlab.com/services/catalog/) for direct customers. Partners may review the offerings for inspiration towards delivering similar Professional (consultative) Service offerings.
+The [GitLab Professional Services](https://about.gitlab.com/services/) team has a [full-service catalog of offerings available](https://about.gitlab.com/services/catalog/) for direct customers. Partners may review the offerings for inspiration towards delivering similar Professional (consultative) Service offerings.
 
 The [GitLab Professional Services Migration Package](https://drive.google.com/file/d/1SK4iEg3XKx2nBWNo7xDlBbjLfOe1cFhB/view) is one popular offering.
