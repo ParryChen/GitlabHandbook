@@ -99,6 +99,17 @@ Some testing scenarios that can be performed, are given below:
 
 This plan is reviewed and updated annually and after significant organizational changes.
 
+## Emergency Contacts
+
+Please see the handbook pages linked below for guidance on engaging key teams.
+
+People Ops: https://handbook.gitlab.com/handbook/people-group/people-ops-tech-analytics/
+Finance: https://handbook.gitlab.com/handbook/finance/
+Infrastructure: https://handbook.gitlab.com/handbook/engineering/infrastructure/
+Legal & Corporate Affairs: https://handbook.gitlab.com/handbook/legal/
+Security Risk: https://handbook.gitlab.com/handbook/security/security-assurance/security-risk/
+SIRT: https://handbook.gitlab.com/handbook/security/security-operations/sirt/
+
 ## Exceptions
 
 Exceptions to this procedure will be tracked as per the [Information Security Policy Exception Management Process](/handbook/security/controlled-document-procedure/#exceptions).
