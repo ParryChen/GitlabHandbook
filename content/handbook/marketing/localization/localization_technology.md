@@ -48,7 +48,7 @@ See more details and visuals in the [Localization management technology stack at
 - **[Phrase TMS integration](https://gitlab.com/groups/gitlab-com/localization/-/epics/95)** - for automated product documentation translation via Argos Multilingual, with AI enhancement capabilities
 - **[Crowdin integration](/handbook/business-technology/tech-stack/#crowdincom)** - for community-driven product UI translation
 
-### AI-powered translation enhancement
+### AI-powered translation
 
 - **[Tech Docs AI-powered translation](https://gitlab.com/gitlab-com/localization/tech-docs-ai-powered-translation)** - Google Cloud Vertex AI with Gemini LLM processing GitLab product documentation, using advanced NLP, chained prompt systems, multiple glossaries and style guide injection, and file transformations and validations
 - **Emerging AI tools** - standalone AI projects in Claude in the early stages of prototype and trial for translation production, to be transformed into services orchestrated by Argo
