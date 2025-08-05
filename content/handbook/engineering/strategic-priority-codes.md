@@ -25,7 +25,7 @@ A project requires a Strategic Priority Code when it demands large cross-functio
 
 ### Who Can Declare Priority Codes
 
-- Only department leaders within the Engineering Division have the authority to call a color code
+- Only department leaders within R&D have the authority to propose a color code
 - Department leaders must collaborate with their department peers before requesting a code color be called. Collaboration includes peers of dependency groups and groups that will be impacted by the code
 - The CTO (Division Leader) has the final authority to declare a code if the impacted and dependency groups all reside within Engineering. For programs of broader reach, the peer Division Leader(s) in e-group must also approve before the code can be declared
 
