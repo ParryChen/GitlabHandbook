@@ -52,11 +52,23 @@ GitLab can be installed and operated in [offline environments](https://docs.gitl
 
 ## From GitLab self-managed to GitLab SaaS or the other way around
 
-Choosing from the three different options for a customer migration depends on understanding your customer's needs post-migration. A full technical page comparing in a table format the pros and cons of each method is outlined in [Migration features](https://gitlab.com/gitlab-org/professional-services-automation/tools/migration/congregate/-/blob/master/customer/gitlab-migration-features-matrix.md#migration-features). While **Congregate** supports most Features to be migrated, migrating to/from GitLab.com with Congregate requires the GitLab Professional Services team due to restricted access to the GitLab.com SaaS (multi-tenant) data. Your migration service may be achieved using one of the other methods.
+Choosing from the three different options for a customer migration depends on understanding your customer's needs post-migration. A full technical page comparing in a table format the pros and cons of each method is outlined in [Migration features](https://gitlab.com/gitlab-org/professional-services-automation/tools/migration/congregate/-/blob/master/customer/gitlab-migration-features-matrix.md#migration-features). While **Congregate** supports most Features to be migrated, migrating to/from GitLab.com with Congregate requires the support of the [GitLab Professional Services team](#gitlab-professional-migration-services) due to restricted access to the GitLab.com SaaS (multi-tenant) data. Your migration service may be achieved using one of the other methods.
 
 There are three different options for these migrations.
 
-### 1. File exports
+### 1. Direct transfer
+
+[Direct transfer](https://docs.gitlab.com/user/group/import/) is a built-in feature of GitLab for moving customer data between instances. This is the recommended default way of doing migrations. For further insights about how to best prepare for using this feature, please refer to the [blog post announcing its general availability](https://about.gitlab.com/blog/migrating-by-direct-transfer-is-generally-available/).
+
+#### GitLab Log Analysis Tool
+
+[This tool](https://gitlab.com/gitlab-org/foundations/import-and-integrate/gitlab-logs-analysis) could come in handy when one needs to debug a failed direct transfer migration.
+
+It spins up a complete ELK Stack (Elasticsearch, Logstash, Kibana) environment specifically tailored for GitLab logs.
+
+Clone the repo and then with just a single command, the environment is ready to go! Customer’s logs will automatically get indexed, and Kibana will launch with pre-configured dashboards, giving you an immediate visual analysis of GitLabSOS, KubeSOS, or GDK logs.
+
+### 2. File exports
 
 For cases that direct transfer can't or won't cover. A good example would be air-gapped environments - see above.
 
@@ -69,22 +81,6 @@ For cases that direct transfer can't or won't cover. A good example would be air
 - [Project import and export API](https://docs.gitlab.com/ee/api/project_import_export.html)
 
 - [Group import and export API](https://docs.gitlab.com/ee/api/group_import_export.html)
-
-### 2. Direct transfer (Beta)
-
-This feature was recently released and is the direction our product team is moving toward for migrating GitLab projects from instance to instance or SaaS. Please review the following resources:
-
-- [Migrated group items (direct transfer)](https://docs.gitlab.com/ee/user/group/import/index.html#migrated-group-items)
-
-- [Migrated project items (direct transfer)](https://docs.gitlab.com/ee/user/group/import/index.html#migrated-project-items-beta)
-
-#### GitLab Log Analysis Tool
-
-[This tool](https://gitlab.com/gitlab-org/foundations/import-and-integrate/gitlab-logs-analysis) could come in handy when one needs to debug a filed Direct Transfer migration.
-
-It spins up a complete ELK Stack (Elasticsearch, Logstash, Kibana) environment specifically tailored for GitLab logs.
-
-Clone the repo and then with just a single command, the environment is ready to go! Customer’s logs will automatically get indexed, and Kibana will launch with pre-configured dashboards, giving you an immediate visual analysis of GitLabSOS, KubeSOS, or GDK logs.
 
 ### 3. Congregate
 
