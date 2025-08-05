@@ -101,7 +101,7 @@ The integration between Vault and GitLab works via a JWT-based authentication fl
 
 ### Step 2: Create the Terraform Configuration
 
-HashiCorp Vault is configured via Terraform. Create the necessary configuration files based on examples or templates that might be available from GitLab's [security automation team](https://gitlab.com/gitlab-com/gl-security/security-automation).
+HashiCorp Vault is configured via Terraform. Create the necessary configuration files based on examples or templates that might be available from GitLab's [Infrastructure team](https://gitlab.com/gitlab-com/gl-infra/infra-mgmt/-/tree/main). Examples for the gitlab-com environment are available [here](https://gitlab.com/gitlab-com/gl-infra/infra-mgmt/-/tree/main/environments/gitlab-com).
 
 ### Step 3: Invite the Bot
 
