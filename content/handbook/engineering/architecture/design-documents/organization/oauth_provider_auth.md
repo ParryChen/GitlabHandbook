@@ -34,7 +34,10 @@ applications can currently be classifed as:
 - **User-level applications**: Created by individual users, available to all instance users
 
 Regardless of the level at which the applications are created, any user with a GitLab account is allowed to login with
-GitLab as the OAuth provider. This poses a problem in the new architecture when users that live on different cells
+GitLab as the OAuth provider.
+In the new architecture, GitLab.com continues to operate as a single authentication domain.
+This means users, regardless of the cell they belong to, must be able to authenticate with OAuth applications transparently.
+Ensuring a unified authentication experience across cells requires changes in how OAuth applications are stored, accessed, and routed.
 want to authenticate with the same OAuth application.
 
 ### Goals
@@ -56,7 +59,7 @@ want to authenticate with the same OAuth application.
 [Doorkeeper](https://github.com/doorkeeper-gem/doorkeeper) gem and it's [OpenID extension](https://github.com/doorkeeper-gem/doorkeeper-openid_connect).
 
 <details>
-<summary>Current Flow - Sequence Diagram</summary>
+<summary>Current OAuth Authorization Code Flow - Sequence Diagram</summary>
 
 ~~~mermaid
 sequenceDiagram
@@ -65,7 +68,7 @@ sequenceDiagram
     participant Gitlab as Gitlab Rails
     participant DB as Gitlab Postgres Database
 
-    Note over User, DB: OpenID Connect Authorization Code Flow with Gitlab as OpenID Provider and Grafana as Client
+    Note over User, DB: OAuth 2.0 Authorization Code Flow with OpenID Connect - GitLab as the OIDC Provider, Grafana as the Client
 
     User->>Client: Select login with Gitlab
     Client->>User: Redirect to OIDC authorization URL
@@ -162,7 +165,7 @@ along with Product.
 - Each cell will have it's own OpenID keys, but the [keys endpoint](https://gitlab.com/oauth/discovery/keys) will
 include keys from all cells, so these keys are also synced to the Topology service.
 
-### Proposed Flow - Sequence Diagram
+### Proposed OAuth Authorization Code Flow - Sequence Diagram
 
 ~~~mermaid
 sequenceDiagram
@@ -173,7 +176,7 @@ sequenceDiagram
     participant Cell1 as User Owning Cell
     participant DB as Postgres
 
-    Note over Browser, DB: OpenID Connect Authorization Code Flow with Gitlab as OpenID Provider and Grafana as Client (Realm wide Application)
+    Note over Browser, DB: OAuth 2.0 Authorization Code Flow with OpenID Connect - GitLab as the OIDC Provider, Grafana as the Client (Realm wide Application)
     Note over Browser, DB: User requests Login with Gitlab on Grafana, already logged into Gitlab
     Browser->>Client: Request Login with Gitlab on Grafana
     Client->>Browser: Redirect to OIDC authorization URL
