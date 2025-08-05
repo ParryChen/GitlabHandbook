@@ -221,7 +221,7 @@ Technical Reviewers are expected to:
 
 A knowledge champion is someone who will advocate for knowledge, promote KCS and knowledge articles, as well as assist with  driving knowledge management for the product/features. The knowledge champion will help bridge the gap between knowledge and support engineers.
 
-Knowledge Champions will:
+**Knowledge Champions will**:
 
 - Help Mentor Junior Support team members around knowledge
 - Find areas where we have opportunities for knowledge, gaps, risks.
