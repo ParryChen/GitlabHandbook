@@ -42,4 +42,3 @@ The Cloud Connector team was disbanded as of 2025-06-16. Ownership of Cloud Conn
   - Maintaining Cloudflare Terraform modules for `cloud.gitlab.com` service ingress (routing + rate limiting)
   - Service infrastructure for Cloud Connector backends running on Runway
   - Alerting and incident response for Cloud Connector issues as they relate to above mentioned themes
-
