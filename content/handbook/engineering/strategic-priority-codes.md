@@ -101,7 +101,7 @@ Code Yellow projects take priority over other work and can be used to drive fast
 
 ### Execution Framework
 
-- Code Yellow is declared by an Engineering Division department leader with CTO (and any impacted e-group leaders joint) approval
+- Code Yellow is declared by the CTO (and any impacted e-group leaders joint) with direct accountability on the leading Engineering Division department leader
 - Strategic leader receives authority to reallocate team members across teams
 - Cross-divisional collaboration regardless of existing commitments
 - Division level involvement and weekly oversight
