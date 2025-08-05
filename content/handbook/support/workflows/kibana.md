@@ -266,7 +266,7 @@ To investigate if the user was deleted due to an unconfirmed email, follow the [
 
 ### Searching for Remove User from group or subgroup
 
-If it happened within the retention period (7 days), Kibana can be used to determine if, when and by whom a user was removed from a group or subgroup
+If it happened within the retention period (30 days), Kibana can be used to determine if, when and by whom a user was removed from a group or subgroup
 
 To find the log entry in `pubsub-rails-inf-gprd-*` with the following data points:
 
@@ -287,7 +287,7 @@ The following filters can help identify users that were removed and what group o
 
 ### Searching for Deleted Container Registry tags
 
-Kibana can be used to determine whether a container registry tag was deleted, when, and who triggered it, if the deletion happened in the last 7 days.
+Kibana can be used to determine whether a container registry tag was deleted, when, and who triggered it, if the deletion happened in the last 30 days.
 
 To find the log entry in `pubsub-rails-inf-gprd-*`:
 
