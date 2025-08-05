@@ -9,6 +9,8 @@ The Localization team manages a sophisticated technology ecosystem designed to a
 
 ## Technology components
 
+See more details and visuals in the [Localization management technology stack at GitLab](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/452) issue.
+
 ### Tools inventory at a glance
 
 **Commercial Tools:**
