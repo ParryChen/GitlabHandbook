@@ -139,7 +139,6 @@ Most Knowledge Base tasks are performed within the Zendesk platform (Support and
 
 Please see  [Knowledge Roles Permissions, and Responsibilites Page](https://handbook.gitlab.com/handbook/support/knowledge-base/knowledge-roles/) for more details
 
-
 ### Knowwledge Contributors
 
 Everyone can contribute to knowledge! The most important thing is to capture the knowledge you've created while solving a problem.
