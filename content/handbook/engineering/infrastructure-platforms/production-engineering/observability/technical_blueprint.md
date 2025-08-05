@@ -113,6 +113,7 @@ Database scale is a core problem for us and our engineering teams are dealing wi
 ## Current State Analysis
 
 ### Pain Points
+
 - **Data Inconsistency**: 500 errors are named differently across metrics, logs, and traces
 - **Tribal Knowledge Dependency**: Deep expertise required to navigate multiple tools
 - **Poor Discoverability**: No unified entry point for observability data
@@ -121,6 +122,7 @@ Database scale is a core problem for us and our engineering teams are dealing wi
 - **Gaps in Coverage**: Missing observability for HAProxy, Cloudflare, client-side components
 
 ### Current Architecture Limitations
+
 - Multiple query interfaces without standardization
 - No consistent data structure or naming conventions
 - Isolated data silos (metrics in Prometheus, logs in Elasticsearch, no distributed tracing)
@@ -129,13 +131,16 @@ Database scale is a core problem for us and our engineering teams are dealing wi
 ## Platform Vision
 
 ### Core Platform Definition
+
 Transform observability from a collection of tools into a **unified platform** that provides:
+
 - Self-service access to all observability data
 - Consistent data structures and query interfaces
 - End-to-end visibility across all GitLab components
 - Ability to answer unknown unknowns through structured data collection
 
 ### Why We Need a Platform
+
 - **Data Consistency**: Standardized naming conventions and structures across all observability signals
 - **Discoverability**: Single entry point with unified search and correlation capabilities
 - **Self-Service**: Enable stage groups to own their observability without deep platform knowledge
@@ -143,6 +148,7 @@ Transform observability from a collection of tools into a **unified platform** t
 - **Unknown Unknowns**: Structured data collection that enables exploratory analysis
 
 ### What This Unlocks
+
 - Observability as a consistent product for all GitLab users
 - Faster time to detect and time to recover for incidents, software bugs, and other debugging across the platform
 - Higher availability for GitLab.com and other associated SaaS platforms because of faster time to find problems and resolve them
@@ -170,12 +176,14 @@ Transform observability from a collection of tools into a **unified platform** t
 ### Core Components
 
 #### 1. Discovery and Entry Layer
+
 - **Primary Interface**: Enhanced Backstage with observability-specific plugins
 - **Service Catalog Integration**: Automatically generated service maps with observability metadata
 - **Unified Search**: Cross-signal search capabilities (find related metrics, logs, traces, profiles)
 - **Role-Based Access**: Integrated with Okta
 
 #### 2. Query Federation Engine
+
 While we currently use a single application to display observability data, we envision building a unified data-access layer that serves as the foundation for a comprehensive observability data lake.
 
 **Long-term Goals:**
@@ -188,6 +196,7 @@ While we currently use a single application to display observability data, we en
 This federation engine would enable both visualization and direct programmatic access to all types of observability data across the organization. This represents our first step toward treating observability data as a strategic asset with lake-style access patterns.
 
 #### 3. Data Processing Layer
+
 - **Schema Enforcement**: Ensure consistent data structures across all signals
 - **Enrichment Pipeline**: Add metadata, service information, and correlation IDs
 - **Sampling and Filtering**: Intelligent data reduction while preserving signal quality
@@ -196,21 +205,25 @@ This federation engine would enable both visualization and direct programmatic a
 #### 4. Storage Architecture
 
 **Metrics Storage (Mimir)**
+
 - Long-term storage with configurable retention
 - High-cardinality support for detailed breakdowns
 - Federation across multiple clusters
 
 **Logs Storage (ClickHouse)**
+
 - Structured logging with enforced schema
 - Optimized for analytical queries
 - Automatic correlation with traces and metrics
 
 **Distributed Tracing (ClickHouse)**
+
 - Complete request lifecycle tracking
 - Integration with profiling data
 - Sampling configuration per service
 
 **Wide Events (ClickHouse)**
+
 - Structured event data for unknown unknowns
 - Flexible schema for exploratory analysis
 - Integration with business metrics
@@ -218,23 +231,28 @@ This federation engine would enable both visualization and direct programmatic a
 #### 5. Collection and Instrumentation
 
 **Untrusted Aggregator**
+
 - Tool to collect client side metrics
 - Will require complex security discussions
 
 **OpenTelemetry Collector**
+
 - Centralized data collection and processing
 - Protocol translation and enrichment
 - Sampling and filtering configuration
 
 **Instrumentation SDKs (LabKit)**
+
 - GitLab-specific SDKs with sensible defaults
 - Automatic instrumentation where possible
 - Covered Experiences/User Journeys are defined using Labkit
 
 **Third Party Monitoring**
+
 - Monitoring things we don't own (Cloudflare, LLMs, etc)
 
 **Tenant Observability Stack**
+
 - Standardized way to add observability to GitLab owned environments
 
 ## Conclusion
