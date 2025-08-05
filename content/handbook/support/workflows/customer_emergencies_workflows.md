@@ -40,7 +40,7 @@ An example DRI schedule is below. Note that AMER 2 is DRI for 30 minutes longer 
 
 ### Emergencies
 
-Emergencies have historically been critical production issue reported by self-managed GitLab customers that requires immediate assistance from GitLab Support. These are customer-initiated requests where their GitLab instance is experiencing severe degradation or complete failure. With the growth in demand in other areas, GitLab customers can now submit reports on the [Emergency Support form](https://about.gitlab.com/support/#how-to-engage-emergency-support) for the following other [forms of emergencies](#other-forms-of-emergencies):
+Emergencies are critical production issues reported by GitLab customers that requires immediate assistance from GitLab Support. These are customer-initiated requests where their GitLab instance is experiencing severe degradation or complete failure, or a critical business process has stopped due to a problem encountered in GitLab. GitLab customers can submit reports on the [Emergency Support form](https://about.gitlab.com/support/#how-to-engage-emergency-support) for the following other [forms of emergencies](#other-forms-of-emergencies):
 
 - [Self-managed Emergencies](#handling-self-managed-emergencies)
 - [License Emergencies](#license-emergencies)
