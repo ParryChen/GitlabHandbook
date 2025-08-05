@@ -129,7 +129,7 @@ SELECT
 FROM sample_text;
 ```
 
-![Token Usage Comparison](image-2.png)
+![Token Usage Comparison](static/images/enterprise-data/snowflake-ai-function/model_comparison.png)
 
 ### Model Selection Guidelines
 
