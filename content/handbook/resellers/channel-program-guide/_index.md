@@ -7,11 +7,11 @@ description: "GitLab Channel partner program guide."
 
 ## GitLab Services and Resale Partner Program Guide
 
-This guide documents the components, benefits and requirements of the GitLab Partner Program.  For existing partners that require detailed information on how to work with GitLab on transactions, enablement and program elements, please refer to the [Working with GitLab page](/handbook/resellers/channel-working-with-gitlab/) of the GitLab Handbook.
+This guide documents the components, benefits and requirements of the GitLab Partner Program. For existing partners that require detailed information on how to work with GitLab on transactions, enablement and program elements, please refer to the [Working with GitLab page](/handbook/resellers/channel-working-with-gitlab/) of the GitLab Handbook.
 
 ### The GitLab Ecosystem Strategy
 
-The GitLab Ecosystem strategy is to collaborate with ecosystem partners across the customer lifecycle.  By bringing together GitLab and partners across the globe, we are able to deliver the greatest value to customers and prospects. This collaboration brings together:
+The GitLab Ecosystem strategy is to collaborate with ecosystem partners across the customer lifecycle. By bringing together GitLab and partners across the globe, we are able to deliver the greatest value to customers and prospects. This collaboration brings together:
 
 1. Regional, national and global professional services and integration partners
 2. Hyperscaler partners, including Amazon Web Services and Google Cloud
@@ -45,7 +45,7 @@ To learn more about the GitLab platform,visit the [customer success stories](htt
 
 GitLab focuses on working with partners who offer value-added DevSecOps Professionals Services to our joint customers, creating an opportunity for building profitable service practices that leverage GitLab as a strategic element to onboard customers and support their DevSecOps practices across technology stacks. The GitLab Ecosystem of partners is positioned to grow revenue through:
 
-- Professional services including implementations, migrations, integrations, managed services, training and DevOps optimization for customers.  Also, GitLab aligns to  broader opportunities such as app modernization, cloud migration and digital transformation initiatives.
+- Professional services including implementations, migrations, integrations, managed services, training and DevOps optimization for customers. Also, GitLab aligns to broader opportunities such as app modernization, cloud migration and digital transformation initiatives.
 - Rebates for partners delivering their own services to our customers. This helps our customers with deployment and adoption, and offers partners an additional source of services revenue and investment funds.
 - Annual GitLab software subscription resale margins. With the GitLab platform, partners can create a foundation for add on product sales as well as long-term recurring revenue.
 - Referrals for identifying new GitLab subscription opportunities.
@@ -69,7 +69,7 @@ For complete details, additional resources, and step-by-step guides, visit the [
 
 ### Partner Program Tracks & Designations
 
-Partners in the GitLab Partner Program are included in one of two tracks; Select and Open.  Additionally, partners can earn a separate services designation for developing a GitLab professional services practice.
+Partners in the GitLab Partner Program are included in one of two tracks; Select and Open. Additionally, partners can earn a separate services designation for developing a GitLab professional services practice.
 
 #### GitLab Open and Select Partner Requirements & Benefits
 
@@ -134,7 +134,7 @@ Open and Select Partners with existing services practices in one or more of the 
 - Digital transformation
 - Container & Kubernetes
 - Google Cloud, especially partners with the “Application Development – Services” Specialization
-- AWS, especially partners with the AWS Migration and Modernization, DevOps or Generative AI Competencies.
+- AWS, especially partners with the AWS Migration and Modernization, DevOps or Generative AI Competencies
 
 #### PSP Program Benefits
 
