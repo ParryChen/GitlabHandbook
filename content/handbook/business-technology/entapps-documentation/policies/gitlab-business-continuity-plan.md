@@ -24,8 +24,7 @@ GitLab, by its remote-only nature, is not easily affected by typical causes of b
 
 ### BCP for Remote Workers
 
-In case of an all-remote company like GitLab, it is sufficient to have simple contingency plans in the form of service-level agreements with companies that host our data and services. The advantage of an all-remote workforce like GitLab is that if there are clusters of people or systems that are unavailable, the rest of the company will continue to operate normally. Given GitLab's remote-first structure, our [Incident Response Plan (IRP)](/handbook/security/security-operations/sirt/sec-incident-response/) is synonymous with the Business Continuity Plan as most business disruptions are technical in nature. Procedures and criteria for IRP activation can be found [here](/handbook/security/security-operations/sirt/sec-incident-response/#procedure), and the incident response template can be found [here](/gitlab-com/gl-security/security-communications/communications/-/blob/master/.gitlab/issue_templates/security-external-incident-or-event-response-template.md).
-
+In case of an all-remote company like GitLab, it is sufficient to have simple contingency plans in the form of service-level agreements with companies that host our data and services. The advantage of an all-remote workforce like GitLab is that if there are clusters of people or systems that are unavailable, the rest of the company will continue to operate normally. By nature of GitLab’s structure as a fully remote company, the Incident Response Process encompasses the bulk of our Business Continuity Plan. More information regarding Incident Response and its relationship with Business Continuity can be found [here](https://handbook.gitlab.com/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan/).
 
 ### What triggers the Business Continuity Plan
 
