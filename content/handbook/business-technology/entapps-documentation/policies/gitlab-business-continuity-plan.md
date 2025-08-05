@@ -16,7 +16,9 @@ GitLab, by its remote-only nature, is not easily affected by typical causes of b
 | Role | Responsibility |
 |-----------|-----------|
 | GitLab Team Members | Responsible for following the requirements in this procedure |
-| Security Risk| Responsible for conducting periodic Business Impact Analysis and applying Critical System Tiers to Tech Stack Systems |
+| Security Risk Engineer | Responsible for conducting periodic Business Impact Analysis and applying Critical System Tiers to Tech Stack Systems |
+| Security Risk Senior Engineer | Responsible for integrating bcp considerations into the IRP tabletop exercise. | 
+| Security Risk Manager | Responsible for reviewing and operationalizing procedures BCP procedures. Serves as back up for Senior Engineer if necessary. | 
 
 ## Procedure
 
