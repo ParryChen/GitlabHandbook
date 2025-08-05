@@ -202,58 +202,57 @@ This federation engine would enable both visualization and direct programmatic a
 - **Sampling and Filtering**: Intelligent data reduction while preserving signal quality
 - **Format Standardization**: Convert all data to OpenTelemetry formats
 
-#### 4. Storage Architecture
+#### 4. Data Storage Architecture
 
-**Metrics Storage (Mimir)**
+##### Metrics
 
 - Long-term storage with configurable retention
-- High-cardinality support for detailed breakdowns
 - Federation across multiple clusters
 
-**Logs Storage (ClickHouse)**
+##### Logs
 
 - Structured logging with enforced schema
 - Optimized for analytical queries
 - Automatic correlation with traces and metrics
 
-**Distributed Tracing (ClickHouse)**
+##### Distributed Tracing
 
 - Complete request lifecycle tracking
 - Integration with profiling data
-- Sampling configuration per service
 
-**Wide Events (ClickHouse)**
+#### Wide Events 
 
 - Structured event data for unknown unknowns
 - Flexible schema for exploratory analysis
 - Integration with business metrics
 
+#### Continuinous Profiling
+
+- Profiles captured from production processes
+- Assists with debugging of complex saturation problems
+
 #### 5. Collection and Instrumentation
 
-**Untrusted Aggregator**
+##### Untrusted Aggregator
 
 - Tool to collect client side metrics
-- Will require complex security discussions
+- Will require complex security discussionsa
+- We will need to investigate potential solutions
 
-**OpenTelemetry Collector**
+##### Application side instrumentation
 
-- Centralized data collection and processing
-- Protocol translation and enrichment
-- Sampling and filtering configuration
+- Use standard collectors when possible (Otel)
+- Create GitLab-specific SDKs with sensible defaults
+- Covered Experiences/Users Journeys defined using Labkit
 
-**Instrumentation SDKs (LabKit)**
+##### Third Party Monitoring**
 
-- GitLab-specific SDKs with sensible defaults
-- Automatic instrumentation where possible
-- Covered Experiences/User Journeys are defined using Labkit
+- Make it easier to monitor things we don't own (Cloudflare, LLMs, etc)
 
-**Third Party Monitoring**
+##### Observability Stack**
 
-- Monitoring things we don't own (Cloudflare, LLMs, etc)
-
-**Tenant Observability Stack**
-
-- Standardized way to add observability to GitLab owned environments
+- Standardized way to add observability for GitLab systems
+- Includes tenants (Cells, Dedicated) as well as one-off applications
 
 ## Conclusion
 
