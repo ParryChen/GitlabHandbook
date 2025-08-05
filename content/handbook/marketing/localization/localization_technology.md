@@ -34,7 +34,7 @@ See more details and visuals in the [Localization management technology stack at
 - **Argo-Phrase integration** - service for GitLab product docs localization workflow
 - **Argo-TOS integration** - service for marketing localization workflow
 - **Argo-GitLab integration** - service handling webhooks
-- **Argo GitLab agent** - service for preprocessing GitLab producyt dscs markdown files
+- **Argo GitLab agent** - service for preprocessing GitLab product docs markdown files
 - **Database & reporting** - business analytics and tracking, available within Argo UI
 
 ### GitLab integration services
