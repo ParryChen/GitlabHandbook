@@ -105,7 +105,9 @@ Snowflake AI services use token-based billing, distinct from standard warehouse 
 ## Recommended Practices for Token Counting
 
 - Always validate token estimates using Snowflake’s built-in functions (SNOWFLAKE.CORTEX.COUNT_TOKENS).
+
 - Concatenate prompts and data per row to precisely calculate token usage:
+
 ```sql
 SELECT
     SUM(
@@ -116,6 +118,7 @@ SELECT
     ) AS total_token_usage
 FROM your_table;
 ```
+
 Always count tokens on the complete concatenated string (prompt + data), not separately. To avoid ±5% error or more due to token boundaries, delimiters, or encoding quirks:
 
 Concatenate prompts and row data exactly as they will appear during inference.
@@ -305,27 +308,32 @@ Choose models based on your accuracy vs. cost requirements:
 ### Common Issues
 
 #### High Token Consumption
+
 **Problem**: Unexpectedly high credit usage
 **Solutions**:
+
 - Use `COUNT_TOKENS` to estimate before running
 - Switch to smaller models for simple tasks
 - Optimize prompt length
 - Filter data more aggressively
 
 #### Function Timeouts
+
 **Problem**: AI function queries timing out
 **Solutions**:
+
 - Use larger warehouses (`dev_m` instead of `dev_xs`)
 - Process smaller batches
 - Simplify prompts
 
 #### Inconsistent Results
+
 **Problem**: AI functions returning inconsistent outputs
 **Solutions**:
+
 - Use more specific prompts
 - Consider using larger, more accurate models
 - Add examples in your prompts
-
 
 ## Access Control Strategy -- Red Button 
 
@@ -367,4 +375,3 @@ REVOKE DATABASE ROLE SNOWFLAKE.COPILOT_USER FROM ROLE PUBLIC;
 - [Snowflake Performance Optimization](https://docs.snowflake.com/en/user-guide/performance-query)
 
 By consistently applying these guidelines, teams can effectively leverage Snowflake AI capabilities while maintaining control over expenses.
-
