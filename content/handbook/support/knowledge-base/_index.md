@@ -162,7 +162,6 @@ Most Knowledge Base tasks are performed within the Zendesk platform (Support and
 
 {{% /card %}}
 
-{{< cardpane >}}
 {{% card header="**Knowledge Champions**" %}}
 
 | Task | Executed In |
