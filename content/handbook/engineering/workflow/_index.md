@@ -641,10 +641,11 @@ As we innovate our platform, we will have situations where a strategic decision 
 Therefore technical debt may be accrued but must be:
 
 1. triaged,
-1. assigned a priority, and
-1. have a plan to remediate within the assigned SLA.
+1. assigned a priority and severity, and
+1. have a plan to remediate within the assigned SLA for all instances of severities S1 and S2, and
+1. assigned a [backlog label](https://gitlab.com/groups/gitlab-org/-/epics/18639), `~"backlog::prospective"` if it is expected to be worked on in the next 18 months, `~"backlog::no-commitment"` otherwise.
 
-If it is to be deferred by more than 6 months, it must be put into the product and engineering roadmap. Technical debt issues you wish to be closed must not affect the "*abilities" and have a justification included on why it cannot be remediated within the next 12 months (meaning, there is an action plan on the Engineering roadmap).
+If it is to be deferred by more than 6 months, it should be considered for the product and engineering roadmap. Technical debt issues you wish to be closed must not affect the "*abilities" and have a justification included on why it cannot be remediated within the next 18 months (meaning, there is an action plan on the Engineering roadmap).
 
 To help with prioritization and decision-making process here, we recommend thinking about contagion as an interest rate of the technical debt. There is [a great comment](https://disq.us/p/1ros2o9) from the internet about it:
 

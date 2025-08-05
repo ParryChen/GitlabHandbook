@@ -60,7 +60,7 @@ The DRIs of these three core areas will work collaboratively to ensure the overa
 
 Future plans for what features we will implement must be planned for implementation within the next (rolling) 18-month period.
 
-If we do not have plans to implement the feature within the next 18 months, the issue must be closed with a justification included. If the feature exists in the backlog without a plan, a justification must be included on why it is remaining open past the 18-month policy.
+Any feature planned for implementation within that period must be labeled with [`~"backlog::prospective"`](https://gitlab.com/groups/gitlab-org/-/epics/18639). If there are no such plans, the issue must be labeled with [`~"backlog::no-commitment"`](https://gitlab.com/groups/gitlab-org/-/epics/18639), and a justification included. 
 
 #### Milestone planning and prioritization
 
