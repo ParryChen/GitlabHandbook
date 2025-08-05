@@ -23,12 +23,14 @@ GitLab Support provides access to various AI tools with different capabilities a
 **Ideal for:** Quick GitLab feature questions, code explanations, standard troubleshooting
 
 **Strengths:**
+
 - Deep GitLab product knowledge and documentation access
 - Fast responses for straightforward questions
 - Safe for customer data processing
 - Integrated into GitLab workflow
 
 **Best use cases:**
+
 - "How does GitLab feature X work?"
 - "Explain this customer's configuration"
 - "What could cause this GitLab error?"
@@ -39,12 +41,14 @@ GitLab Support provides access to various AI tools with different capabilities a
 **Ideal for:** Research across GitLab ecosystem, complex multi-step workflows
 
 **Strengths:**
+
 - Only tool with direct access to GitLab projects, issues, and MRs
 - Handles complex, multi-step analysis
 - Can generate documentation drafts and MRs
 - Safe for customer data processing
 
 **Best use cases:**
+
 - "Find existing issues related to this customer problem"
 - "Research workarounds in long issue discussions"
 - "Generate documentation updates and MRs"
@@ -56,12 +60,14 @@ GitLab Support provides access to various AI tools with different capabilities a
 **Ideal for:** Fast reasoning, communication enhancement, general problem-solving
 
 **Strengths:**
+
 - Fastest response times among all tools
 - Cost-efficient for high-volume tasks
 - Excellent for communication enhancement and creative problem-solving
 - Strong performance on practical coding and reasoning tasks
 
 **Best use cases:**
+
 - Improving response clarity and tone
 - Quick analysis of complex scenarios (sanitized data)
 - High-volume ticket processing
