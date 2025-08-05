@@ -391,7 +391,7 @@ Please see this [video](https://gitlab.highspot.com/items/67eed1b04e5bc5ca5624e8
 
 1. After you have reached the **Select "Sold To" and "Bill To" contacts.**  step of the [New Subscription Quote](/handbook/sales/field-operations/sales-operations/deal-desk/#new-subscription-quote) step by step guide, select **Credit Card** under the **Payment Method** dropdown menu.
 1. Complete the **To Add Products to your quote,** step of the [New Subscription Quote](/handbook/sales/field-operations/sales-operations/deal-desk/#new-subscription-quote) step by step guide and add approriate discounts if needed.
-1. Once you are ready to save the quote, click **Submit** at the top of the screen.
+1. Once you are ready to save the quote, click **Save** first, then click **Submit** at the top of the screen.
 1. The Quote has to be submitted for approval & approved or `approval not required` (i.e. there is no discount or the discount is too low to require approvals as per the appropriate discount matrix) to be able to send the payment link. So, please ensure you have gotten the appropriate approvals before proceeding to the next step.
 1. Click on the dropdown menu while you are on the Quotes page next to the **Generate Signature PDF** button.
 1. Select **Send Payment Link**.
@@ -470,7 +470,7 @@ C.  On this second and final page of the quoting experience, populate Quote Deta
 
 D.  **To Add Products to your quote,** locate the search bar between "Subscription" and "Browse Products" at the bottom of the page, and search for the Product SKU you would like to sell. Note: As of 2025-08-25, if you are selling via Open or Select channel partner, you must select an Ecosystem-specific SKU (the SKU name will include "(Ecosystem)"). This includes AWS CPPO and GCP MCPO quotes, but does not include standard Hyperscaler Cloud partner (AWS/GCP) or OEM partner (IBM OEM) quotes. Once you have located the correct Product SKU, click the circular + button to add that product to the quote. Repeat this process to add additional Product SKUs. You can learn more about these changes by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
-E.  For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click "Submit" at the top of the screen.**
+E.  For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click Save first, then click Submit at the top of the screen.**
 
 - For **Channel deals**, review the [GitLab Channel Partner Program Discounts and Incentive Guide](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=srp.0#1) to confirm the correct ecosystem discounts. These Ecosystem Open and Select partner discounts will be applied to the SKU automatically by the system once you've selected the appropriate "(Ecosystem)" SKU. Ecosystem team approval will be required to reduce the Ecosystem rate/discount - if you would like to add a customer discount, do so on the top product line, in the editable "Discount" field. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
@@ -548,11 +548,11 @@ In addition to the step-by-step quoting guides that follow this paragraph, check
 
 Note: **Effective 2025-08-06, you must add a new charge to the quote to add additional users - you may no longer edit an existing (previous) charge to increase quantity. You may only add or remove charges. This process change applies regardless of pricing.** Learn more here: [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1)
 
-- For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click "Submit" at the top of the screen.**
+- For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click Save first, then click Submi* at the top of the screen.**
 
 - Note: If a product has been amended multiple times during a subscription period, the product will display multiple lines with each quantity of the product shown.  In this instance, **only modify one line with the new quantity**. Do not modify multiple lines.  Additional [information can be found here](https://gitlab.com/groups/gitlab-com/business-technology/enterprise-apps/financeops/-/wikis/Zuora-CPQ-Legacy-UI:-Limitations).
 - **To add users to the existing subscription (regardless of pricing)**, the new user licenses should be added as a separate charge/product line.
-- **True-Ups:** NOTE: The true-up SKU does not add users to the license - it's simply a retroactive one time charge. If you are conducting a quarterly or semi annual true-up for a customer with our former percentage-based fee schedule, do not use the true-up SKU unless the true-up is in conjunction with their renewal and the customer will be renewing for less users. Instead, you should add users using an appropriately priced subscription product SKU. If you are quoting true-up users, search for the applicable True-Up SKU and add it to the quote. Edit the quantity and effective price. Click "Submit."
+- **True-Ups:** NOTE: The true-up SKU does not add users to the license - it's simply a retroactive one time charge. If you are conducting a quarterly or semi annual true-up for a customer with our former percentage-based fee schedule, do not use the true-up SKU unless the true-up is in conjunction with their renewal and the customer will be renewing for less users. Instead, you should add users using an appropriately priced subscription product SKU. If you are quoting true-up users, search for the applicable True-Up SKU and add it to the quote. Edit the quantity and effective price. Click "Save" then click "Submit."
 - **Order Form Generation**
   - If no discounts or special terms are requested, click "Generate PDF."
   - If the deal contains discounts that require approval, please submit the quote for approval using the button on the quote. The quote must be approved before the PDF can be generated.
@@ -577,7 +577,7 @@ Follow this process to change products mid-term. A common use case for this proc
   - The **Start Date** should be the date of the product exchange.
   - In the Product search bar, search for the **new** product type, and add the correct SKU.
   - Remove the prior existing product by clicking on the trash can icon under that Product's Name.
-  - Adjust the new product line - quantity, discount. Click "Submit."
+  - Adjust the new product line - quantity, discount. Click "Save," then click "Submit."
   - Note: On the Order Form, the product being removed will display with a negative amount reflecting the credit for that product for the remainder of the subscription term.
   - Mid-term product upgrade can only be processed via the same route to market.
 
@@ -671,7 +671,7 @@ The following is intended as a step-by-step guide for opportunity owners or ISRs
 
 - **To add, remove, or edit Product SKUs on the quote,** locate the search bar between "Subscription" and "Browse Products" at the bottom of the page, and search for the Product SKU you would like to add. Note: As of 2025-08-25, if you are selling via Open or Select channel partner, you must select an Ecosystem-specific SKU (the SKU name will include "(Ecosystem)"). This includes AWS CPPO and GCP MCPO quotes, but does not include standard Hyperscaler Cloud partner (AWS/GCP) or OEM partner (IBM OEM) quotes. Once you have located the correct Product SKU, click the circular + button to add that product to the quote. Repeat this process to add additional Product SKUs. You can also remove a Product SKU by clicking on the trash can icon under the SKU name. You can learn more about these changes by visiting the [Ecosystems Program & Quoting Guide](https://gitlab.highspot.com/items/6887eb734da0b1c4190b6862?lfrm=shp.12#1) or by watching the [Ecosystem, Amendment, and Multi-Year Quoting Demo + Overview Video](https://gitlab.highspot.com/items/68843276d73abc59374fb9ec?lfrm=shp.0).
 
-- For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click "Submit" at the top of the screen.**
+- For each Product SKU you have added to the quote, edit Quantity, Discount, and/or Effective Price as desired. **After you have correctly configured Product SKUs, you can click "Preview Metrics" to preview the quote total while still in draft mode. Once you are ready to save the quote, click "Save" then click "Submit" at the top of the screen.**
 
 - **Renewal Scenarios**
   - For a flat renewal, simply leave the existing Product SKU (marked Original) as is, unless you are renewing an Ecosystem quote. If you are renewing an Ecosystem quote, ensure the appropriate "(Ecosystem)" SKU is selected. You will need to remove standard SKUs, given the process change effective 2025-08-06.
@@ -1071,7 +1071,7 @@ To create a ramp deal, follow the foundational steps shared in the relevant [New
 - Because all ramp quotes must use the "1 Year" SKU. Leverage the "Payment Schedule" quote field to request full prepayment or another non-standard payment schedule.
   - Keep in mind the policy requirements listed above. **Opportunities submitted for booking that do not meet these requirements will be rejected by the Order Management team.**
 
-To finalize the quote, click "Preview Metrics" to review the total for each ramp interval, as well as the full quote subtotal. To save and load the saved quote, click "Submit." After clicking Submit, Quote Studio will redirect you to the saved Quote.
+To finalize the quote, click "Preview Metrics" to review the total for each ramp interval, as well as the full quote subtotal. To save and load the saved quote, first click Save, then click "Submit." After clicking Submit, Quote Studio will redirect you to the saved Quote.
 
 Items to Note:
 
