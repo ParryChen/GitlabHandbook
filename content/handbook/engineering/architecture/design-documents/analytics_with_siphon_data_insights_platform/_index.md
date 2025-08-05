@@ -31,7 +31,7 @@ Within ~group::platform insights we have been building foundational blocks like 
 
 <!-- TODO: specify scale at which this will be applicable at -->
 
-This proposal aims to outline design and recommended patterns for implmentations that can come together using the foundational pieces to solve our analytical use cases at _scale_.
+This proposal aims to outline design and recommended patterns for implementation that can come together using the foundational pieces to solve our analytical use cases at _scale_.
 It does so using an existing use case to serve as an example and dig into future possibilities.
 
 Several of the blocks like [Siphon](/handbook/engineering/architecture/design-documents/siphon) or [Data Insights Platform(DIP)](/handbook/engineering/architecture/design-documents/data_insights_platform) have their own blueprints regarding partiular details on their design which should be referenced separately.
