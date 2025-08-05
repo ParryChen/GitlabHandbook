@@ -12,12 +12,14 @@ The Localization team manages a sophisticated technology ecosystem designed to a
 ### Tools inventory at a glance
 
 **Commercial Tools:**
+
 - **Argo as a platform, aka Request Management System** and its components (by Spartan Software)
 - **Phrase TMS** (by Phrase)
 - **TranslationOS (TOS) and Matecat** (by Translated)
 - **Crowdin** (by Crowdin)
 
 **At GitLab:**
+
 - Google Cloud Platform sandbox with ai-machine-transl project
 - Anthriopic Claude UI with emerging standlone projects
 
@@ -63,6 +65,7 @@ The Localization team manages a sophisticated technology ecosystem designed to a
 ## Central content repository
 
 All localization workflows converge through GitLab as the single source of truth for content and translations. This GitLab-centric approach ensures:
+
 - **Version control** for all source and translated content
 - **Unified delivery mechanism** through Translation MRs
 - **Consistent quality gates** and approval workflows
