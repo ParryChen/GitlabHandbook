@@ -218,6 +218,7 @@ Technical Reviewers are expected to:
 - Provides feedback for knowledge articles.
 
 ### Knowledge Champioon
+
 A knowledge champion is someone who will advocate for knowledge, promote KCS and knowledge articles, as well as assist with  driving knowledge management for the product/features. The knowledge champion will help bridge the gap between knowledge and support engineers.
 
 Knowledge Champions will:
@@ -227,7 +228,6 @@ Knowledge Champions will:
 - Assist with the knowledge Review Process
 - Assist with Technical Reviews when needed
 - Attend Once a Month Team KM meeting (to discuss issues/information)
-
 
 ### Getting Help
 
