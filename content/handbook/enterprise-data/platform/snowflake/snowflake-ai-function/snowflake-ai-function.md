@@ -269,6 +269,9 @@ Choose models based on your accuracy vs. cost requirements:
 
 
 ## Access Control Strategy -- Red Button 
+
+![Red Button - Emergency Access Control](image.png)
+
 1. Immediately Revoke Public Access
 ```sql
 -- Run this NOW as ACCOUNTADMIN
