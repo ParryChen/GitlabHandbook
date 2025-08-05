@@ -138,8 +138,8 @@ Note that consumers will ignore the columns from the events that they don't know
 Steps for including respective Gitlab tables for replication via Siphon and available for querying:
 
 0. Recognize the tables that should be optimized for analytical use cases
-1. Add tables configuration to Siphon
-2. Define correspoding schema for the tables in ClickHouse
+1. Define correspoding schema for the tables in ClickHouse
+2. Add tables configuration to Siphon
 3. Define queries by applying the patterns that reflects the usage of the data
 4. Query the data available on ClickHouse
 
