@@ -31,7 +31,7 @@ A project requires a Strategic Priority Code when it demands large cross-functio
 
 ### Accountability
 
-- The department leader who called the color code (or their designated delegate) is accountable for the execution of the project
+- The department leader who declared the color code (or their designated delegate) is accountable for the execution of the project
 - This includes ensuring deliverables, timelines, all internal communication to the appropriate leadership forums with regular progress updates as well as when the success criteria are met
 
 ## Concurrent Projects and Priority Management
