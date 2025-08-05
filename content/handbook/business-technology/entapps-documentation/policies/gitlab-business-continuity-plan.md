@@ -37,7 +37,7 @@ For a business continuity plan to be effective, it needs to be triggered as soon
 
 ### Escalations
 
-Procedures can be found [here](/handbook/security/security-operations/sirt/sec-incident-response/#internal-engagement--escalation-for-high-severity-incidents) in the event that an incident needs to be escalated within GitLab.
+Procedures can be found [here](/handbook/security/security-operations/sirt/sec-incident-response/#internal-engagement--escalation-for-high-severity-incidents) in the event that an incident needs to be escalated within GitLab. SIRT maintains an [on-call schedule](https://handbook.gitlab.com/handbook/security/security-operations/sirt/engaging-security-on-call/) to ensure ongoing coverage and cross-training for incident response procedures.
 
 ### Vendor communication and service restoration plan
 
