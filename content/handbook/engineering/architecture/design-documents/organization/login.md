@@ -24,6 +24,7 @@ graph TD
 ```
 
 **Current Login Page:**
+
 ```
 ┌─────────────────────────────────────┐
 │        GitLab Sign In               │
@@ -51,16 +52,20 @@ graph TD
 ### Other's implementation
 
 **Google's Authentication Flow:**
+
 1. User enters email → System identifies workspace/domain → Workspace-specific authentication
 
 **Slack's Authentication Flow:**  
+
 1. User enters email → System identifies workspace → Workspace-specific authentication
 2. Alternative: Direct workspace access via `company.slack.com`
 
 **Microsoft's Authentication Flow:**
+
 1. User enters email → System identifies tenant → Tenant-specific authentication
 
 **New GitLab Flow:**
+
 1. User enters email → Topology Service identifies organization → Organization-specific authentication
 2. Alternatively: Direct organization login access via `gitlab.com/o/<org-path>/users/sign_in`
 3. Retain: Username based login for global sign_in for backward compatibility via `gitlab.com/users/sign_in`
@@ -92,6 +97,7 @@ sequenceDiagram
 ```
 
 **New Phase 1 Page:**
+
 ```
 ┌─────────────────────────────────────┐
 │        Sign in to GitLab            │
@@ -107,6 +113,7 @@ sequenceDiagram
 ```
 
 **Backward Compatibility:**
+
 - **Email input**: Routes to user's organization via Topology Service
 - **Username input**: Continues to work for default organization users on legacy cell
 - **Direct access**: Users can always access `o/<org-path>/users/sign_in` directly
@@ -133,6 +140,7 @@ graph TD
 ```
 
 **Organization Login Page:**
+
 ```
 ┌─────────────────────────────────────┐
 │     [Org Logo] Acme Corporation     │
@@ -272,6 +280,7 @@ graph TD
 ### Workflow 5: Public vs Private Organization Access
 
 #### Public Organization
+
 ```mermaid
 graph TD
     A["🌐 User visits<br/>gitlab.com/o/acme-corp"] --> B["🏢 Public organization page<br/>shows immediately"]
@@ -286,6 +295,7 @@ graph TD
 ```
 
 #### Private Organization
+
 ```mermaid
 graph TD
     A["🌐 User visits<br/>gitlab.com/o/acme-corp"] --> B["🔒 Access check<br/>(private organization)"]
@@ -325,18 +335,22 @@ graph TD
 ### URL Parameter Patterns
 
 **Organization User Redirect:**
+
 - From: `gitlab.com/users/sign_in`
 - To: `gitlab.com/o/acme-corp/users/sign_in?login=user@acme.com`
 
 **Enterprise Signup Redirect:**
+
 - From: `gitlab.com/users/sign_in`  
 - To: `gitlab.com/o/acme-corp/users/sign_in?signup=newuser@acme.com`
 
 **Private Organization Access:**
+
 - From: `gitlab.com/o/acme-corp`
 - To: `gitlab.com/o/acme-corp/users/sign_in`
 
 **OAuth Completion:**
+
 - Organization user: `gitlab.com/o/org-path/oauth/complete`
 - Legacy user: `gitlab.com/oauth/complete`
 
@@ -357,6 +371,7 @@ graph TD
 ```
 
 **Browser Path:**
+
 1. `gitlab.com/users/sign_in` → User enters email
 2. `gitlab.com/o/org-path/users/sign_in?login=email` → Organization page
 3. `idp.company.com/saml/sso` → SAML authentication
@@ -385,6 +400,7 @@ graph TD
 **Browser Paths:**
 
 *SAML Path:*
+
 1. `gitlab.com/users/sign_in` → User enters email
 2. `gitlab.com/o/org-path/users/sign_in?login=email` → Organization page
 3. `idp.company.com/saml/sso` → SAML authentication
@@ -392,6 +408,7 @@ graph TD
 5. `gitlab.com/dashboard` → Success
 
 *Password Path:*
+
 1. `gitlab.com/users/sign_in` → User enters email
 2. `gitlab.com/o/org-path/users/sign_in?login=email` → Organization page
 3. `gitlab.com/o/org-path/users/sign_in` → Password entry (same page)
@@ -399,6 +416,7 @@ graph TD
 5. `gitlab.com/dashboard` → Success
 
 *OAuth Path:*
+
 1. `gitlab.com/users/sign_in` → User enters email
 2. `gitlab.com/o/org-path/users/sign_in?login=email` → Organization page
 3. `accounts.google.com/oauth/...` → OAuth provider
@@ -426,6 +444,7 @@ graph TD
 ```
 
 **Browser Path for Enterprise Signup:**
+
 1. `gitlab.com/users/sign_in` → User enters new email
 2. `gitlab.com/o/org-path/users/sign_in?signup=newemail@company.com` → Signup page
 3. `idp.company.com/oauth/authorize` → IdP authentication
@@ -434,6 +453,7 @@ graph TD
 6. `gitlab.com/dashboard` → Success
 
 **Browser Path for Existing User:**
+
 1. `gitlab.com/users/sign_in` → User enters existing email
 2. `gitlab.com/o/org-path/users/sign_in?login=user@company.com` → Regular login
 3. Continue with normal authentication flow
@@ -449,16 +469,19 @@ graph TD
 ## Benefits
 
 ### User Experience
+
 - **Familiar Pattern**: Matches Google, Slack, Microsoft workflows
 - **Organization Branding**: Branded login experience
 - **Flexible Authentication**: Organization-specific auth methods
 
 ### Technical Benefits
+
 - **Clean Architecture**: Clear separation between organizations
 - **Scalable Design**: Supports distributed cell architecture
 - **Stateless Routing**: Simple, reliable user classification
 
 ### Security Benefits
+
 - **Deterministic Routing**: No authentication ambiguity
 - **Secure Defaults**: Organization-specific security policies
 - **Clean Token Management**: No complex cross-cell token sharing (eg. CSRF)
