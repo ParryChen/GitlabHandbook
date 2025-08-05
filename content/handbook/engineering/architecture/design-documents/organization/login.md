@@ -308,27 +308,9 @@ graph TD
     style E fill:#e1f5fe
 ```
 
-### Workflow 6: OAuth Authentication
+### Workflow 6: OAuth Authentication (GitLab SP flow)
 
-```mermaid
-graph TD
-    A["🌐 User visits<br/>gitlab.com/users/sign_in"] --> B["🔗 User clicks OAuth<br/>(Google, GitHub, etc.)"]
-    B --> C["↩️ Redirect to OAuth provider<br/>accounts.google.com/oauth/..."]
-    C --> D["🔐 OAuth authentication"]
-    D --> E["↩️ Return to GitLab with email<br/>gitlab.com/oauth/callback"]
-    E --> F["🔄 Topology Service lookup<br/>with OAuth email"]
-    F --> G{"🤔 Organization user?"}
-    G -->|Yes| H["↩️ Redirect to organization<br/>gitlab.com/o/org-path/oauth/complete"]
-    G -->|No| I["📍 Complete on Legacy Cell<br/>gitlab.com/oauth/complete"]
-    H --> J["✅ Success → Dashboard"]
-    I --> J
-    
-    style A fill:#fff3e0
-    style C fill:#fff3e0
-    style H fill:#e8f5e8
-    style I fill:#ffebee
-    style J fill:#e1f5fe
-```
+This flow is to be defined.
 
 ## Authentication Scenarios
 
@@ -341,18 +323,13 @@ graph TD
 
 **Enterprise Signup Redirect:**
 
-- From: `gitlab.com/users/sign_in`  
+- From: `gitlab.com/users/sign_in`
 - To: `gitlab.com/o/acme-corp/users/sign_in?signup=newuser@acme.com`
 
 **Private Organization Access:**
 
 - From: `gitlab.com/o/acme-corp`
 - To: `gitlab.com/o/acme-corp/users/sign_in`
-
-**OAuth Completion:**
-
-- Organization user: `gitlab.com/o/org-path/oauth/complete`
-- Legacy user: `gitlab.com/oauth/complete`
 
 ### Scenario 1: SAML-Only Organization
 
@@ -375,7 +352,7 @@ graph TD
 1. `gitlab.com/users/sign_in` → User enters email
 2. `gitlab.com/o/org-path/users/sign_in?login=email` → Organization page
 3. `idp.company.com/saml/sso` → SAML authentication
-4. `gitlab.com/o/org-path/saml/callback` → Return from SAML
+4. `gitlab.com/groups/my-group/-/saml/callback` → Return from SAML (existing callback maintained)
 5. `gitlab.com/dashboard` → Success
 
 ### Scenario 2: Multiple Authentication Methods
@@ -404,7 +381,7 @@ graph TD
 1. `gitlab.com/users/sign_in` → User enters email
 2. `gitlab.com/o/org-path/users/sign_in?login=email` → Organization page
 3. `idp.company.com/saml/sso` → SAML authentication
-4. `gitlab.com/o/org-path/saml/callback` → Return
+4. `gitlab.com/groups/my-group/-/saml/callback` → Return (existing callback maintained)
 5. `gitlab.com/dashboard` → Success
 
 *Password Path:*
@@ -420,7 +397,7 @@ graph TD
 1. `gitlab.com/users/sign_in` → User enters email
 2. `gitlab.com/o/org-path/users/sign_in?login=email` → Organization page
 3. `accounts.google.com/oauth/...` → OAuth provider
-4. `gitlab.com/o/org-path/oauth/callback` → Return
+4. `gitlab.com/oauth/callback` → Return (existing callback maintained)
 5. `gitlab.com/dashboard` → Success
 
 ### Scenario 3: Enterprise Domain Signup
@@ -448,7 +425,7 @@ graph TD
 1. `gitlab.com/users/sign_in` → User enters new email
 2. `gitlab.com/o/org-path/users/sign_in?signup=newemail@company.com` → Signup page
 3. `idp.company.com/oauth/authorize` → IdP authentication
-4. `gitlab.com/o/org-path/signup/callback` → Account creation
+4. `gitlab.com/oauth/callback` → Account creation (existing callback maintained)
 5. `gitlab.com/o/org-path/onboarding` → Organization onboarding
 6. `gitlab.com/dashboard` → Success
 
@@ -458,6 +435,26 @@ graph TD
 2. `gitlab.com/o/org-path/users/sign_in?login=user@company.com` → Regular login
 3. Continue with normal authentication flow
 
+## Callback Path Backward Compatibility
+
+### OAuth Callbacks
+
+**Current Behavior:** OAuth callbacks use existing paths like `gitlab.com/oauth/callback`
+
+**Future State:** This design maintains existing OAuth callback paths to avoid breaking changes. Users will be routed appropriately after callback processing based on their organization membership.
+
+### SAML Callbacks
+
+**Current Behavior:** SAML callbacks use group-scoped paths like `gitlab.com/groups/my-group/-/saml/callback`
+
+**Backward Compatibility:** Existing SAML callback paths will continue to work exactly as they do today.
+
+**Future Enhancement:** The system will scope callbacks to their appropriate context:
+- Group-level SAML: `gitlab.com/groups/my-group/-/saml/callback` (unchanged)
+- Organization-level SAML: `gitlab.com/o/org-path/-/saml/callback` (future enhancement)
+
+This ensures that callbacks remain contextually appropriate to where the SAML configuration was defined, while maintaining full backward compatibility with existing integrations.
+
 ## Technical Implementation
 
 - **Legacy Cell serves**: Initial `/users/sign_in` page
@@ -465,6 +462,7 @@ graph TD
 - **Seamless routing**: Users don't see which cell serves initial page
 - **Username backward compatibility**: Username input continues to work for default organization users on legacy cell
 - **Organization access**: Users always have access to `o/<org-path>/users/sign_in` for direct organization login
+- **Callback preservation**: All existing OAuth and SAML callback paths remain unchanged
 
 ## Benefits
 
@@ -479,9 +477,11 @@ graph TD
 - **Clean Architecture**: Clear separation between organizations
 - **Scalable Design**: Supports distributed cell architecture
 - **Stateless Routing**: Simple, reliable user classification
+- **No Breaking Changes**: Maintains existing callback paths and integrations
 
 ### Security Benefits
 
 - **Deterministic Routing**: No authentication ambiguity
 - **Secure Defaults**: Organization-specific security policies
 - **Clean Token Management**: No complex cross-cell token sharing (eg. CSRF)
+- **Scoped Callbacks**: Future callback scoping aligns with configuration context
