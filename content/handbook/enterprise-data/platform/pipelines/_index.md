@@ -3,7 +3,7 @@ title: "Data Pipelines"
 description: "This page describes the ways we extract this data via data pipelines."
 ---
 
-The Data Warehouse contains data from a wide variety of sources. In order to support such dynamic and vast integrations we employ a data extraction strategy with advanced tooling and best-in-class data engineering standards.
+The Data Platform contains data from a wide variety of sources. In order to support such dynamic and vast integrations we employ a data extraction strategy with advanced tooling and best-in-class data engineering standards.
 Detailed information about specific **Data Pipelines** is available on our [Internal GitLab Handbook Pipelines page](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines).
 
 ## Data Extraction Solutions 
@@ -38,7 +38,7 @@ These solutions have varying strengths and weaknesses and there is no solution t
 | Ease            | ✅              | ✅         | ❔     |
 | Flexible        | ❌              | ❌         | ✅     |
 | Private         | ✅              | ❌         | ✅     |
-| Secure          | ✅              | ❔         | ✅     |
+| Secure          | ✅              | ✅         | ✅     |
 | Maintainable    | ❔              | ❌         | ✅     |   
 | Cost Effective  | ❔              | ❔         | ❔     | 
 | Democratization | ❌              | ❔         | ✅     |
@@ -109,9 +109,11 @@ As with using pytest for testing, we use python logging for logging, with the sa
 
 Everything we build should be secure, which means we implement the best security practices and resources available to us, which include, but are not limited to.
 
+- - Development follows our [Comprehensive Security Posture for the Data Platform](https://internal.gitlab.com/handbook/enterprise-data/platform/data-platform-security/comprehensive-security-posture-for-the-data-platform/).
 - Each pipeline has it's own access granted at the source, stored in our secure vaults.
+- Each pipeline has it's own access granted at the target, stored in our secure vaults.
 - Snowflake Authentication are done through [key-pair](https://docs.snowflake.com/en/user-guide/key-pair-auth)
-- Secrets are always[masked and hidden in CI](https://docs.gitlab.com/ci/variables/#hide-a-cicd-variable)
+- Secrets are always [masked and hidden in CI](https://docs.gitlab.com/ci/variables/#hide-a-cicd-variable)
 - Service account users are [typed as such](https://docs.snowflake.com/en/user-guide/admin-user-management#types-of-users) and restriced with a [network policy](https://docs.snowflake.com/en/user-guide/network-policies)
 - Accessed only by approved parties with special attention to [SAFE Framework](/handbook/legal/safe-framework/) and [Data Classification Standards](/handbook/security/standards/data-classification-standard/) and governed by [Snowflake Object Tagging](https://docs.snowflake.com/en/user-guide/object-tagging/introduction). 
 
