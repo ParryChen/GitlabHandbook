@@ -3,7 +3,7 @@
 ## Overview
 
 This design changes the current GitLab's single-step login for password-based authentication
-to use two-phase or three-phase login pattern as used by other companies.
+to use a two-step login process as used by other companies.
 
 ## Current Login Experience
 
@@ -47,7 +47,7 @@ graph TD
 - Limited support for organization-specific authentication methods
 - No routing based on user's organizational context
 
-## New Two-Phase Authentication System
+## New Two-Step Authentication System
 
 ### Other's implementation
 
@@ -70,7 +70,7 @@ graph TD
 2. Alternatively: Direct organization login access via `gitlab.com/o/<org-path>/users/sign_in`
 3. Retain: Username based login for global sign_in for backward compatibility via `gitlab.com/users/sign_in`
 
-### Phase 1: Email-Based User Identification
+### Step 1: Email-Based User Identification
 
 ```mermaid
 sequenceDiagram
@@ -96,7 +96,7 @@ sequenceDiagram
     end
 ```
 
-**New Phase 1 Page:**
+**New Step 1 Page:**
 
 ```
 ┌─────────────────────────────────────┐
@@ -118,7 +118,7 @@ sequenceDiagram
 - **Username input**: Continues to work for default organization users on legacy cell
 - **Direct access**: Users can always access `o/<org-path>/users/sign_in` directly
 
-### Phase 2: Organization-Specific Authentication
+### Step 2: Organization-Specific Authentication
 
 ```mermaid
 graph TD
@@ -136,6 +136,7 @@ graph TD
     I --> G
     
     style B fill:#e8f5e8
+    style I fill:#fff3e0
     style G fill:#e1f5fe
 ```
 
@@ -323,7 +324,7 @@ This flow is to be defined.
 
 **Enterprise Signup Redirect:**
 
-- From: `gitlab.com/users/sign_in`
+- From: `gitlab.com/users/sign_in`  
 - To: `gitlab.com/o/acme-corp/users/sign_in?signup=newuser@acme.com`
 
 **Private Organization Access:**
@@ -384,12 +385,12 @@ graph TD
 4. `gitlab.com/groups/my-group/-/saml/callback` → Return (existing callback maintained)
 5. `gitlab.com/dashboard` → Success
 
-*Password Path:*
+*Password Path (Two-Step):*
 
 1. `gitlab.com/users/sign_in` → User enters email
 2. `gitlab.com/o/org-path/users/sign_in?login=email` → Organization page
 3. `gitlab.com/o/org-path/users/sign_in` → Password entry (same page)
-4. `gitlab.com/o/org-path/2fa` → 2FA challenge (if enabled)
+4. Optional 2FA challenge
 5. `gitlab.com/dashboard` → Success
 
 *OAuth Path:*
