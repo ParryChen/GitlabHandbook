@@ -62,6 +62,12 @@ This process uses an automated workflow to generate rules. This is accomplished 
    1. Tax withholding requirements:
       1. Taiwan
       1. Singapore
+   1. Embargoed Countries:
+      1. North Korea
+      1. Cuba
+      1. Iran
+      1. Syria
+      1. Russia
 1. Participants in the sweepstakes must:
    1. Be legal residents of the included countries;
    1. Be at least 18 years of age on the date of entry;
@@ -110,6 +116,7 @@ This process uses an automated workflow to generate rules. This is accomplished 
 
 ## Standard Promotional Rules and Abbreviated Rules
 There is a set of official rules which applies for every sweepstakes offered and is permanently hosted [here](/handbook/legal/conference-sweepstakes-rules/). The official rules are structured and formatted so that they apply to every sweepstakes. The details which apply to a specific sweepstakes are outlined in the abbreviated rules - generated through the automated workflow of the Google form.
+If any changes are needed to the abbreviated rules before the sweepstakes begins and before any advertising has been developed, reach out to [`@LeeFalc`](https://gitlab.com/LeeFalc). 
 
 Abbreviated rules will generate upon submission of the Google Form and will look similar to this:
 
