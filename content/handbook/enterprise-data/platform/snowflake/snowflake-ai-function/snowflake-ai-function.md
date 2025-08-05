@@ -248,7 +248,6 @@ Choose models based on your accuracy vs. cost requirements:
 3. **Batch Processing**: Process similar data together
 4. **Result Caching**: Store results to avoid reprocessing
 
-
 ## Troubleshooting
 
 ### Common Issues
