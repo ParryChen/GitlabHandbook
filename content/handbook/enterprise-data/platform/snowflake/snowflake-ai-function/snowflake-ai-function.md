@@ -56,7 +56,7 @@ Snowflake AI services use token-based billing, distinct from standard warehouse 
 
 - Always validate token estimates using Snowflake’s built-in functions (SNOWFLAKE.CORTEX.COUNT_TOKENS).
 - Concatenate prompts and data per row to precisely calculate token usage:
-``` SQL
+```sql
 SELECT
     SUM(
         SNOWFLAKE.CORTEX.COUNT_TOKENS(
@@ -88,7 +88,7 @@ FROM your_table;
 Use shorter prompts and limit input data size wherever possible.
 
 Regularly review token usage reports:
-```Sql
+```sql
 SELECT START_TIME, END_TIME, FUNCTION_NAME, TOKENS, TOKEN_CREDITS
 FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_FUNCTIONS_USAGE_HISTORY
 ORDER BY TOKEN_CREDITS DESC;
@@ -120,7 +120,8 @@ SELECT
     SNOWFLAKE.CORTEX.COUNT_TOKENS('mixtral-8x7b', text) as token_count
 FROM sample_text;
 ```
-![alt text](image-2.png)
+
+![Token Usage Comparison](image-2.png)
 
 ### Model Selection Guidelines
 
