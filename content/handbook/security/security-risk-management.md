@@ -176,6 +176,7 @@ Develop detailed reccomendations/remediation plans following this structure:
 To ensure recommendation issues from security teams are accurate, current, and properly managed, we leverage the [triage bot](https://gitlab.com/gitlab-org/ruby/gems/gitlab-triage) in each team's project that provides recommendations. This automated system maintains issue quality and ensures timely resolution of security recommendations across the division.
 
 #### Required Triage Bot Policies
+
 All security teams generating recommendations must implement the following automated policies in their respective projects:
 
 1. **Stale Issue Nudging**
@@ -186,7 +187,7 @@ Policy: Automated nudging when issues remain inactive
 - Action: After 30 days of inactivity, add `stale` label and add comment requesting status update and tag assignee
 - Exception: Issues labeled `ignore` or `blocked` are excluded
 
-2. **Missing Assignee Management**
+1. **Missing Assignee Management**
 
 Policy: All recommendation issues must have designated owners
 
@@ -194,7 +195,7 @@ Policy: All recommendation issues must have designated owners
 - Action: Add `needs-assignee` label
 - Exception: Issues in backlog milestone may remain unassigned
 
-3. **Past Due Issue Tracking**
+1. **Past Due Issue Tracking**
 
 Policy: Overdue issues require immediate attention and justification
 
@@ -202,7 +203,7 @@ Policy: Overdue issues require immediate attention and justification
 - Action: Add `overdue` label and comment requesting updated timeline
 - Exception: Issues with approved timeline extensions (documented in comments)
 
-4. **Due Date Enforcement**
+1. **Due Date Enforcement**
 
 Policy: All recommendation issues must have realistic timelines
 
@@ -210,7 +211,7 @@ Policy: All recommendation issues must have realistic timelines
 - Action: Add `needs-due-date` label and request timeline from assignee
 - Exception: Research or discovery issues may use milestone dates instead
 
-5. **Required Labels Enforcement**
+1. **Required Labels Enforcement**
 
 Policy: All reccomendation issues must have required labels for metrics and reporting
 
