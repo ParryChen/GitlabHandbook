@@ -61,7 +61,7 @@ Within our public **[GitLab Data Science CI Example](https://gitlab.com/gitlab-d
 ### CI/CD Pipeline Stages
 
 ```mermaid
-flowchart TD
+graph TD
     A[build-container] --> B[detect-notebooks]
     B --> C[execute-notebook]
     B --> D[execute-scheduled]
@@ -101,7 +101,7 @@ flowchart TD
     class E,F notifyStage
     class G deployStage
     class H testStage
-\```
+```
 
 ## Model Training with CI/CD
 
