@@ -215,13 +215,12 @@ CREATE INDEX idx_work_item_descriptions_on_last_edited_by_id ON work_item_descri
 The following columns are not used for filtering or sorting, but all require an index because they have a foreign key constraint:
 These columns will be moved to a separate table (name to be defined)
 
-- `external_key`
 - `moved_to_id`
 - `duplicated_to_id`
 - `promoted_to_id`
 
 ```sql
-                                                      Table "public.work_item_mapping_references"
+                                                      Table "public.work_item_transitions"
                 Column                 |            Type             | Collation | Nullable |              Default
 
 ---------------------------------------+-----------------------------+-----------+----------+------------------------------------
@@ -229,7 +228,6 @@ These columns will be moved to a separate table (name to be defined)
  moved_to_id                           | bigint                      |           |          |
  duplicated_to_id                      | bigint                      |           |          |
  promoted_to_epic_id                   | bigint                      |           |          |
- external_key                          | character varying(255)      |           |          |
 ```
 
 ### New and removed indexes on the issues table
@@ -239,13 +237,18 @@ With the decomposition work, we can remove the following indexes from the `issue
 1. `index_issues_on_duplicated_to_id`
 2. `index_issues_on_moved_to_id`
 3. `index_issues_on_promoted_to_epic_id`
-4. `index_issues_on_project_id_and_external_key`
-5. `index_issues_on_last_edited_by_id`
-6. `index_issues_on_description_trigram_non_latin`
+4. `index_issues_on_last_edited_by_id`
+5. `index_issues_on_description_trigram_non_latin`
 
-In addition to that, we found that we can remove `idx_issues_on_health_status_not_null`. We're also exploring more unused indexes that could be removed.
+In addition to that, we found that we can remove the following indexes
 
-For the `traversal_ids`, we need four more indexes (three for `traversal_ids[0]` sorting options, and one for `traversal_ids`). Which means it is s a net negative of 3 indexes on the table.
+1. `idx_issues_on_health_status_not_null`.
+2. `index_issues_on_project_health_status_asc_work_item_type`
+3. `index_issues_on_project_id_and_external_key`
+
+We're also exploring more unused indexes that could be removed https://gitlab.com/gitlab-org/gitlab/-/issues/557718.
+
+For the `traversal_ids`, we need four more indexes (three for `traversal_ids[0]` sorting options, and one for `traversal_ids`). Which means it is s a net negative of 4 indexes on the table.
 
 ## Why not partition the issues table?
 
@@ -261,11 +264,11 @@ So we also looked into partitioning the `issues` table, but the [downsides we fo
 
 Both plans can happen in parallel:
 
-#### Table Decomposition
+#### Table Decompositions
 
-1. Create `work_item_descriptions` table
+1. Create `work_item_descriptions` and `work_item_transitions` table
 2. Build dual-write system for issues using triggers
-3. Backfill existing issues descriptions to `work_item_descriptions` table
+3. Backfill existing issues descriptions to `work_item_descriptions` and `work_item_transitions` table
 4. Wait till the next release with a required stop
 5. Update application code to query from the new table
 6. Update application code to only write to the new table
