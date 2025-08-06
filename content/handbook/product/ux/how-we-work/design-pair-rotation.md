@@ -30,7 +30,11 @@ This is the rotation schedule for [FY26 Q3 and Q4](/handbook/finance/#fiscal-yea
 
 <!-- TIP: To update the table below, create the schedule in a temporary spreadsheet, and then copy/paste the rows into an online markdown generator (https://www.google.com/search?q=copy-table-in-excel-and-paste-as-a-markdown-table) -->
 
-<!-- TIP: If using AI, here is a skeletal prompt you can fill out and put into your AI of choice
+<!-- TIP: If using AI, here is a skeletal prompt you can fill out and put into your AI of choice.
+
+Note: You can get the markdown version of the tables of old pairings here: https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/?sort=updated_desc&state=merged&search=design%20pair&first_page_size=20. Since sometimes the original list gets updated, look for the latest MR that updates the pairings from 6 months ago and 1 year ago. Open the MR, go to the diff view, click the kabab menu and select "View file @ [Hash]".
+
+AI PROMPT
 
 I'd like some help creating a table of design pairings. This is a pairing of two designers to be "design buddies" for 6 months.
 I have a list of people to pair and then some changes to the list of people and finally some constraints to apply to the new pairings.
@@ -80,20 +84,20 @@ Pairs to avoid
 |-------------------|------------------------|
 | Alyssa Trinh      | Sascha Eggenberger     |
 | Jason Hung        | Pedro Moreira da Silva |
-| Bonnie Tsang      | Austin Regnery         |
+| Erhan D'Silva     | Austin Regnery         |
 | Julia Miocene     | Alex Fracazo           |
-| Lina Fowler       | Chad Lavimoniere       |
-| Dan Mizzi-Harris  | Libor Vanc             |
+| Sayo Bittencourt  | Chad Lavimoniere       |
+| Becka Lippert     | Libor Vanc             |
 | Nick Leonard      | Sam Reiss              |
 | Annabel Gray      | Andrew Bacon           |
 | Nick Brandt       | Michael Moyers         |
 | Emily Bauman      | Andrew Cummins         |
-| Torian Parker     | Divya Alagarsamy       |
+| Torian Parker     | Timothy Noah           |
 | Jesse Hoek        | Katie Macoy            |
-| Camellia Yang     | Erhan D'Silva          |
-| Jeremy Elder      | Sayo Bittencourt       |
-| Becka Lippert     | Michael Le             |
-| Taylor Vanderhelm | Timothy Noah           |
+| Camellia Yang     | Bonnie Tsang           |
+| Jeremy Elder      | Lina Fowler            |
+| Veethika Mishra   | Michael Le             |
+| Taylor Vanderhelm | Divya Alagarsamy       |
 | Mark Unthank      | Graham Bachelder       |
 | Jesse Young       | Michael Fangman        |
-| Ilonah Pelaez     | Veethika Mishra        |
+| Ilonah Pelaez     | Dan Mizzi-Harris       |
