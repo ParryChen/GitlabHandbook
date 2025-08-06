@@ -56,7 +56,7 @@ When a pipeline fails, ask: **"Should this pipeline be fixed, or can it be depre
 
 **Actions:**
 
-1. **Remove the data pipeline**
+1. **Remove the data pipeline** which includes all code and data
 2. **Archive Tableau content**: Contact BI team in `#data-tableau` Slack channel
 
 ---
