@@ -57,14 +57,16 @@ We're thoughtful about how we run meetings, because, when done right, they are f
 
 Color coding (such as red/yellow/green status indicators) creates barriers for participants with color vision deficiencies, which affects approximately 8% of men and 0.5% of women globally. Relying solely on color to convey meaning excludes these team members from fully understanding critical information and can lead to miscommunication or missed context. Instead, use symbols, shapes, patterns, or text labels that convey meaning universally, ensuring all participants have equal access to information regardless of their visual abilities.
 
-### Why to avoid color-only indicators:
+### Why to avoid color-only indicators
+
 - **Color blindness impacts millions** - Red-green color blindness alone affects many people
 - **Screen settings vary** - Monitor calibration, blue light filters, and display quality can alter color perception
 - **Cultural meanings differ** - Colors carry different significance across cultures (e.g., red means "stop" in some cultures but "good fortune" in others)
 - **Cognitive load increases** - Processing color meanings requires additional mental effort compared to clear symbols
 - **Accessibility tools may not translate** - Screen readers cannot convey color information to visually impaired users
 
-### Inclusive alternatives to use instead:
+### Inclusive alternatives to use instead
+
 - **Text labels**: "Complete", "In Progress", "Not Started" instead of green/yellow/red dots
 - **Shapes with meaning**: ✓ (checkmark) for complete, ⟳ (circular arrow) for in progress, ○ (empty circle) for not started
 - **Icons and symbols**: 
