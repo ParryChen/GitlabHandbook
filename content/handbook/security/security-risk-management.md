@@ -61,20 +61,19 @@ Required labels need to be applied to enable prioritization and reporting and me
 |----------------|---------|-------|
 | **Workflow Status** | Use [GitLab work item status](https://docs.gitlab.com/user/work_items/status/) | Process tracking |
 | **Department**|`Department::[department-name]`|(or do we want to do product group?) Department that is responsible for remediation|
-| **Divison**| `Divison:: Security`| To identify the security division issues|
+| **Division**| `Division:: Security`| To identify the security division issues|
 | **Priority** | `priority::1`, `priority::2`, `priority::3`, `priority::4` | Aligns with GitLab standard priority framework |
 | **Severity** | `severity::1`, `severity::2`, `severity::3`, `severity::4` | Aligns with GitLab standard severity framework |
 | **Type** | `type::bug`, `type::maintenance`, or team-specific types | For vulnerabilities/defects vs improvements |
-| **Team** | `team::[team-name]` | e.g., `team::sec-compliance`, `team::prodsec` |
+| **Team** | `team::[team-name]` | `team::sec-compliance`, `team::prodsec` |
 | **Risk Type** | `risk-type::vulnerability`, `risk-type::compliance`, `risk-type::policy`, `risk-type::configuration`, `risk-type::process` | Risk categorization |
 
 #### Optional Labels
 
 | Label Category | Options | Usage |
 |----------------|---------|-------|
-| **Framework** | `framework::iso27001`, `framework::soc2`, `framework::pci`, `framework::internal` | Control framework mapping |
 | **System** | `system::[system-name]` | For affected systems |
-| **Quarter** | `quarter::q1-2025`, `quarter::q2-2025` | Planning alignment |
+| **Fiscal Year and Quarter** | `FY25-Q3`, `FY25-Q4` | Planning alignment |
 | **Escalation** | `escalated::level-1`, `escalated::level-2` | When escalated |
 
 #### Team-Specific Labels (preserve existing conventions)
@@ -172,6 +171,53 @@ Develop detailed reccomendations/remediation plans following this structure:
 
 ```
 
+### Reccomendation Quality and Escalation
+
+To ensure recommendation issues from security teams are accurate, current, and properly managed, we leverage the [triage bot](https://gitlab.com/gitlab-org/ruby/gems/gitlab-triage) in each team's project that provides recommendations. This automated system maintains issue quality and ensures timely resolution of security recommendations across the division.
+
+#### Required Triage Bot Policies
+All security teams generating recommendations must implement the following automated policies in their respective projects:
+
+1. **Stale Issue Nudging**
+
+Policy: Automated nudging when issues remain inactive
+
+- Trigger: Issues without updates for 30 days
+- Action: After 30 days of inactivity, add `stale` label and add comment requesting status update and tag assignee
+- Exception: Issues labeled `ignore` or `blocked` are excluded
+
+2. **Missing Assignee Management**
+
+Policy: All recommendation issues must have designated owners
+
+- Trigger: Issues without assignees after 48 hours of creation
+- Action: Add `needs-assignee` label
+- Exception: Issues in backlog milestone may remain unassigned
+
+3. **Past Due Issue Tracking**
+
+Policy: Overdue issues require immediate attention and justification
+
+- Trigger: Issues past their due date
+- Action: Add `overdue` label and comment requesting updated timeline
+- Exception: Issues with approved timeline extensions (documented in comments)
+
+4. **Due Date Enforcement**
+
+Policy: All recommendation issues must have realistic timelines
+
+- Trigger: Issues older than 7 days without due dates
+- Action: Add `needs-due-date` label and request timeline from assignee
+- Exception: Research or discovery issues may use milestone dates instead
+
+5. **Required Labels Enforcement**
+
+Policy: All reccomendation issues must have required labels for metrics and reporting
+
+- Trigger: Required label is missing from issue
+- Action: Add `missing-label` label and tag assignee for action
+- Exceptions: Issues in backlog are ignored
+
 ## References
 
 ### Support Channels
@@ -187,4 +233,3 @@ Please reach out to `#security-help` in slack, or tag the team managing the issu
 - [Observation Management Procedure](/handbook/security/security-assurance/observation-management-procedure/)
 - [Vulnerability Resolution SLAs](/handbook/security/product-security/vulnerability-management/sla/)
 - [GitLab Security Handbook](/handbook/security/)
-
