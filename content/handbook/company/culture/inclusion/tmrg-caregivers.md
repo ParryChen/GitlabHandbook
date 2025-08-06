@@ -7,7 +7,6 @@ Welcome to the Caregivers Team Member Resource Group space! Join us in our Slack
 
 Resources:
 
-- [Caregivers TMRG Slide Deck](https://docs.google.com/presentation/d/1Fn5c9a_jn1mvECzSALaYCaPckK_6ONzsPZsJGLhRRLQ/edit?usp=sharing)
 - [Caregivers TMRG GitLab Project](https://gitlab.com/gitlab-com/caregivers-tmrg)
 - [Caregivers TMRG Slack Channel](https://gitlab.slack.com/archives/C04N06LM5EV)
 - [Caregivers TMRG Google Group](https://groups.google.com/a/gitlab.com/g/caregiver-tmrg)
@@ -28,11 +27,11 @@ Main objectives for this TMRG:
 
 We want to support caregivers in a wide variety of situations, such as:
 
-* Caregivers of children, particularly littles
-* Caregivers of children with special needs
-* Solo caregivers
-* Caregivers of disabled dependents of any age
-* End-of-life care
+- Caregivers of children, particularly littles
+- Caregivers of children with special needs
+- Solo caregivers
+- Caregivers of disabled dependents of any age
+- End-of-life care
 
 ## Mission
 
