@@ -25,12 +25,11 @@ This group is open to all members of the GitLab community.
 
 - [Erran Carey](/handbook/company/team/#erran)
 - [Madou Coulibaly](/handbook/company/team/#madou)
+- [Darren Eastman](/handbook/company/team/#DarrenEastman)
 
 ## Executive Sponsors
 
-- [David DeSanto](/handbook/company/team/#david)
 - [Sherida McMullan](/handbook/company/team/#sheridam)
-- [Liam McNally](/handbook/company/team/#lmcnally1)
 
 ## Career Dev Subcommittees
 

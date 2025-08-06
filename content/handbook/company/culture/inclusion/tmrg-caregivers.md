@@ -32,9 +32,8 @@ Main objectives for this TMRG:
 
 ## Leads
 
-- [Gena Schawam](https://gitlab.com/gschwam) [Co-Lead]
 - [Charlie Ablett](https://gitlab.com/cablett) [Co-Lead]
-- Open
+- [Andy Schoenen](https://gitlab.com/Andyschoenen) [Co-Lead]
 
 ## Executive Sponsors
 
