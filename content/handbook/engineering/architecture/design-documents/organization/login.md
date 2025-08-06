@@ -1,5 +1,5 @@
 ---
-title: Organization Login
+title: Organization Login Design Document
 status: accepted
 creation-date: "2025-07-22"
 authors: [ "@ayufan" ]
@@ -9,18 +9,15 @@ participating-stages: ["~devops::software supply chain security"]
 toc_hide: true
 ---
 
-# Organization Login Design Document
-
-## Overview
-
-This design changes the current GitLab's single-step login for password-based authentication
-to use a multi-step login flow as used by other companies.
+This design changes the current GitLab's login flow to introduce
+multi-step approach that does support organization-specific login pages.
 
 ## Current Login Experience
 
 ### How Users Sign In Today
 
-GitLab currently uses a traditional single-step authentication process:
+GitLab currently uses a traditional single-step (or two-step when 2FA was configured)
+authentication process:
 
 ```mermaid
 graph TD
@@ -54,6 +51,7 @@ graph TD
 ### Limitations of Current Approach
 
 - Single authentication endpoint for all users
+- The lack of support for Organizations on another Cells
 - No organization-specific branding or policies
 - Limited support for organization-specific authentication methods
 - No routing based on user's organizational context
