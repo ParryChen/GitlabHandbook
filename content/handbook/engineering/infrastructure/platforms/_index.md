@@ -129,7 +129,7 @@ Demo calls tend to be most successful when people talk about what they were work
 
 Demo calls are most valuable when they feel like casual conversations rather than formal presentations. The goal isn't to showcase perfect, polished work. 
 
-When scheduling a new demo call we encourge people to add it to the [Infrastructure Platforms calendar](gitlab.com_oji6dki1frc8g8qq9feuu1jtd0@group.calendar.google.com
+When scheduling a new demo call we encourge people to add it to the Infrastructure Platforms calendar (gitlab.com_oji6dki1frc8g8qq9feuu1jtd0@group.calendar.google.com)
 ) for visibility. 
 
 ##### Infrastructure Platforms Leads Demo
