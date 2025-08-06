@@ -13,7 +13,7 @@ Internationalization provides the technical foundation that enables localization
 
 ### Current state
 
-GitLab's internationalization has reached viable maturity. Most user-facing strings are externalized and available for translation through Crowdin. Many languages, including languages the GitLab marketing website is available in, have substantial translation coverage. However, string externalization remains incomplete across the codebase, pluralization systems need improvements, and the larger backlog under [Internationalization strategy](https://gitlab.com/groups/gitlab-org/-/epics/2722) needs continuous refinement, that's owned by the Localization team.
+GitLab's internationalization has reached viable maturity. Most user-facing strings are externalized and available for translation through Crowdin. Many languages have substantial translation coverage - see percentage on https://crowdin.com/project/gitlab-ee. However, technical opportunities for impovemnet remain: string externalization that remains incomplete across the codebase, pluralization systems need improvements, and the larger backlog under [Internationalization strategy](https://gitlab.com/groups/gitlab-org/-/epics/2722) needs continuous refinement, that's owned by the Localization team.
 
 ### Evolution of translation management
 
