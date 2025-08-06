@@ -60,35 +60,31 @@ Within our public **[GitLab Data Science CI Example](https://gitlab.com/gitlab-d
 
 ### CI/CD Pipeline Stages
 
+### CI/CD Pipeline Stages
+
+```mermaid
 flowchart TD
     A[build-container] --> B[detect-notebooks]
-    
     B --> C[execute-notebook]
     B --> D[execute-scheduled]
-    
     C --> E[publish-metrics-comment]
     D --> F[write-to-wiki]
-    
     E --> G[auto-release]
     F --> G
-    
     G --> H[secret_detection]
     
     subgraph BUILD ["BUILD"]
         A
         B
     end
-    
     subgraph EXECUTE ["EXECUTE"]
         C
         D
     end
-    
     subgraph NOTIFY ["NOTIFY"]
         E
         F
     end
-    
     subgraph DEPLOY ["DEPLOY"]
         G
     end
@@ -102,12 +98,13 @@ flowchart TD
     classDef notifyStage fill:#fff3e0
     classDef deployStage fill:#e8f5e8
     classDef testStage fill:#ffebee
-    
+   
     class A,B buildStage
     class C,D executeStage
     class E,F notifyStage
     class G deployStage
     class H testStage
+\```
 
 ## Model Training with CI/CD
 
@@ -120,7 +117,7 @@ flowchart TD
    - **execute-notebook**: Automatically runs notebooks that have been modified, or specific notebooks when manually triggered
 3. **Notify** (optional)
    - **publish-metrics-comment**: Write model metrics as a comment to the merge request. This is executed after successful notebook execution.
-5. **Test** (optional)
+4. **Test** (optional)
    - **secret_detection**: [Pipeline secret detection](https://docs.gitlab.com/ee/user/application_security/secret_detection/) to scan for potential exposed secrets in your pipeline
 
 ### Training Setup
