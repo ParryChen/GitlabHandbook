@@ -1,3 +1,14 @@
+---
+title: Organization Login
+status: accepted
+creation-date: "2025-07-22"
+authors: [ "@ayufan" ]
+coach:
+owning-stage: "~devops::tenant scale"
+participating-stages: ["~devops::software supply chain security"]
+toc_hide: true
+---
+
 # Organization Login Design Document
 
 ## Overview
@@ -415,10 +426,10 @@ graph TD
 **Browser Path for Enterprise Signup:**
 
 1. `gitlab.com/users/sign_in` → User enters new email
-2. `gitlab.com/o/org-path/users/sign_in?signup=newemail@company.com` → Signup page
+2. `gitlab.com/o/org-path/users/sign_up?login=newemail@company.com` → Signup page
 3. `idp.company.com/oauth/authorize` → IdP authentication
 4. `gitlab.com/oauth/callback` → Account creation (existing callback maintained)
-5. `gitlab.com/o/org-path/onboarding` → Organization onboarding
+5. `gitlab.com/o/org-path` → Organization onboarding
 6. `gitlab.com/dashboard` → Success
 
 **Browser Path for Existing User:**
@@ -442,6 +453,7 @@ graph TD
 **Backward Compatibility:** Existing SAML callback paths will continue to work exactly as they do today.
 
 **Future Enhancement:** The system will scope callbacks to their appropriate context:
+
 - Group-level SAML: `gitlab.com/groups/my-group/-/saml/callback` (unchanged)
 - Organization-level SAML: `gitlab.com/o/org-path/-/saml/callback` (future enhancement)
 
@@ -490,3 +502,9 @@ This ensures that callbacks remain contextually appropriate to where the SAML co
 - **Callback Paths**: All existing OAuth and SAML callback paths are preserved to maintain backward compatibility
 - **User Experience**: 2FA challenges appear as separate screens after successful password authentication
 - **Organization Routing**: The Topology Service provides deterministic routing based on email or domain mapping
+
+### Future enhancements
+
+- Define behavior when GitLab is used as SP in OAuth flows
+- Define behavior when GitLab is used as IdP in OAuth flows
+- Validate behavior of SAML

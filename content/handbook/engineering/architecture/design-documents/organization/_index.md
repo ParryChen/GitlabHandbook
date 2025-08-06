@@ -306,6 +306,7 @@ Based on this analysis we expect to see similar behavior when rolling out Organi
 - 2023-05-15: [Organization route setup](https://gitlab.com/gitlab-org/gitlab/-/issues/409913#note_1388679761)
 - [001: Organization context resolution](decisions/001_organization_context_resolution.md)
 - [004: Organization path scope](decisions/004_path_scope.md)
+- [005: Organization login](decisions/005_organization_login.md)
 
 ## Links
 
