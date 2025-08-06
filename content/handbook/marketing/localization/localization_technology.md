@@ -4,6 +4,7 @@ description: "Comprehensive overview of GitLab's localization technology ecosyst
 ---
 
 ## Mission and vision
+
 [Localization technology at GitLab - mission and vision](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/452)
 
 ## Localization technology stack - Overview
