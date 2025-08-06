@@ -42,4 +42,3 @@ Wider community can contribute through string externalization, translation work 
 - **Technical improvements**: contribute to issues labeled "Seeking community contributions"
 
 See [Translate GitLab to your language](https://docs.gitlab.com/development/i18n/) and [Internationalization for GitLab](https://docs.gitlab.com/development/i18n/externalization/).
-
