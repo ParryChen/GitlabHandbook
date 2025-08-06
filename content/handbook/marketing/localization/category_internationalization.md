@@ -9,7 +9,7 @@ description: Technical foundation and community-driven efforts to make GitLab ac
 
 ### What is internationalization category
 
-Internationalization provides the technical foundation that enables localization. Among other things, it involves separating text from code through externalization, handling pluralization rules across languages, supporting various character encodings, managing date and time formatting and i18n nuances of timeago, adherence to standards around UI text message composition and localizability, and building and maintaining infrastructure for translation management. THe Localization team bridges technical implementation with market needs and translation community requirements.
+Internationalization provides the technical foundation that enables localization. Among other things, it involves separating text from code through externalization, handling pluralization rules across languages, supporting various character encodings, managing date and time formatting and i18n nuances of timeago, adherence to standards around UI text message composition and localizability, and building and maintaining infrastructure for translation management. The Localization team bridges technical implementation with market needs and translation community requirements.
 
 ### Current state
 
