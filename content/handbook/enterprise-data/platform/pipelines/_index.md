@@ -150,7 +150,8 @@ Though often done in subsequent iterations of a pipeline, as we did with Postgre
 
 This page is prescriptive and we hope generally descriptive as well. The following is our plan to bring our legacy pipelines into alignment with this strategy.
 
-1. Deprecate redundant solutions
-1. Standardize Development and Staging Environments
-1. Simplify Existing critical pipelines for easier contributions
-1. Implement Self-Healing for pipelines with frequent errors and outages
+1. FY26-Q3: Deprecate first redundant solutions
+2. FY26-Q4/FY27Q1: Decide upon ETL Vendor solution and full migration 
+3. FY27Q2: Standardize Development and Staging Environments
+4. FY27H2: Simplify Existing critical pipelines for easier contributions
+5. T.b.d.: Implement Self-Healing for pipelines with frequent errors and outages
