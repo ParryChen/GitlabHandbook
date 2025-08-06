@@ -6,4 +6,4 @@ description: How to manage plan/license Support Ticket Attention Requests
 
 ## How to move urgent L&R starred tickets forward
 
-[Moved to the internal handbook](https://internal.gitlab.com/handbook/support/workflows/managers_working_with_extensions.md).
+[Relocated to the internal handbook](https://internal.gitlab.com/handbook/support/workflows/managers_working_with_extensions/).
