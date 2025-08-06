@@ -59,7 +59,7 @@ The Data Team backlog consists of all issues that the Data team could work on, b
 
 **What constitutes the backlog:**
 
-- All issues labeled with `workflow::2 - waiting for prioritization`
+- This includes issues in the `workflow::2 - waiting for prioritization`, `workflow::3 - refinement`, and `workflow::4 - ready to develop` stages
 - Issues that have been triaged and scoped with sufficient detail
 - Work that has been determined to provide business value and warrants development resources
 
