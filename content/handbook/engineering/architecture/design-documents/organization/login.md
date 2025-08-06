@@ -3,7 +3,7 @@
 ## Overview
 
 This design changes the current GitLab's single-step login for password-based authentication
-to use a two-step login process as used by other companies.
+to use a multi-step login flow as used by other companies.
 
 ## Current Login Experience
 
@@ -47,7 +47,7 @@ graph TD
 - Limited support for organization-specific authentication methods
 - No routing based on user's organizational context
 
-## New Two-Step Authentication System
+## New Multi-Step Authentication System
 
 ### Other's implementation
 
@@ -64,7 +64,7 @@ graph TD
 
 1. User enters email → System identifies tenant → Tenant-specific authentication
 
-**New GitLab Flow:**
+**New GitLab Multi-Step Flow:**
 
 1. User enters email → Topology Service identifies organization → Organization-specific authentication
 2. Alternatively: Direct organization login access via `gitlab.com/o/<org-path>/users/sign_in`
@@ -96,7 +96,7 @@ sequenceDiagram
     end
 ```
 
-**New Step 1 Page:**
+**New Multi-Step Page:**
 
 ```
 ┌─────────────────────────────────────┐
@@ -126,12 +126,10 @@ graph TD
     B --> C{Authentication methods available}
     C -->|SAML| D[SAML authentication]
     C -->|Password| E[Password authentication]
-    C -->|OAuth| F[OAuth authentication]
     
     D --> G[Success]
     E --> H{2FA required?}
-    F --> G
-    H -->|Yes| I[2FA challenge]
+    H -->|Yes| I[Separate screen: 2FA challenge]
     H -->|No| G
     I --> G
     
@@ -309,10 +307,6 @@ graph TD
     style E fill:#e1f5fe
 ```
 
-### Workflow 6: OAuth Authentication (GitLab SP flow)
-
-This flow is to be defined.
-
 ## Authentication Scenarios
 
 ### URL Parameter Patterns
@@ -324,7 +318,7 @@ This flow is to be defined.
 
 **Enterprise Signup Redirect:**
 
-- From: `gitlab.com/users/sign_in`  
+- From: `gitlab.com/users/sign_in`
 - To: `gitlab.com/o/acme-corp/users/sign_in?signup=newuser@acme.com`
 
 **Private Organization Access:**
@@ -365,14 +359,12 @@ graph TD
     C --> D{User chooses method}
     D -->|SAML| E[SAML flow]
     D -->|Password| F[Password + 2FA]
-    D -->|OAuth| G[OAuth flow]
     
-    E --> H[Success]
-    F --> H
-    G --> H
+    E --> G[Success]
+    F --> G
     
     style C fill:#e8f5e8
-    style H fill:#e1f5fe
+    style G fill:#e1f5fe
 ```
 
 **Browser Paths:**
@@ -385,20 +377,19 @@ graph TD
 4. `gitlab.com/groups/my-group/-/saml/callback` → Return (existing callback maintained)
 5. `gitlab.com/dashboard` → Success
 
-*Password Path (Two-Step):*
+*Password Path (Multi-Step):*
 
 1. `gitlab.com/users/sign_in` → User enters email
 2. `gitlab.com/o/org-path/users/sign_in?login=email` → Organization page
-3. `gitlab.com/o/org-path/users/sign_in` → Password entry (same page)
-4. Optional 2FA challenge
-5. `gitlab.com/dashboard` → Success
+3. `gitlab.com/o/org-path/users/sign_in` → Password entry
+4. `gitlab.com/dashboard` → Success
 
-*OAuth Path:*
+*Password Path with 2FA (Additional Step):*
 
 1. `gitlab.com/users/sign_in` → User enters email
 2. `gitlab.com/o/org-path/users/sign_in?login=email` → Organization page
-3. `accounts.google.com/oauth/...` → OAuth provider
-4. `gitlab.com/oauth/callback` → Return (existing callback maintained)
+3. `gitlab.com/o/org-path/users/sign_in` → Password entry
+4. `gitlab.com/o/org-path/users/sign_in` → 2FA challenge (separate screen)
 5. `gitlab.com/dashboard` → Success
 
 ### Scenario 3: Enterprise Domain Signup
@@ -469,7 +460,7 @@ This ensures that callbacks remain contextually appropriate to where the SAML co
 
 ### User Experience
 
-- **Familiar Pattern**: Matches Google, Slack, Microsoft workflows
+- **Familiar Pattern**: Matches Google, Slack, Microsoft multi-step workflows
 - **Organization Branding**: Branded login experience
 - **Flexible Authentication**: Organization-specific auth methods
 
@@ -486,3 +477,16 @@ This ensures that callbacks remain contextually appropriate to where the SAML co
 - **Secure Defaults**: Organization-specific security policies
 - **Clean Token Management**: No complex cross-cell token sharing (eg. CSRF)
 - **Scoped Callbacks**: Future callback scoping aligns with configuration context
+
+## Additional Notes and Remarks
+
+### Authentication Method Coverage
+
+- **2FA Definition**: Throughout this document, "2FA" includes various methods such as TOTP, hardware keys, passkeys, and other multi-factor authentication options
+- **OAuth Flows**: OAuth authentication flows are out of scope for this document and will be defined at later point
+
+### Technical Considerations
+
+- **Callback Paths**: All existing OAuth and SAML callback paths are preserved to maintain backward compatibility
+- **User Experience**: 2FA challenges appear as separate screens after successful password authentication
+- **Organization Routing**: The Topology Service provides deterministic routing based on email or domain mapping
