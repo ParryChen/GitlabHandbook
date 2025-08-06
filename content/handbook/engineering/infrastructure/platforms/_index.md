@@ -128,6 +128,7 @@ Demos are one of our best tools for knowledge sharing. We encourage every team, 
 Demo calls tend to be most successful when people talk about what they were working on without aiming for a polished presentation. It doesn't need to be perfect or polished and in many cases it was very much a work-in-progress where pieces don't yet work. Talking through the problem that you're trying to solve, the way you're solving it, and soliciting feedback and conversation on approaches helps us share knowledge and build better solutions. 
 
 Demo calls are most valuable when they feel like casual conversations rather than formal presentations. The goal isn't to showcase perfect, polished work. 
+If nobody has added anything to the agenda when the demo call starts, team members are encouraged to do an impromptu demo of whatever they're working on, have on their mind, etc.
 
 When scheduling a new demo call we encourge people to add it to the Infrastructure Platforms calendar (gitlab.com_oji6dki1frc8g8qq9feuu1jtd0@group.calendar.google.com)
 ) for visibility. 
