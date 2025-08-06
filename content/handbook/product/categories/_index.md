@@ -193,7 +193,7 @@ The following people need to be on the merge request so they stay informed:
 1. VP of Engineering, Infrastructure Platforms
 1. VP of UX
 1. Director, Technical Writing
-1. [Technical Writing counterpart(s)](/handbook/product/ux/technical-writing/#designated-technical-writers)
+1. [Technical Writing counterpart(s)](/handbook/product/ux/technical-writing/#assignments-to-devops-stages-and-groups)
 1. The relevant Product Marketing Manager(s)
 
 #### Examples
