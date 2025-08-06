@@ -21,7 +21,7 @@ Previously, translation management required extensive manual intervention. The o
 
 Now, our sophisticated [crowdin-translation-sync](https://gitlab.com/gitlab-org/frontend/crowdin-translation-sync) system automates the entire workflow through multiple integrated pipelines. The system handles source uploads to Crowdin, downloads approved translations, runs comprehensive quality assurance, syntax validation and content linting, automatically resolves common translation errors, and creates well-managed merge requests with proper labels and reviewers. What previously required hours of manual work now completes in 3-5 minutes through this automation system, though final review and approval of merge requests still requires manual oversight.
 
-### Opportunities for improvement
+### Opportunities for improvement and investment
 
 - i18n backlog refinement and i18n issue resolution
 - Enhancing the translation process with context, including using AI
@@ -30,7 +30,8 @@ Now, our sophisticated [crowdin-translation-sync](https://gitlab.com/gitlab-org/
 - Glossary managemenet on Crowdin
 - Crowdin automation enhancements and maintenance 
 - Faster translation updates
-- Higher quality translations
+- Impprove translation quality
+- [Upgrade to Crowdin Enterprise](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/258) in the long term
 
 ### Wider community contributions
 
