@@ -359,20 +359,22 @@ This will work as a delete cascade for the row in the downstream table based on 
 
 #### 5. Query Interface Options
 
-**Pattern**: Multiple access patterns for different use cases and consumers
+**Pattern**: Accessing the data via an uniform and performant Query API
 
 **Access Methods:**
 
-1. **DIP GraphQL API**: Unified, secure access for application features
-2. **Direct ClickHouse**: High-performance queries for dashboards and reports
-3. **GLQL Integration**: Future GitLab Query Language support for advanced analytics
+1. **DIP + GraphQL API**: Unified, secure access for application features
+2. **GLQL Integration(To be designed and investigated)**: Future GitLab Query Language support for advanced analytics
+3. **Direct ClickHouse**: For high-performance queries or when the implementation on API is not available
 
-<!-- TODO: Define:
-- When should teams use each access method?
-- What are the security and authorization patterns?
-- How do we handle query optimization and caching?
-- What are the rate limiting and resource management strategies?
--->
+Data Insights Platform(DIP) as a unified abstraction will also allow to query analytical data being stored in ClickHouse.
+
+We will not go into details of the specifics of the query API as there is a separate [blueprint](/handbook/engineering/architecture/design-documents/data_insights_platform_querying_api/) regarding it which discusses those in detail.
+
+The API is the recommended way to interact with the data as it allows us to be consistent and unified in way we query the data.
+However, directly accessing ClickHouse inside Gitlab application using existing tooling remains available if a corresponding API method is not yet designed or implemented. See this [design decision](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/decisions/008_allow_ch_connectiviy.md) for more details.
+
+Below is an example of how the query API call will looks like:
 
 ### Implementation Phases
 
@@ -413,39 +415,3 @@ Cons:
 * **Learning Curve**: Teams need training on new patterns and technologies
 
 <!-- TODO: Are there other significant pros/cons we should highlight? -->
-
-## Design and implementation details
-
-<!--
-This section should contain enough information that the specifics of your
-change are understandable. This may include API specs (though not always
-required) or even code snippets. If there's any ambiguity about HOW your
-proposal will be implemented, this is the place to discuss them.
-
-If you are not sure how many implementation details you should include in the
-document, the rule of thumb here is to provide enough context for people to
-understand the proposal. As you move forward with the implementation, you may
-need to add more implementation details to the document, as those may become
-valuable context for important technical decisions made along the way. A
-document is also a register of such technical decisions. If a technical
-decision requires additional context before it can be made, you probably should
-document this context in a document. If it is a small technical decision that
-can be made in a merge request by an author and a maintainer, you probably do
-not need to document it here. The impact a technical decision will have is
-another helpful information - if a technical decision is very impactful,
-documenting it, along with associated implementation details, is advisable.
-
-If it's helpful to include workflow diagrams or any other related images.
-Diagrams authored in GitLab flavored markdown are preferred. In cases where
-that is not feasible, images should be placed under `images/` in the same
-directory as the `index.md` for the proposal.
--->
-
-## Alternative Solutions
-
-<!--
-It might be a good idea to include a list of alternative solutions or paths considered, although it is not required. Include pros and cons for
-each alternative solution/path.
-
-"Do nothing" and its pros and cons could be included in the list too.
--->
