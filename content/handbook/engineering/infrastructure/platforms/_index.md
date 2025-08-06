@@ -121,6 +121,17 @@ The Engineering Leads for each Stage, along with their Product Managers, hold we
 
 The review is private streamed to the GitLab Unfiltered channel because the review covers confidential issues. All recordings are made available in the [Platforms Grand Review YouTube Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KqDXSHdlUvPWHOj_Hw8JdQ1)
 
+##### Team Demos 
+
+Demos are one of our best tools for knowledge sharing. We encourage every team, and sometimes every project to schedule a regular demo call to talk through what they're working on, allowing others to learn about the topic, while also bringing in informal feedback and new ideas. 
+
+Demo calls tend to be most successful when people talk about what they were working on without aimng for a polished presentation. It doesn't need to be perfect or polished and in many cases it was very much a work-in-progress where pieces don't yet work. Talking through the problem that you're trying to solve, the way you're solving it, and soliciting feedback and conversation on approaches helps us share knowledge and build better solutions. 
+
+Demo calls are most valuable when they feel like casual conversations rather than formal presentations. The goal isn't to showcase perfect, polished work. 
+
+When scheduling a new demo call we encourge people to add it to the [Infrastructure Platforms calendar](gitlab.com_oji6dki1frc8g8qq9feuu1jtd0@group.calendar.google.com
+) for visibility. 
+
 ##### Infrastructure Platforms Leads Demo
 
 The Infrastructure Platforms Leads Demo is an opportunity for sync discussions between Staff+ IC across the Infrastructure Platforms Group to highlight current ongoing efforts underway in the teams they support.
