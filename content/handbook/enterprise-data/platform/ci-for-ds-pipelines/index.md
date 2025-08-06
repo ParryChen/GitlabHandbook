@@ -60,8 +60,6 @@ Within our public **[GitLab Data Science CI Example](https://gitlab.com/gitlab-d
 
 ### CI/CD Pipeline Stages
 
-### CI/CD Pipeline Stages
-
 ```mermaid
 flowchart TD
     A[build-container] --> B[detect-notebooks]
@@ -88,7 +86,6 @@ flowchart TD
     subgraph DEPLOY ["DEPLOY"]
         G
     end
-    
     subgraph TEST ["TEST"]
         H
     end
@@ -98,7 +95,7 @@ flowchart TD
     classDef notifyStage fill:#fff3e0
     classDef deployStage fill:#e8f5e8
     classDef testStage fill:#ffebee
-   
+    
     class A,B buildStage
     class C,D executeStage
     class E,F notifyStage
