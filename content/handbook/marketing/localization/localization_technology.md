@@ -27,7 +27,7 @@ See more details and visuals in the [Localization management technology stack at
 **At GitLab:**
 
 - Google Cloud Platform sandbox with ai-machine-transl project
-- Anthriopic Claude UI with emerging standlone projects
+- Anthropic Claude UI with emerging standalone projects
 
 ### Orchestration platform
 
