@@ -114,7 +114,7 @@ The Engineering Leads for each Stage, along with their Product Managers, hold we
   - Tenant Scale: run by the Tenant Scale Sr. EM and Group PM
   - Production Engineering: run by the Production Engineering Sr. EM and Group PM
   - Software Delivery: run by the Software Delivery Acting Sr. EM and Group PM
-  - Developer Experience: run by the Developer Experience Director and a rotation of Product Managers
+  - Developer Experience: run by the Developer Experience EM+ and a rotation of Product Managers
   - Dedicated: run by the Dedicated Sr. EM and a rotation of of Product Managers
 - Friday: Leadership Review, run by the Sr. Director of Infrastructure Platforms and the Director of Product Infrastructure Platforms. Review the group-level summaries added as threads in the [Infrastructure Platforms Top Level epic](https://gitlab.com/groups/gitlab-com/-/epics/2115), then conduct a deep dive into one specific group to ensure comprehensive project coverage.
 - Friday: Group level and the leadership level reviews are released together in #infrastructure_platforms
