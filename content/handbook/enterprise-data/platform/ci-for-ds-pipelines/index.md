@@ -22,8 +22,8 @@ When it comes to model training, inference, and deployment, there are trade-offs
   - Upload and download model artifacts from your model registry
   - Automatically report model metrics and performance in the merge request for review by others.
   - Notebooks automatically run when modified 
-   - Manual overrides: Use `[run path/to/notebook.ipynb]` to force-run specific notebooks or `[skip run]` to prevent execution
-   - Sequential execution: Multiple notebooks changed in one commit run automatically in sequence
+    - Manual overrides: Use `[run path/to/notebook.ipynb]` to force-run specific notebooks or `[skip run]` to prevent execution
+    - Sequential execution: Multiple notebooks changed in one commit run automatically in sequence
   - Allow training and inference CI pipelines to run at set dates and times using [Scheduled pipelines](https://docs.gitlab.com/ee/ci/pipelines/schedules.html)
   - Log results to [Project wiki](https://docs.gitlab.com/ee/user/project/wiki/)
   - Use [GitLab for Slack](https://docs.gitlab.com/ee/user/project/integrations/gitlab_slack_application.html) integration to monitor pipeline status
@@ -43,8 +43,7 @@ When it comes to model training, inference, and deployment, there are trade-offs
 
 This section covers, in detail, the mechanisms behind how these pipelines are created and configured. **If you are just interested in getting your machine learning CI training pipeline up and running, skip directly to the [Model Training Step-by-Step Instructions](/handbook/enterprise-data/platform/ci-for-ds-pipelines#model-training-step-by-step-instructions)**
 
-**If you are just interested in getting your machine learning inference pipeline up and running, skip directly to the [Inference and Deployment Step-by-Step Instructions](/handbook/enterprise-data/platform/ci-for-ds-pipelines#inference-and-deployment-step-by-step-instructions
-)**
+**If you are just interested in getting your machine learning inference pipeline up and running, skip directly to the [Inference and Deployment Step-by-Step Instructions](/handbook/enterprise-data/platform/ci-for-ds-pipelines#inference-and-deployment-step-by-step-instructions)**
 
 ### Key Repository Files
 
@@ -61,33 +60,43 @@ Within our public **[GitLab Data Science CI Example](https://gitlab.com/gitlab-d
 
 ### CI/CD Pipeline Stages
 
-```mermaid
-%% OPTION 1: Stage Layout (matches your image layout)
 flowchart TD
-    subgraph BUILD [" BUILD "]
-        A[build-container]
-        B[detect-notebooks]
+    A[build-container] --> B[detect-notebooks]
+    
+    B --> C[execute-notebook]
+    B --> D[execute-scheduled]
+    
+    C --> E[publish-metrics-comment]
+    D --> F[write-to-wiki]
+    
+    E --> G[auto-release]
+    F --> G
+    
+    G --> H[secret_detection]
+    
+    subgraph BUILD ["BUILD"]
+        A
+        B
     end
     
-    subgraph EXECUTE [" EXECUTE "]
-        C[execute-notebook]
-        D[execute-scheduled]
+    subgraph EXECUTE ["EXECUTE"]
+        C
+        D
     end
     
-    subgraph NOTIFY [" NOTIFY "]
-        E[publish-metrics-comment]
-        F[write-to-wiki]
+    subgraph NOTIFY ["NOTIFY"]
+        E
+        F
     end
     
-    subgraph DEPLOY [" DEPLOY "]
-        G[auto-release]
+    subgraph DEPLOY ["DEPLOY"]
+        G
     end
     
-    subgraph TEST [" TEST "]
-        H[secret_detection]
+    subgraph TEST ["TEST"]
+        H
     end
     
-    %% Styling
     classDef buildStage fill:#e1f5fe
     classDef executeStage fill:#f3e5f5
     classDef notifyStage fill:#fff3e0
@@ -99,7 +108,6 @@ flowchart TD
     class E,F notifyStage
     class G deployStage
     class H testStage
-\```
 
 ## Model Training with CI/CD
 
