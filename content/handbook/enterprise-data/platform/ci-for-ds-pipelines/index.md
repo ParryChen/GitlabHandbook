@@ -43,7 +43,8 @@ When it comes to model training, inference, and deployment, there are trade-offs
 
 This section covers, in detail, the mechanisms behind how these pipelines are created and configured. **If you are just interested in getting your machine learning CI training pipeline up and running, skip directly to the [Model Training Step-by-Step Instructions](/handbook/enterprise-data/platform/ci-for-ds-pipelines#model-training-step-by-step-instructions)**
 
-**If you are just interested in getting your machine learning inference pipeline up and running, skip directly to the [Inference Deployment Step-by-Step Instructions](/handbook/enterprise-data/platform/ci-for-ds-pipelines#inference-deployment-step-by-step-instructions)**
+**If you are just interested in getting your machine learning inference pipeline up and running, skip directly to the [Inference and Deployment Step-by-Step Instructions](/handbook/enterprise-data/platform/ci-for-ds-pipelines#inference-and-deployment-step-by-step-instructions
+)**
 
 ### Key Repository Files
 
@@ -57,6 +58,66 @@ Within our public **[GitLab Data Science CI Example](https://gitlab.com/gitlab-d
 - **notebooks/training_example.ipynb**: training notebook used for this example
 - **notebooks/inference_example.ipynb**: inference code notebook used for this example
 - **xgb_model.json**: The saved model from training that will be used for inference 
+
+### CI/CD Pipeline Stages
+
+flowchart TD
+    %% Build Stage
+    A[build-container] --> B[detect-notebooks]
+    
+    %% Execute Stage  
+    B --> C[execute-notebook]
+    B --> D[execute-scheduled]
+    
+    %% Notify Stage
+    C --> E[publish-metrics-comment]
+    D --> F[write-to-wiki]
+    
+    %% Deploy Stage
+    E --> G[build-prod]
+    F --> G
+    G --> H[auto-release]
+    
+    %% Test Stage
+    H --> I[secret_detection]
+    
+    %% Stage grouping with subgraphs
+    subgraph BUILD [" BUILD "]
+        A
+        B
+    end
+    
+    subgraph EXECUTE [" EXECUTE "]
+        C
+        D
+    end
+    
+    subgraph NOTIFY [" NOTIFY "]
+        E
+        F
+    end
+    
+    subgraph DEPLOY [" DEPLOY "]
+        G
+        H
+    end
+    
+    subgraph TEST [" TEST "]
+        I
+    end
+    
+    %% Styling
+    classDef buildStage fill:#e1f5fe
+    classDef executeStage fill:#f3e5f5
+    classDef notifyStage fill:#fff3e0
+    classDef deployStage fill:#e8f5e8
+    classDef testStage fill:#ffebee
+    
+    class A,B buildStage
+    class C,D executeStage
+    class E,F notifyStage
+    class G,H deployStage
+    class I testStage
 
 ## Model Training with CI/CD
 
@@ -89,16 +150,21 @@ Let's take a detailed look at the repository (**Code -> Repository**):
 
 1. [Fork](https://docs.gitlab.com/ee/user/project/repository/forking_workflow.html) the public [GitLab Data Science CI Example](https://gitlab.com/gitlab-data/data-science-ci-example) repository.
 
-2. **One-time Setup** (Optional but recommended):
-   - **Experiment Tracker**: Set up `MLFLOW_TRACKING_URI` and `MLFLOW_TRACKING_TOKEN` CI/CD variables following the [MLflow Client Compatibility Instructions](https://docs.gitlab.com/ee/user/project/ml/experiment_tracking/mlflow_client.html).
+2. **One-time Setup**:
+
+   - **Configure Runners**: Edit `.gitlab-ci.yml` to set `COMMIT_RUNNER` to your preferred runner (e.g., `saas-linux-medium-amd64-gpu-standard` for GPU). You can remove the variable altogether to use the default runner.
    - **Project Access Token**: Create a project access token (**Settings -> Access Tokens**) named `REPO_TOKEN` with `Developer` role and scopes: `api, read_api, read_repository, write_repository`.
-   - **Configure Runners**: Edit `.gitlab-ci.yml` to set `COMMIT_RUNNER` to your preferred runner (e.g., `saas-linux-medium-amd64-gpu-standard` for GPU).
+   - **Experiment Tracker** (optional but recommended): Set up `MLFLOW_TRACKING_URI` and `MLFLOW_TRACKING_TOKEN` CI/CD variables following the [MLflow Client Compatibility Instructions](https://docs.gitlab.com/ee/user/project/ml/experiment_tracking/mlflow_client.html).
+   - ***Note:*** De-select the "Protect Variable" flag to enable experiment tracking on unprotected branches. Tick "Mask variable" to prevent the value from showing in the logs. ![Create CI Variables](/images/enterprise-data/platform/ci-for-ds-pipelines/create_ci_variables.png)
+   
 
 3. **Training Your Model**:
    - Create a new branch
    - Modify your training notebook (e.g., `notebooks/training_example.ipynb`) 
    - Commit your changes - **the pipeline runs automatically!**
    - Create a merge request to see the training pipeline execute
+     - Click on “Pipelines” and you should see the training pipeline running. Click into the any of the jobs to see more information.
+     - *_Note_*: If you did not set up the step above “Write Model Metrics to Merge Request”, then the publish-metrics-comment job will fail. The pipeline will still pass with warnings
 
 4. **Manual Execution** (when needed):
    - To run a specific notebook without modifying it: Add `[run notebooks/training_example.ipynb]` to any commit message
@@ -106,8 +172,9 @@ Let's take a detailed look at the repository (**Code -> Repository**):
 
 5. **View Results**:
    - After the pipeline has successful run, a new comment with model metrics will be added to the merge request
+   - If you connected the CI job to your experiment tracker, you will also be able to view the outputs and model artifacts
 
-## Machine Learning Model Inference with CI/CD
+## Model Inference with CI/CD
 
 ### Inference Pipeline
 
@@ -134,13 +201,13 @@ The inference setup is nearly identical to training, with a few key differences:
 - **xgb_model.json**: The saved model from training that will be used for inference 
 - **Scheduled execution**: Production inference can be scheduled to run automatically
 
-### Inference and Productionalization Step-by-Step Instructions
+### Inference and Deployment Step-by-Step Instructions
 
 1. **Setup** (if not already done for training):
    - Follow the same one-time setup steps from the training section
    - **Wiki Configuration**: Create `API_ENDPOINT` CI/CD variable: `https://gitlab.com/api/v4/projects/<your_project_id>`
 
-2. **Development Inference**:
+2. **Inference via MR Commits**:
    - Create or modify your inference notebook (e.g., `notebooks/inference_example.ipynb`)
    - Commit your changes - **the pipeline runs automatically!**
    - Use manual overrides if needed: `[run notebooks/inference_example.ipynb]` or `[skip run]`
@@ -152,10 +219,12 @@ The inference setup is nearly identical to training, with a few key differences:
      - Set target tag to your production tag (e.g., `v1.0.0`)
      - Add variable: `SCORING_NOTEBOOK` = `notebooks/inference_example.ipynb`
    - **Test**: Manually trigger the schedule to verify it works
+   - <img src="/images/enterprise-data/platform/ci-for-ds-pipelines/pipeline_schedule.png" width="700" alt="">
 
 4. **Monitor Production**:
    - View scheduled run logs and metrics in **Plan -> Wiki**
    - Configure Slack notifications via **Settings -> Integrations -> GitLab for Slack**
+   - Follow the instructions in the [GitLab For Slack app documentation](https://docs.gitlab.com/ee/user/project/integrations/gitlab_slack_application.html)
 
 ## Model Deployment and Productionalization With CI/CD
 
