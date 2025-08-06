@@ -13,7 +13,7 @@ Internationalization provides the technical foundation that enables localization
 
 ### Current state
 
-GitLab's internationalization has reached viable maturity. Most user-facing strings are externalized and available for translation through Crowdin. Many languages, includng languages the GitLab marketing website is available in, have substantial translation coverage. However, string externalization remains incomplete across the codebase, pluralization systems need improvements, and the larger backlog under [Internationalization strategy](https://gitlab.com/groups/gitlab-org/-/epics/2722) needs continuous refinement, that's owned by the Localization team.
+GitLab's internationalization has reached viable maturity. Most user-facing strings are externalized and available for translation through Crowdin. Many languages, including languages the GitLab marketing website is available in, have substantial translation coverage. However, string externalization remains incomplete across the codebase, pluralization systems need improvements, and the larger backlog under [Internationalization strategy](https://gitlab.com/groups/gitlab-org/-/epics/2722) needs continuous refinement, that's owned by the Localization team.
 
 ### Evolution of translation management
 
@@ -21,20 +21,20 @@ Previously, translation management required extensive manual intervention. The o
 
 Now, our sophisticated [crowdin-translation-sync](https://gitlab.com/gitlab-org/frontend/crowdin-translation-sync) system automates the entire workflow through multiple integrated pipelines. The system handles source uploads to Crowdin, downloads approved translations, runs comprehensive quality assurance, syntax validation and content linting, automatically resolves common translation errors, and creates well-managed merge requests with proper labels and reviewers. What previously required hours of manual work now completes in 3-5 minutes through this automation system, though final review and approval of merge requests still requires manual oversight.
 
-### Opportunities for improvement 
+### Opportunities for improvement
 
-- i18n backlog refinment and i18n issue resolution
-- Enhancing the translation process with context, inculding using AI
-- Issue managment and resolution in Crowdin ('issue' means translator's questions and reported mistranslations)
+- i18n backlog refinement and i18n issue resolution
+- Enhancing the translation process with context, including using AI
+- Issue management and resolution in Crowdin ('issue' means translator's questions and reported mistranslations)
 - Wider community engagement
-- Glossary managmenet on Crowdin
+- Glossary managemenet on Crowdin
 - Crowdin automation enhancements and maintenance 
 - Faster translation updates
 - Higher quality translations
 
 ### Wider community contributions
 
-Wider community can contribute through string externalization, translation work via Crowdin, proofreading, and technical i18n improvements. 
+Wider community can contribute through string externalization, translation work via Crowdin, proofreading, and technical i18n improvements.
 
 - **String externalization**: identify and externalize hardcoded strings using GitLab's internationalization framework
 - **Translation**: submit translations and vote on suggestions through Crowdin
