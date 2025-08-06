@@ -155,7 +155,7 @@ When a Data Team Member assigns themselves to an issue, it indicates:
 
 Proper labeling and assignment of issues serves as the foundation for our backlog visibility and team coordination.
 
-The current backlog size becomes immediately visible through all issues marked with `workflow::2 - waiting for prioritization`, including a size estimate. This gives us a clear picture of validated work that's ready to be picked up, helping both team members identify their next priorities and managers understand the volume of committed work ahead. Similarly, active work is represented by issues assigned to team members and progressing through development stages, providing insight into what's currently being delivered.
+The current backlog size becomes immediately visible through all issues marked with `workflow::2 - waiting for prioritization`, `workflow::3 - refinement`, and `workflow::4 - ready to develop`, including a size estimate. This gives us a clear picture of validated work that's ready to be picked up, helping both team members identify their next priorities and managers understand the volume of committed work ahead. Similarly, active work is represented by issues assigned to team members and progressing through development stages, providing insight into what's currently being delivered.
 
 Labeling helps identifying potential bottlenecks before they become problems. When we can see team members with excessive concurrent assignments, it becomes possible to redistribute work, provide additional support, or help prioritize competing demands. This visibility is crucial for maintaining sustainable work practices and preventing burnout.
 
