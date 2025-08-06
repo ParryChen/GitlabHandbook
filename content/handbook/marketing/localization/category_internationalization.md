@@ -17,7 +17,7 @@ GitLab's internationalization has reached viable maturity. Most user-facing stri
 
 ### Evolution of translation management
 
-Previously, translation management required extensive manual intervention. The original process involved waiting for the GitLab Crowdin Bot to create merge requests, manually triggering pipelines for validation, individually disapproving problematic translations in Crowdin, and manually merging approved translations. This manual workflow could take hours and required deep knowledge of Crowdin's interface and GitLab's validation systems.
+Previously, translation management required extensive manual intervention. The original process involved waiting for the merge requests to be created, manually triggering pipelines for validation, individually disapproving problematic translations in Crowdin, and manually merging approved translations. This manual workflow could take hours and required deep knowledge of Crowdin's interface and GitLab's validation systems.
 
 Now, our sophisticated [crowdin-translation-sync](https://gitlab.com/gitlab-org/frontend/crowdin-translation-sync) system automates the entire workflow through multiple integrated pipelines. The system handles source uploads to Crowdin, downloads approved translations, runs comprehensive quality assurance, syntax validation and content linting, automatically resolves common translation errors, and creates well-managed merge requests with proper labels and reviewers. What previously required hours of manual work now completes in 3-5 minutes through this automation system, though final review and approval of merge requests still requires manual oversight.
 
