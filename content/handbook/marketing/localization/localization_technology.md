@@ -3,15 +3,18 @@ title: "Localization Technology Management at GitLab"
 description: "Comprehensive overview of GitLab's localization technology ecosystem, workflows, and AI-powered translation infrastructure enabling global content delivery."
 ---
 
-## Localization Technology Stack Overview
+## Mission and vision
+[Localization technology at GitLab - mission and vision](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/452)
+
+## Localization technology stack - Overview
 
 The Localization team manages a sophisticated technology ecosystem designed to automate and enhance translation workflows across GitLab's global content. Our technology stack consists of purpose-built custom solutions, commercial Language Technology Platforms (LTPs), and emerging AI-powered services that collectively enable localization of GitLab's product UI, marketing content, and product documentation.
 
-## Technology components
+## Localization technology stack - Components
 
 See more details and visuals in the [Localization management technology stack at GitLab](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/452) issue.
 
-### Tools inventory at a glance
+### Tools inventory
 
 **Commercial Tools:**
 
@@ -27,7 +30,7 @@ See more details and visuals in the [Localization management technology stack at
 
 ### Orchestration platform
 
-**[Argo](https://gitlab.com/groups/gitlab-com/localization/-/epics/35)** - Localization Request Management system serving as the central orchestration hub, consisting of 6 specialized services:
+**[Argo](https://gitlab.com/groups/gitlab-com/localization/-/epics/35)** - Localization Request Management system serving as the central orchestration hub, consisting of the following specialized services:
 
 - **Argo web client (UI)** - Argo web UI used by localization program managers, stakeholders and vendors
 - **Argo web services** - backend/API orchestration engine  
