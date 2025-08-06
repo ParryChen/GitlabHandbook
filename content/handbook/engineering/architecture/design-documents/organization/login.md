@@ -36,7 +36,7 @@ graph TD
 
 **Current Login Page:**
 
-```
+```text
 ┌─────────────────────────────────────┐
 │        GitLab Sign In               │
 │                                     │
@@ -109,7 +109,7 @@ sequenceDiagram
 
 **New Multi-Step Page:**
 
-```
+```text
 ┌─────────────────────────────────────┐
 │        Sign in to GitLab            │
 │                                     │
@@ -151,7 +151,7 @@ graph TD
 
 **Organization Login Page:**
 
-```
+```text
 ┌─────────────────────────────────────┐
 │     [Org Logo] Acme Corporation     │
 │                                     │
@@ -200,6 +200,7 @@ graph TD
 ### Direct Organization Access
 
 Users can bypass email identification by directly accessing:
+
 - `o/<org-path>/users/sign_in` - Direct to organization login
 - `o/<org-path>` - Organization page (redirects to login if private)
 
