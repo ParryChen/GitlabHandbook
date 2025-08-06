@@ -22,8 +22,8 @@ When it comes to model training, inference, and deployment, there are trade-offs
   - Upload and download model artifacts from your model registry
   - Automatically report model metrics and performance in the merge request for review by others.
   - Notebooks automatically run when modified 
-     - Manual overrides: Use `[run path/to/notebook.ipynb]` to force-run specific notebooks or `[skip run]` to prevent execution
-     - Sequential execution: Multiple notebooks changed in one commit run automatically in sequence
+   - Manual overrides: Use `[run path/to/notebook.ipynb]` to force-run specific notebooks or `[skip run]` to prevent execution
+   - Sequential execution: Multiple notebooks changed in one commit run automatically in sequence
   - Allow training and inference CI pipelines to run at set dates and times using [Scheduled pipelines](https://docs.gitlab.com/ee/ci/pipelines/schedules.html)
   - Log results to [Project wiki](https://docs.gitlab.com/ee/user/project/wiki/)
   - Use [GitLab for Slack](https://docs.gitlab.com/ee/user/project/integrations/gitlab_slack_application.html) integration to monitor pipeline status
@@ -61,49 +61,30 @@ Within our public **[GitLab Data Science CI Example](https://gitlab.com/gitlab-d
 
 ### CI/CD Pipeline Stages
 
+```mermaid
+%% OPTION 1: Stage Layout (matches your image layout)
 flowchart TD
-    %% Build Stage
-    A[build-container] --> B[detect-notebooks]
-    
-    %% Execute Stage  
-    B --> C[execute-notebook]
-    B --> D[execute-scheduled]
-    
-    %% Notify Stage
-    C --> E[publish-metrics-comment]
-    D --> F[write-to-wiki]
-    
-    %% Deploy Stage
-    E --> G[build-prod]
-    F --> G
-    G --> H[auto-release]
-    
-    %% Test Stage
-    H --> I[secret_detection]
-    
-    %% Stage grouping with subgraphs
     subgraph BUILD [" BUILD "]
-        A
-        B
+        A[build-container]
+        B[detect-notebooks]
     end
     
     subgraph EXECUTE [" EXECUTE "]
-        C
-        D
+        C[execute-notebook]
+        D[execute-scheduled]
     end
     
     subgraph NOTIFY [" NOTIFY "]
-        E
-        F
+        E[publish-metrics-comment]
+        F[write-to-wiki]
     end
     
     subgraph DEPLOY [" DEPLOY "]
-        G
-        H
+        G[auto-release]
     end
     
     subgraph TEST [" TEST "]
-        I
+        H[secret_detection]
     end
     
     %% Styling
@@ -116,8 +97,9 @@ flowchart TD
     class A,B buildStage
     class C,D executeStage
     class E,F notifyStage
-    class G,H deployStage
-    class I testStage
+    class G deployStage
+    class H testStage
+\```
 
 ## Model Training with CI/CD
 
@@ -157,14 +139,13 @@ Let's take a detailed look at the repository (**Code -> Repository**):
    - **Experiment Tracker** (optional but recommended): Set up `MLFLOW_TRACKING_URI` and `MLFLOW_TRACKING_TOKEN` CI/CD variables following the [MLflow Client Compatibility Instructions](https://docs.gitlab.com/ee/user/project/ml/experiment_tracking/mlflow_client.html).
    - ***Note:*** De-select the "Protect Variable" flag to enable experiment tracking on unprotected branches. Tick "Mask variable" to prevent the value from showing in the logs. ![Create CI Variables](/images/enterprise-data/platform/ci-for-ds-pipelines/create_ci_variables.png)
    
-
 3. **Training Your Model**:
    - Create a new branch
    - Modify your training notebook (e.g., `notebooks/training_example.ipynb`) 
    - Commit your changes - **the pipeline runs automatically!**
    - Create a merge request to see the training pipeline execute
      - Click on “Pipelines” and you should see the training pipeline running. Click into the any of the jobs to see more information.
-     - *_Note_*: If you did not set up the step above “Write Model Metrics to Merge Request”, then the publish-metrics-comment job will fail. The pipeline will still pass with warnings
+     - ***Note***: If you did not set up the step above “Write Model Metrics to Merge Request”, then the publish-metrics-comment job will fail. The pipeline will still pass with warnings
 
 4. **Manual Execution** (when needed):
    - To run a specific notebook without modifying it: Add `[run notebooks/training_example.ipynb]` to any commit message
@@ -182,11 +163,11 @@ Let's take a detailed look at the repository (**Code -> Repository**):
    - **build-container**: Same smart container building as training pipeline
    - **detect-notebooks**: Identifies inference notebooks to run
 2. **Execute**
-   - **execute-notebook**: **_(Merge Requests Only)_** Runs inference notebooks 
-   - **execute-scheduled**: **_(Scheduled Pipelines Only)_** Runs inference notebooks
+   - **execute-notebook**: ***(Merge Requests Only)*** Runs inference notebooks 
+   - **execute-scheduled**: **((Scheduled Pipelines Only)*** Runs inference notebooks
 3. **Notify** (Optional)
-   - **publish-metrics-comment**: **_(Merge Requests Only)_** Writes model performance metrics as a comment on the merge request
-   - **write-to-wiki**: **_(Merge Requests Only)_** Writes model performance metrics and job details to the project wiki 
+   - **publish-metrics-comment**: ***(Merge Requests Only)*** Writes model performance metrics as a comment on the merge request
+   - **write-to-wiki**: ***(Merge Requests Only)*** Writes model performance metrics and job details to the project wiki 
 4. **Deploy** (Optional)
    - **auto-release**: Automatically triggers deployment when production tags are created
 5. **Test** (optional)
