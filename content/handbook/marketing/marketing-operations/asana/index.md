@@ -23,6 +23,8 @@ Asana licenses will be rolled out across the entire Marketing Org.
 
 View Only licenses are available to all GitLab team members. If you would like a view only license, please request access in Lumos (please be sure to select View Only permission).
 
+Due to the limited number of full-user seats we have available to us, we will be "pausing" users that have not logged in in over a month. To re-activate, you simply need to login. After you are paused for another month, you will be downgraded to "read only" and will need to request access via Lumos to re-gain your license.
+
 ## User Provisioning Guide
 
 ### Overview
