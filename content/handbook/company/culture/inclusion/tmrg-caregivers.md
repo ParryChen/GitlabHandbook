@@ -26,13 +26,21 @@ Main objectives for this TMRG:
 - Assisting members of the TMRG, as well as other employees, towards better cultural understanding as it relates to being a working parent or caregiver and the particular demands this creates for the individual.
 - Supporting GitLab's inclusive culture strategy, by engaging in local and global initiatives and acting as local inclusion champions who are making a positive difference.
 
+We want to support caregivers in a wide variety of situations, such as:
+
+* Caregivers of children, particularly littles
+* Caregivers of children with special needs
+* Solo caregivers
+* Caregivers of disabled dependents of any age
+* End-of-life care
+
 ## Mission
 
 "To build a community for parents, parents to be, caregivers, and family life allies that promotes the advancement, cultural awareness, and professional development of navigating the challenges of workplace and family life balance."
 
 ## Leads
 
-- [Gena Schawam](https://gitlab.com/gschwam) [Co-Lead]
+- [Andy Schoenen](https://gitlab.com/Andyschoenen) [Co-Lead]
 - [Charlie Ablett](https://gitlab.com/cablett) [Co-Lead]
 - Open
 
@@ -40,20 +48,9 @@ Main objectives for this TMRG:
 
 - TBA
 
-## How To Get Involved
+## Events and Information
 
-- Join our Google Group and connect with us on Slack!
-
-### Upcoming Events
-
-1. April 11th - Happy Healthy Caregiver "Be Bold with Your Time: How to Create (Not Find) Time for Yourself" [Google Calendar Event Link](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=NzBjaWk3M3VxOXB2cGlhOG9tOWlkMGFkNnIganBvcnRlckBnaXRsYWIuY29t&tmsrc=jporter%40gitlab.com)
-1. August 2nd - Coaching for Caregivers
-
-### Past Events
-
-### Community Involvement
-
-Coming soon!
+Please see [the Caregivers TMRG page on the Loop](https://theloop.gitlab.com/site/efbb7d12-b6dd-4b62-8b47-d5d5feff6a85/dashboard)
 
 ### Caregiver Resources at GitLab
 
