@@ -123,7 +123,7 @@ The review is private streamed to the GitLab Unfiltered channel because the revi
 
 ##### Team Demos 
 
-Demos are one of our best tools for knowledge sharing. We encourage every team, and sometimes every project to schedule a regular demo call to talk through what they're working on, allowing others to learn about the topic, while also bringing in informal feedback and new ideas. Demos provide an forum for senior and more tenured team members to share their experience and knowledge with more junior and new team members. 
+Demos are one of our best tools for knowledge sharing. We encourage every team, and sometimes every project to schedule a regular demo call to talk through what they're working on, allowing others to learn about the topic, while also bringing in informal feedback and new ideas. Demos provide a forum for all team members to share their experience, knowledge, and different perspectives with each other. 
 
 Demo calls tend to be most successful when people talk about what they were working on without aiming for a polished presentation. It doesn't need to be perfect or polished and in many cases it was very much a work-in-progress where pieces don't yet work. Talking through the problem that you're trying to solve, the way you're solving it, and soliciting feedback and conversation on approaches helps us share knowledge and build better solutions. 
 
