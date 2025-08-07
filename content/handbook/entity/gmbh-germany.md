@@ -279,7 +279,7 @@ GitLab GmbH employees in Germany are entitled to both the statutory German paren
 
 **Applying for Parental Leave in Germany**
 
-- Team members must register their Parental Leave in writing (wet signature) sent via mail to the German entity address:
+- Team members must register their Parental Leave in writing (wet signature) sent via post to the **German entity address** below:
 
    ```text
    Gitlab GmbH
