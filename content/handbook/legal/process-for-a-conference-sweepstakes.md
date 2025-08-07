@@ -27,10 +27,6 @@ This process uses an automated workflow to generate rules. This is accomplished 
    1. Complete the survey at the URL identified in the abbreviated rules. The participant will be given the opportunity to provide their information including their email address at the end of the survey in order to be entered for a chance to win a prize.
 1. The value of each individual prize must be less than $600 USD. See #5 c. and d. for exceptions.
 1. The total aggregate value of all prizes must be less than $1,000 USD.
-1. Gift cards may be awarded as prizes provided:
-   1. Maximum $25.00 USD (or equivalent local currency) per recipient;
-   1. Maximum one gift card per person per calendar year;
-   1. Never awarded to government officials.
 1. **Eligible countries for inclusion:**
    1. Austria
    1. Canada (excluding Quebec) 
