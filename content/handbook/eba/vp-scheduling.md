@@ -94,7 +94,7 @@ When scheduling for VPs or Directors at GitLab, please check the scheduling pref
 
 - Please reach out to Amanda Wells (EBA) to schedule or reschedule any meetings for Eliran Mesika, Emily Plotkin, Lynsey Sayers, Dan Hodes, and Sam Rizzo.
 - Please reach out to Victoria Hutson (EBA) to schedule or reschedule any meetings for Craig Patrick, Matt Taylor, Rashmi Chachra, and Stacy Cline.
-- Please reach out to Amanda before scheduling any meetings with Eliran after 12 pm EST / 7 pm IL time.
+- Please reach out to EBA before scheduling any meetings with Eliran after 12 pm EST / 7 pm IL time.
 - Please ask EBA if you need to schedule over any busy times, DNB, or work blocks.
 - Please include an agenda and/or topic in all meeting invites and call out any pre-read materials.
 - Please make any meetings added to calendars modifiable by checking the box next to “Modify Event” under Guest Permissions.
