@@ -54,7 +54,7 @@ Not all Fulfillment features are available at the time for all types of customer
 | Ultimate (excluding Duo Core)| SM (legacy license) | 30 days | Free, Premium customers, 100 users | Not possible, requires a new $0 quote |
 | Premium with Duo Pro | SM (online cloud licensing) | 30 days | Premium customers only, 100 users | Not possible, requires a new $0 quote |
 | Premium with Duo Enterprise | SM (online cloud licensing) | Not offered today | NA | NA |
-| Ultimate with Duo Enterprise | SM (online cloud licensing) | 60 days | Premium and Ultimate customers only, 100 users | Not possible , requires a new $0 quote |
+| Ultimate with Duo Enterprise | SM (online cloud licensing) | 60 days | Premium and Ultimate customers only, 100 users | Not possible, requires a new $0 quote |
 | Premium (including Duo Core) | .Com | Not offered today | NA | NA |
 | Ultimate (including Duo Core) | .Com | 30 days | Free, Premium and Ultimate customers | Possible via Support team Internal request |
 | Premium with Duo Enterprise | .Com | Not offered today | NA | NA |
