@@ -173,11 +173,16 @@ Extend the existing webauthn_registrations table to support passkeys while maint
 
 The implementation will be iterative across multiple milestones.
 
-Pros:
-- 
+**Pros:**
+- Leverages existing WebAuthn infrastructure and database schema, minimizing risk
+- Clear upgrade path for users with existing 2FA devices
+- Community POCs provide proven implementation patterns
+- Single source of auth devices simplifies user mental model
 
-Cons:
-- 
+**Cons:**
+- The webauthn_registrations serves dual purpose (2FA & passkeys), which could complicate future queries and cause performance issues
+- Requires careful data modeling to prevent authentication type confusion
+- Migrations of existing records needs careful consideration
 
 ## Design and implementation details
 
