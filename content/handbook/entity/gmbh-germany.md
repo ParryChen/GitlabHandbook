@@ -299,6 +299,7 @@ GitLab GmbH employees in Germany are entitled to both the statutory German paren
 **Registration Timeline & Requirements**
 
 Submit your written application according to your child's age:
+
 - Children under 3 years: At least **7 weeks** before your intended start date. You must specify all periods you plan to take Parental Leave during the next two years.
 - Children under 3-8: At least **13 weeks** before your intended start date
 
