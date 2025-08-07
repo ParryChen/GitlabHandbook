@@ -27,7 +27,7 @@ For long pages, consider creating a table of contents.
 
 ## Summary
 
-Within ~group::platform insights we have been building foundational blocks like [Siphon](https://gitlab.com/gitlab-org/analytics-section/siphon) that aims to unlock real-time analytics on data generated across GitLab in a consistent and performant manner.
+Within ~group::platform insights we have been building foundational blocks like [Siphon](/handbook/engineering/architecture/design-documents/siphon) that aims to unlock real-time analytics on data generated across GitLab in a consistent and performant manner.
 
 <!-- TODO: specify scale at which this will be applicable at -->
 
@@ -60,21 +60,6 @@ proven blueprints for building scalable analytical workloads.
 * Demonstrate the pattern through a concrete implementation (internal-first analytics use case)
 * Create a foundation for migrating existing analytical workloads to the unified platform
 
-<!-- TODO: maybe remove these -->
-#### Success Metrics
-
-* Reduction in time-to-market for new analytical features (target: 50% faster development cycles)
-* Improved query performance for analytical workloads (target: sub-second response times for most queries)
-* Decreased operational overhead through infrastructure consolidation
-* Increased developer satisfaction with analytics development experience
-
-<!-- TODO: maybe remove these -->
-#### Secondary Opportunities
-
-* Establish GitLab as a platform that provides comprehensive real-time insights to customers
-* Create opportunities for advanced AI/ML features built on real-time data
-* Enable new business models through detailed usage analytics and insights
-
 ### Non-Goals
 
 * Detailed implementation specifications for individual components (covered in separate blueprints)
@@ -84,7 +69,13 @@ proven blueprints for building scalable analytical workloads.
 ## Proposal
 
 This blueprint proposes **standardized architectural patterns** for building real-time analytics features at scale using our foundational data platform components: Siphon, NATS, ClickHouse, and Data Insights Platform (DIP).
-Rather than each team solving data replication and analytics independently, we establish proven patterns that can be replicated across GitLab.
+Rather than each team solving data replication and analytics independently, we establish the following proven patterns that can be replicated across GitLab.
+
+1. [Data Ingestion with Siphon](#1-data-ingestion-with-siphon)
+2. [Analytics-Optimized Storage with Materialized Views](#2-analytics-optimized-storage-with-materialized-views)
+3. [Data Consistency with Refresh Mechanisms in Siphon](#3-data-consistency-with-refresh-mechanisms-in-siphon)
+4. [Data consistency for tables optimized for access](#4-data-consistency-for-tables-optimized-for-access)
+5. [Query Interface options](#5-query-interface-options)
 
 ### Reference Use Case: Issue and Value Stream Analytics
 
@@ -314,7 +305,9 @@ When we receive a change event on the `siphon_issue_assignees` subject, the cons
 
 As a result, the `hierarchy_work_items` will see an update on `siphon_issue`, triggering a fresh JOIN — so assignees will stay in sync with upstream table.
 
-#### 4. Consistent access for optimized tables
+#### 4. Data consistency for tables optimized for access
+
+**Pattern**: Automated systems ensure data remains consistent for duplicated tables with different ordering keys
 
 All replicated tables in Siphon initially use the `ReplacingMergeTree` engine with ordering keys that are intially based on how the original table is designed.
 It is possible to create a view optimized for a separate access pattern with a different set of ordering key, for e.g.
