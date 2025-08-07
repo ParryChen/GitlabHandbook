@@ -78,9 +78,7 @@ Beginning with [17.8](https://gitlab.com/groups/gitlab-org/-/milestones/107#tab-
 
 ### Estimating effort
 
-When estimating the effort involved in upcoming work, we assess the size of the issues only for fit on the milestone. 
-Instead of using weights, we assess if the overall effort of the issue, feature or bug, would fit in the planned milestone together with the
-other issues we're working on.
+We break down work to issues roughly fitting 1 week of focus work for 1 engineer. For anything larger we create an epic. We don't use weights, and aim to have all issues to be similar in size.
 
 To improve the visibility and help the assessment, we can break issues down on tasks before assigning the planned milestone to the issue.
 
