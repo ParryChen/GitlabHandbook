@@ -65,7 +65,7 @@ Not all Fulfillment features are available at the time for all types of customer
 
 - Self-serve trials are restricted to one trial per customer 
 - For most self serve-trials .Com restriction is based on namespace and for Self-managed the restriction is based on Subscription number (Exclusion is Ultimate only trial with a legacy license)
-- Duration varies between 30 or 60 day duration with limited seat count during the period of trial
+- Duration varies between 30 or 60 days with limited seat count during the trial period
 
 ### Sales-assisted trials
 
