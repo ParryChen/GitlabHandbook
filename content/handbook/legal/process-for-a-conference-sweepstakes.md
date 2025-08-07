@@ -113,14 +113,14 @@ This process uses an automated workflow to generate rules. This is accomplished 
 
 1. Express consent is required before sending marketing materials to those who enter a sweepstakes and/or take a survey. The following opt-in language, with a check box, will need to be included at the top of the entry form:
 
- - [ ] *I consent to receive marketing communications from GitLab about its products, services, and events and understand that I can opt-out at any time by unsubscribing in emails or visiting [GitLab's communication preference center](https://about.gitlab.com/company/preference-center/).*
+- [ ] *I consent to receive marketing communications from GitLab about its products, services, and events and understand that I can opt-out at any time by unsubscribing in emails or visiting [GitLab's communication preference center](https://about.gitlab.com/company/preference-center/).*
 
 ## Standard Promotional Rules and Abbreviated Rules
 
 - There is a set of official rules which applies for every sweepstakes offered and is permanently hosted [here](/handbook/legal/conference-sweepstakes-rules/). The official rules are structured and formatted so that they apply to every sweepstakes. The details which apply to a specific sweepstakes are outlined in the abbreviated rules - generated through the automated workflow of the Google form.
 - If any changes are needed to the abbreviated rules before the sweepstakes begins and before any advertising has been launched, reach out to [`@LeeFalc`](https://gitlab.com/LeeFalc). 
 
-# Abbreviated rules will generate upon submission of the Google Form and will look similar to this:
+Abbreviated rules will generate upon submission of the Google Form and will look similar to this:
 
 ```plain
          **The 2025 GitLab Sweepstakes at X Conference** begins on 8/18/2025 at 12:00:00 PM
