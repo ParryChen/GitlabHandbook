@@ -21,9 +21,8 @@ You can consider using the [kibana workflow](/handbook/support/workflows/kibana/
 
 #### Paid Subscriptions
 
-Requester must be a Group Owner of a pre-existing paid namespace.
-
-- Must [verify](/handbook/support/workflows/account_verification/) that this is who is making the request and should be in alignment with support for [Enterprise Users](/handbook/support/workflows/gitlab-com_overview#enterprise-users)
+- Only a Group Owner of a pre-existing paid namespace can make a request.
+- [Account ownership verification](/handbook/support/workflows/account_verification/) must be completed before any requests are done.
 
 > NOTE: A user cannot upgrade to a paid subscription to gain access to logging requests.
 
