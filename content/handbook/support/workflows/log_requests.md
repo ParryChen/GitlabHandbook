@@ -53,6 +53,8 @@ We cannot provide the following information:
 
 ### Sending logs and other Personal Data
 
+**Do not share logs or personal data until [account ownership](/handbook/support/workflows/account_verification/) has been verified.**
+
 Any [Personal Data](/handbook/support/workflows/personal_data_access_account_deletion/) information that is pulled by the Security Incident Response Team (SIRT),
 such as for a [log request](/handbook/security/customer-requests/), needs to be delivered compressed and password protected to the requestor with the following guidelines:
 
