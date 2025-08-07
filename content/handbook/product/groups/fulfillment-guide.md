@@ -59,13 +59,14 @@ Not all Fulfillment features are available at the time for all types of customer
 | Ultimate (including Duo Core) | .Com | 30 days | Free, Premium and Ultimate customers | Possible via Support team Internal request |
 | Premium with Duo Enterprise | .Com | Not offered today | NA | NA |
 | Ultimate with Duo Enterprise | .Com | 30 days for free and 60 days for Premium and Ultimate customers | Free EE, Premium and Ultimate customers | Possible via Support team Internal request |
-| Ultimate with Duo Enterprise | Dedicated | Not offered | NA | NA |
+| Ultimate with Duo Enterprise | Dedicated | Not offered publicly but existing Self-managed forms support a self serve trial | Ultimate dedicated commercial customers, Not possible for Dedicated PubSec customers | Not possible, requires a new $0 quote |
 
 **Eligibility criteria for Self serve trials:**
 
 - Self-serve trials are restricted to one trial per customer 
 - For most self serve-trials .Com restriction is based on namespace and for Self-managed the restriction is based on Subscription number (Exclusion is Ultimate only trial with a legacy license)
 - Duration varies between 30 or 60 days with limited seat count during the trial period
+- Dedicated customers can self - serve trial for Ultimate with Duo Enterprise if they were to use the existing trial form for Self managed customers (we don't restrict dedicated commercial customers)
 
 ### Sales-assisted trials
 
