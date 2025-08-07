@@ -165,7 +165,10 @@ along with Product.
 - Each cell will have it's own OpenID keys, but the [keys endpoint](https://gitlab.com/oauth/discovery/keys) will
 include keys from all cells, so these keys are also synced to the Topology service.
 
-### Proposed OAuth Authorization Code Flow - Sequence Diagram
+### Proposed Flow - Sequence Diagrams
+
+<details>
+<summary>Authorization Code Flow</summary>
 
 ~~~mermaid
 sequenceDiagram
@@ -250,6 +253,70 @@ sequenceDiagram
     Client->>Client: Create user session
     Client->>Browser: User logged in successfully
 ~~~
+
+</details>
+
+<details>
+<summary>Password Flow</summary>
+
+~~~mermaid
+sequenceDiagram
+    participant Client as User/Client
+    participant Router as HTTP Router
+    participant TS as Topology Service
+    participant Cell1 as User Owning Cell
+    participant DB as Postgres
+
+    Note over Client, DB: OAuth Password Flow with Gitlab as OAuth Provider
+    Client->>Router: Request an access token with password grant type
+    Note right of Client: POST /oauth/token grant_type=password&username=...&password=...
+    Router->>Cell1: Request OAuth access token endpoint
+    rect rgb(255, 255, 153)
+        note right of Router: Routing based on username
+    end
+    Cell1->>DB: Lookup OAuth application in local DB
+    rect rgb(255, 255, 153)
+        Note left of Cell1: client_id is optional for this flow.
+    end
+    Cell1->>TS: Lookup OAuth app by client id
+    TS->>Cell1: Return application details
+    Cell1->>Cell1: Validate client
+    Cell1->>DB: Validate username and password
+    Cell1->>DB: Fetch existing Access Tokem
+    Cell1->>Cell1: Create token with reference to user and optionally, application
+    Cell1->>DB: Store tokens in `oauth_access_tokens` table
+    Cell1->>Client: Return tokens
+~~~
+
+</details>
+
+<details>
+<summary>Client Credentials Flow</summary>
+
+~~~mermaid
+sequenceDiagram
+    participant Client as User/Client
+    participant Router as HTTP Router
+    participant TS as Topology Service
+    participant Cell1 as User Owning Cell
+    participant DB as Postgres
+
+    Note over Client, DB: OAuth Client Credentials Flow with Gitlab as OAuth Provider
+    Client->>Router: Request an access token with client_credentials type
+    Note right of Client: POST /oauth/token grant_type=client_credentials<br/>&client_id=...&client_secret=...&organization_id=...
+    Router->>Cell1: Request OAuth access token endpoint
+    rect rgb(255, 255, 153)
+        note right of Router: Routing based on client_id or organization_id
+    end
+    Cell1->>DB: Lookup OAuth application in local DB
+    Cell1->>DB: Validate client credentials
+    Cell1->>DB: Fetch existing Access Tokem
+    Cell1->>Cell1: Create token with reference to application
+    Cell1->>DB: Store tokens in `oauth_access_tokens` table
+    Cell1->>Client: Return tokens
+~~~
+
+</details>
 
 ### Open Questions
 
