@@ -7,7 +7,7 @@ description: Learn more about the Localization team's vision and processes.
 
 Localization team collaborates with the Marketing, Sales, Product and Engineering [divisions](/handbook/company/structure/#organizational-structure), as well as external partners (vendors) and the wider community of translators, to enable GitLab's global  reach and user experience across key pillars: Marketing (about.gitlab.com), Editorial (blogs), Product, Documentation, and Enablement (support, customer success, etc.).
 
-The team's key initiatives include increasing our non-English blog publishing cadence and performance, localizing the marketing website pages, enabling the localization of docs.gitlab.com, launching the terminology management system, deploying cutting-edge Generative AI and machine translation solutions, expanding into customer-facing programs such as localizaion of Support content and training & certification materials, and supportng all of the above by the localization technology platform and tooling.
+The team's key initiatives include increasing our non-English blog publishing cadence and performance, localizing the marketing website pages, enabling the localization of docs.gitlab.com, launching the terminology management system, deploying cutting-edge Generative AI and machine translation solutions, expanding into customer-facing programs such as localization of Support content and training & certification materials, and supporting all of the above by the localization technology platform and tooling.
 
 Our ability to support regional teams with localized product documentation, marketing content, and customer success materials directly impacts GitLab's ability to grow in global markets.
 
@@ -28,7 +28,7 @@ Our ability to support regional teams with localized product documentation, mark
 
 ## Localization Technology Management
 
-The Localization team is managing the diverse technology stack consisting of several purpose-built solutions, as well as commercial Language Technology Platforms (LTPs) for managing the localizaton of GitLab product UI, marketing website and GitLab product documentation:
+The Localization team is managing the diverse technology stack consisting of several purpose-built solutions, as well as commercial Language Technology Platforms (LTPs) for managing the localization of GitLab product UI, marketing website and GitLab product documentation:
 
 - The [Localization Request Management system](https://gitlab.com/groups/gitlab-com/localization/-/epics/35) and its suite of integrations and microservices, aka Argo
 - The [GitLab Translation Service](/handbook/engineering/architecture/design-documents/gitlab_translation_service/) aka [Argo GitLab Integration](https://gitlab.com/gitlab-com/localization/argo-gitlab-integration)
