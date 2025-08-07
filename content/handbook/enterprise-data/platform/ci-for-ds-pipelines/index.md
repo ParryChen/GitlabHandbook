@@ -22,7 +22,7 @@ When it comes to model training, inference, and deployment, there are trade-offs
   - Upload and download model artifacts from your model registry
   - Automatically report model metrics and performance in the merge request for review by others.
   - Notebooks automatically run when modified 
-    - Manual overrides: Use `[run path/to/notebook.ipynb]` to force-run specific notebooks or `[skip run]` to prevent execution
+    - Manual overrides: In the commit message, use `[run path/to/notebook.ipynb]` to force-run specific notebooks or `[skip run]` to prevent execution
     - Sequential execution: Multiple notebooks changed in one commit run automatically in sequence
   - Allow training and inference CI pipelines to run at set dates and times using [Scheduled pipelines](https://docs.gitlab.com/ee/ci/pipelines/schedules.html)
   - Log results to [Project wiki](https://docs.gitlab.com/ee/user/project/wiki/)
@@ -182,7 +182,7 @@ The inference setup is nearly identical to training, with a few key differences:
 - **notebooks/inference_example.ipynb**: Contains the inference logic
 - **inference_config.yaml**: Configuration specific to inference, including model file paths and field mappings
 - **xgb_model.json**: The saved model from training that will be used for inference 
-- **Scheduled execution**: Production inference can be scheduled to run automatically
+- **Scheduled execution**: Production inference notebooks can be scheduled to run automatically
 
 ### Inference and Deployment Step-by-Step Instructions
 
@@ -193,14 +193,14 @@ The inference setup is nearly identical to training, with a few key differences:
 2. **Inference via MR Commits**:
    - Create or modify your inference notebook (e.g., `notebooks/inference_example.ipynb`)
    - Commit your changes - **the pipeline runs automatically!**
-   - Use manual overrides if needed: `[run notebooks/inference_example.ipynb]` or `[skip run]`
+   - Use manual overrides if needed: Add `[run notebooks/inference_example.ipynb]` or `[skip run]` to the commit message
 
 3. **Production Deployment and Scheduling**:
    - **Create Production Release**: Navigate to **Code -> Tags -> New Tag**, create a tag like `v1.0.0`
    - **Schedule Pipeline**: Go to **Build -> Pipeline schedules -> New schedule**
      - Set your desired schedule (e.g., daily at noon)
      - Set target tag to your production tag (e.g., `v1.0.0`)
-     - Add variable: `SCORING_NOTEBOOK` = `notebooks/inference_example.ipynb`
+     - Add variable: `SCORING_NOTEBOOK` = `notebooks/inference_example.ipynb`. This is the notebook that will run according to the schedule.
    - **Test**: Manually trigger the schedule to verify it works
    - <img src="/images/enterprise-data/platform/ci-for-ds-pipelines/pipeline_schedule.png" width="700" alt="">
 
