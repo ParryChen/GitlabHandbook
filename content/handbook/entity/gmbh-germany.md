@@ -289,12 +289,18 @@ GitLab GmbH employees in Germany are entitled to both the statutory German paren
    Deutschland
    ```
 
-- Parental leave must be registered 7 weeks before the desired start date if your child is under 3 years old, and 13 weeks prior to the desired start date if your child is between 3 and 8 years old.
-- If your child is under 3 years old, you must declare for which periods within the next two years you want to take Parental Leave for.
-- A request for Parental Leave by facsimile or email does not comply with the written form requirement and is therefore void.
+  - **Important:** A request for Parental Leave by facsimile or email does not comply with the written form requirement and is therefore void.
+  - You can use [example form](https://www.elternzeit.de/downloads/vorlage-antrag-elternzeit.pdf) for your written application.
+
 - Please register your leave, in addition to the written application, by emailing leaves@domain.
-- Submit your Parental Leave in Workday by selecting the `Parental Leave` option.
+- **8 weeks before the start of your leave**, submit your Parental Leave in Workday by selecting the `Leaves > GitLab Parental Leave` option.
 - Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+
+**Registration Timeline & Requirements**
+
+Submit your written application according to your child's age:
+- Children under 3 years: At least **7 weeks** before your intended start date. You must specify all periods you plan to take Parental Leave during the next two years.
+- Children under 3-8: At least **13 weeks** before your intended start date
 
 **Part-time work during Parental Leave**
 
