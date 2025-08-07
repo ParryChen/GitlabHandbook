@@ -22,7 +22,7 @@ You can consider using the [kibana workflow](/handbook/support/workflows/kibana/
 #### Paid Subscriptions
 
 - Only a Group Owner of a pre-existing paid namespace can make a request.
-- [Account ownership verification](/handbook/support/workflows/account_verification/) must be completed before any log requests are processed.
+- [Account ownership verification](/handbook/support/workflows/account_verification/) **must** be completed before any log requests are processed.
 
 > NOTE: A user cannot upgrade to a paid subscription to gain access to logging requests.
 
