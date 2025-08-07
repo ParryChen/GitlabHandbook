@@ -133,6 +133,8 @@ If nobody has added anything to the agenda when the demo call starts, team membe
 When scheduling a new demo call we encourge people to add it to the Infrastructure Platforms calendar (gitlab.com_oji6dki1frc8g8qq9feuu1jtd0@group.calendar.google.com)
 ) for visibility. 
 
+> [!note]
+> Additionally team members are encouraged to share demos in the [#demo-club](https://gitlab.enterprise.slack.com/archives/C099AB7H3M4) slack channel to enable knowledge sharing beyond infrastructure. 
 ##### Infrastructure Platforms Leads Demo
 
 The Infrastructure Platforms Leads Demo is an opportunity for sync discussions between Staff+ IC across the Infrastructure Platforms Group to highlight current ongoing efforts underway in the teams they support.
