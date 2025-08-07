@@ -239,7 +239,6 @@ graph TB
 
     subgraph "Storage"
         DB[(PostgreSQL<br/>webauthn_registrations)]
-        Redis[(Redis<br/>Challenge Storage)]
     end
 
     VirtualAuth --> Browser
@@ -263,19 +262,16 @@ graph TB
     DestroyService --> WebauthnRegs
 
     WebauthnRegs --> DB
-    RegService --> Redis
-    AuthService --> Redis
 
     class PC new
     class AC,WC modified
     class RegService,AuthService,DestroyService modified
     class WebauthnRegs modified
-    class WebauthnGem,DB,Redis existing
+    class WebauthnGem,DB existing
 
     classDef new fill:#d1fae5,stroke:#10b981,stroke-width:2px,color:#000000
     classDef modified fill:#fef3c7,stroke:#f59e0b,stroke-width:2px,color:#000000
     classDef existing fill:#f3f4f6,stroke:#6b7280,stroke-width:2px,color:#000000
-
 ```
 
 - The frontend team will be [consolidating](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/200073/) all MFA tabs into once page and allowing for nested redirects into their individuals pages. This will be done with duplicated controllers gated behind a `:account_2fa_unification` feature flag
