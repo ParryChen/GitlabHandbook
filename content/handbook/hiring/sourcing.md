@@ -165,7 +165,8 @@ We will set functional sourcing rate % goals that align to the business needs an
 | Tag      | Description |
 | ----------- | ----------- |
 | Project Fig      | Searches focused toward candidates that may identify as women globally       |
-| Project Maple      | Searches focused toward candidates that may identify as one of our race/ethnicity URGs (Underrepresented Groups: Black or Hispanic/Latino, Indigenous/native Alaskan, Hawaiian/Pacific Islander) in the United States       |
+| Project Maple      | Searches focused toward candidates that may identify as one of our race/ethnicity URGs (Underrepresented Groups: Black or Hispanic/Latino, Indigenous/native Alaskan, Hawaiian/Pacific Islander) globally       |
+| Project Spruce      | Searches focused toward candidates across LGBTQ+ communities, Veterans, and team members aligned with GitLab’s [DNA strategy](https://about.gitlab.com/diversity-inclusion-belonging/#inclusion-by-design)—those with disabilities, neurodivergent identities, and accessibility needs globally.        |
 
 **Calculation of the Metric**: We will measure this throughout the course of the quarter at an individual, team, and functional level. Each quarter, along with our hiring and starts goals, our Talent Acquisition Directors will set sourcing rate % goals for their teams. These goals will be influenced by our aspirational hiring rate % goals per function, health of our pipelines and domain. These goals are a [key performance indicator] (https://internal.gitlab.com/handbook/people-group/talent-acquisition/key-performance-indicators/) for our team members and progress to goal is housed in our Tableau Productivity Dashboard.
 
@@ -227,7 +228,7 @@ The recommended process of re-contacting candidates:
 
 ### Rehires
 
-If a former GitLab team member is identified by the Hiring Manager, Recruiter, or a current team member as a potential rehire, the Recruiter should contact People Connect directly via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d) using the Greenhouse email template titled `Rehire Eligibility Request` before approaching the candidate. People Connect will conduct a review of possible performance concerns or other factors that may have impacted the candidate's departure from their role at GitLab. People Connect will inform the Recruiter directly if the candidate is eligible for rehire and the recruiter will add a private note of the decision to the candidate's Greenhouse profile (i.e. "eligible for rehire" or "not eligible for rehire"). Note that rehires are not eligible for referral bonuses.
+If a former GitLab team member is identified by the Hiring Manager, Recruiter, or a current team member as a potential rehire, the Recruiter should contact People Operations directly via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d) using the Greenhouse email template titled `Rehire Eligibility Request` before approaching the candidate. People Operations will conduct a review of possible performance concerns or other factors that may have impacted the candidate's departure from their role at GitLab. People Operations will inform the Recruiter directly if the candidate is eligible for rehire and the recruiter will add a private note of the decision to the candidate's Greenhouse profile (i.e. "eligible for rehire" or "not eligible for rehire"). Note that rehires are not eligible for referral bonuses.
 
 ### For GitLab Hiring Managers and Team Members
 

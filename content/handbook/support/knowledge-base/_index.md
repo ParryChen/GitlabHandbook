@@ -120,7 +120,7 @@ If you are a Light Agent in ZenDesk and would like to **create knowledge article
 - Streamline "Knowledge Centered Service" (KCS), adopting knowledge into the workflow
 Note: Knowledge base articles are dynamically suggested to a user while submitting a ticket.
 
-Knowledge base articles can be found at:
+**Knowledge base articles can be found at**
 
 - [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
 - [US Government support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
@@ -130,55 +130,16 @@ Knowledge base articles can be found at:
 
 There are three roles: Support Engineer, Knowledge Champions and Knowledge Admins.
 
-- **Support Engineers**: Create, update and use KB articles in tickets.
-- **Knowledge Champions**: Review, publish, archive and control permissions.
-- **Knowledge Admins**: Make sure everything runs smoothly.
+- **Knowledge Contributors**: Create, update and use KB articles in tickets.
+- **Technical Reviewers**: Will review an article for technical accuracy before its published.
+- **Knowledge Champions**: Create, Modify, Review, publish, as well as Mentor Junior Members (knowledge), identify opportunities for knowledge.
+- **Knowledge Admins**:  Ensure processes are followed, assist with archive, restore.
 
 Most Knowledge Base tasks are performed within the Zendesk platform (Support and Knowledge Portal). However, some tasks by Knowledge Admins will require manual work outside of Zendesk.
 
-{{< cardpane >}}
-{{% card header="**Knowledge Workers (Support Engineers, Everyone)**" %}}
+Please see the  [Knowledge Roles Permissions, and Responsibilites](/handbook/support/knowledge-base/knowledge-roles/) page for more information. 
 
-| Task | Executed In |
-|------|---------|
-| Create (draft) articles | Zendesk Knowledge|
-| Modify (update) articles | Zendesk Knowledge |
-| Link Knowledge article in a Ticket | Zendesk Support |
-
-{{% /card %}}
-
-{{% card header="**Technical Reviewers**" %}}
-
-| Task | Executed In |
-|------|---------|
-| Review/Approve articles | Zendesk Knowledge |
-| Publish articles | Zendesk Knowledge |
-| Create (draft) articles | Zendesk Knowledge |
-| Modify (update) articles | Zendesk Knowledge |
-| Link Knowledge articles in Zendesk ticket | Zendesk Support |
-| Add / Remove Guide Permissions | `support-team.yaml` See: [support-team-yaml docs](/handbook/security/customer-support-operations/docs/gitlab/support-team-yaml-files) |
-| Archive articles | Zendesk Knowledge |
-
-{{% /card %}}
-{{% card header="**Knowledge Admins (Customer Support Operations)**" %}}
-
-| Task | Executed In |
-|------|---------|
-| Restore articles | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?description_template=Feature) |
-| Delete articles | Have Knowledge Champion archive, [Feature Request Issue](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?description_template=Feature) to have it permanently deleted |
-| History of articles | Zendesk Knowledge (Changelog, available to everyone)|
-| Creating permission sets | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-| Create (draft) articles | Zendesk Knowledge |
-| Modify (update) articles | Zendesk Knowledge |
-| Link Knowledge articles | Zendesk Support |
-| Create section | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-| Update section | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-| Delete section | [Feature Request](https://gitlab.com/gitlab-com/gl-security/corp/cust-support-ops/issue-tracker/-/issues/new?issuable_template=Feature) with Customer Support Operations |
-
-{{% /card %}}
-{{< /cardpane >}}
-
-### Contributors (Knowledge Workers)
+### Knowwledge Contributors
 
 Everyone can contribute to knowledge! The most important thing is to capture the knowledge you've created while solving a problem.
 The review process will ensure the content is technically accurate and clear.
@@ -189,11 +150,9 @@ There will be Support Engineers and Support Managers trained as technical review
 
 [Available Technical Reviewers (by region and subject)](https://docs.google.com/spreadsheets/d/14CIIVup-tS5HdLyl0wInf-2m50AptauyhG-ZW5uhs-I/edit?gid=0#gid=0)
 
-Technical Reviewers can now also be found under Column 4 (Looking to Help others) on the [Skills by Subject Page](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html)
+Technical Reviewers can now also be found under Column 4 (Looking to Help others) on the [Skills by Subject Page](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html) Technical Reviewers should be Subject Matter Experts (SMEs) in certain areas (Such as Runner, Authentication, Migrations, etc.). The Technical Reviewers are tasked with **reviewing knowledge articles** based on their knowledge of features.
 
-Technical Reviewers should be Subject Matter Experts (SMEs) in certain areas (Such as Runner, Authentication, Migrations, etc.). The Technical Reviewers are tasked with **reviewing knowledge articles** based on their knowledge of features.
-
-#### Technical Reviewer Responsibilities
+**Technical Reviewer Responsibilities**
 
 Technical Reviewers are expected to:
 
@@ -203,6 +162,18 @@ Technical Reviewers are expected to:
 - Understands the material and requirements for the article being published.
 - Identify trends and opportunities from reporting.
 - Provides feedback for knowledge articles.
+
+### Knowledge Champioon
+
+A knowledge champion is someone who will advocate for knowledge, promote KCS and knowledge articles, as well as assist with  driving knowledge management for the product/features. The knowledge champion will help bridge the gap between knowledge and support engineers.
+
+**Knowledge Champions will**:
+
+- Help Mentor Junior Support team members around knowledge
+- Find areas where we have opportunities for knowledge, gaps, risks.
+- Assist with the knowledge Review Process
+- Assist with Technical Reviews when needed
+- Attend Once a Month Team KM meeting (to discuss issues/information)
 
 ### Getting Help
 

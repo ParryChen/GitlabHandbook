@@ -186,7 +186,7 @@ Sales Reps and/or Renewal Managers are [responsible for quoting](/handbook/sales
 
 Creating a partner quote is **very similar** to the process of creating a direct customer quote. There are **only a few minor differences** when quoting via partners, which are documented in the following Deal Desk handbook sections:
 
-- [One-Tier Reseller Direct quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#standard-partnerreseller-quotes)
+- [One-Tier Reseller Direct quotes](/handbook/sales/field-operations/sales-operations/deal-desk/)
 - [Two-Tier Distributor quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#distributor-quotes)
 - [MSP quotes](/handbook/sales/field-operations/sales-operations/deal-desk/#msp-quotes)
 
@@ -794,7 +794,7 @@ The partner will be prompted to input basic company information that will auto-f
 
 - The GitLab Ecosystem Program provides partners with set discounts based on their program status and whether or not there is an active deal registration.
 - At least one partner employee must complete the GitLab Foundations for Partners training for the partner to qualify for deal registration and program discounts.
-- GitLab employees can access the [partner discount guidance here](https://docs.google.com/document/d/1qiT_2EsnL20c4w0hyZ_CGaJQIzj8CSCsHERoR80cwws/edit?usp=sharing)
+- GitLab employees can access the [partner discount guidance here](https://gitlab.highspot.com/items/672950b937a5d0282b99cb96?lfrm=shp.0#1)
 - Partners can find the discount table in the Asset Library on the [GitLab Partner Portal](https://partners.gitlab.com/).
 
 ## Channel Partner Price Files
@@ -814,7 +814,7 @@ Distributor and Reseller partners can access the [Partner Portal](https://partne
 
 When sharing a Channel Price File with a partner (either a distributor or reseller), please do NOT share the Channel Price File folder or file location. To share a price file, please direct the distributor or partner to log into the Partner Portal, select Asset Library in the menu and search “Price File”. The partner will be able to access and download their most up-to-date Channel Price File via this route.
 
-Price Files for internal use can be found [in this folder](https://drive.google.com/drive/folders/1L-wxZmmIOA4DiOX7vZnOpBsiyBaxVr6S).
+Price Files and an Ecosystem Discount Calculator for internal use can be found [in this folder](https://drive.google.com/drive/folders/1L-wxZmmIOA4DiOX7vZnOpBsiyBaxVr6S).
 
 ## Price File Update Process
 
