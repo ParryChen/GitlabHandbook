@@ -294,6 +294,7 @@ GitLab GmbH employees in Germany are entitled to both the statutory German paren
 
 - Please register your leave, in addition to the written application, by emailing leaves@domain.
 - **8 weeks before the start of your leave**, submit your Parental Leave in Workday by selecting the `Leaves > GitLab Parental Leave` option.
+  - You can expect to be contacted by the People Ops team after this with more details regarding your leave.
 - Please familiarize yourself with [GitLab's Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
 **Registration Timeline & Requirements**
