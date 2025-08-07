@@ -135,6 +135,7 @@ When scheduling a new demo call we encourge people to add it to the Infrastructu
 
 > [!note]
 > Additionally team members are encouraged to share demos in the [#demo-club](https://gitlab.enterprise.slack.com/archives/C099AB7H3M4) slack channel to enable knowledge sharing beyond infrastructure. 
+
 ##### Infrastructure Platforms Leads Demo
 
 The Infrastructure Platforms Leads Demo is an opportunity for sync discussions between Staff+ IC across the Infrastructure Platforms Group to highlight current ongoing efforts underway in the teams they support.
@@ -204,7 +205,4 @@ All team members are encouraged to schedule time for personal development. The f
 | [Scalability Group](/handbook/engineering/infrastructure/team/scalability/) | [Mission](/handbook/engineering/infrastructure/team/scalability/#mission), [Strategy](/handbook/engineering/infrastructure/team/scalability/#strategy), [Team history](/handbook/engineering/infrastructure/team/scalability/#history) |
 | [Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/) | [Mission](/handbook/engineering/infrastructure/team/gitlab-dedicated/#mission) |
 
-### Learn about tools and technologies used within Platforms
 
-1. [Jsonnet tutorial](https://jsonnet.org/learning/tutorial.html)
-2. [GitLab.com running on the Kubernetes platform](/handbook/engineering/infrastructure/production/kubernetes/gitlab-com/)
