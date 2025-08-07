@@ -70,7 +70,7 @@ Not all Fulfillment features are available at the time for all types of customer
 ### Sales-assisted trials
 
 - These are the non-standard trials that require extended duration or additional seat count for the customer to complete evaluation.
-- Sales assisted trials are also offered for customers that want to try a product/plan that is not available in the self serve flows for customers (examples : airgapped Offline cloud licensed customers wanting to try Self hosted capabilities, Duo with Amazon Q, Dedicated etc).
+- Sales-assisted trials are also offered for customers that want to try a product/plan that is not available in the self-serve flows for customers (examples: offline or air-gapped customers (SM) wanting to try self-hosted capabilities, Duo with Amazon Q, Dedicated etc).
 - Most of the Sales assisted trials require a $0 quote and approvals from Deal desk and Revenue teams
 
 | Trial | Deployment type | Assistance type | Duration | Trial creation | Restrictions |
