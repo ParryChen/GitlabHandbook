@@ -3,7 +3,7 @@ title: Batched Background operations
 status: proposed
 creation-date: "2025-07-16"
 authors: [ "@praba.m7n", "@morefice" ]
-coaches: [ @DylanGriffith, @ahegyi ]
+coaches: [ "@DylanGriffith", "@ahegyi" ]
 dris: [ "@alexives" ]
 owning-stage: "~devops::data access"
 participating-stages: []
@@ -57,7 +57,7 @@ it makes sure duplicate operations are not created for the same purpose until th
 As the aim is to have right sized batches and halt BBOs on bad database health signal, `low/medium urgency` workers are better candidates than the `high` ones.
 Ideally we should be able to adopt BBO for any worker that batches through the database records and perform some action which will get eventually completed.
 
-Below are few existing workers which can be converted to use BBO.
+Below are few existing scenarios which can be converted/adopted to use BBO.
 
 #### Projects::InactiveProjectsDeletionCronWorker (source: CronJob)
 
@@ -317,7 +317,7 @@ Below are few more workers which can be migrated to BBOs in a similar fashion.
 
 #### Tracking large data operations
 
-Unlike above use cases, there can be systems built to track the progress of large data operations. BBOs can be used
+Unlike above use cases, there can be systems built to track the progress of large data operations. BBOs can be extended
 for these since it already got ways to find the progress of the operations.
 
 **Examples:**
