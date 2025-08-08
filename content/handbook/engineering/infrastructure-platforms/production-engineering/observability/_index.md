@@ -148,22 +148,22 @@ All Epics/Issues pertaining to our team have the `~"group::Observability"` label
 
 We use the following `roadmap::` labels to represent the current priorities of our team:
 
-  - `roadmap::now` items that are currently being worked on
-  - `roadmap::next` items that are candidates to be picked up next
-  - `roadmap::later` items that aren't directly in our plans to be worked on
-  - `roadmap::perpetual` items that are always relevant, such as version upgrades
+  * `roadmap::now` items that are currently being worked on
+  * `roadmap::next` items that are candidates to be picked up next
+  * `roadmap::later` items that aren't directly in our plans to be worked on
+  * `roadmap::perpetual` items that are always relevant, such as version upgrades
 
 We use `Category:` labels to represent the functional area of a work item. Examples include `Category:Logging` and `Category:Capacity Planning`.
 
 We use `theme::` labels to group the type of work and its benefit. Labels include:
 
-  - `theme::Operational Excellence` Operations processes that keep a system running in production
-  - `theme::Performance Enablement` The ability of a system to adapt to changes in load
-  - `theme::Reliability` The ability of a system to recover from failures and continue to function
-  - `theme::Security` Protecting applications and data from threats
-  - `theme::Cost Optimization` Managing costs to maximize the value delivered
-  - `theme::Shift Left` items that encourage other stage groups to self-serve
-  - `theme::Enablement & Assistance` items that require directly helping other Stage Group. We try to minimize this work by Shifting Left.
+  * `theme::Operational Excellence` Operations processes that keep a system running in production
+  * `theme::Performance Enablement` The ability of a system to adapt to changes in load
+  * `theme::Reliability` The ability of a system to recover from failures and continue to function
+  * `theme::Security` Protecting applications and data from threats
+  * `theme::Cost Optimization` Managing costs to maximize the value delivered
+  * `theme::Shift Left` items that encourage other stage groups to self-serve
+  * `theme::Enablement & Assistance` items that require directly helping other Stage Group. We try to minimize this work by Shifting Left.
 
 The first 5 `theme` labels cover the primary pillars covered by Well-Architected Frameworks. You can read more about this topic [here](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1350).
 
@@ -173,11 +173,11 @@ In addition, all issues require either a Service label or the team-tasks, discus
 
 #### Boards
 
-  - [Issues by Asignee](https://gitlab.com/groups/gitlab-com/gl-infra/-/boards/7339126)
-  - [Epics by Workflow](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/38727?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
-  - [Epics by Roadmap](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/2077560?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
-  - [Epics by Theme](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/2077564?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
-  - [Epics by Category](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/1060230?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
+  * [Issues by Asignee](https://gitlab.com/groups/gitlab-com/gl-infra/-/boards/7339126)
+  * [Epics by Workflow](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/38727?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
+  * [Epics by Roadmap](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/2077560?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
+  * [Epics by Theme](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/2077564?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
+  * [Epics by Category](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/1060230?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
 
 #### Assignees
 
