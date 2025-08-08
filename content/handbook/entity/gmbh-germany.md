@@ -281,12 +281,12 @@ GitLab GmbH employees in Germany are entitled to both the statutory German paren
 
 Germany recently updated their reporting requirements (2025-05-01), and wet signatures/physical mail is no longer required. Team members can electronically sign and submit to their parental leave application to the Absence Management team by emailing leaves@gitlab.com:
 
-  - You can use [example form](https://www.elternzeit.de/downloads/vorlage-antrag-elternzeit.pdf) for your written application.
+- You can use [example form](https://www.elternzeit.de/downloads/vorlage-antrag-elternzeit.pdf) for your written application.
 
 Submit your application according to your child's age:
 
 - Children under 3 years: At least **7 weeks** before your intended start date. You must specify all periods you plan to take Parental Leave during the next two years.
-- Children under 3-8: At least **13 weeks** before your intended start date
+- Children under 3-8: At least **13 weeks** before your intended start date.
 
 - **8 weeks before the start of your leave**, submit your Parental Leave in Workday by selecting the `Leaves > GitLab Parental Leave` option.
   - You can expect to be contacted by the People Ops team after this with more details regarding your leave.
