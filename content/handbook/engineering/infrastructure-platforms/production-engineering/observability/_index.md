@@ -148,22 +148,22 @@ All Epics/Issues pertaining to our team have the `~"group::Observability"` label
 
 We use the following `roadmap::` labels to represent the current priorities of our team:
 
-  * `roadmap::now` items that are currently being worked on
-  * `roadmap::next` items that are candidates to be picked up next
-  * `roadmap::later` items that aren't directly in our plans to be worked on
-  * `roadmap::perpetual` items that are always relevant, such as version upgrades
+* `roadmap::now` items that are currently being worked on
+* `roadmap::next` items that are candidates to be picked up next
+* `roadmap::later` items that aren't directly in our plans to be worked on
+* `roadmap::perpetual` items that are always relevant, such as version upgrades
 
 We use `Category:` labels to represent the functional area of a work item. Examples include `Category:Logging` and `Category:Capacity Planning`.
 
 We use `theme::` labels to group the type of work and its benefit. Labels include:
 
-  * `theme::Operational Excellence` Operations processes that keep a system running in production
-  * `theme::Performance Enablement` The ability of a system to adapt to changes in load
-  * `theme::Reliability` The ability of a system to recover from failures and continue to function
-  * `theme::Security` Protecting applications and data from threats
-  * `theme::Cost Optimization` Managing costs to maximize the value delivered
-  * `theme::Shift Left` items that encourage other stage groups to self-serve
-  * `theme::Enablement & Assistance` items that require directly helping other Stage Group. We try to minimize this work by Shifting Left.
+* `theme::Operational Excellence` Operations processes that keep a system running in production
+* `theme::Performance Enablement` The ability of a system to adapt to changes in load
+* `theme::Reliability` The ability of a system to recover from failures and continue to function
+* `theme::Security` Protecting applications and data from threats
+* `theme::Cost Optimization` Managing costs to maximize the value delivered
+* `theme::Shift Left` items that encourage other stage groups to self-serve
+* `theme::Enablement & Assistance` items that require directly helping other Stage Group. We try to minimize this work by Shifting Left.
 
 The first 5 `theme` labels cover the primary pillars covered by Well-Architected Frameworks. You can read more about this topic [here](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1350).
 
