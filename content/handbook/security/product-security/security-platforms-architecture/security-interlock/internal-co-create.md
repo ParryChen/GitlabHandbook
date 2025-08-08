@@ -24,6 +24,9 @@ GitLab has a highly technical workforce outside of the Product/Engineering divis
     * **EM** = Engineering Manager/ Tech Lead (This will most likely include a Project/Product manager outside the Prod/Eng division) 
       * Responsible for building the feature according to PI and RT requirements 
       * Manages the development lifecycle (design through handoff) 
+    * **UX/UI** = User Experience/ User Interface Team(s)
+      * Translating complex security requirements into intuitive user interfaces
+      * Responsible for maintaining consistency with GitLab's overall User Experience/ User Interface (UX/ UI)
   * **Receivers** 
     * **RT** = Receiving Team(s) (Within the Engineering division) 
       * Vets handoff information for readability and completeness 
@@ -35,12 +38,14 @@ GitLab has a highly technical workforce outside of the Product/Engineering divis
       * Will ultimately own the feature long-term with the RT 
       * Provides input during development 
       * Takes over product/ project ownership after handoff 
+    
 
 #### 2. Project Scope and Objectives 
 
 * **PI** defines the goal behavior and desired business outcomes 
 * **PI + EM** identify what’s in and out of scope 
 * **EM** shares the implementation plan and design proposal for the **RT** 
+* **UX/UI** identify complex security requirements into intuitive user interfaces
 * **EM** provides timelines for development and handoff negotiated 
 * **RT, RPM, EM+PI** document review/approval by leadership of both teams on maintenance/feature_category association 
 * **PI + EM** define key deliverables, objectives, and dependencies 
@@ -48,10 +53,11 @@ GitLab has a highly technical workforce outside of the Product/Engineering divis
 
 #### 3. Develop the Project Plan 
 
-* **PI + EM** work together to document the use cases and workflows 
-* **EM** decompose functionality into Milestones, Epics, and Issues 
+* **PI + EM + UX/UI** work together to document the use cases and workflows 
+* **UX/UI** creates wireframes, mockups, and prototypes for security features
+* **EM + PM + UX/UI** decompose functionality into Milestones, Epics, and Issues 
 * **PI + EM** work together to coordinate dependencies across orgs (e.g., APIs, data access, infrastructure) 
-* **EM** documents the test plan, rollout, and deployment 
+* **EM + UX/UI** documents the test plan, rollout, and deployment 
 * **EM** estimate resources, budget, and timelines when required 
 * **EM** plan for Risks and provides mitigation strategies (Security Review) 
 * Ends with Milestones populated with the Issues/ Epics that are part of the Internal Co-Create initiative 
@@ -60,6 +66,7 @@ GitLab has a highly technical workforce outside of the Product/Engineering divis
 
 * **EM** reports project statuses and blockers according to standards set for all involved stakeholders 
 * **EM** works with **RT + RPM** to allocate capacity 
+* **UX/UI** update design system components based on new feature patterns
 * **PI + EM + RT + RPM** attend demos at end of each Milestone 
 * **PI + EM** provide timely async feedback weekly 
 * **EM** deploys the deliverables internally and then to external users 
@@ -70,6 +77,7 @@ GitLab has a highly technical workforce outside of the Product/Engineering divis
 #### 5. Delivery and Handoff 
 
 * **EM** complete any Feature Flags and obvious Tech Debt prior to handover 
+* **UX/UI** conduct post-launch usability validation
 * **EM** captures lessons learned from the project 
 * **EM** provide documentation for seamless and easy handoff to **RT + RPM** 
 * **RT + RPM** gains competency of the deliverables before accepting ownership 
