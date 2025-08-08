@@ -236,7 +236,7 @@ This federation engine would enable both visualization and direct programmatic a
 ##### Untrusted Aggregator
 
 - Tool to collect client side metrics
-- Will require complex security discussionsa
+- Will require complex security discussions
 - We will need to investigate potential solutions
 
 ##### Application side instrumentation
