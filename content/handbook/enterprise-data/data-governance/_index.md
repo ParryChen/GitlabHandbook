@@ -47,11 +47,10 @@ The **mission** of the data governance program is to build data governance and d
 - #data-governance-quality
 - #data-team 
 
-
-
 ## How We Work
 
 We use Epics, Issues and Issue Boards to organize our work.
+
 - The GitLab [Data Team project](https://gitlab.com/gitlab-data/analytics) houses our Issues utilizing the `~Team::Data Governance` label
 - 2-week iterations
   
@@ -61,6 +60,5 @@ We use Epics, Issues and Issue Boards to organize our work.
 - [Data Guides](/handbook/enterprise-data/data-governance/data-catalog)
 - [Data Quality](/handbook/enterprise-data/data-governance/data-quality)
 - [Data Management](/handbook/enterprise-data/data-governance/data-management)
-
 
 ### Roadmap and Planning
