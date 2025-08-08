@@ -9,7 +9,6 @@ The **vision** of the data governance program is to build a robust data governan
 
 The **mission** of the data governance program is to build data governance and data quality program in collaboration with Business, IT, Security and Legal teams that will improve the current state of data security, data quality, data lifecycle and data availability throughout the enterprise.
 
-
 ## Team Members
 
 <table>
@@ -44,31 +43,24 @@ The **mission** of the data governance program is to build data governance and d
 </table>
 
 ## Working With Us
-   - #data-governance-quality
-   - #data-team 
+
+- #data-governance-quality
+- #data-team 
 
 
 
 ## How We Work
+
 We use Epics, Issues and Issue Boards to organize our work.
-   - The GitLab [Data Team project](https://gitlab.com/gitlab-data/analytics) houses our Issues utilizing the `~Team::Data Governance` label
-   - 2-week iterations
+- The GitLab [Data Team project](https://gitlab.com/gitlab-data/analytics) houses our Issues utilizing the `~Team::Data Governance` label
+- 2-week iterations
   
-
-
 ### Team Pages
-   * Data Governance and Quality Program _(internal only)_
-   * [Data Guides](/handbook/enterprise-data/data-governance/data-catalog)
-   * [Data Quality](/handbook/enterprise-data/data-governance/data-quality)
-   * [Data Management](/handbook/enterprise-data/data-governance/data-management)
+
+- Data Governance and Quality Program _(internal only)_
+- [Data Guides](/handbook/enterprise-data/data-governance/data-catalog)
+- [Data Quality](/handbook/enterprise-data/data-governance/data-quality)
+- [Data Management](/handbook/enterprise-data/data-governance/data-management)
 
 
 ### Roadmap and Planning
-
-
-
-
-
-
-
-
