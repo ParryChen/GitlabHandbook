@@ -49,8 +49,7 @@ For more details on these three work types, please see the section on [work type
 Our backlog should be prioritized on an ongoing basis. Prioritization will be done via quad planning (collaboration between product, development, quality, UX) with PM as the DRI for the milestone plan. PMs, EMs, Quality, and UX will provide the following:
 
 1. Product Manager (PM) provides prioritized `type::feature` issues
-1. Engineering Manager (EM) in development provides prioritized `type::maintenance` issues, including [reducing technical debt](/handbook/engineering/workflow/#technical-debt)
-1. Quality Engineering Manager (QEM) provide prioritized `type::bug` issues using the [bug prioritization dashboard](https://10az.online.tableau.com/t/gitlab/views/OpenBugAgeOBA/BugPrioritizationDashboard)
+1. Engineering Manager (EM) in development provides prioritized `~"type::bug"` based on [bug prioritization](/handbook/engineering/infrastructure-platforms/developer-experience/bug-prioritization/) and `~"type::maintenance"` issues, including [reducing technical debt](/handbook/engineering/workflow/#technical-debt)
 
 *Note: UX-related work items would be prioritized in accordance with the appropriate sub-types. UX related bugs are included in the automated process (S1/2 and so on), UX-related maintenance items will be included in the EM's prioritized list, Product (feature) UX items will have been included as part of our normal [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/).*
 
