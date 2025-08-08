@@ -46,7 +46,7 @@ For more details on these three work types, please see the section on [work type
 
 #### Prioritization and DRI by Component
 
-Our backlog should be prioritized on an ongoing basis. Prioritization will be done via quad planning (collaboration between product, development, quality, UX) with PM as the DRI for the milestone plan. PMs, EMs, Quality, and UX will provide the following:
+Our backlog should be prioritized on an ongoing basis. Prioritization will be done via team planning (collaboration between product, development, UX) with PM as the DRI for the milestone plan. PMs, EMs, and UX will provide the following:
 
 1. Product Manager (PM) provides prioritized `type::feature` issues
 1. Engineering Manager (EM) in development provides prioritized `~"type::bug"` based on [bug prioritization](/handbook/engineering/infrastructure-platforms/developer-experience/bug-prioritization/) and `~"type::maintenance"` issues, including [reducing technical debt](/handbook/engineering/workflow/#technical-debt)
