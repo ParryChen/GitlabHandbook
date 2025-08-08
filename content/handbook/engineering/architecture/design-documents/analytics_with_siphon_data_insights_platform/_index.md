@@ -46,7 +46,7 @@ Content to be written
 
 The motivation behind building the foundational blocks stem from our work within the [Product Usage Data Unification Effort](https://internal.gitlab.com/handbook/product-usage-data-architecture/) wherein we established a need for [unification](https://gitlab.com/groups/gitlab-org/architecture/gitlab-data-analytics/-/epics/3) of all our current multiple ways of collecting, synchronizing and querying analytical data generated across GitLab into a cohesive abstraction.
 
-While we have successfully built individual components like Siphon for real-time data replication, teams across GitLab still lack clear patterns and examples for combining these pieces into production-ready analytical solutions.
+While we have successfully built individual components like Siphon for real-time data replication, teams across GitLab currently lack clear patterns and examples for combining these pieces into production-ready analytical solutions.
 
 This blueprint addresses the gap between having foundational components and enabling teams to build real-time analytical features efficiently.
 
@@ -86,7 +86,7 @@ This covers metrics from [Value Stream Analytics](https://docs.gitlab.com/user/g
 
 * Group Contributions
 * Work item aggregations (counts, opened/closed in the given time range, lead times)
-* MR rate
+* Merge Requests rate
 
 and also metrics from [Issue Analytics](https://docs.gitlab.com/user/group/issues_analytics/), such as:
 
@@ -124,14 +124,14 @@ This pattern applies broadly to other analytical needs across GitLab:
 
 Note that consumers will ignore the columns from the events that they don't know about so it is important to keep the clickhouse schema in sync. See this [decision](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/decisions/009_downstream_db_schema_management.md?ref_type=heads) for more details.
 
-##### How to enable replication with siphon and enable querying from DIP/ClickHouse
+##### How to enable replication with Siphon and enable querying from DIP/ClickHouse
 
 Steps for including respective Gitlab tables for replication via Siphon and available for querying:
 
-0. Recognize the tables that should be optimized for analytical use cases
-1. Define correspoding schema for the tables in ClickHouse
-2. Add tables configuration to Siphon
-3. Define queries by applying the patterns that reflects the usage of the data
+0. Recognize the tables that should be optimized for analytical use cases (example [issue](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/52))
+1. Define correspoding schema for the tables in ClickHouse (example [merge request](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/196808))
+2. Add tables configuration to Siphon (example [config](https://gitlab.com/gitlab-org/analytics-section/siphon/-/blob/bfcd805c86c6f9a06784e5fc50b5f260e7b42fd0/e2e-testing/producer_config.yml))
+3. Define queries by applying the patterns that reflects the usage of the data (example [merge request](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/merge_requests/22/))
 4. Query the data available on ClickHouse
 
 #### 2. Analytics-Optimized Storage with Materialized Views
@@ -149,6 +149,9 @@ Materialized View Strategy:
 Key thing to note about the [materialized views](https://clickhouse.com/docs/materialized-view/incremental-materialized-view) here is that they should be think of as insert triggers which only operate on the incoming block of data on which they are defined.
 
 Specific definitions will depend on the underlying schema but we have compiled few optimizations for improved reference lookups via filters like namespaces and projects.
+
+* Populating a column with hierarchical path to improve lookup
+* Adding data skipping indexes of columns frequently used for filtering
 
 First of these optimization is **improved hierarchical lookup** for gitlab data like merge requests, issues, vulerabilities etc. See this [blueprint](/handbook/engineering/architecture/design-documents/data_insights_platform_hierarchical_data_retrieval_optimization) for more details.
 
@@ -376,6 +379,7 @@ Below is an example of how the query API call will looks like:
 * Siphon replication for core tables
 * Basic ClickHouse table structures
 * Initial materialized views for key metrics
+* Documentation and developer tooling
 
 **Phase 2: Production Readiness**
 
@@ -387,9 +391,6 @@ Below is an example of how the query API call will looks like:
 
 * DIP GraphQL integration
 * Additional use case implementations
-* Documentation and developer tooling
-
-<!-- TODO: Add timeline estimates and success criteria for each phase -->
 
 ### Pros and Cons
 
