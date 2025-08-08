@@ -63,7 +63,7 @@ Any feature planned for implementation within that period must be labeled with [
 
 #### Milestone planning and prioritization
 
-Quads should follow the standard milestone planning process as described in our [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/#build-track). PMs will keep the overall prioritized backlog following the agreed-upon ratios and guidance from their EM, Quality and UX counterparts.
+Teams should follow the standard milestone planning process as described in our [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/#build-track). PMs will keep the overall prioritized backlog following the agreed-upon ratios and guidance from their EM, and UX counterparts.
 
 #### Review and monitoring team health
 
