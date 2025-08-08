@@ -30,6 +30,26 @@ Whenever possible, we encourage stakeholders to refer to the data available in o
 - **Work Requests:** All tasks and requests should be tracked via [issues in GitLab](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/new). This allows for clear documentation, prioritization, and tracking of requests.
 - **Roadmap**: Our [roadmap](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/198) is updated weekly.
 
+## Usage Optimization Opportunities: Grouping and Grading
+Workable "Usage Optimization" Opportunity groups should be identified as one or more resources that are logically and contextually used within a specific area of a Cloud or SaaS service that can be resolved by an identified DRI, or that DRI's team.
+
+Some examples of a "Usage Optimization Opportunity" grouping might be:
+- A group of overprovisioned virtual disks that have far higher capacity (size, throughput, IOPs, etc) than is demonstrably being used over a period of time.
+- A sandbox account with running resources that has been left online and in place after its purpose has been achieved.
+- An application running on a collection of virtual machines that have been provisioned with significantly more compute and memory resource than is demonstrably required to serve that application.
+- Unattached disk volumes that have been left online.
+- Non-production workloads left online for long periods of time when not in use.
+
+Due to the varying nature and scale of the many types of Usage Optimization Opportunities, different levels of priority can be assigned depending on the severity of the matter.
+
+|  |  |  |
+|--|--|--|
+| Optimization Priority Level | Wasted Spend per Month | Timescale To Resolve |
+| 1 | >$100,000 | within 1 week |
+| 2 | $50,000 - $100,000 | Within 2 weeks |
+| 3 | $20,000 - $49,999 | within 3 weeks |
+| 4 | <$20,000 | within 1 month |
+
 ## Educating Stakeholders
 
 - We encourage stakeholders to access our data repositories and take ownership of their use cases and views. We do our best to ensure data we find useful finds its way into our [data warehouse](../../../../enterprise-data/platform/_index.md).
