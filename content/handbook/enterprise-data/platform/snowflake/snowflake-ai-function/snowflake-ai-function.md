@@ -28,6 +28,49 @@ Before using Snowflake AI Functions, ensure you have:
 - **Warehouse Access**: Access to appropriate compute warehouses (`dev_xs`, `dev_m`, or `reporting`)
 - **Cost Awareness**: Understanding of token-based billing implications
 
+## Understanding Tokens and Credits
+
+### What is a Token?
+
+A token is the smallest unit of text that AI models process, roughly equivalent to 4 characters or 3/4 of an English/text word.
+Examples:
+
+- "Hello" = ~1 token
+- "Analyze this text" = ~3 tokens
+- A typical email (200 words) = ~270 tokens
+- A GitLab issue description (500 words) = ~670 tokens
+
+### What are Credits?
+
+Credits are Snowflake's billing unit for AI services and compute resources
+
+<b>Standard Rate:</b> Credits are priced based on your Snowflake edition and region (typically $2-4 per credit for On Demand)
+
+<b>Conversion:</b> Different models charge different rates per million tokens
+
+<b>Current Model Rates (Credits per million tokens):</b>
+
+- `mistral-7b:`     0.12 credits/million tokens
+- `mixtral-8x7b:`    0.22 credits/million tokens
+- `llama3.1-70b:`    1.21 credits/million tokens
+- `llama3.3-70b:`     1.21 credits/million tokens
+- `claude-4-sonnet:`  2.55 credits/million tokens
+- `deepseek-r1:`      1.03 credits/million tokens
+- `snowflake-arctic:` 0.84 credits/million tokens
+
+<b>Cost Examples (Using Standard Enterprise Edition Rate)</b>
+
+
+| Model | Credits per Million Tokens | Cost per Million Tokens* | Cost for 10M Tokens* |
+|-------|---------------------------|--------------------------|---------------------|
+| mistral-7b | 0.12 | $0.36 | $3.60 |
+| llama3.1-70b | 1.21 | $3.63 | $36.30 |
+| claude-4-sonnet | 2.55 | $7.65 | $76.50 |
+
+
+*Based on $3.00/credit (Enterprise Edition, US regions). 
+
+
 ## Available AI Functions
 
 Snowflake provides several AI functions through the CORTEX namespace:
@@ -197,6 +240,15 @@ SELECT
     estimated_million_tokens * 1.39 as estimated_credits  -- Check current rates
 FROM cost_projection;
 ```
+
+### Is My Token Usage Reasonable?
+
+| Data Volume | Expected Tokens | Reasonable Credit Range | Action Required |
+|-------------|-----------------|------------------------|-----------------|
+| 100 support tickets | 50K-100K | 0.05-0.14 credits | ✅ Proceed |
+| 1,000 emails | 500K-1M | 0.5-1.4 credits | ✅ Proceed with monitoring |
+| 10,000 issues | 5M-10M | 5-14 credits | ⚠️ Review with manager |
+| 100,000+ records | 50M+ | 50+ credits | 🛑 Requires approval |
 
 ### Step 3: Process in Controlled Batches
 
