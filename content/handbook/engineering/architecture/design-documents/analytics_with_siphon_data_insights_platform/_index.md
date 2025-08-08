@@ -29,19 +29,11 @@ For long pages, consider creating a table of contents.
 
 Within ~group::platform insights we have been building foundational blocks like [Siphon](/handbook/engineering/architecture/design-documents/siphon) that aims to unlock real-time analytics on data generated across GitLab in a consistent and performant manner.
 
-<!-- TODO: specify scale at which this will be applicable at -->
-
 This proposal aims to outline design and recommended patterns for implementation that can come together using the foundational pieces to solve our analytical use cases at _scale_.
-It does so using an existing use case to serve as an example and dig into future possibilities.
+It does so using an existing use case on Gitlab.com to serve as an example and dig into future possibilities.
 
 Several of the blocks like [Siphon](/handbook/engineering/architecture/design-documents/siphon) or [Data Insights Platform(DIP)](/handbook/engineering/architecture/design-documents/data_insights_platform) have their own blueprints regarding particular details on their design which should be referenced separately.
 
-<!--
-Content to be written
-> we can draft it by starting from an existing use case that we are currently working on like the internal first analytics and how our platform solves this.
-> describes a technical vision, a set of principles and key architectural decisions that will guide implementation, as we move forward. It acts as guardrails to keep team aligned
-
--->
 ## Motivation
 
 The motivation behind building the foundational blocks stem from our work within the [Product Usage Data Unification Effort](https://internal.gitlab.com/handbook/product-usage-data-architecture/) wherein we established a need for [unification](https://gitlab.com/groups/gitlab-org/architecture/gitlab-data-analytics/-/epics/3) of all our current multiple ways of collecting, synchronizing and querying analytical data generated across GitLab into a cohesive abstraction.
@@ -50,8 +42,7 @@ While we have successfully built individual components like Siphon for real-time
 
 This blueprint addresses the gap between having foundational components and enabling teams to build real-time analytical features efficiently.
 
-An established set of recommended architectural patterns and demonstrating them through a concrete implementation should accelerate the adoption of our unified data platform and provide teams with
-proven blueprints for building scalable analytical workloads.
+An established set of recommended architectural patterns and demonstrating them through a concrete implementation should accelerate the adoption of our unified data platform and provide teams with proven blueprints for building scalable analytical workloads.
 
 ### Goals
 
@@ -68,7 +59,7 @@ proven blueprints for building scalable analytical workloads.
 
 ## Proposal
 
-This blueprint proposes **standardized architectural patterns** for building real-time analytics features at scale using our foundational data platform components: Siphon, NATS, ClickHouse, and Data Insights Platform (DIP).
+This blueprint proposes **standardized architectural patterns** for building real-time analytics features at scale using our foundational data platform components: Siphon, [NATS](/handbook/engineering/architecture/design-documents/gitlab_messaging_layer/), ClickHouse, and Data Insights Platform (DIP).
 Rather than each team solving data replication and analytics independently, we establish the following proven patterns that can be replicated across GitLab.
 
 1. [Data Ingestion with Siphon](#1-data-ingestion-with-siphon)
@@ -99,26 +90,16 @@ and also metrics from [Issue Analytics](https://docs.gitlab.com/user/group/issue
 * Data freshness within minutes of source changes
 * Real-time visibility into work item lifecycle (creation, updates, completion)
 
-<!-- TODO: Are there other specific use cases we should call out that would benefit from this pattern?
-
-**Parallel Use Cases:**
-This pattern applies broadly to other analytical needs across GitLab:
-- Usage-based billing analytics for customer consumption tracking
-- Observability data correlation (metrics, traces, logs with business events)
-- Security analytics for threat detection and compliance reporting
-- Customer success insights for product adoption and health scoring
--->
-
 ### Architectural Components
 
 ![Overview of the components](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/pg_siphon_nats.png)
 
 #### 1. Data Ingestion with Siphon
 
-**Pattern**: Selective table replication from PostgreSQL to ClickHouse via Siphon and NATS streams
+**Pattern**: Selective table replication from PostgreSQL to ClickHouse via Siphon and [NATS](https://nats.io/) streams
 
-* Siphon replicates specific tables data (`issues`, `merge_requests`, `issue_assignees`, `label_links`, `audit_events`) as Logical Replication (LR) Events to dedicated NATS subjects
-* NATS provides ordering guarantees and durability for change events
+* Siphon replicates specific tables data (`issues`, `merge_requests`, `issue_assignees`, `label_links`, `audit_events`) as Logical Replication (LR) Events to dedicated [NATS](https://nats.io/) subjects
+* [NATS](https://nats.io/) provides ordering guarantees and durability for change events
 * Each replicated table maps to a corresponding ClickHouse table with a mostly identical schema
 * ClickHouse consumer reads the LR events from NATS and converts them into applicable rows which are inserted in batches
 
@@ -307,6 +288,12 @@ When we receive a change event on the `siphon_issue_assignees` subject, the cons
 3. The goroutine processing the `issues` subject will picks up this event and after recognising that it is a special event it will: select the latest row from `siphon_issues` for each primary key and will re-insert that row with a new version.
 
 As a result, the `hierarchy_work_items` will see an update on `siphon_issue`, triggering a fresh JOIN — so assignees will stay in sync with upstream table.
+
+##### Performance consideration
+
+As adding a `refresh_on_change` configuration for a stream introduces additional processing on the consumer, it can impact the freshness of the data inserted.
+If the stream can work wihout the need of refreshing, it should be considered.
+Concrete details on the performance impact are planned in this [issue](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/134).
 
 #### 4. Data consistency for tables optimized for access
 
