@@ -92,7 +92,7 @@ and also metrics from [Issue Analytics](https://docs.gitlab.com/user/group/issue
 
 ### Architectural Components
 
-![Overview of the components](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/pg_siphon_nats.png)
+![Overview of the components](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/pg_siphon_nats_clickhouse.png)
 
 #### 1. Data Ingestion with Siphon
 
