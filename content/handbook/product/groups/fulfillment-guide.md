@@ -66,7 +66,7 @@ Not all Fulfillment features are available at the time for all types of customer
 - Self-serve trials are restricted to one trial per customer 
 - For most self serve-trials .Com restriction is based on namespace and for Self-managed the restriction is based on Subscription number (Exclusion is Ultimate only trial with a legacy license)
 - Duration varies between 30 or 60 days with limited seat count during the trial period
-- Dedicated customers can self - serve trial for Ultimate with Duo Enterprise if they were to use the existing trial form for Self managed customers (we don't restrict dedicated commercial customers)
+- Dedicated customers can self-serve trial for Ultimate with Duo Enterprise if they were to use the existing trial form for Self-managed customers (we don't restrict dedicated commercial customers)
 
 ### Sales-assisted trials
 
