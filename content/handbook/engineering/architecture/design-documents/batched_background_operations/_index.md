@@ -3,7 +3,7 @@ title: Batched Background operations
 status: proposed
 creation-date: "2025-07-16"
 authors: [ "@praba.m7n", "@morefice" ]
-coaches: [  ]
+coaches: [ @DylanGriffith, @ahegyi ]
 dris: [ "@alexives" ]
 owning-stage: "~devops::data access"
 participating-stages: []
