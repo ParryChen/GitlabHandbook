@@ -99,6 +99,12 @@ WHERE
         traversal_ids < '{9970, 10510296}'::bigint[]
 ```
 
+In our tests, we observed that this query still performs better for large subgroups compared to IN queries. This is the reason we decided to use traversal_ids instead of just root_namespace_id. However, if we see any performance issues for larger subgroups, we can create a more specific index for second-level subgroups. For example:
+
+```sql
+CREATE INDEX idx_issues_on_lvl2_namespace_id_and_state_id_created_at ON issues USING btree ((traversal_ids[2]), state_id, created_at);
+```
+
 #### Traversal ID Storage
 
 **Column storage overhead:**
