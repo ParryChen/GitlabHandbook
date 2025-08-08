@@ -173,11 +173,11 @@ In addition, all issues require either a Service label or the team-tasks, discus
 
 #### Boards
 
-  * [Issues by Asignee](https://gitlab.com/groups/gitlab-com/gl-infra/-/boards/7339126)
-  * [Epics by Workflow](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/38727?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
-  * [Epics by Roadmap](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/2077560?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
-  * [Epics by Theme](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/2077564?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
-  * [Epics by Category](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/1060230?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
+* [Issues by Asignee](https://gitlab.com/groups/gitlab-com/gl-infra/-/boards/7339126)
+* [Epics by Workflow](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/38727?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
+* [Epics by Roadmap](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/2077560?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
+* [Epics by Theme](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/2077564?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
+* [Epics by Category](https://gitlab.com/groups/gitlab-com/gl-infra/-/epic_boards/1060230?not%5Blabel_name%5D%5B%5D=roadmap&label_name%5B%5D=group::Observability)
 
 #### Assignees
 
