@@ -2,8 +2,6 @@
 title: "GitLab Vendor Security Addendum"
 ---
 
-# GitLab Vendor Security Addendum
-
 This Security Addendum ("Addendum") is incorporated into and made part of the applicable Agreement between Vendor and the GitLab Entity listed in such Agreement. Unless otherwise set forth in the applicable Agreement, Vendor's execution of the Agreement shall constitute acceptance of the terms and conditions set forth in this Addendum.
 
 During the Term, and in addition to any terms in the applicable Agreement, Vendor shall be responsible for implementing, maintaining, and complying with the following security measures and obligations:
@@ -186,8 +184,6 @@ Vendor will maintain industry standard best practices for managing third party s
 
 ## II. Security Incident Response
 
-### A. 
-
 Vendor will maintain a security incident response plan for responding to and resolving events that compromise the confidentiality, availability, or integrity of the Services or GitLab data, which shall include the following security measures and obligations:
 
 1. Vendor aggregates system logs for security and general observability from a range of systems to facilitate detection and response.
@@ -197,7 +193,5 @@ Vendor will maintain a security incident response plan for responding to and res
 3. Vendor shall notify GitLab without undue delay, and in no case later than 48 hours, in the case of any event that results in the accidental or unlawful destruction, loss, alteration, unauthorized disclosure or access to GitLab data ("Security Incident"). Vendor shall promptly take all actions required to stop and remedy any Security Incident and shall provide reports on remediation efforts as reasonably requested by GitLab. In connection with a Security Incident, Vendor shall provide representatives of GitLab or third parties designated by GitLab with reasonable cooperation.
 
 ## III. Security Evaluations
-
-### A.
 
 Vendor performs regular security and vulnerability testing to assess whether key controls are implemented properly and are effective as measured against industry security standards and its policies and procedures and to ensure continued compliance with obligations imposed by law, regulation, or contract with respect to the security of GitLab data as well as the maintenance and structure of Vendor's information systems. Vendor shall support GitLab's reasonable third-party risk management requests by responding to relevant questionnaires and making relevant documentation available for GitLab's consumption, including but not limited to SOC reports, penetration test summary reports, applicable certification certificates, and additional documentation reasonably requested by GitLab to validate Vendor's compliance with this Agreement. Such review shall be conducted no more than once annually unless required to do so by applicable law or in response to a Security Incident.
