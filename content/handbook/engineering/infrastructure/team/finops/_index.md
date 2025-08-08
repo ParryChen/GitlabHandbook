@@ -31,9 +31,11 @@ Whenever possible, we encourage stakeholders to refer to the data available in o
 - **Roadmap**: Our [roadmap](https://gitlab.com/gitlab-com/gl-infra/finops/team/-/issues/198) is updated weekly.
 
 ## Usage Optimization Opportunities: Grouping and Grading
+
 Workable "Usage Optimization" Opportunity groups should be identified as one or more resources that are logically and contextually used within a specific area of a Cloud or SaaS service that can be resolved by an identified DRI, or that DRI's team.
 
 Some examples of a "Usage Optimization Opportunity" grouping might be:
+
 - A group of overprovisioned virtual disks that have far higher capacity (size, throughput, IOPs, etc) than is demonstrably being used over a period of time.
 - A sandbox account with running resources that has been left online and in place after its purpose has been achieved.
 - An application running on a collection of virtual machines that have been provisioned with significantly more compute and memory resource than is demonstrably required to serve that application.
