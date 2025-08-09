@@ -186,19 +186,85 @@ The implementation will be iterative across multiple milestones.
 
 ## Design and implementation details
 
+Since we would be building off the already exisiting [webauthn-ruby](https://github.com/cedarcode/webauthn-ruby) implementation, the
+- 
+
 ### UX Flow
 
-Click this [link](https://www.figma.com/design/h8xsQafKqKr205RSsJU5Wk/Passkeys?node-id=2105-8854&t=HXN2mZsaJmIgzvXi-0)
+See the figma [link](https://www.figma.com/design/h8xsQafKqKr205RSsJU5Wk/Passkeys?node-id=2105-8854&t=HXN2mZsaJmIgzvXi-0).
 
-### Sequence Diagram
+### Sequence Diagrams
 
 https://handbook.gitlab.com/handbook/tools-and-tips/mermaid/#sequence-diagram-right-aligned
 
-<!--
+(Understand webauthn-ruby sequence diagrams first)
 
-Ask Bogdan if it may not be needed
--->
+#### Current WebAuthn Flow
 
+#### Registration Flow
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant Browser
+    participant RelyingParty
+    participant Redis
+    participant Database
+
+    User->>Browser: Navigate to registration page
+    Browser->>RelyingParty: Begin Registration ceremony
+    RelyingParty->>Redis: Create & Store challenge
+    Redis-->>RelyingParty: Challenge stored
+    RelyingParty-->>Browser: Send webauthn request options
+
+    Browser->>User: Prompt for authenticator
+    User->>Browser: Provides webauthn attestation response
+
+    Browser->>RelyingParty: POST /profiles/account_two_factor_auths/create_webauthn
+    RelyingParty->>Redis: Retrieve challenge
+    Redis-->>RelyingParty: Return challenge
+
+    alt Passkey with Resident Key (RK) and User Verification (UV) successful
+        RelyingParty->>Database: Store passkey credential
+        Database-->>RelyingParty: Credential saved
+        RelyingParty-->>Browser: Registration success
+    else Fail RK or UV check
+        RelyingParty-->>Browser: Registration failed - invalid passkey
+    end
+
+```
+
+#### Sign-in Flow
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant Browser
+    participant RelyingParty
+    participant Redis
+    participant Database
+
+    User->>Browser: Visit login page
+    Browser->>RelyingParty: GET /users/sign_in/passkeys
+    RelyingParty->>Redis: Create & store challenge
+    Redis-->>RelyingParty: Challenge stored
+    RelyingParty-->>Browser: Send challenge
+
+    Browser->>User: Prompt for authenticator
+    User->>Browser: Provides WebAuthn assertion response
+
+    Browser->>RelyingParty: POST /users/sign_in/passkeys
+    RelyingParty->>Redis: Retrieve challenge
+    Redis-->>RelyingParty: Return challenge
+    RelyingParty->>Database: Lookup credential by credential_xid
+    Database-->>RelyingParty: Credential info
+
+    alt Assertion verification successful
+        RelyingParty-->>Browser: Login success, create session
+    else Assertion verification failed
+        RelyingParty-->>Browser: Login failed, show error
+    end
+```
 
 ### Architecture Diagram
 
@@ -222,6 +288,8 @@ graph TB
             WC[Profiles::TwoFactorAuthsController<br/>MODIFIED]
         end
 
+        CtrlServicesGateway[Gateway]:::gateway
+
         subgraph "Services"
             RegService[Webauthn::RegisterService<br/>MODIFIED]
             AuthService[Webauthn::AuthenticateService<br/>MODIFIED]
@@ -239,6 +307,7 @@ graph TB
 
     subgraph "Storage"
         DB[(PostgreSQL<br/>webauthn_registrations)]
+        Redis[(Redis<br/>Challenge Storage)]
     end
 
     VirtualAuth --> Browser
@@ -249,9 +318,13 @@ graph TB
     Browser --> AC
     Browser --> WC
 
-    PC --> RegService
-    AC --> AuthService
-    WC --> DestroyService
+    PC --> CtrlServicesGateway
+    AC --> CtrlServicesGateway
+    WC --> CtrlServicesGateway
+
+    CtrlServicesGateway --> RegService
+    CtrlServicesGateway --> AuthService
+    CtrlServicesGateway --> DestroyService
 
     RegService --> WebauthnGem
     AuthService --> WebauthnGem
@@ -261,17 +334,20 @@ graph TB
     AuthService --> WebauthnRegs
     DestroyService --> WebauthnRegs
 
+    RegService --> Redis
+    AuthService --> Redis
+
     WebauthnRegs --> DB
 
-    class PC new
-    class AC,WC modified
+    class PC,AC,WC modified
     class RegService,AuthService,DestroyService modified
     class WebauthnRegs modified
-    class WebauthnGem,DB existing
+    class WebauthnGem,DB,Redis existing
 
-    classDef new fill:#d1fae5,stroke:#10b981,stroke-width:2px,color:#000000
     classDef modified fill:#fef3c7,stroke:#f59e0b,stroke-width:2px,color:#000000
     classDef existing fill:#f3f4f6,stroke:#6b7280,stroke-width:2px,color:#000000
+    classDef gateway fill:#cbd5e1,stroke:#94a3b8,stroke-width:2px,color:#000000
+
 ```
 
 - The frontend team will be [consolidating](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/200073/) all MFA tabs into once page and allowing for nested redirects into their individuals pages. This will be done with duplicated controllers gated behind a `:account_2fa_unification` feature flag
