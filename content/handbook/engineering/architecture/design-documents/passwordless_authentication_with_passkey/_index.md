@@ -72,13 +72,34 @@ Document statuses you can use:
 <!-- This renders the design document header on the detail page, so don't remove it-->
 {{< engineering/design-document-header >}}
 
-<!--
-Don't add a h1 headline. It'll be added automatically from the title front matter attribute.
-
-For long pages, consider creating a table of contents.
--->
-
 ## Table of Contents
+
+- [Summary](#summary)
+- [Motivation](#motivation)
+  - [Goals](#goals)
+  - [Non-Goals](#non-goals)
+- [Proposal](#proposal)
+- [Design and implementation details](#design-and-implementation-details)
+  - [UX Flow](#ux-flow)
+  - [Sequence Diagrams](#sequence-diagrams)
+    - [Registration Flow](#registration-flow)
+    - [Sign-in Flow](#sign-in-flow)
+  - [Architecture Diagram](#architecture-diagram)
+  - [Upgrading Eligible Devices To Passkeys](#upgrading-eligible-devices-to-passkeys)
+  - [Key Design Decisions](#key-design-decisions)
+  - [Instrumentation](#instrumentation)
+  - [Audit Events](#audit-events)
+  - [Documentation](#documentation)
+- [Database Model](#database-model)
+  - [WebAuthn](#webauthn)
+  - [Passkey Pop-Up](#passkey-pop-up)
+- [Application Security](#application-security)
+  - [Threat Model](#threat-model)
+  - [Trust & Boundaries Diagram](#trust--boundaries-diagram)
+  - [Possible Solutions](#possible-solutions)
+- [Alternative Solutions](#alternative-solutions)
+  - [Multi-table Implementation](#multi-table-implementation)
+  - [Domain Binding](#domain-binding)
 
 ## Summary
 
@@ -88,49 +109,11 @@ Implements [FIDO2](https://fidoalliance.org/fido2/) compliant [passkey](https://
 
 - The implementation also extends our existing WebAuthn infrastructure while maintaining backward compatibility with current 2FA implementations.
 
-
-<!--
-This section is very important, because very often it is the only section that
-will be read by team members. We sometimes call it an "Executive summary",
-because executives usually don't have time to read entire documents like this.
-Focus on writing this section in a way that anyone can understand what it says,
-the audience here is everyone: executives, product managers, engineers, wider
-community members.
-
-A good summary is probably at least a paragraph in length.
--->
-
-
 ## Motivation
-
-<!--
-This section is for explicitly listing the motivation, goals and non-goals of
-this document. Describe why the change is important, all the opportunities,
-and the benefits to users.
-
-The motivation section can optionally provide links to issues that demonstrate
-interest in a document within the wider GitLab community. Links to
-documentation for competing products and services is also encouraged in cases
-where they demonstrate clear gaps in the functionality GitLab provides.
-
-For concrete proposals we recommend laying out goals and non-goals explicitly,
-but this section may be framed in terms of problem statements, challenges, or
-opportunities. The latter may be a more suitable framework in cases where the
-problem is not well-defined or design details not yet established.
--->
 
 The authentication landscape is shifting from passwords to the more secure, passkeys, driven by [major early adoption](https://www.passkeys.io/who-supports-passkeys) in the DevSecOps space. With our compatible infrastructure, transitoning to passkeys is a no brainer.
 
-
 ### Goals
-
-<!--
-List the specific goals / opportunities of the document.
-
-- What is it trying to achieve?
-- How will we know that this has succeeded?
-- What are other less tangible opportunities here?
--->
 
 - Enable passwordless authentication with passkeys
 - Allow passkeys to be used as a two-factor authentication method
@@ -139,29 +122,11 @@ List the specific goals / opportunities of the document.
 
 ### Non-Goals
 
-<!--
-Listing non-goals helps to focus discussion and make progress. This section is
-optional.
-
-- What is out of scope for this document?
--->
-
 - Deprecate existing authentication methods (passwords/2FA remain available)
 - Force passkeys first authentication adoption (remains optional for now)
 - Modify existing WebAuthn 2FA user experience (passkeys only add onto it)
 
 ## Proposal
-
-<!--
-This is where we get down to the specifics of what the proposal actually is,
-but keep it simple!  This should have enough detail that reviewers can
-understand exactly what you're proposing, but should not include things like
-API designs or implementation. The "Design Details" section below is for the
-real nitty-gritty.
-
-You might want to consider including the pros and cons of the proposed solution so that they can be
-compared with the pros and cons of alternatives.
--->
 
 Extend the existing webauthn_registrations table to support passkeys while maintaining clear separation between 2FA and passkey usage. 
 
@@ -186,20 +151,11 @@ The implementation will be iterative across multiple milestones.
 
 ## Design and implementation details
 
-Since we would be building off the already exisiting [webauthn-ruby](https://github.com/cedarcode/webauthn-ruby) implementation, the
-- 
-
 ### UX Flow
 
 See the figma [link](https://www.figma.com/design/h8xsQafKqKr205RSsJU5Wk/Passkeys?node-id=2105-8854&t=HXN2mZsaJmIgzvXi-0).
 
 ### Sequence Diagrams
-
-https://handbook.gitlab.com/handbook/tools-and-tips/mermaid/#sequence-diagram-right-aligned
-
-(Understand webauthn-ruby sequence diagrams first)
-
-#### Current WebAuthn Flow
 
 #### Registration Flow
 
@@ -353,7 +309,6 @@ graph TB
 - The frontend team will be [consolidating](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/200073/) all MFA tabs into once page and allowing for nested redirects into their individuals pages. This will be done with duplicated controllers gated behind a `:account_2fa_unification` feature flag
 - The backend team will work also work off this feature flag and new controllers
 
-
 ### Upgrading Eligible Devices To Passkeys
 
 After registration of a new FIDO2 key for 2FA, we would send a request to the WebAuthn API to retrive the value of the [credProps](https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API/WebAuthn_extensions#credprops) key from the browser after authentication. 
@@ -436,45 +391,17 @@ Add jsonB columns to it by following this [documentation](https://docs.gitlab.co
 }
 ```
 
-
-<!--
-This section should contain enough information that the specifics of your
-change are understandable. This may include API specs (though not always
-required) or even code snippets. If there's any ambiguity about HOW your
-proposal will be implemented, this is the place to discuss them.
-
-If you are not sure how many implementation details you should include in the
-document, the rule of thumb here is to provide enough context for people to
-understand the proposal. As you move forward with the implementation, you may
-need to add more implementation details to the document, as those may become
-valuable context for important technical decisions made along the way. A
-document is also a register of such technical decisions. If a technical
-decision requires additional context before it can be made, you probably should
-document this context in a document. If it is a small technical decision that
-can be made in a merge request by an author and a maintainer, you probably do
-not need to document it here. The impact a technical decision will have is
-another helpful information - if a technical decision is very impactful,
-documenting it, along with associated implementation details, is advisable.
-
-If it's helpful to include workflow diagrams or any other related images.
-Diagrams authored in GitLab flavored markdown are preferred. In cases where
-that is not feasible, images should be placed under `images/` in the same
-directory as the `index.md` for the proposal.
--->
-
 ## Application Security 
 
 https://gitlab.com/gitlab-org/gitlab/-/issues/532450
 
 NB: To move the threat model here: https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models and hyperlink in this ADR if needed.
 
-
 ### Threat Model
 
 | Threat | Description | Impact | Likelihood | Mitigation | Test/Issue |
 |--------|-------------|--------|------------|------------|------------|
 | **Spoofing: ** | explanation... | High | Medium | explanation.. | Issue #XXX |
-
 
 ### Trust & Boundaries Diagram
 
@@ -497,7 +424,6 @@ https://handbook.gitlab.com/handbook/security/product-security/application-secur
 
 - Banner to remind users to have at least 2 webauthn keys per domain
 
-
 ## Alternative Solutions
 
 ### Multi-table Implementation 
@@ -507,10 +433,3 @@ To account for future user growth and passkey adoption, we can create a seperate
 ### Domain Binding 
 
 Although we currently use implicit domain binding with webauthn, there is an oportunity for us to restrict a list of domains per passkeys under the control of a top-level-group owner (enterprise users verified domains) and self-managed admin (self-hosted domain).
-
-<!--
-It might be a good idea to include a list of alternative solutions or paths considered, although it is not required. Include pros and cons for
-each alternative solution/path.
-
-"Do nothing" and its pros and cons could be included in the list too.
--->
