@@ -358,14 +358,22 @@ The API is the recommended way to interact with the data as it allows us to be c
 It is implemented as a [gRPC service](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/blob/dc60c9ab85b112fde114dcd5b15bd0a82c506ed6/pkg/proto/gitlab/platform/query/v1/service.proto) included in DIP and is designed to have each RPC method specific to the schema pertaining to it.
 However, directly accessing ClickHouse inside Gitlab application using existing tooling remains available if a corresponding API method is not yet designed or implemented. See this [design decision](https://gitlab.com/gitlab-org/architecture/gitlab-data-analytics/design-doc/-/blob/master/decisions/008_allow_ch_connectiviy.md) for more details.
 
-
 Below is an example of how the query API call will looks like:
-```
+
+```shell
 $ grpcurl -plaintext -d '{
   "traversal_path": "1/9970/",
   "start_timestamp": "2023-05-01T00:00:00Z",
   "end_timestamp": "2023-05-23T00:00:00Z"
 }' localhost:8083 gitlab.platform.query.v1.DataInsightsPlatformQueryService/GetWorkItemAggregations
+
+{
+  "workItems": {
+    "createdWorkItemsCount": "474816",
+    "closedWorkItemsCount": "119686",
+    "leadTimeDuration": "1353s"
+  }
+}
 ```
 
 ### Implementation Phases
@@ -403,5 +411,3 @@ Cons:
 * **Data Consistency**: Eventually consistent model may not suit all use cases
 * **Resource Requirements**: ClickHouse infrastructure needs significant compute/storage resources
 * **Learning Curve**: Teams need training on new patterns and technologies
-
-<!-- TODO: Are there other significant pros/cons we should highlight? -->
