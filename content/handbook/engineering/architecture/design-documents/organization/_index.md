@@ -188,7 +188,7 @@ gantt
 
 ### Milestones
 
-#### FY26 Q3 - Dog fooding
+#### FY26 Q2 - Dog fooding
 
 ##### Dogfooding of Organizations
 
@@ -216,7 +216,7 @@ to link tables back to an Organization where possible.
 We also aim to [prevent reads from extending beyond the boundary of an Organization](https://gitlab.com/groups/gitlab-org/-/epics/17388).
 Our focus will be on the primary pages for group and project creation, as well as the users dashboards.
 
-#### FY26 Q4 - Minimum fully isolated Organization
+#### FY26 Q3 - Minimum fully isolated Organization
 
 The target is to have a fully isolated Organization locked in read only mode.
 The Organization will have the smallest Organization footprint possible. This
@@ -230,47 +230,21 @@ isolation to maintain the integrity of that designation. At this point you have
 a fully isolated Organization. In order to move the Organization to the
 Protocell you must prevent writes to the Organization's data graph.
 
-This breaks down into the following milestone components for this quarter:
+In short, the requirements for this quarter are as follows:
 
-Organization scoped paths
-: All necessary paths that don't define an Organization Context within the path,
-params, or headers will be modified to do so.
+1. Validate that a very small top-level group is fully isolated.
+2. Promote an isolated top-level group into an Organization.
+3. Enforce the fully isolated state of the Organization.
+4. Handle unsupported Organization actions.
 
-Organization isolation and enforcement
-: Calculate and enforce isolation levels for top-level groups.
+The following secondary targets will also be in place:
 
-Transfer of top-level group to Organization
-: Once a top-level group is determined to be isolated, we will be able to transfer
-the group to a new Organization.
-
-Organization Management
-: Port selected admin pages to Organization level (e.g. users)
-
-Organization read only mode
-: We will focus on preventing HTTP requests from accessing a read only
+1. Organization Management: Port selected admin pages to Organization level (e.g. users)
+2. Organization read only mode: We will focus on preventing HTTP requests from accessing a read only
 Organization. We will also handle git requests if we have capacity.
-
-Database sharding
-: We will continue to shard database tables.
-
-##### Spin out top-level groups to Organizations
-
-In support of the Protocells project, we aim to promote a subset of existing
-top-level groups into Organizations.
-
-##### Organization initial release
-
-Organization as a minimal feature is released in the application. The feature
-set will include the above "dogfooding" features, as well as:
-
-- tbc
-- tbc
-
-##### Full Parity
-
-GitLab.com will provide the same feature set as Self Managed and Dedicated,
-but on a shared platform called Protocells. All customers using Organizations
-will experience [the features listed below](#organization-product-feature).
+3. Organization scoped paths: All necessary paths that don't define an Organization Context within the path,
+params, or headers will be modified to do so.
+4. Database sharding: We will continue to shard database tables.
 
 ### Work Streams
 
