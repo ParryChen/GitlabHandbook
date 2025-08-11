@@ -36,7 +36,6 @@ We accomplish this through proven approaches that enable customer value and driv
 
 **Competency** - We continuously develop our program management expertise and stay current with best practices, bringing professional excellence and strategic thinking to every initiative we lead.
 
-
 ### Core Responsibilities
 
 More information can be found in the [R&D TPM Job Family](/job-families/engineering/technical-program-management/).
