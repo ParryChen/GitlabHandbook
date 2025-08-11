@@ -7,8 +7,8 @@ components:
       gl/inject-editor: true
     container:
       image: "{{registry-root}}/gitlab-org/gitlab-build-images/staging:workspaces-handbook@sha256:f42d59758de255496b60f542e3c444d24bd3712be4d079d23fac8ee7ebaea642"
-      memoryLimit: 1524Mi
-      memoryRequest: 1524Mi
+      memoryLimit: 3072Mi
+      memoryRequest: 3072Mi
 commands:
   - id: install-dependencies
     exec:
