@@ -108,7 +108,7 @@ The structure outlined below describes what this will include, and how they will
 ### Dashboard layout
 
 The [dashboard layout](https://design.gitlab.com/storybook/?path=/docs/dashboards-dashboards-layout--docs) component provides a structured, opinionated foundation
-for the dashboard experience, following a [convention over configuration](https://handbook.gitlab.com/handbook/product/product-principles/#convention-over-configuration)
+for the dashboard experience, following a [convention over configuration](../../../../product/product-principles.md#convention-over-configuration)
 approach to ensure UI consistency across GitLab. While the layout enforces strict conventions for positioning, spacing, and visual hierarchy, its content remains fully
 configurable, allowing feature teams and users to define their own [grid](#the-grid) layout and [panel](#panels) contents within the stuctured framework. This design
 philosophy enables rapid dashboard development while maintaining a cohesive user experience throughout the platform.
