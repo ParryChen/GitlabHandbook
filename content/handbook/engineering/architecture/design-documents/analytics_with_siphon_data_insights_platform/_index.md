@@ -255,7 +255,7 @@ This is better illustrated via an example:
 
 ![Issue-> Assignee->Work Items Overview](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/erd_siphon_issues.png)
 
-In this example,`hierarchy_work_items` pulls `id` via a MV on `siphon_issues` and also assignees by JOINing on table `siphon_issue_assignees`.
+In this example, `hierarchy_work_items` pulls `id` via a MV on `siphon_issues` and also assignees by JOINing on table `siphon_issue_assignees`.
 
 However, when a related table like `siphon_issue_assignees` changes, those changes are not automatically reflected in `hierarchy_work_items` because the MV can only listens to changes on its source table `siphon_issues`.
 
@@ -328,7 +328,7 @@ to optimize access via target_id, this can be duplicated with the help of materi
       PRIMARY KEY (target_id, label_id, id) -- notice the change in keys
 ```
 
-Important thing to note here is that row updates are treated as INSERT statements(to work with ClickHouse and underlying table engine).
+Important thing to note here is that row updates are treated as INSERT statements (to work efficiently with ClickHouse and the underlying table engine).
 
 So in cases like above, this can result in data consistency issues when the values in the original table `siphon_label_links` are updated correctly with the deduplication mechanism of `ReplacingMergeTree` but the optimized table would end up with copies of both the old and the new row.
 
