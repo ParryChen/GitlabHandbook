@@ -85,7 +85,7 @@ and also metrics from [Issue Analytics](https://docs.gitlab.com/user/group/issue
 
 #### Requirements
 
-* Offer consistent functionality as available via PostgreSQL
+* Offer consistent functionality as available with PostgreSQL
 * Improve query performance for interactive dashboards (sub-second to 5 seconds)
 * Data freshness within minutes of source changes
 * Real-time visibility into work item lifecycle (creation, updates, completion)
@@ -96,7 +96,7 @@ and also metrics from [Issue Analytics](https://docs.gitlab.com/user/group/issue
 
 #### 1. Data Ingestion with Siphon
 
-**Pattern**: Selective table replication from PostgreSQL to ClickHouse via Siphon and [NATS](https://nats.io/) streams
+**Pattern**: Selective table replication from PostgreSQL to ClickHouse with Siphon and [NATS](https://nats.io/) streams
 
 * Siphon replicates specific tables data (`issues`, `merge_requests`, `issue_assignees`, `label_links`, `audit_events`) as Logical Replication (LR) Events to dedicated [NATS](https://nats.io/) subjects
 * [NATS](https://nats.io/) provides ordering guarantees and durability for change events
@@ -107,10 +107,10 @@ Note that consumers will ignore the columns from the events that they don't know
 
 ##### How to enable replication with Siphon and enable querying from DIP/ClickHouse
 
-Steps for including respective Gitlab tables for replication via Siphon and available for querying:
+Steps for including respective Gitlab tables for replication with Siphon and available for querying:
 
 0. Recognize the tables that should be optimized for analytical use cases (example [issue](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/issues/52))
-1. Define correspoding schema for the tables in ClickHouse (example [merge request](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/196808))
+1. Define corresponding schema for the tables in ClickHouse (example [merge request](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/196808))
 2. Add tables configuration to Siphon (example [config](https://gitlab.com/gitlab-org/analytics-section/siphon/-/blob/bfcd805c86c6f9a06784e5fc50b5f260e7b42fd0/e2e-testing/producer_config.yml))
 3. Define queries by applying the patterns that reflects the usage of the data (example [merge request](https://gitlab.com/gitlab-org/analytics-section/platform-insights/core/-/merge_requests/22/))
 4. Query the data available on ClickHouse
@@ -119,7 +119,7 @@ Steps for including respective Gitlab tables for replication via Siphon and avai
 
 **Pattern**: Transform normalized data into analytics-optimized structure
 
-As the schema in ClickHouse are identical to Postgres version at first, we often need to move the data via [materialized views](https://clickhouse.com/docs/materialized-view/incremental-materialized-view) to a more de-normalized and analytics friendly schema.
+As the schema in ClickHouse are identical to Postgres version at first, we often need to move the data with [materialized views](https://clickhouse.com/docs/materialized-view/incremental-materialized-view) to a more de-normalized and analytics friendly schema.
 
 Materialized View Strategy:
 
@@ -129,12 +129,12 @@ Materialized View Strategy:
 
 Key thing to note about the [materialized views](https://clickhouse.com/docs/materialized-view/incremental-materialized-view) here is that they should be think of as insert triggers which only operate on the incoming block of data on which they are defined.
 
-Specific definitions will depend on the underlying schema but we have compiled few optimizations for improved reference lookups via filters like namespaces and projects.
+Specific definitions will depend on the underlying schema but we have compiled few optimizations for improved reference lookups thorough filters like namespaces and projects.
 
 * Populating a column with hierarchical path to improve lookup
 * Adding data skipping indexes of columns frequently used for filtering
 
-First of these optimization is **improved hierarchical lookup** for gitlab data like merge requests, issues, vulerabilities etc. See this [blueprint](/handbook/engineering/architecture/design-documents/data_insights_platform_hierarchical_data_retrieval_optimization) for more details.
+First of these optimization is **improved hierarchical lookup** for gitlab data like merge requests, issues, vulnerabilities etc. See this [blueprint](/handbook/engineering/architecture/design-documents/data_insights_platform_hierarchical_data_retrieval_optimization) for more details.
 
 In short, each row is attached with a `traversal_path`  which contains all ancestors for the given namespace record. This improves lookups for specific projects, groups or organizations significantly.
 
@@ -225,7 +225,7 @@ LIMIT 20;
 20 rows in set. Elapsed: 0.034 sec. Processed 780.83 thousand rows
 ```
 
-Additional optimization can be done to improve a particular lookup e.g. for `author_id`, by adding [data skipping indexes](https://clickhouse.com/docs/optimize/skipping-indexes).
+Additional optimization can be done to improve a particular lookup for example: with `author_id`, by adding [data skipping indexes](https://clickhouse.com/docs/optimize/skipping-indexes).
 
 ```sql
 ALTER TABLE hierarchy_issues ADD INDEX idx_author_id author_id TYPE set(1000) GRANULARITY 1;
@@ -241,27 +241,27 @@ This reduces the number of processed rows.
 
 #### 3. Data Consistency with Refresh Mechanisms in Siphon
 
-**Pattern**: Automated systems ensure data remains current and consistent via Materialized views and Siphon
+**Pattern**: Automated systems ensure data remains current and consistent by using Materialized views and Siphon
 
 Refresh Architecture:
 
-* Change Detection: Recognize source tables that see updates via materialized views
+* Change Detection: Recognize source tables that see updates by using materialized views
 
 * Dependency Tracking: Manage refresh order based on dependencies in Siphon config and trigger re-inserts on changes
 
 While the replication streams correctly mirrors the updates, it does only for the normalized versions of the configured tables. As we move to de-normalize the tables for analytical purposes, separate efforts have to be made to make sure that designed tables remains consistent with updates. See [issue](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/148) for more details.
 
-This is better illustrated via an example:
+This is better illustrated with an example:
 
 ![Issue-> Assignee->Work Items Overview](/images/engineering/architecture/design-documents/analytics_with_siphon_data_insights_platform/erd_siphon_issues.png)
 
-In this example, `hierarchy_work_items` pulls `id` via a MV on `siphon_issues` and also assignees by JOINing on table `siphon_issue_assignees`.
+In this example, `hierarchy_work_items` pulls `id` by using a MV on `siphon_issues` and also assignees by JOINing on table `siphon_issue_assignees`.
 
 However, when a related table like `siphon_issue_assignees` changes, those changes are not automatically reflected in `hierarchy_work_items` because the MV can only listens to changes on its source table `siphon_issues`.
 
-Siphon solves this problem by introducing a mechanism that automatically re-inserts a row in the final table by tracking updates on its depenedent table.
+Siphon solves this problem by introducing a mechanism that automatically re-inserts a row in the final table by tracking updates on its dependent table.
 
-It is controlled via configuration:
+It is controlled with configuration:
 
 ```yaml
 clickhouse:
@@ -281,7 +281,7 @@ clickhouse:
 
 ##### How it works
 
-When we receive a change event on the `siphon_issue_assignees` subject, the consumer responsbile for writing the events into ClickHouse:
+When we receive a change event on the `siphon_issue_assignees` subject, the consumer responsible for writing the events into ClickHouse:
 
 1. Inserts the rows into `siphon_issue_assignees` as usual.
 2. Before acknowledging the message, it emits a logical replication event to the `siphon_issues` subject with a special event type marking it as a refresh event. This only contains the primary key values for the related rows in upstream(`siphon_issue_assignees`).
@@ -292,14 +292,14 @@ As a result, the `hierarchy_work_items` will see an update on `siphon_issue`, tr
 ##### Performance consideration
 
 As adding a `refresh_on_change` configuration for a stream introduces additional processing on the consumer, it can impact the freshness of the data inserted.
-If the stream can work wihout the need of refreshing, it should be considered.
+If the stream can work without the need of refreshing, it should be considered.
 Concrete details on the performance impact are planned in this [issue](https://gitlab.com/gitlab-org/analytics-section/siphon/-/issues/134).
 
 #### 4. Data consistency for tables optimized for access
 
 **Pattern**: Automated systems ensure data remains consistent for duplicated tables with different ordering keys
 
-All replicated tables in Siphon initially use the `ReplacingMergeTree` engine with ordering keys that are intially based on how the original table is designed.
+All replicated tables in Siphon initially use the `ReplacingMergeTree` engine with ordering keys that are initially based on how the original table is designed.
 It is possible to create a view optimized for a separate access pattern with a different set of ordering key, for e.g.
 
 ```sql
@@ -314,7 +314,7 @@ It is possible to create a view optimized for a separate access pattern with a d
       PRIMARY KEY id
 ```
 
-to optimize access via target_id, this can be duplicated with the help of materialized view as:
+to optimize access for target_id, this can be duplicated with the help of materialized view as:
 
 ```sql
       CREATE TABLE IF NOT EXISTS work_item_label_links
@@ -342,7 +342,7 @@ This will work as a delete cascade for the row in the downstream table based on 
 
 #### 5. Query Interface Options
 
-**Pattern**: Accessing the data via an uniform and performant Query API
+**Pattern**: Accessing the data with an uniform and performant Query API
 
 **Access Methods:**
 
