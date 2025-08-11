@@ -31,7 +31,6 @@ To contribute to Level Up, there are two things to do.
 
 First, please open an issue in the [lxp-contributions project](https://gitlab.com/gitlab-com/people-group/learning-development/lxp-contributions) using the `lxp_contribution` issue template and tag `Jamie Allen`. We will review your training request and advise on next steps.
 
-
 ## Support
 
 For questions not answered below, reach out in the #learninganddevelopment Slack channel or [open an issue](https://gitlab.com/gitlab-com/people-group/learning-development/lxp-contributions).
