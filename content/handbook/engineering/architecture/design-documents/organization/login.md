@@ -360,6 +360,8 @@ graph TD
 4. `gitlab.com/groups/my-group/-/saml/callback` → Return from SAML (existing callback maintained)
 5. `gitlab.com/dashboard` → Success
 
+Application would show button for all configured SAML applications in a Organization.
+
 ### Scenario 2: Multiple Authentication Methods
 
 ```mermaid
@@ -445,7 +447,7 @@ graph TD
 
 **Future State:** This design maintains existing OAuth callback paths to avoid breaking changes. Users will be routed appropriately after callback processing based on their organization membership.
 
-### SAML Callbacks
+### SAML Applications
 
 **Current Behavior:** SAML callbacks use group-scoped paths like `gitlab.com/groups/my-group/-/saml/callback`
 
@@ -457,6 +459,11 @@ graph TD
 - Organization-level SAML: `gitlab.com/o/org-path/-/saml/callback` (future enhancement)
 
 This ensures that callbacks remain contextually appropriate to where the SAML configuration was defined, while maintaining full backward compatibility with existing integrations.
+
+Application would show button for all configured SAML applications in a Organization:
+
+- Organization-scoped SAML application if configured.
+- Organization having many top-level groups, with multiple SAML applications.
 
 ## Technical Implementation
 
