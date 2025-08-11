@@ -28,6 +28,7 @@ Definition: A staffing agency for staff augmentation is a third-party company th
 **Key Characteristics:**
 
 **Legal employer relationship:** Agency employs the workers as employees
+
 - **Client direction:** Workers take day-to-day direction from GitLab
 - **Temporary placement:** Workers are assigned to fill specific roles or projects
 - **Full employment services:** Agency handles payroll, benefits, taxes, and HR functions
@@ -145,7 +146,6 @@ Varies by jurisdiction and agency policies
 - Manage **payroll or benefits** for individual workers
 - Exercise **disciplinary authority** over individuals
 
-
  **Independent Contractor** (option not preferred, used by exception only)
 
 **Definition:** Self-employed individuals providing services under direct contract with GitLab.
@@ -188,6 +188,7 @@ Varies by jurisdiction and agency policies
 
 - **No legal cap**, but practical risk increases over time
 - **Risk Factors with Long-term Relationships:**
+  
   - **Economic dependence** - If the contractor becomes financially dependent on GitLab (primary income source)
   - **Integration patterns** - Extended relationships can blur into employee-like arrangements
   - **Government scrutiny** - Multi-year relationships draw more attention during audits
@@ -230,7 +231,9 @@ Varies by jurisdiction and agency policies
   - Request **progress updates**
   - Approve **project milestones**
   - Require **certifications or qualifications**
+
 - **For Customer-paid partners:**
+  
   - Provide **product training** and certification
   - Set **partnership standards** and requirements
   - Offer **technical support** and resources
@@ -240,11 +243,14 @@ Varies by jurisdiction and agency policies
 **What GitLab CANNOT Do:**
 
 - **For GitLab-paid partners:**
+  
   - **Directly manage** individual consultants daily
   - Control **internal business operations**
   - Set **employment terms** for partner's staff
   - Require **exclusive relationship** (unless contracted)
+
 - **For Customer-paid partners:**
+ 
   - Control **project execution** directly
   - Direct **individual consultants**
   - Set **billing rates** to customers
