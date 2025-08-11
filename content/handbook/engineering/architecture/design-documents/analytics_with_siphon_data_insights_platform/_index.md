@@ -7,7 +7,7 @@ status: proposed
 creation-date: "2025-07-22"
 authors: [ "@arun.sori" ]
 coaches: [ "@ahegyi" ]
-dris: [ "", "" ]
+dris: [ "@nicholasklick" ]
 owning-stage: "~group::platform insights"
 participating-stages: []
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
