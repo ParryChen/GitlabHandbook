@@ -6,14 +6,14 @@ components:
     attributes:
       gl/inject-editor: true
     container:
-      image: "{{registry-root}}/gitlab-org/gitlab-build-images/staging:workspaces-handbook@sha256:8ddc021111f607f7483a3ea8148f662065096c62014ac49e44636c796302c7b9"
+      image: "{{registry-root}}/gitlab-org/gitlab-build-images/staging:workspaces-handbook@sha256:f42d59758de255496b60f542e3c444d24bd3712be4d079d23fac8ee7ebaea642"
       memoryLimit: 1524Mi
       memoryRequest: 1524Mi
 commands:
   - id: install-dependencies
     exec:
       component: workspace-container
-      commandLine: "cd /projects/handbook && mise install && npm install"
+      commandLine: "cd /projects/handbook && asdf install && npm install"
 events:
   postStart:
     - install-dependencies
