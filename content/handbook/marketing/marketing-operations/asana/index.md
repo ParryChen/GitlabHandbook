@@ -25,7 +25,6 @@ View Only licenses are available to all GitLab team members. If you would like a
 
 Due to the limited number of full-user seats we have available to us, we will be "pausing" users that have not logged in in over a month. To re-activate, you simply need to login. After you are paused for another month, you will be downgraded to "read only" and will need to request access via Lumos to re-gain your license.
 
-
 ## How to get help with Asana
 
 If you have questions, first self-service by reviewing this Handbook page, [Asana Help Center](https://help.asana.com/s/?language=en_US), and/or [Asana Academy](https://academy.asana.com/). If you cannot find a solution on your own, feel free to let us know using this [GitLab Internal Support Form](https://form.asana.com/?k=rIdwTWezTYqZhSI9vgJZsQ&d=306855239930259).
