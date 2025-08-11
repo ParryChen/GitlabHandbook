@@ -71,4 +71,3 @@ The DevEx section has internal sync demo calls scheduled for every other week. T
 People who want to demo something should add their name to the demo agenda sheet. Demos do not need to be polished or prepared in advance.
 
 Please ping in the [DevEx Slack channel](https://gitlab.enterprise.slack.com/archives/C07TWBRER7H) if you would like to be added to the invite.  
-
