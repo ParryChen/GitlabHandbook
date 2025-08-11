@@ -15,9 +15,7 @@ amazing support and service to our customers.
 There is a special point that needs to be emphasized, and that is that time off
 for any team member only serves its purpose *if that person truly takes the time
 off*. Nobody should feel pressure or the need to check Slack, email, or anything
-else associated with work during their time off. **Especially when you are taking
-time to be on holiday or to be with family or friends, please, in the timeless
-words of the snow queen, Elsa, "let it go."**
+else associated with work during their time off.
 
 ### One-time setup actions
 
