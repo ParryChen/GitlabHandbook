@@ -54,7 +54,7 @@ At GitLab, our Red Team and Blue Team have a long history of working collaborati
 We define some specific rules below, but in general we want to remember to always be kind and compassionate in our work. If something feels like it conflicts with [GitLab's values](/handbook/values), we need to re-evaluate exactly what we are doing and why we are doing it.
 
 - The Red Team will not intentionally distract or mislead SIRT using official company communication channels under the team's legitimate user accounts.
-- The Red Team will make an effort to avoid triggering on-call incidents outside of normal business hours. In general, this means not conducting attack techniques during hours when it is a weekend or holiday globally. If the goal of an operation is to specifically test out-of-hours processes, this needs to be defined and approved before the operation begins.
+- The Red Team will make an effort to avoid triggering on-call incidents outside of normal business hours. In general, this means not conducting attack techniques during hours when it is a weekend or holiday globally. If the goal of an operation is to specifically test out-of-hours processes, this needs to approved.
 - SIRT will not proactively monitor specific Red Team resources. If any alerts or standard incident response procedures lead to these resources, of course they may be investigated by SIRT. The intent of this rule is to avoid prematurely uncovering a Red Team operation in an unrealistic manner. These resources include:
   - Red Team members' laptops
   - Red Team's private projects on GitLab.com
