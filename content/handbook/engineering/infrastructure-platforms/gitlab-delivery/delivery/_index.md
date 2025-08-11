@@ -135,8 +135,6 @@ The group's main performance indicator is [**M**ean **T**ime **T**o **P**roducti
 is reaching production environment (GitLab.com).
 At the moment of writing, the target for this PI is defined in this [key result](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/107) epic.
 
-MTTP is further broken down into charts and tables at the Delivery Team Performance Indicators Sisense dashboard.
-
 ## Delivery domain ownership between Delivery teams
 
 The Delivery Group owns the tools and capabilities needed for GitLab deployments and releases. The diagram below shows the split of domain ownership between the two teams and the current release managers. Where the domain overlaps with teams outside of the Delivery Group, we focus primarily on the deployments and releases capabilities and needs.
