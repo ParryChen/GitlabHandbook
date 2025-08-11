@@ -151,7 +151,7 @@ Transform observability from a collection of tools into a **unified platform** t
 
 - Observability as a consistent product for all GitLab users
 - Faster time to detect and time to recover for incidents, software bugs, and other debugging across the platform
-- Higher availability for GitLab.com and other associated SaaS platforms because of faster time to find problems and resolve them
+- Higher availability for GitLab.com and other SaaS platforms through proactive observability that prevents issues before they occur, coupled with faster problem detection and resolution enabled by development teams' deeper understanding of a simpler observability stack."
 - Less reliance on individuals with tribal knowledge and more ownership from stage groups
 - Less frustration (all types of users) when trying to query observability components
 - Ability to answer unknown unknowns and a set of standardized methods to record observability data so that it is easily findable
@@ -248,6 +248,7 @@ This federation engine would enable both visualization and direct programmatic a
 ##### Third Party Monitoring**
 
 - Make it easier to monitor things we don't own (Cloudflare, LLMs, etc)
+- Make it possible to correlate third party services to customer features through covered experiences and user journeys.
 
 ##### Observability Stack**
 
