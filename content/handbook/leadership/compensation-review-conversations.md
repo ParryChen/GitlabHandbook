@@ -13,7 +13,6 @@ For more information for managers on the FY25 Annual Compensation Review Cycle, 
 Please make sure to review and understand the following content with regards to Compensation at GitLab:
 
 - [GitLab's Guide to Total Rewards](/handbook/total-rewards/)
-- [LevelUp Training: GitLab Total Rewards Compensation Fundamentals](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/courses/total-rewards-compensation-fundamentals-training)
 - [Compensation Calculator](https://comp-calculator.gitlab.net/users/sign_in)
 - [Annual Compensation Review Cycle](/handbook/total-rewards/compensation/compensation-review-cycle/#determining-cash-compensation-increases)
 - [Equity Refresh Program](/handbook/total-rewards/stock-options/)
