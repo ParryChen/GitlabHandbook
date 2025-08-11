@@ -1199,7 +1199,9 @@ This is where you can find messaging related to GitLab vs some of our competiors
   - Is Focus Account Person
   - Actively Working
   - PubSec, FINS, Telco, BASE or APJ
+
 If false, they will be assigned to SDR.
+
 - The rest of the leads that do not fit these parameters will be routed round-robin to the SDR team.
 - These leads should also be considered as intent data for prospecting an outbound account.
   - Take the time to research accounts for the propensity to purchase and intent signals. Could the tracked contact's hire into that account be a compelling event for you to use?
@@ -1241,6 +1243,8 @@ As part of our Gem-E pilot, we are also trialling UserGems Meeting Assistant. Th
 These people will be created as net new contacts and leads in SFDC, using the initial source `UserGems - Meeting Assistant`. They can be assigned to the existing account or opportunity that you are working on, so you can continue multi-threading the account that you are working on.
 
 ### Sales Dev Manager Resources
+
+incoming
 
 #### Sales Dev Operations Team Regional Availability
 
