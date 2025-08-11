@@ -42,7 +42,7 @@ This standard applies to all Security Division risk sources and teams responsibl
 
 Each team in Security has their own defined workflows. One of the outputs of these workflows is a risk being identified that requires action or remediation. In order to normalize risks in order to assess priority, the following steps should be completed.
 
-Once identified, the risk should be opened in a issue following the team's standard format and issue templates. The risk identifier is responsible for opening an issue in the related gitLab project. The risk identifier fills out all necessary risk information, remediation recommendations and submits the risk to the remediation owner for validation. The Risk Manager is responsible for managing the risk through the risk lifecycle. This includes linking the risk to the associated issues/epics, validating the risk with the Remediation Owner, tracking all remediation progress and updating the GitLab issue with current information and status updates. Each risk will be assigned a risk rating, which should drive the priority of remediation.
+Once identified, the risk should be opened in a issue following the team's standard format and issue templates. The risk identifier is responsible for opening an issue in the related GitLab project. The risk identifier fills out all necessary risk information, remediation recommendations and submits the risk to the remediation owner for validation. The Risk Manager is responsible for managing the risk through the risk lifecycle. This includes linking the risk to the associated issues/epics, validating the risk with the Remediation Owner, tracking all remediation progress and updating the GitLab issue with current information and status updates. Each risk will be assigned a risk rating, which should drive the priority of remediation.
 
 #### Drafting Risk Description Guidance
 
@@ -171,7 +171,7 @@ Develop detailed reccomendations/remediation plans following this structure:
 
 ```
 
-### Reccomendation Quality and Escalation
+### Recommendation Quality and Escalation
 
 To ensure recommendation issues from security teams are accurate, current, and properly managed, we leverage the [triage bot](https://gitlab.com/gitlab-org/ruby/gems/gitlab-triage) in each team's project that provides recommendations. This automated system maintains issue quality and ensures timely resolution of security recommendations across the division.
 
@@ -213,7 +213,7 @@ Policy: All recommendation issues must have realistic timelines
 
 1. **Required Labels Enforcement**
 
-Policy: All reccomendation issues must have required labels for metrics and reporting
+Policy: All recommendation issues must have required labels for metrics and reporting
 
 - Trigger: Required label is missing from issue
 - Action: Add `missing-label` label and tag assignee for action
