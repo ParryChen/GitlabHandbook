@@ -122,7 +122,7 @@ The grid itself will support 12 columns, with an unlimited number of rows. Grid 
 allowing 1–12 panels per row. The height of a panel can be between 1 row and unlimited, enabling it to span any number
 of rows as needed.
 
-Each panel, within the grid, will have a minimum height enough for padding, the title, and basic content. 
+The minimum height of each panel in the grid allows for padding, a title, and basic content.
 
 At the [medium breakpoint](https://design.gitlab.com/product-foundations/layout#breakpoints), the grid must collapse down to a singular
 column. This will move every panel to a fully vertical layout. Dropping down to a singular column will give the content of each panel the
@@ -172,9 +172,9 @@ applicable panels and visualizations.
 
 There are two types and levels of filters:
 
-- Dashboard: Global filters that apply to every panel and visualization within the dashboard. In the event that a filter does not work with a visualization,
+- **Dashboard:** Global filters that apply to every panel and visualization within the dashboard. In the event that a filter does not work with a visualization,
 then the user needs to be notified through the UI. How this notification looks is still being discussed.
-- Panel: Per-panel filters used to refine the results within the dashboard context. These filters must respect and operate within the constraints set by
+- **Panel:** Per-panel filters used to refine the results within the dashboard context. These filters must respect and operate within the constraints set by
 dashboard-level filters. For example, if a dashboard-level filter limits data to the last 7 days, panel-level filters should not allow users to select
 date ranges outside of this boundary. If a panel is limited to a particular filter range, for instance a panel which can only show a visualization of
 data over the past 24 hours, then the panel must visually indicate to the user and explain the restricted.
