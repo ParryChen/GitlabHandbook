@@ -8,15 +8,15 @@ Partner with customers and engineering to deliver seamless, fast, and reliable m
 
 ## Team Members
 
-| Name           | Role                |
-| -------------- | ------------------- |
-| Glen Miller    | Engineering Manager |
-| Jessykah Bird  | Services Engineer   |
-| Eren Acka      | Technical Architect |
-| Rachel Stahlke | Program Manager     |
-| Oliver Seldman | Program Manager     |
-| Sophia Langer  | Project Manager     |
-| Petar Prokic   | Services Engineer   |
+| Name           | Role                       |
+| -------------- | -------------------------- |
+| Glen Miller    | Engineering Manager        |
+| Jessykah Bird  | Senior Engineer            |
+| Eren Acka      | Senior Technical Architect |
+| Rachel Stahlke | Program Manager            |
+| Oliver Seldman | Program Manager            |
+| Sophia Langer  | Project Manager            |
+| Petar Prokic   | Senior Engineer            |
 
 ## Roles & Responsibilities
 
