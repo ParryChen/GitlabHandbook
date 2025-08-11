@@ -25,7 +25,7 @@ This includes log levels, file path exclusions, number of cores utilized, and th
 
 Analyzer configuration was first designed for CI-based scans, but increasingly, GitLab security
 analyzers are moving outside of pipelines. For CI-based analyzers, we have traditionally relied on exposing
-CI variables in the corresponding components and templates which are passed to each analyzer for configuring
+CI variables in the corresponding components and templates which are passed to each scanner for configuring
 the execution of a scan.
 
 There are several challenges with this approach:
@@ -67,25 +67,54 @@ sequenceDiagram
 
 ### Non-Goals
 
-Configuration Profiles are focused entirely on the way in which an analyzer executes its scan. The context by which
+Configuration Profiles are focused entirely on the way in which a scanner executes its scan. The context by which
 a scan is ran (i.e. within CI, upon registry push, upon git push, etc..) is out of scope from the initial design.
+
+## Terminology
+
+- *Analyzer* - Software that scans for vulnerabilities, as an integrated CI job. (see [glossary](https://docs.gitlab.com/user/application_security/terminology/#analyzer))
+- *Scanner* - Software that scans for vulnerabilities, as an internal component (see [glossary](https://docs.gitlab.com/user/application_security/terminology/#scanner))
+
+- *Rule modification* - changes to a single predefined rule used by a scanner; i.e. severity overrides, rule pattern augmentation
+- *Ruleset* - the collection of rules a single analyzer uses; for example "GitLab Advanced SAST's ruleset is composed of 100 rules"
+- *Rule* - A collection of patterns associated with an identifiable vulnerability. A rule has a unique identifier, severity, and metadata.
+- *Rule augmentation* - A rule whose pattern has been modified to increase specificity or scope of detection
+- *Rule exclusion* - A rule that has been disabled for a given scanner profile configuration
+- *Rule override* - A rule whose metadata properties have been overridden; i.e. a change in severity change
+
+- *Enablement* - When a scanner has been configured to run by default for a given project and detection context
+- *Enforcement* - When a scanner has been "enabled" and can only be disabled by elevated permissions
+
+### Terms to Avoid
+
+The following terms are broad, multifacted, and can lead to confusion in overlapping intent. They should be avoided without qualifies.
+
+- Configuration
+- Customization
+
+For example:
+- Prefer: "In Q1, we will support Scanner Configuration Profiles. In Q2, we will support Scanner Configuration Enforcement"
+  - Not: "In Q1, we will support Scanner Configuration"
+- Prefer: "In Q1, we will support Rule Exclusions. In Q2, we will support Rule Overrides"
+  - Not: "In Q1, we will support Rule Customization"
+
 
 ## Proposal
 
 1. Scanner configuration settings
-    1. Define JSON schema encompassing all supported analyzer configuration options
+    1. Define JSON schema encompassing all supported scanner configuration options
     1. Develop API for persisting and managing user preferences as configuration profiles (validated against schema)
     1. Develop UI for persisting and managing user preferences as configuration profiles (validated against schema)
     1. Inject chosen** configuration profile into scan contexts (starting with CI)
-    1. Update analyzers to prefer injected configuration settings, prioritizing over ENV and defaults
-    1. Update analyzers to provide `configuration` used to execute each scan
+    1. Update scanners to prefer injected configuration settings, prioritizing over ENV and defaults
+    1. Update scanners to provide `configuration` used to execute each scan
     1. Generate audit events on configuration profile changes
     1. Create both a new default and new custom role for scan configuration profile modification
 1. Scanner rule management
     1. Define data model for persisting group-level configuration profiles
         1. Associate path and value-based exclusions with configuration profiles
         1. Associate rule customization with configuration profiles
-    1. Define syncing mechanism for persisting analyzer rules to GitLab Rails
+    1. Define syncing mechanism for persisting scanner rules to GitLab Rails
 
 ### Configuration JSON schema
 
