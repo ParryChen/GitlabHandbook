@@ -75,11 +75,9 @@ The [Implicit Association Test (IAT)](https://implicit.harvard.edu/implicit/) is
 
 ### 📚 Related Resources
 
-- [DIB Examples in Promotion Packets](#) _(Link to page or section you've created)_
-- [The SPACE2 Model of Inclusion](#)
+- [DIB Examples in Promotion Packets](#)
+- [The SPACE2 Model of Inclusion](https://drive.google.com/file/d/1TZ_bkpjtUjzZGipjEfjgPhtMXBKjd194/view) - Six evidence based techniques for managing bias in oneself and others.
 - [GitLab Performance Review Guide](#)
 - [Bias in Interviewing](#)
 
 ---
-
-
