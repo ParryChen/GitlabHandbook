@@ -61,7 +61,7 @@ Other common biases include:
 - **Gender, Age, or Height Bias** – Associating leadership or competence with physical or demographic traits
 - **Cultural Assumption Bias** – Mistaking differences in style for lack of engagement
 
-See additional definitions in the [Bias Glossary](#)
+See additional definitions in the Bias Glossary - Link coming soon
 
 ---
 
@@ -77,5 +77,5 @@ The [Implicit Association Test (IAT)](https://implicit.harvard.edu/implicit/) is
 
 - DIB Examples in Promotion Packets - Link TBC
 - [The SPACE2 Model of Inclusion](https://drive.google.com/file/d/1TZ_bkpjtUjzZGipjEfjgPhtMXBKjd194/view) - Six evidence based techniques for managing bias in oneself and others.
-- [GitLab Performance Review Guide](https://handbook.gitlab.com/handbook/people-group/talent-assessment/)
+- [GitLab Performance Review Guide](/handbook/people-group/talent-assessment/)
 - [Bias in Interviewing](https://www.masterclass.com/articles/interviewer-bias)
