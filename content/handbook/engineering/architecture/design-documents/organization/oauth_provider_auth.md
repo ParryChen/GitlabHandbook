@@ -52,6 +52,7 @@ want to authenticate with the same OAuth application.
 - Designing other authentication flows, these will follow later.
 - Defining how an unauthenticated request will be routed to the correct cell, this will also follow later.
 - Addressing authorization or permission management.
+- Password flow will not be supported as it will be [deprecated](https://docs.gitlab.com/update/deprecations/#resource-owner-password-credentials-grant-is-deprecated)
 
 ### Current State
 
@@ -257,40 +258,6 @@ sequenceDiagram
 </details>
 
 <details>
-<summary>Password Flow</summary>
-
-~~~mermaid
-sequenceDiagram
-    participant Client as User/Client
-    participant Router as HTTP Router
-    participant TS as Topology Service
-    participant Cell1 as User Owning Cell
-    participant DB as Postgres
-
-    Note over Client, DB: OAuth Password Flow with Gitlab as OAuth Provider
-    Client->>Router: Request an access token with password grant type
-    Note right of Client: POST /oauth/token grant_type=password&username=...&password=...
-    Router->>Cell1: Request OAuth access token endpoint
-    rect rgb(255, 255, 153)
-        note right of Router: Routing based on username
-    end
-    Cell1->>DB: Lookup OAuth application in local DB
-    rect rgb(255, 255, 153)
-        Note left of Cell1: client_id is optional for this flow.
-    end
-    Cell1->>TS: Lookup OAuth app by client id
-    TS->>Cell1: Return application details
-    Cell1->>Cell1: Validate client
-    Cell1->>DB: Validate username and password
-    Cell1->>DB: Fetch existing Access Tokem
-    Cell1->>Cell1: Create token with reference to user and optionally, application
-    Cell1->>DB: Store tokens in `oauth_access_tokens` table
-    Cell1->>Client: Return tokens
-~~~
-
-</details>
-
-<details>
 <summary>Client Credentials Flow</summary>
 
 ~~~mermaid
@@ -298,7 +265,7 @@ sequenceDiagram
     participant Client as User/Client
     participant Router as HTTP Router
     participant TS as Topology Service
-    participant Cell1 as User Owning Cell
+    participant Cell1 as Application Owning Cell
     participant DB as Postgres
 
     Note over Client, DB: OAuth Client Credentials Flow with Gitlab as OAuth Provider
@@ -306,7 +273,7 @@ sequenceDiagram
     Note right of Client: POST /oauth/token grant_type=client_credentials<br/>&client_id=...&client_secret=...&organization_id=...
     Router->>Cell1: Request OAuth access token endpoint
     rect rgb(255, 255, 153)
-        note right of Router: Routing based on client_id or organization_id
+        note right of Router: Routing based on client_id
     end
     Cell1->>DB: Lookup OAuth application in local DB
     Cell1->>DB: Validate client credentials
@@ -318,7 +285,98 @@ sequenceDiagram
 
 </details>
 
+<details>
+<summary>Device Authorization Grant Flow</summary>
+
+~~~mermaid
+sequenceDiagram
+    participant Client as Device
+    participant Browser as User/Browser
+    participant Router as HTTP Router
+    participant TS as Topology Service
+    participant Cell0 as Application Owning Cell
+    participant Cell1 as User Owning Cell
+    participant DB as Postgres
+
+    Note over Client, DB: OAuth 2.0 Device Authorization Grant Flow - GitLab as the OAuth Provider (Realm wide Application)
+    Client->>Router: Request device authorization
+    Note right of Client: POST /oauth/authorize_device?<br/>client_id=client_123<br/>&scope=api
+    Router->>Cell0: Request OAuth device authorization endpoint
+    rect rgb(255, 255, 153)
+        note right of Router: Routing based on client id
+    end
+    Cell0->>DB: Lookup OAuth application and device grant
+    Cell0->>Cell0: Validate OAuth Request parameters
+    Cell0->>DB: Store device credentials in oauth_device_grants
+    Cell0->>Router: Return device authorization response
+    rect rgb(255, 255, 153)
+        note left of Cell0: Add client id to verification URI
+    end
+    Router->>Client: Return device authorization response
+
+    Client->>Browser: Display user instructions
+    Note right of Client: "To authorize this device:<br/>1. Go to: /oauth/device<br/>2. Enter code: BDWD-HQPK"
+    Client->>Client: Start polling for authorization
+
+    Note over Browser, DB: User is already logged into Gitlab
+    Browser->>Router: Navigate to verification URI
+    Note right of Browser: /oauth/device?client_id=client_123
+    Router->>Cell1: Request device verification page
+    rect rgb(255, 255, 153)
+        note right of Router: Routing based on user session cookie
+    end
+    Cell1->>Router: Return Consent page content
+    Router->>Browser: Render Gitlab OAuth Consent page
+    Browser->>Router: Grant permissions to Gitlab
+    Note right of Browser: POST /oauth/device/confirm?<br/>client_id=client_123&user_code=BDWD-HQPK
+    Router->>Cell1: Submit request with granted permissions
+    rect rgb(255, 255, 153)
+        note right of Router : Routing based on user session cookie
+    end
+    Cell1->>DB: Lookup OAuth device grant in local DB
+    Cell1->>TS: Lookup OAuth device grant by client id
+    TS->>Cell1: Return device grant details
+    rect rgb(255, 255, 153)
+        note right of TS : Device grants also need to be published to TS
+    end
+    Cell1->>DB: Store OAuth device grant in local DB
+    Cell1->>TS: Delete OAuth device grant by id
+    Cell1->>Router: Return device verification page with user code input field
+    Router->>Browser: Render device verification page
+    Browser->>Router: Enter user code
+    Router->>Cell1: Submit user code
+    rect rgb(255, 255, 153)
+        note right of Router: Routing based on user session cookie
+    end
+    Cell1->>DB: Lookup OAuth device grant
+    Cell1->>DB: Update OAuth device grant with user_id and set user_code to `null`
+    Note over Client, DB: Device polling for authorization
+    Client->>Router: Request OAuth token with device code
+    Note right of Client: POST /oauth/token?<br/>grant_type=urn:ietf:params:oauth:grant-type:device_code<br/>&client_id=client_123&device_code=e71e3cf...
+    rect rgb(255, 255, 153)
+        note right of Router: How do we route this to the user owning cell?
+    end
+    Router->>Cell1: Request OAuth token with device code
+    Cell1->>DB: Lookup OAuth application in local DB
+    Cell1->>TS: Lookup OAuth application by client id
+    TS->>Cell1: Return application details
+    Cell1->>DB: Lookup OAuth device grant in local DB
+    Cell1->>DB: Lookup existing OAuth access token
+    Cell1->>DB: Delete OAuth device grant
+    Cell1->>DB: Store OAuth access token
+    Cell1->>Router: Return tokens
+    Router->>Client: Return tokens
+~~~
+
+</details>
+
 ### Open Questions
 
+The following questions will be addressed later:
+
+- When a user who is not yet logged in to GitLab uses GitLab as the OAuth provider, the request will be partially
+handled by the application owning cell before being transferred to the user owning cell. At this point, we also need to
+transfer the original OAuth request parameters from one cell to the other. This is also a problem for flows where Gitlab
+is the OAuth Client. 
 - How do we propagate the deletion of a realm-level OAuth application to the individual cells so that they can clean up
 the associated authorization grants and tokens?
