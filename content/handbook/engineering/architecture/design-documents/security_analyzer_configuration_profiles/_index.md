@@ -75,15 +75,16 @@ a scan is ran (i.e. within CI, upon registry push, upon git push, etc..) is out 
 - *Analyzer* - Software that scans for vulnerabilities, as an integrated CI job. (see [glossary](https://docs.gitlab.com/user/application_security/terminology/#analyzer))
 - *Scanner* - Software that scans for vulnerabilities, as an internal component (see [glossary](https://docs.gitlab.com/user/application_security/terminology/#scanner))
 
-- *Rule modification* - changes to a single predefined rule used by a scanner; i.e. severity overrides, rule pattern augmentation
-- *Ruleset* - the collection of rules a single analyzer uses; for example "GitLab Advanced SAST's ruleset is composed of 100 rules"
-- *Rule* - A collection of patterns associated with an identifiable vulnerability. A rule has a unique identifier, severity, and metadata.
+- *Rule modification* - changes to a single predefined rule used by a scanner; i.e. severity overrides or rule pattern augmentation
+- *Ruleset* - the collection of rules a single scanner uses; for example "GitLab Advanced SAST's ruleset is composed of 100 rules"
+- *Rule* - A collection of patterns associated with an identifiable vulnerability. A rule has a unique identifier and metadata (i.e. severity).
 - *Rule augmentation* - A rule whose pattern has been modified to increase specificity or scope of detection
 - *Rule exclusion* - A rule that has been disabled for a given scanner profile configuration
 - *Rule override* - A rule whose metadata properties have been overridden; i.e. a change in severity change
 
 - *Enablement* - When a scanner has been configured to run by default for a given project and detection context
 - *Enforcement* - When a scanner has been "enabled" and can only be disabled by elevated permissions
+- *Execution* - When a scan has been triggered for a given scanner
 
 ### Terms to Avoid
 
@@ -93,11 +94,11 @@ The following terms are broad, multifacted, and can lead to confusion in overlap
 - Customization
 
 For example:
+
 - Prefer: "In Q1, we will support Scanner Configuration Profiles. In Q2, we will support Scanner Configuration Enforcement"
   - Not: "In Q1, we will support Scanner Configuration"
 - Prefer: "In Q1, we will support Rule Exclusions. In Q2, we will support Rule Overrides"
   - Not: "In Q1, we will support Rule Customization"
-
 
 ## Proposal
 
