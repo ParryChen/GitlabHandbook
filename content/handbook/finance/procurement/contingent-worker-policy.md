@@ -28,6 +28,7 @@ Definition: A staffing agency for staff augmentation is a third-party company th
 **Key Characteristics:**
 
 **Legal employer relationship:** Agency employs the workers as employees
+
 - **Client direction:** Workers take day-to-day direction from GitLab
 - **Temporary placement:** Workers are assigned to fill specific roles or projects
 - **Full employment services:** Agency handles payroll, benefits, taxes, and HR functions
