@@ -57,7 +57,7 @@ and [Display if a user has Duo Pro seat assigned in Admin page](https://gitlab.c
 
 ## How to check if a customer has a valid GitLab Duo Pro trial
 
-When a customer follows [these steps to start a GitLab Duo Pro trial](https://docs.gitlab.com/subscriptions/subscription-add-ons/#gitlab-duo-pro-and-enterprise), they get a 60 day trial for a maximum of 50 seats by default.
+When a customer follows [these steps to start a GitLab Duo Pro trial](https://docs.gitlab.com/subscriptions/gitlab_duo_trials/), they get a 60 day trial for a maximum of 50 seats by default.
 
 ### Self-Managed Duo Pro trials
 
