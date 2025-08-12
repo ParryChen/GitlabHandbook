@@ -43,23 +43,23 @@ Not all Fulfillment features are available at the time for all types of customer
 | GitLab for Education, Open Source and Startups Customers | No | No | No | No |
 | Free Tier Users | No | No | No | No |
 
-## Trials availability matrix
+## GitLab Trials: availability and provisioning
 
 ### Self-serve trials
 
-| Trial | Deployment type | Duration | Restrictions | Extensions |
-| ------------------- | --------------- | -------- | ------------ | ---------- |
-| Premium (including Duo Core) | SM (online cloud licensing) | Not offered today | NA | NA |
-| Ultimate (including Duo Core) | SM (online cloud licensing) | Not offered today | NA | NA |
-| Ultimate (excluding Duo Core)| SM (legacy license) | 30 days | Free, Premium customers, 100 users | Not possible, requires a new $0 quote |
-| Premium with Duo Pro | SM (online cloud licensing) | 30 days | Premium customers only, 100 users | Not possible, requires a new $0 quote |
-| Premium with Duo Enterprise | SM (online cloud licensing) | Not offered today | NA | NA |
-| Ultimate with Duo Enterprise | SM (online cloud licensing) | 60 days | Premium and Ultimate customers only, 100 users | Not possible, requires a new $0 quote |
-| Premium (including Duo Core) | .Com | Not offered today | NA | NA |
-| Ultimate (including Duo Core) | .Com | 30 days | Free, Premium and Ultimate customers | Possible via Support team Internal request |
-| Premium with Duo Enterprise | .Com | Not offered today | NA | NA |
-| Ultimate with Duo Enterprise | .Com | 30 days for free and 60 days for Premium and Ultimate customers | Free EE, Premium and Ultimate customers | Possible via Support team Internal request |
-| Ultimate with Duo Enterprise | Dedicated | Not offered publicly but existing Self-managed forms support a self serve trial | Ultimate dedicated commercial customers, Not possible for Dedicated PubSec customers | Not possible, requires a new $0 quote |
+| Base plan | Add on | Deployment and license type | Duration | Restrictions | Extensions | provisioning workflow |
+| ---------- | -------- | --------------- | -------- | ------------ | ---------- | --------- |
+| Premium or ultimate (including Duo Core) | None | SM (online cloud licensing) | Not offered today | NA | NA | NA | 
+| Ultimate (excluding Duo Core)| None | SM (legacy license) | 30 days | Free, Premium customers, 100 users | Not possible, requires a new $0 quote | User fills the form and marketo issues the legacy license that is generated from CDot |
+| Premium | Duo Pro | SM (online cloud licensing) | 60 days | Premium customers only, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Pro access based on existing cloud license | 
+| Premium | Duo Enterprise | SM (online cloud licensing) | Not offered today | NA | NA | NA |
+| Ultimate | Duo Pro | SM (online cloud licensing) | Not offered today | NA | NA | NA |
+| Ultimate | Duo Enterprise | SM (online cloud licensing) | 60 days | Active subscription required, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Enterprise access based on existing cloud license |
+| Premium (including Duo Core)| NA | .Com | Not offered today | NA | NA |
+| Ultimate (including Duo Core) | NA | .Com | 30 days | Free, Premium and Ultimate customers | Possible via Support team Internal request | User can start trial from namespace or marketing landing page |
+| Premium | Duo Enterprise | .Com | Not offered today | NA | NA | NA |
+| Ultimate | Duo Enterprise | .Com | 30 days for free namespaces and 60 days for Premium and Ultimate customers | Free EE, Premium and Ultimate customers | Possible via Support team Internal request | User can start trial from namespace or marketing landing page |
+| Ultimate | Duo Enterprise | Dedicated | Not offered publicly but existing Self-managed forms support a self serve trial | Ultimate dedicated commercial customers, Not possible for Dedicated PubSec customers | Not possible, requires a new $0 quote | NA |
 
 **Eligibility criteria for Self serve trials:**
 
