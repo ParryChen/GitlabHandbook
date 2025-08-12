@@ -173,8 +173,6 @@ To determine whether an issue or task is suitable to be deemed `ready for develo
 4. Relevant resources such as designs, documents, and external links are attached.
 5. Cross-functional dependencies are described; such as needing to ask for Technical Writing assistance.
 6. Documentation that needs to be updated or added is linked.
-7. In case of feature development, a weight has been added and confirmed with at least one other engineer (preferably a domain expert).
-   - In case an item is weighed as `4` or above, domain expert can provide guidance on breaking down this issue into separate issues (or tasks).
 
 > During the process of populating an Issue or Task for engineering work, we will probably need to ask questions for extra clarity or to help prevent us from making assumptions. We may also feel we don't have enough information to be able to properly break down work into suitably sized chunks. Consider [a spike](#consider-a-spike) where the path forward is not clear.
 
