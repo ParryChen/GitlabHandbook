@@ -5,7 +5,7 @@ description: "Information and processes related to Sustainability and ESG"
 
 ## Quick links
 
-* To learn more about Sustainability at GitLab, please take our ESG Training course available on [LevelUp](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/esg-training) and in the [Handbook](/handbook/legal/esg/esg-training/)
+* To learn more about Sustainability at GitLab, please take our ESG Training course available on [LevelUp](https://levelup.edcast.com/insights/ECL-627ad07b-b21d-4044-a109-34b12e711988) and in the [Handbook](/handbook/legal/esg/esg-training/)
 * Join the [#sustainability-esg](https://gitlab.enterprise.slack.com/archives/CPWSJBCDP) Slack channel to follow along for updates, ask questions and provide feedback
 * Customer asking ESG-related questions? Follow the steps outlined in the [Requesting Support with Customer ESG Questions](#requesting-support-with-customer-esg-questions) section below
 * [Sustainability Programs](#esg--sustainability-programs)
@@ -55,7 +55,6 @@ The purpose of the advisory committee is to create cross-functional alignment on
 * Brian Robins (Egroup)
 * Stacy Cline (ESG)
 * Kim Buncle (ESG)
-* Kelsey Turcotte (Investor Relations)
 * Lisa Boughner (Communications)
 * Amie Bright (Marketing)
 * Billy Stallings (Marketing)
@@ -116,6 +115,16 @@ Our sustainable procurement program includes the following initiatives:
 * Provide resources and training to team members responsible for supplier selection on our new expectations of suppliers, aligned with applicable laws.
 
 We look forward to sharing updates on this new initiative.
+
+#### GreenDevOps
+
+The Green DevOps Working Group at GitLab aims to embed sustainability throughout the software development lifecycle to reduce environmental impact while unlocking operational and business value. 
+
+Its core objectives include lowering carbon emissions and energy use, integrating green practices into business processes, enhancing customer capabilities to meet regulatory and sustainability goals, and positioning GitLab as a leader in sustainable DevOps and green software.
+
+Workstreams address areas such as cloud sustainability, CI/CD energy consumption tracking and reduction, community innovation and engagement, sustainable AI and procurement, and reporting. Each workstream is led by the Sustainability team and the relevant functional team member. 
+
+Customers who are interested in providing insights and feedback on sustainability features are encouraged to contact the Sustainability Team at esg@gitlab.com for more information.
 
 ### GiveLab
 
