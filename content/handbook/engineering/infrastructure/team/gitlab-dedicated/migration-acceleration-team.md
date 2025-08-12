@@ -12,7 +12,7 @@ Partner with customers and engineering to deliver seamless, fast, and reliable m
 | -------------- | -------------------------- |
 | Glen Miller    | Engineering Manager        |
 | Jessykah Bird  | Senior Engineer            |
-| Eren Acka      | Senior Technical Architect |
+| Eren Akca      | Senior Technical Architect |
 | Rachel Stahlke | Program Manager            |
 | Oliver Seldman | Program Manager            |
 | Sophia Langer  | Project Manager            |
