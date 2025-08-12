@@ -11,7 +11,7 @@ This will allow everyone to gain more knowledge regarding the various GitLab int
 
 ## Current objectives
 
-- Collaborate on tickets related to the various GitLab Integrations we have [listed here](https://about.gitlab.com/direction/create/import/).
+- Collaborate on tickets related to the various GitLab Integrations we have. 
 - Gain and share knowledge
 - Documentation updates
 
