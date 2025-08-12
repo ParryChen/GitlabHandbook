@@ -26,18 +26,28 @@ GitLab, by its remote-only nature, is not easily affected by typical causes of b
 
 In case of an all-remote company like GitLab, it is sufficient to have simple contingency plans in the form of service-level agreements with companies that host our data and services. The advantage of an all-remote workforce like GitLab is that if there are clusters of people or systems that are unavailable, the rest of the company will continue to operate normally. By nature of GitLab’s structure as a fully remote company, the Incident Response Process encompasses the bulk of our Business Continuity Plan. More information regarding Incident Response and its relationship with Business Continuity can be found [here](https://handbook.gitlab.com/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan/).
 
-### What triggers the Business Continuity Plan
-
-For a business continuity plan to be effective, it needs to be triggered as soon as possible; too early or late can reduce its efficacy. Key decision points to consider when a BCP has to be triggered or invoked are given below:
-
-- When an incident turns into an event like a disaster, breach, or something which classifies as a [Severity 1](/handbook/security/engaging-with-security/#severity-and-priority-labels-on-security-issues)
-- When the estimated time of resolution for a potential breach is greater than the normal estimated time for regular [security incidents](/handbook/security/security-operations/sirt/sec-incident-response/)
-- When the recovery of an incident is uncertain, a decision must be made to invoke the business continuity plan if the disruption cannot be resolved within the specified [incident recovery timelines](/handbook/security/security-operations/sirt/sec-incident-response/)
-- When resolution of an incident with critical customers, depending on their service-level agreements is delayed, then the BC plan must be triggered
-
 ### Escalations
 
 Procedures can be found [here](/handbook/security/security-operations/sirt/sec-incident-response/#internal-engagement--escalation-for-high-severity-incidents) in the event that an incident needs to be escalated within GitLab. SIRT maintains an [on-call schedule](https://handbook.gitlab.com/handbook/security/security-operations/sirt/engaging-security-on-call/) to ensure ongoing coverage and cross-training for incident response procedures.
+
+### What triggers the Business Continuity Plan
+
+The Business Continuity Plan is triggered during [SIRT's Incident Response Procedures]((/handbook/security/security-operations/sirt/sec-incident-response/) immeditately following declaration of a Security Incident.
+
+Upon activation, Security Risk will create a private Slack channel for the incident and add the relevant stakeholders as defined below.
+
+#### Engagement message template:
+
+> GitLab's Business Continuity Plan has been invoked in response to a SIRT incident. Stakeholders tagged below should review incident details to determine whether action is necessary to limit and respond to any impacts.
+> _Tag stakeholders by following the decision matrix below_ 
+
+| Business Impact | Handbook Page | Slack Channel |
+| --- | --- | --- |
+| Is there a financial impact? | [Handbook Page](https://handbook.gitlab.com/handbook/finance/) | #finance | 
+| Is there a personnel impact? | [Handbook Page](https://handbook.gitlab.com/handbook/people-group/people-ops-tech-analytics/) | #peopleops-eng |
+| Is there an infrastructure impact? | [Handbook Page](https://handbook.gitlab.com/handbook/engineering/infrastructure/) | #infrastructure-lounge |
+| Is there a legal impact? | [Handbook Page](https://handbook.gitlab.com/handbook/legal/) | #legal | 
+| Is there a system impact | N/A - [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) ownership | N/A - Tech Stack technical_owner | 
 
 ### Vendor communication and service restoration plan
 
@@ -99,17 +109,6 @@ Some testing scenarios that can be performed, are given below:
 
 This plan is reviewed and updated annually and after significant organizational changes.
 
-## Emergency Contacts
-
-Please see the handbook pages linked below for guidance on engaging key teams.
-
-People Ops: https://handbook.gitlab.com/handbook/people-group/people-ops-tech-analytics/
-Finance: https://handbook.gitlab.com/handbook/finance/
-Infrastructure: https://handbook.gitlab.com/handbook/engineering/infrastructure/
-Legal & Corporate Affairs: https://handbook.gitlab.com/handbook/legal/
-Security Risk: https://handbook.gitlab.com/handbook/security/security-assurance/security-risk/
-SIRT: https://handbook.gitlab.com/handbook/security/security-operations/sirt/
-
 ## Exceptions
 
 Exceptions to this procedure will be tracked as per the [Information Security Policy Exception Management Process](/handbook/security/controlled-document-procedure/#exceptions).
@@ -118,3 +117,5 @@ Exceptions to this procedure will be tracked as per the [Information Security Po
 
 - [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/)
 - [Disaster Recovery Plan (DRP)](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/library/disaster-recovery/index.md)
+- [Security Risk Team](https://handbook.gitlab.com/handbook/security/security-assurance/security-risk/)
+- [SIRT](https://handbook.gitlab.com/handbook/security/security-operations/sirt/)
