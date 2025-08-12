@@ -415,7 +415,6 @@ Since Tableau is our primary visualization tool, all EDW models should be design
 
 1. Models should use the standard prefixes (`mart_`, `rpt_`, `fct_`, `dim_`) to reflect their purpose and EDW layer. Because Tableau workbooks break when table names change, it’s important to choose stable names from the start
 2. Migrations should be coordinated with stakeholders, scheduled outside of high-usage periods (such as month or quarter end), and followed by testing of all dependent reports. In some cases, a phased rollout with both old and new versions available in parallel can reduce risk. This can be achieved by creating a view with the original name pointing to the new table and using dbt’s `alias` feature to keep the exposed name stable while changing the underlying model or location (example [MR](https://gitlab.com/gitlab-data/analytics/-/merge_requests/12533)).
-3. Review model placement periodically to ensure it aligns with the EDW architecture. Models that are used for ongoing reporting should be migrated to the appropriate production schema, and models should be relocated as business needs evolve.
 
 ### Naming Standards
 
