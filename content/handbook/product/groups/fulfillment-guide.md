@@ -55,7 +55,7 @@ Not all Fulfillment features are available at the time for all types of customer
 | Premium | Duo Enterprise | SM (online cloud licensing) | Not offered today | NA | NA | NA |
 | Ultimate | Duo Pro | SM (online cloud licensing) | Not offered today | NA | NA | NA |
 | Ultimate | Duo Enterprise | SM (online cloud licensing) | 60 days | Active subscription required, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Enterprise access based on existing cloud license |
-| Premium (including Duo Core)| NA | .Com | Not offered today | NA | NA |
+| Premium (including Duo Core)| NA | .Com | Not offered today | NA | NA | NA |
 | Ultimate (including Duo Core) | NA | .Com | 30 days | Free, Premium and Ultimate customers | Possible via Support team Internal request | User can start trial from namespace or marketing landing page |
 | Premium | Duo Enterprise | .Com | Not offered today | NA | NA | NA |
 | Ultimate | Duo Enterprise | .Com | 30 days for free namespaces and 60 days for Premium and Ultimate customers | Free EE, Premium and Ultimate customers | Possible via Support team Internal request | User can start trial from namespace or marketing landing page |
@@ -131,7 +131,7 @@ The process of creating the temporary renewal extension from SFDC is also descri
 1. Temporary Renewal Extension form will load, and display the related OpportunityID and ZuoraSubscriptionID.
 1. Select `Reason` from the drop down, specify number of `Users` for the license, add optional `Notes`, then click `Next`.
    1. If creating a temporary renewal extension for SaaS subscription, the number of `Users` is irrelevant - extension will be created for the same number of users as the current subscription.
-1. Once the extension is created, you will see a success message. Otherwise, you will see an [error message](add-link).
+1. Once the extension is created, you will see a success message. Otherwise, you will see an error message.
 1. Several updates happen for a successfully created temporary extension:
    1. Several fields on the SFDC Renewal Opportunity are updated:
       1. `Temporary License Extension End Date` is updated with a date (equal to subscription end date + 21 days).
@@ -577,7 +577,7 @@ Currently a customer can only have one billing account membership.
 
 #### Add a new billing account membership
 
-Adding a new billing account membership between a customer and a billing account results in the customer becoming a [subscription management contact](/handbook/support/license-and-renewals/workflows/customersdot/associating_purchases/#add-subscription-management-contact-workflow).
+Adding a new billing account membership between a customer and a billing account results in the customer becoming a [subscription management contact](/handbook/support/license-and-renewals/workflows/customersdot/associating_purchases).
 
 1. Navigate to the `Billing account memberships` section.
 1. Select the `+ Add new` action.
@@ -871,7 +871,7 @@ If a bug is discovered that impacts Fulfillment, including provisioning, purchas
 **Reporting the issue**
 
 1. Open a new [Fulfillment Meta bug intake issue](https://gitlab.com/gitlab-org/fulfillment-meta/-/issues/new) (select the bug_intake template) outlining what is known about the bug.
-   1. Tag [Fulfillment Product Management](/handbook/engineering/development/fulfillment/#fulfillment-product-management) by mentioning the `@fulfillment-group/leadership/fulfillment-pm` group.
+   1. Tag [Fulfillment Product Management](/handbook/engineering/development/fulfillment/) by mentioning the `@fulfillment-group/leadership/fulfillment-pm` group.
    1. Assign the issue to `ofernandez2` for review and action.
 1. Post the link to the issue on Slack in #s_fulfillment and in #business-fulfillment-sync for broad awareness and review.
 
@@ -1031,7 +1031,7 @@ Any proposed changes to the roadmap will be first communicated to cross-function
 
 If you have an urgent Fulfillment need that is not being prioritized by Fulfillment's regular prioritization process due to competing priorities, and it is both important and urgent, please work with your division's leadership for escalation. The first step can be an async discussion involving Fulfillment leadership (as of now include [ofernandez2](https://gitlab.com/ofernandez2)). Situations in which competing company-priority projects would need to be reprioritized to accommodate your request may require escalation to GitLab's [e-group](/handbook/company/structure/#executives).
 
-Team members in our Sales and Customer Success groups should escalate first via the [Top ARR Drivers meeting](/handbook/product/product-processes/#top-arr-drivers) for cross-team leadership visibility and prioritization. Simply add your item to the list of asks (link in the meeting agenda) for discussion.
+Team members in our Sales and Customer Success groups should escalate first via the [Top ARR Drivers meeting](/handbook/product/product-processes/) for cross-team leadership visibility and prioritization. Simply add your item to the list of asks (link in the meeting agenda) for discussion.
 
 #### Fulfillment OKR processes
 
