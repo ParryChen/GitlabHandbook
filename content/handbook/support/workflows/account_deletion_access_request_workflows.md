@@ -507,7 +507,7 @@ If you're ever unsure if a particular scenario requires escalating, reach out to
 A user can additionally request that their GitLab forum account be deleted if the request comes from the Personal Data Request form. We can only delete users from the GitLab forum and have no control over the Discourse platform. To delete a forum user:
 
 1. Ask the user for their user profile link, their forum username, and email address. The email address they are submitting from must match that of the username and they must have responded at least once.
-1. Tag one of the [forum admins ](https://forum.gitlab.com/about) in an internal comment on the issue and ask them to delete the user and relevant posts.
+1. Tag one of the [forum admins](https://forum.gitlab.com/about) in an internal comment on the issue and ask them to delete the user and relevant posts.
 1. Comment back that the user has been removed.
 1. Apply the label `~deletion request::complied` to the issue.
 
