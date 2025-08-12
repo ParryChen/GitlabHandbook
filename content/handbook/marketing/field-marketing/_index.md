@@ -84,7 +84,7 @@ The SLA for executive meetings is at least 120 in advance of the conference star
 
 #### Executive meetings at conferences run by Corporate Events
 
-This occurs when the Corporate Events team sponsors a large conference and requests that Regional Marketing manage scheduling executive meetings during the event, in a separate meeting room. The Marketing Operations team will set up the conference Marketo program and SFDC campaign, as well as the executive meetings Marketo program and SFDC campaign. Executive meetings does not have its own campaign type and is categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the conference progression statuses should be utilized. The overall conference is owned by the Corporate Events team, but Marketing Ops will set up the executive meetings as owned by Regional Marketing.
+This occurs when the Corporate Events team sponsors a large conference and requests that Regional Marketing manage scheduling the executive meetings during the event (in a separate meeting room). The Marketing Operations team will set up the main conference Marketo program and SFDC campaign for the Corporate Events team. The FMC will set up the executive meetings Marketo program and SFDC campaign. The FMC will then nest the Marketo program in the folder that was created by Marketing Ops, and add the SFDC campaign as a child campaign to the parent campaign created by Marketing Ops. Executive meetings do not have their own campaign type and they are categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the FMC will make sure the conference campaign type is indicated in Allocadia and the FMM will utilize the conference progression statuses for the lead list. The overall conference is owned by the Corporate Events team, but Regional Marketing owns the executive meetings.
 
 #### Executive meetings at conferences run by Regional Marketing
 
@@ -474,21 +474,25 @@ If a registrant is having issues registering for an event on a GitLab landing pa
 - If they have not already, have them try registering utilizing Chrome.
 - Have them try registering using Incognito Mode.
 
-## Owned Tactics that Involve Collecting Addresses
+## Tactics that Involve Customer PII
 
 There are times that Field Marketing will run campaigns that involve building a landing page in Marketo in order to collect addresses for shipping swag. Examples of these instances are a 5k run, GitLab-hosted tasting event, direct mail campaigns, etc. When collecting addresses, please follow the below instructions for ensuring PII compliancy.
 
-## Landing Page Verbiage
+### Landing Page Verbiage
 
 When collecting addresses on our Marketo landing pages, make sure to always include the following verbiage on the page - `By giving us your address, you are giving us permission to mail items to your home or office. We will not use this data for any other purposes.`
 
-## Pulling Addresses for Swag Sends
+### Pulling Addresses for Swag Sends
 
 Please note that due to PII compliancy, addresses collected in Marketo landing pages are not synced to SFDC. As a result, Marketing Ops support is required to pull the address list from Marketo (Field Marketing does not have this level of access in Marketo).
 
-## Removing PII from Marketo
+### Removing PII from Marketo
 
 Once the report is downloaded (or the event/tactic has ended and all swag has been sent), Marketing Ops will then also delete the PII information directly in Marketo. To request this support, please review [this page](/handbook/marketing/marketing-operations/marketo/#list-exports) and open an [export request issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=export_request) to specify when a list pull and PII deletion is needed. Also remember to delete PII from any order spreadsheets once swag has shipped.
+
+### PII Compliancy Timeline
+
+Please remember to delete all customer PII within 90 days of an event (inlcuding lead list spreadsheets).
 
 ## Field Marketing Swag
 
