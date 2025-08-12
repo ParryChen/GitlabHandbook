@@ -25,12 +25,14 @@ Each security department may host 1 individual at a time.  Availability of each 
 ## Shadow Program Time Commitment and Structure 
 
 The time commitment for the Shadow program is 4-6 weeks for 2-4 hours per week. The Shadow mentor will be responsible for:
+
 - Developing a shadow agenda
 - Determining specific topics to be covered during the shadow experience
 - Selecting appropriate activities and meetings for the partcipant to participate in
 - Providing guidance and answering questions throughout the program
 
-While each partcipating department will have a customized agenda, all participats will: 
+While each partcipating department will have a customized agenda, all participats will:
+
 - Program Support: Spend dedicated time to shadowing one key program/project in the host department
 - Team Engagement: Attend weekly team sync meetings with host function
 - 1:1 Connections: Attend weekly check-ins with assigned mentor
@@ -49,6 +51,7 @@ While each partcipating department will have a customized agenda, all participat
 Cohorts will kick off on the below dates. Applications will open up via LevelUp two weeks prior to the cohort launching. Cohort launches are dependent upon department capacity to host a shadow participant.
 
 Shadow Program Launch Dates
+
 - Q2 Cohort - In Progress 
 - Q3 Cohort - Applications Open: 2025-10-05, Cohort Launches: 2025-10-19
 - Q4 Cohort - Applications Open: 2026-01-11, Cohort Launches: 2026-01-25
