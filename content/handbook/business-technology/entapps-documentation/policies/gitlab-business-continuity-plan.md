@@ -24,11 +24,11 @@ GitLab, by its remote-only nature, is not easily affected by typical causes of b
 
 ### BCP for Remote Workers
 
-In case of an all-remote company like GitLab, it is sufficient to have simple contingency plans in the form of service-level agreements with companies that host our data and services. The advantage of an all-remote workforce like GitLab is that if there are clusters of people or systems that are unavailable, the rest of the company will continue to operate normally. By nature of GitLab’s structure as a fully remote company, the Incident Response Process encompasses the bulk of our Business Continuity Plan. More information regarding Incident Response and its relationship with Business Continuity can be found [here](https://handbook.gitlab.com/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan/).
+In case of an all-remote company like GitLab, it is sufficient to have simple contingency plans in the form of service-level agreements with companies that host our data and services. The advantage of an all-remote workforce like GitLab is that if there are clusters of people or systems that are unavailable, the rest of the company will continue to operate normally. By nature of GitLab’s structure as a fully remote company, the Incident Response Process encompasses the bulk of our Business Continuity Plan. More information regarding Incident Response and its relationship with Business Continuity can be found [here](/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan/).
 
 ### Escalations
 
-Procedures can be found [here](/handbook/security/security-operations/sirt/sec-incident-response/#internal-engagement--escalation-for-high-severity-incidents) in the event that an incident needs to be escalated within GitLab. SIRT maintains an [on-call schedule](https://handbook.gitlab.com/handbook/security/security-operations/sirt/engaging-security-on-call/) to ensure ongoing coverage and cross-training for incident response procedures.
+Procedures can be found [here](/handbook/security/security-operations/sirt/sec-incident-response/#internal-engagement--escalation-for-high-severity-incidents) in the event that an incident needs to be escalated within GitLab. SIRT maintains an [on-call schedule](/handbook/security/security-operations/sirt/engaging-security-on-call/) to ensure ongoing coverage and cross-training for incident response procedures.
 
 ### What triggers the Business Continuity Plan
 
@@ -36,18 +36,18 @@ The Business Continuity Plan is triggered during [SIRT's Incident Response Proce
 
 Upon activation, Security Risk will create a private Slack channel for the incident and add the relevant stakeholders as defined below.
 
-#### Engagement message template:
+#### Engagement message template
 
 > GitLab's Business Continuity Plan has been invoked in response to a SIRT incident. Stakeholders tagged below should review incident details to determine whether action is necessary to limit and respond to any impacts.
 > _Tag stakeholders by following the decision matrix below_ 
 
 | Business Impact | Handbook Page | Slack Channel |
 | --- | --- | --- |
-| Is there a financial impact? | [Handbook Page](https://handbook.gitlab.com/handbook/finance/) | #finance | 
-| Is there a personnel impact? | [Handbook Page](https://handbook.gitlab.com/handbook/people-group/people-ops-tech-analytics/) | #peopleops-eng |
-| Is there an infrastructure impact? | [Handbook Page](https://handbook.gitlab.com/handbook/engineering/infrastructure/) | #infrastructure-lounge |
-| Is there a legal impact? | [Handbook Page](https://handbook.gitlab.com/handbook/legal/) | #legal | 
-| Is there a system impact | N/A - [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) ownership | N/A - Tech Stack technical_owner | 
+| Is there a financial impact? | [Handbook Page](/handbook/finance/) | #finance | 
+| Is there a personnel impact? | [Handbook Page](/handbook/people-group/people-ops-tech-analytics/) | #peopleops-eng |
+| Is there an infrastructure impact? | [Handbook Page](/handbook/engineering/infrastructure/) | #infrastructure-lounge |
+| Is there a legal impact? | [Handbook Page](/handbook/legal/) | #legal | 
+| Is there a system impact | N/A - [Tech Stack](/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) ownership | N/A - Tech Stack technical_owner | 
 
 ### Vendor communication and service restoration plan
 
@@ -66,6 +66,7 @@ External communications should be issued once the scope and impact of the incide
 After formalizing the business continuity plan, or BCP,  the next important step is to test the plan. Testing verifies the effectiveness of the plan, trains plan participants on what to do in a real scenario, and identifies areas where the plan needs to be strengthened. A test of the plan must be conducted at least annually, and should have clearly defined test objectives and success criteria prior to the test.
 
 Note that by nature of GitLab’s operating structure as a fully remote company, the Incident Response Process encompasses the bulk of our Business Continuity Plan. The scope of  Incident Response testing may be expanded to include other parties that could be impacted by the incident and serves as our BCP testing activity.
+
 ### Testing the plan
 
 Testing can present a lot of challenges and requires time and resource investment. With that in mind, it may make more sense to conduct a tabletop test at a conference room rather than involving the entire organization in a full-blown drill. An initial "dry run" of the plan can be performed by conducting a structured walk-through test of the approved BC plan. The initial testing is done in sections and after normal business hours to minimize disruptions. Subsequent tests can occur during normal business hours. An actual test-run can be performed eventually. The various types of tests that can be conducted include checklist tests, simulation tests, parallel tests, and full interruption tests. 
@@ -116,6 +117,6 @@ Exceptions to this procedure will be tracked as per the [Information Security Po
 ## References
 
 - [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/)
-- [Disaster Recovery Plan (DRP)](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/library/disaster-recovery/index.md)
-- [Security Risk Team](https://handbook.gitlab.com/handbook/security/security-assurance/security-risk/)
-- [SIRT](https://handbook.gitlab.com/handbook/security/security-operations/sirt/)
+- [Disaster Recovery Plan (DRP)](/gitlab-com/gl-infra/readiness/-/blob/master/library/disaster-recovery/index.md)
+- [Security Risk Team](/handbook/security/security-assurance/security-risk/)
+- [SIRT](/handbook/security/security-operations/sirt/)
