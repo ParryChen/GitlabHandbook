@@ -284,6 +284,7 @@ haven't made any decisions yet, but we know we will have to. We call them
 #### Threat model
 
 For security-sensitive designs, include:
+
 - **Threat Model**: Identify assets, threats, and attack vectors using STRIDE or similar methodology
 - **Security Boundaries**: Map trust boundaries between components and services  
 - **Risk Assessment**: Document security risks and their potential impact
