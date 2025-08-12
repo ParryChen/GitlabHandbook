@@ -24,7 +24,7 @@ With the introduction of the [Cells Architecture](../cells/_index.md) and the [O
 that work at an instance level need to be adapted to be compatible with the new architecture.
 Authentication is a key impacted area as several flows currently work instance-wide.
 
-The aim of this proposal is to provide details on how the GitLab as OpenID/OAuth client flow works. 
+The aim of this proposal is to provide details on how the GitLab as OpenID/OAuth client flow works.
 
 ### Goals
 
@@ -34,7 +34,7 @@ The aim of this proposal is to provide details on how the GitLab as OpenID/OAuth
 
 ### Current State
 
-Gitlab.com currently supports login with 4 OAuth providers (Google, Github, Bitbucket and Salesforce) and [self-managed Gitlab](https://docs.gitlab.com/integration/omniauth/)
+Gitlab.com currently supports login with 4 OAuth providers (Google, Github, Bitbucket and Salesforce) and [self-managed GitLab](https://docs.gitlab.com/integration/omniauth/)
 supports a lot more providers, both using [OmniAuth](https://github.com/omniauth/omniauth) as the base.
 
 <details>
@@ -83,7 +83,7 @@ sequenceDiagram
     Gitlab->>DB: Lookup user by email or identity in the `identities` table
     alt User exists without linked Google identity
         Gitlab->>DB: Get user from the users table
-        Gitlab->>DB: Link user to Google indentity - Insert into identities 
+        Gitlab->>DB: Link user to Google indentity - Insert into identities
     else User does not exist
         Gitlab->>DB: Insert into users
         Gitlab->>DB: Insert into identities
@@ -97,15 +97,16 @@ sequenceDiagram
 
 ## Proposal
 
-The OAuth client flow can be adapted quite easily if we leverage the new [multi-step authentication](./login.md#new-multi-step-authentication-system)
+The OAuth client flow can be adapted quite easily if we leverage the new [multi-step authentication](login.md#new-multi-step-authentication-system)
 system and display the `Login with ...` options after the user has provided their email address. However, this does mean
 a slightly degraded user experience, when compared to other providers such as Slack.
 
 ### Key Changes
+
 - Gitlab's "Step 1" Login page only displays an email input field
 - User is redirected to the org-specific Login page after they provide the email, where they can select `Login with` a provider
 - The user owning cell handles the entire OAuth flow
-- The organization id is embedded in the `state` paramater as a part of the OAuth authorization request
+- The organization id is embedded in the `state` parameter as a part of the OAuth authorization request
 - The router decodes the `state` parameter and routes the callback request to the correct cell
 - The decision on whether this user experience is acceptable should be taken along with Product
 
@@ -186,7 +187,7 @@ sequenceDiagram
     Cell1->>DB: Lookup user by email or identity in the `identities` table
     alt User exists without linked Google identity
         Cell1->>DB: Get user from the users table
-        Cell1->>DB: Link user to Google indentity - Insert into identities 
+        Cell1->>DB: Link user to Google indentity - Insert into identities
     else User does not exist
         Cell1->>DB: Insert into users
         Cell1->>DB: Insert into identities
@@ -202,7 +203,7 @@ sequenceDiagram
 ### Alternative Flow
 
 To provide a better user experience more in line with other providers such as Slack, we need to display the
-`Login with ...` options on the global Gitlab Login page. This means that the OAuth flow is handled entirely by the
+`Login with ...` options on the global GitLab Login page. This means that the OAuth flow is handled entirely by the
 legacy cell, until the user information is available. After this point, the legacy cell transfers the information to the
 user owning cell.
 
@@ -210,7 +211,8 @@ We could leverage the SAML IDP initiated flow for this purpose.
 The legacy cell would behave as the SAML IDP and use an IDP initiated login flow with the user owning cell, which acts
 as the SAML SP.
 
-### Key Changes
+### Key Changes - Alternative Flow
+
 - Gitlab's "Step 1" Login page displays the `Login with ...` options
 - The legacy cell handles the entire OAuth flow
 - Once the user information is available, the legacy cell invokes the Topology service to identify the user owning cell
@@ -219,7 +221,8 @@ as the SAML SP.
 specific SAML login endpoint
 - The user owning cell handles this request and establishes a session for the user
 
-### Proposed Flow - Sequence Diagram
+### Proposed Alternative Flow - Sequence Diagram
+
 <details>
 <summary>Login with Google on global Login page</summary>
 
@@ -233,7 +236,6 @@ sequenceDiagram
     participant Google as Google OAuth Provider
     participant Cell1 as User Owning Cell
     participant DB as User Owning Cell Database
-    
 
     Note over Browser, DB: OpenID Connect Authorization Code Flow with Google as the OpenID provider
 
@@ -265,7 +267,7 @@ sequenceDiagram
     Cell0->>Cell0: Create Omniauth auth hash
     Note right of Cell0: Build standardized auth hash:<br/>• provider: "google_oauth2"<br/>• uid: "google-user-id-123"<br/>• info: {name, email, image}<br/>• credentials: {token, expires_at}<br/>• extra: {raw_info} - handled by OmniAuth
     Cell0->>Cell0_DB: Lookup user by email or identity in the `identities` table
-    
+
     Note over Browser, DB: User not found in Legacy Cell
 
     Cell0->>TS: Lookup user by email in TS
@@ -283,7 +285,7 @@ sequenceDiagram
     Cell1->>DB: Lookup user by email or identity in the `identities` table
     alt User exists without linked Google identity
         Cell1->>DB: Get user from the users table
-        Cell1->>DB: Link user to Google indentity - Insert into identities 
+        Cell1->>DB: Link user to Google indentity - Insert into identities
     else User does not exist
         Cell1->>DB: Insert into users
         Cell1->>DB: Insert into identities
@@ -295,4 +297,3 @@ sequenceDiagram
 ~~~
 
 </details>
-
