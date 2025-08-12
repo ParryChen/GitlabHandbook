@@ -230,7 +230,7 @@ exponent   = ( "e" | "E" ) [ "+" | "-" ] digit { digit } .
 number     = int_lit | float_lit .
 
 string_lit     = single_quoted | double_quoted .
-single_quoted  = "'" { unicode_char | escaped_single | template } "'" .
+single_quoted  = "'" { unicode_char | escaped_single } "'" .
 double_quoted  = `"` { unicode_char | escaped_double | template } `"` .
 string         = string_lit .
 
@@ -397,34 +397,35 @@ number = int_lit | float_lit .
 
 ##### String literals
 
-String literals represent string constants. There are two forms: single-quoted and double-quoted.
+String literals represent strings constants and come in two forms: single-quoted and double-quoted. Both allow multiple characters, but differ in how they handle escape sequences and template expressions.
 
-Single-quoted strings support minimal escape sequences:
+Single-quoted strings are raw string literals. Use single quotes when you want a string with minimal interpretation.
 
-- `\\` - backslash
-- `\'` - single quote
-- `\$` - single dollar sign
+- They do not support template expressions or most escape sequences
+- Supports minimal escape sequences
+  - `\\` - backslash
+  - `\'` - single quote
 
-Double-quoted strings support standard escape sequences:
+Double-quoted strings support:
 
-- `\a` - alert or bell
-- `\b` - backspace
-- `\f` - form feed
-- `\n` - newline
-- `\r` - carriage return
-- `\t` - horizontal tab
-- `\v` - vertical tab
-- `\\` - backslash
-- `\"` - double quote
-- `\$` - single dollar sign
-
-Both string types support template expressions using `${{ }}` syntax. The expression inside must evaluate to a string. See [Template Expressions](#template-expressions) for details.
+- Template expressions using `${{ ... }}` syntax. The expression inside a template must evaluate to a string. See [Template Expressions](#template-expressions) for details
+- A full set of escape sequences
+  - `\a` - alert or bell
+  - `\b` - backspace
+  - `\f` - form feed
+  - `\n` - newline
+  - `\r` - carriage return
+  - `\t` - horizontal tab
+  - `\v` - vertical tab
+  - `\\` - backslash
+  - `\"` - double quote
+  - `\$` - single dollar sign
 
 ```ebnf
 string_lit         = single_quoted | double_quoted .
-single_quoted      = "'" { unicode_char | single_escape | template } "'" .
+single_quoted      = "'" { unicode_char | single_escape } "'" .
 double_quoted      = `"` { unicode_char | double_escape | template } `"` .
-single_escape      = `\` ( `\` | "'" | "$" ) .
+single_escape      = `\` ( `\` | "'" ) .
 double_escape      = `\` ( "a" | "b" | "f" | "n" | "r" | "t" | "v" | `\` | `"` | "$" ) .
 template           = "${{" Expression "}}" .
 ```
@@ -436,6 +437,7 @@ Examples:
 'Hello, world!'
 'It\'s a beautiful day'  // Escaped single quote
 'Path: C:\\Users\\Alice' // Escaped backslashes
+'${{ "hello" }}'         // Treated literally, does not evaluate
 
 // Double-quoted strings
 "Hello, world!"
@@ -446,7 +448,6 @@ Examples:
 
 // Template expressions
 "Hello, ${{ name }}!"                                 // Simple variable interpolation
-'User: ${{ user.firstName + " " + user.lastName }}'  // Expression in single quotes
 "Path: ${{ dir }}/${{ file }}"                       // Multiple templates
 ```
 
@@ -709,7 +710,7 @@ obj.exists || "default"     // obj.exists value
 
 ##### Template expressions
 
-Template expressions allow embedding expressions within string literals using the `${{ }}` syntax. Both single and double-quoted strings support templates.
+Template expressions allow embedding expressions within string literals using the `${{ }}` syntax. Only double-quoted strings support templates.
 
 ```ebnf
 template = "${{" Expression "}}" .
