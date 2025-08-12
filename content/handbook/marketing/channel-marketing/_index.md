@@ -262,7 +262,7 @@ General steps:
 2. Sync Marketo program to Salesforce
 3. Import partner lead list
 
-Partner leads are suspended from GitLab marketing and excluded from [lead scoring]((/handbook/marketing/marketing-operations/marketo/#scoring-model)) when passed to partners. Marketing communications and lead scoring resume when leads are [recalled](/handbook/marketing/marketing-operations/impartner/#partner-recall) when they aren't actioned after a certain period of time.
+Partner leads are suspended from GitLab marketing and excluded from [lead scoring](/handbook/marketing/marketing-operations/marketo/#scoring-model) when passed to partners. Marketing communications and lead scoring resume when leads are [recalled](/handbook/marketing/marketing-operations/impartner/#partner-recall) when they aren't actioned after a certain period of time.
 
 Partner leads still receive operational emails. To exclude them, add `Impartner Partner Account` equals to blank to your smart list. [Read more](/handbook/marketing/marketing-operations/email-management/#partners-and-email-communication).
 
@@ -279,10 +279,9 @@ Partners have many different type of campaigns that fit into specific categories
 
 ### MDF Campaigns
 
-[MDF campaigns](/handbook/resellers/channel-program-guide/mdf/) involve financial support or funds provided by GitLab to the Channel Partners to manage a lead generation campaign. These campaigns follow their own processes not found on the campaigns-and-programs page. Follow the [MDF Campaign handbook](https://handbook.gitlab.com/handbook/marketing/channel-marketing/mdf-operations-process/) for complete setup steps.
+[MDF campaigns](/handbook/resellers/channel-program-guide/mdf/) involve financial support or funds provided by GitLab to the Channel Partners to manage a lead generation campaign. These campaigns follow their own processes not found on the campaigns-and-programs page. Follow the [MDF Campaign handbook](/handbook/marketing/channel-marketing/mdf-operations-process/) for complete setup steps.
 
  🖇️ Quick Links: [Lead Routing](/handbook/marketing/marketing-operations/traction-lead-complete/#mdf-campaign)
-
 
 ### Joint GitLab and Partner Campaigns
 
@@ -397,7 +396,6 @@ The purpose of this use case is to allow Value-Add campaigns to be available in 
 1. Gabby - Assign Salina to the Campaign Code column
 1. Salina - Create the SFDC campaign and add Campaign Name and Campaign Code to the [Smartsheet](https://app.smartsheet.com/sheets/Jrr5PhjRjRfH965FqrvCq7GC9p56whHXp22C98m1). This will allow the Campaign Name to be displayed on the Distributor Marketing Campaign.
 1. Salina - Add SFDC Campaign ID, SFDC Campaign Link and confirm the campaign name has been added to the Smartsheet under the `Added to smartsheet` column.-->
-
 
 ## List Import for Partner Leads
 

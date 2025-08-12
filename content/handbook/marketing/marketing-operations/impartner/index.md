@@ -5,7 +5,7 @@ description: "PRM and Partner Portal"
 
 GitLab uses Impartner as our primary Partner Relationship Management (PRM) platform, partner portal and marketing center for Channel and Alliance Partners. 
  
-We use Impartner for MDF requests, lead sharing, deal registration to maximize the value of [GitLab partner program](https://handbook.gitlab.com/handbook/resellers/) for channel partners. Watch this video for step-by-step  instructions on where partners can view, accept, reject, assign and convert leads to deal registration.
+We use Impartner for MDF requests, lead sharing, deal registration to maximize the value of [GitLab partner program](/handbook/resellers/) for channel partners. Watch this video for step-by-step  instructions on where partners can view, accept, reject, assign and convert leads to deal registration.
 
 ## PRM MDF Approval/ Process
 
@@ -134,7 +134,7 @@ To update the user to an MDF administrator:
 
 ### Channel Partner Lead Flow Overview
 
-Channel Partners can work with the Channel Marketing team to create campaigns that will be shared to Prospects. The [campaign types](https://handbook.gitlab.com/handbook/marketing/channel-marketing/#types-of-partner-campaigns) include Partner sponsored, MDF funded and joint partner campaigns.
+Channel Partners can work with the Channel Marketing team to create campaigns that will be shared to Prospects. The [campaign types](/handbook/marketing/channel-marketing/#types-of-partner-campaigns) include Partner sponsored, MDF funded and joint partner campaigns.
 
 The flow starts from Marketo > Salesforce > Traction > Impartner.
 
@@ -154,15 +154,15 @@ The flow works as follows: leads are initially uploaded into Marketo from events
 ### Change Management: Vartopia to Impartner
 
 1. Lead upload process into Marketo remain completely unchanged. The Marketo to Salesforce synchronization continues as before with no modifications required to templates or daily workflows.
-2. The manual "Sync to Vartopia" checkbox is eliminated and replaced with automated sync based on [criteria](handbook/marketing/marketing-operations/impartner/#partner-campaign-requirements). 
-3. MDF campaign leads are automatically [accepted](handbook/marketing/marketing-operations/impartner/#mdf-campaign-auto-acceptance) upon entry to Impartner, removing the manual acceptance step.
+2. The manual "Sync to Vartopia" checkbox is eliminated and replaced with automated sync based on [criteria](/handbook/marketing/marketing-operations/impartner/#partner-campaign-requirements). 
+3. MDF campaign leads are automatically [accepted](/handbook/marketing/marketing-operations/impartner/#mdf-campaign-auto-acceptance) upon entry to Impartner, removing the manual acceptance step.
 4. Field names updated: 
    1. Vartopia Partner Account → Impartner Partner Account 
    2. Partner Prospect Status → Partner Lead Status
    3. Prospect Admin → Impartner Partner Contact. 
 5. A new Partner Sync Date field is added for verification
 6. A new Prospects object in Salesforce serves as an intermediary for sync while teams continue using existing lead/contact records.
-7. Partners now require "[Opportunity Admin](handbook/marketing/marketing-operations/impartner/#prospects-and-deals-view-access)" permission (found in Delegated Administrator Privileges) to view all organizational leads and deal registrations. Without this permission, partners only see records assigned specifically to them.
+7. Partners now require "[Opportunity Admin](/handbook/marketing/marketing-operations/impartner/#prospects-and-deals-view-access)" permission (found in Delegated Administrator Privileges) to view all organizational leads and deal registrations. Without this permission, partners only see records assigned specifically to them.
 
 ### Requirement for Sync
 
@@ -207,6 +207,7 @@ When automated attribution isn't available, partners maintain control by manuall
 In the scenario where the Marketing Campaign needs to be added, updated or removed, the marketing team will need to create an asana task by filling out this [form](https://form.asana.com/?k=1i4lL5h0RLzfTqNWBTH84Q&d=306855239930259) with the Request Type, `Partner DR Campaign Request`.
 
 The following will be required in this change request:
+
 1. Identify the DR(s) that need to be updated with proof of campaign member or touchpoint
 2. Marketing Ops will verify DR(s)
 3. Marketing Ops to add Marketing Campaign
@@ -231,20 +232,20 @@ In the final phase, GitLab Inc. will allow Channel Partners a period of 5 days, 
 3. At any time, a lead participates in an MDF campaign, they will not and can not be recalled.
 4. Actively working leads will not shared to partners which means their CRM Partner ID can not be updated or should be removed. The only exception to this rule are leads who participate in an MDF campaign.
 
-
 ## Field Glossary
+
 ### Lead/Contact Object
+
 | Field Name               | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Partner Contact          | The Partner Contact serves as the designated lead manager responsible for managing and assigning prospects within their organization, and will receive all partner lead notifications. Each Impartner Partner Account is limited to one individual in this critical role.<br>This Salesforce field in the Impartner Partner Account is mandatory—if left blank, prospect records will not be routed to anyone, resulting in missed opportunities and unassigned leads.                                       |
-| Partner Share Status     | The Partner Share status tracks the current stage of each partner lead within the lead sharing workflow:<br><br>1\. Pending: Awaits partner decision to accept or reject the prospect<br>2\. Accepted: Partner has committed to qualifying and working the prospect<br>3\. Rejected: Partner has declined to pursue the lead and will not work it<br>4\. Recall: Lead has been reclaimed by GitLab due to partner inactivity within the allocated timeframe |
-| Partner Lead Status      | The Partner Lead Status identifies the status of the lead as the partner work it through the sales cycle.<br><br>1\. Qualifying: Indicates that lead is being worked<br>2\. Qualified: Partner has contacted the prospects and confirmed that there's a real sales opportunity<br>3\. Disqualified: Partner has determined the prospect isn't worth pursuing<br>4\. Converted to DR: Partner has turned the prospect into a deal registration.              |
-| Impartner Partner Acount | Impartner Partner Account is a lookup field based on the Account ID (18) in Salesforce. This field shows the partner account in which the lead is associated with via Vartopia.<br><br>                                                                                                                                                                                                                                                                     |
-| Partner Shared Date      | This time/date field tracks the date the prospect is shared to Partners                                                                                                                                                                                                                                                                                                                                                                                     |
-| Partner Synced Date      | This time/date field tracks the date the prospect has been synced to Impartner.                                                                                                                                                                                                                                                                                                                                                                             |
-| Partner Accepted Date    | This time/date field tracks the date the prospect is accepted by Partners                                                                                                                                                                                                                                                                                                                                                                                   |
-| Partner Recalled Date    | This time/date field tracks the date the prospect is recalled from Partners                                                                                                                                                                                                                                                                                                                                                                                 |
-
+| Partner Contact| The Partner Contact serves as the designated lead manager responsible for managing and assigning prospects within their organization, and will receive all partner lead notifications. Each Impartner Partner Account is limited to one individual in this critical role.<br>This Salesforce field in the Impartner Partner Account is mandatory—if left blank, prospect records will not be routed to anyone, resulting in missed opportunities and unassigned leads.|
+| Partner Share Status| The Partner Share status tracks the current stage of each partner lead within the lead sharing workflow:<br><br>1\. Pending: Awaits partner decision to accept or reject the prospect<br>2\. Accepted: Partner has committed to qualifying and working the prospect<br>3\. Rejected: Partner has declined to pursue the lead and will not work it.|
+| Partner Lead Status | The Partner Lead Status identifies the status of the lead as the partner work it through the sales cycle.<br><br>1\. Qualifying: Indicates that lead is being worked<br>2\. Qualified: Partner has contacted the prospects and confirmed that there's a real sales opportunity<br>3\. Disqualified: Partner has determined the prospect isn't worth pursuing<br>4\. Converted to DR: Partner has turned the prospect into a deal registration.|
+| Impartner Partner Acount | Impartner Partner Account is a lookup field based on the Account ID (18) in Salesforce. This field shows the partner account in which the lead is associated with via Vartopia.|
+| Partner Shared Date| This time/date field tracks the date the prospect is shared to Partners|
+| Partner Synced Date| This time/date field tracks the date the prospect has been synced to Impartner.|
+| Partner Accepted Date| This time/date field tracks the date the prospect is accepted by Partners|
+| Partner Recalled Date| This time/date field tracks the date the prospect is recalled from Partners|
 
 ## PRM - Salesforce Integration
 
