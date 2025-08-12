@@ -122,7 +122,7 @@ Submit and merge the Terraform configuration into your repository.
 
 ### Step 6: Configure Environments
 
-1. Determine which environments (dev, test, prod) you need to support
+1. Determine which environments (prod, non-prod) you need to support
 2. Create appropriate subfolders in Vault for each environment
    - All CI jobs have access to the "shared" subfolder by default
    - For protected branches, use the "protected/" subfolder
