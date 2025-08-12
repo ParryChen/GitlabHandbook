@@ -61,7 +61,7 @@ Other common biases include:
 - **Gender, Age, or Height Bias** – Associating leadership or competence with physical or demographic traits
 - **Cultural Assumption Bias** – Mistaking differences in style for lack of engagement
 
-See additional definitions in the [Bias Glossary](#) _(Link to full list if needed)_
+See additional definitions in the [Bias Glossary](#)
 
 ---
 
@@ -80,4 +80,4 @@ The [Implicit Association Test (IAT)](https://implicit.harvard.edu/implicit/) is
 - [GitLab Performance Review Guide](#)
 - [Bias in Interviewing](#)
 
----
+-
