@@ -108,6 +108,7 @@ benefit (guidance, coaching, visibility) ratio.
    multiple milestones, you may want to involve a [Coach Engineer](#the-coach-engineer):
    usually a Principal+ Engineer who will support you throughout process of
    describing a technical vision in your design document.
+1. Include a preliminary threat model identifying key security boundaries and potential attack vectors for security-sensitive components. Document security assumptions, attack vectors, and mitigation strategies in your design document.
 1. Work with the stakeholders and [domain experts](#domain-experts) to get your
    design reviewed and commented on. Design docs don't need to be comprehesive
    nor complete on the first iteration. They can be refined and enriched with
@@ -197,7 +198,7 @@ between a Domain Expert and a Coach might be very useful.
 #### Functional Experts
 
 Functional Experts are engineers with deep knowledge across specific functional
-areas, which include [Security](/handbook/security/#-contacting-the-team), QA,
+areas, which include [Security](/handbook/security/#contacting-the-team), QA,
 Database, and Infrastructure. You should always consider involving these
 functional experts during the creation of a design document, so that we
 generate awareness early in the cycle and so that they can provide their input.
@@ -213,6 +214,7 @@ A design doc is usually divided into multiple sections:
 1. Current state pointer
 1. Fundamental design areas
 1. Key design decisions
+1. Threat model
 1. Implementation details
 1. Closing summary and references
 
@@ -278,6 +280,15 @@ design doc.
 Sometimes it also makes sense to document known engineering areas in which we
 haven't made any decisions yet, but we know we will have to. We call them
 "fundamental design areas".
+
+#### Threat model
+
+For security-sensitive designs, include:
+- **Threat Model**: Identify assets, threats, and attack vectors using STRIDE or similar methodology
+- **Security Boundaries**: Map trust boundaries between components and services  
+- **Risk Assessment**: Document security risks and their potential impact
+- **Mitigation Strategies**: Describe security controls and their implementation approach
+- **Security Assumptions**: List security assumptions that implementation must maintain
 
 #### Implementation Details
 
