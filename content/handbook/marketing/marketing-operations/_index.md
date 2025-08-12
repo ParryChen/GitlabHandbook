@@ -233,34 +233,6 @@ Periodically Marketing Operations and other teams through the marketing org make
 
 ## <i class="far fa-handshake" id="biz-tech-icons"></i> Teams We Work Closely With
 
-### Working with Channel Partner Marketing
-
-#### Channel Partner Marketing Expectation
-
-- To open [issues](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new) for any new request using the problem statement.
-- Channel Partner Team to respond to mktgops queries on the issue
-- To provide full problem statement on the issue with as much context as possible.
-- Optional - suggested solution for this issue.
-
-#### Marketing Ops Expectation
-
-- To use [labels](/handbook/marketing/marketing-operations/#labeling) to denote where the issue is
-- To use [Milestones](/handbook/marketing/marketing-operations/#milestones) to denote when the work will be done
-- To provide solution options for the problem statement with clear outline of timeline/ potential blockers.
-- To verify possibility of the suggested solution (if there is one).
-
-#### Bi-weekly Meeting
-
- New issues will be prioritized within the bi-weekly meeting where Salina can understand if/what work should be deprioritised to complete the new work.
-
-Salina to
-
-- Add [Priority label](/handbook/marketing/marketing-operations/#labeling)
-- Add [Stage Label](/handbook/marketing/marketing-operations/#labeling)
-- Add milestone to the issue of when she thinks the work will be started
-
-If no new issues- can either discuss issues or skip a week.
-
 #### Milestone MRs
 
 The marketing operations team uses collective merge requests, known as our milestone MRs, to make multiple updates across our handbook, see high-level updates in 1 MR, and avoid conflicts with each other. Here is an [example](https://gitlab.com/gitlab-com/www-gitlab-com/-/merge_requests/71109). We list all major changes with our GitLab username in the description after a commit and link any relevant issues that the commit closes out. If you have an update for the marketing operations handbook, please feel free to use our milestone MR to make a commit and tag us for review to avoid conflicts.
