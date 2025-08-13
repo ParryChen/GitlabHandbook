@@ -117,5 +117,3 @@ A: We *do not* typically offer custom items for customers, as they’re costly a
 
 **Q: I have a question that’s not outlined here.**
 A: Please tag your EBA in the #swag channel in Slack.
-
----
