@@ -277,7 +277,7 @@ Screen Studio saves projects on disk in the `~/Screen Studio Projects` folder. P
 
 You can inspect them on the terminal with `ls` and re-open them in the `Screen Studio` project list.
 
-![Screen Studio - Open previous projects]((/images/handbook/marketing/developer-relations/developer-advocacy/content/screenstudio-open-previous-projects.png)
+![Screen Studio - Open previous projects](/images/handbook/marketing/developer-relations/developer-advocacy/content/screenstudio-open-previous-projects.png)
 
 After finishing the content delivery, it is recommended to upload all video files (exported artifacts and Screen Studio Projects) to the team GDrive to save local storage.
 
