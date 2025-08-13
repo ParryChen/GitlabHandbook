@@ -411,12 +411,13 @@ Then, using the guidelines outlined in [Tableau Developers Guide](/handbook/ente
 
 ### Tableau Integration Best Practices
 
-Since Tableau is our primary visualization tool, all EDW models should be designed with Tableau compatibility in mind. This means following consistent naming conventions, planning migrations carefully, and reviewing model placement regularly to ensure smooth integration and minimal disruption.
+Since Tableau is our primary visualization tool, all EDW models should be designed with Tableau compatibility in mind. This means following consistent naming conventions and planning migrations carefully.
 
-1. Models should use the standard prefixes (`mart_`, `rpt_`, `fct_`, `dim_`) to reflect their purpose and EDW layer. Because Tableau workbooks break when table names change, it’s important to choose stable names from the start
-2. Migrations should be coordinated with stakeholders, scheduled outside of high-usage periods (such as month or quarter end), and followed by testing of all dependent reports. 
-3. When models need to move between schemas or be renamed, preserving Tableau connections is critical. The preferred approach is to move the model’s SQL to the appropriate schema and deleting the existing model from the previous location. This means that snowflake will have the table in the updated location and the table in the previous location (no longer updated) until stakeholders have time to point their workbooks to the new location. The table in the old location can then be dropped. This works best when there are few dependencies, stakeholders can coordinate updates, and a short period of stale data in the original location is acceptable.
-4. In cases where many dependencies exist or stakeholders require uninterrupted access to current data, a phased rollout with both old and new versions available in parallel can reduce risk. This can be achieved by creating a view with the original name pointing to the new table and using dbt’s `alias` feature to keep the exposed name stable while changing the underlying model or location (example [MR](https://gitlab.com/gitlab-data/analytics/-/merge_requests/12533)).
+Models should use the standard prefixes (`mart_`, `rpt_`, `fct_`, `dim_`) to reflect their purpose and EDW layer. Because Tableau workbooks break when table names change, it’s important to choose stable names from the start. Migrations should be coordinated with stakeholders, scheduled outside of high-usage periods such as month or quarter end, and followed by testing of all dependent reports to ensure continued functionality.
+
+When models need to move between schemas or be renamed, preserving Tableau connections is critical. The preferred approach is to move the model’s SQL to the appropriate schema and delete the existing model from the previous location. In Snowflake, this means the table will exist in its updated location while still present in the previous location (but no longer updated) until stakeholders have repointed their Tableau workbooks. Once all dependencies have been updated, the old table can be dropped. This works best when there are few dependencies, stakeholders can coordinate updates quickly, and a short period of stale data in the original location is acceptable.
+
+In cases where there are many dependencies or uninterrupted access to current data is required, a phased rollout with both old and new versions in parallel can reduce risk. This can be achieved by creating a view with the original name pointing to the new table or using dbt’s `alias` feature to maintain the exposed table name while changing the underlying model or location (example: [MR](https://gitlab.com/gitlab-data/analytics/-/merge_requests/12533)).
 
 ### Naming Standards
 
