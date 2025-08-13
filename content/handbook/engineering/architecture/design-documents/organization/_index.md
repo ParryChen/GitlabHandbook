@@ -217,33 +217,26 @@ Our focus will be on the primary pages for group and project creation, as well a
 
 #### FY26 Q3 - Minimum fully isolated Organization
 
-The quarterly target is to have a fully isolated Organization on the Legacy
-Cell.
+The target is to have a fully isolated Organization on the Legacy Cell.
 
-We make the target achievable by ensuring the Organization has the smallest Organization footprint possible. This
-means the Organization will have a single user, who has registered, and never returned to their account.
+To make this target feasible within a quarter the Organization will have the smallest Organization footprint possible.
+This means the Organization will have a single user, who has been through the sign up process, and never returned to their account.
 
-In order to get data off the Legacy Cell and onto the ProtoCell we must transfer a
-top-level group and it's associated data into a new Organization. Before we
-transfer the top-level group we must deem the Organization to be isolated and enforce
-isolation to maintain the integrity of that state. At this point you have
-a fully isolated Organization.
+In order to get data off the Legacy Cell and onto the ProtoCell we must:
 
-In short, the requirements for this quarter are as follows:
-
-1. Validate that a very small top-level group is fully isolated.
-2. Promote an isolated top-level group into an Organization.
-3. Enforce the fully isolated state of the Organization.
-4. Handle unsupported Organization actions.
+1. Deem a top-level group as being in an isolated state.
+2. Enforce isolation on that top-level group to maintain state integrity.
+    1. Unsupported Organization actions will invalidate the isolation state.
+4. Promote that top-level group to an Organization.
+    1. Create an Organization.
+    2. Transfer the top-level group to the new Organization.
+5. Enforce isolation on that Organization.
 
 The following secondary targets will also be in place:
 
 1. Organization Management: Port selected admin pages to Organization level (e.g. users)
-2. Organization read only mode: We will focus on preventing HTTP requests from accessing a read only
-Organization. We will also handle git requests if we have capacity.
-3. Organization scoped paths: All necessary paths that don't define an Organization Context within the path,
-params, or headers will be modified to do so.
-4. Database sharding: We will continue to shard database tables.
+2. Organization scoped paths: All necessary paths that don't define an Organization Context within the path, params, or headers will be modified to do so.
+3. Database sharding: We will continue to shard database tables.
 
 ### Work Streams
 
