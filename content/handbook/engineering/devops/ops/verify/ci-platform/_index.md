@@ -32,13 +32,53 @@ See [internal handbook page](https://internal.gitlab.com/handbook/engineering/co
 
 ## How we work
 
-### Workflow
+### Milestone Planning Process
 
-TBD
+Given the nature of CI Platform's work, we do not have a stable Product counterpart. However, we use planning issues as a place to visually centralize the work
+we are committing to in a milestone.
 
-### Planning
+Engineering Manager responsibilities:
 
-TBD
+- Reviews carryover work from previous milestone
+- Evaluates realistic delivery capacity
+
+Team member responsibilities:
+- Selects next set of issues from their projects to meet roadmap timelines
+- Surfaces risks and timeline impacts early
+
+Non-roadmap items that may be planned include:
+
+- Security issues (to meet SLAs)
+- Customer bugs and requests for help (RFH)
+- Minor reliability/performance fixes
+
+Instrumentation is a key requirement for all features to measure impact and effectiveness. This helps us validate adoption and make data-driven decisions.
+
+### Issue Management
+
+#### Async Issue Updates
+
+The purpose of async updates is to communicate progress and allow others to prepare for upcoming work as necessary. In an all-remote culture, we keep the updates asynchronous and put them directly in the issues.
+
+The async update communicates the progress and confidence using an issue comment and the milestone health status. Add a comment in your issue with the title `Async Update` once per week, or when something notable happens with regard to the issue. It's preferable to update the issue rather than the related merge requests.
+
+The async update comment should include:
+
+- what percentage complete the work is, in other words, how much work is done to put all the required MRs in review
+- the confidence of the person that their estimate is correct
+- notes on what was done and/or if review has started
+- brings issues/blockers as soon as identified that can impact delivery of the work being done
+
+#### Issue Weighting Guidelines
+
+| Weight | Description | Confidence Level |
+|--------|-------------|------------------|
+| 1: Trivial | Well understood, no investigation needed, exact solution known | ≥90% |
+| 2: Small | Well understood, minimal investigation needed, few surprises expected | ≥75% |
+| 3: Medium | Well understood but requires investigation, some surprises expected | ≥60% |
+| Larger | Should be broken down into smaller issues | ≥50% |
+
+An issue with weight 1 should take no more than 2 days to complete.
 
 ### Async Collaboration
 
