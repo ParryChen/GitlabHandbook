@@ -38,8 +38,9 @@ Upon activation, Security Risk will create a private Slack channel for the incid
 
 #### Engagement message template
 
-> GitLab's Business Continuity Plan has been invoked in response to a SIRT incident. Stakeholders tagged below should review incident details to determine whether action is necessary to limit and respond to any impacts.
-> _Tag stakeholders by following the decision matrix below_ 
+When the BCP is triggers, a thread will be opened in #BCP_Events tagging all members using the template below.
+
+> @here, GitLab's Business Continuity Plan has been invoked in response to a SIRT incident. Tagged stakeholders should review incident details to determine whether action is necessary to restore operations.
 
 | Business Impact | Handbook Page | Slack Channel |
 | --- | --- | --- |
