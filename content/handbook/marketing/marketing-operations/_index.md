@@ -161,7 +161,7 @@ Systems Related Labels
 
 Business Impact Labels: What business impact or subject area is driving these changes
 
-- `MktgImpact - Partner Lead Lifecycle` - Impacts to Vartopia and Partner Lead Lifecycle. Such as the Lead Module, Campaign Module and ROI for channel events and lead tracking.
+- `MktgImpact - Partner Lead Lifecycle` - Impacts to Impartner and Partner Lead Lifecycle. Such as the Partner lead, Partner campaign and ROI for channel events and lead tracking.
 - `MktgImpact - Sales Enablement` - Marketing initiatives that will help Sales productivity and efficiency
 - `MktgImpact - Sales Dev Productivity` - Improves productivity of Sales Dev team, such as SLAs, and visibility
 - `MktgImpact - Product Launches` - Issues revolving around a prodct launch or release
@@ -351,7 +351,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [Qualified](/handbook/marketing/marketing-operations/qualified/)
 - [Traction](/handbook/marketing/marketing-operations/traction-lead-complete)
 - [ZoomInfo](/handbook/marketing/marketing-operations/zoominfo/)
-- [Vartopia - Lead Sharing Module](/handbook/marketing/marketing-operations/vartopia/)
+- [Impartner - MDF and Lead Sharing](/handbook/marketing/marketing-operations/impartner/)
 
 #### Operational Technology - Tier 2
 

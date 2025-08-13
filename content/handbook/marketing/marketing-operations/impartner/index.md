@@ -9,7 +9,7 @@ We use Impartner for MDF requests, lead sharing, deal registration to maximize t
 
 ## PRM MDF Approval/ Process
 
-The Channel Marketing team offers Market Development Funds to support the Partner's marketing campaigns and events. Channel Partners submit the MDF request and claim to the Partner Portal, and they must be approved before being reimbursed. 
+The Channel Marketing team offers Market Development Funds to support the **Channel Partner**'s marketing campaigns and events. Channel Partners submit the MDF request and claim to the Partner Portal, and they must be approved before being reimbursed. 
 
 This process is reflected in Iteration 2, [see flowchart](https://www.figma.com/board/5JXv8yRHDyXttWt669A67E/MDF-Process-Iterations?node-id=0-1&p=f&t=PhdMoT9RvpJz9VKz-0).
 
@@ -134,7 +134,7 @@ To update the user to an MDF administrator:
 
 ### Channel Partner Lead Flow Overview
 
-Channel Partners can work with the Channel Marketing team to create campaigns that will be shared to Prospects. The [campaign types](/handbook/marketing/channel-marketing/#types-of-partner-campaigns) include Partner sponsored, MDF funded and joint partner campaigns.
+**Channel Partners** can work with the Channel Marketing team to create campaigns that will be shared to Prospects. The [campaign types](/handbook/marketing/channel-marketing/#types-of-partner-campaigns) include Partner sponsored, MDF funded and joint partner campaigns.
 
 The flow starts from Marketo > Salesforce > Traction > Impartner.
 
@@ -259,5 +259,3 @@ The integration from PRM to Salesforce is customizable per object.
 ### MDF Request and Claim Salesforce Sync
 
 There is a two way sync between MDF Request and MDF Claim objects. The ID indicator between both sync is the Funds Request Number, also known as the MDF Number.
-
-
