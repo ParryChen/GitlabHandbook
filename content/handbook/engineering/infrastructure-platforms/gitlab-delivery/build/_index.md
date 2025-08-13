@@ -285,7 +285,7 @@ In the Distribution team specifically, everyone should have access to the
 following resources:
 
 - Google projects in [Google Cloud Platform](https://console.cloud.google.com/)
-  - `testground`
+  - `gitlab-build-4c16cc9e`
   - `cloud-native`
   - `omnibus-build-runners`
 - AWS build infrastructure
