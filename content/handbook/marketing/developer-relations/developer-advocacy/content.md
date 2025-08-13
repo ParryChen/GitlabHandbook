@@ -359,8 +359,6 @@ Review the discussion and tips in [this FY26Q2 issue (internal)](https://gitlab.
 
 @dnsmichi 's setup is documented on [dnsmichi.at](https://dnsmichi.at/all-remote-workspace/#audio).
 
-## Content Contributions
-
 ### Product Tours guidelines
 
 #### Guideline and tips for creating GitLab tours with Navattic
