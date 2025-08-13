@@ -45,7 +45,7 @@ The following people are permanent members of the Create:Source Code BE Team:
 
 The following people of other functional teams are our stable counterparts:
 
-{{< engineering/stable-counterparts role="(Product Manager|Frontend Engineer|Technical Writer|Software Engineer in Test|Senior Security Engineer).*(Create:Source Code|Create \(Source)|Dev\:Create" >}}
+{{< engineering/stable-counterparts role="(Product Manager|Frontend Engineer|Senior Engineering Manager|Technical Writer|Software Engineer in Test|Senior Security Engineer).*(Create:Source Code|Create \(Source)|Dev\:Create" >}}
 
 ## Common Links
 
