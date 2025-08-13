@@ -217,17 +217,17 @@ Our focus will be on the primary pages for group and project creation, as well a
 
 #### FY26 Q3 - Minimum fully isolated Organization
 
-The target is to have a fully isolated Organization locked in read only mode.
-The Organization will have the smallest Organization footprint possible. This
-means the Organization will have a single user, who has registered, and never
-returned to their account.
+The quarterly target is to have a fully isolated Organization on the Legacy
+Cell.
 
-In order to get data off the Legacy Cell and onto the Protocell we must transfer a
+We make the target achievable by ensuring the Organization has the smallest Organization footprint possible. This
+means the Organization will have a single user, who has registered, and never returned to their account.
+
+In order to get data off the Legacy Cell and onto the ProtoCell we must transfer a
 top-level group and it's associated data into a new Organization. Before we
-transfer the top-level group we must deem it to be isolated and enforce
-isolation to maintain the integrity of that designation. At this point you have
-a fully isolated Organization. In order to move the Organization to the
-Protocell you must prevent writes to the Organization's data graph.
+transfer the top-level group we must deem the Organization to be isolated and enforce
+isolation to maintain the integrity of that state. At this point you have
+a fully isolated Organization.
 
 In short, the requirements for this quarter are as follows:
 
