@@ -47,7 +47,7 @@ Once the install is done move to the `gdk/gitlab` and run the following commands
 - `gdk reconfigure`
 - `gdk restart duo-workflow-service rails`
 
-- Login with the admin user and you should see a new group named gitlab-duo `http://localhost:3000/gitlab-duo`. Add users to this group to get access to AI features.
+- Login with the admin user and you should see a new group named gitlab-duo `http://localhost:3000/gitlab-duo`. Add users to this group to get access to AI features at `http://localhost:3000/groups/gitlab-duo/-/group_members`.
 - Note: if you are testing GitLab Duo in GDK with multiple users, after inviting an user to GitLab Duo group, (as the admin) go to Settings > GitLab Duo > Assign seats and enable the "GitLab Duo Enterprise" option for that user.
 
 ![Screenshot_2025-07-31_at_3.24.46_pm](/uploads/2d4a8ed1a43eacf1f4f2dc3ae9dcec18/Screenshot_2025-07-31_at_3.24.46_pm.png)
