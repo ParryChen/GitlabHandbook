@@ -3,19 +3,21 @@ title: "Security Logging Overview"
 description: "Security Logging supports and develops GitLab's security log ingestion platform."
 ---
 
+This charter establishes the [Security Logging team's](/handbook/security/security-operations/security-logging/) mission, responsibilities, and operational framework within GitLab's [Security Operations](/handbook/security/security-operations/) organization. The team serves as the cornerstone of GitLab's security observability, ensuring comprehensive logging coverage to protect the company and its customers while maintaining compliance with regulatory requirements. Our work directly supports operational security excellence through reliable, scalable, and accessible security logging infrastructure.
+
 ## <i class="fas fa-rocket" id="biz-tech-icons"></i> Our Vision
 
 Guarantee that GitLab has the logging data coverage required to:
 
+Guarantee that GitLab has the logging data coverage required to:
 - Perform the threat analysis, alerting and threat detections necessary to protect the company and its customers
-- Ensure compliance with internal policies, standards, internal and external audits, and regulatory requirements.
+- Ensure compliance with internal policies, standards, internal and external audits, and regulatory requirements
+- Enable proactive security operations through comprehensive monitoring and rapid threat detection
+- Support security teams with reliable, accessible, and actionable logging data
 
 ### Our Mission Statement
 
-The team achieves its vision by planing, executing and supporting initiatives
-that improve the coverage and usability of security logging data on GitLab.
-We manage, maintain, design, configure, and document the necessary tools,
-systems and processes to make that happen.
+The [Security Logging team](/handbook/security/security-operations/security-logging/) achieves its vision by planning, executing, and supporting initiatives that improve the coverage and usability of security logging data at GitLab. We manage, maintain, design, configure, and document the necessary tools, systems, and processes to enable comprehensive security observability while continuously evolving our capabilities to serve all security operations teams effectively.
 
 Further details can be found in the [job family description](/job-families/security/security-logging/).
 
@@ -23,7 +25,11 @@ Further details can be found in the [job family description](/job-families/secur
 
 ### Team Members
 
-The Security Logging Team is part of the Product Security sub-department. [See GitLab's organizational chart and meet our team members](https://comp-calculator.gitlab.net/org_chart).
+| | |
+|---|---|
+|Daryn Wilkinson|[Manager, Security Engineering](job-families/security/security-logging/)|
+|Dan Peric|[Senior Security Engineer](/job-families/security/security-incident-response-team/#senior-manager-security-incident-response-team)|
+|Robbie Dickson|[Security Manager](/job-families/security/security-incident-response-team/#manager-security-incident-response-team)|
 
 ## Team Responsibilities
 
