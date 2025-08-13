@@ -46,7 +46,7 @@ GitLab has a highly technical workforce outside of the Product/Engineering divis
 * **EM** shares the implementation plan and design proposal for the **RT**
 * **UX/UI** identify complex security requirements into intuitive user interfaces
 * **EM** provides timelines for development and handoff negotiated
-* **RT, RPM, EM+PI** document review/approval by leadership of both teams on maintenance/feature_category association. Consider using [Interlock]({{< ref "product-development/how-we-work/r-and-d-interlock" >}}) process to ensure RT has enough capacity and priority alignment for the work
+* **RT, RPM, EM+PI** document review/approval by leadership of both teams on maintenance/feature_category association. Consider using [R and D Interlock](/handbook/product-development/how-we-work/r-and-d-interlock) process to ensure RT has enough capacity and priority alignment for the work
 * **PI + EM** define key deliverables, objectives, and dependencies
 * Ends with documentation of project goal(s) with sign-off from **EM, PI, and RT**
 
