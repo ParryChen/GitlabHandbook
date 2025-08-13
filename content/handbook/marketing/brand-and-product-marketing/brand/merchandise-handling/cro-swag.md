@@ -12,15 +12,15 @@ Follow these steps to place and track your swag order.
 
 Prefer a video demo of the process? Check out [this demo](https://www.loom.com/share/3bed828918b34b94ae12c1099f09a60f?sid=540885ba-48c6-4151-b1bc-d1af22ddfa9e) from our Brilliant account team.
 
-### Step 1: Create a record of your order
+### Step 1: Create a record of your order 📝
 
-   1. Open this issue template.
+   1. Open [this issue template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-strategy/-/issues/new?description_template=cro-swag).
    2. Fill out all required fields.
    3. Submit the issue.
 
 **Good news!** You **do not** need to wait for approval before proceeding to Step 2. This record is simply for our Finance Business Partners to review all the context about each order.
 
-### Step 2: Shop and place your order
+### Step 2: Shop and place your order 🛒
 
    1. Log into Brilliant (via Okta) and access the CRO org storefront.
    2. Browse available items within your budget and add them to your cart (not sure about budget? Ask your ASM).
@@ -31,7 +31,7 @@ Prefer a video demo of the process? Check out [this demo](https://www.loom.com/s
       - Review all order details for accuracy.
    4. Submit your order! It will now move to step 3.
 
-### Step 3: Finance review and approval
+### Step 3: Finance review and approval 🔍
 
 Your order will go through the GitLab FP&A team for review *before* it’s processed and shipped by Brilliant's warehouse. Here's how that works:
 
@@ -40,7 +40,7 @@ Your order will go through the GitLab FP&A team for review *before* it’s proce
    3. If approved, you'll receive an email confirmation that your order is now being fulfilled.
    4. If there are questions, your Finance Business Partner will contact you through the GitLab issue you created in Step 1.
 
-### Step 4: Order fulfillment
+### Step 4: Order fulfillment ➡️
 
 Once approved by GitLab's FP&A team, your order moves into fulfillment with Brilliant:
 
@@ -51,11 +51,11 @@ For questions about your order after it's placed, contact support@brilliantmade.
 
 General swag program questions on the GitLab side? Tag your EBA in the #swag Slack channel.
 
-## Important notes on shipping
+## Important notes on shipping 📦
 
 Shipping can be unpredictable, especially if the order has to go through customs. Please be sure to allow plenty of time ahead of planned events or offsites, especially for larger orders.
 
-### Standard turnaround times
+### Standard turnaround times 📅
 
 **For orders being shipped within the US:**
 
@@ -84,7 +84,7 @@ Shipping can be unpredictable, especially if the order has to go through customs
 - For larger orders, avoid adding a company name in the “company” field if possible. This can sometimes flag a shipment as a B2B package and cause delays in customs with certain countries.
 - Not sure about the recipient’s address info? Consider using the “allow clients to choose their gift” option outlined below. This allows the customer to enter their own shipping info.
 
-## How to send someone a gift card
+## How to send someone a gift card 💳
 
 Don’t see what you’re looking for in the CRO org internal shop? Have too tight of a turnaround time to send a physical gift?
 
@@ -92,7 +92,7 @@ If you would prefer to send someone a gift card so that they can shop from the p
 
 General swag program questions? Tag your EBA in the #swag Slack channel.
 
-## FAQs
+## FAQs ❓
 
 **Q: Do I need to wait for approval in my GitLab issue before placing my order in Brilliant?**
 A: No! You can immediately proceed to placing your order in the Brilliant storefront. The issue simply acts as a record for when the Finance Business Partner is reviewing.
@@ -118,4 +118,4 @@ A: We *do not* typically offer custom items for customers, as they’re costly a
 **Q: I have a question that’s not outlined here.**
 A: Please tag your EBA in the #swag channel in Slack.
 
--
+---
