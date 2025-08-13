@@ -198,7 +198,7 @@ between a Domain Expert and a Coach might be very useful.
 #### Functional Experts
 
 Functional Experts are engineers with deep knowledge across specific functional
-areas, which include [Security](/handbook/security/#contacting-the-team), QA,
+areas, which include [Security](/handbook/security/#-contacting-the-team), QA,
 Database, and Infrastructure. You should always consider involving these
 functional experts during the creation of a design document, so that we
 generate awareness early in the cycle and so that they can provide their input.
@@ -280,16 +280,6 @@ design doc.
 Sometimes it also makes sense to document known engineering areas in which we
 haven't made any decisions yet, but we know we will have to. We call them
 "fundamental design areas".
-
-#### Threat model
-
-For security-sensitive designs, include:
-
-- **Threat Model**: Identify assets, threats, and attack vectors using STRIDE or similar methodology
-- **Security Boundaries**: Map trust boundaries between components and services  
-- **Risk Assessment**: Document security risks and their potential impact
-- **Mitigation Strategies**: Describe security controls and their implementation approach
-- **Security Assumptions**: List security assumptions that implementation must maintain
 
 #### Implementation Details
 
