@@ -579,6 +579,8 @@ The hiring manager or PBP should provide confirmation of the new start date via 
 
 ### How to Update a Start Date (AND end date) After a Netherlands contract has been signed
 
+Netherlands contracts are issued as 12-month fixed-term contracts which requires an addendum for BOTH the start and end dates after the contract has been signed.
+
    Please follow the normal start date change [process](/handbook/hiring/talent-acquisition-framework/coordinator/#how-to-update-a-start-date-after-the-contract-is-signed), thereafter, please follow the following steps:
 
    1. Make a copy of this Start Date & End Date Amendment [letter](https://docs.google.com/document/d/1rp1rzCRL-L1ezOOc4Gt4WPqp_YFYP19v/edit?usp=sharing&ouid=101374982305306193323&rtpof=true&sd=true)
