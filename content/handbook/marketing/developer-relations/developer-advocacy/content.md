@@ -326,13 +326,13 @@ Here are some tips to keep in mind:
 
 Review the [Developer Advocacy showcase notes](https://docs.google.com/document/d/1co-DKoR4xn4JNIcynWPjoJsWo3vYzwj8WDFzX3uKrH0/edit?tab=t.0#heading=h.yrmatlea9dpq) (internal) and [recording](https://www.youtube.com/watch?v=qNH8NDShGJA) (public).
 
-### Post-editing with Adobe Premiere Pro
+#### Post-editing with Adobe Premiere Pro
 
 Access: Requires an [Access Request](/handbook/security/corporate/end-user-services/access-requests/), [example](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/30951).
 
 Review the [Developer Advocacy showcase notes](https://docs.google.com/document/d/1co-DKoR4xn4JNIcynWPjoJsWo3vYzwj8WDFzX3uKrH0/edit?tab=t.0#heading=h.yrmatlea9dpq) (internal) and [recording](https://www.youtube.com/watch?v=qNH8NDShGJA) (public).
 
-### Audio gain boost with professional broadcaster microphones
+#### Audio gain boost with professional broadcaster microphones
 
 If you are using a professional broadcaster microphone (e.g. Shure SM7B), and the audio gain is too low, there are different options:
 
@@ -353,7 +353,7 @@ If you are using a professional broadcaster microphone (e.g. Shure SM7B), and th
    - Right-click on the audio track, and select `Audio Gain`.
    - Choose `Set Gain to:` and enter `25 dB`.
 
-### Recording equipment
+#### Recording equipment
 
 Review the discussion and tips in [this FY26Q2 issue (internal)](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/842).
 
