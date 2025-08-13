@@ -379,7 +379,7 @@ Review the discussion and tips in [this FY26Q2 issue (internal)](https://gitlab.
     - Use **Tooltips** for intermediate steps, enabling the **Backdrop setting** when appropriate.
 11. In the Dialogs, please try using action-specific labels like "Commit," "Install," or "Submit" instead of "Next" to make users feel like they are actively engaging with the product.
 12. **Refer to available examples** – Review [existing product tours](#product-tours) to understand the preferred format.
-13. Before releasing any public facing product tour, request a review from the DA team.
+13. Before releasing any public facing product tour, request a review from the Developer Advocacy team.
 
 #### Requesting Access to Navattic
 
@@ -396,9 +396,9 @@ For questions or assistance, reach out to us in our team channel: [#dev-advocacy
 
 Product tours are published in the following locations:
 
-- [DA Handbook](#product-tours)
-- Highspot
-- Docs (follow the GitLab documentation style guide for demo [links](https://docs.gitlab.com/ee/development/documentation/styleguide/#link-to-click-through-demos))
+- [Developer Advocacy content library](#product-tours)
+- [Highspot](#highspot)
+- [GitLab documentation](https://docs.gitlab.com/) (follow the GitLab documentation style guide for demo [links](https://docs.gitlab.com/ee/development/documentation/styleguide/#link-to-click-through-demos))
 
 Additionally, select tours may be featured on the website.
 
