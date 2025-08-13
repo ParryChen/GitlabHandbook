@@ -201,7 +201,6 @@ use the following Organizations features:
 - Create a new Group scoped to an Organization
 - Create a new Project scoped to an Organization
 - Navigate between Organizations and preserve scope via Organization Context
-- Preserve isolation between Organizations via base policy changes
 
 Team members can opt out of the experience in case of emergency.
 
