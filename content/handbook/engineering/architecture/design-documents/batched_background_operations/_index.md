@@ -421,6 +421,14 @@ migration specific tools
 
 So we want to develop a new framework for batched background data operations by (re)using BBM modules.
 
+#### Cell compatibility
+
+`organization_id` will be used as the sharding key. But since the operations can be application wide (eg: `inactive_projects_deletion_cron_worker`) as well,
+BBOs will have `organization_id` only when it's triggered by user action.
+
+So on moving an organization, BBOs with `organization_id` will be moved but the generic ones don't have to be moved because they will be the same across cells.
+And since they are created from cronjobs, organizations moved to the cell will eventually get processed by them (in the further runs).
+
 ## Design and implementation details
 
 Similar to `Database::BatchedBackgroundMigrationWorker` cron, `Database::BatchedBackgroundOperationWorker` will run every minute,
@@ -433,13 +441,33 @@ to reuse them in BBO framework.
 
 #### batched_background_operations
 
-New operations will be created in `batched_background_operations` table. It has ['active', 'paused', 'failed', 'finished'] statuses and below partitions.
+New operations will be created in `batched_background_operations` table and it will be partitioned by `sliding_list` strategy.
 
-1. batched_background_operations_failed (status: failed)
-2. batched_background_operations_finished (status: finished)
+Each partition will contain **7 days** of data, executable (with status active/paused) will be re-inserted before execution to ensure they always end up in the new partition and the old
+partitions will eventually have only failed/finished operations, which can be detached and dropped.
 
-Both the partitions will be further partitioned based on the created timestamp with a retention of 14 days. This will make sure
-finished/failed operations are getting dropped in a regular interval.
+```ruby
+PARTITION_DURATION = 7.days
+
+partitioned_by :partition_id, strategy: :sliding_list,
+  next_partition_if: ->(active_partition) do
+    oldest_record_in_partition = BatchedBackgroundOperation
+      .select(:id, :created_at)
+      .for_partition(active_partition.value)
+      .order(:id)
+      .limit(1)
+      .take
+
+    oldest_record_in_partition.present? && oldest_record_in_partition.created_at < PARTITION_DURATION.ago
+  end,
+  detach_partition_if: ->(partition) do
+    !BatchedBackgroundOperation
+      .for_partition(partition.value)
+      .executable # with status [active, paused]
+      .exists?
+  end
+end
+```
 
 #### batched_background_operation_jobs
 
