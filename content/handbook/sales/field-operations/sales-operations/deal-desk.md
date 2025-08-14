@@ -79,23 +79,46 @@ It is the responsiblity of the Sales team to plan ahead and submit requests prio
 
 #### Regional Structure
 
-As of 2022-02-01, the Deal Desk team is structured as follows:
+As of 2025-08-15, the Deal Desk team is structured as follows:
 
-**AMER Team:**
+## Global Leadership
+- **Sr Director, Deal Desk:** Carli Nodari
 
-- Manager, Deal Desk (AMER)
-  - Deal Desk Analyst, Alliances (Global)
-  - Deal Desk Specialist (AMER)
-  - Deal Desk Specialist (AMER)
-  - Deal Desk Specialist (AMER)
+---
 
-**EMEA/APAC TEAM:**
+## Global Process Owners (GPO)
+- **Manager, Deal Desk GPO:** Chris Hannigan
+- **Manager, Deal Desk GPO:** Megan Sykes
 
-- Manager, Deal Desk (EMEA/APAC)
-  - Deal Desk Analyst (APAC)
-  - Deal Desk Analyst (EMEA)
-  - Deal Desk Specialist (EMEA)
-  - Deal Desk Analyst (Alliances) (Open Req)
+---
+
+## AMER & Public Sector
+- **Manager, Deal Desk:** Haley Nolan
+- **Deal Desk Strategist:** Prathyusha Lakshmipuram  
+- **Deal Desk Strategist:** Katheline Do  
+- **Deal Desk Strategist:** Shane Winnyk  
+- **Deal Desk Analyst:** Casey Jordan  
+- **Deal Desk Analyst:** Sam Tang  
+- **Deal Desk Specialist:** A'Jah Watts  
+
+---
+
+## EMEA
+- **Manager, Deal Desk:** Alessandra Pianti  
+- **Deal Desk Strategist:** Tomke Costello  
+- **Deal Desk Strategist:** Simone Polverini  
+- **Deal Desk Strategist:** Donatela Cekada  
+- **Deal Desk Analyst:** Ariele Scheffel  
+- **Deal Desk Analyst:** Dominik Škofić  
+- **Deal Desk Analyst:** Holly Yeomans  
+- **Deal Desk Specialist:** Olga Kwiatek  
+
+---
+
+## APAC & Japan
+- **Senior Manager, Deal Desk:** Guru Kannan  
+- **Deal Desk Strategist:** Kriti D'Souza  
+- **Deal Desk Analyst:** Shrikant Bentur  
 
 ### Communicating with the Deal Desk Team
 
@@ -131,14 +154,13 @@ In case of a specific opportunity or quote related question please Request Suppo
 
 Deal Desk process updates and announcements will be communicated via #field-fyi, #sales and #sales-support Slack channels.
 
-#### Deal Desk Office Hours
+# Deal Desk Office Hours
 
-Weekly Deal Desk Office Hours are scheduled as follows:
+**Weekly Deal Desk Office Hours are scheduled as follows:**
+- **EMEA Office Hours:** Tuesday at 2:00 PM GMT  
+- **AMER Office Hours:** Wednesday at 12:00 PM EST
 
-- EMEA Office Hours: Thursday at 10:30 GMT,
-- US Office Hours: Wednesday at 12:00 PM EST.
-
-During Month End, Office Hours will take place on Monday, Wednesday, and Friday, scheduled in both AMER and EMEA time zones. Calendar invites will be sent to Sales-All Distribution group. Priority will be given to opportunities closing within the quarter.
+During the end of a Quarter, Office Hours will take place on Monday, Wednesday, and Friday, scheduled in both AMER and EMEA time zones. Calendar invites will be sent to Sales-All Distribution group. Priority will be given to opportunities closing within the quarter.
 
 Supported topics include:
 
