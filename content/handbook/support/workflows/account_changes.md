@@ -51,7 +51,7 @@ If ownership is verified, then:
 Examples:
 
 - Removing an identity tied to the user account. The identity should also be verified in these cases.
-- Adding a secondary email address to a paid user's account, for example when security emails cannot be delivered for any reason.
+- Adding a secondary email address to a paid user's account, such as when security emails cannot be delivered for any reason.
 
 ## Releasing an Email Address
 
