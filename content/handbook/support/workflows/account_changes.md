@@ -48,9 +48,10 @@ If ownership is verified, then:
 1. [Confirm permission for the changes](#asking-permission).
 1. Add an [Admin Note](/handbook/support/workflows/admin_note) to the user's account.
 
-Example:
+Examples:
 
-1. Removing an identity tied to the user account. The identity should also be verified in these cases.
+- Removing an identity tied to the user account. The identity should also be verified in these cases.
+- Adding a secondary email address to a paid user's account, for example when security emails cannot be delivered for any reason.
 
 ## Releasing an Email Address
 
