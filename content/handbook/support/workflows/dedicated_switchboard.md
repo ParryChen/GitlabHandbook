@@ -26,9 +26,11 @@ During [onboarding](https://docs.gitlab.com/administration/dedicated/#onboarding
 
 GitLab Support Engineers can access [Switchboard for Preprod](https://console.gitlab-dedicated.systems/) deployments. Look for the **Switchboard Preprod Dedicated** tile in Okta.
 
-### MFA reset
+### Multi-factor authentication (MFA) reset
 
-There is currently no self-serve option for Switchboard users to reset their MFA. Please raise a [Request for help issue for the Switchcboard team](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Switchboard).
+Switchboard users cannot reset their MFA themselves.
+
+To reset MFA, create a [request for help issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Switchboard) for the Switchboard team.
 
 ## Accessing customer configuration
 
