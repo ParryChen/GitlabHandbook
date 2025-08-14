@@ -137,6 +137,3 @@
 
 # Triage policy with Duo page moved to docs - remove 2025-12-31
 /handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/create-triage-policy-with-gitlab-duo-workflow-guide/ https://docs.gitlab.com/development/duo_workflow/create_triage_policy_with_gitlab_duo_workflow_guide/ 301
-
-# Infrastructure Platforms reorg - remove 2025-12-31
-/handbook/engineering/infrastructure/ /handbook/engineering/infrastructure-platforms/ 301
