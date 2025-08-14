@@ -26,6 +26,7 @@ Throughout this document, you will see the term “contingent workers” used. T
 Definition: A staffing agency for staff augmentation is a third-party company that employs workers and assigns them to work at GitLab to supplement GitLab’s existing workforce on a temporary basis. The agency serves as the legal employer, handling all employment responsibilities, while the workers perform their duties under the direction and control of the client organization.
 
 **Key Characteristics:**
+
 - **Legal employer relationship:** Agency employs the workers as employees
 - **Client direction:** Workers take day-to-day direction from GitLab
 - **Temporary placement:** Workers are assigned to fill specific roles or projects
@@ -33,6 +34,7 @@ Definition: A staffing agency for staff augmentation is a third-party company th
 - **Scalable solution:** Allows GitLab to quickly add or reduce workforce capacity
 
 **Agency Responsibilities**:
+
 - Recruiting and screening candidates
 - Employment compliance and legal obligations
 - Payroll processing and tax withholdings
@@ -41,6 +43,7 @@ Definition: A staffing agency for staff augmentation is a third-party company th
 - Performance management coordination with client
 
 **GitLab Responsibilities**:
+
 - Providing work direction and supervision
 - Setting work schedules and performance expectations
 - Providing necessary equipment
@@ -48,16 +51,19 @@ Definition: A staffing agency for staff augmentation is a third-party company th
 - Paying agency fees (which include worker hourly wages plus markup)
 
 **Employment Classification Risks**:
+
 - Medium risk - Co-employment concerns if GitLab exercises too much control over employment terms
 - Risk of joint employer liability for wage/hour, benefits, and discrimination claims
 - Agency responsible for payroll taxes,
 - If the worker ultimately is converted to a GitLab employee, the time spent serving as a contractor is often included in the worker’s employment tenure for certain statutory rights, such as FMLA.
 
 **Vendor Management**: 
+
 - Manage agency relationship, not individual workers; performance managed through agency 
 - Payment Flows: GitLab pays agency, agency pays workers as W-2 employees
 
 **What GitLab CAN Do**:
+
 - Direct **daily work activities** and tasks
 - Set **work schedules** and hours
 - Provide equipment
@@ -69,6 +75,7 @@ Definition: A staffing agency for staff augmentation is a third-party company th
 - Require **time tracking** and attendance
 
 **What GitLab CANNOT Do**:
+
 - **Hire or fire** the worker directly (must go through agency)
 - Set **compensation rates** directly
 - Provide **employee benefits** (agency's responsibility)
@@ -82,17 +89,20 @@ Definition: A staffing agency for staff augmentation is a third-party company th
 Varies by jurisdiction and agency policies
 
 **Common Industry Practices:**
+
 - **12-24 months** typical maximum before conversion consideration
 - **Some agencies cap at 12 months** to avoid co-employment risks
 - **Regional laws vary** - some regions and US states have specific timeframes triggering benefits eligibility
 
 **Risk Factors with Extended Placements:**
+
 - **Co-employment liability** increases with duration
 - **Benefits obligations** may be triggered by state law
 - **Equal treatment expectations** - long-term staff aug workers may expect employee-like treatment
 - **Conversion pressure** - agencies often push for conversion to permanent placement
 
 **Best Practices**:
+
 - **Check agency policies** - Many have built-in conversion requirements
 - **Regional law compliance** - Review local country/state regulations on temporary worker rights
 - **Conversion planning** - Have clear criteria for when to convert to FTE
@@ -103,6 +113,7 @@ Varies by jurisdiction and agency policies
 **Definition:** Companies under Master Service Agreement (MSA) that deploy their own employees to deliver services to GitLab.
 
 **Employment Classification Risks:**
+
 - **Lowest risk** - Vendor is the employer, handles all employment obligations
 - Risk limited to ensuring the vendor has proper worker classification
 - Should verify vendor's employment practices and insurance coverage
@@ -112,6 +123,7 @@ Varies by jurisdiction and agency policies
 **Payment Flows:** GitLab pays the vendor (typically fixed fee with payments based on mutually agreed upon deliverables or milestones), the vendor pays workers 
 
 **What GitLab CAN Do:**
+
 - Define **project requirements** and deliverables
 - Set **project timelines** and milestones
 - Approve or reject **vendor's proposed team members**
@@ -123,6 +135,7 @@ Varies by jurisdiction and agency policies
 - Request **team member replacements** through vendor
 
 **What GitLab CANNOT Do:**
+
 - **Directly supervise** individual workers daily
 - Set **individual work schedules** for individual workers
 - Provide **HR direction** to individual workers
@@ -132,12 +145,12 @@ Varies by jurisdiction and agency policies
 - Manage **payroll or benefits** for individual workers
 - Exercise **disciplinary authority** over individuals
 
-
  **Independent Contractor** (option not preferred, used by exception only)
 
 **Definition:** Self-employed individuals providing services under direct contract with GitLab.
 
 **Employment Classification Risks:**
+
 - **Highest risk** - Direct misclassification exposure if the worker is deemed an employee
 - Must pass the IRS 20-factor test and behavioral/financial/relationship control tests
 - GitLab bears full responsibility for proper classification
@@ -148,6 +161,7 @@ Varies by jurisdiction and agency policies
 **Payment Flows:** GitLab pays contractors directly, issues 1099-NEC 
 
 **What GitLab CAN Do:**
+
 - Define the **outcome/deliverable** required
 - Set **deadlines** for completion
 - Provide **project specifications** and requirements
@@ -157,6 +171,7 @@ Varies by jurisdiction and agency policies
 - Set **quality standards** for deliverables
 
 **What GitLab CANNOT Do:**
+
 - Control **how** the work gets done (methods, processes, tools)
 - Set **daily work schedules** or require specific hours
 - Mandate **where** the work is performed
@@ -169,14 +184,17 @@ Varies by jurisdiction and agency policies
 - Provide **employee benefits** or perks
 
 **Length of Service Considerations**
+
 - **No legal cap**, but practical risk increases over time
 - **Risk Factors with Long-term Relationships:**
+
   - **Economic dependence** - If the contractor becomes financially dependent on GitLab (primary income source)
   - **Integration patterns** - Extended relationships can blur into employee-like arrangements
   - **Government scrutiny** - Multi-year relationships draw more attention during audits
   - **Behavioral drift** - Tendency to treat long-term contractors more like employees over time
 
 **Best Practices:**
+
 - **Project-based renewals** - Structure as discrete projects rather than ongoing retainers
 - **Regular relationship audits** - Review every 12-18 months to ensure compliance
 - **Clear project boundaries** - Each renewal should have a defined scope and deliverables
@@ -187,27 +205,34 @@ Varies by jurisdiction and agency policies
 **Definition:** Third-party companies providing specialized services related to GitLab implementations/projects, with flexible payment models.
 
 **Employment Classification Risks:**
+
 - **Low to Medium risk** depending on payment model
 - GitLab-paid: Similar to vendor model but may have less control over worker selection/management
 - Customer-paid: Minimal direct employment risk to GitLab, but potential liability if GitLab exercises significant control
 
 **Vendor Management:**
+
 - GitLab-paid: Full vendor management including contract terms, performance metrics
 - Customer-paid: Lighter touch - certification, enablement, relationship management
 
 **Payment Flows:**
+
 - Model A: GitLab pays partner directly under MSA/SOW
 - Model B: Customer pays partner directly, GitLab manages relationship/standards
 
 **What GitLab CAN Do:**
+
 - **For GitLab-paid partners:**
+
   - Set **project scope** and deliverables
   - Define **quality standards** and requirements
   - Provide **technical specifications**
   - Request **progress updates**
   - Approve **project milestones**
   - Require **certifications or qualifications**
+
 - **For Customer-paid partners:**
+
   - Provide **product training** and certification
   - Set **partnership standards** and requirements
   - Offer **technical support** and resources
@@ -215,18 +240,21 @@ Varies by jurisdiction and agency policies
   - Manage **partnership relationship**
 
 **What GitLab CANNOT Do:**
+
 - **For GitLab-paid partners:**
+
   - **Directly manage** individual consultants daily
   - Control **internal business operations**
   - Set **employment terms** for partner's staff
   - Require **exclusive relationship** (unless contracted)
+
 - **For Customer-paid partners:**
+
   - Control **project execution** directly
   - Direct **individual consultants**
   - Set **billing rates** to customers
   - Exercise **supervisory authority**
   - Guarantee **payment** (customer's responsibility)
-
 
 ## 4. COUNTRY HIRING GUIDELINES
 
