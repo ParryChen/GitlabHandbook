@@ -159,7 +159,7 @@ In case of a specific opportunity or quote related question please Request Suppo
 
 Deal Desk process updates and announcements will be communicated via #field-fyi, #sales and #sales-support Slack channels.
 
-# Deal Desk Office Hours
+## Deal Desk Office Hours
 
 **Weekly Deal Desk Office Hours are scheduled as follows:**
 
@@ -177,7 +177,7 @@ Supported topics include:
 - Validation/segmentation of closed opportunities
 - And anything else to help drive opportunities closing within the quarter!
 
-#### Deal Desk AMA
+### Deal Desk AMA
 
 Deal Desk AMA's are an opportunity to invite someone from Deal Desk to your local team call. We can help address any questions regarding quote processes, best practices, or unique deal structures. Think of this as an opportunity for your team to learn together on general topics for quoting or opportunity management. For specific questions related to in-flight opportunities, it is best to join [Deal Desk Office Hours](/handbook/sales/field-operations/sales-operations/deal-desk/#deal-desk-office-hours).
 
