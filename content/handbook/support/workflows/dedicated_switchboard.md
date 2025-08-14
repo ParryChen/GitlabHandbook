@@ -26,10 +26,9 @@ During [onboarding](https://docs.gitlab.com/administration/dedicated/#onboarding
 
 GitLab Support Engineers can access [Switchboard for Preprod](https://console.gitlab-dedicated.systems/) deployments. Look for the **Switchboard Preprod Dedicated** tile in Okta.
 
-### Password reset
+### MFA reset
 
-There is currently no self-serve option for switchboard users to reset their passwords. This feature is being worked on in [issue 3982](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/3982) (internal).
-Until this feature is implemeted, please raise a [Request for help issue for the Switchcboard team](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Switchboard).
+There is currently no self-serve option for Switchboard users to reset their MFA. Please raise a [Request for help issue for the Switchcboard team](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-Switchboard).
 
 ## Accessing customer configuration
 
