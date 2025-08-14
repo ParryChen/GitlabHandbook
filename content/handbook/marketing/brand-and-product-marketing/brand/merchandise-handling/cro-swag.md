@@ -18,7 +18,7 @@ Prefer a video demo of the process? Check out [this demo](https://www.loom.com/s
    2. Fill out all required fields.
    3. Submit the issue.
 
-**Good news!** You **do not** need to wait for approval before proceeding to Step 2. This record is simply for our Finance Business Partners to review all the context about each order.
+**Good news!** You **do not** need to wait for approval before proceeding to Step 2. This record is simply for our [Finance Business Partners](https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#finance-business-partner-list) to review all the context about each order.
 
 ### Step 2: Shop and place your order 🛒
 
@@ -35,7 +35,7 @@ Prefer a video demo of the process? Check out [this demo](https://www.loom.com/s
 
 Your order will go through the GitLab FP&A team for review *before* it’s processed and shipped by Brilliant's warehouse. Here's how that works:
 
-   1. Your order is automatically routed via email to the Finance Business Partner for your department.
+   1. Your order is automatically routed via email to the [Finance Business Partner](https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#finance-business-partner-list) for your department.
    2. They'll review your order in the Brilliant tool within 2 business days.
    3. If approved, you'll receive an email confirmation that your order is now being fulfilled.
    4. If there are questions, your Finance Business Partner will contact you through the GitLab issue you created in Step 1.
@@ -98,7 +98,7 @@ General swag program questions? Tag your EBA in the #swag Slack channel.
 A: No! You can immediately proceed to placing your order in the Brilliant storefront. The issue simply acts as a record for when the Finance Business Partner is reviewing.
 
 **Q: Who will be reviewing and approving my order?**
-A: Your team's designated Finance Business Partner will review your request. You can find the list of Finance Business Partners by team on the [Finance Business Partner handbook page](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#finance-business-partner-list).
+A: Your team's designated Finance Business Partner will review your request. You can find the list of Finance Business Partners by team on the [Finance Business Partner handbook page](https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#finance-business-partner-list).
 
 **Q: How long will it take for my order to be approved by FP&A after I submit it?**
 A: Finance Business Partners aim to review and approve orders within 2 business days. Once they’ve approved, you will get an email confirmation that your order has entered fulfilment by Brilliant.
@@ -107,7 +107,7 @@ A: Finance Business Partners aim to review and approve orders within 2 business 
 A: No, not for standard shipping. Expedited shipping will be tracked for each team to ensure it’s being used only when necessary. See more shipping notes in the shipping section above.
 
 **Q: How do I know how much budget my team has remaining?**
-A: If you’re not sure how much budget you have to work with, check in with your ASM or [Finance Business Partner](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#finance-business-partner-list). Your Finance Business Partner is tracking team budgets each quarter and will consider this when reviewing your order.
+A: If you’re not sure how much budget you have to work with, check in with your ASM or [Finance Business Partner](https://handbook.gitlab.com/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#finance-business-partner-list). Your Finance Business Partner is tracking team budgets each quarter and will consider this when reviewing your order.
 
 **Q: What if I want to send something that's not available in the storefront?**
 A: If you see something in the public-facing [GitLab swag shop](https://shop.gitlab.com/) that you’d like to send to a customer, you can opt to send them a gift card (see process outlined above) instead to purchase the item themselves. We cannot send a physical item from the public swag shop, this will need to be done via a gift card.
