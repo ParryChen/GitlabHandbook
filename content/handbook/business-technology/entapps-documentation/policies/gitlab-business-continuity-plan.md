@@ -24,7 +24,7 @@ GitLab, by its remote-only nature, is not easily affected by typical causes of b
 
 ### BCP for Remote Workers
 
-In case of an all-remote company like GitLab, it is sufficient to have simple contingency plans in the form of service-level agreements with companies that host our data and services. The advantage of an all-remote workforce like GitLab is that if there are clusters of people or systems that are unavailable, the rest of the company will continue to operate normally. By nature of GitLab’s structure as a fully remote company, the Incident Response Process encompasses the bulk of our Business Continuity Plan. More information regarding Incident Response and its relationship with Business Continuity can be found [here](/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan/).
+In case of an all-remote company like GitLab, it is sufficient to have simple contingency plans in the form of service-level agreements with companies that host our data and services. The advantage of an all-remote workforce like GitLab is that if there are clusters of people or systems that are unavailable, the rest of the company will continue to operate normally. By nature of GitLab’s structure as a fully remote company, the Incident Response Process represents the bulk of our Business Continuity Plan. More information regarding Incident Response and its relationship with Business Continuity can be found [here](/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan/).
 
 ### Escalations
 
@@ -32,15 +32,15 @@ Procedures can be found [here](/handbook/security/security-operations/sirt/sec-i
 
 ### What triggers the Business Continuity Plan
 
-The Business Continuity Plan is triggered during [SIRT's Incident Response Procedures]((/handbook/security/security-operations/sirt/sec-incident-response/) immeditately following declaration of a Security Incident.
+The Business Continuity Plan is triggered during [SIRT's Incident Response Procedures]((/handbook/security/security-operations/sirt/sec-incident-response/) in the event that support is required outside of SIRT's standard operations.
 
-Upon activation, Security Risk will create a private Slack channel for the incident and add the relevant stakeholders as defined below.
+Upon activation SIRT will ping the #BCP_Events channel for triage.
 
 #### Engagement message template
 
 When the BCP is triggers, a thread will be opened in #BCP_Events tagging all members using the template below.
 
-> @here, GitLab's Business Continuity Plan has been invoked in response to a SIRT incident. Tagged stakeholders should review incident details to determine whether action is necessary to restore operations.
+> @here, GitLab's Business Continuity Plan has been invoked in response to a SIRT incident. Tagged stakeholders should review incident details to determine whether action is necessary.
 
 | Business Impact | Handbook Page | Slack Channel |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ When the BCP is triggers, a thread will be opened in #BCP_Events tagging all mem
 
 ### Vendor communication and service restoration plan
 
-A plan cannot be successful without restoring customer confidence. As a final step, ensure that there is a detailed vendor communication plan as part of the Business continuity preparation plan. This plan will check for all the systems and services to ensure normal operations have resumed as intended once the damage is repaired in the area. Also, include the section to check with the main service providers on restoration and access. Alternate suppliers and service providers should be identified for critical services where possible.
+A plan cannot be successful without restoring customer confidence. As a final step, ensure that there is a detailed vendor communication plan as part of the Business continuity preparation plan. This plan will check for all the systems and services to ensure normal operations have resumed as intended once the damage is repaired in the area. Also, include the section to check with the main service providers on restoration and access. Alternate suppliers and service providers should be identified for critical services if applicable.
 
 ### Root Cause Analysis
 
@@ -64,9 +64,9 @@ External communications should be issued once the scope and impact of the incide
 
 ## Business Continuity Test
 
-After formalizing the business continuity plan, or BCP,  the next important step is to test the plan. Testing verifies the effectiveness of the plan, trains plan participants on what to do in a real scenario, and identifies areas where the plan needs to be strengthened. A test of the plan must be conducted at least annually, and should have clearly defined test objectives and success criteria prior to the test.
+After formalizing the business continuity plan, or BCP,  the next important step is to test the plan. Testing verifies the effectiveness of the plan, informs plan participants on what to do in a real scenario, and identifies areas where the plan needs to be strengthened. A test of the plan must be conducted at least annually, and should have clearly defined test objectives and success criteria prior to the test.
 
-Note that by nature of GitLab’s operating structure as a fully remote company, the Incident Response Process encompasses the bulk of our Business Continuity Plan. The scope of  Incident Response testing may be expanded to include other parties that could be impacted by the incident and serves as our BCP testing activity.
+Note that by nature of GitLab’s operating structure as a fully remote company, the Incident Response Process encompasses the bulk of our Business Continuity Plan. The scope of  Incident Response testing may be expanded to include other parties that could be impacted by the incident and serves as evidence of our BCP testing activity.
 
 ### Testing the plan
 
@@ -85,7 +85,7 @@ The below criteria must be met when performing the BCP test:
 ### Business Continuity Plan Testing Scenarios
 
 There are several types of tests, such as a plan review, a tabletop test, or a simulation test, which was detailed in the previous section.
-Some testing scenarios that can be performed, are given below:
+Some example testing scenarios that may be performed, are provided below:
 
 1. Data Loss/Breach
 
@@ -109,7 +109,7 @@ Some testing scenarios that can be performed, are given below:
     - For these scenarios, the BC plan needs to outline the actions to be taken. An alternate mode of communication should be tested for its reliability and efficiency, for a company like GitLab which has team members all around the globe.
     - Regular updates to all GitLab team members contact information, so that all of them can receive timely notifications thus streamlining the disaster scenario process.
 
-This plan is reviewed and updated annually and after significant organizational changes.
+This plan is reviewed and updated annually or after significant organizational changes.
 
 ## Exceptions
 
