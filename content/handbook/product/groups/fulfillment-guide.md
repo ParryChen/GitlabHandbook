@@ -56,7 +56,7 @@ Not all Fulfillment features are available at the time for all types of customer
 | Ultimate | Duo Pro | SM (online cloud licensing) | Not offered today | NA | NA | NA |
 | Ultimate | Duo Enterprise | SM (online cloud licensing) | 60 days | Active subscription required, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Enterprise access based on existing cloud license |
 | Premium (including Duo Core)| NA | .Com | Not offered today | NA | NA | NA |
-| Ultimate (including Duo Core) | NA | .Com | 30 days | Free, Premium and Ultimate customers | Possible via Support team Internal request | User can start trial from marketing landing page |
+| Ultimate (including Duo Core) | NA | .Com | 30 days | Free, Premium and Ultimate customers | Possible via Support team Internal request | NA |
 | Premium | Duo Enterprise | .Com | Not offered today | NA | NA | NA |
 | Ultimate | Duo Enterprise | .Com | 30 days for free namespaces and 60 days for Premium and Ultimate customers | Free EE, Premium and Ultimate customers | Possible via Support team Internal request | User can start trial from namespace or marketing landing page |
 | Ultimate | Duo Enterprise | Dedicated | Not offered publicly but existing Self-managed forms support a self serve trial | Ultimate dedicated commercial customers, Not possible for Dedicated PubSec customers | Not possible, requires a new $0 quote | NA |
