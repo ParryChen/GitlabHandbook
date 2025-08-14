@@ -872,6 +872,19 @@ Dashboard Features:
 - The `PSE Vouchers Used` tab lists partner PSE voucher codes and expiration dates
 - The `PSP Eligibility` tab provides visibility into each partners PSP and compliance status
 
+## Partner Account Mapping 
+
+AWS and GCP reps often request joint account mapping with their Cloud ESM to identify shared accounts in their territories. The following steps can be used to request an account mapping data pull.
+
+1. Partner completes the Account Mapping Template and sends it to the GitLab ESM.  Columns A-B are required.
+2. ESM sends the account mapping template to their ecosystem specialist or to #global-ecosystem-programs-ops to request a partner mapping data run. 
+3. Ecosystem Specialist runs the account mapping template through the [Confidential] [Internal DI Only] Account Mapping 2026 sheet. This doc is only visible to the ecosystem specialist team due to SAFE requirements. 
+4. Ecosystem Specialist will copy the results onto two docs:
+- A standalone g-sheet doc that can be shared with the hyperscaler account rep.
+- The master [INTERNAL ONLY] Account Mapping Results sheet. This is an internal-only view of all account mapping requests. A new tab will be created for each request with the naming convention MM/DD/YY - [Requestor].
+5. Ecosystem Specialists will clear the Account Mapping Template and Account Mapping sheet so they are ready for the next user.
+6. ESM will share the results with their account rep
+
 ## Partner Insights
 
 The Ecosystem Operations team provides [Partner Insights](https://docs.google.com/spreadsheets/d/1DfwnsWbKSUbY21KIzCh2hZH3cgJZltmjXSsCeObLT58/edit#gid=98500586) data to Ecosystem Sales Managers to help with building partner Business Plans and preparing for QBRs and partner meetings. These insights are intended to help Ecosystem Sales Managers have productive conversations with partners to identify what is going well so it can be replicated, as well as address opportunities for improvement to develop stronger and more valuable partnerships.
