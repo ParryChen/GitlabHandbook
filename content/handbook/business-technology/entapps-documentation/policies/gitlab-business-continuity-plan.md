@@ -118,6 +118,6 @@ Exceptions to this procedure will be tracked as per the [Information Security Po
 ## References
 
 - [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/)
-- [Disaster Recovery Plan (DRP)](/gitlab-com/gl-infra/readiness/-/blob/master/library/disaster-recovery/index.md)
+- [Disaster Recovery Plan (DRP)](https://gitlab.com/gitlab-com/gl-infra/readiness/-/blob/master/library/disaster-recovery/index.md)
 - [Security Risk Team](/handbook/security/security-assurance/security-risk/)
 - [SIRT](/handbook/security/security-operations/sirt/)
