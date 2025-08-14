@@ -41,6 +41,13 @@ We opt for industry accepted standards and implementations, which reinforces our
 
 Build reusable components, not point solutions. Transform observability into a unified platform that provides self-service access to all observability data with consistent data structures and query interfaces.
 
+We treat the observability services and tools we build as internal products with external-quality standards. This means:
+
+- **Documentation**: Our tools and services are documented as thoroughly as any product you would purchase or use externally
+- **Reliability**: We maintain the same quality standards for internal tools that we would expect from any production service
+- **User Experience**: We design interfaces and workflows that are intuitive and require minimal tribal knowledge to use effectively
+- **Support**: We provide clear support channels and maintain comprehensive troubleshooting resources
+
 ## Goals
 
 This is an aspirational list of goals that we would like to achieve in the next five years and should be used as a source of inspiration for project planning and roadmap creation.
