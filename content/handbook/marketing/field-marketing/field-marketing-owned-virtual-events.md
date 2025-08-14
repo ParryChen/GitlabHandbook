@@ -210,6 +210,14 @@ It's not recommended to have more than a few hosts because it can get a bit conf
 
 1. *Optional* **HEADER IMAGE**: If applicable, click on branding and update the header.
 1. *Optional* **POLLING**: If applicable, add polling questions to the webcast or workshop by following the instructions in the video below. You do not need to make the polling question answers anonymous. Canned questions (utilized for webcasts only) are not added to Zoom but can be added to the Day Of Agenda so all presenters/moderators have access.
+1. *Optional* **SURVEY**: If applicable, if you want to gather feedback from attendees, you can set up a post-webinar survey that will automatically launch when participants leave the webcast. Please follow the steps below:
+
+   - Click the name of the webinar you want to add a survey to.
+   - Click the Survey tab.
+   - Choose either - Create New Survey: This option takes you to the survey builder to create a new survey. Select the question type for the first question. Click + Add Question, to add another question to the survey. Click Save to allow the survey to be sent after webinars.
+   - or Use a 3rd Party Survey - If you would like to use a survey outside of Zoom example, google form. Click Use a 3rd party survey. Enter the link to the survey you want to use. Click Save.
+   - For more details on zoom post event surveys, [click here](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066485).
+  
 1. **WATCH ATTENDEE MAX**: Make sure to regularly monitor the registration counts (webcast capacity is 1,000 attendees) and workshop capacities [listed here](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#workshop-registration-caps-and-closing-registration). If your workshop or webcast capacity is reached, please follow the instructions [here](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#workshop-registration-caps-and-closing-registration) to close registration.
 
 **Adding poll questions to a webcast**
@@ -967,31 +975,15 @@ FMMs will need to keep a close eye on the time. Notify the team and the next pre
 
 ### Post-Event
 
-**DRI: FMM**
-
-- Close out reporting
-- Raffle award closing
-- Close issue
-- Deactivate Marketo registration campaigns
-  - Under "Schedule" on the `01a Registration Flow (single timeslot)` or `01b Registration Flow (Multi-timeslot)` smart campaign, click `Deactivate` once the webcast has completed.
-
-#### Logging in to the Zoom Webcast Account
-
-For many post-event tasks, you must be logged in to the Field Marketing Zoom Webcast account. To do this:
-
-- Navigate to zoom.com on your web browser
-- Click on `My Account` which will log you into your personal Zoom account
-- Click on your account picture at the top right hand corner
-- Click `Sign Out`
-- Click `Sign In` and utilize the `Zoom Webcast Login` that is saved in the Marketing 1pass
-- You will then be signed in to the Zoom Webcast Account
-- Remember to log out of the Zoom Webcast Account when you are done and sign back in to your personal Zoom account
-
 #### Downloading the Recording from Zoom
 
 **DRI: FMC**
 
-- Please see [this section](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#downloading-the-recording-from-zoom) for detailed instructions on how to download a Zoom recording.
+- Please follow detailed instructions in the Workshop/Webcast section of the Asana project.
+
+#### Virtual Workshop Recordings gdrive
+
+- Per the instructions in the Asana project, the FMC will upload the workshop recording to the [Virtual Workshop Recordings gdrive](https://drive.google.com/drive/u/0/folders/1JRy7d-_9iPhOd9KaDyHFVVIjY9twYR3U) for future internal team reference.
 
 #### Closing out Workshops
 

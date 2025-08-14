@@ -46,7 +46,7 @@ PathFactory is not a single source of truth (SSoT) for all GitLab content, but r
 
 ## Access
 
-The Marketing Operations team is responsible for managing access requests & provisioning the appropriate level of access for each role/function. PathFactory is not provisioned as a baseline entitlement. If you or your team require access, please open a [`Single Person Access Request` issue](/handbook/security/corporate/end-user-services/onboarding-access-requests/access-requests/) and provide business reason why access is needed. For certain permissions or roles, you may be required to go through training before access is provisioned.
+The Marketing Operations team is responsible for managing access requests & provisioning the appropriate level of access for each role/function. PathFactory is not provisioned as a baseline entitlement. If you or your team require access, please open a [`Single Person Access Request` issue](/handbook/security/corporate/end-user-services/access-requests/access-requests/) and provide business reason why access is needed. For certain permissions or roles, you may be required to go through training before access is provisioned.
 
 ### User Roles
 
@@ -561,7 +561,7 @@ You are able to change the appearance of the following components of a content t
 
 The [Languages feature](https://support.pathfactory.com/kb/introduction-to-languages/) gives you complete control over the text displayed to visitors on your promoters within content tracks and on website promoters. This feature also allows you to create language groups for languages other than English, and to customize the text that will be displayed for those languages.
 
-There is no native integration between [Smartling](/handbook/marketing/localization/smartling) and PathFactory. To create a new language configuration in PathFactory and submit the default English source text available in PathFactory's language configuration menu, you must create a CSV. You can only include/exclude columns for translation in CSV. [See the help center article](https://help.smartling.com/hc/en-us/articles/360008000593-CSV-Files) for more info on formatting CSV files to submit for translation.
+There is no integration between the [Localization technology stack](/handbook/marketing/localization/localization_technology/) and PathFactory. To create a new language configuration in PathFactory and submit the default English source text available in PathFactory's language configuration menu, you must create a CSV. You can only include/exclude columns for translation in CSV. [See the help center article](https://help.smartling.com/hc/en-us/articles/360008000593-CSV-Files) for more info on formatting CSV files to submit for translation.
 
 1. We currently have English, French, German, Korean, and Japanese configurations for `Languages`.
 1. [Languages PathFactory currently supports](https://support.pathfactory.com/kb/using-languages/)

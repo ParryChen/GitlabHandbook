@@ -8,18 +8,20 @@ In order to officially "graduate" from Sales Onboarding at GitLab and be awarded
 
 ### Sales, Customer Success and SDR Roles
 
-- Complete [Sales Quick Start learning path in LevelUp](https://levelup.gitlab.com/courses/sales-quick-start) prior to the SQS Workshop (at least 80% completion required before starting the SQS Workshop, though 100% is preferred). The Sales Quick Start pre-work is an 15 hour time commitment consisting of 20 action items.
+- Complete [Sales Quick Start learning path in LevelUp](https://university.gitlab.com/courses/sales-quick-start) prior to the SQS Workshop (at least 80% completion required before starting the SQS Workshop, though 100% is preferred). The Sales Quick Start pre-work is an 15 hour time commitment consisting of 20 action items.
   - 11 eLearning Courses
   - 11 Quizzes (Total of 75 multiple choice questions)
     - You must score 80% or better to pass each quiz.
   - 4 Free Response Questions
   - 3 Coffee Chats
   - 2 Surveys (Pre & Post Workshop)
-- The [Sales Quick Start Workshop](/handbook/sales/onboarding/) is a 19 hour time commitment consisting of 17 instructor led trainings including Command of the Message, our value based selling methodology, with 5 hands on group activities.
+- The [Sales Quick Start Workshop](/handbook/sales/onboarding/) is a 19 hour time commitment consisting of 18 instructor led trainings including Command of the Message, our value based selling methodology, with 5 hands on group activities.
   - Customer Focus: Command of the Message - Value Selling Methodology - (6 hours)
-  - Solution Focus: Intro to GitLab Product & Personas - (50 minutes)
+  - Customer Focus: Intro to Business Value Platform - ROI Calculator - (50 minutes)
+  - Solution Focus: Intro to GitLab Pitch & Market Overview - (50 minutes)
   - Solution Focus: Intro to the Competition - (50 minutes)
   - Operational Excellence: MEDDPPICC - (1 hour 30 minutes)
+  - Operational Excellence: Intro to Data Driven Account Planning - (50 minutes)
   - Operational Excellence: Intro to GitLab's Partner Ecosystem - (50 minutes)
   - Operational Excellence: Intro to GitLab Legal - (30 minutes)
   - Operational Excellence: Intro to Deal Desk - (30 minutes)

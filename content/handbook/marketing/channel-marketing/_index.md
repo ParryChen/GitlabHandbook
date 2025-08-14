@@ -201,15 +201,12 @@ Partners and team members may review current campaigns available to partners by 
 - **Daria Polukanina**: Channel Marketing Manager for EMEA.
 Responsible for Planning, and MDF allocation of EMEA Managed Partners. Works closely with PAMs and PTMs and the Field Marketing Team
 
-- **Gabby Chorny**: Senior Channel Marketing Manager for AMER and PubSec.
-Responsible for Planning, and MDF allocation of AMER Managed Partners. Works closely with PAMs and PTMs and the Field Marketing Team
-
 - **SJ Lim**: Channel Marketing Manager for APAC.
 Responsible for Planning, and MDF allocation of APAC Managed Partners. Works closely with PAMs and PTMs and the Field Marketing Team
 
 ## The best way to contact our team is through our Slack channel
 
-## channel-marketing
+> #regional-partner-marketing
 
 ### Channel Marketing Campaign Issue Templates & Epic Codes
 
@@ -217,6 +214,22 @@ Responsible for Planning, and MDF allocation of APAC Managed Partners. Works clo
 
 - [MDF Requests](/handbook/marketing/channel-marketing/channel-marketing-epics/#mdf-requests)
 - [Channel Events](/handbook/marketing/channel-marketing/channel-marketing-epics/#channel-events)
+
+## Partner Support
+
+### GitLab Channel Team
+
+- Email: partnersupport@gitlab.com
+- For general partner support inquiries
+
+### GitLab Partner Marketing Team
+
+- Email: partner-marketing@gitlab.com
+- For marketing-related partner activities
+
+### Additional Resources
+
+- GitLab Partner Handbook: https://handbook.gitlab.com/handbook/resellers/channel-tools-resources/#gitlab-partner-portal
 
 ## Operational set up of Partner Marketing Campaigns
 

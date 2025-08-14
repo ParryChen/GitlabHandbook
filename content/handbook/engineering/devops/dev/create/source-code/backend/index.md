@@ -39,13 +39,13 @@ steps:
 
 The following people are permanent members of the Create:Source Code BE Team:
 
-{{< team-by-manager-role role="Senior Engineering Manager(.*)Create:Source Code" team=".*(Backend).*Create:Source Code" >}}
+{{< team-by-manager-role role="Engineering Manager, Create:Source Code" team=".*(Backend).*Create:Source Code" >}}
 
 ## Stable counterparts
 
 The following people of other functional teams are our stable counterparts:
 
-{{< engineering/stable-counterparts role="(Product Manager|Frontend Engineer|Technical Writer|Software Engineer in Test|Senior Security Engineer).*(Create:Source Code|Create \(Source)|Dev\:Create" >}}
+{{< engineering/stable-counterparts role="(Product Manager|Frontend Engineer|Senior Engineering Manager|Technical Writer|Software Engineer in Test|Senior Security Engineer).*(Create:Source Code|Create \(Source)|Dev\:Create" >}}
 
 ## Common Links
 
@@ -53,26 +53,6 @@ The following people of other functional teams are our stable counterparts:
 - Slack Channels: `#g_create_source-code-be`, `#g_create_source-code_stand-up`, `#g_create_source-code`, `#s_create`
 - [Team error budget - Group Dashboard](https://dashboards.gitlab.net/goto/2YoyikIHR?orgId=1)
 - [Team error budget - Detail Dashboard](https://dashboards.gitlab.net/goto/O6YJZodNR?orgId=1)
-
-## Sisense and KPIs
-
-To help us stay on track with [Development KPIs](/handbook/company/kpis/#development-department-kpis), we use a [metrics dashboard](https://app.periscopedata.com/app/gitlab/570334/Universal-Engineering-Team-Metrics-Dashboard). This dashboard includes security MRs from production, but doesn't include security MRs from `dev.gitlab.org`. For team-specific data and metrics, ensure you filter by our team.
-
-{{< tableau height="600px" toolbar="hidden" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/TopEngineeringMetrics/TopEngineeringMetricsDashboard" >}}
-  {{< tableau/filters "GROUP_LABEL"="source code" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/MergeRequestMetrics/OverallMRsbyType_1" >}}
-  {{< tableau/filters "GROUP_LABEL"="source code" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/Flakytestissues/FlakyTestIssues" >}}
-  {{< tableau/filters "GROUP_NAME"="source code" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/SlowRSpecTestsIssues/SlowRSpecTestsIssuesDashboard" >}}
-  {{< tableau/filters "GROUP_LABEL"="source code" >}}
-{{< /tableau >}}
 
 ## Workflow
 
@@ -558,3 +538,33 @@ Here are some Kibana visualizations that give a quick overview on how they perfo
 
 These tables are filtered by the endpoints and controller actions that the group
 handles and sorted by P90 (slowest first) for the last 7 days by default.
+
+### Runbooks
+
+Runbooks designed to aid Tier 1 support are maintained for services and features we own.
+These runbooks contain diagnostic steps, triaging information, and monitoring details for
+initial identification and classification of incidents. They also contain basic procedures
+and troubleshooting steps for common issues and routine operations.
+
+We currently have published runbooks on the following services and features:
+
+- [Repository Mirroring](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/repository-mirroring)
+- [Workhorse](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/workhorse)
+- [Remove Blobs](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/uncategorized/remove-blobs.md)
+
+### Playbooks
+
+Playbooks are designed to support [Tier 2](https://internal.gitlab.com/handbook/engineering/tier2-oncall/)
+on call engineers. Playbooks require a higher level of technical and domain knowledge than runbooks,
+and provide in-depth technical guidance for troubleshooting complex issues that could not be resolved
+through the standard Tier 1 runbook procedures.
+
+We currently have published the following service-specific playbooks:
+
+- [Repository Mirroring](https://internal.gitlab.com/handbook/engineering/tier2-oncall/playbooks/create/repository-mirroring/)
+- [Workhorse](https://internal.gitlab.com/handbook/engineering/tier2-oncall/playbooks/create/workhorse/)
+
+We also maintain a general Source Code Management playbook that covers features and code owned by the team
+that don't currently belong to a service-specific playbook:
+
+- [Source Code Management](https://internal.gitlab.com/handbook/engineering/tier2-oncall/playbooks/create/source-code-management/)

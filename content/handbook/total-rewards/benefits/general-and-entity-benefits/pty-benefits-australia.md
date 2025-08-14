@@ -83,7 +83,7 @@ The Australian Taxation Office (ATO) states the following:
 
 > You pay super for eligible employees calculated from the day they start with you. You must make the payments at least four times a year, by the quarterly due dates.
 
-Payments due dates can be found on the [ATO website](https://www.ato.gov.au/business/super-for-employers/paying-super-contributions/when-to-pay-super/).
+Payments due dates can be found on the [ATO website](https://www.ato.gov.au/businesses-and-organisations/super-for-employers/paying-super-contributions/super-payment-due-dates).
 
 #### Superannuation Salary Sacrifice
 
@@ -92,9 +92,9 @@ Team members in Australia have the option to make concessional super contributio
 *Salary Sacrifice FAQ*
 
 - How do I make concessional contributions to my superannuation?
-  - Email total-rewards@gitlab.com with the percentage or amount of your salary that you would like to sacrifice.
+  -You can set up or modify concessional contributions through payroll. Follow the instructions in the [Australia section](https://internal.gitlab.com/handbook/finance/payroll/#australia) of the Internal Payroll Handbook page under "Updating Changes to Superannuation Fund."
 - Can I change the amount or opt out?
-  - Yes, if you wish to change the amount/percentage or opt out, simply send total-rewards@gitlab.com an email.
+  - Yes, you can adjust your contribution percentage or opt out at any time using the same process outlined in the [Australia section](https://internal.gitlab.com/handbook/finance/payroll/#australia) of the Internal Payroll Handbook page.
 - Is it possible to start from any month?
   - Yes, it would be processed on the next available payroll.
 - Does the payroll provider monitor or stop the concessional cap per year?

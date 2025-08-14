@@ -158,7 +158,7 @@ Below we also have some commonly referenced pages:
 
 GitLab Support's vision is to deliver a consistent, "delightful" experience to our customers. Our team members will collaborate across all timezones to seamlessly deliver the results our customers care about while continuing to strengthen and scale the team.
 
-The overall direction for Support in FY25 will continue to build from the foundations laid in FY24. We will continue to focus on KPI achievement and evolve and iterate our approach to support, keeping the customer centered in our outcomes. Following on to the company's overall [strategic objectives](/handbook/company/strategy/), specific areas of focus are:
+The overall direction for Support in FY25 will continue to build from the foundations laid in FY24. We will continue to focus on KPI achievement and evolve and iterate our approach to support, keeping the customer centered in our outcomes. Following on to the company's overall strategic objectives, specific areas of focus are:
 
 - [Our ability to achieve business aligned results for our customers](#improving-our-ability-to-achieve-results-for-our-customers)
 - [How our team structure supports that ability](#team-structure-and-how-it-supports-our-ability-to-achieve-results)
@@ -199,7 +199,7 @@ FY24 was a year of better understanding the needs of our customers. In FY25 we w
 - Improve our understanding of Support Delivery Quality and how we can consistently provide world class service.
 
 ---
-{{% include "includes/we-are-also-product-development.md" %}}
+{{% include "includes/engineering/we-are-also-product-development.md" %}}
 
 ## Dogfooding in Support
 
@@ -353,7 +353,6 @@ The following private channels are permanent fixtures in support. Usage estimate
 | `#spt_managers-emea` | EMEA Managers+ | Used for sensitive topics that are applicable to EMEA managers that aren't appropriate for public channels | 4-5 threads per week |
 | `#spt_managers-amer` | AMER Managers+ | Used for sensitive topics that are applicable to AMER managers that aren't appropriate for public channels | 1-2 threads per week |
 | `#spt_hiring-mgmt` | Managers+, Recruiting, Finance | Used for coordinating offers and discussing hiring specifics that can be shared in the public channel | 1-2 threads per week |
-| `#fy23_support_promotions` | Managers+, People Business Partner | Used for coordinating and planning promotions in FY23 | 0 threads per week, mostly informational |
 | `#spt_leadership_internal` | Managers+, Staff+ | Private version of `#support_leadership`, used for sensitive topics where Staff and Managers are the appropriate audience | rarely used |
 | `#spt_staff_internal` | Staff+ | Used for sensitive topics that are applicable to Staff Engineers that aren't appropriate for public channels | rarely used |
 
@@ -400,7 +399,7 @@ Add these calendars to your GitLab Google calendar by clicking on the "+" sign n
 
 #### Zoom name format
 
-Please use the following formats for your name in Zoom as described in [adding your title to your name in Zoom](/handbook/tools-and-tips/zoom/#adding-your-title-to-your-name). As a primarily customer facing team, these formats were chosen to help identify you by vendor and role in calls
+Please use the following formats for your name in Zoom as described in [adding your title to your name in Zoom](/handbook/security/corporate/end-user-services/supported-apps/zoom/zoom-additional-config/#customize-your-zoom-profile). As a primarily customer facing team, these formats were chosen to help identify you by vendor and role in calls
 where customers are present.
 
 For the sub-department, use the smallest unit you belong to. Again, bias for customer understanding over technical correctness.

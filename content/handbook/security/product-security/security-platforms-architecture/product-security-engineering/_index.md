@@ -33,9 +33,11 @@ role.
 
 To reach the Product Security Engineering team, team members can:
 
-- Ask in `#sec-product-security-engineering` on Slack
+- Ask in [`#security_help`](https://gitlab.enterprise.slack.com/archives/C094L6F5D2A) on Slack and @ mention the `@product-security-engineering` handle
 - Mention `@gitlab-com/gl-security/product-security/product-security-engineering` on GitLab
 - Submit an issue in the [Product Security Engineering Team repository](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/issues/new)
+
+Our team has a private channel that we use: [`#prod-sec-eng-team-internal`](https://gitlab.enterprise.slack.com/archives/C08KDNCTRBJ)
 
 ## Runbooks
 
@@ -54,7 +56,7 @@ Depending on the nature of the work it is added either to:
 
 When we take on work:
 
-1. Add the `~"team::Product Security Engineering"` label
+1. Add the `~"Product Security Engineering Team"` label
 1. For internal issues: ensure it meets the criteria defined in [Automation Request template](https://gitlab.com/gitlab-com/gl-security/product-security/product-security-engineering/product-security-engineering-team/-/blob/main/.gitlab/issue_templates/automation_request.md) for automation work, or
 1. For product issues:
     1. Identify the relevant PM/EM are based on `group::` labels. If there are no `group::` labels, make a best effort to figure out what group it would be relevant to.
@@ -67,7 +69,7 @@ When we take on work:
 
 If at any point during the refinement process it is determined that something is not work the Product Security Engineering team will take on, a member of the Product Security Engineering team will:
 
-- Remove the `~"team::Product Security Engineering"` or `~ProdSecEng Candidate` label
+- Remove the `~"Product Security Engineering Team"` or `~ProdSecEng Candidate` label
 - Make a comment explaining the reasoning as to why the Product Security Engineering team has decided not to commit to this work
 - Make a best-effort to `@-mention` the appropriate Engineering Manager, Product Manager, or teams and apply the relevant group labels
 - Consider applying the `~Seeking community contributions` label, if the issue is public and a potential fit for a community contribution
@@ -77,7 +79,7 @@ If at any point during the refinement process it is determined that something is
 Like [Single Engineer Groups](/handbook/company/structure/#single-engineer-groups), each Product Security Engineer will *"encompass all of product development (product management, engineering, design, and quality) at the smallest scale. They are free to learn from, and collaborate with, those larger departments at GitLab but not at the expense of slowing down unnecessarily".*
 
 - Our build boards are organized into workflow columns
-- We use the labels, outcomes, and activities described [Product Development Flow](/handbook/product-development/product-development-flow/), but have the flexibility to skip the process where it's not needed
+- We use the labels, outcomes, and activities described [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/), but have the flexibility to skip the process where it's not needed
 - All Product Security Engineering team members can contribute to validation, refinement, and solution design
 - All Product Security Engineering team members can contribute to the prioritization, but the Security Engineering Manager is DRI
 - New projects should follow the ["Creating a new project"](/handbook/engineering/gitlab-repositories/#creating-a-new-project) engineering guidance
@@ -107,7 +109,7 @@ It is expected that Product Security Engineering team members will do refinement
 
 #### Step-by-step refinement process
 
-Below is a step-by-step process for team members to walk through when refining backlog issues. We try our best to adhere to [existing GitLab development team standards](/handbook/product-development/product-development-flow/), so that the work can be picked up by anyone.
+Below is a step-by-step process for team members to walk through when refining backlog issues. We try our best to adhere to [existing GitLab development team standards](/handbook/product-development/how-we-work/product-development-flow/), so that the work can be picked up by anyone.
 
 1. Choose an issue to refine
     1. Unrefined issues are labeled `~workflow::validation backlog` (or perhaps have no `~workflow::` label)
@@ -124,7 +126,7 @@ Below is a step-by-step process for team members to walk through when refining b
 
 ### Definition of Ready
 
-Some projects will use Issue Templates to guide how we describe work to be done. 
+Some projects will use Issue Templates to guide how we describe work to be done.
 In the absence of more specific guidance, an Issue or Work Item can be considered ready for development using the criteria below.
 
 When we notice patterns in our Definitions of Ready for specific projects, we should create an Issue Template to codify that.

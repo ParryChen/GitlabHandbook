@@ -4,15 +4,15 @@ description: "This page contains links to internal and external resources that P
 
 ---
 
-{{% include "includes/product-handbook-links.md" %}}
+{{% include "includes/product/product-handbook-links.md" %}}
 
-Welcome to Learning and Development for Product Management at GitLab! This page serves as the content library that feeds [the Product Management Learning Hub in Level Up](https://levelup.gitlab.com/pages/product-management-hub). You are welcome to explore content here but if you prefer a more modular, personalizable, and trackable portal, please visit Level Up.
+Welcome to Learning and Development for Product Management at GitLab! This page serves as the content library that feeds [the Product Management Learning Hub in Level Up](https://university.gitlab.com/pages/product-management-hub). You are welcome to explore content here but if you prefer a more modular, personalizable, and trackable portal, please visit LevelUp.
 
 The resources in the Product L & D Hub are meant to support product managers to explore, learn and grow at their own pace. We aim to collect content that spans various skill levels, as well as various levels of depth/commitment. It is recommended that product managers engage with the resources here to help them have a successful journey at GitLab and in their product career as a whole.
 
 Most of the resources here are free but any content requiring payment [can be reimbursed following the GitLab reimbursement policies](/handbook/finance/expenses/#work-related-online-courses-and-professional-development-certifications).
 
-Over time, we will add content to directly support GitLab's product management [competencies](/handbook/product/product-management/product-cdf-competencies/), [CDF](/handbook/product/product-management/product-cdf-competencies/) and [product development flow](/handbook/product-development/product-development-flow/). We understand that the evolving product management space requires continuous learning, and GitLab is committed to providing the time needed for in-depth learning too as part of your working time. You are encouraged to ask your manager to help you carve out time for Learning and Development.
+Over time, we will add content to directly support GitLab's product management [competencies](/handbook/product/product-management/product-cdf-competencies/), [CDF](/handbook/product/product-management/product-cdf-competencies/) and [product development flow](/handbook/product-development/how-we-work/product-development-flow/). We understand that the evolving product management space requires continuous learning, and GitLab is committed to providing the time needed for in-depth learning too as part of your working time. You are encouraged to ask your manager to help you carve out time for Learning and Development.
 
 ## Recommended books and talks for all GitLab product managers
 
@@ -141,7 +141,7 @@ GitLab reimburses its team members the yearly Reforge membership fees as long as
 
 ## General Product Management learning content
 
-[This content is also available in a trackable format in Level Up](https://levelup.gitlab.com/pages/product-management-hub).
+[This content is also available in a trackable format in Level Up](https://university.gitlab.com/pages/product-management-hub).
 
 This content is divided into five key competencies for Product Managers.
 
@@ -700,10 +700,10 @@ Keeping our Product L & D Hub robust and relevant is a team effort. We encourage
 
 There are two components to the Product L & D hub:
 
-1. [Product Management Learning Hub in Level Up](https://levelup.gitlab.com/pages/product-management-hub), which is a  more modular, personalizable, and trackable portal
+1. [Product Management Learning Hub in Level Up](https://university.gitlab.com/pages/product-management-hub), which is a  more modular, personalizable, and trackable portal
 1. This page, which serves as the required content library that feeds the Product Management page in Level Up
 
-In order to add content to  [Product Management Learning Hub](https://levelup.gitlab.com/pages/product-management-hub), the content must first be added to and exist on this page. Then, the content is added to Level Up.
+In order to add content to  [Product Management Learning Hub](https://university.gitlab.com/pages/product-management-hub), the content must first be added to and exist on this page. Then, the content is added to Level Up.
 
 If there's content you want to add to or remove from this library, simply raise an MR and add any of the [product learning evangelists](#product-learning-evangelists) listed below as `Reviewer`. Tell us in the MR whether you're recommending the resources for just the library or if you'd like to see it added to Level Up as well. Details explaining what you value about the content and how you think it's helpful should be added to the description of the MR. Please add `milestone` and labels `product operations` `product handbook` and `prodops:release` to the MR.
 

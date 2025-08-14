@@ -2,8 +2,6 @@
 title: Hyperscaler Campaign
 ---
 
-## Hypercaler Campaign
-
 ## Naming Convention Requirements
 
 When working with hyperscaler partners like AWS and Google Cloud, it's important to follow specific naming conventions and configuration procedures. This guide explains each component of this process in detail.
@@ -68,7 +66,7 @@ Following these guidelines carefully ensures proper tracking, reporting, and com
 
 Hyperscaler funded campaign represent a strategic partnership mechanism through which cloud hyperscalers like Amazon Web Services (AWS) and Google Cloud Platform (GCP) provide financial support to partners like GitLab for joint marketing initiatives.
 
-Presently, the Hyperscaler funds are **only available to the Field Marketing team**. We will be working in iteration to support additional marketing teams.
+Presently, the Hyperscaler funds are **only available to the Regional Marketing team**. We will be working in iteration to support additional marketing teams.
 
 These funding programs operate under different models that reflect each hyperscaler's partnership approach:
 
@@ -77,7 +75,7 @@ These funding programs operate under different models that reflect each hypersca
 
 From GitLab's perspective, these funds enable more expansive marketing campaigns than possible while strengthening strategic partnerships with major cloud providers. The partnership creates a "better together" narrative that helps customers understand the enhanced value proposition of GitLab running on these cloud platforms.
 
-### Key Roles in the Hyperscaler MDF Ecosystem
+### Key Roles in the Hyperscaler Funded Campaign
 
 1. Program Owner (Francine): Primary contact with Hyperscaler Partners
 
@@ -92,17 +90,15 @@ From GitLab's perspective, these funds enable more expansive marketing campaigns
    1. Fill out the [appropriate spreadsheet](/handbook/marketing/channel-marketing/hyperscalers/#application-process) with campaign details
    2. Provides Target MQL and Target Pipeline Goals
 
-3. Partner Marketing Manager (Gabby): Administers fund allocation
+3. Campaign Owners/Operations (Fund Requester can also be a Campaign Owner)
 
    1. Set up the Allocadia activity
-   2. Create the GitLab Hyperscaler Funds issue assigned to the requester
-
-4. Campaign Owners/Operations (Fund Requester can also be a Campaign Owner)
-
-   1. Create their own Asana project to manage their campaign
-   2. Manages execution and setup for Marketo and Salesforce
-   3. Open Zip request
-   4. Send Program Owner receipts for Proof of Performance
+   2. Create the GitLab Hyperscaler Funds issue
+   3. Add Hyperscaler Funds issue link to [spreadsheet](/handbook/marketing/channel-marketing/hyperscalers/#application-process)
+   4. Activate issue sync to create Asana project to manage their campaign
+   5. Manages execution and setup for Marketo and Salesforce
+   6. Open Zip request
+   7. Send Program Owner receipts for Proof of Performance
 
 ### Application Process
 
@@ -132,14 +128,14 @@ From GitLab's perspective, these funds enable more expansive marketing campaigns
 2. Hyperscaler Partner Approval: Upon preliminary approval, Francine will review and seek approval for the activity and confirm funding amount from the Hyperscaler Partner.
 3. System Configuration: Once approved by the Hyperscaler Partner,
 
-    1. Channel Marketing Manager will open the Allocadia activity and Hyperscaler Funded GitLab issue
+    1. Campaign Owner will open the Allocadia activity and Hyperscaler Funded GitLab issue
     2. Campaign Owner will be responsible for creating the Marketo campaign and sync to Salesforce using the Allocadia Subcategory ID (found in the Hyperscaler Funded GitLab issue)
 
 ### Set up
 
 #### Allocadia
 
-The Channel Marketing Manager will be responsible for opening the Allocadia activity under the [Regional Marketing > AMER > Hyperscaler](https://eu1.allocadia.com/budgets/122286/items?view=default) plan.
+The Campaign Owner will be responsible for opening the Allocadia activity under the [Regional Marketing > AMER > Hyperscaler](https://eu1.allocadia.com/budgets/122286/items?view=default) plan.
 
 1. Create subcategory and line item
 
@@ -168,6 +164,7 @@ The Channel Marketing Manager will be responsible for opening the Allocadia acti
        17. Segment
        18. Geo
        19. Country
+       20. Vendor
 
     2. Wishlist/Cancelled
 
@@ -177,48 +174,52 @@ The Channel Marketing Manager will be responsible for opening the Allocadia acti
 
        1. Existing Salesforce Campaign
        2. Campaign Link
-       3. Campaign Owner
-       4. Campaign Type
-       5. Budget Holder = Hyperscaler 
+       3. Have you selected an existing Campaign above or will you be creating a new one?
+       4. Campaign Name to be Created (Mkto/SFDC) 
+       5. Campaign Owner
+       6. Budget Holder = hyper
+       7. Campaign Type
 
     4. GitLab Issue Details
 
-       1. Operational Program Owner = Francine
-       2. Partner User Handle = @fanthony2
-       3. Requester User Handle 
-       4. GitLab Issue Template = Hyperscaler
-       5. Official Event/Campaign Name 
-       6. GitLab Marketing Issue Link (Auto-populated)
-       7. GitLab Issue URL Reference (Manual entry)
+       1. Requester User Handle
+       2. Campaign Operations User Handle (fill this out if you aren't FM)
+       3. Operational Program Owner = Francine
+       4. Partner User Handle = @fanthony2
+       5. In Person Event Type
+       6. GitLab Issue Template = Hyperscaler
+       7. Official Event/Campaign Name
+       8. GitLab Marketing Issue Link (Auto-populated)
+       9. GitLab Issue URL Reference (Manual entry)
 
-3. Action: Create GitLab Hyperscaler Funded Issue in the Field Marketing GitLab Project
+3. Action: Create GitLab Hyperscaler Funded Issue in the Regional Marketing GitLab Project
 
-#### GitLab Issue 
+#### GitLab Issue
 
 The GitLab Hyperscaler Funded Campaign issue will be used as an intermediate step prior to syncing to Asana. 
 
-1. Channel Marketing Manager will be responsible for entering the details include region and activity quarter labels to GitLab Hyperscaler Funds issue.
-2. Program Manager will request for invoice from AR using the finance issue, including PO and payment terms. MDF - [Example](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues/6464)  
-3. Once the GitLab Hyperscaler Funds issue details are complete, Channel Marketing Manager adds the `Asana-Sync-Project` to the GitLab Hyperscaler Funds issue and ping the FMM and FMC to start the [Plan to WIP process](/handbook/marketing/field-marketing/#process-for-moving-events-from-plan-to-wip)
-4. Channel Markting Manager will add the Asana project link to the Resources section above
+1. Campaign Owner will be responsible for entering the details include region and activity quarter labels to GitLab Hyperscaler Funds issue.
+2. Program Manager will request for invoice from AR using the finance issue, including PO and payment terms. MDF - [Example](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues/6464)
+3. Once the GitLab Hyperscaler Funds issue details are complete, Campaign Owner adds the `Asana-Sync-Project` to the GitLab Hyperscaler Funds issue and the FMM and FMC to start the [Plan to WIP process](/handbook/marketing/field-marketing/#process-for-moving-events-from-plan-to-wip)
+4. Campaign Owner will add the Asana project link to the Resources section in the GitLab Hyperscaler Funded Campaign issue
 
 #### Asana Project
- 
-To accommodate the Field Marketing process in Asana, we have integrated the steps for Hyperscaler Funded Campaigns into the [Plan to WIP](/handbook/marketing/field-marketing/#process-for-moving-events-from-plan-to-wip).
+
+To accommodate the Regional Marketing process in Asana, we have integrated the steps for Hyperscaler Funded Campaigns into the [Plan to WIP process](/handbook/marketing/field-marketing/#process-for-moving-events-from-plan-to-wip). The Regional Marketing Asana template incorporates the hyperscaler process details in the appropriate tasks.
 
 ##### Pre-Event
 
 1. Create Marketo/ SFDC campaign with add the Hyperscaler Name and Hyperscaler Fund Type after the date in the Campaign Name - reference a handbook for [naming convention](/handbook/marketing/marketing-operations/campaigns-and-programs/#partner-campaign-setup). _Examples: 20250307_AWS_MDF_ActivityType_ActivityName_Region;
-20250307_GCP_CR_ActivityType_ActivityName_Region
+20250307_GCP_CR_ActivityType_ActivityName_Region (Details provided in the program tracking task in the Regional Marketing Asana template)
 
    1. Create Marketo program under the [Hyperscaler Funded Campaign folder](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/MF27058A1)
    2. Sync the Marketo program to Salesforce using the Hyperscaler Funded Campaign Allocadia Subcategory ID
    3. Update the links to Marketo and Salesforce in the Asana Project Overview
 
-2. Opens the Zip request
+2. Opens the Zip request (Details provided in the contract request task in the Regional Marketing Asana template)
 
-   1. Acquire Contract/Invoice for the Marketing Activity 
-   2. Select the appropriate purchase type: “What are you looking to purchase?” (Ensure not to select MDF)
+   1. Acquire Contract/Invoice for the Marketing Activity
+   2. Select the appropriate purchase type: Sponsorships & Regional Marketing
    3. Enter the amount of the total contract cost
    4. In the Allocadia ID, specify the Line Item ID (positive value) of the Hyperscaler Fund Allocadia activity in the Zip request
    5. Add Francine as a follower to the Zip request
@@ -226,9 +227,108 @@ To accommodate the Field Marketing process in Asana, we have integrated the step
 
 ##### Post-Event
 
+Details provided in the Ecosystem section in the Regional Marketing Asana template
+
 1. Attach Proof of Payment (POP) to the Asana Project and tag Francine
 
    1. Third-party receipts showing actual costs are required for cash reimbursement. It should clearly show a date, after the fund requests approval and the paid amount.
+
+2. Update the appropriate [hyperscaler spreadsheet](/handbook/marketing/channel-marketing/hyperscalers/#application-process) with Actual MQL and Pipeline 2 weeks after the end of the event.
+
+### Transfer Budget to Hyperscaler
+
+When marketing teams have additional budget to spare, they can strategically [transfer funds](https://support.allocadia.com/hc/en-us/articles/360060630433-What-are-Budget-Reallocations#%23) to maximize partnership opportunities. By submitting a [budget transfer request](/handbook/marketing/strategy-performance/allocadia/#request-transfer) to the Hyperscaler Activity Plan, teams can unlock co-marketing resources, potential matching funds, and expanded collaborative campaigns. If you have any questions regarding transferring funds, please reach out to your FP&A POC.
+
+PLEASE NOTE: FP&A is involved in this process and will be tracking all fund transfers for future budgeting.
+
+When submitting the Zip request, it is critical to ensure the Allocadia ID reflects a positive value, which accurately supports proper financial tracking.
+
+### Channel/Hyperscaler MDF Use Cases
+
+In the scenario, there are multiple sources of MDF for a marketing activity, where GitLab and Hyperscaler collaborate to fund and execute marketing events. GitLab provides MDF to the partner, Hyperscaler provides MDF as reimbursement to GitLab while executing the event and handling post-event lead follow-up.
+
+Due to Hyperscaler MDF program definition and GitLab's recent audit requirements, Hyperscaler MDF can only be paid directly to GitLab. All MDF transactions must maintain clear audit trails, with budget management centralized under the Hyperscaler hierarchy in Allocadia. While partners cannot receive Hyperscaler MDF directly, GitLab can pay third-party vendors if they provide proper invoices.
+
+#### Step 1: Transfer Budget to Hyperscaler Allocadia Activity
+
+1. Go to Allocadia Channel MDF
+2. Click the purple "Request Transfer" button
+3. Fill out the transfer request form
+
+#### Step 2: Allocadia Setup
+
+1. In the Hyperscaler activity plan, create event sub-category
+2. Add two line items under the sub-category:
+    1. Line Item 1: "Channel MDF" - Positive amount (e.g., +$3,000)
+    2. Line Item 2: "Hyperscaler MDF" - Negative amount (e.g., -$3,000)
+
+#### Step 3: Payment Processing
+
+Determine your payment recipient carefully. Direct payments to partners are not allowed per audit requirements, but you can pay third-party vendors with proper invoices. If using the third-party approach, obtain vendor details from your partner and onboard them if they're not already in the system.
+
+Process two separate transactions:
+
+1. Follow the standard claim process (link to handbook page section) to receive the Hyperscaler MDF payment to GitLab
+2. Pay the vendor or partner through GitLab MDF with proper invoicing documentation.
+
+#### Step 4: GitLab Issue
+
+1. When Field Marketing is managing the marketing activity, use the Hyperscaler MDF GitLab Issue and connect it to the Plan to WIP Asana Project for tracking and execution.
+2. When Channel Marketing is managing the marketing activity, use the Channel Marketing MDF GitLab issue:
+
+    1. Create an additional Allocadia activity:
+
+       1. Create a Channel Marketing MDF subcategory and line item with 0 dollar value (in addition to existing Hyperscaler setup)
+       2. This allows separate setup of channel marketing aspects while maintaining hyperscaler audit trail
+
+    2. Issue and Project Setup:
+
+       1. Create the Channel Marketing GitLab issue
+       2. Link to the MDF Asana Project for standard channel marketing workflow
+
+    3. Program and Payment Coordination:
+
+       1. Use Channel MDF line item to create Marketo program (aligns with standard channel processes)
+       2. Use Hyperscaler MDF line items for Zip payment request ( funding must flow through hyperscaler hierarchy for audit compliance)
+
+#### Third Play Involvement
+
+When Triple Play events involve both GitLab Channel MDF and Hyperscaler MDF, costs are divided into equal thirds among all participating parties: Partner pays 1/3, GitLab pays 1/3, Hyperscaler reimburses 1/3.
+
+##### Invoice Allocadia Setup
+
+1. Invoice 1 - Channel MDF
+
+    1. Partner receives Invoice 1 for their 1/3 of total event cost
+    2. Partner follows standard MDF process for their portion (if using MDF)
+
+       1. Line Item: Channel MDF - positive ⅓ of total event cost
+
+    3. Alternative option: Partner may choose to self-fund their portion without MDF
+
+2. Invoice 2 - Hyperscaler MDF
+
+    1. GitLab receives Invoice 2 for remaining 2/3 of total event cost
+    2. Process through standard Coupa workflow with outside vendor
+    3. Follow existing Hyperscaler MDF process for the full 2/3 amount
+
+       1. Line Item 1: GitLab MDF - positive 1/3 of total event cost
+       2. Line Item 2: Hyperscaler MDF - negative 1/3 of total event cost (reimbursement)
+
+    4. Hyperscaler reimburses GitLab for 1/3 (half of the 2/3 GitLab receives)
+    5. Net result: GitLab pays 1/3, Hyperscaler effectively pays 1/3 through reimbursement
+
+Example: Total Event Cost: $9,000
+
+1. Invoice 1 to Partner: $3,000 (Partner handles via their MDF or self-funding)
+
+    1. Channel MDF allocadia entries: $3,000 (½ of Channel MDF paid by Partner)
+
+2. Invoice 2 to Hyperscaler: $6,000 (Hyperscaler reimburses GitLab: $3,000)
+
+    1. Hyperscaler MDF allocadia entries: +$3,000 (½ of Channel MDF), -$3,000 (Hyperscaler MDF)
+
+3. Final cost distribution: Partner $3,000, GitLab $3,000, Hyperscaler $3,000
 
 ### Understanding Data Flow: From Lead to Opportunity
 

@@ -66,7 +66,7 @@ If you can't find what you're looking for please reach out to a member of the Sa
 | **Announcements - (SDR Ops/Enablement - Chris Wang)**| [`#sales_dev_fyi`](https://app.slack.com/client/T02592416/C011P828JRL) |
 | **SDR AMER and EMEA (Manager - Jonathan Rivat)**              | [`#sdr_amer_emea_inbound`](https://gitlab.enterprise.slack.com/archives/C077J5ANZ0T) |
 | **BDR AMER (Manager - Brian Tabbert)**            | [`#amer_bdr`](https://gitlab.enterprise.slack.com/archives/C06J0U9EC8L) |
-| **BDR COMM AMER (Interim Manager - Christopher Stauder)**       | [`#bdr_amer_comm`](https://gitlab.enterprise.slack.com/archives/C014PHFNE2U) |
+| **BDR COMM AMER (Manager - Chris Stauder)**       | [`#bdr_amer_comm`](https://gitlab.enterprise.slack.com/archives/C014PHFNE2U) |
 | **BDR ENT AMER (Manager - Christie Park)** | [`#bdr_amer_ent`](https://gitlab.enterprise.slack.com/archives/C04R8DN5H8R) |
 | **BDR FINS & LATAM AMER (Manager - Ashley Dunn)**       | [`#bdr_amer_fins_latam`](https://gitlab.enterprise.slack.com/archives/C04QL1YSXGW) |
 | **BDR ENTG EMEA DACH - (Manager - Christopher Allenfort)** | [`#bdr_entg_emea_dach`](https://gitlab.slack.com/archives/C04NP4VC449) |
@@ -95,7 +95,6 @@ Please find our SSoT in terms of reporting below, for each dashboard you can als
 
 | Name/Link                                                            | Description                                            |
 |-----------------------------------------------------------------------|--------------------------------------------------------|
-
 | [Action Needed: APJ BDR](https://gitlab.my.salesforce.com/01ZPL000000bkbl) | Dashboard outlining items where immediate action is needed for APJ BDR.          |
 | [Action Needed: EMEA BDR](https://gitlab.my.salesforce.com/01Z4M000000soBO) | Dashboard outlining items where immediate action is needed for EMEA BDR.          |
 | [Action Needed: AMER BDR](https://gitlab.my.salesforce.com/01ZPL00000069v3) | Dashboard outlining items where immediate action is needed for AMER BDR.        |
@@ -106,6 +105,7 @@ Please find our SSoT in terms of reporting below, for each dashboard you can als
 | [1:1 Dashboards - Accounts: COMM/ENTG APJ](https://gitlab.my.salesforce.com/01ZPL000001I5qH)   | 1:1 dashboard for accounts in the Commercial and Enterprise APJ segment.     |
 | [1:1 Dashboards - Accounts: ENTG EMEA](https://gitlab.my.salesforce.com/01ZPL000001I77J)   | 1:1 dashboard for accounts in the ENTG EMEA segment.     |
 | [1:1 Dashboards - Accounts: ENTG AMER](https://gitlab.my.salesforce.com/01ZPL000001I6Ub)   | 1:1 dashboard for accounts in the ENTG EMEA segment.     |
+| [1:1 Dashboards - Accounts: AMER/EMEA BASE](https://gitlab.my.salesforce.com/01ZPL000002Za13)   | 1:1 dashboard for accounts in the ENTG EMEA segment.     |
 | [1:1 Report - Tableau Self-Managed Instances Database](https://10az.online.tableau.com/#/site/gitlab/views/FreetoPaidCockpitSSAOfficial/FreeSelf-ManagedInstances?%3Aiid=1) | 1:1 Dashboard that breaks down our database in terms of Self-Managed Free Instances.    |
 | [1:1 Report - Tableau Inbound Lead Database](https://10az.online.tableau.com/#/site/gitlab/views/InboundInterestFeedSSAOfficial/InboundInterestFeed-ProspectLevel?:iid=1) | 1:1 Dashboard that breaks down our database in terms of inbound and existing leads. |
 | [1:1 Report - Tableau Prospecting 360 Database - Master](https://10az.online.tableau.com/#/site/gitlab/views/DraftProspect360V1SAFEFinal/Prospect360LandingPage?:iid=2) | The main 1:1 Dashboard that combines multiple datapoints into one consolidation view for you to expand your research. |
@@ -146,7 +146,7 @@ The list of dashboards below are templates that can be cloned and customized for
 
 | Resource | Description |
 | :------: | :---------: |
-| [GitLab LevelUp Training channel](https://levelup.gitlab.com/learn/) | Access to GitLab LevelUp Training channel for additional learning resources. |
+| [GitLab LevelUp Training channel](https://levelup.edcast.com/home) | Access to GitLab LevelUp Training channel for additional learning resources. |
 | [Sales handbook page](/handbook/sales/) | Main handbook page for Sales, providing essential information and resources. |
 | [Go to Market page](/handbook/sales/field-operations/gtm-resources/) | Resources related to Go-to-Market strategy for Sales. |
 | [Sales Development Org job family/levels](/job-families/marketing/sales-development-representative/) | Overview of job families and levels within the Sales Development Org. |
@@ -436,6 +436,7 @@ The FO Outbound process is split in four phases, which should be followed on a w
 | BDR Next Steps         | A space for the BDR to use as working notes for the current status of prospecting the account.                |
 | BDR Account Strategy   | A categorization system that we use to high-level denote what motion or play was used in trying to engage with an account. |
 | BDR Recycle Date       | Automatically populated two months out from the AW date. Can be manually changed if the BDR chooses to continue working an account. |
+| Worked in FY Reason       | Automatically populats when an accounts get moved to Worked in FY prospecting status. If an account needs to be added to this status before it's appopriate date, this field needs to be manually populated with one of the choices provided. |
 | 6QA Acceptance Status and 6QA Dispute Reason. | When an account has been automatically moved to Actively Working and Showing Intent, as per the 6QA project outlined [here](/handbook/marketing/sales-development/#6sense-6qa-automations), you will need to review the account and change this field to Accepted or Disputed within 48 hours. In case of choosing to Dispute the account you will need to choose a Dispute reason. Use `Account in open opportunity` if there is an SDR with an active open opportunity. These accounts will be flagged on the 1:1 Dashboard for you to review with your manager and other collaborators. |
 
 #### Planning Phase (4-5 hours/week)
@@ -1070,7 +1071,10 @@ Claude is an AI assistant from Anthropic. It can help with analysis, content wri
 - [AMER Calling Analysis Claude Project](https://claude.ai/project/0196022b-a414-7215-9cf0-22ec8e19f9aa) 
 - [EMEA Calling Analysis Claude Project](https://claude.ai/project/01961368-cd7e-7652-a1e3-3d2427367998)
   - [Report Template for Calling Projects](https://gitlab.my.salesforce.com/00OPL00000Fy1Ws) 
-  - Above are some examples of how information can be stored to a pre-made project. Pre-made prompts are also saved and shared on the same project in the Activity tab of this Project. Please feel free to use and/or duplicate this Project and the Saved Prompts for your purposes. We have the #sales_dev_claude_insights Slack channel or the [Prompt Library Issue](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1231) that you can use to report your wins to the team.
+- [SAO Audit Claude Prompt](https://claude.ai/project/0197c14a-1a88-711c-8fa8-e28b3444367b)
+  - [Report Template for SAO Audits](https://gitlab.my.salesforce.com/00OPL00000HXTSt)
+
+Above are some examples of how information can be stored to a pre-made project. Pre-made prompts are also saved and shared on the same project in the Activity tab of this Project. Please feel free to use and/or duplicate this Project and the Saved Prompts for your purposes. We have the #sales_dev_claude_insights Slack channel or the [Prompt Library Issue](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/1231) that you can use to report your wins to the team.
 
 **Limitations**
 
@@ -1113,6 +1117,15 @@ Claude is an AI assistant from Anthropic. It can help with analysis, content wri
 
 [LinkedIn Sales Navigator](https://www.linkedin.com/sales/login) is a prospecting tool & extended reach into LinkedIn Connections.
 
+LinkedIn Sales Navigator FAQ:
+
+1. How do I gain access to LISN?
+   1. To access LinkedIn Sales Navigator, please make a request by navigating to the Lumos app in your Okta dashboard. Select the appropriate permission (Sales Navigator Advanced Plus for prospecting roles such as AEs and Sales Development or TeamLink Extend for other sales roles where sharing your network can be beneficial to your team).
+1. I am out of InMail credits, can more be purchased?
+   1. Additional InMail credits cannot be purchased or renewed early. To understand more about InMail, please see [here](https://www.linkedin.com/help/sales-navigator/answer/a101030) and [here](https://www.linkedin.com/help/sales-navigator/answer/a554514).
+1. I cannot update leads/contact through LISN. Can this functionality be turned on?
+   1. The Marketing Operations and Sales Operations teams have evaluated this functionality and have determined that allowing lead/contact updates through LISN could negatively effect downstream data flows since LISN is not considered a SSoT data provider.
+
 #### LinkedIn Training Resources
 
 - LinkedIn Intro: [70 Minute Navigator Tutorial](https://www.linkedin.com/learning/learning-linkedin-sales-navigator-17282699)
@@ -1123,7 +1136,9 @@ Claude is an AI assistant from Anthropic. It can help with analysis, content wri
 
 ### 6Sense
 
-6Sense is a targeting and personalization platform that we use to reach our different audiences based on intent data and our ideal customer profiles. While the content beblow is more specific to our Sales Development team, please visit the [Marketing Operation's handbook page here](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/6sense/) for a full breakdown of 6Sense's functionality.
+6Sense is a targeting and personalization platform that we use to reach our different audiences based on intent data and our ideal customer profiles. While the content below is more specific to our Sales Development team, please visit the [Marketing Operation's handbook page here](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/6sense/) for a full breakdown of 6Sense's functionality.
+
+Should you require 6sense segments and alerts to be created, you can submit a [MktgOps request form](https://form.asana.com/?k=1i4lL5h0RLzfTqNWBTH84Q&d=306855239930259) with a `6sense Segment/Alert Request` request type.
 
 #### 6Sense Training Resources
 
@@ -1134,14 +1149,13 @@ Claude is an AI assistant from Anthropic. It can help with analysis, content wri
 
 #### 6Sense 6QA Automations
 
-We currently have in place an automation that will automatically move accounts that reach 6QA status from 6Sense to SFDC.
+We currently have in place an automation that will automatically move accounts that reach 6QA status from 6Sense to SFDC. A detailed breakdown of [these workflows is described here](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/6sense/#workflow-breakdown).
 
 Specifically:
 
 - Accounts flagged as 6QA from 6Sense, whether they already exist on our system or not, will automatically be marked with the fields:
   - `BDR Prospecting Status: Actively Working`
   - `BDR Account Strategy: Showing Intent`
-
 - These Accounts will be flagged on 1:1 dashboards for team members to review with an expected SLA of **48 hours**
 - While these accounts are automatically switched to Actively Working to indicate the high propensity to buy, team members need to still review and accept or dispute a 6QA account.
   - For FY26Q1 we are adding a **Dispute Reason for Low LAM Dev Count** which team members can use when they opt to not pursue a 6QA account because of a small account value potential.
@@ -1149,6 +1163,8 @@ Specifically:
 - Accepting or Disputing accounts can be done through a secondary field titled `6QA Acceptance Status` where the options `Disputed` (would need to provide reasoning) or `Accepted` can be found.
 - Any accounts that marked as `Accepted` by the BDR team will trigger the [ZoomInfo workflow here](https://app.zoominfo.com/#/apps/automate/workflow/overview/678e891afc1f1f390f3b654f/completed) to automatically bring relevant decision-makers for these accounts to the [B6 view on SFDC](/handbook/marketing/sales-development/#bdr-lead-views).
 - This is a complementary automation for the outbound team to automatically source some prospects for you. you are still expected to properly add the account to your pipeline following the steps outlined above.
+
+**Important Note:** When 6QA accounts are non-FO available and non-Compensation Target Account (non-Pursuit Account), BDR Prospecting Status will update to SDR Hold for 14 days. If an open opportunity is not created within the 14 days, the account will be updated to Actively Working and Showing Intent and the ownership will be updated to BDR.
 
 ### Qualified
 
@@ -1177,10 +1193,13 @@ This is where you can find messaging related to GitLab vs some of our competiors
 - These people are identified by the lead initial source being `UserGems Contact Tracking`
 - UserGems will track that person to their new role and will automatically create a lead with their new details in our system.
 - These leads will be flagged on the **Action Needed BDR dashboards** for you and your manager's review, as well as on the [B2 views](/handbook/marketing/sales-development/#bdr-lead-views)
-- We expect that our [standard RoE](/handbook/marketing/sales-development/#rules-of-engagement-roe) will be followed normally in actioning these leads, similar to MQLs.
-- These leads will be routed to the BDR team if:
-  - They are associated to an Actively Worked Account
-  - Are connected to a Pursuit Account, or an account that has been marked as [6QA by 6Sense](/handbook/marketing/sales-development/#6sense-6qa-automations)
+- We expect that our [standard RoE](/handbook/marketing/sales-development/#frequently-asked-questions-faq-and-rules-of-engagement-roe) will be followed normally in actioning these leads, similar to MQLs.
+- These leads will be routed to the BDR team if there's a BDR assigned and any of the following criteria below:
+  - MM and First Order
+  - Is Focus Account Person
+  - Actively Working
+  - PubSec, FINS, Telco, BASE or APJ
+If false, they will be assigned to SDR.
 - The rest of the leads that do not fit these parameters will be routed round-robin to the SDR team.
 - These leads should also be considered as intent data for prospecting an outbound account.
   - Take the time to research accounts for the propensity to purchase and intent signals. Could the tracked contact's hire into that account be a compelling event for you to use?
@@ -1197,7 +1216,7 @@ This is where you can find messaging related to GitLab vs some of our competiors
 - These people are identified by the lead initial source being `UserGems - New Hires and Promotions`
 - These people will be automatically be enrolled to a fully automated AI-driven sequence as per the guidelines below.
 - Similar to above, the same people will be flagged on dashboards and reporting for you to consider as intent signals to add their respective accounts to your pipeline.
-- We expect that our [standard RoE](/handbook/marketing/sales-development/#rules-of-engagement-roe) will be followed normally.`
+- We expect that our [standard RoE](/handbook/marketing/sales-development/#frequently-asked-questions-faq-and-rules-of-engagement-roe) will be followed normally.`
 - We are actively working to remove irrelevant prospect titles from being created as part of the `UserGems - New Hires and Promotions` lead sources. If you notice any titles that you feel should not have been created because they're irrelevant to DevOps decision-making in that company, please feel free to use the #usergems-feedback Slack channel to let us know, and we'll work with our CSM to review them.
 - In the meantime, you can also mark these leads as Status `Disqualified` and Disqualified reason `No Authority`
 
@@ -1252,7 +1271,7 @@ The team has an issue where we consolidate our monthly to-dos (titled `Monthly H
 
 #### Manager Tool Certification
 
-We have an end-to-end process and tool walkthrough that walks manager through all the knowledge and information they need to know to be able to use our tech stack, both for inbound and outbound processes. The full walkthrough of this training is [documented on the issue here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/401). Moreover, abbreviated notes of the training can be [found here](https://docs.google.com/document/d/1chOoHvwk-dSsAwoloZhdGiJJoFz0yjjq07kOYmzQUvQ/edit) and a list of questions that we expect our Managers to be able to answer [here](https://gitlab.com/gitlab-com/marketing/sales-development/-/issues/302#note_2356378893).
+We have an end-to-end process and tool walkthrough that walks manager through all the knowledge and information they need to know to be able to use our tech stack, both for inbound and outbound processes. The full video playlist of this training is [on our Unfiltered playlist here](https://www.youtube.com/playlist?list=PL05JrBw4t0KpFZmMd8LLfqkcXr9lotTAb). Moreover, abbreviated notes of the training can be [found here](https://docs.google.com/document/d/1chOoHvwk-dSsAwoloZhdGiJJoFz0yjjq07kOYmzQUvQ/edit) and a list of questions that we expect our Managers to be able to answer [here](https://docs.google.com/spreadsheets/d/12YbsXUN6-ZeAFHjQa8YTdL1sNIPKiCh8QJmf__IAZkY/edit?gid=690387328#gid=690387328), along with passing criteria and some more video guides. 
 
 #### General leadership principles
 
@@ -1426,7 +1445,7 @@ On folder #5 in the [6Sense segments list](https://gitlab.abm.6sense.com/segment
 
 ### Onboarding
 
-GitLab People Connect Team members will [create the onboarding issue](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/onboarding_process/#timing) and start completing the onboarding tasks, no later than one week before the new team member joins. People Connect Team members require a minimum of 4 business days (with the new hire timezone as the basis) before the new hire's start date to complete all onboarding tasks. This issue will be automatically assigned to you. As a manager, you will [also have tasks](/handbook/people-group/general-onboarding/#managers-of-new-team-members) that need to be completed prior to the new team member's start date.
+GitLab People Operations Team members will [create the onboarding issue](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/onboarding_process/#timing) and start completing the onboarding tasks, no later than one week before the new team member joins. People Operations Team members require a minimum of 4 business days (with the new hire timezone as the basis) before the new hire's start date to complete all onboarding tasks. This issue will be automatically assigned to you. As a manager, you will [also have tasks](/handbook/people-group/general-onboarding/#managers-of-new-team-members) that need to be completed prior to the new team member's start date.
 
 The general onboarding issue will also automatically add a ['Sales Development' section](https://gitlab.com/gitlab-com/people-group/employment-templates/-/blob/main/.gitlab/issue_templates/onboarding_tasks/department_sales_development.md) under 'Job Specific Tasks' based on the role of the new SDR. Both you and your new hire will have tasks to complete in this section.
 
@@ -1435,7 +1454,7 @@ With the creation of this issue, an [access request (AR) will also be automatica
 
 #### New Hire's First Day
 
-On your new hire's first day, the assigned People Connect Team member will [schedule a welcome email](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/onboarding_process/#day-1-onboarding-tasks) to arrive at 7:30am (local time of the new team member) on their start date detailing how your new hire can access GitLab and begin their onboarding process.
+On your new hire's first day, they will receive a welcome email schuedled to arrive at around 06:00am (local time of the new team member) on their start date detailing how your new hire can access GitLab and begin their onboarding process.
 
 #### Manager Onboarding Checklist
 
@@ -1454,17 +1473,16 @@ On your new hire's first day, the assigned People Connect Team member will [sche
 - Complete remaining 'Manager' tasks on the onboarding issue
 - Set up [1:1s](/handbook/leadership/1-1/)
 
-### Career Mobility Issues
+### Organizational Change Issues
 
-A career mobility issue should be opened 2 weeks before the transition date by the people connect team. If the aligned manager does not see that issue created 2 days before the scheduled transition date, the manager should reach out to the People Connect Team via the [#people-connect Slack Channel](https://gitlab.slack.com/archives/C02360SQQFR).
+A organizational change issue is opened the day of the transition date by the People Operations team per the [criteria](/handbook/people-group/promotions-transfers/#organization-change-checklist). The manager should reach out to the People Operations Team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d) for any questions regarding the issue or needing one to be opened.
 
-**People connect opens mobility issue if any of the following are true:**
+**People Operations opens organizational change issue if any of the following are true:**
 
 1. If there is a change in department.  Ex. SDR/BDR moves to the SMB Sales Team
-2. Someone changes from Individual Contributor to Manager
-3. Someone changes from Individual Contributor to Team Lead
-4. Someone Changes from Manager to Individual Contributor
-5. Someone Changes Teams
+1. Someone changes from Individual Contributor to Manager
+1. Someone Changes from Manager to Individual Contributor
+1. Someone Changes Teams
 
 ### Leave of Absence
 
@@ -1484,7 +1502,7 @@ The full process for offboarding at GitLab differs based on whether it is volunt
 
 #### Manager Offboarding Checklist
 
-- The people team will create an [offboarding issue](/handbook/people-group/offboarding/#offboarding), complete all 'Manager' tasks on the issue. If you have any questions use the #managers #people-connect slack channels. You can also reach out to the assigned people ops team member on the issue.
+- The people team will create an [offboarding issue](/handbook/people-group/offboarding/#offboarding), complete all 'Manager' tasks on the issue. If you have any questions use the #managers Slack channel or reach out to the People Operations team via HelpLab. You can also reach out to the assigned People Operations team member on the issue.
 
 #### Sales Dev Handover Issue
 
@@ -1550,11 +1568,53 @@ Quota and compensation will be assigned by the BDR/SDR Manager and discussed in 
 
 ### Frequently Asked Questions (FAQ) and Rules of Engagement (RoE)
 
-### Rules Of Engagement (RoE)
+### SDR Inbound Rules of Engagement (ROE)
+
+**1. SMB (0 to 250)**
+
+- **Customers**
+  - Do Not Work If:
+    - A lead/contact is route to you, pass to SMB Team
+    - If there is a need for a renewal, convert to a contact and create a renewal case 
+- **Prospects**
+  - SDR is free to work SMB Prospects
+
+**2. MidMarket (250 to 2.4K)**
+
+- **Customers**
+  - Do Not Work If:
+    - A lead/contact is routed to you, pass to:
+      - BDR assigned if Actively Working 
+      - AE Account Owner if not Actively Working
+      - Base BDR if Base territory (AWA or Not)
+      - If the account type is partner pass it to the Account Owner 
+      
+- **Prospects**
+  - Can Work If: 
+    - Not an Actively Working Account 
+    - No open Opps 
+    - Is not a part of a Base Territory
+
+**2. Large/Enterprise (2.5K+)**
+
+- **Customers**
+  - Do Not Work If:
+    - If Actively Working 
+    - If part of a Base Territory  
+    - If in an Open Opportunity
+      - Pass lead/contact to BDR Assigned if AWA
+  - If you work a customer align with the AE before reaching out
+    
+- **Prospects**
+  - Can Work If: 
+    - Not an Actively Working Account 
+    - Is not a part of a Base Territory
+
+### Standard BDR Rules Of Engagement (RoE)
 
 1. Is the lead connecting to accounts from the Financial Services (AMER) or Telecommunications (EMEA) industries?
 
-    **No:** Please proceed to the next step.
+    **No:** Please proceed to the next step. <br>
     **Yes:** Normal RoE rules are superceded, and the lead is worked by the respective Telco/Finserv BDRs, not the SDR team <br>
 
 2. Is the MQL from an Existing Account?
@@ -1564,13 +1624,13 @@ Quota and compensation will be assigned by the BDR/SDR Manager and discussed in 
 
 3. Is the Account a customer?
 
-    **No:** Move on to the next step
+    **No:** Move on to the next step <br>
     **Yes:** Check for Opportunities
 
 4. Is there an existing renewal opportunity?
 
-    **No:** Move on to the next step
-    **Yes:** Align with the sales [RoE for renewals](https://internal.gitlab.com/handbook/sales/go-to-market/rules-of-engagement/#crediting--splits) and check whether the lead is involved in an upcoming renewal, check in with the Account Executive and your Regional Manager to determine what's the best course of action for this person.
+    **No:** Move on to the next step <br>
+    **Yes:** Align with the sales [RoE for renewals](https://internal.gitlab.com/handbook/sales/go-to-market/rules-of-engagement/#crediting--splits) and check whether the lead is involved in an upcoming renewal, check in with the Account Executive and your Regional Manager to determine what's the best course of action for this person. SDRs/BDRs should not be credited on renewal opportunities as they focus on net-new business. If you believe there's an exceptional case where SDR/BDR credit is warranted for a renewal, contact Sales Operations to discuss creating a separate opportunity or using the exceptions process.
 
 5. Is the Account in "Actively Working" Status
 
@@ -1581,7 +1641,9 @@ Quota and compensation will be assigned by the BDR/SDR Manager and discussed in 
 
     **Yes:** It is worked by the BDR Assigned. <br>
     **No:** Check to see if there are leads related to the account that have activity using [this report](https://gitlab.my.salesforce.com/00O8X000008RfvU)
+
     When you modify this report based on company name and email domain, do you see any activity in the last 30 days? <br>
+
     **Yes:** It is worked by the BDR Assigned <br>
     **No:** It is worked by the SDR Team.
 
@@ -1910,7 +1972,7 @@ In addition to the above, BDR team members are expected to:
 
 | Metric                      | Description                                                            |
 |-----------------------------|------------------------------------------------------------------------|
-| Volume of Actively Working Accounts per Quarter               | **- Enterprise:** <br> - 75 AWA'd accounts per BDR per Quarter, measured per Actively Working Start Date. <br> - 65 6QAd accounts per Quarter, per BDR. <br> **- Mid-Market:** <br> - 125 AWA'd accounts per BDR per Quarter, measured per Actively Working Start Date. <br> - 25 6QA'd accounts per Quarter, per BDR.  |
+| Volume of Actively Working Accounts per Quarter               | **- Enterprise:** <br> - 75 AWA'd accounts per BDR per Quarter, measured per Actively Working Start Date. <br> - 25 6QAd accounts per Quarter, per BDR. <br> **- Mid-Market:** <br> - 125 AWA'd accounts per BDR per Quarter, measured per Actively Working Start Date. <br> - 25 6QA'd accounts per Quarter, per BDR.  |
 | Research Quality            | >80% usage of Intent tools on AWA'd accounts, with high propensity to purchase indicators showed. |
 | Volume of Prospects per Account | 5-10 prospects added to Groove Flow per account, whose titles and personas match our ICPs. |
 | 6QA Account Review | All automatically 6QA'd accounts to be reviewed, and either accepted or rejected, within 48 hours. |

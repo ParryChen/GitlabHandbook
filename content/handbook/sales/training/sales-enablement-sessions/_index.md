@@ -23,20 +23,31 @@ To see what training is coming soon, view the [Field Enablement Spotlight issue 
 
 | DATE   | TOPIC | SPEAKERS |
 |--------|--------|--------|
-| Jun 26 |  First Order > Field Training     |  Marketing  |
-| Jul 3 |   Hosted Runners for GitLab Dedicated      |  Product Marketing  |
-| Jul 10 |  Professional Services Update     |  PS Team  |
-| Jul 17 |  GitLab 18.2 Enablement     |  Product Marketing  |
-| Jul 24 |  *No session during the last two weeks of the quarter*   |    |
-| Jul 31 |  *No session during the last two weeks of the quarter*   |    |
+| Aug 7 |  Partner Velocity: The New Era of Ecosystem Deals  | Ecosystems & Deal Desk   |
+| Aug 14 | First Order Enablement   |  TBD  |
+| Aug 19 |  Gong <> Best Practices Enablement   |  Sales Tools   |
+| Aug 21 |  GitLab 18.3 Release  |  Product Marketing   |
+| Aug 28 |  New Professional Services Offer  |  Professional Services  |
+| Sep 4 |  Duo Agent Platform: Dedicated Updates  | Product Marketing   |
+| Sep 11 |  GitLab 18.4 Release  |  Product Marketing  |
+| Sep 18 | First Order Enablement    | TBD   |
+| Sep 25 |  TBD  |    |
+| Oct 2  |  TBD  |    |
+| Oct 9 |  GitLab 18.5 Release  | Product Marketing   |
+| Oct 16 |  First Order Enablement  |  TBD  |
+| Oct 23 |  *No session during the last two weeks of the quarter*   |    |
+| Oct 30 |  *No session during the last two weeks of the quarter*   |    |
 
 ## Past Sessions
 
 <details>
-<summary markdown="span">Click here to see links to past sessions on Google Drive</summary>
+<summary markdown="span">Click here to see links to past sessions</summary>
 
 | **Date** | **Topic** | **Public or Private** |
 | ------ | ------ | ------ |
+| 2025-07-17 |  **[GitLab 18.2 Duo Enablement](https://gitlab.highspot.com/items/687935b50bceeadfc5f461d3)**     |  Private  |
+| 2025-07-10 |  **[Maximizing Professional Services Value](https://gitlab.highspot.com/items/686fe4194d23e7ac4fd39622)**     |  Private  |
+| 2025-06-26 |  **[Pipeline Magic: Turning Data into Deals](https://gitlab.highspot.com/items/685d7989eabcc81be123d353)**     |  Private  |
 | 2025-06-16 |  **[GitLab 18.0 Launch Enablement](https://gitlab.highspot.com/items/6850561148d5b77416cf8820)**     |  Private  |
 | 2025-06-12 |  **[Master Working with GitLab Support](https://gitlab.highspot.com/items/684b0383b860240005c2664f)**     | Private  |
 | 2025-05-29 |  **[SFDC Product Data & Free GitLab Users](https://gitlab.highspot.com/items/68388a28aab19074da959446)**       |  Private   |
@@ -300,7 +311,7 @@ To get a calendar invite to the weekly Field Enablement Spotlight, make sure you
 - SDR BDR Team `sdrbdr@`
 - Marketing Team `marketing-team@`
 
-You can [fill out an access request](/handbook/security/corporate/end-user-services/onboarding-access-requests/access-requests/) to request access to the email group. These groups are invited to the meeting so that each individual person does not need an invite.
+You can [fill out an access request](/handbook/security/corporate/end-user-services/access-requests/access-requests/) to request access to the email group. These groups are invited to the meeting so that each individual person does not need an invite.
 
 ## Training Playlist
 

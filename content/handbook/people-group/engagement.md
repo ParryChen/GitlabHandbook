@@ -123,6 +123,7 @@ Our Engagement Survey for FY'26 is scheduled to run from 2025-06-16 to 2025-06-2
 - Week of 14th July : High-level summary release (company-wide) and followed by handbook updates
 - Week of 14th July: Division-level results summary shared by division leaders
 - Week of 1st August - Finalize company wide action plans
+- 2025-08-31: Divisional action plans complete and communicated
 
 *Only leaders with 5 or more respondents will receive a report in CultreAmp
 
@@ -619,7 +620,7 @@ All links should be added by 2022-01-21 aligned with our [timeline](/handbook/pe
 
 #### Questions and Support
 
-The GitLab Team Member Engagement Survey is managed by the People Connect Team. If you require support or have any questions around the survey please be sure to reach out via HelpLab.
+The GitLab Team Member Engagement Survey is managed by the People Operations Team. If you require support or have any questions around the survey please be sure to reach out via HelpLab.
 
 ## Previous Engagement Survey Results
 
@@ -677,10 +678,6 @@ GitLab scored 5% below the industry benchmark i.e. New Tech +1,000 2020 for the 
 - Growth & Development
 - Compensation
 - Resource Allocations
-
-#### Questions and Support
-
-The GitLab Team Member Engagement Survey is managed by the People Connect Team. If you require support or have any questions around the survey please be sure to reach out via HelpLab.
 
 ### FY' 20 Engagement Survey
 

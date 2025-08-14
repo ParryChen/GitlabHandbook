@@ -26,8 +26,9 @@ To contact the entire team in a GitLab issue or MR, use `@gl-docsteam`.
 The team manages general documentation-related and team-specific Slack channels:
 
 - `#docs`: Questions and general discussion about GitLab documentation, and requests by GitLab team members for doc and UI text reviews.
+- `#docs-engineering`: Discussion about the Docs website and other engineering projects.
 - `#docs-processes`: Discussion about documentation processes.
-- `#docs-tooling`: Discussion about documentation tooling and the `docs-gitlab-com` project.
+- `#docs-tooling`: Discussion about documentation tooling.
 - `#docs-site-changes-hugo`: Automated messages from the [`docs-gitlab-com`](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com) project.
 - `#tw-team`: Technical Writing team chat.
 - `#tw-social`: Technical Writing team social chat.
@@ -194,7 +195,6 @@ Some technical writers are assigned as **stage leads** for a given [DevOps stage
 | Stage            | Assigned stage lead |
 |:-----------------|:--------------------|
 | Verify           | {{< member-by-name "Lysanne Pinto" >}} |
-| AI-powered       | {{< member-by-name "Jon Glassman" >}} |
 | Create           | {{< member-by-name "Amy Qualls" >}} |
 | Plan             | {{< member-by-name "Marcin Sędłak-Jakubowski" >}} |
 | Application Security Testing | {{< member-by-name "Russell Dickenson" >}} |
@@ -270,80 +270,18 @@ The Technical Writing team gets assistance with the `docs-gitlab-com` project fr
 
 <!-- vale handbook.Spelling = YES -->
 
-## Docs site stats
+## Docs site stats and analytics
 
-The technical writing team supports a large amount of content.
+The technical writing team tracks documentation performance across three key areas: satisfaction, findability, and usefulness. We use a combination of metrics, including user surveys, Google Analytics, user feedback, content audits, and site availability.
 
-### Page count
+We track statistics in the five primary projects: GitLab, Omnibus, Charts, Operator, and Runner:
 
-The number of pages in the five primary repositories (GitLab, Omnibus, Charts, Operator, and Runner):
+- There are over 2,600 documentation pages and 3,800,00 words in the documentation projects.
+- Since May 2020, the page count has increased by over 125%, and the word count by over 220%.
+- The majority of pages (over 30%) and words (over 28%) are in the **Use GitLab** section of the left navigation.
 
-| Date          | # of pages | Increase/decrease from previous quarter |
-|---------------|------------| ------------|
-| Mar 2025      | 2,533      | 4 %         |
-| Dec 2024      | 2,442      | 5 %         |
-| Sept 2024     | 2,328      | -5 %        |
-| June 2024     | 2,456      | 6 %         |
-| Mar  2024     | 2,308      | 5 %         |
-| Dec  2023     | 2,201      | 5 %         |
-| Sept 2023     | 2,088      | 8 %         |
-| Jun 2023      | 1,993      | 5 %         |
-| Mar 2023      | 1,929      | 3 %         |
-| Dec 2022      | 1,840      | -           |
-| Sept 2022     | 1,785      | -           |
-| June 2022     | 1,633      | -           |
-| Jan 2022      | 1,562      | -           |
-| May 2020      | 1,165      | -           |
-
-**Change between May 2020 and March 2025:** 1,368 more pages (a 117% increase).
-
-Decrease in September 2024 due to moving the architecture blueprints topics to the handbook. For more information, see [issue 279](https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/279).
-
-#### Page count by area of the left nav
-
-By the end of March 2025, the page count by area of the left navigation:
-
-![Pie chart of the page count by area of the left navigation.](/images/handbook/product/ux/technical-writing/page_count_apr2025.png)
-
-### Word count
-
-The number of words in these repositories:
-
-| Date          | Word count | Increase/decrease from previous quarter |
-|---------------|------------| ------------|
-| Mar 2025      | 3,621,172  | 7 %         |
-| Dec 2024      | 3,373,709  | 6 %         |
-| Sept 2024     | 3,191,353  | -4 %        |
-| June 2024     | 3,325,823  | 4 %         |
-| Mar  2024     | 3,183,647  | 6 %         |
-| Dec  2023     | 2,990,400  | 5 %         |
-| Sept 2023     | 2,842,399  | 5 %         |
-| Jun 2023      | 2,701,888  | 6 %         |
-| Mar 2023      | 2,546,466  | 6 %         |
-| Dec 2022      | 2,397,335  | -           |
-| Oct 2022      | 2,271,350  | -           |
-| June 2022     | 2,166,052  | -           |
-| Jan 2022      | 2,017,183  | -           |
-| May 2020      | 1,190,371  | -           |
-
-**Change between May 2020 and March 2025:** 2,430,801 more words (a 204% increase).
-
-Decrease in September 2024 due to moving the architecture blueprints topics to the handbook. For more information, see [issue 279](https://gitlab.com/gitlab-com/content-sites/handbook/-/issues/279).
-
-The word count has more than doubled in this timeframe.
-
-#### Word count by area of the left nav
-
-By the end of March 2025, the word count by area of the left navigation:
-
-![Pie chart of the word count by area of the left navigation.](/images/handbook/product/ux/technical-writing/word_count_apr2025.png)
-
-### Analytics
-
-GitLab Team Members can view docs site metrics on the docs.gitlab.com [LookerStudio dashboard](https://lookerstudio.google.com/reporting/d6af7a2b-2aaa-4f30-8742-811e62777c93/page/IeVBD).
-To view page level analytics, select **Page views by month**, and add the page URL in the value field. Do **not** include `https://` as part of the value.
-
-To make or suggest changes to the dashboard, open an issue in the [Marketing Strategy and Analytics project](https://gitlab.com/gitlab-com/marketing/marketing-strategy-performance).
+GitLab team members can view additional documentation metrics on the [doc metrics page](https://internal.gitlab.com/handbook/product/ux/technical-writing/metrics-kpis/)
+and the docs.gitlab.com [LookerStudio dashboard](https://lookerstudio.google.com/reporting/d6af7a2b-2aaa-4f30-8742-811e62777c93/page/IeVBD). For dashboard instructions, see [Google Analytics](https://internal.gitlab.com/handbook/product/ux/technical-writing/google-analytics/).
 
 ## Technical Writer PTO
 
@@ -403,20 +341,17 @@ that need to be regularly completed:
 
 Schedule for Docs project maintenance tasks:
 
-- November, 2025: {{< member-by-name "Zach Painter" >}}
-- October, 2025: {{< member-by-name "Lysanne Pinto" >}}
-- September, 2025: {{< member-by-name "Isaac Durham" >}}
-- August, 2025: {{< member-by-name "Lorena Ciutacu" >}}
-- July, 2025: {{< member-by-name "Phillip Wells" >}}
-- June, 2025: {{< member-by-name "Achilleas Pipinellis" >}}
-- May, 2025: {{< member-by-name "Marcel Amirault" >}}
-- March, 2025: {{< member-by-name "Brendan Lynch" >}}
-- February, 2025: {{< member-by-name "Emily Sahlani" >}}
-- January, 2025: {{< member-by-name "Marcin Sędłak-Jakubowski" >}}
-- December, 2024: {{< member-by-name "Roshni Sarangadharan" >}}
-- November, 2024: {{< member-by-name "Ryan Lehmann" >}}
-- October, 2024: {{< member-by-name "Russell Dickenson" >}}
-- September, 2024: {{< member-by-name "Marcel Amirault" >}}
+- January 2026: {{< member-by-name "Amy Qualls" >}}
+- December 2025: {{< member-by-name "Ashraf Khamis" >}}
+- November 2025: {{< member-by-name "Zach Painter" >}}
+- October 2025: {{< member-by-name "Lysanne Pinto" >}}
+- September 2025: {{< member-by-name "Isaac Durham" >}}
+- August 2025: {{< member-by-name "Lorena Ciutacu" >}}
+- July 2025: {{< member-by-name "Phillip Wells" >}}
+- June 2025: {{< member-by-name "Achilleas Pipinellis" >}}
+- May 2025: {{< member-by-name "Marcel Amirault" >}}
+- March 2025: {{< member-by-name "Brendan Lynch" >}}
+- February 2025: {{< member-by-name "Emily Sahlani" >}}
 
 <!-- vale handbook.Spelling = YES -->
 

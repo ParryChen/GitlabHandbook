@@ -1,5 +1,5 @@
 ---
-title: "Work Items Custom Status"
+title: "Configurable Work Item Statuses"
 status: ongoing
 creation-date: "2025-02-25"
 authors: [ "@msaleiko" ]
@@ -34,7 +34,8 @@ management.
 
 ## Timeline & status updates
 
-1. Custom Status is the Plan Stage's highest priority in FY26Q2, and we've planned to deliver the first two iterations to General Availability by the 18.2 milestone
+1. Custom Status was the Plan Stage's highest priority in FY26Q2, and we successfully delivered the General Availability release in the `18.2` milestone.
+1. The team is currently working on the MVC2 release which is scheduled for the `18.5` milestone.
 1. Status updates can be derived from the [custom statuses epic](https://gitlab.com/groups/gitlab-org/-/epics/5099)
    and the iteration child epics.
 
@@ -207,8 +208,6 @@ For example:
 
 ```ruby
 class StaticModel
-  include ActiveModel::Model
-  include ActiveModel::Attributes
   include ActiveRecord::FixedItemsModel::Model
 
   ITEMS = [
@@ -218,7 +217,6 @@ class StaticModel
     }
   ]
 
-  attribute :id, :integer
   attribute :name, :string
 end
 ```
@@ -336,7 +334,7 @@ For lists that collect work items from various root namespaces we won't check wh
 for the availability of data on the join model.
 If `custom_status_id` is set, use the custom status. If not use the system-defined status.
 To efficiently fetch this data for work item lists, we use a
-[bulk status resolver](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/app/graphql/resolvers/work_items/statuses/bulk_status_resolver.rb)
+[status resolver](https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/app/graphql/resolvers/work_items/statuses_resolver.rb)
 which only adds two additional queries. One to load the join model and another to load custom statuses.
 
 We use the fields `default_open_status_id`, `default_closed_status_id`, and `default_duplicate_status_id` to make
@@ -373,14 +371,23 @@ We'll add concrete queries once the widget API is finalized.
 
 ##### Permissions
 
+###### Work item status
+
 We've decided not to introduce new permissions for work item statuses. Instead, authorization is handled
 by existing work item permissions like `read_work_item` or `update_work_item`.
 
 This approach avoids redundant permission checks by leveraging GraphQL's higher-level query execution
 for authorization, improving query performance by reducing the number of Permission checks.
 
-Additionally, work item status-specific resolvers like `BulkStatusResolver` and `AllowedStatusesResolver`
+Additionally, work item status-specific resolvers like `StatusesResolver` and `AllowedStatusesResolver`
 ensure that the licensed feature is available and the feature flag is enabled before proceeding.
+
+###### Custom lifecycle and status
+
+The `admin_work_item_lifecycle` permission allows only maintainers to update custom lifecycles and their associated statuses.
+
+The `read_work_item_lifecycle` and `read_work_item_status` permissions allow access to details about custom lifecycles and custom
+statuses that belong to a given namespace.
 
 #### Status widget
 
@@ -451,7 +458,26 @@ Optionally we'll also consider the mapping in list queries and include the old a
 We acknowledge that there might be a short time where status data is inconsistent in list views during migration.
 This is especially true for namespaces with a large number of work items.
 
-Details about the database structure and service architecture are to be defined.
+For iteration 2, we will avoid doing any status migrations by:
+
+1. Keeping the status mappings during the custom status transition
+1. Only allowing a single lifecycle and not allowing users to change the work item types it applies to
+1. Only allowing deletion of statuses that are not in use
+
+#### Status mappings and default fallbacks
+
+When a system-defined lifecycle is transitioned into a custom one, we create the custom statuses and store the
+system-defined status that it was converted from. This is stored in the `work_item_custom_statuses.converted_from_system_defined_status_identifier` column.
+
+`WorkItems::Statuses::CurrentStatus#status` takes these mappings into account and returns the custom status even when the record in the DB still
+contains the system-defined status identifier.
+
+Additionally, there are cases where work items will not have a `CurrentStatus` record. All existing work items before the feature flag is enabled will be in this state. Work items created before a namespace has the appropriate license are also in this state.
+
+`WorkItem#status_with_fallback` handles this and returns the default status depending on the work item's state. This also calls `WorkItems::Statuses::CurrentStatus#status` when the work item has a `CurrentStatus` record so it takes care of the system-defined status mapping as well.
+
+The `WorkItem.with_status` and `WorkItem.not_in_statuses` scopes can be used for filtering work items based on status including handling the mappings and
+fallback statuses.
 
 ### Namespaces downgrade to free tier
 
@@ -487,70 +513,93 @@ statuses, we refrain from doing so in the forseable future. Specifically we've e
 
 ### Feature flags and licensed feature
 
-We'll use the feature flag `work_item_status_feature_flag` throughout the development of this feature.
-The actor needs to be the root group.
+We use the feature flag `work_item_status_feature_flag` throughout the development of the GA release of the feature.
+This flag is enabled by default in the `18.2` release and is scheduled for removal in `18.4`.
 
-For testing purposes, the feature flag is currently enabled in production for the Plan Stage testing
-group called [gl-demo-ultimate-plan-stage](https://gitlab.com/gl-demo-ultimate-plan-stage).
+For the next release we'll use the feature flag `work_item_status_mvc2` which is disabled by default.
 
-We're using [this feature flag rollout issue](https://gitlab.com/gitlab-org/gitlab/-/issues/521286).
+The actor always needs to be the root group.
+
+For testing purposes, all feature flags are enabled in production for the Plan Stage testing
+groups called [gl-demo-premium-plan-stage](https://gitlab.com/gl-demo-premium-plan-stage) and
+[gl-demo-ultimate-plan-stage](https://gitlab.com/gl-demo-ultimate-plan-stage).
+
+We're using these rollout issues:
+
+1. `work_item_status_feature_flag` [rollout issue](https://gitlab.com/gitlab-org/gitlab/-/issues/521286).
+1. `work_item_status_mvc2` [rollout issue](https://gitlab.com/gitlab-org/gitlab/-/issues/555531).
+
+All work that belongs to other workstreams (for example work item list feature parity) will be hidden behind the workstream specific feature flag.
+Smaller features and general improvements will be released directly.
 
 Since the feature will only be available in Premium and Ultimate tier, we consider it a licensed feature.
 The feature name is `work_item_status`.
-The name differs from the feature flag because we cannot use the same name.
+Feature flag and licensed feature names cannot be the same name.
+
+Status lists on legacy issue boards are managed under a separate licensed feature called `board_status_lists`.
 
 ### Implementation and release plan
 
-We've identified these iterations for this initiative:
+We've identified these releases. We only list must-have requirements here. See the epics for a list of all attached subepics and issues.
 
-#### Iteration 1 (internal dogfooding)
+#### MVC1 (GA)
 
-- [Iteration 1 epic](https://gitlab.com/groups/gitlab-org/-/epics/14793)
-- Implement system-defined status and join model
-- Make the status widget visible on Tasks only
-- Implement status setting and viewing functionality
-- Implement state/status transitions
-- Add `/status` quick action
+We released MVC1 in `18.2` as ["Custom workflow statuses for issues and tasks"](https://about.gitlab.com/releases/2025/07/17/gitlab-18-2-released/#custom-workflow-statuses-for-issues-and-tasks).
+We had a short dogfooding period in our internal `gitlab-org` and `gitlab-com` top level groups.
 
-#### Iteration 2 (GA)
+1. [Iteration 1 (system-defined statuses)](https://gitlab.com/groups/gitlab-org/-/epics/14793)
+   - Implement system-defined status and join model
+   - Make the status widget visible on Tasks only
+   - Implement status setting and viewing functionality
+   - Implement state/status transitions
+   - Add `/status` quick action
+2. [Iteration 2 (custom statuses)](https://gitlab.com/groups/gitlab-org/-/epics/14794)
+   - Implement custom statuses
+   - Expand support to Issues
+   - Board integration (Issues only)
+   - Filter by a single status on legacy issue list views
+   - Status management (create, update, reorder, delete)
 
-- [Iteration 2 epic](https://gitlab.com/groups/gitlab-org/-/epics/14794)
-- Implement custom statuses
-- Expand support to Issues
-- Board integration (Issues only)
-- Filter by a single status on list views (if ready only work item list, else legacy list, no support for legacy epic list)
-- Status management (create, update, reorder, delete)
+#### MVC2
 
-Iteration 2 is the GA release. The `work_item_status_feature_flag` feature flag will be used for internal testing and
-then dogfooding on `gitlab-org` and `gitlab-com`.
+The target milestone for this release is `18.5`.
 
-##### Nice to have
+1. [Iteration 3 (work item list, advanced search an QoL improvements)](https://gitlab.com/groups/gitlab-org/-/epics/17798)
+   - Support status on work item lists, including status badges, filtering, and bulk edit
+   - Advanced search support for faster filtering on work item list
+   - Autocomplete for `/status` quick action
+   - Support status in `gitlab-triage` gem and our internal `triage-ops` automation tooling. This involves adding status to REST APIs.
 
-- Migration from labels to statuses
-
-#### Iteration 3 (fast follow)
-
-- [Iteration 3 epic](https://gitlab.com/groups/gitlab-org/-/epics/17798)
-- Expand support to epics: epic detail view, epic list view, legacy epic board view. If the new board experience becomes available,
-skip implementing the legacy epic board view and focus on the new experience instead.
-
-#### Iteration 4
-
-- [Iteration 4 epic](https://gitlab.com/groups/gitlab-org/-/epics/14795)
-- Customizable status for all work item types
-- Lifecycle management (create, update, assign work item types, delete)
-- Status available on dashboards (more complex because they can be fed by different root namespaces)
-- Calculations for milestone and iteration burndown
+2. [Iteration 4 (multiple lifecycles)](https://gitlab.com/groups/gitlab-org/-/epics/14795)
+   - Lifecycle management (create, update, assign work item types, delete)
+   - Status filtering available on dashboards (more complex because they can be fed by different root namespaces)
 
 #### Future iterations
 
-- [Future iterations epic](https://gitlab.com/groups/gitlab-org/-/epics/16448)
+This is a selection of topics we identified for future iterations.
+[See the epic for all attached issues](https://gitlab.com/groups/gitlab-org/-/epics/16448).
+
+- Expand support to epics: epic detail view, epic list view, legacy epic board view.
+  If the new board experience becomes available, skip implementing the legacy epic board view and focus on the new experience instead.
+- Implement real data migrations for status data instead of mapping when the batched background operations framework (BBO) is finalized.
 - Customize lifecycles / statuses at any hierarchy level (group, subgroup project)
+- Calculations for milestone and iteration burndown
 
 ## Internationalization
 
 [System-defined statuses will only use english names](https://gitlab.com/groups/gitlab-org/-/epics/14793#note_2359390868).
 Customers can customize statuses to match their preferred language.
+
+## Telementry
+
+The following internal events are available to track changes to statuses, either when a custom status is updated for a namespace or when a work item's status changes.
+
+- `create_custom_status_in_group_settings`
+- `update_custom_status_in_group_settings`
+- `delete_custom_status_in_group_settings`
+- `change_work_item_status_value`
+
+[Here's the work item statuses dashboard](https://app.snowflake.com/ys68254/gitlab/#/custom-statuses-d8Wd9wmn7) in Snowflake.
 
 ## Alternative Solutions
 
@@ -599,6 +648,9 @@ view and focus on the new experience instead.
 1. As part of Iteration 2, [we'll only allow the deletion of custom statuses that are not in use](https://gitlab.com/gitlab-org/gitlab/-/issues/535964#note_2558275085).
 Statuses that have already been assigned to a work item, have an associated status mapping or are set as one of the default statuses (open, closed, duplicate) in a lifecycle
 can still be updated, but not deleted.
+1. For iteration 2, we will not do any backfilling because we would need to wait for the release after a required stop to finalize the migration. Instead, we will [store the status mappings in the database](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/191822#note_2512770051) when a system-defined lifecycle is converted to a custom lifecycle. Since we also cannot backfill the `work_item_current_statuses` table, we will have fallback logic on the backend so that we return the default status based on state when the associated `CurrentStatus` record is missing.
+1. We won't add support for epics and epic boards in the MVC2 release.
+1. We won't add label to status migration wizard in the MVC2 release.
 
 ## Resources
 
@@ -615,11 +667,11 @@ Please mention the current team in all MRs related to this document to keep ever
 We don't expect everyone to approve changes.
 
 ```text
-@gweaver @nickleonard @donaldcook @ntepluhina @msaleiko @aslota @deepika.guliani @stefanosxan @psimyn @engwan
+@gweaver @nickleonard @donaldcook @ntepluhina @msaleiko @aslota @deepika.guliani @kushalpandya
 ```
 
 Feel free to mention the following people to spread the word:
 
 ```text
-@johnhope @amandarueda @caitlinsteele
+@johnhope @amandarueda
 ```
