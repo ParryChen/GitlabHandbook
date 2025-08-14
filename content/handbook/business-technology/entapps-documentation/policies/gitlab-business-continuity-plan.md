@@ -60,24 +60,24 @@ Any time the business continuity plan is activated, a root cause analysis should
 
 ### External Communications
 
-External communications should be issued once the scope and impact of the incident have been determined. Procedues can be found [here](/handbook/security/security-operations/sirt/security-incident-communication-plan/#communicating-externally).
+External communications should be issued once the scope and impact of the incident have been determined. [Procedures can be found here](/handbook/security/security-operations/sirt/security-incident-communication-plan/#communicating-externally).
 
 ## Business Continuity Test
 
 After formalizing the business continuity plan, or BCP,  the next important step is to test the plan. Testing verifies the effectiveness of the plan, informs plan participants on what to do in a real scenario, and identifies areas where the plan needs to be strengthened. A test of the plan must be conducted at least annually, and should have clearly defined test objectives and success criteria prior to the test.
 
-Note that by nature of GitLab’s operating structure as a fully remote company, the Incident Response Process encompasses the bulk of our Business Continuity Plan. The scope of  Incident Response testing may be expanded to include other parties that could be impacted by the incident and serves as evidence of our BCP testing activity.
+Note that by nature of GitLab's operating structure as a fully remote company, the Incident Response Process encompasses the bulk of our Business Continuity Plan. The scope of  Incident Response testing may be expanded to include other parties that could be impacted by the incident and serves as evidence of our BCP testing activity.
 
 ### Testing the plan
 
-Testing can present a lot of challenges and requires time and resource investment. With that in mind, it may make more sense to conduct a tabletop test at a conference room rather than involving the entire organization in a full-blown drill. An initial "dry run" of the plan can be performed by conducting a structured walk-through test of the approved BC plan. The initial testing is done in sections and after normal business hours to minimize disruptions. Subsequent tests can occur during normal business hours. An actual test-run can be performed eventually. The various types of tests that can be conducted include checklist tests, simulation tests, parallel tests, and full interruption tests. 
+Testing can present a lot of challenges and requires time and resource investment. With that in mind, it may make more sense to conduct a tabletop test at a conference room rather than involving the entire organization in a full-blown drill. An initial "dry run" of the plan can be performed by conducting a structured walk-through test of the approved BC plan. The initial testing is done in sections and after normal business hours to minimize disruptions. Subsequent tests can occur during normal business hours. An actual test-run can be performed eventually. The various types of tests that can be conducted include checklist tests, simulation tests, parallel tests, and full interruption tests.
 
 ### Requirements and Considerations
 
 The below criteria must be met when performing the BCP test:
 
 - Tests should include an assessment of financial, operational and reputational impacts of disruptions.
-- Testing should include engagement of key vendors, suppliers, and partners when necessary. 
+- Testing should include engagement of key vendors, suppliers, and partners when necessary.
 - Metrics should be in place to gauge effectiveness of the plan and identify weaknesses.
 - Test results must be formally documented, including gaps and weaknesses identified during testing.
 - Plans should be developed to address any gaps and weaknesses, with the plan updated to document any changes.
