@@ -9,7 +9,7 @@ Business Continuity Plan is the process involved in creating a system of prevent
 
 ## Scope
 
-GitLab, by its remote-only nature, is not easily affected by typical causes of business disruption, such as local failures of equipment, power supplies, telecommunications, social unrest, terrorist attacks, fire, or natural disasters. System data from the [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/) may be leveraged as part of business continuity planning and testing. 
+GitLab, by its remote-only nature, is not easily affected by typical causes of business disruption, such as local failures of equipment, power supplies, telecommunications, social unrest, terrorist attacks, fire, or natural disasters. System data from the [Business Impact Analysis](/handbook/security/security-assurance/security-risk/storm-program/business-impact-analysis/) may be leveraged as part of business continuity planning and testing.
 
 ## Roles & Responsibilities
 
@@ -17,18 +17,18 @@ GitLab, by its remote-only nature, is not easily affected by typical causes of b
 |-----------|-----------|
 | GitLab Team Members | Responsible for following the requirements in this procedure |
 | Security Risk Engineer | Responsible for conducting periodic Business Impact Analysis and applying Critical System Tiers to Tech Stack Systems |
-| Security Risk Senior Engineer | Responsible for integrating bcp considerations into the IRP tabletop exercise. | 
-| Security Risk Manager | Responsible for reviewing and operationalizing procedures BCP procedures. Serves as back up for Senior Engineer if necessary. | 
+| Security Risk Senior Engineer | Responsible for integrating bcp considerations into the IRP tabletop exercise. |
+| Security Risk Manager | Responsible for reviewing and operationalizing procedures BCP procedures. Serves as back up for Senior Engineer if necessary. |
 
 ## Procedure
 
 ### BCP for Remote Workers
 
-In case of an all-remote company like GitLab, it is sufficient to have simple contingency plans in the form of service-level agreements with companies that host our data and services. The advantage of an all-remote workforce like GitLab is that if there are clusters of people or systems that are unavailable, the rest of the company will continue to operate normally. By nature of GitLab’s structure as a fully remote company, the Incident Response Process represents the bulk of our Business Continuity Plan. More information regarding Incident Response and its relationship with Business Continuity can be found [here](/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan/).
+In case of an all-remote company like GitLab, it is sufficient to have simple contingency plans in the form of service-level agreements with companies that host our data and services. The advantage of an all-remote workforce like GitLab is that if there are clusters of people or systems that are unavailable, the rest of the company will continue to operate normally. By nature of GitLab’s structure as a fully remote company, the Incident Response Process represents the bulk of our Business Continuity Plan. More information regarding Incident Response and its relationship with Business Continuity [can be found here](/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan/).
 
 ### Escalations
 
-Procedures can be found [here](/handbook/security/security-operations/sirt/sec-incident-response/#internal-engagement--escalation-for-high-severity-incidents) in the event that an incident needs to be escalated within GitLab. SIRT maintains an [on-call schedule](/handbook/security/security-operations/sirt/engaging-security-on-call/) to ensure ongoing coverage and cross-training for incident response procedures.
+[Procedures can be found here](/handbook/security/security-operations/sirt/sec-incident-response/#internal-engagement--escalation-for-high-severity-incidents) in the event that an incident needs to be escalated within GitLab. SIRT maintains an [on-call schedule](/handbook/security/security-operations/sirt/engaging-security-on-call/) to ensure ongoing coverage and cross-training for incident response procedures.
 
 ### What triggers the Business Continuity Plan
 
@@ -44,11 +44,11 @@ When the BCP is triggers, a thread will be opened in #BCP_Events tagging all mem
 
 | Business Impact | Handbook Page | Slack Channel |
 | --- | --- | --- |
-| Is there a financial impact? | [Handbook Page](/handbook/finance/) | #finance | 
+| Is there a financial impact? | [Handbook Page](/handbook/finance/) | #finance |
 | Is there a personnel impact? | [Handbook Page](/handbook/people-group/people-ops-tech-analytics/) | #peopleops-eng |
 | Is there an infrastructure impact? | [Handbook Page](/handbook/engineering/infrastructure/) | #infrastructure-lounge |
-| Is there a legal impact? | [Handbook Page](/handbook/legal/) | #legal | 
-| Is there a system impact | N/A - [Tech Stack](/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) ownership | N/A - Tech Stack technical_owner | 
+| Is there a legal impact? | [Handbook Page](/handbook/legal/) | #legal |
+| Is there a system impact | N/A - [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) ownership | N/A - Tech Stack technical_owner |
 
 ### Vendor communication and service restoration plan
 
