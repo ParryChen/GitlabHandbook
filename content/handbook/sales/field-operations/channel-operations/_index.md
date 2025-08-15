@@ -832,7 +832,7 @@ The following departments/people will be tagged for gathering this information:
 The following departments/people will be tagged for FYI/Additional Input:
 
 - **Ecosystem Operations:** Marcella Summers
-- **Partner Programs**: David Forsch
+- **Partner Programs**: Ed Cepulis
 - **Deal Desk**: Jesse Rabbits
 - **PubSec Channel**: Pilar Meija
 - **Business Technology**: Caroline Swanson
@@ -874,9 +874,9 @@ Dashboard Features:
 
 ## Partner Account Mapping 
 
-AWS and GCP reps often request joint account mapping with their Cloud ESM to identify shared accounts in their territories. The following steps can be used to request an account mapping data pull.
+AWS and GCP reps often request joint account mapping with their ESM to identify shared accounts in their territories. The following steps can be used to request an account mapping data pull.
 
-1. Partner completes the Account Mapping Template and sends it to the GitLab ESM.  Columns A-B are required.
+1. Partner completes the [Account Mapping Template](https://docs.google.com/spreadsheets/d/1DrKmck-8B0hlXFerblB99odU6z9VBUewh3NBPPdTooc/edit?gid=0#gid=0) and sends it to the GitLab ESM.  Columns A-B are required.
 
 2. ESM sends the account mapping template to their ecosystem specialist or to #global-ecosystem-programs-ops to request a partner mapping data run. 
 
