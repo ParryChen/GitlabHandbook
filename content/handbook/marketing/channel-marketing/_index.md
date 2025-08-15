@@ -281,7 +281,7 @@ Partners have many different type of campaigns that fit into specific categories
 
 [MDF campaigns](/handbook/resellers/channel-program-guide/mdf/) involve financial support or funds provided by GitLab to the Channel Partners to manage a lead generation campaign. These campaigns follow their own processes not found on the campaigns-and-programs page. Follow the [MDF Campaign handbook](/handbook/marketing/channel-marketing/mdf-operations-process/) for complete setup steps.
 
- 🖇️ Quick Links: [Lead Routing](/handbook/marketing/marketing-operations/traction-lead-complete/#mdf-campaign)
+ 🖇️ Quick Links: [Lead Routing](/handbook/marketing/marketing-operations/traction-lead-complete/)
 
 ### Joint GitLab and Partner Campaigns
 
