@@ -108,6 +108,7 @@
 /content/handbook/engineering/devops/ @m_gill
 /content/handbook/engineering/ai/ @timzallmann
 /content/handbook/engineering/development/ @timzallmann @dsatcher @m_gill @jeromezng
+/content/handbook/engineering/data-engineering/ @nitinsinghal74 @jeromezng @dennis @alexives
 /content/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/ @dennis @timzallmann
 /content/handbook/engineering/data-engineering/analytics/monitor/platform-insights.md @dennis @nicholasklick
 /content/handbook/engineering/data-engineering/analytics/monitor/optimize.md @dennis @blabuschagne
