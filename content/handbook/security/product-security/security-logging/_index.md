@@ -9,8 +9,6 @@ This page establishes the [Security Logging team's](/handbook/security/security-
 
 Guarantee that GitLab has the logging data coverage required to:
 
-Guarantee that GitLab has the logging data coverage required to:
-
 - Perform the threat analysis, alerting and threat detections necessary to protect the company and its customers
 - Ensure compliance with internal policies, standards, internal and external audits, and regulatory requirements
 - Enable proactive security operations through comprehensive monitoring and rapid threat detection
