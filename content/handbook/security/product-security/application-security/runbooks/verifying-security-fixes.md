@@ -19,7 +19,7 @@ targeting a versioned stable branch (`X-Y-stable-ee`) .
 ## Validating secuity fix using local GDK
 
 1. Install GDK using GitLab Security project(`https://gitlab.com/gitlab-org/security/gitlab`), by following the [Install GDK using alternative projects](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/install_alternatives.md#install-gdk-using-alternative-projects) steps and make sure it is running without issues.
-2. Go to the Merge Request with the security fix to identify the branch with security fix (branch name can be spotted under the MR title e.g `User1 requested to merge `security-fix-branch` into `target-branch`).
+2. Go to the Merge Request with the security fix to identify the branch name (branch name can be spotted under the MR title e.g `User1 requested to merge `security-fix-branch` into `target-branch`).
 3. In the terminal navigate to `gitlab-development-kit/gitlab` folder and switch to the branch with security fix to pull the code changes into `gitlab` directory.
 4. Restart GDK and now the GDK should be running with the security fix.
 
