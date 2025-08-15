@@ -10,11 +10,11 @@ title: "People Analytics Tableau Dashboard Overview"
 
 ## People Group Dashboard Inventory
 
-Several dashboards have been published to the People project in the Tableau environment. Below is a brief overview of some of the dashboards created and where you can find them:
+We've created several People Analytics dashboards in Tableau, with data refreshed daily from source systems like Greenhouse and Workday. Below you'll find an overview of these dashboards and their locations. For detailed information about our underlying data models, see our [data guide](/handbook/people-group/people-ops-tech-analytics/people-analytics/data-guide/#prep-dimension-and-fact-tables) and for more information about metric definitions, see our [data dictionary](/handbook/people-group/people-ops-tech-analytics/people-analytics/data-guide/#people-group-data-dictionary).
 
 ### General project
 
-These dashboards are safe for general use by the Tableau User population here at GitLab.
+These dashboards are safe for general use by the Tableau User population here at GitLab. 
 
 - [Attrition Dashboard](https://10az.online.tableau.com/#/site/gitlab/workbooks/2024177?:origin=card_share_link) - This dashboard gives turnover metrics for the organization. Rates can be filtered by `Rolling 12 Months`, `Fiscal Year to Date`,`Month to Date`, or `Quarter to Date` and different time periods can be selected. Dimensional breakouts of the data that result in small counts are hidden to protect Team Member identity.
 - [DIB Identity Dashboard](https://10az.online.tableau.com/#/site/gitlab/workbooks/2188641?:origin=card_share_link) - This dashboard shows diversity metrics as a percentage compared to the same date in the prior year. This dashboard is used for handbook embedding on [this page](/handbook/company/culture/inclusion/identity-data/).
