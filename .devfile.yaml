@@ -6,7 +6,7 @@ components:
     attributes:
       gl/inject-editor: true
     container:
-      image: "{{registry-root}}/gitlab-org/gitlab-build-images/staging:workspaces-handbook@sha256:c38846b36672f821360e83693a7bfdaa143e17c9a385b2d5eff11c131125e847"
+      image: "{{registry-root}}/gitlab-org/gitlab-build-images:workspaces-handbook"
       memoryLimit: 10240Mi
       memoryRequest: 10240Mi
       endpoints:
