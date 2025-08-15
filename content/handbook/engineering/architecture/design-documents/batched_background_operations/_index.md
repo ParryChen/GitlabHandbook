@@ -52,6 +52,26 @@ developments (eg: adding more db health check indicator) will be applied to both
 Similar to BBM, `batched_background_operations` will have uniqueness check on `job_class` and `job_arguments`,
 it makes sure duplicate operations are not created for the same purpose until the existing one is finished (or failed).
 
+### Goals and proposal
+
+We do not want to mix BBO with BBM framework (underlying tables/modules) for following reasons:
+
+1. BBM related tables have details not useful for Batched Background Operations (BBOs), example: `batched_background_migrations.queued_migration_version` column and other
+   migration specific tools
+2. To [avoid STI](https://docs.gitlab.com/development/database/single_table_inheritance).
+3. To not intervene logic in BBM framework to accommodate BBOs and then hide them from Admin UIs and other places.
+4. BBMs are not triggered by user action, so the growth of the tables tend to be in control unlike BBOs.
+
+So we want to develop a new framework for batched background data operations by (re)using BBM modules.
+
+#### Cell compatibility
+
+`batched_background_operations` will have `organization_id` (sharding key) and `user_id` attributes which will be populated for user triggered BBOs,
+and those will be _NULL_ for application wide (eg: `inactive_projects_deletion_cron_worker`).
+
+So on moving an organization, organization specific BBOs will be moved and the generic ones don't have to be moved since they will be the same across cells.
+And as they are created from cronjobs, organizations moved to the cell will eventually get processed by them (in the further runs).
+
 ### Use cases
 
 As the aim is to have right sized batches and halt BBOs on bad database health signal, `low/medium urgency` workers are better candidates than the `high` ones.
@@ -120,6 +140,21 @@ end
 
 **With BBO:**
 
+Below options can be used to enqueue new BBO from the cronjobs.
+
+_Option 1 (Using Worker):_
+
+```ruby
+Settings.cron_jobs['inactive_projects_deletion_cron_worker'] ||= {}
+Settings.cron_jobs['inactive_projects_deletion_cron_worker']['cron'] ||= '*/10 * * * *'
+Settings.cron_jobs['inactive_projects_deletion_cron_worker']['job_class'] = 'EnqueueBatchedBackgroundOperationWorker'
+Settings.cron_jobs['inactive_projects_deletion_cron_worker']['job_arguments'] = { bbo_job_class_name: 'Projects::InactiveProjectsDeletionCronWorker', min_cursor: [<last_processed_project_id>] }
+```
+
+`EnqueueBatchedBackgroundOperationWorker` will create BBOs using the _job_arguments_ sent along.
+
+_Option 2 (Using Sidekiq server middleware):_
+
 ```ruby
 Settings.cron_jobs['inactive_projects_deletion_cron_worker'] ||= {}
 Settings.cron_jobs['inactive_projects_deletion_cron_worker']['cron'] ||= '*/10 * * * *'
@@ -128,7 +163,9 @@ Settings.cron_jobs['inactive_projects_deletion_cron_worker']['job_arguments'] = 
 Settings.cron_jobs['inactive_projects_deletion_cron_worker']['batched_operation'] = true
 ```
 
-A sidekiq server middleware will interpret jobs with `{ batched_operation: true }` and create new `batched_background_operations`.
+A sidekiq server middleware will interpret jobs with `{ batched_operation: true }` and create new `batched_background_operations` using the _job_class_ and _job_arguments_.
+
+`Option 1` is more intuitive but the decision will be taken during the development after considering the tradeoffs.
 
 ```ruby
 module Gitlab
@@ -257,8 +294,8 @@ module Mutations
           'Gitlab::Database::BackgroundOperation::DeleteAllDoneTodos',
           :todos,
           :id,
+          user: current_user,
           job_arguments: {
-            user_id: current_user.id,
             delete_until: delete_until
           }
         )
@@ -270,6 +307,20 @@ module Mutations
       end
     end
   end
+end
+```
+
+```ruby
+def queue_batched_background_operation(job_class_name, table_name, column_name, user: nil, job_arguments: {})
+  user_specific_args = user.present? ? { user_id: user.id, organization_id: user.organization_id } : {}
+
+  # Having only crucial args for simplicity, it will also assign other attrs during the development (eg: batch_size, sub_batch_size, cursors, etc.,)
+  Gitlab::Database::BatchedBackgroundOperation.create!({
+    job_class_name: job_class_name,
+    table_name: table_name,
+    column_name: column_name,
+    job_arguments: job_arguments
+  }.merge(user_specific_args))
 end
 ```
 
@@ -408,26 +459,6 @@ end
 
 Theoretically `WorkItems::CopyTimelogsWorker` can be done using BBO, but it is not suitable because the given issue would
 not be having loads of `timelogs` records and it's an `high urgency` worker, which can (might) not endure the waiting time from BBO framework.
-
-### Goal and proposal
-
-We do not want to mix BBO with BBM framework (underlying tables/modules) for following reasons:
-
-1. BBM related tables have details not useful for Batched Background Operations (BBOs), example: `batched_background_migrations.queued_migration_version` column and other
-migration specific tools
-2. To [avoid STI](https://docs.gitlab.com/development/database/single_table_inheritance).
-3. To not intervene logic in BBM framework to accommodate BBOs and then hide them from Admin UIs and other places.
-4. BBMs are not triggered by user action, so the growth of the tables tend to be in control unlike BBOs.
-
-So we want to develop a new framework for batched background data operations by (re)using BBM modules.
-
-#### Cell compatibility
-
-`organization_id` will be used as the sharding key. But since the operations can be application wide (eg: `inactive_projects_deletion_cron_worker`) as well,
-BBOs will have `organization_id` only when it's triggered by user action.
-
-So on moving an organization, BBOs with `organization_id` will be moved but the generic ones don't have to be moved because they will be the same across cells.
-And since they are created from cronjobs, organizations moved to the cell will eventually get processed by them (in the further runs).
 
 ## Design and implementation details
 
