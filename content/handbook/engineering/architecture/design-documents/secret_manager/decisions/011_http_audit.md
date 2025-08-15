@@ -19,7 +19,7 @@ OpenBao currently has three native audit devices:
 2. `socket`, to stream via `tcp` or `unix` sockets, and
 3. `syslog`, to write logs via syslog.
 
-The audit subsystem is not presently pluggable though this could be adjusted
+The audit subsystem is not presently pluggable, though this could be adjusted
 in the future. Currently _any_ audit device may succeed; if no audit devices
 succeed, the request will be denied. This makes streaming difficult: if http
 streaming is the only audit device, we would potentially block the request
