@@ -80,6 +80,7 @@ Further details can be found in the [job family description](/job-families/secur
 ### Working Methodology
 
 We operate as an internal customer-focused and customer-driven team within security operations, balancing stakeholder needs with risk-based approaches to minimize security risk at GitLab. Our methodology embraces:
+
 - DevOps model implementation aligned with security operations practices
 - Software-defined infrastructures
 - Cloud-first approach supporting security operations workflows
