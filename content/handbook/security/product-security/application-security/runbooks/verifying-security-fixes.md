@@ -23,7 +23,7 @@ targeting a versioned stable branch (`X-Y-stable-ee`) .
 3. In the terminal navigate to `gitlab-development-kit/gitlab` folder and switch to the branch with security fix to pull the code changes into `gitlab` directory.
 4. Restart GDK and now the GDK should be running with the security fix.
 
-**Note**: Switching branches could lead to GDK issue and following are few tips:
+**Note**: Switching branches could lead to GDK issue:
 1. Refer [GDK trouble shooting guide](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/troubleshooting/_index.md). 
 1. Request for help in #gdk slack channel
 
