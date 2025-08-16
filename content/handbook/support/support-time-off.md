@@ -283,8 +283,14 @@ Coverage is only required for weekends days being taken off. All other days can 
 
 ### Sick Time
 
-If you are sick on a weekend, [page the on-call Support Manager](/handbook/support/on-call/#engaging-the-on-call-manager) and notify them.
+If you are sick, [page the on-call Support Manager](/handbook/support/on-call/#engaging-the-on-call-manager) as soon as you know you will be out on a weekend.
 
 ### Guidelines for Covering a Weekend Shift
 
 If you are covering for a Shift Engineer, be mindful of what tickets are allowed to have [public replies](/handbook/support/workflows/working-on-tickets/#weekend-focus-for-shift-engineers) posted during a weekend.
+
+### Holidays as a Shift Engineer
+
+If a holiday occurs on a weekend, and you'd like to take it off, follow the guidance to plan coverage for your time off.
+
+You are also welcome to work the holiday, and float the holiday time to another day of your choosing. It's recommended that you float the holiday to any day within one month before or after the holiday.
