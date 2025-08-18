@@ -61,6 +61,52 @@ to those they have already triaged.
 
 Team members remain responsible for their own assigned reports.
 
+### Triage SLA policies
+
+The Application Security team follows defined Service Level Agreements (SLAs) to ensure timely response and resolution of security requests. These SLAs are automatically tracked and enforced through GitLab triage policies using business days only (Monday-Friday, excluding weekends).
+
+#### SLA Targets
+
+**Issues:**
+- **Response SLA**: 4 business days
+- **Resolution SLA**: Not defined (issues are tracked for response only)
+
+**Merge Requests:**
+- **Response SLA**: 2 business days  
+- **Resolution SLA**: 3 business days (from when work begins)
+
+#### Automated SLA Tracking
+
+When AppSec is pinged on an issue or merge request, the following automated workflow is triggered:
+
+1. **Initial Ping**: The `AppSecResponseSLA::pinged` label is automatically applied when AppSec is first mentioned
+2. **Response Tracking**:
+   - Issues: At 2 days → `AppSecResponseSLA::at-risk`, at 3 days → `AppSecResponseSLA::near-breach`, at 4 days → `AppSecResponseSLA::breached`
+   - MRs: At 1 day → `AppSecResponseSLA::near-breach`, at 2 days → `AppSecResponseSLA::breached`
+3. **Resolution Tracking** (MRs only, starts when `AppSecWorkflow::planned` or `AppSecWorkflow::in-progress` is applied):
+   - At 1 day → `AppSecResolutionSLA::at-risk`
+   - At 2 days → `AppSecResolutionSLA::near-breach`
+   - At 3 days → `AppSecResolutionSLA::breached`
+4. **Weekly Reminders**: Breached items receive automated weekly reminders until resolved
+
+#### Workflow Labels
+
+The triage bot uses these labels to track workflow state:
+- `AppSecWorkflow::new` - Initial state, awaiting AppSec response
+- `AppSecWorkflow::planned` - AppSec has acknowledged and planned the work
+- `AppSecWorkflow::in-progress` - AppSec is actively working on the request
+- `AppSecWorkflow::complete` - Work has been completed
+
+When work begins (planned/in-progress labels applied), response SLA warning labels are automatically removed and replaced with `AppSecResponseSLA::completed-within-sla` if the SLA wasn't breached.
+
+#### Important Notes
+
+- SLAs count **business days only** - weekends are excluded from calculations
+- If pinged on a weekend, the SLA clock starts on Monday
+- Breach dates will always fall on a business day (never on weekends)
+- The triage person should prioritize items with `near-breach` or `breached` labels
+- Days are counted inclusively from the ping date (e.g., pinged Monday, checked Friday = 5 business days)
+
 ### Hand-off to PSIRT/SIRT during triage rotation
 
 When team members are assigned to Triage rotation and are first responder to mentions of @gitlab-com/gl-security/product-security/appsec on GitLab.com or @appsec-team in Slack, assess whether the ping is an external report of a product vulnerability or customer exploit. In these instances, hand off to @gitlab-com/gl-security/product-security/appsec/psirt-group and/or @gitlab-sirt. 
