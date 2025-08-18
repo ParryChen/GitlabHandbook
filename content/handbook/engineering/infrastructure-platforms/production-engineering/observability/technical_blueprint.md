@@ -137,6 +137,10 @@ Database scale is a core problem for us and our engineering teams are dealing wi
 
 ## Platform Vision
 
+This technical architecture blueprint provides a roadmap for transforming GitLab's observability infrastructure into a unified, self-service platform that aligns with our team principles and strategic goals. The proposed architecture addresses current pain points while positioning GitLab to handle future scale and complexity requirements across all deployment models (SaaS, Dedicated, Self-managed).
+
+Success depends on strong commitment to standards, careful attention to data consistency, and a focus on developer experience throughout the implementation process. By building observability as a platform, we enable teams across GitLab to move faster, debug more effectively, and deliver better experiences to our customers.
+
 ### Core Platform Definition
 
 Transform observability from a collection of tools into a **unified platform** that provides:
@@ -184,9 +188,8 @@ Transform observability from a collection of tools into a **unified platform** t
 
 #### 1. Discovery and Entry Layer
 
-- **Primary Interface**: Enhanced Backstage with observability-specific plugins
 - **Service Catalog Integration**: Automatically generated service maps with observability metadata
-- **Unified Search**: Cross-signal search capabilities (find related metrics, logs, traces, profiles)
+- **Data Correlation**: Cross-signal search capabilities (find related metrics, logs, traces, profiles)
 - **Role-Based Access**: Integrated with Okta
 
 #### 2. Query Federation Engine
@@ -195,7 +198,6 @@ While we currently use a single application to display observability data, we en
 
 **Long-term Goals:**
 
-- **Unified Query Interface:** Single API that routes queries to appropriate backends
 - **Cross-Signal Correlation:** Automatic linking between metrics, logs, and traces
 - **Query Translation:** Convert high-level queries to backend-specific formats
 - **Caching Layer:** Intelligent caching for frequently accessed data
@@ -261,9 +263,3 @@ This federation engine would enable both visualization and direct programmatic a
 
 - Standardized way to add observability for GitLab systems
 - Includes tenants (Cells, Dedicated) as well as one-off applications
-
-## Conclusion
-
-This technical architecture blueprint provides a roadmap for transforming GitLab's observability infrastructure into a unified, self-service platform that aligns with our team principles and strategic goals. The proposed architecture addresses current pain points while positioning GitLab to handle future scale and complexity requirements across all deployment models (SaaS, Dedicated, Self-managed).
-
-Success depends on strong commitment to standards, careful attention to data consistency, and a focus on developer experience throughout the implementation process. By building observability as a platform, we enable teams across GitLab to move faster, debug more effectively, and deliver better experiences to our customers.
