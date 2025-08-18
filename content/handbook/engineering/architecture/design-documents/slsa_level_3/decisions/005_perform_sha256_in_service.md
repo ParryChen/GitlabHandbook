@@ -68,7 +68,7 @@ and the metadata generation will be decoupled from it.
 
 **Cons:**
 
-- As highlighted above, there are significants concerns with causing additional
+- As highlighted above, there are significant concerns with causing additional
   latency on this endpoint.
 - Substantial changes to this endpoint are planned. Customers have asked for the
   ability for runners to upload artifacts in multipart uploads, and the change
@@ -81,7 +81,7 @@ and the metadata generation will be decoupled from it.
   but rather streams the upload directly into object storage. This makes it
   [particularly difficult](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2684581152)
   to perform the SHA-256 calculation of files within the zip due to the
-  intrincacies of the [zip file format](https://en.wikipedia.org/wiki/ZIP_(file_format)).
+  intricacies of the [zip file format](https://en.wikipedia.org/wiki/ZIP_(file_format)).
 - Workhorse nodes have [insufficient temporary storage](https://gitlab.com/gitlab-org/gitlab/-/issues/559267#note_2686321918) available for this procedure.
 
 ### 2. Perform the hashing within the runner
@@ -99,7 +99,7 @@ and the metadata generation will be decoupled from it.
 - Runners are not part of the [trusted control plane](https://slsa.dev/spec/v1.0/verifying-systems#control-plane). We would
   need to confirm that performing the SHA-256 calculation outside of the control
   plane would be acceptable for SLSA level 3.
-- There are data integrity concerns during transmition to object storage, where
+- There are data integrity concerns during transmission to object storage, where
   data corruption could alter the file and this is something we would need to
   prevent.
 - We would need to transmit these hashes alongside the zip file, which is not
