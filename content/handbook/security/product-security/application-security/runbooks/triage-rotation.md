@@ -68,10 +68,12 @@ The Application Security team follows defined Service Level Agreements (SLAs) to
 #### SLA Targets
 
 **Issues:**
+
 - **Response SLA**: 4 business days
 - **Resolution SLA**: Not defined (issues are tracked for response only)
 
 **Merge Requests:**
+
 - **Response SLA**: 2 business days  
 - **Resolution SLA**: 3 business days (from when work begins)
 
@@ -92,6 +94,7 @@ When AppSec is pinged on an issue or merge request, the following automated work
 #### Workflow Labels
 
 The triage bot uses these labels to track workflow state:
+
 - `AppSecWorkflow::new` - Initial state, awaiting AppSec response
 - `AppSecWorkflow::planned` - AppSec has acknowledged and planned the work
 - `AppSecWorkflow::in-progress` - AppSec is actively working on the request
