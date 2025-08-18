@@ -102,6 +102,22 @@ The triage bot uses these labels to track workflow state:
 
 When work begins (planned/in-progress labels applied), response SLA warning labels are automatically removed and replaced with `AppSecResponseSLA::completed-within-sla` if the SLA wasn't breached.
 
+#### AppSec Engineer Actions
+
+When responding to issues and merge requests during triage rotation, AppSec engineers must actively manage workflow labels:
+
+**Initial Response:**
+
+1. **Acknowledge the request** by commenting on the issue/MR
+2. **Apply the appropriate workflow label**:
+   - `AppSecWorkflow::planned` - If you've acknowledged the request and will work on it later
+   - `AppSecWorkflow::in-progress` - If you're actively working on it now
+
+**Upon Completion:**
+
+1. Apply `AppSecWorkflow::complete` when finished
+2. The bot will automatically clean up SLA tracking labels
+
 #### Important Notes
 
 - SLAs count **business days only** - weekends are excluded from calculations
