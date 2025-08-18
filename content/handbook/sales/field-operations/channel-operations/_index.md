@@ -874,11 +874,11 @@ Dashboard Features:
 
 ## Partner Account Mapping 
 
-AWS and GCP reps often request joint account mapping with their ESM to identify shared accounts in their territories. The following steps can be used to request an account mapping data pull.
+Our Cloud and Resale partner reps often request joint account mapping with their ESM to identify shared accounts in their territories. The following steps can be used to request an account mapping data pull.
 
-1. Partner completes the [Account Mapping Template](https://docs.google.com/spreadsheets/d/1DrKmck-8B0hlXFerblB99odU6z9VBUewh3NBPPdTooc/edit?gid=0#gid=0) and sends it to the GitLab ESM.  Columns A-B are required.
+1. ESM or Partner completes the [Account Mapping Template](https://docs.google.com/spreadsheets/d/1DrKmck-8B0hlXFerblB99odU6z9VBUewh3NBPPdTooc/edit?gid=0#gid=0) and sends it to the GitLab ESM.  Account Name and Domain (Columns A-B) are required for the account mapping tool to render results.
 
-2. ESM sends the account mapping template to their ecosystem specialist or to #global-ecosystem-programs-ops to request a partner mapping data run. 
+2. ESM sends the account mapping template to #global-ecosystem-programs-ops to request a partner mapping data run. 
 
 3. Ecosystem Specialist runs the account mapping template through the [Confidential] [Internal DI Only] Account Mapping 2026 sheet. This doc is only visible to the ecosystem specialist team due to SAFE requirements. 
 
@@ -889,7 +889,7 @@ AWS and GCP reps often request joint account mapping with their ESM to identify 
 
 5. Ecosystem Specialists will clear the Account Mapping Template and Account Mapping sheet so they are ready for the next user.
 
-6. ESM will share the results with their account rep
+6. ESM will share the results with their account rep.
 
 ## Partner Insights
 
