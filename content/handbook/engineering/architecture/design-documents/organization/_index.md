@@ -85,6 +85,7 @@ Organization affects other parts of the system.
 - [Settings](settings.md)
 - [Users](users.md)
 - [Login](login.md)
+- [OAuth Provider Authentication](oauth_provider_auth.md)
 
 ## Level Structure
 
