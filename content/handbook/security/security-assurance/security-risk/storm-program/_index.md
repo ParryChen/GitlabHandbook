@@ -160,7 +160,7 @@ These ratings represent labels for communication purposes rather than what is or
 
 #### Ad-hoc Risk Identification and Assessment
 
-There may be times that risks are identified outside of traditional risk assessments - such as risks that arise from a security incident, risk identified through regular day-to-day business operations, and perodic assessments. All security and technology operational risks identified ad-hoc are discussed with the Security Risk Team, an inherent risk score is assigned, and a qualitative analysis done to determine if it should be escalated to the risk register.
+There may be times that risks are identified outside of traditional risk assessments - such as risks that arise from a security incident, risk identified through regular day-to-day business operations, and periodic assessments. All security and technology operational risks identified ad-hoc are discussed with the Security Risk Team, an inherent risk score is assigned, and a qualitative analysis done to determine if it should be escalated to the risk register.
 
 ### Risk Response
 
