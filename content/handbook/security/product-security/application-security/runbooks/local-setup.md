@@ -62,12 +62,9 @@ Once the install is done you can confirm it is working by looking into `http://<
 1. Download and install [VS code](https://code.visualstudio.com/)
 1. From Extensions install Gitlab Workflow
 1. Configure a [VS code profile](https://code.visualstudio.com/docs/configure/profiles) for GDK
-   -  Code > Settings > Profiles > New Profile
+  -  Code > Settings > Profiles > New Profile
 1. In VS code, open the Command Palette (Command + Shift + P) and select "GitLab Select Account for this Workspace" to switch to your GDK account. PAT should be added here
 1. Gitlab Agent should be added on left tool bar
-
-
-
 
 ### Step through execution chains
 
@@ -92,7 +89,6 @@ When testing requires using multiple users, an Incognito / Private tab is an eas
 ## Mocking Servers / tunnels
 
 Making your local machine accessible from the internet is [not permitted](/handbook/security/corporate/systems/#other-servicesdevices), which precludes tools like `ngrok` or `localtunnel`. Use GitLab's [Sandbox Cloud](/handbook/company/infrastructure-standards/realms/sandbox) to host mock servers instead. Refer to [Secure Cloud testing environments](/handbook/support/workflows/test_env/#securing-cloud-testing-environments) for advice on how to secure your Sandbox Cloud test environments.
-
 
 ## Debugging and GDK tips
 
