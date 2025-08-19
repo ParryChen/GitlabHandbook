@@ -126,7 +126,7 @@ The Senior Benefits Analyst is a [grade 7](/handbook/total-rewards/compensation/
 - Experience with Workday or similar HRIS.
 - Proven experience quickly learning new concepts and tools.
 - Ability to effectively collaborate with cross-functional teams and external partners.
-Excellent verbal and written communication skills.
+- Excellent verbal and written communication skills.
 - A shared interest in our values, and working in accordance with those values.
 
 ### Senior Benefits Program Manager
