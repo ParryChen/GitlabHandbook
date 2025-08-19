@@ -323,7 +323,7 @@ When taking PTO, Technical Writers:
 
 Before a Technical Writer goes on PTO, the writer or their manager should determine who will check the writer's MR queue.
 The assigned person should check the queue at least once each day in the [GitLab Review Workload Dashboard](https://gitlab-org.gitlab.io/gitlab-roulette/?sortKey=stats.avg30&mode=show&order=-1&hourFormat24=true&visible=maintainer%7Cdocs).
-Additinoally, the assigned writer can filter merge requests by **Reviewer** in the [Merge requests](https://docs.gitlab.com/user/project/merge_requests/#filter-the-list-of-merge-requests) page in the GitLab UI.
+Additionally, the assigned writer can [filter merge requests](https://docs.gitlab.com/user/project/merge_requests/#filter-the-list-of-merge-requests) by **Reviewer** in the **Merge requests** page in the GitLab UI.
 
 The assigned writer does not need to do the work. When they check the queue, they can:
 
