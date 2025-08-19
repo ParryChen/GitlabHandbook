@@ -50,6 +50,7 @@ The Engineering Manager will assess the design's implementation complexity:
 ### Step 3: Design Experiment
 
 1. The Marketing Analyst will define:
+
    - Audience targeting
    - Traffic allocation
    - Roll-out strategy
@@ -57,6 +58,7 @@ The Engineering Manager will assess the design's implementation complexity:
    - Estimated duration
 
    **Duration Calculation**:
+
    1. Use the [Optimizely sample size calculator](https://www.optimizely.com/sample-size-calculator/#/?conversion=3&effect=20&significance=95)
    2. Apply this formula: [(Sample size per variation) × (number of variants)] ÷ daily site traffic = estimated duration
 
@@ -67,27 +69,33 @@ The Engineering Manager will assess the design's implementation complexity:
 #### Experiment Setup
 
 **Naming Convention**:
-```
+
+```text
 [Page Name] - [Experiment Name]
 ```
+
 Examples:
+
 - "Home - Hero Trial CTA"
 - "The Source - Sticky CTA"
 
 **Description**: Include your hypothesis, design changes, and a link to the GitLab issue.
 
 **Target By**:
+
 1. Search for existing pages under "Saved Pages" first
 2. If the page doesn't exist, click "Create New Page"
 3. Use the page path as the Name (excluding the Home page)
 
 Examples:
+
 - Home
 - /pricing/
 - /sales/
 - /solutions/supply-chain/
 
 **Variation Naming Convention**:
+
 - Control: [element name] (e.g., "Control: Get Started")
 - Variant: [element name] (e.g., "Variant: Free Trial")
 
@@ -96,6 +104,7 @@ Examples:
 > "Targeted experiments can generate 41% higher impact on specific audiences than general experiences"
 
 Optimizely offers multiple targeting options:
+
 - **Standard attributes**: Device type, location, browser
 - **Behavioral targeting**: Based on web browsing behaviors
 - **Third-party integrations**: Google Analytics and 6Sense audiences, including Sales Segments (SMB, MM, ENT)
@@ -115,15 +124,19 @@ Default to 100% unless the experiment is considered high risk; in such cases, gr
 **Before creating new metrics**: Verify if the event already exists to avoid duplication.
 
 **Metric Types**:
+
 - **Click Event Metric**: For click-based metrics
 - **Page View Metric**: Based on page hits (e.g., confirmation page)
 - **Custom Event Metric**: For all other events (requires Google Tag Manager integration)
 
 **Naming Convention**:
-```
+
+```text
 [Metric Type] - [Page/Area Name] - [Element Name]
 ```
+
 Examples:
+
 - "Click - Home - Free Trial"
 - "Custom - Contact Sales - Form"
 - "Click - Navigation Menu - Platform"
@@ -145,6 +158,7 @@ Once the experiment reaches statistical significance (ideally 95% confidence), t
 **Next steps based on results**:
 
 - **If the variant wins**: The Designer will:
+
   - Roll out the variant to 100% of traffic
   - Create a new Engineering issue to implement the winning design permanently
   - Turn off the experiment after the permanent implementation goes live
