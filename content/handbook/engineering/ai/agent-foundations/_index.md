@@ -5,7 +5,7 @@ description: "The Agent Foundations group is focused on developing GitLab Duo Wo
 
 ## Vision
 
-The Agent Foundations group is focused on developing GitLab Duo Workflow, an AI system to automate tasks and help increase productivity in your development workflow.
+The Agent Foundations group is focused on developing GitLab the foundations of Agents and Flows, an AI system to automate tasks and help increase productivity in your development workflow.
 
 ### Team Members
 
