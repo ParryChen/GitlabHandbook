@@ -231,7 +231,7 @@ Some Technical Writers are members of the [DocOps group](https://gitlab.com/gitl
 - Assisting [Docs Engineers](/job-families/product/ux-fullstack-engineer/) with operations tasks when asked, or when those engineers are not online. For example,
 helping with Pages configuration, deployments, scheduled pipelines, and review apps.
 - Updating dependencies for linting tools, and rolling those updates out in upstream documentation projects.
-The DocOps group is not responsible for the documentation website's code, infrastructure, or build scripts. 
+The DocOps group is not responsible for the documentation website's code, infrastructure, or build scripts.
 DocOps tasks are [prioritized](#prioritization) below feature work and OKR-related work.
 
 Participation in the DocOps group is based on team requirements. To express interest in joining, speak to your manager.
@@ -321,7 +321,9 @@ When taking PTO, Technical Writers:
 
 ### Merge request queue checks
 
-Before a Technical Writer goes on PTO, the writer or their manager should determine who will check the writer's MR queue. The assigned person should check the queue at least once each day in the [GitLab Review Workload Dashboard](https://gitlab-org.gitlab.io/gitlab-roulette/?sortKey=stats.avg30&mode=show&order=-1&hourFormat24=true&visible=maintainer%7Cdocs).
+Before a Technical Writer goes on PTO, the writer or their manager should determine who will check the writer's MR queue.
+The assigned person should check the queue at least once each day in the [GitLab Review Workload Dashboard](https://gitlab-org.gitlab.io/gitlab-roulette/?sortKey=stats.avg30&mode=show&order=-1&hourFormat24=true&visible=maintainer%7Cdocs).
+Additinoally, the assigned writer can filter merge requests by **Reviewer** in the [Merge requests](https://docs.gitlab.com/user/project/merge_requests/#filter-the-list-of-merge-requests) page in the GitLab UI.
 
 The assigned writer does not need to do the work. When they check the queue, they can:
 
