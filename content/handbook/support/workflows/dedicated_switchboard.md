@@ -26,6 +26,10 @@ During [onboarding](https://docs.gitlab.com/administration/dedicated/#onboarding
 
 GitLab Support Engineers can access [Switchboard for Preprod](https://console.gitlab-dedicated.systems/) deployments. Look for the **Switchboard Preprod Dedicated** tile in Okta.
 
+### Password reset
+
+External Switchboard users can reset their password independently using the Switchboard application.
+
 ### Multi-factor authentication (MFA) reset
 
 Switchboard users cannot reset their MFA themselves.
