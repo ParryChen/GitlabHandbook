@@ -6,9 +6,12 @@ description: GitLab Knowledge Base
 The knowledge base (KB) is a repository of solutions to commonly-encountered problems, created and maintained by Support Engineers (SE).
 The knowledge base turns the effort used to solve a single ticket for one customer into a public resource for all GitLab users.
 
-[GitLab Knowledge Article Page](https://support.gitlab.com/hc/en-us/categories/360002276159-Knowledge-Articles)
+**Knowledge base articles can be found here**
 
-Benefits:
+- [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
+- [US Government support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
+
+**Benefits**:
 
 - Deflects ticket creation.
 - Resolves user problems faster.
@@ -82,6 +85,14 @@ Some questions to consider:
 - Is this information that may need frequent updates?
 - Is this a new issue (with or without a solution) that may cause an influx of support tickets?
 
+## What can be / should be part of a Knowledge Article?
+
+- Overview 
+- Workarounds, Root Cause, Issue
+- Videos (Link to video)
+- Screenshots (Be careful to not add screenshots of Personal Identifiable information)
+- References (be careful of internal links if the article is external)
+
 ### What Training is Available for Knowledge Articles in ZenDesk?
 
 A list of available training can be found in [Knowledge Base Training Resources](../knowledge-base/knowledge-base-training).
@@ -90,6 +101,8 @@ A list of available training can be found in [Knowledge Base Training Resources]
 
 We use **ZenDesk** to create, modify, and  publish knowledge base articles.  
 Follow the [training to create a knowledge article](https://docs.google.com/document/d/1zEJHhkIxdhYFnOEJrzw3uinXhrvKtvA17Gn7AmZR9yg/edit?tab=t.0#heading=h.4d11fzkgmi1w) IN ZenDesk.
+
+ **Note**: Knowledge Articles for US Gov | Federal are created in the **US Gov Zendesk Instance**. Follow the same process as Global
 
 If you are NOT a ZenDesk User, and want to create a knowledge article, you can do so externally!  Follow the process below.
 
@@ -120,12 +133,6 @@ If you are a Light Agent in ZenDesk and would like to **create knowledge article
 - Streamline "Knowledge Centered Service" (KCS), adopting knowledge into the workflow
 Note: Knowledge base articles are dynamically suggested to a user while submitting a ticket.
 
-**Knowledge base articles can be found at**
-
-- [Global support knowledge base](https://support.gitlab.com/hc/en-us/sections/15215649512604-Knowledge-Base)
-- [US Government support knowledge base](https://federal-support.gitlab.com/hc/en-us/sections/29015014994068-Knowledge-Base)
-  **Please Note:** US Government articles as of May 2, 2025 are no longer updated to be consistent with the Global Support Site. No new articles will be available on the US Government page until a later date. Date TBD.
-
 ### Roles and Permissions
 
 There are three roles: Support Engineer, Knowledge Champions and Knowledge Admins.
@@ -139,7 +146,7 @@ Most Knowledge Base tasks are performed within the Zendesk platform (Support and
 
 Please see the  [Knowledge Roles Permissions, and Responsibilites](/handbook/support/knowledge-base/knowledge-roles/) page for more information. 
 
-### Knowwledge Contributors
+### Knowledge Contributors
 
 Everyone can contribute to knowledge! The most important thing is to capture the knowledge you've created while solving a problem.
 The review process will ensure the content is technically accurate and clear.
