@@ -3,7 +3,7 @@ title: GitLab Security Policies
 no_list: true
 ---
 
-This page serves as an index for all of the security policies and standards we have at GitLab, to aid in finding the ones which may be relevent to a particular issue. Topics are roughly grouped by their [NIST 800-53r5u1](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) categories, which are the two-letter abbreviations noted on each group.
+This page serves as an index for all of the security policies and standards we have at GitLab, to aid in finding the ones which may be relevant to a particular issue. Topics are roughly grouped by their [NIST 800-53r5u1](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) categories, which are the two-letter abbreviations noted on each group.
 
 * Identity and Access Control (AC and IA)
   * [Access Management Policy](/handbook/security/security-and-technology-policies/access-management-policy/)
@@ -45,6 +45,6 @@ This page serves as an index for all of the security policies and standards we h
   * [Security Controls](/handbook/security/security-assurance/security-compliance/sec-controls/)
   * [Security Control Lifecycle](/handbook/security/security-assurance/security-compliance/security-control-lifecycle/)
   * [Software Development Lifecycle](/handbook/security/standards/software-development-lifecycle-standard/)
-  * [(Internal) Security Standards for the Use of AI at Gitlab](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai_security_standards/)
+  * [(Internal) Security Standards for the Use of AI at GitLab](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai_security_standards/)
   * [(Internal) Change Management Standard](https://internal.gitlab.com/handbook/security/standards/change-management-standard/)
   * [(Internal) Penetration Testing Standard](https://internal.gitlab.com/handbook/security/standards/penetration-testing-standard/)
