@@ -52,7 +52,7 @@ For detailed technical information about how Code Suggestions works, including a
 
 ## Documentation
 
-- [Development Guide](/handbook/engineering/ai/code-creation/code_suggestions/development-guide/) - Development guide for engineers
+- [Development Guide](/handbook/engineering/ai/code-creation/code_suggestions/development_guide/) - Development guide for engineers
 - [Quick Start](https://docs.gitlab.com/ee/user/gitlab_duo/quick_start/) - GitLab Documentation
 - [GitLab Documentation](https://docs.gitlab.com/ee/user/project/repository/code_suggestions/) - GitLab Documentation
 - [Direction](https://about.gitlab.com/direction/create/code_creation/code_suggestions/)
