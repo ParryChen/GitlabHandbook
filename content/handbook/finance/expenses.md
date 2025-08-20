@@ -370,7 +370,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 {{% panel header="**Coding**" header-bg="green" %}}
 
-- **Expense Type / Navan Policy Category:** Other
+- **Expense Type / Navan Policy Category:** Co-working Space
 - **GL Code NON-COGS:** 6076 - Coworking Space
 - **GL Code COGS:** 5076 - Coworking Space COGS
 {{% /panel %}}
@@ -411,6 +411,8 @@ The company will cover all work-related travel expenses. This includes lodging a
 - The Navan Virtual Card cannot be used for the yearly refresh. Team Members should use their own method of payment and submit their expenses in Navan.
 - Any unused funds will not roll over to the next year.
 - Team Members hired within the previous calendar year are not eligible. For example, a Team Member who started 2023-05-10 will get their first refresh amount on 2025-01-01.
+
+![Approved WFH Equipment List](/images/finance/Expenses/Approved WFH List 092025.png)
 
 {{% panel header="**Coding**" header-bg="green" %}}
 **Expense Type / Navan Policy Category:** Work from home
@@ -483,7 +485,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 {{% panel header="**Coding**" header-bg="green" %}}
 
-- **Expense Type / Navan Policy Category:** Other
+- **Expense Type / Navan Policy Category:** Marketing
 - **GL Code NON-COGS:** Multiple- will be required to choose GL account
 - **GL Code COGS:** Multiple- will be required to choose GL account
 {{% /panel %}}
@@ -503,8 +505,10 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 ### Office Supplies & consumables
 
-- To maintain your home office equipment, items like compressed air to clean keyboards, pens, etc may be required from time to time.
+- To maintain your home office equipment, certain items may be required from time to time. Please see list below for acceptable office supplies and consumables.
 - Limit is set at $50.00 per month.
+
+![Office Supplies List](/images/finance/Expenses/office supplies list.png)
 
 {{% panel header="**Coding**" header-bg="green" %}}
 **Expense Type / Navan Policy Category:** Office Supplies
