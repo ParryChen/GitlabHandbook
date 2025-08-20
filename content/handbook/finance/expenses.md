@@ -412,7 +412,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 - Any unused funds will not roll over to the next year.
 - Team Members hired within the previous calendar year are not eligible. For example, a Team Member who started 2023-05-10 will get their first refresh amount on 2025-01-01.
 
-![Approved WFH Equipment List](/images/finance/expenses/approved-wfh-list-092025.png)
+![Approved WFH Equipment List](/images/finance/expenses/approved-wfh-equipment-list.png)
 
 {{% panel header="**Coding**" header-bg="green" %}}
 **Expense Type / Navan Policy Category:** Work from home
@@ -508,7 +508,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 - To maintain your home office equipment, certain items may be required from time to time. Please see list below for acceptable office supplies and consumables.
 - Limit is set at $50.00 per month.
 
-![Office Supplies List](/images/finance/Expenses/office-supplies-list.png)
+![Approved Office Supplies List](/images/finance/expenses/approved-office-supplies-list.png)
 
 {{% panel header="**Coding**" header-bg="green" %}}
 **Expense Type / Navan Policy Category:** Office Supplies
