@@ -55,7 +55,7 @@ Due the sheer amount of data being analyzed and manipulated, we need to generate
 | usgov_orgs_by_id | All US Government organizations converted to a Hash using the salesforce_id key | Hash |
 | partners_by_sfdc_id | The salesforce_id of all partner organizations | Array |
 | overrides_by_id | All overrides converted to a Hash using the salesforce_id key | Hash |
-| plan_lookup | All product charge names tied to the subscription type they align to | Hash
+| plan_lookup | All product charge names tied to the subscription type they align to | Hash |
 | all_valid_plans | All product charge names tied to any type of account | Array |
 | usgov_plan_names_for_exceptions | All product charge names tied to US Government accounts with an exception | Array |
 | usgov_plan_names | All product charge names tied to US Government accounts without an exception | Array |

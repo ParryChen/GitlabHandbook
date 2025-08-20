@@ -167,7 +167,9 @@ Once the job is complete, a [downstream pipeline](https://docs.gitlab.com/ci/pip
 
 <sup>*Source project: [gitlab-support-readiness/zd-sfdc-sync/zendesk-global-org-sync](https://gitlab.com/gitlab-support-readiness/zd-sfdc-sync/zendesk-global-org-sync)*</sup>
 
-The purpose of this stage is to use the artifacts generated via the [Comparing - Global stage](#comparing---global) to determine implement the changes needed in the Zendesk Global production instance.
+The purpose of this stage is to use the artifacts generated via the [Comparing - Global stage](#comparing---global) to implement the changes needed in the Zendesk Global production instance.
+
+The `bin/sync` script handles the actual work of the stage.
 
 It begins by working on the organizations it needs to create. Going through them one at a time, it does the following:
 
@@ -185,7 +187,9 @@ Once the job is complete, a [downstream pipeline](https://docs.gitlab.com/ci/pip
 
 <sup>*Source project: [gitlab-support-readiness/zd-sfdc-sync/zendesk-us-government-org-sync](https://gitlab.com/gitlab-support-readiness/zd-sfdc-sync/zendesk-us-government-org-sync)*</sup>
 
-The purpose of this stage is to use the artifacts generated via the [Comparing - US Government stage](#comparing---us-government) to determine implement the changes needed in the Zendesk US Government production instance.
+The purpose of this stage is to use the artifacts generated via the [Comparing - US Government stage](#comparing---us-government) to implement the changes needed in the Zendesk US Government production instance.
+
+The `bin/sync` script handles the actual work of the stage.
 
 It begins by working on the organizations it needs to create. Going through them one at a time, it creates the organization (nothing further is needed due to users being managed via future stages).
 
