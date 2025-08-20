@@ -9,11 +9,10 @@ Duo Context Exclusion provides intelligent filtering capabilities to prevent sen
 
 ## Objectives
 
-- Automatically identify and exclude sensitive code content (secrets, credentials, PII)
-- Filter out irrelevant context that doesn't contribute to AI assistance
+- Allow users to identify and exclude sensitive code content (secrets, credentials, PII)
 - Provide configurable exclusion rules and patterns
 - Maintain security compliance across all AI features
 
-## Status
+## Documentation
 
-This project is currently in development. More detailed documentation will be added as the project evolves.
+- [Epic](https://gitlab.com/groups/gitlab-org/-/epics/17124)

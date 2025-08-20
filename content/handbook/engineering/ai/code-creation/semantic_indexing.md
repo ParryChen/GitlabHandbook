@@ -7,6 +7,12 @@ description: "Advanced code search and discovery capabilities"
 
 Semantic Indexing enhances code search and discovery by understanding the meaning and context of code, rather than relying solely on keyword matching. This enables developers to find relevant code more effectively and discover related functionality across large codebases.
 
+This project is also known as:
+
+- Chat with your Codebase
+- Codebase as Chat Context
+- Codebase Embeddings
+
 ## Objectives
 
 - Build semantic understanding of code content and purpose
@@ -14,6 +20,6 @@ Semantic Indexing enhances code search and discovery by understanding the meanin
 - Improve code discovery and reusability
 - Support intelligent code recommendations
 
-## Status
+## Documentation
 
-This project is currently in development. More detailed documentation will be added as the project evolves.
+- [Epic](https://gitlab.com/groups/gitlab-org/-/epics/16910)

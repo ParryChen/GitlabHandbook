@@ -5,16 +5,8 @@ description: "Core AI infrastructure and services supporting our features"
 
 ## Overview
 
-AI Assisted Service provides the core infrastructure and shared services that power all AI features within the Code Creation group. This includes model management, request routing, context processing, and performance optimization.
+The AI-Assisted Service is a dedicated fleet of GitLab Rails application servers designed to handle AI-powered requests from external clients, including VSCode extensions, Language Server Protocol (LSP) implementations, and other IDE integrations.
 
-## Components
+## Documentation
 
-- Model serving and management infrastructure
-- Request routing and load balancing
-- Context processing and optimization
-- Performance monitoring and metrics
-- Security and compliance controls
-
-## Status
-
-This project is currently in development. More detailed documentation will be added as the project evolves.
+- [Service Overview](https://gitlab.com/gitlab-org/gitlab/-/issues/545030#note_2692981596)

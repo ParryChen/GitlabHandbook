@@ -14,6 +14,6 @@ The Knowledge Graph project focuses on building semantic understanding of code r
 - Provide enhanced context for AI-powered features
 - Enable intelligent code navigation and discovery
 
-## Status
+## Documentation
 
-This project is currently in development. More detailed documentation will be added as the project evolves.
+- [Epic](https://gitlab.com/groups/gitlab-org/-/epics/16210)
