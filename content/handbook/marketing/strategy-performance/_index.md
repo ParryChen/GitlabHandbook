@@ -45,7 +45,7 @@ See the following page for information specifically pertaining to [Marketing Ana
 
 As part of our work, we publish self-service dashboards for team members to understand campaign performance and key marketing KPIs. Our [dashboard page](dashboards) lists our currently supported dashboards and our framework for publishing a new dashboard.
 
-Our team supports building dashboards and reporting based on GitLab's [Enterprise Data Warehouse](/handbook/business-technology/data-team/platform/edw/) (EDW). This includes building SoT Tableau Dashboards, Ad-Hoc Reports in Snowflake & Tableau, and reporting in Ad-Hoc investgatings in Google Sheets with data from the EDW. We do not support building SoT or Campaigns based dashboards in Salesforce.
+Our team supports building dashboards and reporting based on GitLab's [Enterprise Data Warehouse](/handbook/business-technology/data-team/platform/edw/) (EDW). This includes building SoT Tableau Dashboards, Ad-Hoc Reports in Snowflake & Tableau, and reporting in Ad-Hoc investigations in Google Sheets with data from the EDW. We do not support building SoT or Campaigns based dashboards in Salesforce.
 
 ## <i id="biz-tech-icons" class="fas fa-tasks"></i>How We Work
 
@@ -72,7 +72,7 @@ Marketing Analytics uses a [local issue board](https://gitlab.com/gitlab-com/mar
 
 #### Issue Weights
 
-Marketing Analytics uses the Fibonnacci sequence when creating [issue weights](https://docs.gitlab.com/ee/user/project/issues/issue_weight.html). We start with a weight of 2, smaller is too simple for an issue. Similarly, we break any issue larger than 13 into an epic.
+Marketing Analytics uses the Fibonacci sequence when creating [issue weights](https://docs.gitlab.com/ee/user/project/issues/issue_weight.html). We start with a weight of 2, smaller is too simple for an issue. Similarly, we break any issue larger than 13 into an epic.
 
 ### Epics
 
@@ -94,7 +94,7 @@ If there are handbook updates that need to be made as a result of work done in a
 
 The Marketing Analytics reserves Fridays for focused work. Please try not to schedule meetings for team members on Fridays, so they can devote time for deep work in milestone-related issues.
 
-## Skateholder Alignment
+## Stakeholder Alignment
 
 To give each functional marketing team has a single point of contact for marketing analytics, we use the following stakeholder mapping alignment table.
 
@@ -121,7 +121,7 @@ To give each functional marketing team has a single point of contact for marketi
 - [Dashboards Page](dashboards)
 - [Marketing Analytics Data Overview and General Information](/handbook/marketing/strategy-performance/marketing-analytics-data)
 
-## <i id="biz-tech-icons" class="fas fa-toolbox"></i>We are the Bussiness Owners Of the Following Applications
+## <i id="biz-tech-icons" class="fas fa-toolbox"></i>We are the Business Owners Of the Following Applications
 
 - [Bizible](/handbook/marketing/marketing-operations/bizible/)
 - [Allocadia](/handbook/marketing/strategy-performance/allocadia/)
