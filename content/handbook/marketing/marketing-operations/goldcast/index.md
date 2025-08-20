@@ -671,9 +671,19 @@ If the event has been rescheduled, change the Marketo program name to match the 
 
 ## Localized Event Templates
 
-Goldcast has been outfitted with localized event templates for 7 additional languages, bringing the number of templates available to 8 languages total:
+To simplify the process of creating new events, we have created 9 branded templates that are available to everyone with Goldcast Teams access. 8 of the 9 templates will auto-create a Marketo program, while 1 template "GitLab Primary Template (w/o Marketo program creation)" will not create a Marketo program and must be used for tests or dry runs only. 
 
-- English
+### How to access templates in Goldcast
+
+1. Open Goldcast page: https://admin.goldcast.io/home
+2. Click on the Templates tab on the left side
+
+### Available Languages
+
+By default, English is set as the primary language in the primary event template unless labeled otherwise. Captions and subtitles are also toggled on by default, but will only work correctly if the presenters are speaking in the set primary language.
+
+Goldcast has been outfitted with localized and branded event templates for 7 additional languages:
+
 - Spanish (Spain)
 - French
 - German
@@ -682,40 +692,89 @@ Goldcast has been outfitted with localized event templates for 7 additional lang
 - Japanese
 - Korean
 
-Note that each of these localized templates will auto-create a Marketo program.
+Note that each of these localized templates will auto-create a Marketo program, bringing the total number of templates available in Goldcast to 9. 
 
-Each of these templates have the `Primary Language` set to the listed language, meaning email assets, UI and features are set to this language and **in order for some features to work correctly the speakers must be speaking in that language**. Event information must also be input by Staff to match the language for a completely localized experience. More information can be found [within Goldcast's documentation](https://help.goldcast.io/event-settings/16635257856923-hosting-an-event-in-different-primary-languages). 
+### Template Configuration
 
-When adding Speakers to an event, the `Speaker Invite/Instructions` email will be set to the `Primary Language` initially but can be switched to a standard English template in the `Email Schedule` section of the event. If you would like to send a `Primary Language` email to one speaker and the standard English email to a different speaker, switch the `Speaker Invite/Instructions` email before adding one Speaker or the other. The system is not capable of sending two different language emails simultaneously. For the `1 hour reminder` email, only one of the two emails can be sent due to those reminders being sent simultaneosly. `Staff Emails` are only in English.
+Each template has the **Primary Language** set to the listed language, meaning email assets, UI, and features are set to this language. _In order for some features (subtitles, captions) to work correctly, the speakers must be speaking in that language._ Event information must also be input by staff to match the language for a completely localized experience.
 
-All Japanese event templates have been updated with email templates that include the greeting `{{last name}}-sama`, whether the email is in Japanese or English
+The primary language for your event is shown in the Features section on the dashboard.
 
-To send a `Reschedule` or `Cancelation` email, follow similar protocal as explained in the above section. Select the templates titled `[Reschedule] Default GitLab Template - {{Primary Language}}` or `[Cancellation] Default GitLab Template - {{Primary Language}}` and depending on the email, fill in the subject line with one of these translations:
+### Attendee Language Experience
 
-a. `Your event has been rescheduled!`
-b. `Due to unforeseen circumstances the event has been canceled.`
+Event attendees can view the Goldcast UI in any of the previously mentioned languages by changing it in their profile dropdown. When an attendee selects another language:
 
-- Spanish
-  - a. "Su evento se reprogramó."
-  - b. "Debido a circunstancias imprevistas, el evento se canceló."
-- French
-  - a. "Votre événement a été reprogrammé!"
-  - b. "En raison de circonstances imprévues, l'événement a été annulé."
-- German
-  - a. "Dein Event wurde verschoben."
-  - b. "Aufgrund unvorhergesehener Umstände wurde das Event abgesagt."
-- Portuguese
-  - a. "Seu evento foi reagendado!"
-  - b. "evido a imprevistos, o evento foi cancelado. "
-- Italian
-  - a. "Il tuo evento è stato riprogrammato."
-  - b. "A causa di circostanze impreviste, l'evento è stato annullato."
-- Japanese
-  - a. "イベントのスケジュールが変更されました！"
-  - b. "予期せぬ事情により、イベントは中止となりました。"
-- Korean
-  - a. "이벤트 일정이 변경되었습니다!"
-  - b. "예기치 못한 상황으로 인해 이벤트가 취소되었습니다. 불편을 끼쳐드려 죄송합니다."
+- Event content you customize (session names, booth/room names, resources, polls) will remain in the primary language of your event
+- Navigation bar, buttons, and prompts will appear in the attendee's preferred language
+
+### Email Coordination
+
+#### Speaker Emails
+
+When adding speakers to an event, the Speaker Invite/Instructions email will be set to the Primary Language initially but can be switched to a standard English template in the Email Schedule section of the event.
+
+If you would like to send a Primary Language email to one speaker and the standard English email to a different speaker, switch the Speaker Invite/Instructions email before adding one speaker or the other.
+
+Important notes:
+
+- Goldcast cannot send two different language emails simultaneously
+- For the 1 hour reminder email, only one of the two emails can be sent due to those reminders being sent simultaneously
+- Staff emails are only available in English
+
+#### Japanese Templates
+
+All Japanese event templates have been updated with email templates that include the greeting {{last name}}-sama, whether the email is in Japanese or English.
+
+### Reschedule and Cancellation Emails
+
+To send a reschedule or cancellation email, follow a similar protocol as explained above. Select the templates titled:
+
+- `[Reschedule] Default GitLab Template - {{Primary Language}}`
+- `[Cancellation] Default GitLab Template - {{Primary Language}}`
+
+Depending on the email type, fill in the subject line with one of these translations:
+
+**English templates**:
+
+- a. "Your event has been rescheduled!"
+- b. "Due to unforeseen circumstances, the event has been canceled."
+
+**Translations by language**:
+
+_Spanish_
+
+- a. “Su evento se reprogramó.”
+- b. “Debido a circunstancias imprevistas, el evento se canceló.”
+
+_French_
+
+- a. “Votre événement a été reprogrammé!”
+- b. “En raison de circonstances imprévues, l’événement a été annulé.”
+
+_German_
+
+- a. “Dein Event wurde verschoben.”
+- b. “Aufgrund unvorhergesehener Umstände wurde das Event abgesagt.”
+
+_Portuguese_
+
+- a. “Seu evento foi reagendado!”
+- b. “evido a imprevistos, o evento foi cancelado."
+
+_Italian_
+
+- a. “Il tuo evento è stato riprogrammato.”
+- b. “A causa di circostanze impreviste, l’evento è stato annullato.”
+
+_Japanese_
+
+- a. “イベントのスケジュールが変更されました！”
+- b. “予期せぬ事情により、イベントは中止となりました。”
+
+_Korean_
+
+- a. “이벤트 일정이 변경되었습니다!”
+- b. “예기치 못한 상황으로 인해 이벤트가 취소되었습니다. 불편을 끼쳐드려 죄송합니다.”
 
 ## Working with a Series
 
