@@ -9,4 +9,6 @@ The AI-Assisted Service is a dedicated fleet of GitLab Rails application servers
 
 ## Documentation
 
-- [Service Overview](https://gitlab.com/gitlab-org/gitlab/-/issues/545030#note_2692981596)
+- Documentation is in progress. See [this issue](https://gitlab.com/gitlab-org/gitlab/-/issues/562636) for the latest status.
+- [Service Overview (In Progress)](https://gitlab.com/gitlab-org/gitlab/-/issues/545030#note_2692981596)
+
