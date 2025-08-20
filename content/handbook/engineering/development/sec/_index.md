@@ -146,7 +146,7 @@ The following teams comprise the sub-department:
   - Authentication group - [handbook](/handbook/engineering/development/sec/software-supply-chain-security/authentication)
   - Authorization group - [handbook](/handbook/engineering/development/sec/software-supply-chain-security/authorization)
   - Compliance group - [handbook](software-supply-chain-security/compliance/)
-- Secure stage - [handbook](/handbook/engineering/development/sec/secure/)
+- Application Security Testing stage - [handbook](/handbook/engineering/development/sec/secure/)
   - Composition Analysis group - [handbook](/handbook/engineering/development/sec/secure/composition-analysis/)
   - Dynamic Analysis group - [handbook](/handbook/engineering/development/sec/secure/dynamic-analysis/dynamic-analysis/)
   - Static Analysis group - [handbook](/handbook/engineering/development/sec/secure/static-analysis/)
@@ -155,7 +155,8 @@ The following teams comprise the sub-department:
   - API Security - [handbook](/handbook/engineering/development/sec/secure/dynamic-analysis/api-security/)
 - Security Risk Management
   - Security Policies group - [handbook](/handbook/engineering/development/sec/security-risk-management/security-policies/)
-  - Threat Insights group - [handbook](/handbook/engineering/development/sec/security-risk-management/security-insights/)
+  - Security Platform Management group
+  - Security Insights group - [handbook](/handbook/engineering/development/sec/security-risk-management/security-insights/)
 
 It is important to delineate who the EM and PM DRIs are for every functionality, especially where this may not be obvious. This is documented on a dedicated [delineation page](delineate-sec.html).
 
@@ -358,7 +359,7 @@ When configuring projects that are not part of the secure stage, please see the 
 
 ## Calendars
 
-We have two stage level calendars, [Secure Stage Calendar](https://calendar.google.com/calendar/embed?src=gitlab.com_md0ao36gpvl5v1f4128erhnj6g%40group.calendar.google.com) and [Govern Stage Calendar](https://calendar.google.com/calendar/embed?src=gitlab.com_ed6207uel78de0j1849vjjnb3k%40group.calendar.google.com), where we host cross-group events such as:
+We have three stage level calendars, [AST Stage Calendar](https://calendar.google.com/calendar/embed?src=gitlab.com_md0ao36gpvl5v1f4128erhnj6g%40group.calendar.google.com), [SRM Stage Calendar](https://calendar.google.com/calendar/embed?src=c_7c82f32669d585a441be28ca291a19611490d48bd9d27554dea93d9206612be1%40group.calendar.google.com&ctz=America%2FLos_Angeles), and [SCSS Stage Calendar](https://calendar.google.com/calendar/embed?src=gitlab.com_ed6207uel78de0j1849vjjnb3k%40group.calendar.google.com), where we host cross-group events such as:
 
 1. Monthly retrospective
 1. Coffee chats
