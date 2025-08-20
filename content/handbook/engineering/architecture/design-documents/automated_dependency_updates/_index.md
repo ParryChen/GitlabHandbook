@@ -20,7 +20,6 @@ toc_hide: true
 <!-- This renders the design document header on the detail page, so don't remove it-->
 {{< engineering/design-document-header >}}
 
-
 ## Summary
 
 Automated dependency updates is a feature that will be responsible of keeping
