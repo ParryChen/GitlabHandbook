@@ -42,6 +42,13 @@ sequenceDiagram
     GLR->>USR: sends websocket message with response which is displayed in chat
 ```
 
+## Evaluations
+
+We have datasets for evaluations for some of our chat commands. You can find them:
+
+- [/fix dataset](https://gitlab.com/gitlab-org/code-creation/fix-dataset)
+- [/tests dataset](https://gitlab.com/gitlab-org/code-creation/tests-dataset)
+
 ## Documentation
 
 For more details on using these commands, see:
