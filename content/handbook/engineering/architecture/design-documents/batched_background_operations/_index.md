@@ -365,6 +365,7 @@ Below are few more workers which can be migrated to BBOs in a similar fashion.
 - Vulnerabilities::DeleteExpiredExportsWorker
 - ClickHouse::SyncStrategies::BaseSyncStrategy
 - Gitlab::Counters::FlushStaleCounterIncrementsWorker
+- LooseForeignKeys::CleanupWorker
 
 #### Tracking large data operations
 
@@ -478,8 +479,6 @@ Each partition will contain **7 days** of data, executable (with status active/p
 partitions will eventually have only failed/finished operations, which can be detached and dropped.
 
 Logs will capture the failed operations with error messages, would be good to have a monitoring dashboards setup for this so that the feature team can use them post deployment.
-
-- In the next iteration, issues can be created automatically with failed operation and assigned to the correct team.
 
 ```ruby
 PARTITION_DURATION = 7.days
