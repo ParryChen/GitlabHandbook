@@ -18,49 +18,128 @@ All GitLab team members can find all 4 implementation training videos performed 
 ## Official Goldcast Resources
 
 - The [Goldcast Knowledge Base](https://help.goldcast.io/) houses a plethora of step-by-step guides that walk through all aspects of the platform.
-- The [Goldcast Hall-of-Fame](https://www.goldcast.io/customer-stories) shares multitudes of customer stories and their use cases of the Goldcast platform
-- The [Goldcast Blog](https://www.goldcast.io/blog) shares additional ways to leverage the platform and other relevant updates from Goldcast
+- The [Goldcast Hall-of-Fame](https://www.goldcast.io/customer-stories/) shares multitudes of customer stories and their use cases of the Goldcast platform
+- The [Goldcast Blog](https://www.goldcast.io/blog/) shares additional ways to leverage the platform and other relevant updates from Goldcast
 
 ### Official Goldcast Recommended Resources
 
-- [Permissions breakdown for Team vs Org admins](https://goldcastlearn.helpjuice.com/teams/22128904258715-organization-admin-vs-team-admin-who-can-do-what)
-- [User Roles and Permissions](https://goldcastlearn.helpjuice.com/about-goldcast/roles-permissions-in-goldcast-studio?from_search=162470793&swifty_search_highlight=team+admin)
-- [Design and Branding](https://help.goldcast.io/en_US/design)
-- [Registration Page and Forms](https://help.goldcast.io/en_US/registration-page-form)
-- [Email Customization](https://help.goldcast.io/en_US/emails)
-- [Event Settings](https://help.goldcast.io/en_US/event-settings)
-- [Event Types](https://help.goldcast.io/en_US/QA-event-setup/which-event-type-to-use)
-- [Event Setup](https://help.goldcast.io/en_US/event-setup)
-- [Webinars Powered by Smart Technology](https://help.goldcast.io/en_US/webinars-powered-by-smart-event-technology)
-- [Webinars vs Events](https://help.goldcast.io/en_US/QA-event-setup/webinars-vs-events)
-- [Running an Event](https://help.goldcast.io/en_US/running-an-event)
-- [Enchanced Stage Controls](https://help.goldcast.io/en_US/enhanced-stage-controls)
-- [Captions and Subtitles](https://help.goldcast.io/en_US/event-settings/16696845638683-captions-and-translated-subtitles)
-- [How to Create Booths](https://help.goldcast.io/rooms-booths/16633523675419-how-to-create-booths)
-- [Content Lab](https://help.goldcast.io/en_US/content-lab-home)
+- [Permissions breakdown for Team vs Org admins](https://goldcastlearn.helpjuice.com/teams/22128904258715-organization-admin-vs-team-admin-who-can-do-what/)
+- [User Roles and Permissions](https://goldcastlearn.helpjuice.com/about-goldcast/roles-permissions-in-goldcast-studio?from_search=162470793&swifty_search_highlight=team+admin/)
+- [Design and Branding](https://help.goldcast.io/en_US/design/)
+- [Registration Page and Forms](https://help.goldcast.io/en_US/registration-page-form/)
+- [Email Customization](https://help.goldcast.io/en_US/emails/)
+- [Event Settings](https://help.goldcast.io/en_US/event-settings/)
+- [Event Types](https://help.goldcast.io/en_US/QA-event-setup/which-event-type-to-use/)
+- [Event Setup](https://help.goldcast.io/en_US/event-setup/)
+- [Webinars Powered by Smart Technology](https://help.goldcast.io/en_US/webinars-powered-by-smart-event-technology/)
+- [Webinars vs Events](https://help.goldcast.io/en_US/QA-event-setup/webinars-vs-events/)
+- [Running an Event](https://help.goldcast.io/en_US/running-an-event/)
+- [Enchanced Stage Controls](https://help.goldcast.io/en_US/enhanced-stage-controls/)
+- [Captions and Subtitles](https://help.goldcast.io/en_US/event-settings/16696845638683-captions-and-translated-subtitles/)
+- [How to Create Booths](https://help.goldcast.io/rooms-booths/16633523675419-how-to-create-booths/)
+- [Content Lab](https://help.goldcast.io/en_US/content-lab-home/)
 
-## Random Things to Know
+## Goldcast Important Notes & Guidelines
 
-- Note: As of launch registrations should not be taken via the Goldcast landing pages/forms and registrations should only occur via Marketo forms/landing pages until further notice.
-- Refusing to give microphone and or camera permissions to either Goldcast or the web browser may prevent access to a Goldcast event
-- When selecting the event type, keep in mind that **any** event where speakers will appear live on camera **must** be set to the `Live` event type. If no speakers will appear live on camera, the event type can be set to `Pre-recorded`. When the event type is set to `Pre-recorded`, back stage staff can interact with the audience **only** via text. If your event will need to be a mix of `pre-recorded` and `live Q&A`, know the differences between `New Event` and `New Webinar`. `New Event` will give more flexibilty for presenters due to the multi-session functionality, which allows for a `pre-recorded` session and then a `live` session - but relies on the `Session Redirection Strategy` setting to determine how to change the sessions over. `New Webinar` offers a simpler setup, less flexibilty and automative content creation via Content Lab - but will require Backstage or Speakers to manually control video and other displayed content during live presentations. To learn more about the finer details, read the Goldcast documentation on [which event type to use](https://help.goldcast.io/en_US/QA-event-setup/which-event-type-to-use) and [webinars vs events](https://help.goldcast.io/en_US/QA-event-setup/webinars-vs-events) 
-- When set to `Automatic`, the [Session Redirection Strategy](https://help.goldcast.io/program-agenda/18803068306459?from_search=181942475&swifty_search_highlight=redirectio) setting automatically allows registrants in at the event start time, but does not immediately force presenters on-stage. Having this set to `Manual` requires staff input to move attendees around sessions. The GitLab team has found the `automatic` session redirection feature on multi-session `Events` can be slow, so it is best to familiarize how the feature works and if it would be better to use the manual setting at least an hour before the event starts (when this setting becomes locked)
-- Specifications for creative assets, including video, can be found [here](https://help.goldcast.io/en_US/design/4406894301979-goldcast-design-specifications). **WARNING: Upload processing time can take up to 4x the length of the recorded video** and it's recommended for events to be 2 minutes longer than the video asset for pre-recorded events
-- Test events are no longer test events if the registrant number reaches 10 people. More information on test events [here](https://help.goldcast.io/en_US/event-settings/what-is-a-test-event-how-to-create-one)
-- When an event is set to convert to an on demand capable event, the transition occurs around the 35 minute mark after the event ends
-- While users can create custom fields within their events as needed, the data syncing into Marketo is set by Marketing Ops. **Do not add any fields into the Goldcast -> Marketo sync without consulting Marketing Ops**
-- By default, `English` is set as the primary language in the primary event template unless labeled otherwise. Captions and subtitles are also toggled on by default, but will only work correctly if the presenters are speaking in the set primary language
-- The `Enter Event` button on the registration landing page is recommended to be disabled, if it is not already. If enabled, registrants can enter the event earlier than 1 hour prior to event start. Instructions on disabling the button [here](https://help.goldcast.io/en_US/event-settings/4583663517211-disabling-the-enter-event-button#how-to-turn-off-the-enter-event-button-1)
-- As of April 2025, there is no way to fully deactivate an event - but we have requested such a feature from Goldcast 
-- Run on the assumption that settings cannot be changed within an hour of your event start time
-- The removal of Goldcast branding, such as surveys and rate us button, are part of the white listing feature and behind a paywall
-- Goldcast registration landing pages are activated by default and cannot be deactivated, automatically deactivating soon after the event is over. Once Goldcast landing pages are ready, the choice to use Marketo LPs vs Goldcast LPs is up to the event runners
-- File size maximum for video in a standard event is 5gb but we can contact support if the size is larger for a large event
-- To cut down on complexity and strain on Marketo, the `Attended On Demand` Marketo program flows for Goldcast, On-demand form fills and for Pathfactory are shared. Have Pathfactory keywords in mind or reserved before the webcast air date so this flow can be turned on quickly after the event ends. Once the event is over, either take down the landing page or replace the `FORM 1592: Webcast` form for the `FORM 2076: On-demand Webcast` form if the intention is to leave the landing page up for on-demand
-- Any 4K broadcasts require the GitLab team contact Goldcast support as these are deemed "special" events 
-- [Lite Mode](https://help.goldcast.io/en_US/for-attendees/9152654198427-goldcast-attendee-faqs), as shown on Q4 of the FAQ, may improve performance of attendees experiencing video or audio problems. By default, guests are asked to perform a connection test before joining an event 
-- To request text-based Live Chat Support during an event and from the Studio dashboard, [click the "?" icon in the top right corner](https://help.goldcast.io/en_US/about-goldcast/16577714397851-how-do-i-contact-goldcast-support-). Support can share an `event check`up to 48 hours prior to the event, if requested, which includes a review of settings
-- Uploading our own subtitle/caption files [requires reaching out to Support](https://goldcast.zendesk.com/hc/en-us/articles/26677786827291-Upload-Custom-VTT-Caption-Files-to-Pre-recorded-Sessions) with the event name/ID and pre-recorded session name. Pre-loaded subtitles are only available for pre-recorded events. The file emailed to Support must be in VTT format and the Support team requests up to 48 hours to implement. Within any event using customized VTT files, **only languages included within the submitted files will be supported** and live captions will be disabled. e.g., if a VTT file includes English, Korean and German, those will be the only available subtitles/captions and Japanese will not be selectable. 
+### Registration Requirements 
+
+#### Registration Policy 
+
+- Registrations must ONLY occur via Marketo forms/landing pages
+- **Do NOT use Goldcast landing pages/forms for registration**
+- This restriction is in effect until further notice
+
+#### Technical Access Requirements
+
+- Users must grant microphone and camera permissions to browser/Goldcast
+- Failure to grant permissions may prevent event access
+
+### Event Type Selection Guide
+
+#### Live vs Pre-recorded 
+
+- Live: Required when speakers appear live on camera
+- Pre-recorded: Suitable when no live speakers on camera (Staff can only interact via text with audience)
+
+### New Event vs New Webinar for Mixed Content
+
+#### New Event (Recommended for Mixed Content)
+
+- New Event will give more flexibility for presenters due to the multi-session functionality, which allows for a pre-recorded session and then a live session - but relies on the Session Redirection Strategy setting to determine how to change the sessions over. 
+
+#### New Webinar (Simpler Setup)
+
+- New Webinar offers a simpler setup, less flexibility and automotive content creation via Content Lab - but will require Backstage or Speakers to manually control video and other displayed content during live presentations. 
+
+Reference: To learn more about the finer details, read the Goldcast documentation on [which event type to use](https://help.goldcast.io/en_US/QA-event-setup/which-event-type-to-use/) and [webinars vs events](https://help.goldcast.io/en_US/QA-event-setup/webinars-vs-events/).
+
+### Session Management & Timing
+
+#### [Session Redirection Strategy](https://help.goldcast.io/program-agenda/18803068306459?from_search=181942475&swifty_search_highlight=redirectio/)
+
+- Automatic: Allows registrants in at event start, but doesn't force presenters on-stage immediately
+- Manual: Requires staff input to move attendees between sessions
+
+The GitLab team has found the Automatic session redirection feature on multi-session Events can be slow, so it is best to familiarize how the feature works and if it would be better to use the manual setting at least an hour before the event starts (when this setting becomes locked).
+
+#### Timing Information
+
+- Settings Lock: Run on the assumption that settings cannot be changed within an hour of your event start time
+- On-Demand Conversion: Occurs ~35 minutes after event ends
+- Pre-recorded Events: Should be 2+ minutes longer than video asset length
+
+### Content & Media Guidelines
+
+#### Video Specifications & Upload
+
+- File Size Limit: 5GB for standard events (tag Marketing Ops team if the size is larger)
+- Processing Time: Up to 4x the video length
+- 4K Broadcasts: Any 4K broadcasts require the GitLab team contact Goldcast support as these are deemed “special” events
+- [Creative Asset Specs](https://help.goldcast.io/en_US/design/4406894301979-goldcast-design-specifications/)
+
+#### Captions & Language Settings
+
+- Default Language: English (unless template specifies otherwise)
+- Default Settings: Captions and subtitles enabled by default (only works correctly if presenters speak in set primary language)
+- Custom Subtitles
+
+Uploading our own subtitle/caption files [requires reaching out to Support](https://goldcast.zendesk.com/hc/en-us/articles/26677786827291-Upload-Custom-VTT-Caption-Files-to-Pre-recorded-Sessions/) with the event name/ID and pre-recorded session name. Pre-loaded subtitles are only available for pre-recorded events. The file emailed to Support must be in VTT format and the Support team requests up to 48 hours to implement. Within any event using customized VTT files, **only languages included within the submitted files will be supported** and live captions will be disabled. e.g., if a VTT file includes English, Korean and German, those will be the only available subtitles/captions and Japanese will not be selectable.
+
+### Data & Integration Management
+
+- Field Creation: Custom fields allowed in Goldcast, but Marketo sync controlled by Marketing Ops. **Do not add any fields into the Goldcast -> Marketo sync without consulting Marketing Ops**.
+
+#### Form Management for On-Demand
+
+- To cut down on complexity and strain on Marketo, the Attended On Demand Marketo program flows for Goldcast, On-demand form fills and for Pathfactory are shared. Have Pathfactory keywords in mind or reserved before the webcast air date so this flow can be turned on quickly after the event ends. Once the event is over, either take down the landing page or replace the FORM 1592: Webcast form for the FORM 2076: On-demand Webcast form if the intention is to leave the landing page up for on-demand.
+
+### Event Features & Limitations
+
+#### Test Event Constraints
+
+- Test event becomes non-test event at **10 registrants**. [More info](https://help.goldcast.io/en_US/event-settings/what-is-a-test-event-how-to-create-one/).
+
+#### Landing Page Management
+
+- **Enter Event Button**: the Enter Event button on the registration landing page is recommended to be disabled, if it is not already. If enabled, registrants can enter the event earlier than 1 hour prior to event start. Instructions on disabling the button [here](https://help.goldcast.io/en_US/event-settings/4583663517211-disabling-the-enter-event-button#how-to-turn-off-the-enter-event-button-1/).
+- **Goldcast LPs**: Activated by default, cannot be deactivated. We continue using Marketo form and landing pages until further notice. 
+- **Auto-deactivation**: Goldcast LPs deactivate shortly after event ends.
+
+#### Platform Limitations
+
+- Event Deactivation: No full deactivation feature available (as of April 2025)
+- The removal of Goldcast branding, such as surveys and rate us button, are part of the white listing feature and behind a paywall.
+
+### Support & Performance
+
+#### Performance Optimization
+
+- Connection Testing: Guests prompted for connection test before joining (default)
+- Lite Mode: May improve performance for users with video/audio issues (see Q4 FAQ for [Lite Mode](https://help.goldcast.io/en_US/for-attendees/9152654198427-goldcast-attendee-faqs/) details) 
+
+#### Live Support Access
+
+- To request text-based Live Chat Support during an event and from the Studio dashboard, [click the “?” icon in the top right corner](https://help.goldcast.io/en_US/about-goldcast/16577714397851-how-do-i-contact-goldcast-support-/). Support can share an event checkup to 48 hours prior to the event, if requested, which includes a review of settings.
 
 ## Fields syncing between Marketo and Goldcast
 
@@ -165,7 +244,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 
 ## Marketo Program Cloning and Tokens
 
-The primary Marketo program template to use is named `YYYYMMDD_EventName_Webcast_Goldcast_template` and is found in the [Templates - Goldcast Webcasts folder](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/ME21842A1). Goldcast can auto-clone Marketo programs based on a template, as long as the Goldcast template is synced to a Marketo program. The Marketo program created will have the same name as the Goldcast event, ending with a time stamp. The new program will appear in the same folder as the original Marketo program.
+The primary Marketo program template to use is named `YYYYMMDD_EventName_Webcast_Goldcast_template` and is found in the [Templates - Goldcast Webcasts folder](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/ME21842A1/). Goldcast can auto-clone Marketo programs based on a template, as long as the Goldcast template is synced to a Marketo program. The Marketo program created will have the same name as the Goldcast event, ending with a time stamp. The new program will appear in the same folder as the original Marketo program.
 
 When working correctly, the Marketo program's tokens will auto-populate - either on program creation (via Goldcast's program cloning feature) or when manually connected to a Goldcast event. The relevant tokens for this process are:
 
@@ -220,7 +299,7 @@ Marketo landing page tokens
 
 ### Differences with creating a New Webinar, New Event and New Series
 
-As mentioned in the Random Things to Know section, when creating a new event there are a few choices: `New Webinar`, `New Event` and `New Series`. Each of these offers slight variation on event attributes and features, with [Webinar and Event seeing the most important differences](https://help.goldcast.io/en_US/QA-event-setup/webinars-vs-events).
+As mentioned in the Random Things to Know section, when creating a new event there are a few choices: `New Webinar`, `New Event` and `New Series`. Each of these offers slight variation on event attributes and features, with [Webinar and Event seeing the most important differences](https://help.goldcast.io/en_US/QA-event-setup/webinars-vs-events/).
 
 - For more simplistic webinars where the entire event is either broadcast type `pre-recorded` or entirely broadcast type `live`, `New Webinar` offers an easy set up option but with less flexibilty. If `pre-recorded` is selected, the Back Stage staff can only interact with the audience via the text-based interface. If `Live` is selected, the Staff or Speakers must manually manage all video shown on the stage
 - For more flexibility to manage pre-recorded video and live speakers within your event, select `New Event`. `New Event` lets users create a multi-session events that can be scheduled across multiple rooms, times and days. This option is best for events featuring `live Q&A` after a pre-recorded video
@@ -242,13 +321,13 @@ Select a repeating event schedule, if desired. Note this functionality has not b
 
 Note that for `New Event` selections, there will be more options to customize your event found in the `Program` menu, additions including `Agenda`, `Rooms` and `Booths`. Use the `Agenda` options to customize your sessions in the event of a multi-session event. The Agenda's session names and times appear on the external facing landing pages if that feature has not been turned off
 
-If the event is for testing, toggle off the `Test Event` toggle. Test events max out at 10 registrants within the event. Test events also do not record and cannot be converted for `on-demand` viewing. More information on test events [here](https://help.goldcast.io/en_US/virtual-events/16616311404315-getting-started-with-goldcast-setting-up-running-an-event#test-event-12).
+If the event is for testing, toggle off the `Test Event` toggle. Test events max out at 10 registrants within the event. Test events also do not record and cannot be converted for `on-demand` viewing. More information on test events [here](https://help.goldcast.io/en_US/virtual-events/16616311404315-getting-started-with-goldcast-setting-up-running-an-event#test-event-12/).
 
 If the Marketo program cloning feature worked correctly, Goldcast will have created a new Marketo program based on your Goldcast event within the `Templates - Goldcast Webcasts` folder or within whichever folder the program template lives in Marketo. The name given to the new Marketo program will match the Goldcast event, plus a timestamp. Rename the Marketo program to fit the regular naming convention (`YYYYMMDD_EventName_Webcast_Goldcast_template`) and move the program to the appropriate folder for the FY/quarter within Marketo. Changing the name of the Marketo program does not affect the sync or the Goldcast event
 
 ### Event Creation within Marketo
 
-When starting event creation in Marketo, make a duplicate of [YYYYMMDD_EventName_Webcast_Goldcast_template](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/ME21842A1) and move it to the appropriate folder for the quarter and using the standard naming convention.
+When starting event creation in Marketo, make a duplicate of [YYYYMMDD_EventName_Webcast_Goldcast_template](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/ME21842A1/) and move it to the appropriate folder for the quarter and using the standard naming convention.
 
 Once the program is up, grab the program ID number. The program ID number can be found at the end of the program's URL and between the letters,  i.e. `classic/ME**00000**A1`. The program ID will be placed into your Goldcast event.
 
