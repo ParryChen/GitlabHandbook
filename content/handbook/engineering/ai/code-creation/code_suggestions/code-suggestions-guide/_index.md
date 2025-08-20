@@ -1,5 +1,5 @@
 ---
-title: "Code Creation: Code Suggestions Guide"
+title: "Code Suggestions Guide"
 description: "Development guidelines for engineers working on Code Suggestions features"
 ---
 
