@@ -204,3 +204,26 @@
 /handbook/engineering/ai/data-science/ai-powered/duo-workflow/ /handbook/engineering/ai/duo-agent-platform/ 301
 /handbook/engineering/ai/data-science/ai-powered/duo-workflow/* /handbook/engineering/ai/duo-agent-platform/:splat 301
 /handbook/engineering/ai/data-science/ai-powered/workflow-catalog/ /handbook/engineering/ai/workflow-catalog/ 301
+
+# People Group - remove 2025-08-18
+/handbook/people-group/calendars/ https://theloop.gitlab.com/home	301
+/handbook/people-group/people-project-program/ /handbook/people-group/ 301
+/handbook/hiring/talent-acquisition-framework/acquisitions/ /handbook/hiring/ 301
+/handbook/hiring/contractor-conversions/ /handbook/hiring/ 301
+/handbook/hiring/emerging-talent/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/evergreen-requisitions/ /handbook/hiring/ 301
+/handbook/hiring/gitlab-ambassadors/ /handbook/people-group/employment-branding/ 301
+/handbook/hiring/greenhouse/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/hiring-manager/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/offer-process/ /handbook/hiring/ 301
+/handbook/hiring/associate-engineer-development/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/req-creation/ /handbook/hiring/ 301
+/handbook/hiring/talent-acquisition-framework/req-overview/ /handbook/hiring/ 301
+/handbook/hiring/sourcing/ /handbook/hiring/ 301
+/handbook/hiring/recruiting-alignment/ /handbook/hiring/ 301
+/handbook/hiring/meetings/ /handbook/hiring/ 301
+/handbook/people-group/people-ops-tech-analytics/principles/ /handbook/people-group/people-ops-tech-analytics/ 301
+/handbook/people-group/readmes/* /handbook/people-group/ 301
+/handbook/people-group/using-gitlab-at-gitlab/ /handbook/people-group/ 301
+/handbook/people-group/calendars/* https://theloop.gitlab.com/home 301
+/handbook/hiring/talent-acquisition-framework/* /handbook/hiring/ 301

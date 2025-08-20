@@ -19,7 +19,7 @@ The first `GitLab Donation Drive` in 2020 started as an internal challenge to Gi
 
 ### Upstream Diversity Working Group
 
-Having identified a talent gap in both the technology and the university system which speaks predominantly to Underrepresented Groups, the [Upstream Diversity Working Group](/handbook/total-rewards/incentives/) was established.
+Having identified a talent gap in both the technology and the university system which speaks predominantly to Underrepresented Groups, the [Upstream Diversity Working Group](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard) was established.
 
 Geared toward knowledge sharing, the 2022 piloted program saw GitLab team members extending their technical skills and time to those in Underrepresented Groups (URGs) with a view to creating `future career opportunities` for them within the technology sector.  The program mobilised GitLab team members to serve as `coaches` in partnership with [Latinitas](https://latinitasmagazine.org/); [FreeCodeCamp](https://www.freecodecamp.org/) and [re:Learn](https://relearn.ng/).
 

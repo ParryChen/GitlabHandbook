@@ -76,7 +76,7 @@ These reviews ensure that elements reflect current priorities and do not get sta
 1. [Strategy](/handbook/company/strategy/)
 1. [3-year product direction strategy](https://about.gitlab.com/direction/#3-year-strategy)
 1. [Long range outlook](/handbook/finance/financial-planning-and-analysis/#long-range-outlook-lro)
-1. [Restricted stock unit vesting](/handbook/total-rewards/stock-options/#rsu-vesting--grant-cadence) after cliff of six months is passed
+1. [Restricted stock unit vesting](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#rsu-vesting--grant-cadence) after cliff of six months is passed
 1. Average retention of team members is around 3 years
 
 ## Year

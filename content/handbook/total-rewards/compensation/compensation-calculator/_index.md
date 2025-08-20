@@ -56,7 +56,7 @@ Your compensation = [SF benchmark](#sf-benchmark) x [Location Factor](#location-
 
 The calculator will output the amount as `base + variable = total target cash (TTC)`
 
-Your options can be found on [stock options](/handbook/total-rewards/stock-options/) and benefits can be found on relevant [entity specific benefits pages](/handbook/total-rewards/benefits/general-and-entity-benefits/).
+Your options can be found on [stock options](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard) and benefits can be found on relevant [entity specific benefits pages](/handbook/total-rewards/benefits/general-and-entity-benefits/).
 
 The compensation calculator is updated in December and June with the proper exchange rate, keeping compensation levels in line with local purchasing power.
 

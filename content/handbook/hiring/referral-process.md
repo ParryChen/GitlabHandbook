@@ -27,7 +27,7 @@ A Referral is **not**
 - Someone who applied via a unique link you shared from Greenhouse on a social site.
 - A former Team Member
 - Contract or temporary roles, including Internships, are not eligible for referral bonuses.
-  - However, if the Intern is converted to a Team Member for the same/similar role, then the referring Team Member will receive a referral bonus per the [referral bonus guidelines](/handbook/total-rewards/incentives/#referral-bonuses) upon transitioning to the new employment status.
+  - However, if the Intern is converted to a Team Member for the same/similar role, then the referring Team Member will receive a referral bonus per the [referral bonus guidelines](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#referral-bonuses) upon transitioning to the new employment status.
 
 #### Expectations of Referrer
 
@@ -109,11 +109,11 @@ Although we place special emphasis on Referrals, we treat Referral interviews th
   
 #### Referral Bonus Eligibility
 
-All GitLab team members are eligible for the [Referral Bonus](/handbook/total-rewards/incentives/#referral-bonuses), except in [certain circumstances](/handbook/total-rewards/incentives/#exceptions).
+All GitLab team members are eligible for the [Referral Bonus](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#referral-bonuses), except in [certain circumstances](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#exceptions).
 
 #### Referral Bonus Payout and Processing
 
-For details regarding the Referral Bonus Payout, please visit [this page](/handbook/total-rewards/incentives/#referral-bonuses).
+For details regarding the Referral Bonus Payout, please visit [this page](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#referral-bonuses).
 
 For process instructions on how to process referrals, please visit [the Referral Operations page](/handbook/hiring/referral-operations/).
 

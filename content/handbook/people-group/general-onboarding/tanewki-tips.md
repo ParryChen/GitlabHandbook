@@ -124,7 +124,7 @@ A: You'll receive the dollar amount listed in your contract or amount confirmed 
 
 **Q: Where can I find information about the Employee Stock Purchase Program (ESPP)?**
 
-A: Details about our ESPP are available in the [handbook](/handbook/total-rewards/stock-options/#employee-stock-purchase-plan-espp) under Total Rewards.
+A: Details about our ESPP are available in the [handbook](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#employee-stock-purchase-plan-espp) under Total Rewards.
 
 ### System Access
 

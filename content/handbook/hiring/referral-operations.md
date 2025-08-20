@@ -12,7 +12,7 @@ People Connect will review the following guidelines to ensure the correct amount
 1. Ensure that the current team member is eligible for a referral based upon the [requirements](/handbook/hiring/referral-process/#referral-bonus-eligibility).
 1. Review when the referral was submitted in Greenhouse
     - `Job` > `Application Review` > `Applied On YYYY-MMM-DD`
-    - Our current referral bonus amount as of **2023-11-20** is listed [here](/handbook/total-rewards/incentives/#referral-bonuses).
+    - Our current referral bonus amount as of **2023-11-20** is listed [here](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#referral-bonuses).
     - For candidates referred multiple times, the referral date is determined by the date the referral was submitted for the position the candidate ends up accepting.
 
 #### Transferring Referral Submissions to Greenhouse

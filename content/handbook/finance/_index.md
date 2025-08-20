@@ -19,7 +19,7 @@ The GitLab Finance Department includes multiple Teams: Accounting, Financial Pla
 - [Sales Comp Plan](sales-comp-plan/)
 - [Signature Authorization Matrix](authorization-matrix/)
 - [Authorization Matrix Policy](authorization-matrix/#authorization-matrix-policy)
-- [Stock Options](/handbook/total-rewards/stock-options/)
+- [Stock Options](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard)
 
 ## Forms
 

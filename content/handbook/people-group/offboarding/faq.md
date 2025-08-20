@@ -101,7 +101,7 @@ Please follow the process as listed on the Expense Handbook [page](/handbook/fin
 
 - Please review our Loan Policy in the [GitLab Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) if it applies to you. Please also note that in the event that a loan is approved, a legal contract, in accordance to the team member's state, local or federal laws regarding loans and repayment of loans during employment, will be created by the Legal team. It will lay out the complete loan terms, repayment and refunding policy if applicable. If you leave GitLab with any loan balance not yet repaid, it will be refunded to GitLab, if applicable and legally allowed, as laid out in the terms of the original contract and with support from the Payroll team.
 - Please review our [Unpaid Leave](/handbook/people-group/paid-time-off/) section regarding payments in error.
-- Please review our policy regarding [Repurchasing Unvested Shares](/handbook/total-rewards/stock-options/#exercising-your-options).
+- Please review our policy regarding [Repurchasing Unvested Shares](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#exercising-your-options).
 
 ## Total Rewards - Benefits
 
@@ -111,7 +111,7 @@ Typically, benefits coverage ends your last day with GitLab. In the US, medical,
 
 ### How will my stock options be managed? What if I have been at GitLab less than a year?
 
-All information is on the [Stock Options](/handbook/total-rewards/stock-options/) handbook page, specifically the [Exercise Window after Termination](/handbook/total-rewards/stock-options/#exercise-window-after-termination) section.
+All information is on the [Stock Options](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard) handbook page, specifically the [Exercise Window after Termination](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#exercise-window-after-termination) section.
 
 ### What if I am a designated Insider?
 

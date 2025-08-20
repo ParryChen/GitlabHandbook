@@ -30,7 +30,7 @@ The following teams are available through HelpLab:
 - [People Technology and Analytics](/job-families/people-group/people-systems-and-analytics/)
 - [Team Member Relations](/handbook/people-group/team-member-relations/)
 - [Absence Management](/handbook/people-policies/leave-of-absence/) & [Paid Time Off](/handbook/people-group/paid-time-off/)
-- [Stock Admin](/handbook/total-rewards/stock-options/)
+- [Stock Admin](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard)
 - [Expenses](/handbook/finance/expenses/)
 - [Payroll (US & Non-US)](/handbook/finance/payroll/)
 - [Sales Compensations](https://internal.gitlab.com/handbook/sales/sales-commission/#fy23-sales-commission-policies)
