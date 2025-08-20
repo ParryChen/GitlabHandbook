@@ -188,7 +188,7 @@ Experts:
    quality of work done in their area of interest
 1. Help to plan and draft necessary architectural and conceptual changes that
    will become a leverage in their area of interest
-1. [Application Security](https://handbook.gitlab.com/handbook/security/product-security/application-security/#contacting-us) can provide guidance and review for threat models when security-sensitive components are involved.
+1. [Application Security](/handbook/security/product-security/application-security/#contacting-us) can provide guidance and review for threat models when security-sensitive components are involved.
 
 A Domain Expert is an engineer, usually an individual contributor, who knows
 most about specific aspects of the codebase and a domain in the area of
