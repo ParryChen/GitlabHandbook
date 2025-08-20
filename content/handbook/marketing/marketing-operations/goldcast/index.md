@@ -384,45 +384,37 @@ Rename the Marketo program to fit the regular naming convention (`YYYYMMDD_Event
 
 _Note: Renaming doesn't affect sync or Goldcast event_
 
-### Differences with creating a New Webinar, New Event and New Series
+### Event Creation in Marketo
 
-As mentioned in the Random Things to Know section, when creating a new event there are a few choices: `New Webinar`, `New Event` and `New Series`. Each of these offers slight variation on event attributes and features, with [Webinar and Event seeing the most important differences](https://help.goldcast.io/en_US/QA-event-setup/webinars-vs-events/).
+#### Step 1: Program Setup
 
-- For more simplistic webinars where the entire event is either broadcast type `pre-recorded` or entirely broadcast type `live`, `New Webinar` offers an easy set up option but with less flexibilty. If `pre-recorded` is selected, the Back Stage staff can only interact with the audience via the text-based interface. If `Live` is selected, the Staff or Speakers must manually manage all video shown on the stage
-- For more flexibility to manage pre-recorded video and live speakers within your event, select `New Event`. `New Event` lets users create a multi-session events that can be scheduled across multiple rooms, times and days. This option is best for events featuring `live Q&A` after a pre-recorded video
-- A Series mostly acts as a way of grouping multiple events and or webinars under a single label, kind of like a folder. More details in the "Working with a Series" section below 
+1. Duplicate the template: YYYYMMDD_EventName_Webcast_Goldcast_template
+2. Move to appropriate quarter folder
+3. Follow standard naming convention
 
-### Event Creation within Goldcast 
+#### Step 2: Get Program ID
 
-When starting event creation in Goldcast, start by clicking the `+` icon in the top right of the platform. From the primary options, select the best fit for your event. If you would like Goldcast to auto-create a Marketo program, select the template `Gitlab Primary Template (auto-Marketo program creation)`. All localized templates are currently set up to auto-create a Marketo program.
+1. Navigate to your program in Marketo
+2. Find Program ID in URL: classic/ME**00000**A1
+3. Copy the number between the letters (e.g., 24014)
 
-Fill in your `Title`, `Pick a Date`, `Start Time`, `End Time`, `Timezone`, and for webinars `Type` - Most of these auto-populate into the Marketo program tokens, where appropriate. GitLab as an org will likely stick with `Live` and `Pre-recorded` types. The `RTMP` type is a feature that allows embedding to or from external tools and there are currently no plans to use this feature. Please ping MktgOps if there is a request to try it
+#### Step 3: Goldcast Event Creation
 
-Select the template for your event. This covers a range of things, including the registration landing page, automated registration/reminder emails, the event stage look & feel and the registration form format. 
+1. Create event in Goldcast
+2. Template Selection: Choose `Gitlab Primary Template (w/o Marketo program creation)`
+  - _Note: This option not available for localized templates_
+  - With a Marketo program created before the Goldcast event, there is no need to have Goldcast create a new Marketo program.
 
-Tag your events based on region, topic, team, etc criteria for better event reporting. 
+#### Step 4: Connect Programs
 
-Standard GitLab events will be within the `GitLab Inc` Team Workspace.
+1. In Goldcast, navigate to your event
+2. Go to: **Integrations** → **Marketo** → **Settings**
+3. Enter Program ID in `Connected Program ID field`
+4. Click **Connect**
 
-Select a repeating event schedule, if desired. Note this functionality has not been fully tested with Marketo in mind. 
+#### Step 5: Confirmation
 
-Note that for `New Event` selections, there will be more options to customize your event found in the `Program` menu, additions including `Agenda`, `Rooms` and `Booths`. Use the `Agenda` options to customize your sessions in the event of a multi-session event. The Agenda's session names and times appear on the external facing landing pages if that feature has not been turned off
-
-If the event is for testing, toggle off the `Test Event` toggle. Test events max out at 10 registrants within the event. Test events also do not record and cannot be converted for `on-demand` viewing. More information on test events [here](https://help.goldcast.io/en_US/virtual-events/16616311404315-getting-started-with-goldcast-setting-up-running-an-event#test-event-12/).
-
-If the Marketo program cloning feature worked correctly, Goldcast will have created a new Marketo program based on your Goldcast event within the `Templates - Goldcast Webcasts` folder or within whichever folder the program template lives in Marketo. The name given to the new Marketo program will match the Goldcast event, plus a timestamp. Rename the Marketo program to fit the regular naming convention (`YYYYMMDD_EventName_Webcast_Goldcast_template`) and move the program to the appropriate folder for the FY/quarter within Marketo. Changing the name of the Marketo program does not affect the sync or the Goldcast event
-
-### Event Creation within Marketo
-
-When starting event creation in Marketo, make a duplicate of [YYYYMMDD_EventName_Webcast_Goldcast_template](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/ME21842A1/) and move it to the appropriate folder for the quarter and using the standard naming convention.
-
-Once the program is up, grab the program ID number. The program ID number can be found at the end of the program's URL and between the letters,  i.e. `classic/ME**00000**A1`. The program ID will be placed into your Goldcast event.
-
-With a Marketo program created before the Goldcast event, there is no need to have Goldcast create a new Marketo program. On event creation, select the Goldcast template titled `Gitlab Primary Template (w/o Marketo program creation)`. This template will **not** create a new Marketo program and this option does not exist for localized templates. 
-
-To place the Marketo program ID in Goldcast, go to and click into your event. Within the event, click in this order `Integrations` -> `Marketo` -> `Settings`. Place your Marketo program ID into the `Connected Program ID` field and click connect. The Goldcast event and Marketo program are now linked.
-
-Once the Goldcast event and Marketo program are connected the Marketo program tokens will populate.
+Once connected, Marketo program tokens will automatically populate, confirming successful integration.
 
 ## Program Member Status Processing
 
