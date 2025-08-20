@@ -410,25 +410,53 @@ A Series in Goldcast acts as a method of grouping multiple events with differing
 - Registration confirmation and reminder emails will come from the individual events/webinars, but it is possible for Series to send Registration confirmation and Waitlist emails
 - More information to be added on this functionality after Bizible Touchpoints are successfully integrated with Goldcast
 
-## Content Hub
+## Content Lab
 
-Content Hub is an AI-powered feature that allows users to generate creative assets based on the content from either our webcasts broadcast within Goldcast or videos loaded into the platform. Goldcast can generate several types of content, including:
+Content Lab is an AI-powered feature that allows users to generate creative assets based on the content from either our webcasts broadcast within Goldcast or videos loaded into the platform.
 
-- Video Clips
-- Social Media Posts 
-- Blog Entries 
-- Email Sends
-- Bullet-pointed "Takeaways"
+### Content
+Goldcast can generate several types of content, including:
 
-All generated content uses what is called a "brand kit", which directs all generated assets to fit GitLab's branding. The following are brand guidelines that can be set within Brand Kit:
+- [Video Clips](https://help.goldcast.io/en_US/repurpose-videos/23454045266331-how-to-convert-long-form-video-into-short-clips)
+- [Social Media Posts](https://help.goldcast.io/en_US/repurpose-videos/25819827162139-content-lab-create-social-posts-from-your-video) 
+- [Blog Posts](https://help.goldcast.io/en_US/repurpose-videos/23455350664731-Content-Lab-Create-Blogs-From-Your-Video)
+- [Emails](https://help.goldcast.io/en_US/repurpose-videos/25819815879067-content-lab-create-emails-from-your-video)
+- [Bullet-pointed "Takeaways"](https://help.goldcast.io/en_US/repurpose-videos/25884269906459-Content-Lab-Create-Takeaway-Posts-From-Your-Video)
+- [Custom text posts](https://help.goldcast.io/en_US/repurpose-videos/25884485175579-Content-Lab-Create-Custom-Text-Posts-From-Your-Video)
 
-- Voice Profile: An AI narrator, which can be set to have a specific style of speech
-- Color: The GitLab shades of purple (#7759c2) and orange (#fc6d26) have been pre-selected
-- Font: GitLab's branded font has been pre-loaded
-- Template background: Clips will feature one of the images loaded here. To start, 3 have been pre-loaded and if more are desired please open an issue with the Branding team 
-- Intro/Outro Video: Videos used on generated video clips. To be added at a later time 
+### Brank Kit
 
-All generated content made within Content Lab can be exported for use outside of the platform 
+All generated content uses what is called a "brand kit," which directs all generated assets to fit GitLab's branding. The following are brand guidelines that can be set within [Brand Kit](https://help.goldcast.io/en_US/brand-kit-settings/23455342212891-how-to-add-elements-to-your-brand-kit):
+
+- [**Voice Profile**](https://help.goldcast.io/en_US/brand-kit-settings/add-voice-profile): An AI narrator, which can be set to have a specific style of speech. We can either add Brand Guidelines (including a description of our voice and tone, a PDF with a maximum size limit of 30 MB) or we can paste sample copy that represents our voice and tone (maximum permitted character limit: 10,000 characters).
+- **Color**: The GitLab shades of purple (`#7759c2`) and orange (`#fc6d26`) have been pre-selected.
+- **Font**: GitLab's branded font has been pre-loaded.
+- **Template background**: Clips will feature one of the images loaded here. To start, 3 have been pre-loaded, and if more are desired, please open an issue with the Branding team.
+- **Intro/Outro Video**: Short branded intro/outro videos to use at the beginning and end of our clips. We do not have any pre-loaded options there.
+
+All generated content made within Content Lab can be exported for use outside of the platform.
+
+### Video editing
+
+You can edit your video recordings within Content Lab without downloading and uploading recordings or using any other 3rd party tools for editing. In order to make any changes, you need to open your existing video or event recording, and navigate to the Recording tab on the left side.
+
+#### What you can do with your videos:
+1. Trim your video (Adjust the timeline markers to modify the start and end points of your video)
+2. Remove video segments (select the text and click the Delete button in the pop-up menu). You can easily restore the deleted segment by selecting the deleted portion in the transcript and clicking "Restore" in the pop-up menu.
+3. Add templates (more about [Templates](https://help.goldcast.io/video-editing/23461102108315-how-to-create-and-use-templates))
+4. Change video layout (Available options: 16:9; 1:1; 9:16)
+5. Customize captions (you can turn them on/off, change position, and also customize caption style)
+6. Add background
+7. Add an intro and outro
+8. Correct captions
+9. Hide in captions (This only hides words/text in the captions, but it isn't removed from the video)
+
+#### What else you can do with videos in Goldcast:
+- You can automatically chapterize your videos to segment long-form videos into well-defined sections. You can manually create new chapters, delete AI-generated chapters, or rename them.
+- You can delete dead space (any part of a recording where there is silence, no movement, or irrelevant content) from your recordings.
+- Goldcast supports video transcription and editing for French, German, Spanish, Italian, Portuguese, and Dutch languages. Please note that videos must be recorded or uploaded in one of the languages above.
+
+More about video editing you can find [here](https://help.goldcast.io/en_US/video-editing).
 
 ## Requesting new creative assets
 
