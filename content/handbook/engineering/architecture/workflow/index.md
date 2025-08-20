@@ -108,7 +108,7 @@ benefit (guidance, coaching, visibility) ratio.
    multiple milestones, you may want to involve a [Coach Engineer](#the-coach-engineer):
    usually a Principal+ Engineer who will support you throughout process of
    describing a technical vision in your design document.
-1. Include a preliminary threat model identifying key security boundaries and potential attack vectors for security-sensitive components. Document security assumptions, attack vectors, and mitigation strategies in your design document. Examples of existing threat models [here](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models/-/tree/master).
+1. For security-sensitive components, include a preliminary threat model in your design document. This should identify key security boundaries, potential attack vectors, security assumptions, and mitigation strategies. Consult existing [threat models examples](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models/-/tree/master) for guidance..
 1. Work with the stakeholders and [domain experts](#domain-experts) to get your
    design reviewed and commented on. Design docs don't need to be comprehesive
    nor complete on the first iteration. They can be refined and enriched with
