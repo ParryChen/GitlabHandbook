@@ -11,37 +11,14 @@ The Code Creation Group develops AI-powered features that help developers write,
 
 The Code Creation team owns and is actively working on the following projects:
 
-### [Code Suggestions](/handbook/engineering/ai/code-creation/code_suggestions/)
-
-AI-generated code completion and generation within IDEs.
-
-### [Repository X-Ray](/handbook/engineering/ai/code-creation/repository_xray/)
-
-Repository analysis and metadata extraction for enhanced code suggestions context.
-
-### [Knowledge Graph](/handbook/engineering/ai/code-creation/knowledge_graph/)
-
-Semantic understanding and relationships within codebases.
-
-### [Semantic Indexing](/handbook/engineering/ai/code-creation/semantic_indexing/)
-
-Advanced code search and discovery capabilities using embeddings.
-
-### [Duo Code Review](/handbook/engineering/ai/code-creation/duo_code_review/)
-
-AI-powered code review assistance and insights.
-
-### [Duo Context Exclusion](/handbook/engineering/ai/code-creation/duo_context_exclusion/)
-
-Intelligent filtering of sensitive or irrelevant code context.
-
-### [Code-related Slash Commands](/handbook/engineering/ai/code-creation/slash_commands/)
-
-Interactive AI chat commands including `/explain`, `/refactor`, `/tests`, and `/fix`.
-
-### [AI Assisted Service](/handbook/engineering/ai/code-creation/ai_assisted_service/)
-
-Core AI infrastructure and services supporting our features.
+- [Code Suggestions](/handbook/engineering/ai/code-creation/code_suggestions/) - AI-generated code completion and generation within IDEs.
+- [Repository X-Ray](/handbook/engineering/ai/code-creation/repository_xray/) - Repository analysis and metadata extraction for enhanced code suggestions context.
+- [Knowledge Graph](/handbook/engineering/ai/code-creation/knowledge_graph/) - Semantic understanding and relationships within codebases.
+- [Semantic Indexing](/handbook/engineering/ai/code-creation/semantic_indexing/) - Advanced code search and discovery capabilities using embeddings.
+- [Duo Code Review](/handbook/engineering/ai/code-creation/duo_code_review/) - AI-powered code review assistance and insights.
+- [Duo Context Exclusion](/handbook/engineering/ai/code-creation/duo_context_exclusion/) - Filtering of sensitive or irrelevant code context.
+- [Code-related Slash Commands](/handbook/engineering/ai/code-creation/slash_commands/) - Interactive Duo Chat commands including `/explain`, `/refactor`, `/tests`, and `/fix`.
+- [AI Assisted Service](/handbook/engineering/ai/code-creation/ai_assisted_service/) - Core AI infrastructure and services supporting our features.
 
 ## Evaluation and Testing
 
