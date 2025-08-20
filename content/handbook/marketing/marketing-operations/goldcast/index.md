@@ -332,7 +332,7 @@ Users can start event creation in either Goldcast or Marketo. Choose based on yo
 
 1. Click the + icon in the top right of Goldcast
 2. Select your event type from primary options (all options are available here > lined to the second above)
-3. For Auto-Marketo Program Creation: Choose  `Gitlab Primary Template (auto-Marketo program creation) `
+3. For Auto-Marketo Program Creation: Choose  `Gitlab Primary Template (auto-Marketo program creation)`
 
 Note: All localized templates automatically create Marketo programs
 
@@ -375,6 +375,7 @@ Note: Session names and times appear on external landing pages unless disabled.
 More about it [here](https://help.goldcast.io/en_US/virtual-events/16616311404315-getting-started-with-goldcast-setting-up-running-an-event#test-event-12/).
 
 #### Step 6: Marketo Program Management
+
 If the Marketo program cloning feature worked correctly, Goldcast will have created a new Marketo program based on your Goldcast event within the Templates - Goldcast Webcasts folder or within whichever folder the program template lives in Marketo. 
 
 The name given to the new Marketo program will match the Goldcast event, plus a timestamp. 
