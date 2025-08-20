@@ -54,15 +54,14 @@ Once the install is done move to the `gdk/gitlab` and run the following commands
 
 ![Screenshot_2025-07-31_at_3.24.46_pm](/uploads/c633e0b425b4f738aa64300c832ea534/Screenshot_2025-07-31_at_3.24.46_pm.png)
 
-Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `AI Gateway URL: http://127.0.0.1:5052 `. For debugging use  `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
+Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `AI Gateway URL: http://127.0.0.1:5052`. For debugging use  `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
 
 ## Enable Duo with VS code
 
 1. With a user that has access to the AI features, create a PAT with API access
 1. Download and install [VS code](https://code.visualstudio.com/)
 1. From Extensions install Gitlab Workflow
-1. Configure a [VS code profile](https://code.visualstudio.com/docs/configure/profiles) for GDK
-  -  Code > Settings > Profiles > New Profile
+1. Configure a [VS code profile](https://code.visualstudio.com/docs/configure/profiles) for GDK go to Code > Settings > Profiles > New Profile
 1. In VS code, open the Command Palette (Command + Shift + P) and select "GitLab Select Account for this Workspace" to switch to your GDK account. PAT should be added here
 1. Gitlab Agent should be added on left tool bar
 
