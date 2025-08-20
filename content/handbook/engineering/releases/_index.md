@@ -176,16 +176,6 @@ For information on backports, visit the [backports page](/handbook/engineering/r
 
 The release process has a few labels of specific importance.
 
-### Delivery impact labels
-
-Incidents may optionally have a `Delivery impact:*` label to indicate the impact the incident has when active. This label is intended to help with prioritizing between multiple incidents.
-
-| **Impact label** | **Definition** |
-| ----- | ---------- |
-| Delivery impact::1 | Deployments and/or scheduled releases are fully blocked by this incident. Action should be taken to resolve this immediately |
-| Delivery impact::2 | Deployments and/or scheduled releases will soon become blocked. Resolve as soon as possible |
-| Delivery impact::3 | Deployments and releases are not currently blocked but there is some impact on the delivery process |
-
 ### Labels indicating inclusion in upcoming Self-managed release
 
 As a merge request is included in monthly self-managed release candidates (RC), it will receive the
