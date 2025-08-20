@@ -45,5 +45,7 @@ sequenceDiagram
 ## Documentation
 
 For more details on using these commands, see:
+
 - [Duo Chat Examples](https://docs.gitlab.com/ee/user/gitlab_duo_chat/examples.html)
 - [Code Tasks in IDEs](https://docs.gitlab.com/ee/user/gitlab_duo_chat/examples.html#refactor-code-in-the-ide)
+- [Epic](https://gitlab.com/groups/gitlab-org/-/epics/18079)
