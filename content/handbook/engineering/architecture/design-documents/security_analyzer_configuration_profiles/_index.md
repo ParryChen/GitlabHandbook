@@ -20,12 +20,12 @@ list of configuration options to be used when executing a security scan.
 
 ## Motivation
 
-Configuration is a comprehensive categorical definition of all user-modifiable behavior around execution of GitLab's scanners.
+Configuration is a comprehensive categorical definition of all user-modifiable behavior around execution of GitLab's security scans.
 This includes log levels, file path exclusions, number of cores utilized, and the rules under test.
 
 Analyzer configuration was first designed for CI-based scans, but increasingly, GitLab security
 analyzers are moving outside of pipelines. For CI-based analyzers, we have traditionally relied on exposing
-CI variables in the corresponding components and templates which are passed to each scanner for configuring
+CI variables in the corresponding components and templates which are passed to each analyzer for configuring
 the execution of a scan.
 
 There are several challenges with this approach:
@@ -45,7 +45,7 @@ Provide GitLab users with a way to:
 - Securely store user-defined analyzer configurations within GitLab
 - Manage multiple configuration profiles
 - Inject configuration profiles into all possible scan contexts
-- Validate all possible configuration values for each supported scanner
+- Validate all possible configuration values for each supported analyzer
 - Manage configuration profiles at a group and project level
   - Excludes organization profiles
 - Get visibility into what has been configured, and to which projects that configuration has been applied
@@ -67,24 +67,23 @@ sequenceDiagram
 
 ### Non-Goals
 
-Configuration Profiles are focused entirely on the way in which a scanner executes its scan. The context by which
+Configuration Profiles are focused entirely on the way in which an analyzer executes its scan. The context by which
 a scan is ran (i.e. within CI, upon registry push, upon git push, etc..) is out of scope from the initial design.
 
 ## Terminology
 
-- *Analyzer* - Software that scans for vulnerabilities, as an integrated CI job. (see [glossary](https://docs.gitlab.com/user/application_security/terminology/#analyzer))
-- *Scanner* - Software that scans for vulnerabilities, as an internal component (see [glossary](https://docs.gitlab.com/user/application_security/terminology/#scanner))
+- *Scan* - Execution of software that scans for vulnerabilities (see [Analyzer and Scanner glossary](https://docs.gitlab.com/user/application_security/terminology/#analyzer))
 
-- *Rule modification* - changes to a single predefined rule used by a scanner; i.e. severity overrides or rule pattern augmentation
-- *Ruleset* - the collection of rules a single scanner uses; for example "GitLab Advanced SAST's ruleset is composed of 100 rules"
+- *Rule modification* - changes to a single predefined rule used by a analyzer; i.e. severity overrides or rule pattern augmentation
+- *Ruleset* - the collection of rules a single analyzer uses; for example "GitLab Advanced SAST's ruleset is composed of 100 rules"
 - *Rule* - A collection of patterns associated with an identifiable vulnerability. A rule has a unique identifier and metadata (i.e. severity).
 - *Rule augmentation* - A rule whose pattern has been modified to increase specificity or scope of detection
-- *Rule exclusion* - A rule that has been disabled for a given scanner profile configuration
+- *Rule exclusion* - A rule that has been disabled for a given scan profile configuration
 - *Rule override* - A rule whose metadata properties have been overridden; i.e. a change in severity change
 
-- *Enablement* - When a scanner has been configured to run by default for a given project and detection context
-- *Enforcement* - When a scanner has been "enabled" and can only be disabled by elevated permissions
-- *Execution* - When a scan has been triggered for a given scanner
+- *Enablement* - When an analyzer has been configured to run by default for a given project and detection context
+- *Enforcement* - When an analyzer has been "enabled" and can only be disabled by elevated permissions
+- *Execution* - When a scan has been triggered for a given analyzer
 
 ### Terms to Avoid
 
@@ -95,27 +94,29 @@ The following terms are broad, multifacted, and can lead to confusion in overlap
 
 For example:
 
-- Prefer: "In Q1, we will support Scanner Configuration Profiles. In Q2, we will support Scanner Configuration Enforcement"
-  - Not: "In Q1, we will support Scanner Configuration"
+- Prefer: "In Q1, we will support Scan Configuration Profiles. In Q2, we will support Scan Configuration Enforcement"
+  - Not: "In Q1, we will support Scan Configuration"
 - Prefer: "In Q1, we will support Rule Exclusions. In Q2, we will support Rule Overrides"
   - Not: "In Q1, we will support Rule Customization"
 
 ## Proposal
 
-1. Scanner configuration settings
-    1. Define JSON schema encompassing all supported scanner configuration options
+1. Persistent Configuration Profiles
+    1. Define data model for persisting group-level configuration profiles
+    1. Support exclusions
+        1. Associate path and value-based exclusions with configuration profiles
+        1. Associate rule customization with configuration profiles
+1. Scan ruleset management
+    1. Define syncing mechanism for persisting scan rules to GitLab Rails
+1. Scan configuration settings
+    1. Define JSON schema encompassing all supported scan configuration options
     1. Develop API for persisting and managing user preferences as configuration profiles (validated against schema)
     1. Develop UI for persisting and managing user preferences as configuration profiles (validated against schema)
     1. Inject chosen** configuration profile into scan contexts (starting with CI)
-    1. Update scanners to prefer injected configuration settings, prioritizing over ENV and defaults
-    1. Update scanners to provide `configuration` used to execute each scan
+    1. Update analyzers to prefer injected configuration settings, prioritizing over ENV and defaults
+    1. Update analyzers to provide `configuration` used to execute each scan
     1. Generate audit events on configuration profile changes
     1. Create both a new default and new custom role for scan configuration profile modification
-1. Scanner rule management
-    1. Define data model for persisting group-level configuration profiles
-        1. Associate path and value-based exclusions with configuration profiles
-        1. Associate rule customization with configuration profiles
-    1. Define syncing mechanism for persisting scanner rules to GitLab Rails
 
 ### Configuration JSON schema
 
@@ -125,8 +126,8 @@ Example schema:
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "",
-  "title": "Security Analyzer Configuration Options",
-  "description": "Mapping of all possible configuration options for Gitlab security analyzers",
+  "title": "Security Scan Configuration Options",
+  "description": "Mapping of all possible configuration options for Gitlab security scans",
   "type": "object",
   "properties": {
     "additional_ca_cert_bundle": {
@@ -174,7 +175,7 @@ classDiagram
         ...
     }
 
-    note for security_configuration_profile_exclusions "migration from group_security_exclusions"
+    note for security_configuration_profile_exclusions "migration from project_security_exclusions"
     class security_configuration_profile_exclusions {
         id: bigint
         profile_id: bigint
@@ -196,7 +197,7 @@ classDiagram
 
     security_scan_configuration_profiles --> security_scans : has_many
     security_scan_configuration_profiles --> security_configuration_profile_exclusions : has_many
-    security_scan_configuration_profile_projects <-- projects : has_many-TODO
+    security_scan_configuration_profile_projects <-- projects : has_many
     security_scan_configuration_profile_projects <-- security_scan_configuration_profiles : has_many
     namespaces --> security_scan_configuration_profiles : has_many
 ```
