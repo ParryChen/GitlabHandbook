@@ -86,17 +86,28 @@ List of sync fields in draft currently. Let MOps know of any more fields to cons
 | UTM Content |original UTM content|Only update if target is empty|
 | UTM Content |last UTM content|Always update| -->
 
-## Event Tags in use
+## Event Tags
 
-Tags can be used to quickly filter webcasts and events by the tagged topic. If you add more tags in the Goldcast platform, please be sure to update this handbook list. 
+Tags can be used to quickly filter webcasts and events by the tagged topic. If you add more tags in the Goldcast platform, please be sure to update this handbook list.
 
+#### Key Technical Details:
+1. You can add as many event tags as you want but should be mindful about not duplicating or creating overly granular tags for events.
+2. You can add event tags while creating your event in Goldcast, or after creating the event in Goldcast.
+3. Goldcast event tags are NOT synced to CRMs/MAPs.
+4. The event tags library is visible to all users within the GitLab Inc team in Goldcast.
+
+### GitLab Event Tag Library
+
+#### Content and Product Tags:
 - DevOps Platform
 - DevSecOps
 - Security and Compliance
 - Automated Software Delivery
 - CI
 - CD
-- Duo
+- Duo 
+
+#### Language Tags:
 - Language: Japanese
 - Language: Korean
 - Language: French
@@ -104,11 +115,15 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 - Language: Italian
 - Language: Spanish
 - Language: English w/ interpreter
+
+#### Event Type Tags:
 - Type: Workshop (Used for Field Marketing Hands-on workshops)
 - Type: Webcast (only used when another type is not used)
 - Type: ABM Webcast (Used for events designed for a single or small subset of specific accounts)
-- Type: GTM Webcast (A webcast aligned with a GTM, produced by the GTM team.)
+- Type: GTM Webcast (A webcast aligned with a GTM, produced by the GTM team)
 - Type: Technical Demo Series (Used for the weekly Technical Demo Series)
+
+#### Audience Tags:
 - Audience: Partners
 - Audience: Customers - Practitioners
 - Audience: Customers - Managers
@@ -118,15 +133,21 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 - Audience: Prospects - Execs
 - Audience: Channel (Directly targeting the channel partner, any member of the partner organization)
 - Audience: Channel Marketing (Any activity directly targeting the marketing people within the channel/partner organization)
+
+#### Geographic Tags:
 - Global
 - APAC
-- EMEA
 - AMER
+- EMEA
+
+#### Segment Tags:
 - US Public Sector
 - All Segments
 - SMB
 - MM
 - ENT
+
+#### Content Format Tags:
 - Case Study (Used on any webcast that presents a customer story)
 - Partner Involved (Used on any webcast that is co-branded or has a partner speaking on the webcast)
 
@@ -307,29 +328,132 @@ Many attributes can be found in this dashboard, including the number of successf
 
 ## Inside an Event
 
-From the Producer view during an event, there are several key controls to take note of:
+From the Producer view during an event, you'll find key controls organized into several functional areas:
 
-- A: Slides: A Producer or Speaker have the ability to control slide from here. `Speaker Mode` -seen below slides- shows speaker notes
-- B: Videos: Play a pre-loaded video from this menu. Video takes up the full stage for the audience and displays a timer to track the video ending. Video takes sound priority over Speakers
-- C: Screen: Screen sharing options. Speakers, Producers and Coordinators can all use this feature 
-- D: Polls: Polls that have been pre-loaded prior to the event start can be activated here. Use the open/close buttons to activate/deactivate and the share button to show results
-- E: Q&A: Controls for Q&A. If Q&A moderation controls are on, Backstage must approve Qs before attendees can see. Backstage can also "ask" questions anonymously if "Hide Names" is selected 
-- F: Overlay: Controls to take over the screen with a written message
-- G: Ticker: Controls to post a message banner at the bottom of the screen. Tickers do not appear in recordings
-- H: Layout: Speakers, Producers and Coordinators all have access to change the stage layout
-- I: Backstage Toggle: Use this toggle to increase the size of the audience view presented on your screen and minimize the Backstage information 
-- J: Mic controls
-- K: Webcam and virtual background controls 
-- L: Personal volume toggle for Stage volume. Does not affect volume for audience or presenter. Click the speaker icon for instant muting of the stage volume
-- M: Personal volume toggle for Back Stage volume. Click the speaker icon for instant muting of the stage volume
-- N: Information banner for your event. Includes info on whether the event is live, how many attendees are present (if not toggled off in the settings) and wifi signal
-- O: Text-based chat for those Backstage and to send alerts to the Speakers 
-- P: List of staff inside your event. This list also allows Producers to manually move Speakers onto the Stage or mute Speakers
-- Q: Controls to interact with the audience 
-- R: Speakers use this button to enter and leave the Stage. Producers also have this button visible and Coordinators cannot use the button 
-- S: Night mode for backstage
+### Content Controls 
 
-Note: Additional controls and settings can be found by clicking your profile icon (or initials) in the top right of the Stage. This information is mostly informative, like assigned role and attendee numbers (for Producers, but not Speakers)
+**A. Slides**
+- Producers and Speakers can control slides from this panel
+- `Speaker Mode` (shown below slides) displays speaker notes for presenters
+- Compatible with PowerPoint and Google Slides presentations
+
+**B. Videos**
+- Play pre-loaded videos from this menu
+- Video takes up full stage view for audience with timer display
+- Video audio takes priority over Speaker audio
+- Can be used during live and pre-recorded events
+- Recordings automatically capture up to 30 minutes of content after session end time if speakers or content remain on stage
+
+**C. Screen Sharing**
+- Available to Speakers, Producers, and Coordinators
+- Stop Sharing button appears in bottom right corner when content is being shared
+
+### Audience Interaction
+
+**D. Polls**
+- Activate pre-loaded polls using open/close buttons
+- Use share button to display results to audience
+- Only one poll can be live at a time - close previous poll before opening next one
+- Attendees receive pop-up notifications when polls open
+- When shared on stage, attendees can click responses directly on the stage to vote
+- Results show as percentages to audience, but organizers/speakers see actual vote counts
+- Attendees can change their responses multiple times while poll remains open
+
+**E. Q&A**
+- If moderation is enabled, Backstage must approve questions before audience sees them
+- Backstage can ask anonymous questions when "Hide Names" is selected
+- Supports live video Q&A where attendees can be brought on-stage to ask questions directly
+- Questions can be assigned to specific speakers 
+
+**F. Overlay**
+- Take control of screen with written messages
+- Useful for announcements or emergency communications
+- When overlay is active, attendees can still hear stage audio - mute speakers if no audio desired
+- Remove overlay using Stop Sharing button or Stop Banner checkbox
+
+**G. Ticker**
+- Display message banners at bottom of screen
+- Note: Tickers do not appear in event recordings
+- Only organizers can publish tickers, not speakers
+- Useful for sharing event-wide announcements or upcoming sessions
+
+### Stage Management
+
+**H. Layout**
+- Change stage layout (available to Speakers, Producers, and Coordinators)
+
+**R. Stage Entry/Exit**
+- Speakers use this to enter `Go on Stage`  and leave the Stage `Leave Stage`
+- Also visible to Producers; not available to Coordinators
+- Attendees will NOT see speakers until the session goes live and speakers join the stage
+- Important: When speakers are on stage, attendees can see and hear them even after the session ends - **always click Leave Stage when finished**
+
+### Audio/Visual Controls
+
+**J. Microphone Controls**
+- Click chevron icon next to mic control to change preferred microphone device
+- Goldcast displays pop-up warnings if speakers are speaking while muted
+
+**K. Webcam & Virtual Backgrounds**
+- Control camera and background settings
+- Click chevron icon next to camera control to change camera device
+
+**L. Stage Volume (Personal)**
+- Personal volume control for Stage audio
+- Does not affect audience or presenter volume
+- Click speaker icon for instant muting
+- Goldcast automatically mutes backstage volume when speakers join the stage
+
+**M. Backstage Volume (Personal)**
+- Personal volume control for Backstage audio
+- Click speaker icon for instant muting
+- Note: Attendees never hear the backstage feed - this is private communication only
+
+### Interface & Communication
+
+**I. Backstage Toggle**
+- Use this toggle to increase the size of the audience view presented on your screen and minimize the Backstage information
+
+**O. Backstage Chat**
+- Text-based chat for Backstage staff to send alerts to Speakers. It’s a private chat, and attendees cannot see backstage chat.
+
+**P. Staff List**
+- View all staff in the event with green dot indicating who's online
+- Producers can manually move Speakers to Stage or mute them
+- Shows whether each staff member is currently on stage or backstage
+
+**Q. Audience Interaction Controls**
+- Tools for engaging with attendees: chat, messages, react with emojis and share GIFs (if enabled), you can share chats on stage directly 
+
+**S. Night Mode**
+- Toggle dark mode for Backstage interface, located at bottom left of backstage area (sun/moon icon)
+
+### Information & Settings
+
+**N. Event Information Banner**
+- Shows live status, attendee count (if enabled), and wifi signal
+- Located prominently for quick reference
+- Status displays "Live", when the event is live
+- **Important**: In automatic redirection, the LIVE tag stays visible for 30 minutes after session ends - content shared during this time will be visible to audience and captured in recording
+- 15-minute countdown timer appears before session ends to help with timing
+
+Note: Access more controls and settings by clicking your profile icon (or initials) in the top right corner of the Stage. This includes:
+- Role assignments and permissions
+- Detailed attendee numbers (available to Producers but not Speakers)
+- Additional backstage controls and settings
+
+### Best Practices & Recommendations
+*Pre-Event Preparation*
+- Join the event before scheduled time to get familiar with settings
+- Test microphone, camera, speaker, virtual backgrounds, and screen sharing during tech check
+- Set up polls, surveys, and Q&A moderation settings in advance
+
+*During the Event*
+- Join from a noise-free environment with a good headset for audio clarity
+- Ensure stable, fast internet connection
+- Be backstage at least 10 minutes before session start time
+- Remember that speakers must join the live stage - audiences won't see them automatically
+- Always click `Leave Stage` when finished - attendees can see speakers even after session ends
 
 ![Goldcast Stage Console](/images/marketing/marketing-operations/goldcast/goldcast_console.png)
 
