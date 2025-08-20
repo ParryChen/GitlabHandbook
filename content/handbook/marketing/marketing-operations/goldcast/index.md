@@ -95,6 +95,7 @@ List of sync fields in draft currently. Let MOps know of any more fields to cons
 Tags can be used to quickly filter webcasts and events by the tagged topic. If you add more tags in the Goldcast platform, please be sure to update this handbook list.
 
 ### Key Technical Details
+
 1. You can add as many event tags as you want but should be mindful about not duplicating or creating overly granular tags for events.
 2. You can add event tags while creating your event in Goldcast, or after creating the event in Goldcast.
 3. Goldcast event tags are NOT synced to CRMs/MAPs.
