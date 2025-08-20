@@ -11,6 +11,10 @@ description: "Goldcast is a digital events platform that helps B2B marketers cre
 
 For questions about Goldcast, reach out to mktgops via our Slack channel or through the `goldcast-webcasts` channel until it is retired in FY26 Q3
 
+## Link to the original implementation training with Goldcast
+
+All GitLab team members can find all 4 implementation training videos performed by Goldcast staff in [this folder](https://drive.google.com/drive/folders/0AHjp9Psp-iDuUk9PVA) 
+
 ## Official Goldcast Resources
 
 - The [Goldcast Knowledge Base](https://help.goldcast.io/) houses a plethora of step-by-step guides that walk through all aspects of the platform.
@@ -90,7 +94,7 @@ List of sync fields in draft currently. Let MOps know of any more fields to cons
 
 Tags can be used to quickly filter webcasts and events by the tagged topic. If you add more tags in the Goldcast platform, please be sure to update this handbook list.
 
-#### Key Technical Details:
+#### Key Technical Details
 1. You can add as many event tags as you want but should be mindful about not duplicating or creating overly granular tags for events.
 2. You can add event tags while creating your event in Goldcast, or after creating the event in Goldcast.
 3. Goldcast event tags are NOT synced to CRMs/MAPs.
@@ -98,7 +102,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 
 ### GitLab Event Tag Library
 
-#### Content and Product Tags:
+#### Content and Product Tags
 - DevOps Platform
 - DevSecOps
 - Security and Compliance
@@ -107,7 +111,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 - CD
 - Duo 
 
-#### Language Tags:
+#### Language Tags
 - Language: Japanese
 - Language: Korean
 - Language: French
@@ -116,14 +120,14 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 - Language: Spanish
 - Language: English w/ interpreter
 
-#### Event Type Tags:
+#### Event Type Tags
 - Type: Workshop (Used for Field Marketing Hands-on workshops)
 - Type: Webcast (only used when another type is not used)
 - Type: ABM Webcast (Used for events designed for a single or small subset of specific accounts)
 - Type: GTM Webcast (A webcast aligned with a GTM, produced by the GTM team)
 - Type: Technical Demo Series (Used for the weekly Technical Demo Series)
 
-#### Audience Tags:
+#### Audience Tags
 - Audience: Partners
 - Audience: Customers - Practitioners
 - Audience: Customers - Managers
@@ -134,20 +138,20 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 - Audience: Channel (Directly targeting the channel partner, any member of the partner organization)
 - Audience: Channel Marketing (Any activity directly targeting the marketing people within the channel/partner organization)
 
-#### Geographic Tags:
+#### Geographic Tags
 - Global
 - APAC
 - AMER
 - EMEA
 
-#### Segment Tags:
+#### Segment Tags
 - US Public Sector
 - All Segments
 - SMB
 - MM
 - ENT
 
-#### Content Format Tags:
+#### Content Format Tags
 - Case Study (Used on any webcast that presents a customer story)
 - Partner Involved (Used on any webcast that is co-branded or has a partner speaking on the webcast)
 
@@ -443,12 +447,12 @@ Note: Access more controls and settings by clicking your profile icon (or initia
 - Additional backstage controls and settings
 
 ### Best Practices & Recommendations
-*Pre-Event Preparation*
+_Pre-Event Preparation_
 - Join the event before scheduled time to get familiar with settings
 - Test microphone, camera, speaker, virtual backgrounds, and screen sharing during tech check
 - Set up polls, surveys, and Q&A moderation settings in advance
 
-*During the Event*
+_During the Event_
 - Join from a noise-free environment with a good headset for audio clarity
 - Ensure stable, fast internet connection
 - Be backstage at least 10 minutes before session start time
@@ -588,7 +592,3 @@ Goldcast supplies guidelines for creative assets on two different pages:
 
 - [Image and Video Specifications for Goldcast Events](https://help.goldcast.io/design/4406894301979-goldcast-design-specifications)
 - [Event Look & Feel: Branding your event](https://help.goldcast.io/design/16695909382427-event-look-feel-branding-your-event-#list-of-specs-and-assets-30)
-
-## Link to the original implementation training with Goldcast
-
-All GitLab team members can find all 4 implementation training videos performed by Goldcast staff in [this folder](https://drive.google.com/drive/folders/0AHjp9Psp-iDuUk9PVA) 
