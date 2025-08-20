@@ -297,7 +297,91 @@ Marketo landing page tokens
 - {{my.speaker2JobTitle}}
 - {{my.speaker2Company}}
 
-## Users have the option of starting event creation within either platform
+## Event Types
+
+When creating a new event, you have 3 different choices: New Webinar, New Event and New Series.  Each of these offers slight variation on event attributes and features, with [Webinar and Event seeing the most important differences](https://help.goldcast.io/en_US/QA-event-setup/webinars-vs-events/).
+
+### New Webinar
+
+Best For: Simple, single-format events
+
+- Available broadcast types: Pre-recorded or Live
+- Pre-recorded: Staff can only interact via text-based interface with attendees
+- Live: Staff/speakers must manually manage all video on stage
+
+### New Event
+
+Best For: Complex, multi-format events
+
+- Supports multi-session events across multiple rooms, times, and days
+- Allows mixing of pre-recorded video with live speakers
+- Good option for events with live Q&A following pre-recorded content
+
+### New Series
+
+- Functions like a folder to group multiple events/webinars under one label
+- See "Working with a Series" section for more details
+
+## Event Creation Options
+
+Users can start event creation in either Goldcast or Marketo. Choose based on your workflow preference and setup requirements.
+
+### Event Creation in Goldcast
+
+#### Step 1: Initial Setup
+
+1. Click the + icon in the top right of Goldcast
+2. Select your event type from primary options (all options are available here > lined to the second above)
+3. For Auto-Marketo Program Creation: Choose  `Gitlab Primary Template (auto-Marketo program creation) `
+
+Note: All localized templates automatically create Marketo programs
+
+#### Step 2: Basic Information
+
+Fill in the following fields (most auto-populate into Marketo program tokens):
+
+- Title
+- Date
+- Start Time
+- End Time
+- Timezone
+- Type: Live or Pre-recorded
+
+#### Step 3: Template and Configuration
+
+1. **Select Template**: Covers registration page, emails, stage design, and form format
+2. **Add Tags**: Region, topic, team, etc. for better reporting
+3. **Workspace**: Use GitLab Inc Team Workspace for standard events
+4. **Repeating Events**: Available but not fully tested with Marketo integration
+
+#### Step 4: Event-Specific Options (New Event Only)
+
+Access additional customization in the Program menu:
+
+- Agenda: Customize sessions for multi-session events + where you add your events assets (polls, surveys, docs, video, slides etc.)
+- [Rooms](https://help.goldcast.io/rooms-booths/16634717473179-how-to-create-rooms): Rooms are spaces attendees can have smaller group conversations and networking opportunities
+- [Booths](https://help.goldcast.io/rooms-booths/16633523675419-how-to-create-booths): Booths are an opportunity for your attendees to directly engage with event sponsors, or consume content about your company, products, and more. Your event may include a maximum of two Booth tabs.
+
+Note: Session names and times appear on external landing pages unless disabled.
+
+#### Step 5: Test Event Toggle
+
+- Toggle “Test event” should be ON if you have a test event, if it’s a live event, please ensure the toggle is OFF. 
+- Test Event Limitations:
+  - Maximum 10 registrants
+  - No recording capability
+  - Cannot convert to on-demand viewing
+
+More about it [here](https://help.goldcast.io/en_US/virtual-events/16616311404315-getting-started-with-goldcast-setting-up-running-an-event#test-event-12/).
+
+#### Step 6: Marketo Program Management
+If the Marketo program cloning feature worked correctly, Goldcast will have created a new Marketo program based on your Goldcast event within the Templates - Goldcast Webcasts folder or within whichever folder the program template lives in Marketo. 
+
+The name given to the new Marketo program will match the Goldcast event, plus a timestamp. 
+
+Rename the Marketo program to fit the regular naming convention (`YYYYMMDD_EventName_Webcast_Goldcast_template`) and move the program to the appropriate folder for the FY/quarter within Marketo. 
+
+_Note: Renaming doesn't affect sync or Goldcast event_
 
 ### Differences with creating a New Webinar, New Event and New Series
 
