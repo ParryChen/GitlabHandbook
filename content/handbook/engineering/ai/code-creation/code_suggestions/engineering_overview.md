@@ -1,6 +1,6 @@
 ---
-title: "Code Creation Group engineering overview"
-description: "Technical and engineering overview of the different parts of the code creation Group"
+title: "Code Suggestions engineering overview"
+description: "Technical and engineering overview of the Code Suggestions feature"
 
 ---
 
@@ -127,34 +127,6 @@ sequenceDiagram
 
 In above diagram some components (inc: GitLab Workhorse or Language Server) are ommitted for brevity reasons. However high level flow of requests shown in [technical overview](#code-suggestions-technical-overview) section
 remains unchanged.
-
-## Repository X-Ray
-
-[Repository X-Ray](https://docs.gitlab.com/ee/user/project/repository/code_suggestions/repository_xray.html) is a feature that generates additional context data for code generation requests. This data is used to ground the AI model into the context of existing source code and align it with its private API as well as coding patterns.
-
-Repository X-Ray report is generated as shown on following diagram:
-
-```mermaid
-sequenceDiagram
-   actor USR as User
-   participant GIT as Gitaly
-   participant GLR as GitLab Rails
-   participant PG as GitLab PostgreSQL DB
-
-   USR->>GLR: commits a change to the project's default branch
-   GLR->>+GLR: triggers Repository X-Ray background job
-   GLR->>GIT: fetches relevant files on default branch
-   GIT->>GLR: file blobs
-   GLR->>GLR: processes file blobs
-   GLR->>-PG: upserts records to xray_reports
-```
-
-Components pictured on diagram are as follows:
-
-1. [Gitaly](https://docs.gitlab.com/ee/administration/gitaly/) - an application that provides high-level RPC access to Git repositories.
-1. GitLab PostgreSQL DB - relational database engine storing GitLab operational data.
-
-Existing Repository X-Ray reports are included into code generation requests as shown in diagram at [code generation](#code-generation) paragraph.
 
 ## API Reference
 
