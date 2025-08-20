@@ -417,6 +417,24 @@ _Note: Renaming doesn't affect sync or Goldcast event_
 
 Once connected, Marketo program tokens will automatically populate, confirming successful integration.
 
+### Different scenarios 
+
+| Scenario | Recommended Method | Template Choice |
+| ------ | ------ | ------ |
+|   Simple workflow, want auto-creation    |   Goldcast First    | DGitlab Primary Template (auto-Marketo) |
+|   Need custom Marketo setup first |  Marketo First  | Gitlab Primary Template (w/o Marketo) |
+| Localized event | Goldcast First | Localized Template | 
+| Dry runs/Testing | Goldcast First | Gitlab Primary Template (auto-Marketo) |
+
+### Important Notes
+
+- Program ID Changes: Renaming Marketo programs doesn't affect the Goldcast sync
+- Token Population: Occurs automatically once programs are connected
+- RTMP Feature: The RTMP type is a feature that allows embedding to or from external tools and there are currently no plans to use this feature. Please ping MktgOps if there is a request to try it
+- [Guide: Create your first single-session event](https://help.goldcast.io/en_US/virtual-events/24837157009947-guide-create-customize-your-first-single-session-event/)
+- [Guide: Create a multi-session virtual event](https://help.goldcast.io/en_US/virtual-events/25591292005915-guide-creating-a-multi-session-virtual-event/)
+- [Guide: Creating a repeating event](https://help.goldcast.io/en_US/virtual-events/24993708044187-create-a-repeating-event/)
+
 ## Program Member Status Processing
 
 When the Goldcast event and Marketo program are connected, Goldcast will automatically change the program status for all members without the need for a smart campaign. However, processing smart campaigns are still needed for other data appending requirements:
@@ -661,13 +679,49 @@ Goldcast hosts a list of its hosted webcasts under the subdomain https://webcast
 
 ## Rescheduling and Canceling Events
 
-To reschedule an event, select the `Edit Event` menu and change the date and time to the new desired time. There will be a prompt asking if there is to be an email deployed informing registrants of the time change. Exit the alert **without** sending the email because that email will be unbranded, only including a calendar invite. 
+### Rescheduling Process
 
-To cancel an event, send out a notification email as described in the next paragraph **before** deleting the event. Once the email alert has been deployed, the `Delete Event` button can be found at the bottom of the `Edit Event` menu.
+#### Step 1: Update Event Date/Time in Goldcast
 
-To send a custom email, within the main event menu select into the `Email` menu. Within that menu, select `Send Custom Email`. Fill in the `Email Subject` with the appropriate title and for the email template select the pre-made template named `[Reschedule] Default GitLab Template` or `[Cancellation] Default GitLab Template`. Complete the email send by hitting the `Send to Registrants` button.
+1. Select the `Edit Event` menu
+2. Change the date and time to the new desired time
+3. When prompted about sending an email to registrants, exit the alert **WITHOUT sending** the email (the automatic email is unbranded and only includes a calendar invite)
 
-If the event has been rescheduled, change the Marketo program name to match the new date. If the event has been canceled, ping in the mktgops slack channel to have the program deleted or delete the program if you have the permissions.
+#### Step 2: Send Custom Rescheduling Email
+
+1. In the main event menu, select `Email` menu
+2. Select Send `Custom Email`
+3. Fill in the `Email Subject` with appropriate title
+4. Select the pre-made template: `[Reschedule] Default GitLab Template`
+5. Complete the email send by clicking `Send to Registrants`
+
+#### Step 3: Update Marketo Program
+
+- Change the Marketo program name to match the new date
+
+### Cancellation Process
+
+#### Step 1: Send Cancellation Email FIRST
+
+1. In the main event menu, select Email menu
+2. Select Send Custom Email
+3. Fill in the Email Subject with appropriate title
+4. Select the pre-made template: [Cancellation] Default GitLab Template
+5. Complete the email send by clicking Send to Registrants
+
+#### Step 2: Delete Event in Goldcast
+
+- Once the email has been deployed, the Delete Event button can be found at the bottom of the Edit Event menu
+
+#### Step 3: Handle Marketo Program
+
+- Ping in the #mktgops slack channel to have the Marketo program deleted, or delete the program yourself if you have the permissions
+
+### Important Notes
+
+- **Never use** the automatic Goldcast rescheduling email - it's unbranded and unprofessional
+- **Always send** the custom GitLab-branded email templates instead
+- For cancellations, send the email **BEFORE** deleting the event to ensure registrants are notified
 
 ## Localized Event Templates
 
