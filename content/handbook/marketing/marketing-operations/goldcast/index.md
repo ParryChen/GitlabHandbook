@@ -425,7 +425,6 @@ From the Producer view during an event, you'll find key controls organized into 
 
 ### Content Controls 
 
-
 **A. Slides**
 
 - Producers and Speakers can control slides from this panel
@@ -551,6 +550,7 @@ From the Producer view during an event, you'll find key controls organized into 
 - 15-minute countdown timer appears before session ends to help with timing
 
 Note: Access more controls and settings by clicking your profile icon (or initials) in the top right corner of the Stage. This includes:
+
 - Role assignments and permissions
 - Detailed attendee numbers (available to Producers but not Speakers)
 - Additional backstage controls and settings
