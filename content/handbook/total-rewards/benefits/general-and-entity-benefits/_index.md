@@ -45,7 +45,7 @@ GitLab will [pay for the items you need to get your job done](/handbook/finance/
 
 ## Equity Compensation
 
-[Equity Compensation](/handbook/total-rewards/stock-options/) is offered to most GitLab team members. We strongly believe in team member ownership in our Company. We are in business to create value for our shareholders and we want our team members to benefit from that shared success.
+[Equity Compensation](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard) is offered to most GitLab team members. We strongly believe in team member ownership in our Company. We are in business to create value for our shareholders and we want our team members to benefit from that shared success.
 
 ## Life Insurance
 
@@ -174,9 +174,9 @@ GitLab offers benefits in relation to [obtaining visas and work permits](/handbo
 
 The following incentives are available for GitLab team members:
 
-- [Discretionary Bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses)
-- [Referral Bonuses](/handbook/total-rewards/incentives/#referral-bonuses)
-- [Visiting Grant](/handbook/total-rewards/incentives/#visiting-grant)
+- [Discretionary Bonuses](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#discretionary-bonuses)
+- [Referral Bonuses](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#referral-bonuses)
+- [Visiting Grant](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#visiting-grant)
 
 ## All-Remote
 

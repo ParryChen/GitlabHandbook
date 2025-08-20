@@ -270,7 +270,7 @@ We encourage everyone to have an ongoing conversation about career growth with t
 
 ### Talent Acquisition
 
-- [Incentives](/handbook/total-rewards/incentives/)
+- [Incentives](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard)
 - [Hiring process](/handbook/hiring/)
 - [Leadership](/handbook/leadership/)
 

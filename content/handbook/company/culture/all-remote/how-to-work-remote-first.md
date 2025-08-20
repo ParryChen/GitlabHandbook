@@ -70,7 +70,7 @@ You can learn more at GitLab's [remote team solutions page](gitlab-for-remote/).
 ![GitLab values illustration](/images/all-remote/gitlab-values-tanukis.jpg)
 {style="max-width: 50%;"}
 
-Intentional companies can surface their values during onboarding, but you should consider how this will be reinforced on an ongoing basis. Forcing your company to honor and respect remote employees, and not forget their presence and value, can be done very simply: implement [discretionary bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses), where the only mechanism for earning one is to be nominated by another team member for living out one or more of the [company values](/handbook/values/).
+Intentional companies can surface their values during onboarding, but you should consider how this will be reinforced on an ongoing basis. Forcing your company to honor and respect remote employees, and not forget their presence and value, can be done very simply: implement [discretionary bonuses](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#discretionary-bonuses), where the only mechanism for earning one is to be nominated by another team member for living out one or more of the [company values](/handbook/values/).
 
 These bonuses aren't about sales targets, added revenue, or working late. They are *purely* about values. When you create an incentive program that recognizes someone publicly for exemplifying a value, this serves as a constant reminder to all that values have meaning, and they should be lived out daily — even when (and especially when) it's difficult.
 

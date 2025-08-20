@@ -14,7 +14,7 @@ On this page, we're detailing how to build, communicate, and reinforce a sustain
 ![GitLab values illustration](/images/all-remote/illustration_gitlab-world.png)
 {style="max-width: 50%;"}
 
-**Culture is the barometer of how well values are adhered to and reinforced in an organization**. Therefore, culture can only be maintained if values are prescriptively articulated and visibly [reinforced](/handbook/values/#how-do-we-reinforce-our-values) through elements such as [discretionary bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses) and linking promotions to values.
+**Culture is the barometer of how well values are adhered to and reinforced in an organization**. Therefore, culture can only be maintained if values are prescriptively articulated and visibly [reinforced](/handbook/values/#how-do-we-reinforce-our-values) through elements such as [discretionary bonuses](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#discretionary-bonuses) and linking promotions to values.
 
 In a colocated setting, culture is typically formed through [tacit](https://en.wikipedia.org/wiki/Tacit_knowledge) or implicit knowledge. In a healthy remote work environment, the building blocks of culture are documented transparently, making them accessible to everyone.
 
@@ -161,7 +161,7 @@ Whatever behavior you reward will become your values. New hires and promotions s
 1. We emphasize during [onboarding](/handbook/people-group/general-onboarding/).
 1. Behavior we give each-other [360 feedback](/handbook/people-group/360-feedback/) on.
 1. Behavior we [compliment](/handbook/communication/#say-thanks).
-1. Criteria we use for [discretionary bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses).
+1. Criteria we use for [discretionary bonuses](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#discretionary-bonuses).
 1. Criteria we use for our [annual compensation review](/handbook/total-rewards/compensation/compensation-review-cycle/).
 1. Criteria we use for [promotions](/handbook/people-group/promotions-transfers/).
 1. Criteria we use to [manage underperformance](/handbook/leadership/underperformance/).
@@ -234,7 +234,7 @@ A remote culture is only as strong as it is lived. At GitLab, we encourage team 
 
 1. [Say Thanks](/handbook/communication/#say-thanks)
 1. Use values emoji — ![CREDIT emoji](/images/handbook/values-emoji.png) — to recognize messages that exemplify a company value.
-1. Recommend a colleague for a [discretionary bonus](/handbook/total-rewards/incentives/#discretionary-bonuses). If granted, the rationale and values lived are then documented and announced during a company call, serving as a beacon to others on how to improve the lives of others by living the values.
+1. Recommend a colleague for a [discretionary bonus](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#discretionary-bonuses). If granted, the rationale and values lived are then documented and announced during a company call, serving as a beacon to others on how to improve the lives of others by living the values.
 1. Serving as a GitLab Contribute Ambassador, which helps the entire company get the most out of a [weeklong trip](/handbook/company/culture/summit/) to spend time with each other in person every 9-12 months.
 1. Everyone can contribute to strengthening GitLab's values by creating [merge requests](https://docs.gitlab.com/ee/user/project/merge_requests/) and fostering discussion.
 

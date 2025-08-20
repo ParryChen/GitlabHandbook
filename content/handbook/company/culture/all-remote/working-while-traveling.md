@@ -99,7 +99,7 @@ when you will be working by looking at the unblocked times.
 
 ## Connect with locals
 
-At GitLab, our [Visiting Grant](/handbook/total-rewards/incentives/#visiting-grant) partially reimburses travel when one team member travels to visit another. In an all-remote setting, this encouragement is important. It sends a message that we should seek out opportunities to spend face-to-face time with colleagues when we travel.
+At GitLab, our [Visiting Grant](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#visiting-grant) partially reimburses travel when one team member travels to visit another. In an all-remote setting, this encouragement is important. It sends a message that we should seek out opportunities to spend face-to-face time with colleagues when we travel.
 
 For those in other remote companies, consider asking if there are colleagues located in areas where you intend to travel. If not, engage with local coworking spaces in order to build community and seek advice on the areas where you're traveling.
 

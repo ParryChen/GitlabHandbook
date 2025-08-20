@@ -199,8 +199,8 @@ The next step in the Stock Administration job family is to move to a higher leve
 
 ## Performance Indicators
 
-- [Number of award transactions processed](/handbook/total-rewards/stock-options/#number-of-award-transactions-processed)
-- [Number of participants supported](/handbook/total-rewards/stock-options/#number-of-participants-supported)
+- [Number of award transactions processed](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#number-of-award-transactions-processed)
+- [Number of participants supported](https://theloop.gitlab.com/site/433c1a03-2285-41ed-8c70-7cb8706048ac/dashboard#number-of-participants-supported)
 
 ## Hiring Process
 
