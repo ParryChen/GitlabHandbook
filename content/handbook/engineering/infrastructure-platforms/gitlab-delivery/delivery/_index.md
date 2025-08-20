@@ -310,7 +310,7 @@ Some of the labels related to the team management are defined as:
 
 Project labels are defined as needed, but they are required unless the issue describes a team management task.
 
-Incidents impacting Delivery may optionally include an [impact label](/handbook/engineering/releases/#delivery-impact-labels).
+Incidents impacting Delivery may optionally include an [impact label](#delivery-impact-labels).
 
 #### Delivery:Deployments specific ways of working
 
