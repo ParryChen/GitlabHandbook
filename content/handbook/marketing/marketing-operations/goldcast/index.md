@@ -94,7 +94,7 @@ List of sync fields in draft currently. Let MOps know of any more fields to cons
 
 Tags can be used to quickly filter webcasts and events by the tagged topic. If you add more tags in the Goldcast platform, please be sure to update this handbook list.
 
-#### Key Technical Details
+### Key Technical Details
 1. You can add as many event tags as you want but should be mindful about not duplicating or creating overly granular tags for events.
 2. You can add event tags while creating your event in Goldcast, or after creating the event in Goldcast.
 3. Goldcast event tags are NOT synced to CRMs/MAPs.
@@ -103,6 +103,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 ### GitLab Event Tag Library
 
 #### Content and Product Tags
+
 - DevOps Platform
 - DevSecOps
 - Security and Compliance
@@ -112,6 +113,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 - Duo 
 
 #### Language Tags
+
 - Language: Japanese
 - Language: Korean
 - Language: French
@@ -121,6 +123,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 - Language: English w/ interpreter
 
 #### Event Type Tags
+
 - Type: Workshop (Used for Field Marketing Hands-on workshops)
 - Type: Webcast (only used when another type is not used)
 - Type: ABM Webcast (Used for events designed for a single or small subset of specific accounts)
@@ -128,6 +131,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 - Type: Technical Demo Series (Used for the weekly Technical Demo Series)
 
 #### Audience Tags
+
 - Audience: Partners
 - Audience: Customers - Practitioners
 - Audience: Customers - Managers
@@ -139,12 +143,14 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 - Audience: Channel Marketing (Any activity directly targeting the marketing people within the channel/partner organization)
 
 #### Geographic Tags
+
 - Global
 - APAC
 - AMER
 - EMEA
 
 #### Segment Tags
+
 - US Public Sector
 - All Segments
 - SMB
@@ -152,6 +158,7 @@ Tags can be used to quickly filter webcasts and events by the tagged topic. If y
 - ENT
 
 #### Content Format Tags
+
 - Case Study (Used on any webcast that presents a customer story)
 - Partner Involved (Used on any webcast that is co-branded or has a partner speaking on the webcast)
 
@@ -447,6 +454,7 @@ Note: Access more controls and settings by clicking your profile icon (or initia
 - Additional backstage controls and settings
 
 ### Best Practices & Recommendations
+
 _Pre-Event Preparation_
 - Join the event before scheduled time to get familiar with settings
 - Test microphone, camera, speaker, virtual backgrounds, and screen sharing during tech check
@@ -529,20 +537,73 @@ b. `Due to unforeseen circumstances the event has been canceled.`
 
 ## Working with a Series
 
-A Series in Goldcast acts as a method of grouping multiple events with differing dates and times under the same label. A few things to know about Series:
+A Series in Goldcast acts as a method of grouping multiple events and webinars with differing dates and times under a single label (no restrictions on number or type of events). A Series allows attendees to register for multiple related events using a single form, rather than filling out separate registration forms for each event.
 
-- A Series can come with its own Goldcast landing page that will allow users to select their event date and time, but use of these landing pages is currently limited while the team investigates how Bizible touchpoints work with these landing pages. It is recommended to continue using Marketo or About.GitLab marketing landing pages until Goldcast and Bizible are correctly connected. Reach out to MktgOps to set up a single form registration within Marketo
-- The only Series template created is currently in English and called `Series Landing Page Template`. To recreate this template, use the "duplicate" feature found in the Edit Series menu. Know the form for the landing page is not set up at this time
-- Please note a Series cannot have a Primary language set because that function lives at the Event/Webinar level. This means different events within your Series can be set to different Primary languages
-- Events and Webinars added to your Series can be created by selecting "Add Event" or "Add Webinar" on the Series Dashboard. Each unique event/webinar created within the Series will create its own Marketo program
-- Registration confirmation and reminder emails will come from the individual events/webinars, but it is possible for Series to send Registration confirmation and Waitlist emails
-- More information to be added on this functionality after Bizible Touchpoints are successfully integrated with Goldcast
+### Series Creation Process
+
+#### How to Create a Series
+
+1. In  Goldcast Studio, click the `+` icon in the top right
+2. Select `New Series`
+3. Name your Series and provide description
+4. Click `Create`
+5. Assign to GitLab Inc Team Workspace
+
+#### Adding Events to a Series
+
+- From Series dashboard, click `+Add Event` or `+Add Webinar`
+- Create the event/webinar as usual with standard event setup
+- Any event/webinar added to a series inherits the registration form from the series
+- Each unique event/webinar created within the Series will create **its own** Marketo program
+
+#### Series Templates and Limitations
+
+- The only Series template created is currently in English: `Series Landing Page Template`
+- To recreate this template, use the "duplicate" feature in Edit Series menu
+**Note**: The form for the landing page is not set up at this time
+- Series templates are **NOT** available - only individual event/webinar templates are supported
+
+_Series Limitations_
+- Cannot add previously created events/webinars to a series - only newly created or duplicated events
+- Series **CANNOT** have a Primary Language set (function exists at Event/Webinar level)
+- Different events within your Series can be set to different Primary Languages
+
+#### Registration and Landing Page Strategy
+
+- Series can have their own Goldcast landing page for date/time selection. Use of these landing pages is currently limited while team investigates Bizible touchpoints integration
+- Recommended approach: Continue using Marketo or About.GitLab marketing landing pages until Goldcast and Bizible are correctly connected
+- Contact MktgOps to set up single form registration within Marketo for series
+
+#### Emails 
+
+- Registration confirmation and reminder emails come from individual events/webinars
+- It is possible for Series to send Registration confirmation and Waitlist emails
+- Staff emails are English only regardless of event Primary Language settings
+
+#### Marketo Integration for Series
+
+- Each event/webinar within a Series creates separate Marketo program
+- Series-level Marketo integration still under investigation
+- Follow standard Marketo integration process for each individual event
+
+#### Integration and Analytics Considerations
+
+_Current Status_
+- Series integrations with Marketo should be set up BEFORE adding events
+- Cross-series analytics and reporting capabilities available in Goldcast
+- Bizible Integration: More information to be added after Bizible touchpoints are successfully integrated with Goldcast
+
+_Best Practice_
+- Set up series integrations before adding new events to the series
+- Monitor individual event performance within series
+- Coordinate with MktgOps for complex series registration workflow
 
 ## Content Lab
 
 Content Lab is an AI-powered feature that allows users to generate creative assets based on the content from either our webcasts broadcast within Goldcast or videos loaded into the platform.
 
 ### Content
+
 Goldcast can generate several types of content, including:
 
 - [Video Clips](https://help.goldcast.io/en_US/repurpose-videos/23454045266331-how-to-convert-long-form-video-into-short-clips)
@@ -568,7 +629,8 @@ All generated content made within Content Lab can be exported for use outside of
 
 You can edit your video recordings within Content Lab without downloading and uploading recordings or using any other 3rd party tools for editing. In order to make any changes, you need to open your existing video or event recording, and navigate to the Recording tab on the left side.
 
-#### What you can do with your videos:
+#### What you can do with your videos
+
 1. Trim your video (Adjust the timeline markers to modify the start and end points of your video)
 2. Remove video segments (select the text and click the Delete button in the pop-up menu). You can easily restore the deleted segment by selecting the deleted portion in the transcript and clicking "Restore" in the pop-up menu.
 3. Add templates (more about [Templates](https://help.goldcast.io/video-editing/23461102108315-how-to-create-and-use-templates))
@@ -579,7 +641,8 @@ You can edit your video recordings within Content Lab without downloading and up
 8. Correct captions
 9. Hide in captions (This only hides words/text in the captions, but it isn't removed from the video)
 
-#### What else you can do with videos in Goldcast:
+#### What else you can do with videos in Goldcast
+
 - You can automatically chapterize your videos to segment long-form videos into well-defined sections. You can manually create new chapters, delete AI-generated chapters, or rename them.
 - You can delete dead space (any part of a recording where there is silence, no movement, or irrelevant content) from your recordings.
 - Goldcast supports video transcription and editing for French, German, Spanish, Italian, Portuguese, and Dutch languages. Please note that videos must be recorded or uploaded in one of the languages above.
