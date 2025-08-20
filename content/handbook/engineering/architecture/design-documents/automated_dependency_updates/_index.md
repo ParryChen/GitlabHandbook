@@ -32,14 +32,16 @@ aims to free up user time by automating this often manually done process.
 
 ## Motivation
 
-Existing dependency management tools like [Renovate] and [dependabot-core]
-can automate the process of checking for updates and can also create merge
-requests with the updates found. They however suffer from some limitations:
+Existing dependency management tools like
+[Renovate](https://docs.renovatebot.com/) and
+[dependabot-core](https://github.com/dependabot/dependabot-core#) can automate
+the process of checking for updates and can also create merge requests with the
+updates found. They however suffer from some limitations:
 
 - Installation can be difficult to scale up [^1]
 - Users are required to manage the required access tokens which adds
   configuration overhead
-- They often run abitrary code which requires additional security controls [^2] [^3]
+- They often run arbitrary code which requires additional security controls [^2] [^3]
 - The dependency updates proposed by the tools lack critical context,
   such as whether they address a vulnerability—and if so,
   what the severity of that vulnerability is.
@@ -52,7 +54,7 @@ requests with the updates found. They however suffer from some limitations:
 
 ### Non-Goals
 
-- Custom dependency managers like the ones supported by [Renovate]
+- Custom dependency managers like the ones supported by Renovate
 - Automated MR creation for **breaking** dependency updates
 - Updating anything other than language dependencies
 
@@ -72,7 +74,7 @@ compared with the pros and cons of alternatives.
 Dependency management is inherently a complex problem space. While it's possible
 to build a completely greenfield solution, it's a much more efficient option to
 use an off the shelf tool that's been heavily used, and proven to work well. To
-that effect, we've chosen to use the [dependabot-core] library to power our
+that effect, we've chosen to use the dependabot-core library to power our
 automated dependency updates. The following pros and cons were considered while
 evaluating this library as an option.
 
@@ -91,19 +93,22 @@ evaluating this library as an option.
   registries
 - Only allows indirect dependency updates for projects that have a lock file
 
-Despite some drawbacks, [dependabot-core] provides substantial benefits, and
+Despite some drawbacks, dependabot-core provides substantial benefits, and
 allows us to deliver a solution that works for a wide percentage of our users.
-Therefore, we'll be using [dependabot-core] in our automated dependency updates
+Therefore, we'll be using dependabot-core in our automated dependency updates
 feature.
 
 ## Design and implementation details
 
 At a high level, the system will interact with the following components.
 
-- **IngestCvsSliceService**: This [service][ingest cvs slice service] creates
-  [Continuous Vulnerability Scanning] vulnerabilities. When a scan completes, it
-  will forward vulnerable components for further analysis. Any vulnerable
-  components that can be updated will be queued to do so.
+- **IngestCvsSliceService**: This
+  [service](https://gitlab.com/gitlab-org/gitlab/blob/e4102ebc0e751446b73628c4a0161e5a4dcad504/ee/app/services/security/ingestion/ingest_cvs_slice_service.rb#L5)
+  creates
+  [Continuous Vulnerability Scanning](https://docs.gitlab.com/user/application_security/continuous_vulnerability_scanning/)
+  vulnerabilities. When a scan completes, it will forward vulnerable components
+  for further analysis. Any vulnerable components that can be updated will be
+  queued to do so.
 - **UpdateDependencyService**: This new service will be responsible for creating
   a new pipeline that will **only** run the dependency update job. Apart from
   turning the feature on, no further user configuration will be required.
@@ -156,10 +161,10 @@ dependency updates.
 The CI/CD job will have access to an account that will be able to read the
 repository, and will only be able to write to the set of dependency update
 related branches. Additionally, the job will not have any package registry
-tokens set, and will instead access registries via a hardened proxy service.
+tokens set, and will instead access registries through a hardened proxy service.
 
-Since the CI/CD job will be unable to create merge requests via the API, a
-separate account will be used to create the merge requests via the
+Since the CI/CD job will be unable to create merge requests through the API, a
+separate account will be used to create the merge requests with the
 `DependencyManagement::CreateMergeRequestService` class. This class will only
 open new merge requests from the branches created by the dependabot-core job.
 It will not be able to do anything outside of these preconfigured tasks.
@@ -168,7 +173,7 @@ It will not be able to do anything outside of these preconfigured tasks.
 
 Careful consideration should be given to the module name used for this
 feature set. While possible, it's not an easy task to change it later on. For
-example, Sidekiq workers require [at least 3 milestones][sidekiq worker migrations]
+example, Sidekiq workers require [at least 3 milestones](https://docs.gitlab.com/development/sidekiq/compatibility_across_updates/#removing-worker-classes)
 before they can be removed.
 
 To that effect, it's proposed that the `DependencyManagement` module is used for
@@ -216,22 +221,27 @@ some advantages.
 **Cons**:
 
 - Requires a large amount of work to support the same ecosystems of existing
-  tools like [Renovate] or [dependabot-core].
+  tools like Renovate or dependabot-core.
 
-[^1]: For example, Renovate requires a [global access or an allow list](https://docs.renovatebot.com/getting-started/installing-onboarding/#repository-installation).
-[^2]: Renovate may execute [arbitrary code](https://docs.renovatebot.com/security-and-permissions/#execution-of-code),
+[^1]:
+    For example, Renovate requires a
+    [global access or an allow list](https://docs.renovatebot.com/getting-started/installing-onboarding/#repository-installation).
+
+[^2]:
+    Renovate may execute
+    [arbitrary code](https://docs.renovatebot.com/security-and-permissions/#execution-of-code),
     and often recommends using an allow list of user commands.
-[^3]: dependabot-core may execute [arbitrary code](https://github.com/dependabot/dependabot-core#private-registry-credential-management)
-    and requires the user to configure the job to run in isolation from access tokens for added security.
-[^4]: Language dependencies are programming language dependencies managed by a
+
+[^3]:
+    dependabot-core may execute
+    [arbitrary code](https://github.com/dependabot/dependabot-core#private-registry-credential-management)
+    and requires the user to configure the job to run in isolation from access
+    tokens for added security.
+
+[^4]:
+    Language dependencies are programming language dependencies managed by a
     package manager. Examples include Bundler managed Ruby gems, Go modules,
     Rust crates, and many more.
-[^5]: For example, Python and PyEnv are required to run
-    `dependabot-core/python`.
 
-[dependabot-core]: https://github.com/dependabot/dependabot-core#
-[ingest cvs slice service]: https://gitlab.com/gitlab-org/gitlab/blob/e4102ebc0e751446b73628c4a0161e5a4dcad504/ee/app/services/security/ingestion/ingest_cvs_slice_service.rb#L5
-[remote registry configuration]: https://docs.gitlab.com/user/packages/package_registry/dependency_proxy/#configure-the-remote-registry
-[Renovate]: https://docs.renovatebot.com/
-[Continuous Vulnerability Scanning]: https://docs.gitlab.com/user/application_security/continuous_vulnerability_scanning/
-[Sidekiq worker migrations]: https://docs.gitlab.com/development/sidekiq/compatibility_across_updates/#removing-worker-classes
+[^5]:
+    For example, Python and PyEnv are required to run `dependabot-core/python`.
