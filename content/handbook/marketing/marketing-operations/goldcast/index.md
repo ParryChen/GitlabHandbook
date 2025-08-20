@@ -75,10 +75,12 @@ Reference: To learn more about the finer details, read the Goldcast documentatio
 
 ### Session Management & Timing
 
-#### [Session Redirection Strategy](https://help.goldcast.io/program-agenda/18803068306459?from_search=181942475&swifty_search_highlight=redirectio/)
+#### Session Redirection Strategy
 
 - Automatic: Allows registrants in at event start, but doesn't force presenters on-stage immediately
 - Manual: Requires staff input to move attendees between sessions
+
+More about Session Redirection Strategy [here](https://help.goldcast.io/program-agenda/18803068306459?from_search=181942475&swifty_search_highlight=redirectio/). 
 
 The GitLab team has found the Automatic session redirection feature on multi-session Events can be slow, so it is best to familiarize how the feature works and if it would be better to use the manual setting at least an hour before the event starts (when this setting becomes locked).
 
@@ -423,12 +425,15 @@ From the Producer view during an event, you'll find key controls organized into 
 
 ### Content Controls 
 
+
 **A. Slides**
+
 - Producers and Speakers can control slides from this panel
 - `Speaker Mode` (shown below slides) displays speaker notes for presenters
 - Compatible with PowerPoint and Google Slides presentations
 
 **B. Videos**
+
 - Play pre-loaded videos from this menu
 - Video takes up full stage view for audience with timer display
 - Video audio takes priority over Speaker audio
@@ -436,12 +441,14 @@ From the Producer view during an event, you'll find key controls organized into 
 - Recordings automatically capture up to 30 minutes of content after session end time if speakers or content remain on stage
 
 **C. Screen Sharing**
+
 - Available to Speakers, Producers, and Coordinators
 - Stop Sharing button appears in bottom right corner when content is being shared
 
 ### Audience Interaction
 
 **D. Polls**
+
 - Activate pre-loaded polls using open/close buttons
 - Use share button to display results to audience
 - Only one poll can be live at a time - close previous poll before opening next one
@@ -451,18 +458,21 @@ From the Producer view during an event, you'll find key controls organized into 
 - Attendees can change their responses multiple times while poll remains open
 
 **E. Q&A**
+
 - If moderation is enabled, Backstage must approve questions before audience sees them
 - Backstage can ask anonymous questions when "Hide Names" is selected
 - Supports live video Q&A where attendees can be brought on-stage to ask questions directly
 - Questions can be assigned to specific speakers 
 
 **F. Overlay**
+
 - Take control of screen with written messages
 - Useful for announcements or emergency communications
 - When overlay is active, attendees can still hear stage audio - mute speakers if no audio desired
 - Remove overlay using Stop Sharing button or Stop Banner checkbox
 
 **G. Ticker**
+
 - Display message banners at bottom of screen
 - Note: Tickers do not appear in event recordings
 - Only organizers can publish tickers, not speakers
@@ -471,9 +481,11 @@ From the Producer view during an event, you'll find key controls organized into 
 ### Stage Management
 
 **H. Layout**
+
 - Change stage layout (available to Speakers, Producers, and Coordinators)
 
 **R. Stage Entry/Exit**
+
 - Speakers use this to enter `Go on Stage`  and leave the Stage `Leave Stage`
 - Also visible to Producers; not available to Coordinators
 - Attendees will NOT see speakers until the session goes live and speakers join the stage
@@ -482,20 +494,24 @@ From the Producer view during an event, you'll find key controls organized into 
 ### Audio/Visual Controls
 
 **J. Microphone Controls**
+
 - Click chevron icon next to mic control to change preferred microphone device
 - Goldcast displays pop-up warnings if speakers are speaking while muted
 
 **K. Webcam & Virtual Backgrounds**
+
 - Control camera and background settings
 - Click chevron icon next to camera control to change camera device
 
 **L. Stage Volume (Personal)**
+
 - Personal volume control for Stage audio
 - Does not affect audience or presenter volume
 - Click speaker icon for instant muting
 - Goldcast automatically mutes backstage volume when speakers join the stage
 
 **M. Backstage Volume (Personal)**
+
 - Personal volume control for Backstage audio
 - Click speaker icon for instant muting
 - Note: Attendees never hear the backstage feed - this is private communication only
@@ -503,25 +519,31 @@ From the Producer view during an event, you'll find key controls organized into 
 ### Interface & Communication
 
 **I. Backstage Toggle**
+
 - Use this toggle to increase the size of the audience view presented on your screen and minimize the Backstage information
 
 **O. Backstage Chat**
+
 - Text-based chat for Backstage staff to send alerts to Speakers. It’s a private chat, and attendees cannot see backstage chat.
 
 **P. Staff List**
+
 - View all staff in the event with green dot indicating who's online
 - Producers can manually move Speakers to Stage or mute them
 - Shows whether each staff member is currently on stage or backstage
 
 **Q. Audience Interaction Controls**
+
 - Tools for engaging with attendees: chat, messages, react with emojis and share GIFs (if enabled), you can share chats on stage directly 
 
 **S. Night Mode**
+
 - Toggle dark mode for Backstage interface, located at bottom left of backstage area (sun/moon icon)
 
 ### Information & Settings
 
 **N. Event Information Banner**
+
 - Shows live status, attendee count (if enabled), and wifi signal
 - Located prominently for quick reference
 - Status displays "Live", when the event is live
@@ -536,11 +558,13 @@ Note: Access more controls and settings by clicking your profile icon (or initia
 ### Best Practices & Recommendations
 
 _Pre-Event Preparation_
+
 - Join the event before scheduled time to get familiar with settings
 - Test microphone, camera, speaker, virtual backgrounds, and screen sharing during tech check
 - Set up polls, surveys, and Q&A moderation settings in advance
 
 _During the Event_
+
 - Join from a noise-free environment with a good headset for audio clarity
 - Ensure stable, fast internet connection
 - Be backstage at least 10 minutes before session start time
@@ -644,6 +668,7 @@ A Series in Goldcast acts as a method of grouping multiple events and webinars w
 - Series templates are **NOT** available - only individual event/webinar templates are supported
 
 _Series Limitations_
+
 - Cannot add previously created events/webinars to a series - only newly created or duplicated events
 - Series **CANNOT** have a Primary Language set (function exists at Event/Webinar level)
 - Different events within your Series can be set to different Primary Languages
@@ -669,11 +694,13 @@ _Series Limitations_
 #### Integration and Analytics Considerations
 
 _Current Status_
+
 - Series integrations with Marketo should be set up BEFORE adding events
 - Cross-series analytics and reporting capabilities available in Goldcast
 - Bizible Integration: More information to be added after Bizible touchpoints are successfully integrated with Goldcast
 
 _Best Practice_
+
 - Set up series integrations before adding new events to the series
 - Monitor individual event performance within series
 - Coordinate with MktgOps for complex series registration workflow
