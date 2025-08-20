@@ -156,32 +156,6 @@ Components pictured on diagram are as follows:
 
 Existing Repository X-Ray reports are included into code generation requests as shown in diagram at [code generation](#code-generation) paragraph.
 
-## Code Tasks
-
-A user can also use one of the predefined chat commands to suggest changes in the selected code.
-We currently support [refactoring](https://docs.gitlab.com/ee/user/gitlab_duo_chat/examples.html#refactor-code-in-the-ide),
-[explaining code](https://docs.gitlab.com/ee/user/gitlab_duo_chat/examples.html#explain-code-in-the-ide),
-and [writing tests](https://docs.gitlab.com/ee/user/gitlab_duo_chat/examples.html#write-tests-in-the-ide).
-These commands can be used in Duo Chat and also its response is displayed in Duo Chat window.
-
-```mermaid
-sequenceDiagram
-    participant USR as User
-    participant GLR as GitLab Rails
-    participant AIGW as AI Gateway
-    participant LLM as Large Language Model
-
-    Note over USR,LLM: GraphQL API
-    USR->>GLR: opens Duo Chat and sends `/refactor` messages with selected code
-    GLR->>USR: accepts the request and enques it
-    Note over USR,LLM: Asynchronous job
-    GLR->>AIGW: builds prompt and sends AI request
-    AIGW->>LLM: sends AI request
-    LLM->>AIGW: receives response
-    AIGW->>GLR: receives response
-    GLR->>USR: sends websocket message with response which is displayed in chat
-```
-
 ## API Reference
 
 For a complete overview of the Code Suggestion API Endpoints that are used
