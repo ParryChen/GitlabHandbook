@@ -3,7 +3,7 @@ title: GitLab Security Policies
 no_list: true
 ---
 
-This page serves as an index for all of the security policies and standards we have at GitLab, to aid in finding the ones which may be relevant to a particular issue. Topics are roughly grouped by their [NIST 800-53r5u1](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) categories, which are the two-letter abbreviations noted on each group.
+This page serves as an index for the security policies and standards we have at GitLab, to aid in finding the ones which may be relevant to a particular issue. Topics are roughly grouped by their [NIST 800-53r5u1](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) categories, which are the two-letter abbreviations noted on each group.
 
 * Identity and Access Control (AC and IA)
   * [Access Management Policy](/handbook/security/security-and-technology-policies/access-management-policy/)
