@@ -51,7 +51,7 @@ This page serves as an index for the security policies and standards we have at 
   * [Software Development Lifecycle Policy](/handbook/security/security-and-technology-policies/software-development-lifecycle-policy/)
   * [Software Development Lifecycle](/handbook/security/standards/software-development-lifecycle-standard/)
   * [Penetration Testing Policy](/handbook/security/security-and-technology-policies/penetration-testing-policy/)
-  * [Security and Technology Policies Management](https://handbook.gitlab.com/handbook/security/security-and-technology-policies/security-and-technology-policies-management/)
+  * [Security and Technology Policies Management](handbook/security/security-and-technology-policies/security-and-technology-policies-management/)
   * [(Internal) Security Standards for the Use of AI at GitLab](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai_security_standards/)
   * [(Internal) Change Management Standard](https://internal.gitlab.com/handbook/security/standards/change-management-standard/)
   * [(Internal) Penetration Testing Standard](https://internal.gitlab.com/handbook/security/standards/penetration-testing-standard/)
