@@ -29,7 +29,7 @@ targeting a versioned stable branch (`X-Y-stable-ee`) .
   - Fetch the latest security changes `git fetch security`
   - List available security branches (optional) `git branch -r | grep PATCH_BRANCH_NAME`
   - Check out the specific MR branch `git checkout PATCH_BRANCH_NAME`
-4. Restart GDK and now the GDK should be running with the security fix.
+4. Restart the GDK with `gdk restart` and now the GDK should be running with the security fix.
 
 **Note**: Switching branches could lead to GDK issue:
 
