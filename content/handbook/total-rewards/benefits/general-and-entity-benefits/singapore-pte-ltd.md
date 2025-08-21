@@ -11,7 +11,7 @@ GitLab Singapore team members are enrolled in comprehensive medical insurance be
 
 <details markdown="1">
 
-<summary>**Key Features**</summary>
+<summary>Key Features</summary>
 
 - **Hospital and Surgical** - Coverage for inpatient procedures and hospital stays
 - **Major Medical** - Protection for significant medical expenses
@@ -24,7 +24,7 @@ GitLab Singapore team members are enrolled in comprehensive medical insurance be
 
 <details markdown="1">
 
-<summary>**How to Access Specialist Care**</summary>
+<summary>How to Access Specialist Care</summary>
 
 **Step 1:** Check if your specialist is in the IHP Panel Clinics Directory via the [IHP Mobile App or Portal](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view)
 
@@ -37,7 +37,7 @@ GitLab Singapore team members are enrolled in comprehensive medical insurance be
 
 <details markdown="1">
 
-<summary>**IHP Portal - Your benefits hub**</summary>
+<summary>. IHP Portal - Your benefits hub**</summary>
 
 Access the IHP Portal to:
 
@@ -50,13 +50,13 @@ Access the IHP Portal to:
 - Shop the I-Health Palace marketplace
 - Find helpful resources
 
-</details>
 
 **Getting Started:** See the [IHP Portal and Mobile Guide](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view?usp=sharing) for registration instructions and mobile app setup.
+</details>
 
 <details markdown="1">
 
-<summary>**How to Report a Claim**</summary>
+<summary>How to Report a Claim</summary>
 
 Willis Towers Watson (WTW) serves as GitLab's benefits broker and is here to help with any questions or claims issues.
 
@@ -66,7 +66,7 @@ Willis Towers Watson (WTW) serves as GitLab's benefits broker and is here to hel
 
 <details markdown="1">
 
-<summary>**How to Enroll**</summary>
+<summary>How to Enroll</summary>
 
 **New Team Members:** You'll receive a Singapore Benefits Onboarding Form during your first week. Once completed, our Total Rewards team works with Willis Towers Watson to enroll you in all group plans. Expect underwriting forms from WTW within your first month.
 
@@ -82,7 +82,7 @@ Willis Towers Watson (WTW) serves as GitLab's benefits broker and is here to hel
 
 <details markdown="1">
 
-<summary>**Resources**</summary>
+<summary>Resources</summary>
 
 - [GitLab Singapore Benefit Overview](https://drive.google.com/file/d/1btQKyv4v1PEk1YKiCwqdDFoqhF6zPiT8/view?usp=sharing) (Details on slides 10-36, claims procedures on slide 49)
 - [Benefits Webinar Recording](https://www.google.com/url?q=https://drive.google.com/file/d/16DAmm9C8slL3xrYwgyOL1I-ofPeQ_zRY/view?usp%3Dsharing&sa=D&source=calendar&ust=1756166393281605&usg=AOvVaw27QRyaekjJHqQtS-cezAJk) (Aug 13 2025)
@@ -95,7 +95,7 @@ GitLab provides all Singapore team members with an annual Executive Health Scree
 
 <details markdown="1">
 
-<summary>**What's Included**</summary>
+<summary>What's Included</summary>
 
 - Executive Health Screening at any Fullerton Health location in Singapore
 - Direct billing to GitLab (not CPF payable)
@@ -106,7 +106,7 @@ GitLab provides all Singapore team members with an annual Executive Health Scree
 
 <details markdown="1">
 
-<summary>**How to Book Your Screening**</summary>
+<summary>How to Book Your Screening</summary>
 
 1. Visit the [Fullerton Health Website](https://bookappt.fullertonhealth.com/#/login)
 2. Click "Sign Up" and complete your information
@@ -117,7 +117,7 @@ GitLab provides all Singapore team members with an annual Executive Health Scree
 
 <details markdown="1">
 
-<summary>**Contact Information**</summary>
+<summary>Contact Information</summary>
 
 Contact Fullerton Health at [ehs@fullertonhealth.com](mailto:ehs@fullertonhealth.com) or +65 6333 3636 (Option 3)
 
