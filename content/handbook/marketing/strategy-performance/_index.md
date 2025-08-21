@@ -28,6 +28,7 @@ Marketing Analytics supports the entire Marketing team to develop and execute a 
 ## <i id="biz-tech-icons" class="far fa-paper-plane"></i>How to Communicate with Us
 
 **Slack channels**
+
 We can be reached via our own [#mktg-analytics](https://gitlab.slack.com/archives/C01HTAYQBM5) channel, although we also monitor the general [#marketing](https://gitlab.slack.com/archives/C0AKZRSQ5) channel and [#mktgops](https://gitlab.slack.com/archives/mktgops). We attempt to [avoid direct messages](/handbook/communication/#avoid-direct-messages) where possible as it discourages collaboration.
 
 ## <i id="biz-tech-icons" class="far fa-life-ring"></i>How to Get Help
@@ -138,7 +139,7 @@ If there are handbook updates that need to be made as a result of work done in a
 
 ### Focus Fridays
 
-The Marketing Analytics team has continued our experiment with MOps on 2020-04-20 to commit to no internal meetings one day of the week. Now the entire Marketing team has moved to [Focus Fridays](/handbook/communication/#focus-fridays). Please try not to schedule meetings for team members on Fridays, so they can devote time for deep work in milestone-related issues.
+The Marketing Analytics team has continued our experiment with MOps on 2020-04-20 to commit to no internal meetings one day of the week. Now the entire Marketing team has moved to Focus Fridays. Please try not to schedule meetings for team members on Fridays, so they can devote time for deep work in milestone-related issues.
 
 ### Operational Timeline of Changes
 
@@ -186,12 +187,14 @@ If you are working with a contractor or consultant that requires access to one o
 As is typical of any marketing organization, we often look at our Campaigns to see how they are doing. The [Campaigns and Programs Page](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaigns) shows all of the campaign types, their progression statuses and cost tracking.
 
 ## Initial Source
+
 Similarly, we are interested in the`Initial Source` of a given prospect. It is the first "known" touch attribution or when a website visitor becomes a known name in our database. The list of currently supported values for `initial source` can be found on the [Mktg Ops page](/handbook/marketing/marketing-operations/#initial-source).
 
-#### Lead and Contact Statuses
+### Lead and Contact Statuses
+
 The Lead & Contact objects in Salesforce have unified statuses with [set definitions](/handbook/marketing/marketing-operations/#lead-and-contact-statuses).
 
-# Touchpoints & Attribution
+## Touchpoints & Attribution
 
 We use Adobe Marketo Measure (Bizible) for marketing attribution and tracking times when there is engagement with our prospects. The [Adobe Marketo Measure handbook page](/handbook/marketing/marketing-operations/bizible/) has more details.
 
