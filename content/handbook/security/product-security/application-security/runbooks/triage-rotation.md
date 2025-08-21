@@ -63,6 +63,8 @@ Team members remain responsible for their own assigned reports.
 
 ### Triage SLA policies
 
+Without clear SLA targets, requesters don't know when to expect a response, and the AppSec team lacks visibility into which requests are becoming urgent. This results in inefficient communication patterns, duplicate follow-ups, and difficulty prioritizing work based on how long requests have been waiting. Establishing formal SLAs creates transparency for both requesters and the AppSec team, reduces ad-hoc interruptions, and ensures timely responses while providing clear escalation paths when needed.
+
 #### SLA Targets
 
 | Resource Type | Response SLA | Resolution SLA |
@@ -82,8 +84,8 @@ When someone pings AppSec (`@gitlab-com/gl-security/product-security/appsec` or 
 
 **SLA tracking timeline:**
 
-- **Day 2**: Bot adds `~AppSecResponseSLA::at-risk` label and posts a reminder
-- **Day 3**: Bot adds `~AppSecResponseSLA::near-breach` label with urgent notification
+- **Day 2**: Bot adds `~AppSecResponseSLA::at-risk` warning label and posts a reminder
+- **Day 3**: Bot adds `~AppSecResponseSLA::near-breach` warning label with urgent notification
 - **Day 4**: Bot adds `~AppSecResponseSLA::breached` label and escalates to leadership
 - **Weekly**: Bot posts reminders every 7 days after breach
 
@@ -108,18 +110,21 @@ When someone pings AppSec in a merge request:
 ##### Response SLA (2 business days)
 
 **Timeline:**
-- **Day 1**: Bot adds `~AppSecResponseSLA::near-breach` label
-- **Day 2**: Bot adds `~AppSecResponseSLA::breached` label and escalates to leadership
+
+- **Day 1**: Bot adds `~AppSecResponseSLA::near-breach` warning label
+- **Day 2**: Bot adds `~AppSecResponseSLA::breached` warning label and escalates to leadership
 - **Weekly**: Bot posts reminders every 7 days after breach
 
 **How to meet the Response SLA:**
 
 Apply one of these workflow labels within 2 business days:
+
 - `~AppSecWorkflow::planned` - if you've reviewed and scheduled it for later
 - `~AppSecWorkflow::in-progress` - if you're actively reviewing
 - `~AppSecWorkflow::complete` - if review is already done
 
 Once you apply any of these labels:
+
 - The bot stops the response SLA timer
 - The bot adds `~AppSecResponseSLA::completed-within-sla` (if not breached)
 - For `planned` or `in-progress` labels, the resolution SLA timer begins
@@ -127,8 +132,9 @@ Once you apply any of these labels:
 ##### Resolution SLA (5 business days from when work begins)
 
 **Timeline (starts when `planned` or `in-progress` is applied):**
-- **Day 1**: Bot adds `~AppSecResolutionSLA::at-risk` label
-- **Day 2**: Bot adds `~AppSecResolutionSLA::near-breach` label with urgent notification
+
+- **Day 1**: Bot adds `~AppSecResolutionSLA::at-risk` warning label
+- **Day 2**: Bot adds `~AppSecResolutionSLA::near-breach` warning label with urgent notification
 - **Day 5**: Bot adds `~AppSecResolutionSLA::breached` label and escalates to leadership
 - **Weekly**: Bot posts reminders every 7 days after breach
 
@@ -137,9 +143,10 @@ Once you apply any of these labels:
 Complete your review and apply `~AppSecWorkflow::complete` within 5 business days of starting work.
 
 Once you apply the complete label:
+
 - The bot stops the resolution SLA timer
 - The bot adds `~AppSecResolutionSLA::completed-within-sla` (if not breached)
-- All warning labels are removed
+- All warning labels (`at-risk`, `near-breach`) are removed
 
 **Important notes:**
 
