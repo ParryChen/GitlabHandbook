@@ -28,18 +28,16 @@ description: >-
 Forums are scheduled every two weeks. They are 60 minutes long to allow up to three team members to share for 15 minutes, plus 5 minutes of discussion time with the attendees.
 
 - To be inclusive of our distributed team, we alternate the meeting start time every other occurrence to be either Americas/LAC/EMEA friendly or APAC friendly.
-- Each forum is hosted by a Product Design Manager.
-  - Due to time zone restrictions for managers, the APAC UX Forum is hosted by another Product Designer, Technical Writer or UX researcher.
 - Product Designers are assigned dates based on a randomly generated rotation:
   - We ensure each designer has the opportunity to share twice a year.
   - Gaps are left throughout the schedule for additional speakers.
-- Anyone can sign up to share and discuss their work. Coordinate with the host to claim an available slot.
+- Anyone can sign up to share and discuss their work. Coordinate with other speakers to claim an available slot.
 - Each person who shares is expected to fill out the agenda (attached to the meeting invite) for that week prior to speaking.
-- It is the responsibility of the host to know when they are scheduled to host and the responsibility of the speaker to know when they are scheduled to share. To help, a Slack reminder has been set up in the `#ux` channel to review the schedule.
+- Each person who shares is responsible for recording their own session and uploading to GitLab Unfiltered.
 
 If a speaker can't share on their assigned date, it's their responsibility to make a trade. To make a trade:
 
-- Announce in the `#ux` channel and during the UX weekly call that you'd like to trade.
+- Announce in the `#ux` channel that you'd like to trade.
 - After you identify a trade, make an MR to update the schedule.
 - Ask your Product Design Manager to review and merge.
 
@@ -50,7 +48,7 @@ If a speaker can't share on their assigned date, it's their responsibility to ma
 ## Sharing your work
 
 You have up to 15 minutes to share some of your work.
-If you need more time to share and discuss a complex topic, ask the host about having fewer people speak at that forum.
+If you need more time to share and discuss a complex topic, coordinate with other speakers on your date to see if fewer people can speak at that forum.
 
 Preparation for a forum should be minimal.
 You should come prepared with just enough to tell a story and ellicit feedback from the audience.
@@ -83,7 +81,6 @@ Examples of minimal forums:
 ### Preparation
 
 - Prior to the UX Forum, add your specific topic to the meeting agenda.
-- If this is an APAC forum and there is no host yet, consider [hosting](#hosting).
 - Provide context for the problem:
   - The scope of the problem
   - Why was/is it important to solve?
@@ -119,10 +116,6 @@ Examples of minimal forums:
 
 For more tips, see the [communication handbook page](/handbook/communication/#presentations).
 
-## Hosting
-
-Product Design Managers take turns hosting the UX Forum. Managers can use the [UX Forum issue template](https://gitlab.com/gitlab-org/gitlab-design/-/issues/new?issuable_template=UX%20Forum) to create a tracking issue for their hosting date. See [how to use templates](https://docs.gitlab.com/user/project/description_templates/#use-the-templates).
-
 ### Recording the sessions
 
 To limit the amount of post-UX Forum editing, please start and stop (not pause) the recording after each topic. This will ensure that each topic saves as an individual clip, which is much faster to edit than a 1-hour clip. Choose "record to computer" each time you record.
@@ -135,21 +128,20 @@ Otherwise:
 
 1. Locate the video clips on your computer.
 1. Name the videos with "UX Forum" + the title of the topic.
-1. Check with speakers to make sure the video is appropriate for the public (no customer names).
+1. Each speaker assesses if the recording is appropriate for the public (no customer names).
 1. Upload the videos to [GitLab Unfiltered](https://m.youtube.com/playlist?list=PL05JrBw4t0Kq89nFXtkVviaIfYQPptwJz).
 1. Add the videos to the [UX Forum playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0Kq89nFXtkVviaIfYQPptwJz), and the [UX Team playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KqkW0oPW3n0HqVgKcONVnO5).
 1. Set the visibility to Public.
    1. NOTE: If the video content contains items that are un[SAFE](/handbook/legal/safe-framework/) mark the video as Private.
-1. Share the YouTube links in `#ux` and `#product` Slack channels with a brief description of each topic.
-   1. Add the same update to the Engineering Week-In-Review document. The document is available in the description of our internal [`engineering-fyi` Slack channel](https://gitlab.slack.com/archives/CJWA4E9UG).
 
 #### Helpful tips
 
-- If you cannot find the videos in your Zoom account, reach out to the calendar event owner, as it probably uploaded to their account.
+- Product Design Managers can keep an eye on when their reports are presenting to remind them.
+- Recorded videos can be found through your Zoom account.
 - In iMovie, you can upload a video straight to YouTube, as long as it's under 15 minutes long. But you still have to go to YouTube to select the playlist.
 - You can pick a better thumbnail and edit other settings after uploading by going to the [Uploads page](https://studio.youtube.com/channel/UCMtZ0sc1HHNtGGWZFDRTh5A/videos/upload) and selecting your video.
 - [More about using YouTube](/handbook/marketing/marketing-operations/youtube/).
 
 ### Updating the schedule
 
-After the sessions are over, update the [UX Forum schedule](https://gitlab.com/-/ide/project/gitlab-com/content-sites/handbook/edit/main/-/assets/includes/product/ux-forum-schedule.md).
+After the sessions are over, one of the speakers should update the [UX Forum schedule](https://gitlab.com/-/ide/project/gitlab-com/content-sites/handbook/edit/main/-/assets/includes/product/ux-forum-schedule.md).
