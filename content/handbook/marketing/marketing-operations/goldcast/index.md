@@ -840,6 +840,9 @@ A Series in Goldcast acts as a method of grouping multiple events and webinars w
 
 1. In  Goldcast Studio, click the `+` icon in the top right
 2. Select `New Series`
+
+![Goldcast New Series](/images/marketing/marketing-operations/goldcast/goldcast_newseries.png)
+
 3. Name your Series and provide description
 4. Click `Create`
 5. Assign to GitLab Inc Team Workspace
