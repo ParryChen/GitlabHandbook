@@ -497,6 +497,12 @@ Before releasing an analyzer with a newer version of its upstream scanner, we mu
 
 Before releasing an analyzer with a newer version of its upstream scanner, we must ensure its license has not changed or is still compatible with [our policy](/handbook/engineering/open-source/#acceptable-licenses).
 
+## Infrastructure
+
+To test FIPS variants of the images, we host our own runner instances.
+You can find these by filtering the [VM instances](https://console.cloud.google.com/compute/overview?invt=Ab6F3g&project=group-secure-a89fe7).
+for `sca-fips-runner-`. If you need to provision a new runner, use the [provisioning script]() along with the included directions.
+
 ## Monitoring
 
 - [Stage Group dashboard on Grafana](https://dashboards.gitlab.net/d/stage-groups-composition_analysis/stage-groups-group-dashboard-secure-composition-analysis?orgId=1)
