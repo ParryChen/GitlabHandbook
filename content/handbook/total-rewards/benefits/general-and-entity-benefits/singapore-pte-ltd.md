@@ -3,14 +3,12 @@ title: "GitLab Singapore Pte Ltd"
 description: "Discover GitLab's benefits for team members in Singapore"
 ---
 
-# We've Got You Covered
+## We've Got You Covered
 
 **Clear benefits, real support**
 
 At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
-In addition to the local benefits listed below, all Singapore team members have access to the [company-wide benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
-
-
+In addition to the local benefits listed below, all Singapore team members have access to the [company-wide benefits](/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
 
 ## Medical
 
@@ -56,7 +54,6 @@ Access the IHP Portal to:
 - Access the member hotline
 - Shop the I-Health Palace marketplace
 - Find helpful resources
-
 
 **Getting Started:** See the [IHP Portal and Mobile Guide](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view?usp=sharing) for registration instructions and mobile app setup.
 </details>
