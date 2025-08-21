@@ -7,7 +7,8 @@ This information will help you understand KCS and its benefits to GitLab.
 
 **What is KCS>**
 - KCS is a methodology that transforms how organizations capture, create and leverage Knowledge
-- KCS is a methodology used by customer support teams to improve efficiency, consistency, and quality in handling customer inquiries. It focuses on creating and maintaining a knowledge base to support both customers and support agents
+- KCS is a methodology used by customer support teams to improve efficiency, consistency, and quality in handling customer inquiries.
+- KCS focuses on creating and maintaining a knowledge base to support both customers and support agents
 - KCS Is a framework that integrates knowledge creation and management directly into the workflow (Service and Support).
 - KCS Is a proactive approach. Knowledge is an asset that can be continuously updated and shared.
 
@@ -26,4 +27,4 @@ Our Goal is to not only create efficiencies with knowledge and KCS but to help o
 ### Content and Links for KCS
 
 - [Consortium for Service Innovation](https://www.serviceinnovation.org/kcs/) 
-- [Knowledge and KCS Slides](https://docs.google.com/presentation/d/1c0KH0clLx0fCLlfTWKzfue1kzM9LHvcWfu4xe_IXHL4/edit?slide=id.g3453c08cbfa_0_817#slide=id.g3453c08cbfa_0_817) 
+- [Knowledge and KCS Slides](https://docs.google.com/presentation/d/1c0KH0clLx0fCLlfTWKzfue1kzM9LHvcWfu4xe_IXHL4/edit?slide=id.g3453c08cbfa_0_817#slide=id.g3453c08cbfa_0_817)
