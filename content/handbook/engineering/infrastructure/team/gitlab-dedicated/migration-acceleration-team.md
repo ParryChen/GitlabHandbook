@@ -7,6 +7,7 @@ title: Migration Acceleration Team
 Partner with customers and engineering to deliver seamless, fast, and reliable migrations. The team executes and improves processes to eliminate uncertainty and ensures readiness for cutover in Geo-based Dedicated migrations.
 
 ### Priorities
+
 * Deliver a Delivery Kit that includes the documentation, templates, talk-tracks and tooling to enable customers to self-serve Geo Dedicated migrations
 * Own the piloting and execution of this Delivery Kit on upcoming Geo migrations
 * Continue to refine the process
