@@ -19,17 +19,17 @@ targeting a versioned stable branch (`X-Y-stable-ee`) .
 ## Validating security fix using local GDK
 
 1. Install GDK using GitLab Security project(`https://gitlab.com/gitlab-org/security/gitlab`), by following the [Install GDK using alternative projects](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/install_alternatives.md#install-gdk-using-alternative-projects) steps and make sure it is running without issues.
-2. Go to the Merge Request with the security fix to identify the branch name (branch name can be spotted under the MR title e.g `User1` requested to merge `security-fix-branch` into `target-branch`).
-3. In the terminal navigate to `gitlab-development-kit/gitlab` folder and switch to the branch with security fix to pull the code changes into `gitlab` directory.
-4. If you haven't already, add the security repository as a remote:
+1. Go to the Merge Request with the security fix to identify the branch name (branch name can be spotted under the MR title e.g `User1` requested to merge `security-fix-branch` into `target-branch`).
+1. In the terminal navigate to `gitlab-development-kit/gitlab` folder and switch to the branch with security fix to pull the code changes into `gitlab` directory.
+1. If you haven't already, add the security repository as a remote:
 `git remote add security git@gitlab.com:gitlab-org/security/gitlab.git git fetch security`
-5. Verify access (Should show both origin and security remotes):
+1. Verify access (Should show both origin and security remotes):
 `git remote -v` 
-6. Switch to Security Branch:
-  - Fetch the latest security changes `git fetch security`
-  - List available security branches (optional) `git branch -r | grep PATCH_BRANCH_NAME`
-  - Check out the specific MR branch `git checkout PATCH_BRANCH_NAME`
-4. Restart the GDK with `gdk restart` and now the GDK should be running with the security fix.
+1. Switch to Security Branch:
+     - Fetch the latest security changes `git fetch security`
+     - List available security branches (optional) `git branch -r | grep PATCH_BRANCH_NAME`
+     - Check out the specific MR branch `git checkout PATCH_BRANCH_NAME`
+1. Restart the GDK with `gdk restart` and now the GDK should be running with the security fix.
 
 **Note**: Switching branches could lead to GDK issue:
 
