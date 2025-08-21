@@ -45,7 +45,7 @@ See the following page for information specifically pertaining to [Marketing Ana
 
 As part of our work, we publish self-service dashboards for team members to understand campaign performance and key marketing KPIs. Our [dashboard page](dashboards) lists our currently supported dashboards and our framework for publishing a new dashboard.
 
-Our team supports building dashboards and reporting based on GitLab's [Enterprise Data Warehouse](/handbook/business-technology/data-team/platform/edw/) (EDW). This includes building SoT Tableau Dashboards, Ad-Hoc Reports in Snowflake & Tableau, and reporting in Ad-Hoc investigations in Google Sheets with data from the EDW. We do not support building SoT or Campaigns based dashboards in Salesforce.
+Our team supports building dashboards and reporting based on GitLab's [Enterprise Data Warehouse](/handbook/enterprise-data/platform/#data-warehouse) (EDW). This includes building SoT Tableau Dashboards, Ad-Hoc Reports in Snowflake & Tableau, and reporting in Ad-Hoc investigations in Google Sheets with data from the EDW. We do not support building SoT or Campaigns based dashboards in Salesforce.
 
 ## <i id="biz-tech-icons" class="fas fa-tasks"></i>How We Work
 
