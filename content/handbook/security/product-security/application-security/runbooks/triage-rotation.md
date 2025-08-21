@@ -133,8 +133,8 @@ Once you apply any of these labels:
 
 **Timeline (starts when `planned` or `in-progress` is applied):**
 
-- **Day 1**: Bot adds `~AppSecResolutionSLA::at-risk` warning label
-- **Day 2**: Bot adds `~AppSecResolutionSLA::near-breach` warning label with urgent notification
+- **Day 3**: Bot adds `~AppSecResolutionSLA::at-risk` warning label
+- **Day 4**: Bot adds `~AppSecResolutionSLA::near-breach` warning label with urgent notification
 - **Day 5**: Bot adds `~AppSecResolutionSLA::breached` label and escalates to leadership
 - **Weekly**: Bot posts reminders every 7 days after breach
 
