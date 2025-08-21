@@ -37,7 +37,7 @@ GitLab Singapore team members are enrolled in comprehensive medical insurance be
 
 <details markdown="1">
 
-<summary>. IHP Portal - Your benefits hub**</summary>
+<summary>IHP Portal - Your benefits hub</summary>
 
 Access the IHP Portal to:
 
