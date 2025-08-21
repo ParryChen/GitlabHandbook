@@ -41,7 +41,7 @@ graph TD
 
 The following people are members of the API group:
 
-{{< team-by-manager-slug manager="amyphillips" team="(.*)API Team" >}}
+{{< team-by-manager-slug manager="amyphillips" team="DevEx API(.*)" >}}
 
 The following people are members of the [Development Analytics group](development-analytics):
 
