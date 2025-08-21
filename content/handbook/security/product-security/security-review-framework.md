@@ -43,13 +43,13 @@ section.
 ```mermaid
 flowchart TD
 
-    A[Product team requests a feature review] -->B[Product team adds label SecurityReview:Requested on a feature issue/epic/mr]
-    B --> C[ProdSec automation adds Initial Triage Questions in the feature issue and adds label initial-triage:pending-answers]
+    A[Product team requests a feature review] -->B[Product team adds a `SecurityReview:Requested` on a feature issue/epic/mr]
+    B --> C[ProdSec automation adds Initial Triage Questions in the feature issue and adds label `initial-triage:pending-answers`]
     C --> D[Product team fills the Initial Triage questions and removes pending label]
     D --> F{Team Routing logic}
-    F --> |SD&D| G[ProdSec automation adds Risk Dimensions questionnaire]
+    F --> |SD&D| G[ProdSec automation adds Risk Dimensions questionnaire']
     F --> |InfraSec| G[ProdSec automation adds Risk Dimensions questionnaire]
-    F --> |InfraSec + SD&D | G[ProdSec automation adds corresponding Risk Dimensions questionnaire and label risk-dimension:pending-answers]
+    F --> |InfraSec + SD&D | G[ProdSec automation adds corresponding Risk Dimensions questionnaire and label `risk-dimension:pending-answers`]
     G --> I[Product team fills Risk Dimensions questionnaire and remove pending labels]
     I --> J{Risk scoring}
     J --> |Critical Risk| K[Security review request created in ProdSec Ingestion Queue]
@@ -181,7 +181,7 @@ After identifying which team(s) need to be engaged, each engaged team conducts t
 
 **Note:** Launch tier is different from GitLab tiers (Free/Premium/Ultimate). Launch tier indicates what kind of events/announcements will be accompanied
 with the feature launch. Definitions can be found in
-[this Google Sheet](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20)(Internal).`Tier 3` is considered as the default launch tier.
+[this Google Sheet](https://docs.google.com/spreadsheets/d/1Pis-VRUYTlitNjoKmDKNQMIf-4bWBo5XjPyWOYo0R54/edit?gid=838006198#gid=838006198&range=B20)(Internal).
 
 **Note:** A combination of `~"group::[group-name]"`, `~"severity::1/2/3"` and `~"bug::vulnerability"` labels can be used to search in
 project's issue tracker to identify this.
@@ -222,7 +222,7 @@ project's issue tracker to identify this.
 * 3: Tier 0
 * 2: Tier 1
 * 1: Tier 2
-* 0: Tier 3
+* 0: Tier 3 (Default)
 
 **Note:** Launch tier is different from GitLab tiers (Free/Premium/Ultimate). Launch tier indicates what kind of events/announcements will be
 accompanied with the feature launch. Definitions can be found in
