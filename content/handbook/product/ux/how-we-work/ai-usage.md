@@ -3,7 +3,7 @@ title: "AI usage in UX"
 description: "How the UX department should use AI in their work. Learn when to use AI, best practices, what to avoid, and how to keep users at the center while using AI as a helper."
 ---
 
-This page shows the UX deparment how to **use AI in their work**.
+This page shows the UX department how to **use AI in their work**.
 It adds to our general AI guidance.
 If you want to know how to **work on AI experiences**, see [this list of resources](/handbook/product/ai/#design-and-ux-research-for-ai-features).
 
@@ -14,7 +14,7 @@ First, read the general guidance in our internal handbook:
 - [AI usage requirements and FAQs](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#usage-requirements-and-faqs)
 - [General purpose AI tool usage requirements](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/)
 
-The information on this page adds to that general guidance with advice for the UX deparment.
+The information on this page adds to that general guidance with advice for the UX department.
 
 ### About AI tools
 
