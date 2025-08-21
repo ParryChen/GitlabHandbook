@@ -21,8 +21,7 @@ When Support is required during the pre-sales cycle—for example, during a POV 
 
 For all other situations with existing customers, Solutions Architects should advise the customer to open a support ticket themselves.
 
-If a ticket later becomes a priority, the assigned Support Engineer can escalate it to the responsible backend engineering team through a (GitLab Request for Help)[https://gitlab.com/gitlab-com/request-for-help/] (RFH) issue. In exceptional circumstances such as a blocker that could prevent closing business, Solutions Architects may raise an RFH issue directly. If doing so, please ensure you carefully follow the documented process in the [RFH README](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/README.md) and, when closing the issue, apply the correct [closure label](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/README.md#applying-the-correct-closure-labels) to align with reporting requirements.
-
+If a ticket later becomes a priority, the assigned Support Engineer can escalate it to the responsible backend engineering team through a [GitLab Request for Help](https://gitlab.com/gitlab-com/request-for-help/) (RFH) issue. In exceptional circumstances such as a blocker that could prevent closing business, Solutions Architects may raise an RFH issue directly. If doing so, please ensure you carefully follow the documented process in the [RFH README](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/README.md) and, when closing the issue, apply the correct [closure label](https://gitlab.com/gitlab-com/request-for-help/-/blob/main/README.md#applying-the-correct-closure-labels) to align with reporting requirements.
 
 ### SaaS Trials for Existing Customers
 
