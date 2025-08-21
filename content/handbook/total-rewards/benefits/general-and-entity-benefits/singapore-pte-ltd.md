@@ -3,7 +3,14 @@ title: "GitLab Singapore Pte Ltd"
 description: "Discover GitLab's benefits for team members in Singapore"
 ---
 
-The Total Rewards team hosted a [Singapore Benefits Webinar](https://drive.google.com/file/d/1dA0aM-wdgaIRDJTCpDmGd-IWMaf3skaq/view?usp=sharing) on 31-07-2024 with WTW to go over the benefit plans below.
+# We've Got You Covered
+
+**Clear benefits, real support**
+
+At GitLab, we believe team member benefits should be simple to understand and there when you need them. From life's big moments to everyday questions, our comprehensive coverage gives you clarity and confidence so you can focus on your work and life.
+In addition to the local benefits listed below, all Singapore team members have access to the [company-wide benefits](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) available to all team members globally. 
+
+
 
 ## Medical
 
@@ -82,7 +89,7 @@ Willis Towers Watson (WTW) serves as GitLab's benefits broker and is here to hel
 
 <details markdown="1">
 
-<summary>Resources</summary>
+<summary>Full Cover Details & Resources</summary>
 
 - [GitLab Singapore Benefit Overview](https://drive.google.com/file/d/1btQKyv4v1PEk1YKiCwqdDFoqhF6zPiT8/view?usp=sharing) (Details on slides 10-36, claims procedures on slide 49)
 - [Benefits Webinar Recording](https://www.google.com/url?q=https://drive.google.com/file/d/16DAmm9C8slL3xrYwgyOL1I-ofPeQ_zRY/view?usp%3Dsharing&sa=D&source=calendar&ust=1756166393281605&usg=AOvVaw27QRyaekjJHqQtS-cezAJk) (Aug 13 2025)
