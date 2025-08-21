@@ -182,12 +182,14 @@ We use the following dashboards to monitor and identify issues impacting our err
 #### Monitoring automation
 
 Alerts for events impacting our feature category are posted to the [#g_create_code-review_alerts](https://gitlab.enterprise.slack.com/archives/C082E78PJJK) Slack channel:
+
 - Prometheus SLO violation alerts ([configuration](https://gitlab.com/gitlab-com/runbooks/-/blob/aab93b33baa1da414f4d03454f887c78d7222463/services/teams.yml#L253-262))
 - Sentry alerts for users experiencing errors ([configuration](https://new-sentry.gitlab.net/organizations/gitlab/alerts/rules/details/9))
 
 Every Monday, the 7-day error budget for the past week is automatically posted in [#g_create_code-review](https://gitlab.enterprise.slack.com/archives/C01EMBKS5DW).
 
 Issues are created automatically for the following database problems:
+
 - [Table growth anomalies](https://gitlab.com/gitlab-com/gl-infra/capacity-planning-trackers/gitlab-com/-/issues/?state=opened&label_name%5B%5D=anomaly&label_name%5B%5D=group%3A%3Acode_review)
 - [Table size approaching or above limits](https://gitlab.com/gitlab-org/gitlab/-/issues/?state=opened&label_name%5B%5D=database%3A%3Atable%20size&label_name%5B%5D=group%3A%3Acode%20review)
 
