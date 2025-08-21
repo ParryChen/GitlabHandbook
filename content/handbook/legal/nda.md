@@ -37,4 +37,17 @@ The processes above are only for standard GitLab NDAs. If a non-standard NDA is 
 
 - A **customer** or **partner**, open a [Legal Request](/handbook/legal/customer-negotiations/#how-to-reach-the-legal-commercial-team) in Salesforce.
 
-- A **vendor** or other third-party, please use refer to the New Vendor Onboarding instructions here (https://handbook.gitlab.com/handbook/finance/procurement/#2b-new-supplier-onboarding-2-3-days-if-required) in the Procurement Handbook Page.  Initiating a new vendor request will provide a click-through process for the vendor to accept GitLab's standard [Mutual NDA] (https://handbook.gitlab.com/handbook/finance/procurement/vendor-guidelines/non-disclosure-agreement) for new vendors within the Zip platform.  If a vendor has questions about the NDA they can submit them through the Zip platform which will allow for an escalation and review process by the Procurement and Legal teams as needed.  Please note that a vendor's request to negotiate NDA terms may delay of impact the opportunity and its intended time frames. 
+
+
+## NDA Requests for Vendors or other Third-Parties
+
+The processes above are only related to NDAs with customers. If a team member is engaging a new vendor or third party, GitLab's mNDA **must** be executed with them first before sharing any type of confidential information.
+
+To initiate an NDA request with a vendor or third-party, follow these steps and instructions:
+
+1. Log into Zip via Okta
+2. Select the **Request a Non-Disclosure Agreement (NDA)** request type from the [+New Request](https://gitlab.ziphq.com/create-workflow-request) options list and complete the intake form
+3. A Vendor Form will automatically be sent through Zip to the vendor contact you enter and provide them a copy of GitLab's [mutual NDA](https://handbook.gitlab.com/handbook/finance/procurement/vendor-guidelines/non-disclosure-agreement) via a click-through process.
+4. If a vendor has questions about the NDA, they can submit them through the Zip Vendor Form for your review. Zip will guide you then through the process for review and escalation to the Procurement and Legal teams as needed.
+
+**Please note that a vendor's request to negotiate NDA terms may delay or impact the opportunity and its intended time frames.** It is recommended that team members encourage the vendor in initial discussions to accept GitLab's standard mNDA when received to not impact the timing or opportunity to do business with us.
