@@ -1,0 +1,237 @@
+---
+title: "AI usage in UX"
+description: "How the UX department should use AI in their work. Learn when to use AI, best practices, what to avoid, and how to keep users at the center while using AI as a helper."
+---
+
+This page shows the UX deparment how to **use AI in their work**.
+It adds to our general AI guidance.
+If you want to know how to **work on AI experiences**, see [this list of resources](/handbook/product/ai/#design-and-ux-research-for-ai-features).
+
+## Getting started
+
+First, read the general guidance in our internal handbook:
+
+- [AI usage requirements and FAQs](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#usage-requirements-and-faqs)
+- [General purpose AI tool usage requirements](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/)
+
+The information on this page adds to that general guidance with advice for the UX deparment.
+
+### About AI tools
+
+This guide tries to work with any AI tool, but AI usage depends on what tools we can use.
+This page will be updated as new tools become available.
+
+Based on our [approved AI tools](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#approved-ai-tools) (internal), the main AI tools for UX work at GitLab are:
+
+- Claude (general purpose)
+- Dovetail (UX research)
+- GitLab Duo (GitLab and software development)
+
+Our [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) may have other tools with AI features you can use for UX work.
+
+### Main rule: AI helps, doesn't replace
+
+AI works best as a creative helper that makes human skills better, not as a replacement for user-centered thinking.
+[47% of UX professionals say](https://www.nngroup.com/articles/ux-reset-2025/) AI helps them, with teams working [250% faster](https://www.stepsize.com/blog/ai-adoption-strategy-for-software-teams) when they use it well.
+Success comes from using AI smartly while keeping human judgment and focusing on users.
+
+## When to use AI
+
+### Research and analysis
+
+**Prompts**: See [UX Research Prompts](https://gitlab.com/gitlab-com/office-of-the-ceo/ai-at-gitlab/ai-at-gitlab-usecases/-/issues/64) (internal).
+**Tools**: Claude, Dovetail, GitLab Duo.
+
+- **Study plans**: Create research questions, survey questions, interview guides, and usability test tasks.
+- **Transcription and summary**: Turn interviews into text (transcription) and find themes.
+  Dovetail automatically transcribes videos. You can then look for patterns in Dovetail or download the transcription to use in Claude.
+- **Finding patterns**: Spot trends across different data and user sessions.
+- **Initial coding**: Create starting themes from research data.
+- **Desk research**: Quickly summarize background info, related studies, and find references.
+  Use AI search in different tools: Dovetail for past studies, GitLab Duo for GitLab info, and Claude for web sources.
+- **Report summaries**: Write executive summaries from research results.
+- **Persona content**: Turn research insights into compelling persona stories.
+- **Proto-personas — be careful**: Draft persona hypotheses (also called "proto-personas").
+  Clearly mark these as "based on assumptions" and plan to test them with real users later.
+
+### Content and UX writing
+
+**Tools**: Claude.
+
+- **UI text creation**: Create different versions of error messages, tooltips, and UI text.
+- **Tone changes**: Make content clearer, shorter, or match our brand voice.
+- **A/B test versions**: Generate different wordings for testing.
+
+### Ideas and prototyping
+
+We are currently testing and choosing tools for AI prototyping in [this confidential issue](https://gitlab.com/gitlab-org/gitlab-design/-/issues/2816).
+
+**Tools**: Claude.
+
+- **Idea exploration**: Quickly create many design directions, use cases, or scenarios.
+- **Real content**: Replace placeholder text with actual UI text.
+- **Wireframe starting points**: Use as first concepts, not final designs.
+- **Basic prototypes**: Build interactive prototypes that show ideas quickly (but they're generic and don't match Pajamas).
+- **Fake data — be careful**: Create user input for testing (like many form entries or user profiles).
+  It can't predict or replace real human behavior, so always test with actual users.
+
+### Limited or unavailable uses
+
+Given our current [approved AI tools at GitLab](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#approved-ai-tools) (internal), some common uses aren't available to us yet or don't work well.
+This will likely change as our tools get better.
+
+Some examples:
+
+- **Visual assets**: Create quick icons, illustrations, or concept art.
+- **Visual design ideas**: Find different visual approaches to a problem or solution.
+- **Design system prototypes**: Build interactive prototypes that follow Pajamas.
+
+## When not to use AI
+
+- **Never replace real users**:
+  - Don't pretend AI feedback is user feedback or create fake research data.
+  - AI doesn't understand emotions and context needed for decisions that really affect user well-being.
+  - No AI can accurately predict real human behavior.
+- **Important decisions**: Sensitive situations, like software security or personal data, need careful human oversight that AI can't provide.
+- **Production without review**:
+  - Never give users AI-created outputs without human checking.
+  - AI tools can create generic, template-like outputs even with specific instructions.
+- **Faster to do manually**:
+  - Sometimes struggling with an AI prompt takes more time than just doing the task yourself.
+  - If you spend 30 minutes trying to get AI to create a very specific idea, it might be faster to sketch it by hand.
+  - Use AI where it clearly helps with speed or creativity; if it's being difficult, go back to your normal way.
+
+## Recommendations
+
+| ✅ Do  | ❌ Don't |
+| --- | --- |
+| Use AI for boring work and brainstorming | Skip user research or testing |
+| Keep humans involved at every step | Trust AI outputs blindly |
+| Check insights with real data | Put sensitive data into unknown tools |
+| Write detailed, context-rich prompts | Use AI content without editing |
+| Document when and how AI was used | Hide that you used AI |
+| Try different versions and experiment | Think one attempt is enough |
+| Follow ethical standards | Ignore company guidelines |
+| Keep developing core UX skills | Become too dependent on AI |
+
+## Best practices
+
+To avoid common problems when using AI, learn how to apply best practices.
+
+### Data safety and legal
+
+**Problem**: Many lawsuits against AI companies show copyright risks.
+Many AI services keep and use input data to train their models, which could expose private information.
+
+**Best practices**:
+
+- Follow the [general purpose AI tool usage requirements](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/) (internal).
+- Only use the [approved AI tools](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#approved-ai-tools) (internal) and respect their data classification levels.
+  Some AI features in approved UX tools, like Dovetail, can be used according to their data classification level in the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).
+- You may test other AI tools for competitive analysis if you follow the [benchmarking guidelines](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-product-ip/third-party-benchmarking-guidelines/) (internal) and the [public discussion guidelines](/handbook/legal/competitor-discussion-guidelines/).
+- Make all inputs anonymous and never input private data.
+
+### Context and requirements
+
+**Problem**: Most of our work relies on undocumented "inside knowledge" — preferences, specific quirks, and context that AI can't access.
+AI fails to understand subtle context that experienced UX professionals know instinctively.
+
+**Best practice**: Include five key elements in your prompts to make them work better.
+Writing good prompts is a skill (often called "prompt engineering").
+
+| Element | Examples |
+| --- | --- |
+| Role definition | "You are a UX designer who specializes in developer tools with deep understanding of CI/CD workflows" "Act as a DevSecOps engineer reviewing the merge request interface for security scanning results" |
+| Specific task with context | "Write 3 error messages for when a CI/CD pipeline fails because security problems were found during SAST scanning" "Create 5 usability test tasks for developers setting up their first GitLab Runner" |
+| Complete background info | "Our users are software developers with 3–10 years experience who manage multiple repositories. They want clear feedback on build status and quick access to logs" "This is for a DevSecOps platform. Users range from junior developers to senior SREs managing production deployments across multiple environments" |
+| Output format | "Give results as YAML configuration snippets with comments explaining each section" "Format as a table with columns for: Pipeline Stage, Error Type, User Action Required, Documentation Link" |
+| Success criteria | "Each message should include the specific stage that failed, use standard Git terms, and give a clear command or action to fix it" "Suggestions should follow GitLab's design system, be easy to scan for busy developers, and include relevant error codes" |
+
+### Improvement
+
+**Problem**: Taking the first AI response misses the chance for better results.
+AI can create many variations, but teams often don't use this ability.
+
+**Best practices**:
+
+- Ask for multiple options (3–10 variations is usually enough).
+- Combine the best parts (phrases, structures, or concepts).
+- Improve through conversation.
+- Always apply human editing and expertise before sharing.
+
+**Example**:
+
+1. Round 1: "Create tooltip for CI/CD pipeline status".
+1. Round 2: "Make it shorter and mention the last commit".
+1. Round 3: "Use GitLab's specific terms for job artifacts".
+1. Round 4: Combine best parts, add team's style guide requirements.
+1. Final: Human polish for clarity and brand consistency.
+
+### Checking
+
+**Problem**: Teams keep getting generic outputs that don't understand specific user contexts.
+AI explanations can actually make people rely more on AI recommendations instead of strengthening human judgment.
+
+**Best practices**:
+
+- Fact-check all claims and ask for sources.
+- Double-check counts, percentages, and other numbers.
+- Compare with established UX principles.
+- Test with real users when possible.
+- Review for bias in personas and recommendations.
+- Treat AI like an intern: helpful, but needs oversight.
+- Build review time into your process for any AI contribution.
+
+### Biases
+
+**Problem**: AI can reflect and make worse biases present in its training data.
+This creates recommendations that aren't representative or that put specific groups at a disadvantage.
+
+**Best practices**:
+
+- Do an "inclusivity check" on all AI outputs.
+- Ask: Could any group be misrepresented or hurt by this?
+- Ask for diversity when creating personas or user scenarios.
+- Test outputs with diverse user groups.
+- Watch for cultural assumptions in language and images.
+- Consider asking AI to self-check: "Does this contain any biased assumptions?"
+
+### Being open
+
+**Problem**: Stakeholders and team members may not know when or how AI was used in research and design work, leading to trust issues and inability to properly judge the quality of insights.
+This lack of openness can also create ethical concerns about hidden AI involvement in user-facing decisions.
+
+**Best practices**:
+
+- Note which parts of deliverables used AI help.
+- Include AI disclosure in research reports and user-facing decisions.
+  Examples:
+  - "Analysis for these interviews was done using Dovetail AI, checked by @username"
+  - "UI text variations created by Claude, reviewed and edited by @username"
+- Keep copies of successful prompts in shared documentation.
+- Share both AI successes and failures with the team to build group knowledge.
+  See [documentation and knowledge sharing](#documentation-and-knowledge-sharing).
+
+## What's next
+
+### Staying current
+
+The AI world changes quickly, with new abilities and tools appearing constantly.
+You should invest in continuous learning to stay current with AI developments relevant to your work.
+See the [UX Department learning page](/handbook/product/ux/learning-and-development/) and [company learning resources](/handbook/people-group/learning-and-development/#team-member-resources) available to you, and discuss this with your manager.
+
+### Documentation and knowledge sharing
+
+We want to learn from both successes and failures in AI implementation across our team and GitLab.
+
+Check and contribute to these resources:
+
+- [AI at GitLab Tips](/handbook/tools-and-tips/ai/)
+- [UX Research Prompts](https://gitlab.com/gitlab-com/office-of-the-ceo/ai-at-gitlab/ai-at-gitlab-usecases/-/issues/64) (internal)
+- [AI use cases and prompts project](https://gitlab.com/gitlab-com/office-of-the-ceo/ai-at-gitlab/ai-at-gitlab-usecases)
+- Improve this page!
+
+### Tool evaluation and selection
+
+To help you successfully use AI in your work, we need ongoing assessment of new AI abilities against existing workflows.
+If you have an idea or suggestion, create an issue in the [GitLab Design project](https://gitlab.com/gitlab-org/gitlab-design/issues/).
