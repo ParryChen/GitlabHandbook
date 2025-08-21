@@ -139,7 +139,7 @@ If there are handbook updates that need to be made as a result of work done in a
 
 ### Focus Fridays
 
-The Marketing Analytics team has continued our experiment with MOps on 2020-04-20 to commit to no internal meetings one day of the week. Now the entire Marketing team has moved to [Focus Fridays](/handbook/communication/#focus-fridays). Please try not to schedule meetings for team members on Fridays, so they can devote time for deep work in milestone-related issues.
+The Marketing Analytics team has continued our experiment with MOps on 2020-04-20 to commit to no internal meetings one day of the week. Now the entire Marketing team has moved to Focus Fridays. Please try not to schedule meetings for team members on Fridays, so they can devote time for deep work in milestone-related issues.
 
 ### Operational Timeline of Changes
 
@@ -190,7 +190,7 @@ As is typical of any marketing organization, we often look at our Campaigns to s
 
 Similarly, we are interested in the`Initial Source` of a given prospect. It is the first "known" touch attribution or when a website visitor becomes a known name in our database. The list of currently supported values for `initial source` can be found on the [Mktg Ops page](/handbook/marketing/marketing-operations/#initial-source).
 
-## Lead and Contact Statuses
+### Lead and Contact Statuses
 
 The Lead & Contact objects in Salesforce have unified statuses with [set definitions](/handbook/marketing/marketing-operations/#lead-and-contact-statuses).
 
