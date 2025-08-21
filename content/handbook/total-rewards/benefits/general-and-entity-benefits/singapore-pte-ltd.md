@@ -9,7 +9,7 @@ The Total Rewards team hosted a [Singapore Benefits Webinar](https://drive.googl
 
 GitLab Singapore team members are enrolled in comprehensive medical insurance benefits through HSBC Insurance.
 
-### <details markdown="1">
+<details markdown="1">
 
 <summary>**Key Features**</summary>
 
@@ -22,7 +22,7 @@ GitLab Singapore team members are enrolled in comprehensive medical insurance be
 
 </details>
 
-### <details markdown="1">
+<details markdown="1">
 
 <summary>**How to Access Specialist Care**</summary>
 
@@ -35,7 +35,7 @@ GitLab Singapore team members are enrolled in comprehensive medical insurance be
 
 </details>
 
-### <details markdown="1">
+<details markdown="1">
 
 <summary>**IHP Portal - Your benefits hub**</summary>
 
@@ -54,7 +54,7 @@ Access the IHP Portal to:
 
 **Getting Started:** See the [IHP Portal and Mobile Guide](https://drive.google.com/file/d/1OajuRXQ1Td9zfsrAcxYGjPZZ0uCv8G4h/view?usp=sharing) for registration instructions and mobile app setup.
 
-### <details markdown="1">
+<details markdown="1">
 
 <summary>**How to Report a Claim**</summary>
 
@@ -64,7 +64,7 @@ Willis Towers Watson (WTW) serves as GitLab's benefits broker and is here to hel
 
 </details>
 
-### <details markdown="1">
+<details markdown="1">
 
 <summary>**How to Enroll**</summary>
 
@@ -80,19 +80,20 @@ Willis Towers Watson (WTW) serves as GitLab's benefits broker and is here to hel
 
 </details>
 
-### <details markdown="1">
+<details markdown="1">
 
 <summary>**Resources**</summary>
 
 - [GitLab Singapore Benefit Overview](https://drive.google.com/file/d/1btQKyv4v1PEk1YKiCwqdDFoqhF6zPiT8/view?usp=sharing) (Details on slides 10-36, claims procedures on slide 49)
 - [Benefits Webinar Recording](https://www.google.com/url?q=https://drive.google.com/file/d/16DAmm9C8slL3xrYwgyOL1I-ofPeQ_zRY/view?usp%3Dsharing&sa=D&source=calendar&ust=1756166393281605&usg=AOvVaw27QRyaekjJHqQtS-cezAJk) (Aug 13 2025)
 
+</details>
 
 ## Annual Health Screening
 
 GitLab provides all Singapore team members with an annual Executive Health Screening (Premium Scan) through Fullerton Health. This comprehensive screening helps you stay on top of your health with preventive care.
 
-### <details markdown="1">
+<details markdown="1">
 
 <summary>**What's Included**</summary>
 
@@ -103,7 +104,7 @@ GitLab provides all Singapore team members with an annual Executive Health Scree
 
 </details>
 
-### <details markdown="1">
+<details markdown="1">
 
 <summary>**How to Book Your Screening**</summary>
 
@@ -114,7 +115,7 @@ GitLab provides all Singapore team members with an annual Executive Health Scree
 
 </details>
 
-### <details markdown="1">
+<details markdown="1">
 
 <summary>**Contact Information**</summary>
 
