@@ -54,6 +54,8 @@ All GitLab team members can find all 4 implementation training videos performed 
 - Users must grant microphone and camera permissions to browser/Goldcast
 - Failure to grant permissions may prevent event access
 
+![Goldcast Permissions](/images/marketing/marketing-operations/goldcast/goldcast_permissions.png)
+
 ### Event Type Selection Guide
 
 #### Live vs Pre-recorded 
@@ -142,6 +144,8 @@ Uploading our own subtitle/caption files [requires reaching out to Support](http
 #### Live Support Access
 
 - To request text-based Live Chat Support during an event and from the Studio dashboard, [click the “?” icon in the top right corner](https://help.goldcast.io/en_US/about-goldcast/16577714397851-how-do-i-contact-goldcast-support-/). Support can share an event checkup to 48 hours prior to the event, if requested, which includes a review of settings.
+
+![Goldcast Live Chat](/images/marketing/marketing-operations/goldcast/goldcast_livechat.png)
 
 ## Fields syncing between Marketo and Goldcast
 
@@ -683,17 +687,25 @@ Goldcast hosts a list of its hosted webcasts under the subdomain https://webcast
 
 #### Step 1: Update Event Date/Time in Goldcast
 
-1. Select the `Edit Event` menu
-2. Change the date and time to the new desired time
-3. When prompted about sending an email to registrants, exit the alert **WITHOUT sending** the email (the automatic email is unbranded and only includes a calendar invite)
+- Select the `Edit Event` menu
+
+![Goldcast Edit Event Button](/images/marketing/marketing-operations/goldcast/goldcast_editevent.png)
+
+- Change the date and time to the new desired time
+
+![Goldcast Date and Time](/images/marketing/marketing-operations/goldcast/goldcast_dateandtime.png)
+
+- When prompted about sending an email to registrants, exit the alert **WITHOUT sending** the email (the automatic email is unbranded and only includes a calendar invite)
 
 #### Step 2: Send Custom Rescheduling Email
 
-1. In the main event menu, select `Email` menu
-2. Select Send `Custom Email`
-3. Fill in the `Email Subject` with appropriate title
-4. Select the pre-made template: `[Reschedule] Default GitLab Template`
-5. Complete the email send by clicking `Send to Registrants`
+- In the main event menu, select `Email` menu
+- Select Send `Custom Email`
+- Fill in the `Email Subject` with appropriate title
+- Select the pre-made template: `[Reschedule] Default GitLab Template`
+- Complete the email send by clicking `Send to Registrants`
+
+![Goldcast Reschedule Email](/images/marketing/marketing-operations/goldcast/goldcast_rescheduleemail.png)
 
 #### Step 3: Update Marketo Program
 
@@ -712,6 +724,8 @@ Goldcast hosts a list of its hosted webcasts under the subdomain https://webcast
 #### Step 2: Delete Event in Goldcast
 
 - Once the email has been deployed, the Delete Event button can be found at the bottom of the Edit Event menu
+
+![Goldcast Delete Event](/images/marketing/marketing-operations/goldcast/goldcast_deleteevent.png)
 
 #### Step 3: Handle Marketo Program
 
@@ -753,6 +767,8 @@ Note that each of these localized templates will auto-create a Marketo program, 
 Each template has the **Primary Language** set to the listed language, meaning email assets, UI, and features are set to this language. _In order for some features (subtitles, captions) to work correctly, the speakers must be speaking in that language._ Event information must also be input by staff to match the language for a completely localized experience.
 
 The primary language for your event is shown in the Features section on the dashboard.
+
+![Goldcast Features Section](/images/marketing/marketing-operations/goldcast/goldcast_featureddashboard.png)
 
 ### Attendee Language Experience
 
