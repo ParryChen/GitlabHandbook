@@ -767,6 +767,8 @@ Event attendees can view the Goldcast UI in any of the previously mentioned lang
 
 When adding speakers to an event, the Speaker Invite/Instructions email will be set to the Primary Language initially but can be switched to a standard English template in the Email Schedule section of the event.
 
+![Goldcast Speaker Instruction Email](images/marketing/marketing-operations/goldcast/goldcast_speakeremails.png)
+
 If you would like to send a Primary Language email to one speaker and the standard English email to a different speaker, switch the Speaker Invite/Instructions email before adding one speaker or the other.
 
 Important notes:
@@ -838,18 +840,21 @@ A Series in Goldcast acts as a method of grouping multiple events and webinars w
 
 #### How to Create a Series
 
-1. In  Goldcast Studio, click the `+` icon in the top right
-2. Select `New Series`
+- In  Goldcast Studio, click the `+` icon in the top right
+- Select `New Series`
 
 ![Goldcast New Series](/images/marketing/marketing-operations/goldcast/goldcast_newseries.png)
 
-3. Name your Series and provide description
-4. Click `Create`
-5. Assign to GitLab Inc Team Workspace
+- Name your Series and provide description
+- Click `Create`
+- Assign to GitLab Inc Team Workspace
 
 #### Adding Events to a Series
 
 - From Series dashboard, click `+Add Event` or `+Add Webinar`
+
+![Goldcast Add Events](/images/marketing/marketing-operations/goldcast/goldcast_add_events_webinars.png)
+
 - Create the event/webinar as usual with standard event setup
 - Any event/webinar added to a series inherits the registration form from the series
 - Each unique event/webinar created within the Series will create **its own** Marketo program
