@@ -63,68 +63,90 @@ Team members remain responsible for their own assigned reports.
 
 ### Triage SLA policies
 
-The Application Security team follows defined Service Level Agreements (SLAs) to ensure timely response and resolution of security requests. These SLAs are automatically tracked and enforced through GitLab triage policies using business days only (Monday-Friday, excluding weekends).
-
 #### SLA Targets
 
-**Issues:**
+| Resource Type | Response SLA | Resolution SLA |
+|---------------|--------------|----------------|
+| Issues        | 4 business days | N/A (issues are tracked for response only) |
+| Merge Requests| 2 business days | 5 business days |
 
-- **Response SLA**: 4 business days
-- **Resolution SLA**: Not defined (issues are tracked for response only)
+#### Issues
 
-**Merge Requests:**
+**How the bot works:**
 
-- **Response SLA**: 2 business days  
-- **Resolution SLA**: 3 business days (from when work begins)
+When someone pings AppSec (`@gitlab-com/gl-security/product-security/appsec` or `@gitlab-com/gl-security/appsec`) in an issue:
 
-#### Automated SLA Tracking
+1. The bot automatically responds to acknowledge the ping
+2. Adds labels: `~AppSecResponseSLA::pinged`, `~AppSecWorkflow::new`, `~Application Security Team`
+3. Starts tracking the 4-day response SLA
 
-When AppSec is pinged on an issue or merge request, the following automated workflow is triggered:
+**SLA tracking timeline:**
 
-1. **Initial Ping**: The `AppSecResponseSLA::pinged` label is automatically applied when AppSec is first mentioned
-2. **Response Tracking**:
-   - Issues: At 2 days → `AppSecResponseSLA::at-risk`, at 3 days → `AppSecResponseSLA::near-breach`, at 4 days → `AppSecResponseSLA::breached`
-   - MRs: At 1 day → `AppSecResponseSLA::near-breach`, at 2 days → `AppSecResponseSLA::breached`
-3. **Resolution Tracking** (MRs only, starts when `AppSecWorkflow::planned` or `AppSecWorkflow::in-progress` is applied):
-   - At 1 day → `AppSecResolutionSLA::at-risk`
-   - At 2 days → `AppSecResolutionSLA::near-breach`
-   - At 3 days → `AppSecResolutionSLA::breached`
-4. **Weekly Reminders**: Breached items receive automated weekly reminders until resolved
+- **Day 2**: Bot adds `~AppSecResponseSLA::at-risk` label and posts a reminder
+- **Day 3**: Bot adds `~AppSecResponseSLA::near-breach` label with urgent notification
+- **Day 4**: Bot adds `~AppSecResponseSLA::breached` label and escalates to leadership
+- **Weekly**: Bot posts reminders every 7 days after breach
 
-#### Workflow Labels
+**What you need to do:**
 
-The triage bot uses these labels to track workflow state:
+1. When you begin working on the issue, apply one of these labels:
+   - `~AppSecWorkflow::planned` - if scheduled for later
+   - `~AppSecWorkflow::in-progress` - if actively working on it
+2. When complete, apply `~AppSecWorkflow::complete`
+3. The bot will automatically update SLA tracking labels based on your workflow updates
 
-- `AppSecWorkflow::new` - Initial state, awaiting AppSec response
-- `AppSecWorkflow::planned` - AppSec has acknowledged and planned the work
-- `AppSecWorkflow::in-progress` - AppSec is actively working on the request
-- `AppSecWorkflow::complete` - Work has been completed
+#### Merge Requests
 
-When work begins (planned/in-progress labels applied), response SLA warning labels are automatically removed and replaced with `AppSecResponseSLA::completed-within-sla` if the SLA wasn't breached.
+**How the bot works:**
 
-#### AppSec Engineer Actions
+When someone pings AppSec in a merge request:
 
-When responding to issues and merge requests during triage rotation, AppSec engineers must actively manage workflow labels:
+1. The bot automatically responds to acknowledge the ping
+2. Adds labels: `~AppSecResponseSLA::pinged`, `~AppSecWorkflow::new`, `~Application Security Team`
+3. Starts tracking both response and resolution SLAs
 
-**Initial Response:**
+##### Response SLA (2 business days)
 
-1. **Acknowledge the request** by commenting on the issue/MR
-2. **Apply the appropriate workflow label**:
-   - `AppSecWorkflow::planned` - If you've acknowledged the request and will work on it later
-   - `AppSecWorkflow::in-progress` - If you're actively working on it now
+**Timeline:**
+- **Day 1**: Bot adds `~AppSecResponseSLA::near-breach` label
+- **Day 2**: Bot adds `~AppSecResponseSLA::breached` label and escalates to leadership
+- **Weekly**: Bot posts reminders every 7 days after breach
 
-**Upon Completion:**
+**How to meet the Response SLA:**
 
-1. Apply `AppSecWorkflow::complete` when finished
-2. The bot will automatically clean up SLA tracking labels
+Apply one of these workflow labels within 2 business days:
+- `~AppSecWorkflow::planned` - if you've reviewed and scheduled it for later
+- `~AppSecWorkflow::in-progress` - if you're actively reviewing
+- `~AppSecWorkflow::complete` - if review is already done
 
-#### Important Notes
+Once you apply any of these labels:
+- The bot stops the response SLA timer
+- The bot adds `~AppSecResponseSLA::completed-within-sla` (if not breached)
+- For `planned` or `in-progress` labels, the resolution SLA timer begins
 
-- SLAs count **business days only** - weekends are excluded from calculations
-- If pinged on a weekend, the SLA clock starts on Monday
-- Breach dates will always fall on a business day (never on weekends)
-- The triage person should prioritize items with `near-breach` or `breached` labels
-- Days are counted inclusively from the ping date (e.g., pinged Monday, checked Friday = 5 business days)
+##### Resolution SLA (5 business days from when work begins)
+
+**Timeline (starts when `planned` or `in-progress` is applied):**
+- **Day 1**: Bot adds `~AppSecResolutionSLA::at-risk` label
+- **Day 2**: Bot adds `~AppSecResolutionSLA::near-breach` label with urgent notification
+- **Day 5**: Bot adds `~AppSecResolutionSLA::breached` label and escalates to leadership
+- **Weekly**: Bot posts reminders every 7 days after breach
+
+**How to meet the Resolution SLA:**
+
+Complete your review and apply `~AppSecWorkflow::complete` within 5 business days of starting work.
+
+Once you apply the complete label:
+- The bot stops the resolution SLA timer
+- The bot adds `~AppSecResolutionSLA::completed-within-sla` (if not breached)
+- All warning labels are removed
+
+**Important notes:**
+
+- Business days exclude weekends
+- Breached labels remain for visibility to leadership
+- You can add `~AppSecSLA::ignore` to exclude items from SLA tracking
+- The bot will not trigger if an AppSec team member pings the team
 
 ### Hand-off to PSIRT/SIRT during triage rotation
 
