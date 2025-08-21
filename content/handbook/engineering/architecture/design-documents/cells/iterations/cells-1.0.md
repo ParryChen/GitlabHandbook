@@ -5,6 +5,9 @@ title: "Cells: 1.0"
 toc_hide: true
 ---
 
+**NOTE:** The phase names Cells 1.0, 1.5, and 2.0 are replaced by Protocells.**
+A lot of work done in Cells 1.0 carries over to Protocells as is.
+
 This document describes a technical proposal for a Cells 1.0.
 
 Cells 1.0 is a first iteration of the cellular architecture. The Cells 1.0 target is to deliver a solution
