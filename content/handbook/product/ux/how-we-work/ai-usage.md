@@ -112,7 +112,7 @@ Some examples:
 | Document when and how AI was used | Hide that you used AI |
 | Try different versions and experiment | Think one attempt is enough |
 | Follow ethical standards | Ignore company guidelines |
-| Keep developing core UX skills | Become too dependent on AI |
+| Keep developing core UX skills | Become dependent on AI |
 
 ## Best practices
 
