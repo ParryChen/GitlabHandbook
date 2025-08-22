@@ -637,15 +637,15 @@ If the implementation work is not in the `gitlab-org/` group, a separate interlo
     </tr>
 </table>
 
-### When to use this process
+### When NOT to use this process
 
-Not all work requires going through this interlock process. Regular development work that doesn't require cross-functional alignment, significant resource commitment, or go-to-market coordination can continue to use standard workstream epics and issues.
+Not all work requires going through this interlock process. Regular development work that doesn't require cross-functional alignment, significant resource commitment, or go-to-market coordination can continue to use standard workstream epics and issues. The R&D Interlock Process is exclusive to high priority business objectives per investment area across the GitLab platform. 
 
 Work proposed via the R&D Interlock process will benefit from:
 
 - **Executive visibility**: Items in this process receive visibility at the highest levels of the organization
 - **Go-to-market coordination**: Customer-facing items may be included in GTM planning depending on `GTM tier`, enabling sales and marketing alignment
-- **Resource commitment**: Formal engineering commitment at specified confidence levels
+- **Resource commitment**: Formal engineering commitment at specified confidence levels; this means these teams are committed to delivering these investments and depriortizing other work in return
 - **Cross-functional alignment**: Ensures Product, Engineering, and GTM teams are aligned on priorities
 - **External communication**: Select items may be included in public/customer-facing roadmaps
 
