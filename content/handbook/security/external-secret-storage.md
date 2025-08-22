@@ -158,7 +158,7 @@ Note the following:
 
 - All secret paths must end with `@ci` for CI purposes
 - Set `file: false` for simple variables
-- Set `file: true` for secrets that should be converted to a file
+- Set `file: true` for secrets that should be converted to a file (this is the default)
 
 ### Step 9: Use Secrets in Your Scripts
 
