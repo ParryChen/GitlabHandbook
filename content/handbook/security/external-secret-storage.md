@@ -37,7 +37,8 @@ External secrets are particularly valuable in these scenarios. Note that this li
 
 Secrets are credentials like API keys and passwords that should be kept unknown or unseen by others. While GitLab CI has a built-in variable area with [masking capability](https://docs.gitlab.com/ee/ci/variables/#mask-a-cicd-variable), this feature has limitations:
 
-> **Warning:** Masking a CI/CD variable is not a guaranteed way to prevent malicious users from accessing variable values. The masking feature is "best-effort" and there to help when a variable is accidentally revealed. To make variables more secure, consider using external secrets.
+> [!warning]
+> Masking a CI/CD variable is not a guaranteed way to prevent malicious users from accessing variable values. The masking feature is "best-effort" and there to help when a variable is accidentally revealed. To make variables more secure, consider using external secrets.
 
 ## Why Protecting Secrets Like Personal Access Tokens (PATs) is Critical
 
