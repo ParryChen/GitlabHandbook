@@ -64,6 +64,23 @@ and [performance](/handbook/engineering/infrastructure/performance-indicators/#g
 - Backup and Recovery SLOs
 - General database availability(Uptime)
 
+### Weekly epic updates
+
+The team's progress on our priority work items are tracked weekly by Infrastructure management via messages on epics.
+
+- Once a week, [on a Friday](https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries/-/merge_requests/205),
+  automation walks our epics starting from the top level epic that is configured for DBO.
+- Assignees to each epic are asked to provide an update on progress. If you're working on an epic and don't get
+  notified, add yourself as an assignee.
+- Updates should be provided before midday (UTC) on Wednesday:
+  - The Data Access engineering manager can then review and ask for clarification.
+  - The summary for the whole of Data Access needs to be completed on Thursday, latest.
+  - Grand Review then reviews the summaries of all teams on Friday.
+- Updates to the epic comments:
+  - The automation runs every hour and will sync any changes from our epics into the management summary.
+  - Any changes made between Wednesday midday (UTC) and when the new thread is created on Friday could be missed
+    from weekly reporting, so save them for the new thread at the end of the week. 
+
 ## Key Technical Skills
 
 The team is comprised of Database Operations engineeers with varying levels of expertise in:
