@@ -32,18 +32,19 @@ Once you have access please take the following steps:
 - Connect your calendar and email.
 - Connect your LinkedIn Sales Navigator account (if applicable)
 
-## Outreach Sequence Creation and Best Practices
-# Best Practices
-- Sequence Settings to Check
+## Outreach Sequence Creation and Best Practices
+
+### Best Practices
+#### Sequence Settings to Check
   - Make sure email tracking is enabled on all email steps 
   - Interval Type = Schedule Days
   - Make sure the sequence has all tags and is part of a collection
   - Throttle Settings 
-- Tags
+#### Tags
 
-Outreach tags are labels you can add to sequences or prospects. They help you quickly categorize and search for the information you need. Due to reporting needs please do not create your own tags and instead reach out to Sales Ops or Sales Dev Ops to create the tag. 
+- Outreach tags are labels you can add to sequences or prospects. They help you quickly categorize and search for the information you need. Due to reporting needs please do not create your own tags and instead reach out to Sales Ops or Sales Dev Ops to create the tag. 
 
-Tag Categories and Examples (Not Exhaustive)
+**Tag Categories and Examples (Not Exhaustive)**
  - Team/Group
    - SD
    - AE  
@@ -78,15 +79,15 @@ Tag Categories and Examples (Not Exhaustive)
    - JP
    - GER
 
-# High touch Vs Low touch
+#### High touch Vs Low touch
 - A high touch sequence is a sequence that contains multiple forms of communication (Phone, LinkedIn, and Email) and are usually over two weeks long with at least ten steps. High Touch sequences should be the standard
 - Low Touch sequences are usually four or less automated email steps. These sequences should only be used when a phone number cannot be found or for certain situations like event invites
 
-#Outreach Variables
+#### Outreach Variables
 
-Outreach variables are placeholders that automatically pull in details about a prospect or sender, so emails feel personalized at scale. The only exception is for personalized variables which you can see an example of below
+- Outreach variables are placeholders that automatically pull in details about a prospect or sender, so emails feel personalized at scale. The only exception is for personalized variables which you can see an example of below
 
-Examples of variables: 
+**Examples of variables:** 
 - {{first_name}} – Inserts the prospect’s first name.
 - {{company}} – Inserts the prospect’s company name.
 - {{!personalization}} – Lets the XDR add a custom note. Anything written after the “!” becomes the internal note ex. {{!Event Name}} 
@@ -94,36 +95,36 @@ Examples of variables:
 - {{sender.first_name}} – Inserts the sender's name.
 - {{sender.calendar_url}} - Inserts sender’s calendar link.
 
-# When not to create a sequence 
+#### When not to create a sequence 
 - One time edits to current messaging 
 - Keep in mind that you can edit email steps while adding prospects to sequences. 
 - When the messaging can be incorporated in an A/B Test
 - A/B Testing can be done on any sequence’s email step 
-#  Time Based Sequences (Events)
+####  Time Based Sequences (Events)
 - If a hyper personalized sequence needs to be created for a one time event please put the date of the event in the title of the sequence so the Ops team will know when to archive it.
 
-# When to create a net new sequence
+#### When to create a net new sequence
 - Filling a gap in messaging we currently do not have
 - A/B Test iteration won't suffice due to need for: Different step ordering, different timeframe, different channels to be used
 
-# Sharing Policies
-- Collection Policies 
+### Sharing Policies
+#### Collection Policies 
   - Sales Dev 
   - Inbound Collections
     - All inbound MQLs should be actioned with sequences from the 
 
-- Team Collection Policy
+#### Team Collection Policy
   - Each Sales Dev Team has their own team collection where they can test messaging for their particular regions. Globally applicable versions of these sequences can be created for the Good Collection as well. 
 
-- Testing and Good Collection
+#### Testing and Good Collection
   - When a new sequence request is globally applicable it will go to the “Testing Collection” instead of a team collection. 
 
-Sales 
-AE to BDR Sharing 
+### Sales 
+#### AE to BDR Sharing 
   - If an AE wants to share a sequence with a BDR, they can share the sequence with the BDRs manager. BDR managers will have access to all of the globally approved sales collections as well as their regions collections. The BDR Manager then can follow the process below to have a clone of the sequence created. 
 
 
-- Sales Dev Sequence Creation Process
+### Sales Dev Sequence Creation Process
   - Request – XDR Managers submit a new sequence request issue on behalf of their XDRs when messaging gaps can’t be filled with a simple A/B test.
   - Manager Review – The XDR Manager checks the sequence setup (naming, tags, settings, tracking, applicability) and approves it.
   - Director Approval & Activation – The Director double-checks, launches the sequence, and sets a 60-day review date.
