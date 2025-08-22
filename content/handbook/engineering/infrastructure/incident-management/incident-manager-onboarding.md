@@ -98,7 +98,6 @@ If you can't find coverage for the next shift, use the [infrastructure leadershi
 [Infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) will be paged if the ping for the on-call incident manager is not answered. However, if there is an ongoing incident at the end of your shift,
 it is essential that the `Incident lead` role (on incident.io for that incident) is covered and taken over from you at the end of your shift.
 
-
 ### Additional resources
 
 - [Reporting an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident)
