@@ -47,7 +47,7 @@ These are the stakeholders:
 | [AI Framework](/handbook/engineering/ai/ai-framework/) (formerly Model Validation) | Custom feature evaluators, evaluation support, automated evaluation tooling |
 | [Global Search](/handbook/engineering/ai/search/) | Abstraction Layer / Vector Storage / Semantic |
 | [Duo Chat](/handbook/engineering/ai/duo-chat/)  | GitLab Chat for VSCode and WebIDE  |
-| [Code Creation](/handbook/engineering/ai/code-creation/) | Code Suggestions (Code completion, Code generation)  |
+| [Code Creation](/handbook/engineering/ai/code-creation/) | Code Suggestions, Repository X-Ray, Knowledge Graph, Semantic Indexing, Duo Code Review, code-related slash commands (/explain, /refactor, /tests, /fix)  |
 | [Infrastructure Platforms - Runway](/handbook/engineering/infrastructure/team/runway/) | AI Gateway Scalability / Runway infrastructure |
 | [Agent Foundations](/handbook/engineering/ai/agent-foundations/) | Agentic observability / Reusable Agentic components / Duo workflow service |
 
