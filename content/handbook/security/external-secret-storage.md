@@ -89,7 +89,8 @@ The integration between Vault and GitLab works via a JWT-based authentication fl
 - Access to [GitLab's HashiCorp Vault instance](https://vault.gitlab.net)
 - Proper permissions to create/manage access requests
 
-> **Note:** GitLab (the product) has a [tutorial page available](https://docs.gitlab.com/ee/ci/secrets/), but for internal GitLab projects this may be overkill because our SRE team has a vault setup available already!
+> [!note]
+> GitLab (the product) has a [tutorial page available](https://docs.gitlab.com/ee/ci/secrets/), but for internal GitLab projects this may be overkill because our SRE team has a vault setup available already!
 
 ### Step 1: Access Request
 
