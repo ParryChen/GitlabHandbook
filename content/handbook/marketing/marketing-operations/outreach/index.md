@@ -53,39 +53,39 @@ Once you have access please take the following steps:
 
 **Tag Categories and Examples (Not Exhaustive)**
 
- - Team/Group
-   - SD
-   - AE  
-   - RNWL
-   - SMB 
- - Inbound or Outbound
-   - IB
-   - OB
- - High Touch vs Low Touch
-   - HT
-   - LT
- - Geo
-   - AMER
-   - EMEA 
-   - APJ
- - Team Specific 
-   - East
-   - NEUR
-   - DACH
- - Sequence Type
-   - Competitor
-   - GitHub
-   - Jenkins
-   - Atlassian
-   - Closed Lost
-   - Event
-   - Free to Paid 
- - Language
-   - ESP
-   - FR
-   - KOR
-   - JP
-   - GER
+- Team/Group
+  - SD
+  - AE  
+  - RNWL
+  - SMB 
+- Inbound or Outbound
+  - IB
+  - OB
+- High Touch vs Low Touch
+  - HT
+  - LT
+- Geo
+  - AMER
+  - EMEA 
+  - APJ
+- Team Specific 
+  - East
+  - NEUR
+  - DACH
+- Sequence Type
+  - Competitor
+  - GitHub
+  - Jenkins
+  - Atlassian
+  - Closed Lost
+  - Event
+  - Free to Paid 
+- Language
+  - ESP
+  - FR
+  - KOR
+  - JP
+  - GER
 
 #### High touch Vs Low touch
 
@@ -241,7 +241,7 @@ All XDRs will be able to leverage the local dial feature. Outreach will automati
 | Incorrect Contact: No Authority | The person who answered the phone number has no authority nor decision to move forward with a purchase.| Negative signal |
 |Correct Contact: Discovery Call Set  | You were able to schedule a discovery call while on the phone call. Note that a trigger exists in SFDC to automatically change lead status to Qualifying when this option is selected | Positive Signal |
 
-## Call Troubleshooting
+## Call Troubleshooting
 
 - Call Audio Troubleshooting- If you are experiencing any issues with the call audio after the call is connected. Please follow the steps as outlined in the linked page.
 
