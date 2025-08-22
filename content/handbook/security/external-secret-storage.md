@@ -97,7 +97,7 @@ The integration between Vault and GitLab works via a JWT-based authentication fl
 1. Request an [Okta group](https://okta.com/) for your team to be created (no individual access)
 2. The group will be added to the Vault application (standard process for IT teams)
 3. Okta will need to be updated with a "group claim" to send your new group to HashiCorp Vault
-4. Additional configuration will be performed on the SRE/HashiCorp Vault side
+4. Additional configuration will be performed on the SRE/HashiCorp Vault side. More details can be found the [Vault runbook](https://runbooks.gitlab.com/vault/access/#onboarding-a-team-into-vault).
 
 > [!note]
 > For GitLab internal users, refer to the [SRE internal runbook](https://internal-handbook.gitlab.io/handbook/engineering/infrastructure/team/reliability/vault.html) for detailed setup instructions.
