@@ -69,7 +69,7 @@ Leaked secrets can lead to data breaches affecting customers, unauthorized crypt
 
 ## Using HashiCorp Vault for Secret Management in GitLab CI/CD
 
-HashiCorp Vault is used for external secrets solutions for GitLab. Details on how to use Vault for secrets managed can be found [here](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/vault/usage.md#secrets-management).
+HashiCorp Vault is used for external secrets solutions for GitLab. Details on how to use Vault for secrets managed can be found [here](https://runbooks.gitlab.com/vault/usage/#secrets-management).
 
 Any other form of external secret storage that is called via a CI pipeline must be first approved by [CorpSec](https://internal.gitlab.com/handbook/security/corporate/) prior to being implemented. 
 The integration between Vault and GitLab works via a JWT-based authentication flow:
