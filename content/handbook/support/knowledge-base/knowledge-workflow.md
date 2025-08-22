@@ -40,7 +40,7 @@ When modifying a knowledge article, the article goes back to `Draft`. The curren
 - If changes need to be made, use the **Assign to** (Round Circle icon near the title). Add comments and assign to the author to make changes.
 - Save the article.
 - Ensure the visibility of the article is correct.
-  - `Agent and Admins` means it is a private article, visible only to internal team embers.
+  - `Agent and Admins` means it is a private article, visible only to internal team members.
   - `Everyone` means it is public.
 - If the article is ready to publish, choose the **Publish** button. (Use the down arrow next to the Save button)
 - The article is `Published`.
