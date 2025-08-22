@@ -51,7 +51,7 @@ Success comes from using AI smartly while keeping human judgment and focusing on
   Use AI search in different tools: Dovetail for past studies, GitLab Duo for GitLab info, and Claude for web sources.
 - **Report summaries**: Write executive summaries from research results.
 - **Persona content**: Turn research insights into compelling persona stories.
-- **Proto-personas — be careful**: Draft persona hypotheses (also called "proto-personas").
+- **Proto-personas**: Draft hypothetical personas.
   Clearly mark these as "based on assumptions" and plan to test them with real users later.
 
 ### Content and UX writing
