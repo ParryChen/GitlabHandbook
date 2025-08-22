@@ -21,7 +21,7 @@ If you see this occur repeatedly, please file an issue to notify the Fullstack E
 
 ## Long running jobs
 
-The complete process should never take more 45 minutes. If you encounter alerts about long running jobs, the best move is to do one of the following:
+The complete process should never take more than 45 minutes. If you encounter alerts about long running jobs, the best move is to do one of the following:
 
 - Cancel the older pipeline
 - Cancel the newer pipeline

@@ -6,7 +6,7 @@ canonical_path: "/handbook/security/customer-support-operations/workflows/zendes
 
 {{% alert title="Note" color="danger" %}}
 
-This is an informational page for an older version of the Zendesk-Salesforce sync. It is being kept around for histoical purposes at this time.
+This is an informational page for an older version of the Zendesk-Salesforce sync. It is being kept around for historical purposes at this time.
 
 If you are looking for information about the current sync, please see [Zendesk-Salesforce sync workflow](/handbook/security/customer-support-operations/docs/zendesk-salesforce-sync/)
 

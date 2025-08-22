@@ -93,7 +93,7 @@ From there, it then modifes the object in the following ways:
 
 - Sets the `support_level` of the object to be that of the highest level of support:
   - Ultimate > Gold > Premium > Silver > Consumption Only > Custom > Community > Expired
-- Set s the `type` of the object to that of `customer` unless the object is showing as having a `support_level` of expired
+- Sets the `type` of the object to that of `customer` unless the object is showing as having a `support_level` of expired
 - Sets the `aar` of the object to 0 if the object is showing as having a `support_level` of expired
 - Sets the `sub_ss_ase` value to true if the object's `sub_ss_enterprise` is true
 
@@ -125,7 +125,7 @@ From there, it then modifes the object in the following ways:
 
 - Sets the `support_level` of the object to be that of the highest level of support:
   - Ultimate > Gold > Premium > Silver > Consumption Only > Custom > Community > Expired
-- Set s the `type` of the object to that of `customer` unless the object is showing as having a `support_level` of expired
+- Sets the `type` of the object to that of `customer` unless the object is showing as having a `support_level` of expired
 - Sets the `arr` of the object to 0 if the object is showing as having a `support_level` of expired
 - Sets the `sub_gitlab_dedicated` and `sub_usgov_24x7` of the object to true if the value of the object's `usgov_fedramp` is true
 - Sets the corresponding schedule for the object (12x5 vs 24x7).
