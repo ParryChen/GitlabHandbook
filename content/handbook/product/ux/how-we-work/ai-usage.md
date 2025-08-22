@@ -129,7 +129,7 @@ Many AI services keep and use input data to train their models, which could expo
 - Only use the [approved AI tools](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#approved-ai-tools) (internal) and respect their data classification levels.
   Some AI features in approved UX tools, like Dovetail, can be used according to their data classification level in the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).
 - You may test other AI tools for competitive analysis if you follow the [benchmarking guidelines](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-product-ip/third-party-benchmarking-guidelines/) (internal) and the [public discussion guidelines](/handbook/legal/competitor-discussion-guidelines/).
-- Make all inputs anonymous and never input private data.
+- Don't send sensitive or personal information to tools that haven't been approved for this.
 
 ### Context and requirements
 
