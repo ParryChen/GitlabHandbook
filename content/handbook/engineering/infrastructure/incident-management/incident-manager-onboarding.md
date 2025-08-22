@@ -84,12 +84,20 @@ When your on-call shift starts, you will get notification(s) that your shift is 
 You are expected to respond to announcements in the [`#incidents-dotcom` Slack channel](https://gitlab.slack.com/archives/C08FMPK1DDF). Review the [`General guidelines for production incidents`](https://gitlab.com/gitlab-com/runbooks#general-guidelines-for-production-incidents), verify the severity label on the issue, and update it if
 neccesary.
 
-When an S1 or S2 happens during a current incident, decide which incident has the highest customer impact and work on that issue. Reach out to [infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-escalation)
+When an S1 or S2 happens during a current incident, decide which incident has the highest customer impact and work on that issue. Reach out to [infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities)
 to get help with the lesser customer impact issue.
 
 ### Ending your on-call shift
 
 Before your shift ends, consider what tasks need to be handed over and make sure to proactively communicate them to the next on-call incident manager. This may mean paging the next on-call incident manager (through PagerDuty or the `@incident-managers` Slack handle) and bringing them into an active troubleshooting call, or it may mean providing instructions or context for situations you have handled that have some follow-up action. If there's a situation that occurred (or is actively happening) during your shift, it's your responsibility to prepare the next on-call incident manager.
+
+In the case that the next on-call incident manager is not available, consider finding an available team member that can cover that shift. You can use the channels `#im-general`, `#staff_plus_engineers` and `#eng-managers` for this task.
+If you end your shift and the next shift starts while looking for coverage, create a pager duty override ([example](#can-i-shift-my-incident-manager-on-call-days-around) of how to create an override) to make sure that you're pinged if an incident occurs while doing this.
+Once a team member for the shift coverage is found, another pager duty override should be created.
+
+[infrastructure leadership escalation](/handbook/engineering/infrastructure/incident-management/#infrastructure-leadership-responsibilities) will be paged if the ping for the on-call incident manager is not answered. However, if there is an ongoing incident at the end of your shift,
+it is important that the `Incident lead` role (in incident.io) is covered and taken over from you at the end of your shift.
+
 
 ### Additional resources
 
