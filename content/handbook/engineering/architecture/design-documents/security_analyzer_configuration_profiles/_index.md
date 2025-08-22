@@ -4,7 +4,7 @@ status: proposed
 creation-date: "2024-10-31"
 authors: [ "@theoretick", "@ahmed.hemdan" ]
 coach: [ ]
-approvers: [ "@or-gal", "@smeadzinger" ]
+approvers: [ "@or-gal", "@g.hickman" ]
 owning-stage: "~sec::security risk management"
 participating-stages: [ "~sec::application security testing" ]
 toc_hide: true
