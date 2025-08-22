@@ -79,7 +79,7 @@ a scan is ran (i.e. within CI, upon registry push, upon git push, etc..) is out 
 - *Rule* - A collection of patterns associated with an identifiable vulnerability. A rule has a unique identifier and metadata (i.e. severity).
 - *Rule augmentation* - A rule whose pattern has been modified to increase specificity or scope of detection
 - *Rule exclusion* - A rule that has been disabled for a given scan profile configuration
-- *Rule override* - A rule whose metadata properties have been overridden; i.e. a change in severity change
+- *Rule override* - A rule whose metadata properties have been overridden; i.e. a change in severity
 
 - *Enablement* - When an analyzer has been configured to run by default for a given project and detection context
 - *Enforcement* - When an analyzer has been "enabled" and can only be disabled by elevated permissions
@@ -87,7 +87,7 @@ a scan is ran (i.e. within CI, upon registry push, upon git push, etc..) is out 
 
 ### Terms to Avoid
 
-The following terms are broad, multifacted, and can lead to confusion in overlapping intent. They should be avoided without qualifies.
+The following terms are broad, multifacted, and can lead to confusion in overlapping intent. They should be avoided without qualifiers.
 
 - Configuration
 - Customization
