@@ -152,7 +152,7 @@ The Senior Manager, Revenue Accounting reports to the Director, Revenue Accounti
 
 #### Senior Manager, Revenue Job Grade
 
-The Senior Manager, Revenuer Accounting is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
+The Senior Manager, Revenue Accounting is a [grade 9](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
 #### Senior Manager, Revenue Accounting Responsibilities
 
