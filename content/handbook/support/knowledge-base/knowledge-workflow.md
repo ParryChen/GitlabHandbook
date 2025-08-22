@@ -16,9 +16,11 @@ Before creating a new article, search the existing knowledge articles to make su
 - The article is `Published`
 
 {{% alert title="Note" color="primary" %}}
+
 - When creating the knowledge article it should always be in `In Progress` status.
 - `Awaiting Review` status will be used when assigning to a Technical Reviewer.
 - `Ready to Publish` status will be used for articles that are reviewed and ready to be published on a specific date (Example: articles set for product releases)
+
 {{% /alert %}}
 
 ## Modify a Knowledge article
