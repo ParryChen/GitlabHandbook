@@ -102,7 +102,7 @@ it is essential that the `Incident lead` role (on incident.io for that incident)
 
 - [Reporting an incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident)
 - [IMOC Checklist](https://gitlab.com/gitlab-com/runbooks/-/blob/master/incidents/general_incidents.md#imoc-checklist)
-- [IMOC Responsibilities](/handbook/engineering/infrastructure/incident-management/#responsibilities)
+- [IMOC Responsibilities](/handbook/engineering/infrastructure/incident-management/#incident-manager-on-call-imoc-responsibilities)
 - [Runbook IMOC](https://gitlab.com/gitlab-com/runbooks/-/blob/master/on-call/checklists/imoc.md)
 - [Monitoring](/handbook/engineering/monitoring/)
 
