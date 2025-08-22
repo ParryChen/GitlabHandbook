@@ -144,9 +144,11 @@ deploy:
     OKTA_TOKEN:
       file: false
       vault: ${VAULT_SECRETS_PATH}/shared/apikeys/okta@ci
+      token: $VAULT_ID_TOKEN
     GOOGLE_SECRET:
       file: true
       vault: ${VAULT_SECRETS_PATH}/shared/google/googlekey@ci
+      token: $VAULT_ID_TOKEN
 ```
 
 Note the following:
