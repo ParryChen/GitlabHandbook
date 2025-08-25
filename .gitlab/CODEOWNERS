@@ -213,6 +213,7 @@
 /content/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics/ @pjphillips
 /content/handbook/engineering/infrastructure-platforms/developer-experience/developer-tooling/ @mgamea
 /content/handbook/engineering/infrastructure-platforms/developer-experience/test-governance/ @ndenisenko @amyphillips
+/content/handbook/engineering/infrastructure-platforms/developer-experience/performance-enablement/ @amyphillips
 
 ^[Engineering-READMEs]
 /content/handbook/engineering/readmes/andras-horvath.md @andrashorvath
