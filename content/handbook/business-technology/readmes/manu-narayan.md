@@ -73,4 +73,3 @@ My expectations are aligned with our ways of working and CREDIT values, and here
 * I am the Chief Information Officer at GitLab
 * I have responsibility for enterprise technology, the company's data strategy and our Enterprise-wide internal AI strategy
 * My job is to ensure we make technology decisions that support GitLab's rapid growth while ensuring the company's own operations reflect the DevSecOps principles it advocates to customers.
-
