@@ -4,7 +4,7 @@ owning-stage: "~devops::tenant-scale"
 group: cells-infrastructure
 creation-date: "2025-05-08"
 authors: ["@tkhandelwal3"]
-coach:
+coach: "@sxuereb"
 approvers: []
 toc_hide: true
 ---
@@ -64,7 +64,6 @@ Note: `us-central-1` does not exist in AWS; only `us-east` and `us-west` regions
 export const options = {
   vus: 100,           // 100 virtual users
   duration: '360s',   // 6 minutes per run
-  // Connection reuse enabled due to socket exhaustion issues with noConnectionReuse
 };
 ```
 
