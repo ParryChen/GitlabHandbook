@@ -513,11 +513,23 @@ This menu is where registrant management occurs
 
 #### Analytics
 
-This section allows for viewing of data directly collected by Goldcast, such as email send rates, survey+polls results and engagement stats. Not all of this information is shared to Marketo at launch and plans to export some of this data will come later
+_Available Data_ 
 
-This section also gives access to see registrants' `Magic Links`. A magic link is the link emailed directly to registrants that allows them to access the event. In the event a user reaches out about not getting access to the event, this is the custom link they need 
+- Email Metrics: : Send rates and delivery statistics
+- Engagement: Poll/survey results and participation stats
+- CTA Performance: Track successful CTA clicks
+- Attendance: Registration and show-up rates
+ _Note: you can share your event dashboard from Goldcast via email or link sharing._
+- More about Analytics and Reporting in Goldcast [here](https://help.goldcast.io/en_US/reporting-analytics).
 
-Many attributes can be found in this dashboard, including the number of successful CTA clicks 
+_Magic Links_
+
+- Purpose: Direct access links emailed to registrants
+- Troubleshooting: Use this section to find individual attendee access links and share their custom link with them 
+- Access: Available in Analytics dashboard
+ _Note: Not all Goldcast data syncs to Marketo at launch. Export capabilities for additional data planned for future releases._
+
+More about Magic Links [here](https://www.goldcast.io/blog-post/attendee-experience-event-login). 
 
 ## Inside an Event
 
