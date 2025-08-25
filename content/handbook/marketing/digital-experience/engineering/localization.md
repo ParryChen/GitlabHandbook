@@ -29,21 +29,17 @@ All of this has been synthesized by the [following issue comment](https://gitlab
 1. Technology: The engineering review process, and integration with other tools
 1. People: Project management, including flow and organization
 
-
 ### FAQ
-
 
 #### What is Argo? How do I request access to Argo?
 
 Argo is a translation service used by the localization team to manage files and assets that are to be translated. This epic was created to track onboarding into [Argo](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/156). Here are issues that talk about [assets](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/173) and [requests](https://gitlab.com/gitlab-com/localization/localization-team/-/issues/174) in the UI. You can request content that lives in YAML.
 
-
-#### I want to be able to approve content change MRs for my locale, how do I do that? 
+#### I want to be able to approve content change MRs for my locale, how do I do that?
 
 Make sure you are added to the appropriate `CODEOWNERS` file in the [repository for the appropriate locale](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob/main/.gitlab/CODEOWNERS?ref_type=heads).
 
-At a bare minimum, make sure the **check the review app** before pushing to production! As an additional safeguard, we would recommend having another reviewer sanity check content whenever a change is substancial. While that may not always be possible, it helps to prevent regressions especially during the first pass at a page being localized.  
-
+At a bare minimum, make sure the **check the review app** before pushing to production! As an additional safeguard, we would recommend having another reviewer sanity check content whenever a change is substancial. While that may not always be possible, it helps to prevent regressions especially during the first pass at a page being localized.
 
 #### When should pages become translated? Is it possible to release pages in multiple languages?
 
@@ -51,11 +47,9 @@ We are not in a mature enough spot to release in multiple languages. In our curr
 
 As a rule, we are firing off translation requests _after_ the page is live in English. This is to avoid back and forth between content and localization. This means that we cannot start translating a page until after the English page is released.
 
-
 #### Best practices for content editors adding localized content
 
 Many of our webpages were built using a variety of standards, so some webpages will require a code change the first time they are localized. For this reason, if it's the first time a page is being translated, it's best if a DEx engineer reviews the page first. After any necessary code changes have been made and merged, content editors can edit translated content. An exception to this rule is the Homepage and Pricing page - please make your edits then tag a DEx engineer to review and publish. In general, we avoid making changes on Fridays so as to avoid any potential bugs appearing on the weekend - if it's anything other than a small content change or typo, try to avoid publishing changes on Fridays.
-
 
 ### Engineering
 
