@@ -70,7 +70,7 @@ limited to that area and they also work in other areas as needed.
 Projects can consist of one or multiple epics.
 Each epic that is part of a project gets a DRI from engineering assigned during the implementation phase.
 We track progress in our team's [epic progress dashboard](https://gitlab.com/groups/gitlab-org/-/epic_boards/2071697?label_name%5B%5D=group%3A%3Aorganizations).
-And epic's status is updated by various team members as such:
+An epic's status is updated by various team members as such:
 
 1. A team member creates a new epic for a project and defines the goals and benefits of the epic in the description.
 1. If design is needed, the product manager marks the epic as `workflow::ready for design`. Backend only items such as table migrations or partitioning do not need this step.
