@@ -156,9 +156,12 @@
 {{- range (slice | append .) }}
 {{- with . }}
 {{- if hasPrefix . "#" }}
-{{- $twTeam = append $twTeam (dict "name" . "slack_channel" true) }}
+{{- $twTeam = $twTeam | append (dict "name" . "slack_channel" true) }}
 {{- else }}
-{{- $twTeam =  append $twTeam ($team_data.Get . | default slice) }}
+{{- $teamMember := $team_data.Get . }}
+{{- if $teamMember }}
+{{- $twTeam = $twTeam | append $teamMember }}
+{{- end }}
 {{- end }}
 {{- end }}
 {{- end }}
