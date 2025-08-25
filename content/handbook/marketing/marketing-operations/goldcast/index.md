@@ -483,7 +483,40 @@ When the Goldcast event and Marketo program are connected, Goldcast will automat
 
 ### Webinar
 
-From within a Goldcast webinar, there are a four primary tabs most will utilize: `Event`, `Registration`, `Analytics` and `Edit Event`. The `Integrations` tab is likely to go unused by most, as that deals with the Marketo integrations --which are already set--. However, in the event of the Marketo token sync failing, the FORM ID and EVENT ID are located in the Integrations menu. The `Email` tab will only really be utilized when needing to send reschedule related emails, as described further down this page, or cancellation emails. 
+#### Webinar Navigation Tabs 
+
+- **Event** - Core event management and settings
+- **Registration** - Registrant management (custom Magic links)
+- **Email** - Coordination of your email communications (Schedule, Templates)
+ _The `Email` tab will only be utilized when you need to send reschedule-related emails, as described further down this page, or cancellation emails._
+- **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side)
+- **Integrations** - Marketo integration settings (typically pre-configured)
+- **Edit Event** - Event configuration and asset management (Details, Subtitles, Captions,  Assets including polls, surveys, videos and slides and Settings like Q&A, Audience count, Chat settings)
+
+#### Webinar Primary Menu 
+
+_Speaker and Staff Management_
+
+- Invitations: Automatically sends invite emails when adding speakers/staff (with custom Magic links) 
+ Note: If the speaker has been added to Goldcast before, once you add an email address all other information will be autopopulated.
+- Profile Setup: Upload name, title, and photo
+- Customization: Rename speakers tab and add descriptions
+
+_Design and Branding_
+
+- Registration Page: Hover and select "Design" to customize using block system
+- Event Stage: Hover and select "Design" to customize the live event interface (recommended for producers to preview)
+- Templates: Use included templates as starting points for customization
+ Note: Speaker information automatically populates on landing pages once loaded into the event.
+
+_Call to Action (CTA)_
+
+- By default, we have added a CTA button “Talk to an Expert” to all our templates that are synced to Marketo. The button is available on the stage. Once attendees click on the button, they will see a pop-up message confirming their click. We have a custom trigger in place to notify relevant team members about CTA button clicks. More about CTA button [here](https://help.goldcast.io/en_US/engagement-tools/how-to-customize-the-call-to-action-cta-button). 
+
+_Content Viewing_
+
+- AI Content: Generated content appears after event conclusion and recording processing (Content Lab)
+
 
 ### Event
 
