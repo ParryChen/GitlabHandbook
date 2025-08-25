@@ -490,7 +490,7 @@ Add media using `figures`, which connect the visual with a caption. Here is the 
 
 Smaller commits make collaboration easier. To keep things organized, only make the smallest changes necessary within a single merge request. For instance, if you need to make updates to both the Typography and the Brand Motion pages, break up the changes into two MRs.
 
-1. Use [conventional commits](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/main/doc/commits.md#pajamas-commit-conventions). The commit message needs to start with a capital letter and be under 72 characters in length; the merge request description is where you can add more details. 
+1. Use [conventional commits](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/main/doc/commits.md#pajamas-commit-conventions). The commit message needs to start with a capital letter and be under 72 characters in length; the merge request description is where you can add more details.
    1. **Commit example:** `Feat(BrandMotion): embed video samples`.
       1. '*Feat*' indicates the '*type*' of commit.
       1. '*BrandMotion*' identifies the site page the changes were made to.
