@@ -545,6 +545,26 @@ _Magic Links_
 
 More about Magic Links [here](https://www.goldcast.io/blog-post/attendee-experience-event-login). 
 
+#### Troubleshooting
+
+**Marketo Integration**
+
+- If token sync fails, find FORM ID and EVENT ID in Integrations menu
+
+
+**Access Issues**
+
+- If user has an issue with accessing the event, provide their Magic Link that you can find in the Analytics section of your event  
+- Each attendee has a unique Magic link in calendar invite (registration confirmation email) and reminder emails from Goldcast that allows them to access the event
+
+**Technical Issues**
+
+- Goldcast shows pop-up warning if speakers are speaking on mute
+- Use "Stop Sharing" button to remove shared media (only click if you're controlling the presentation)
+- Ensure Session Redirection Strategy set to Automatic
+
+More troubleshooting cases and solutions are available [here](https://help.goldcast.io/en_US/troubleshooting).
+
 ## Inside an Event
 
 From the Producer view during an event, you'll find key controls organized into several functional areas:
