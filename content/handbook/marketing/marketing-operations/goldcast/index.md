@@ -517,7 +517,6 @@ _Content Viewing_
 
 - AI Content: Generated content appears after event conclusion and recording processing (Content Lab)
 
-
 ### Event
 
 Within a Goldcast event, the menu arrangement differs in placement but carries much of the same information and options. Key differences are placement of the menu options and access to menus for `Agenda`, `Rooms` and `Booths` management differ. See below for more detail
