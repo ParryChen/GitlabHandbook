@@ -15,6 +15,30 @@ For questions about Goldcast, reach out to mktgops via our Slack channel or thro
 
 All GitLab team members can find all 4 implementation training videos performed by Goldcast staff in [this folder](https://drive.google.com/drive/folders/0AHjp9Psp-iDuUk9PVA) 
 
+## Goldcast Video Tutorials 
+
+Please consider the lessons below as additional resources. As a starting point, please refer to the implementation training videos performed by Goldcast staff for the GitLab team.
+
+- Lesson 1: [What Is Goldcast Studio & How to Use It](https://help.goldcast.io/en_US/enterprise/what-is-goldcast-studio-how-to-use-it)
+- Lesson 2: [Create a Smart Webinar](https://help.goldcast.io/en_US/enterprise/create-a-smart-webinar)
+- Lesson 3: [Customize Webinar Details & Engagement Tools](https://help.goldcast.io/en_US/enterprise/customize-webinar-details-engagement-tools)
+- Lesson 4: [Review Your Webinar Dashboard](https://help.goldcast.io/en_US/enterprise/review-your-smart-webinar-dashboard)
+- Lesson 5: [Webinar Registration & Emails](https://help.goldcast.io/en_US/enterprise/registration-email)
+- Lesson 6: [Webinar Analytics & Integrations](https://help.goldcast.io/en_US/enterprise/analytics-integrations)
+- Lesson 7: [Create an Event](https://help.goldcast.io/en_US/enterprise/create-an-event-single-or-multi-session)
+- Lesson 8: [Review the Dashboard & Event Details](https://help.goldcast.io/en_US/enterprise/review-the-dashboard-event-details)
+- Lesson 9: [Build Your Event Agenda & Add Speakers](https://help.goldcast.io/en_US/enterprise/build-your-event-agenda-add-speakers)
+- Lesson 10: [Create Rooms & Booths](https://help.goldcast.io/en_US/enterprise/create-rooms-booths)
+- Lesson 11: [Set Up Event Registration](https://help.goldcast.io/en_US/enterprise/set-up-event-registration)
+- Lesson 12: [Event Look & Feel](https://help.goldcast.io/en_US/enterprise/event-look-feel)
+- Lesson 13: [Event Emails & Schedule](https://help.goldcast.io/en_US/enterprise/event-emails-schedule)
+- Lesson 14: [Event Recordings, Integrations & Analytics](https://help.goldcast.io/en_US/enterprise/recordings-integrations-analytics)
+- Lesson 15: [Create an Event Template](https://help.goldcast.io/en_US/enterprise/create-an-event-template)
+- Lesson 16: [Create a Series](https://help.goldcast.io/en_US/enterprise/create-a-series)
+- Lesson 17: [Create Hub Pages](https://help.goldcast.io/en_US/enterprise/create-hub-pages)
+- Lesson 18: [Producing a Goldcast Event](https://help.goldcast.io/en_US/enterprise/producing-a-goldcast-event)
+- Lesson 19: [Speaking at a Goldcast Event](https://help.goldcast.io/en_US/enterprise/step-by-step-guide-for-speaking-at-a-goldcast-event)
+
 ## Official Goldcast Resources
 
 - The [Goldcast Knowledge Base](https://help.goldcast.io/) houses a plethora of step-by-step guides that walk through all aspects of the platform.
