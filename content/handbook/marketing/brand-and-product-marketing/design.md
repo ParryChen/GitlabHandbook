@@ -409,7 +409,7 @@ We upload and pull work locally from the [Brand Design repository](https://gitla
   - `git add .` - use this command before pushing your work; it will add all the files you have made changes to
   - `git commit -m "`[insert description of changes]`"` - include a message with a summary of your changes; this is viewable to everyone and provides context
   - `git push origin main` - this will push all your changes back to the repository, including the commit message to describe the changes
-  - `git pull --rebase`, followed by, `git push origin main` - use these two commands to reset if you receive an error when pushing  
+  - `git pull --rebase`, followed by, `git push origin main` - use these two commands to reset if you receive an error when pushing
 
 #### File naming conventions
 
