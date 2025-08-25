@@ -230,7 +230,7 @@ Please reach out to `#security-help` in slack, or tag the team managing the issu
 
 ### Internal Documentation
 
-- [Unified Security Risk Management Epic #153](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/-/epics/153)
+- [Unified Security Risk Management Epic](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/-/epics/153)
 - [Security Risk Sources](https://internal.gitlab.com/handbook/security/#security-risk-sources)
 - [GitLab Issue Triage Guidelines](/handbook/product-development/how-we-work/issue-triage/)
 - [StORM Program Procedures](/handbook/security/security-assurance/security-risk/storm-program/)
