@@ -551,7 +551,6 @@ More about Magic Links [here](https://www.goldcast.io/blog-post/attendee-experie
 
 - If token sync fails, find FORM ID and EVENT ID in Integrations menu
 
-
 **Access Issues**
 
 - If user has an issue with accessing the event, provide their Magic Link that you can find in the Analytics section of your event  
