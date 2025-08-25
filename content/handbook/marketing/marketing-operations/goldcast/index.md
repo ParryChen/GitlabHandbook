@@ -503,13 +503,27 @@ Enable `Booths` to let the audience explore themed GitLab content or sponsored c
 
 #### Registration Menu
 
-This menu is where registrant management occurs
+**Registrants**
 
-- Program and Event Statuses can be controlled from this menu or from within Marketo. Statuses will sync automatically between the systems. From within Goldcast, the only statuses available for manual change are `Registered`, `Canceled` and `Rejected`. 
-- `Waitlisted` is assigned automatically by changing the event settings and may cause an error in Marketo to change registrants manually from `Registered` to `Waitlisted`
-- `Canceled` disables access to the event whereas `Rejected` is treated more like `blocked`
-- Tracking Pixels and Tags are applied via the template and should not be tampered with without discussing with Marketing Ops/Analytics
-- `Form` allows changes to the registration form, like adding or removing fields. If there is a need to have more custom field data in Marketo, consult Marketing Ops and do not make such a change yourself
+[Available Statuses](https://help.goldcast.io/en_US/general-integrations/4404985089691-goldcast-event-engagement-activities#:~:text=team%20for%20assistance.-,Supporting%20Waitlisted/Rejected%20/Canceled%20Activities,Webhooks) (syncs automatically with Marketo)
+
+- Registered: Standard attendee status
+- Canceled: Disables event access
+- Rejected: Blocks access (stronger than canceled)
+- [Waitlisted](https://help.goldcast.io/en_US/waitlist/22757974169115-faqs-troubleshooting): Auto-assigned based on event settings
+
+_Heads up: Manually changing registrants to "Waitlisted" may cause Marketo errors._
+
+More about managing registrants [here](https://help.goldcast.io/en_US/managing-registrants). 
+
+**Tracking Pixels and Tags**
+
+- Tracking [Pixels and Tags](https://help.goldcast.io/registration-page-form/21919602121755?from_search=198551411&swifty_search_highlight=pixels) applied via template (do not modify without Marketing Ops approval)
+
+**Form** 
+
+- [Field Management](https://help.goldcast.io/en_US/registration-page-form/16630571612443-creating-and-editing-registration-forms): Add/remove registration fields
+- [Custom Fields](https://help.goldcast.io/general-integrations/26870942552603-custom-field-mapping?from_search=198551432&swifty_search_highlight=custom+fields): Consult Marketing Ops before adding Marketo custom fields
 
 #### Analytics
 
