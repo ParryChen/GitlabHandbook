@@ -139,7 +139,7 @@ The following extend the main [requirements](#requirements) for this role.
 
 The Engineering Manager in the Engineering Division is a [grade 8](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades).
 
-### Engineering Manager Machine Learning Responsibilites
+### Engineering Manager Machine Learning Responsibilities
 
 - Leverage their knowledge to lead teams of machine learning engineers and other engineers to tune, train, and create unique ML models, test 3rd party models using decision science, and create/maintain components to apply machine learning to the GitLab product
 - Lead teams at GitLab develop and implement models to support and enable experimental, beta, and generally available AI features in GitLab.
@@ -174,7 +174,7 @@ Machine Learning Engineers have the following job-family performance indicators.
 - [Open MR Review Time (OMRT)](/handbook/engineering/development/performance-indicators/#open-mr-review-time-omrt)
 - [Open MR Age (OMA)](/handbook/engineering/development/performance-indicators/#open-mr-age-oma)
 
-Machine Learrning Managers have the same [engineering manager performance indicators](/job-families/engineering/development/backend/manager/#performance-indicators) as other engineering managers.
+Machine Learning Managers have the same [engineering manager performance indicators](/job-families/engineering/development/backend/manager/#performance-indicators) as other engineering managers.
 
 ## Career Ladder
 
@@ -189,7 +189,7 @@ Candidates for this position can expect the hiring process to follow the order b
 For Individual Contributors:
 
 - As part of the application, candidates are asked to complete a short technical questionnaire, with a possibility of additional technical questions being asked if needed after the application is submitted.
-- Next, candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/#screening-call) with one of our Technical Recruiters
+- Next, candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/candidate-faq/#screening-call) with one of our Technical Recruiters
 - Next, candidates will be invited to schedule a 90 minute technical interview with one of our Backend Engineers
 - Next, candidates will be invited to schedule a 60 minute interview with one of our Backend Engineering Managers
 - Next, candidates will be invited to schedule a 60 minute interview with our Director of Engineering
@@ -198,7 +198,7 @@ For Individual Contributors:
 
 For Managers:
 
-- Selected candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/#screening-call) with one of our Technical Recruiters
+- Selected candidates will be invited to schedule a 30 minute [screening call](/handbook/hiring/candidate-faq/#screening-call) with one of our Technical Recruiters
 - Next, candidates will be invited to schedule a 60 minute first interview with a Director of Engineering
 - Next, candidates will be invited to schedule a 45 minute second peer interview with an Engineering Manager
 - Next, candidates will be invited to schedule a 45 minute third interview with another member of the Engineering team

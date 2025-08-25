@@ -18,8 +18,10 @@ For urgent items, feel free to use the Slack channel (internal): [#g_organizatio
 ### Vision
 
 The team is working on developing a more scalable, unified architecture for GitLab through the implementation of Organizations as a new top-level entity.
+
 Organizations serve as logical containers that enable distribution across a [cellular architecture](/handbook/engineering/architecture/design-documents/cells/) while bridging functionality gaps between self-managed and SaaS GitLab instances.
 The new Organizations entity acts as an umbrella for multiple top-level groups, allowing enterprises to aggregate content across groups, implement organization-wide roles, and isolate content from other Organizations.
+
 Simultaneously, the team aims to improve Groups and Projects by addressing several key challenges: creating more flexible hierarchies to accommodate diverse enterprise structures, reducing confusion around project nesting within groups, enhancing discoverability across the product, standardizing deletion and recovery processes, and improving archiving functionality and visibility.
 These improvements collectively work toward creating a more intuitive, flexible system for enterprises to represent their business structure and manage permissions.
 
@@ -33,15 +35,21 @@ The executive summary goals for the Organizations group include:
 
 ### Team Members
 
-The following people are permanent members of the Tenant Scale group:
+The following people are permanent members of the Organizations group:
 
-{{% team-by-manager-slug manager="nick-nguyen" team="Organizations" %}}
+{{% team-by-manager-slug manager="mandrewsgl" team="Organizations" %}}
 
 ### Stable Counterparts
 
 The following members of other functional teams are our stable counterparts:
 
-{{% stable-counterparts manager="glopezfernandez" role="Tenant Scale|Principal Engineer, Data Stores|Senior Distinguished Engineer, Ops and Core Platform" %}}
+{{% engineering/stable-counterparts manager="glopezfernandez" role="Tenant Scale|Principal Engineer, Data Stores|Senior Distinguished Engineer, Ops and Core Platform" %}}
+
+### Organization Rollout Counterparts
+
+The following people are supporting our rollout of Organizations.
+
+{{< group-by-slugs atevans>}}
 
 ## Projects
 
@@ -51,13 +59,13 @@ the project, ensuring clarity on objectives with the responsibility of looking
 forward 3-6 months to identify potential blocks or risks. Their work is not
 limited to that area and they also work in other areas as needed.
 
-| Project | DRI | Team |
-| ------ | ------ | ------ |
-| [Organization backend essentials](https://gitlab.com/groups/gitlab-org/-/epics/10018) | Alex | Rutger |
-| [Organization isolation: sharding](https://gitlab.com/groups/gitlab-org/-/epics/11670) | Shubham | Leonardo da Rosa, Krasimir Angelov |
-| [Migrating project/group list pages to Vue](https://gitlab.com/gitlab-org/gitlab/-/issues/460856) | Peter | |
-| [Group archiving](https://gitlab.com/groups/gitlab-org/-/epics/15019)| Shubham | Peter |
-| [Deletion flow enhancements](https://gitlab.com/groups/gitlab-org/-/epics/10087) | Remy | Abdul, Shane |
+| Project | DRI     | Team                               |
+| ------ |---------|------------------------------------|
+| [Organization backend essentials](https://gitlab.com/groups/gitlab-org/-/epics/14111) | Tim     | Chen                               |
+| [Organization isolation: sharding](https://gitlab.com/groups/gitlab-org/-/epics/11670) | Chen    | Leonardo da Rosa, Krasimir Angelov |
+| [Migrating project/group list pages to Vue](https://gitlab.com/gitlab-org/gitlab/-/issues/460856) | Peter   | Shane                              |
+| [Group archiving](https://gitlab.com/groups/gitlab-org/-/epics/15019)| Shubham | Peter, Abdul                           |
+| [Deletion flow enhancements](https://gitlab.com/groups/gitlab-org/-/epics/10087) | Remy    | Abdul, Shane                       |
 
 Projects can consist of one or multiple epics.
 Each epic that is part of a project gets a DRI from engineering assigned during the implementation phase.
@@ -75,12 +83,11 @@ And epic's status is updated by various team members as such:
 
 We are a globally distributed group and we communicate mostly asynchronously,
 however, we also have synchronous meetings. It's unlikely everyone can attend
-those meetings, so we record them and share written summaries ([agenda](https://docs.google.com/document/d/1W7QsQL_2wMLW9KJU5ZEZdyIqYtRC6_bwOoNXJUWNbiU/edit)).
-Currently we have the following recurring meetings scheduled:
+those meetings, so we record them and share written summaries ([agenda](https://docs.google.com/document/d/1Z90O_U3mrUoRkmeb5ZqtoM351ASoRTnuFiuou4IMY_k/edit?tab=t.0#heading=h.cbjs5jlz67tt)).
 
-- Weekly Monday - Tenant Scale Group Sync (APAC/EMEA) 8:30AM UTC (2:30AM PDT)
+We currently have the following recurring meetings scheduled:
 
-## Work
+### Weekly Wednesday - Organizations Team Sync
 
 The Product Manager (PM) compiles the list of issues following
 the [product prioritization process](/handbook/product/product-processes/#prioritization),

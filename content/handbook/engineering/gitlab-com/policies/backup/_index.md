@@ -20,6 +20,12 @@ Customer data is stored in the following locations:
 1. The CustomersDot database, which manages subscriptions and purchases
 1. Git repositories
 
+## Not in Scope
+
+1. Customer Data stored in the Redis cache
+   1. Data queued for processing
+   1. Sessions and other cached data
+
 ## Roles & Responsibilities
 
 | Role                      | Responsibility                                                                 |
@@ -39,15 +45,29 @@ GitLab defines:
 
 #### PostgreSQL Databases
 
-GitLab.com database backups are taken every 24 hours, with incremental updates every 60 seconds. The data is securely streamed to [GCS](https://cloud.google.com/storage), encrypted, and retained for 90 days. The CustomersDot database is backed up daily with a retention period of 7 days.
-
-All databases are continuously monitored to ensure successful backups, with alerts triggered for missing backups. Restore processes are validated through regular restoration from disk snapshots and replaying WAL segments.
+| Area                | Details                                                                                                           |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Backup frequency    | A full backup is taken every 24 hours, with incremental updates every 60 seconds                                  |
+| Storage             | Stored in [GCS](https://cloud.google.com/storage)                                                                 |
+| Encryption          | Backup data is encrypted in transit and at rest                                                                   |
+| Retention           | 90 days (7 days for CustomersDot database)                                                                        |
+| Loss prevention     | [Soft Delete](https://cloud.google.com/storage/docs/soft-delete) enabled, with 7 day retention                    |
+| Location/redundancy | [Multi-region geo redundancy](https://cloud.google.com/storage/docs/availability-durability)                      |
+| Monitoring          | All databases are continuously monitored to ensure successful backups, with alerts triggered for missing backups. |
+| Restore validation  | Regular restoration from disk snapshots and replaying WAL segments                                                |
 
 #### Git Repositories
 
-Repositories are backed up hourly using block-level disk snapshots. These snapshots are stored in multi-region object storage and retained for 14 days. All disks are monitored, with alerts triggered for missing snapshots.
-
-Restore validation is conducted by randomly sampling disks and restoring recent snapshots.
+| Area                | Details                                                                                      |
+| ------------------- | -------------------------------------------------------------------------------------------- |
+| Backup frequency    | Repositories are backed up hourly using block-level disk snapshots.                          |
+| Storage             | Stored as GCP [Standard snapshots](https://cloud.google.com/compute/docs/disks/snapshots)    |
+| Encryption          | Snapshots are encrypted at rest                                                              |
+| Retention           | 14 days                                                                                      |
+| Loss prevention     | Retained after source disk deletion                                                          |
+| Location/redundancy | [Multi-region geo redundancy](https://cloud.google.com/storage/docs/availability-durability) |
+| Monitoring          | All disks are monitored, with alerts triggered for missing snapshots                         |
+| Restore validation  | Conducted by randomly sampling disks and restoring recent snapshots.                         |
 
 #### Object Storage
 
@@ -76,6 +96,6 @@ Exceptions to this policy will be managed in accordance with the [Information Se
 
 ## References
 
-- [Records Retention & Disposal](/handbook/security/records-retention-deletion/)
+- [Records Retention & Disposal](/handbook/security/standards/records-retention-deletion/)
 - [Disaster Recovery runbooks](https://gitlab.com/gitlab-com/runbooks/-/tree/master/docs/disaster-recovery)
 - [GameDays](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/disaster-recovery/gameday.md)

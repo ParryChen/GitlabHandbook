@@ -52,7 +52,7 @@ Once per day, closed issues in the [training project](https://gitlab.com/gitlab-
 
 Every hour, a scheduled job checks the letter of employment requests spreadsheet for new entries. For each entry, a letter of employment will be generated using the team member's Workday data. The letter is then sent directly to the team member's work email address.
 
-To retrieve your letter of employment, please use the process in the internal handbook [here](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/frequently_requested/#letter-of-employment).
+To retrieve your letter of employment, please use the process in the internal handbook [here](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/frequently_requested/#letter-of-employment).
 
 ## Entities sync
 
@@ -77,18 +77,6 @@ Synced fields are sourced from Workday.
 - Weekend availability
 - Email
 - Manager
-
-## Weekly New hires
-
-Every Wednesday at 10AM UTC, we run the audit on all the team members who started the week before. A spreadsheet is created
-in a Google Drive folder that is shared with Total Rewards and the VP People Operations, Technology & Analytics. In the
-spreadsheet we will list all the team members that we audited and mark the columns that need to be checked.
-
-## Monthly all Team Members
-
-Every first of the month at 10AM UTC, we run the audit on all the active team members at GitLab. A spreadsheet is created
-in a Google Drive folder that is shared with Total Rewards and the VP People Operations, Technology & Analytics. In the spreadsheet
-we will list all the team members that we audited *and* that had something marked as *needs to be checked*.
 
 ## GitLab Group
 

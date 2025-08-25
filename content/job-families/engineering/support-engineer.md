@@ -97,10 +97,22 @@ You should [apply](https://job-boards.greenhouse.io/gitlab) if:
 
 ### You'll be able to thrive at GitLab
 
-- You can successfully complete a background check -- see the [GitLab Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d).
+- You can successfully complete a background check -- see the [GitLab Code of Business Conduct and Ethics](/handbook/legal/gitlab-code-of-business-conduct-and-ethics/).
 - you can demonstrate excellent spoken and written English.
 - you have the ability to use GitLab.
 - our [values](/handbook/values/) of collaboration, results, efficiency, diversity, iteration, and transparency resonate with you.
+
+## Nice-to-Haves
+
+- Experience as a GitLab user
+- Startup company experience
+- Product company experience
+- Developer platform or tool industry experience
+- Work experience on an international or multicultural team
+- Experience working in a very larg company or with a very large system
+- Open source experience
+- Comfort and experience living our [DIB Value](/handbook/values/#diversity-inclusion)
+- A mindset for asking great, thoughtful questions
 
 ## Specialties
 
@@ -152,7 +164,7 @@ There are a number of challenges that are unique when it comes to supporting the
 
 ### Support Engineer (Shift)
 
-Responsibilties mirror that of a Support Engineer with the primary variance being that the working hours and on-call shifts do not necessarily align with the traditional working hours of the engineer's region. This role is important for situations where it is not feasible to staff in a "follow the sun" manner.
+Responsibilities mirror that of a Support Engineer with the primary variance being that the working hours and on-call shifts do not necessarily align with the traditional working hours of the engineer's region. This role is important for situations where it is not feasible to staff in a "follow the sun" manner.
 
 #### Requirements
 

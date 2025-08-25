@@ -144,6 +144,11 @@ We have Geekbot automated checkins on Mondays and Fridays in the [#g_foundations
 
 We have a quarterly async retro that aligns with the company fiscal quarters and OKRs. In addition to reflecting on our quarter in general, we take a set of actions to try the next quarter and revisit how successful they were in the next retro.
 
+#### FY26Q1 Actions
+
+- Define a KTLO/Backlog grooming process and try it out (see https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/26338 for more details).
+- Documenting things is part of our definition of done (issues are not closed if there are relevant docs/runbooks/etc to be updated).
+
 ### Picking up work
 
 We have three buckets of work:
@@ -166,11 +171,7 @@ Different people are responsible for adding the `Foundations Build` label to iss
 - External requests - the Engineering manager or person on the [interrupt rotation](#interrupt-rotation) will add `Foundations Build` to issues that need attention. These will also include the `unblocks others` label to make it clear to people on the interrupt rotation which issues are external requests. The person on interrupt rotation can also actively triage incoming issues, adding the `Foundations Build` label when new issues are opened.
 - KTLO - These issues will generally be added according to a general combination of due date/priority/severity/weight. Any team member should feel empowered to add KTLO issues to the board when they fit the criteria (prioritization makes sense based on the due date/priority/severity/weight).
 
-From here, people have options when looking for what's next:
-
-1. Pick up issues related to the project they are involved with
-1. Pick up KTLO work they are interested in or to create a break between other project work
-1. Help out with external requests if the interrupt rotation has higher volume on a given week
+Each team member is expected to have one KTLO issue ongoing at a time, treated as the next priority behind project work. Monthly we review which issues are a priority, based on what we need to do and what we want to improve. These issues will have the `Foundations Next` label to make them easily identifiable. 
 
 We trust everyone to be a [Manager of One](../../../../leadership/_index.md#managers-of-one) - owning not just their own work, but the team's work - taking responsibility to define their own workflow that provides the right balance of work for them to be most impactful to the team.
 
@@ -186,21 +187,20 @@ If a team member is unavailable for more than 2 days of the week they are on tri
 
 The team member on rotation is responsible for:
 
-- Checking the [Foundations Build Board](https://gitlab.com/groups/gitlab-com/gl-infra/-/boards/7578583) throughout the week and ensuring new issues related to Foundations:
+- Checking the [Foundations Build Board](https://gitlab.com/groups/gitlab-com/gl-infra/-/boards/7578583) and [Interrupt Board](https://gitlab.com/groups/gitlab-com/gl-infra/-/boards/8885876?label_name%5B%5D=Foundations%3A%3ARequests) throughout the week and ensuring new issues related to Foundations:
   - Have the correct labels (`Foundations::*`, `Production Engineering::P*`, `workflow-infra::*`, any other applicable category labels)
   - Have a [weight](#issue-weighting).
   - Are assigned to an [appropriate epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics?state=opened&page=1&sort=start_date_desc&label_name[]=team::Foundations) if applicable.
 - Asking issue authors for more information when needed to understand the scope of work.
 - Raising any `Production Engineering::1` or `Production Engineering::2` issues and ensuring they have a DRI and are being actively worked on.
-- Completing any issues that come up that can be completed during the week. Weight 5 issues can be considered depending on the priority.
-  - Anything weight 8 or larger (more than 1 week of work) should be made clear that it will need to be scheduled around other work.
 - Responding to alerts in [`#g_foundations_alerts`](https://gitlab.enterprise.slack.com/archives/C04Q7RQC7FF).
 - Working on Renovate MRs posted in [`#g_foundations_notifications`](https://gitlab.enterprise.slack.com/archives/C04RZC5TPPD).
   - Patch updates with passing pipelines should be merged.
   - Minor updates should have their changelogs be reviewed before merging.
   - Major updates should be looked at closely to understand breaking changes before considering merging.
 - Responding to Terraform drifts related to Foundations services posted in [`#infra-terraform-alerts`](https://gitlab.enterprise.slack.com/archives/C06PZQCRUJH).
-- Responding to any Access Requests that need Foundations provisioning.
+- Responding to any Audit Requests, [Access Requests](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/26626#open-access-requests), and other similar issues that need Foundations action. It is recommended to batch such requests together, and complete once during your shift.
+- Monitoring the `#g_foundations` Slack channel and directing any questions that arise there into issues to be triaged.
 
 ### Project Management
 
@@ -264,7 +264,7 @@ Most issues for our team are tracked primarily in the [Production Engineering](h
 - A Foundations label that aligns with the bucket of work it fits best in: `Foundations::KTLO`, `Foundations::Requests`, `Foundations::Project Work`, ...
 
   > [!important]
-  > Access Requests issues must have the `Foundations::Requests` label.
+  > Access Requests issues use the `Foundations::Todo`, `Foundations::Doing` and `Foundations::Done` labels.
 
 - If there is a service label that is applicable, also apply that.
 

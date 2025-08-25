@@ -9,8 +9,12 @@ The mission of the generational understanding [TMAG](/handbook/company/culture/i
 
 ## Lead(s)
 
-- [Miles Russell](https://gitlab.com/mdrussell) - from earlier 1/3 of current workplace generations.
+- [Siddharth Dungarwal](https://gitlab.com/sdungarwal) - from earlier 1/3 of current workplace generations.
 - [Terri Chu](https://gitlab.com/terrichu) - from middle 1/3 of current workplace generations.
+
+## Executive sponsors
+
+- [Tim Zallmann](https://gitlab.com/timzallmann)
 
 ## How to Join
 

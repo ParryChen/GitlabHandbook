@@ -52,7 +52,7 @@ You are encouraged to work as closely as needed with our [stable counterparts](/
 
 Other teams that we might collaborate with include but are not limited to:
 
-- [Govern:Authentication and Authorization](/handbook/engineering/development/sec/software-supply-chain-security/authentication-and-authorization/)
+- [Govern:Authentication and Authorization](/handbook/engineering/development/sec/software-supply-chain-security/authentication/)
 - [Growth:Acquisition and Activation](/handbook/engineering/development/growth/)
 - [Fulfillment:Fulfillment Platform](/handbook/engineering/development/fulfillment/fulfillment-platform/#team-members)
 
@@ -92,21 +92,3 @@ Anti-abuse will periodically review the accuracy of PVS alerts to see where ther
 
 - Our Slack channels
   - Govern:Authorization [#g_govern_anti-abuse](https://gitlab.enterprise.slack.com/archives/C03EH5HCLPR)
-
-## Metrics
-
-{{< tableau height="600px" toolbar="hidden" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/TopEngineeringMetrics/TopEngineeringMetricsDashboard" >}}
-  {{< tableau/filters "GROUP_LABEL"="anti abuse" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/MergeRequestMetrics/OverallMRsbyType_1" >}}
-  {{< tableau/filters "GROUP_LABEL"="anti abuse" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/Flakytestissues/FlakyTestIssues" >}}
-  {{< tableau/filters "GROUP_NAME"="anti abuse" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/SlowRSpecTestsIssues/SlowRSpecTestsIssuesDashboard" >}}
-  {{< tableau/filters "GROUP_LABEL"="anti abuse" >}}
-{{< /tableau >}}

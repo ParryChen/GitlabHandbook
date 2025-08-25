@@ -5,7 +5,7 @@ description: "Information and processes related to Sustainability and ESG"
 
 ## Quick links
 
-* To learn more about Sustainability at GitLab, please take our ESG Training course available on [LevelUp](https://levelup.gitlab.com/access/saml/login/internal-team-members?returnTo=https://levelup.gitlab.com/learn/course/esg-training) and in the [Handbook](/handbook/legal/esg/esg-training/)
+* To learn more about Sustainability at GitLab, please take our ESG Training course available on [LevelUp](https://levelup.edcast.com/insights/ECL-627ad07b-b21d-4044-a109-34b12e711988) and in the [Handbook](/handbook/legal/esg/esg-training/)
 * Join the [#sustainability-esg](https://gitlab.enterprise.slack.com/archives/CPWSJBCDP) Slack channel to follow along for updates, ask questions and provide feedback
 * Customer asking ESG-related questions? Follow the steps outlined in the [Requesting Support with Customer ESG Questions](#requesting-support-with-customer-esg-questions) section below
 * [Sustainability Programs](#esg--sustainability-programs)
@@ -55,7 +55,6 @@ The purpose of the advisory committee is to create cross-functional alignment on
 * Brian Robins (Egroup)
 * Stacy Cline (ESG)
 * Kim Buncle (ESG)
-* Kelsey Turcotte (Investor Relations)
 * Lisa Boughner (Communications)
 * Amie Bright (Marketing)
 * Billy Stallings (Marketing)
@@ -66,17 +65,19 @@ The purpose of the advisory committee is to create cross-functional alignment on
 * Rendi Miller (Procurement)
 * James Shen (Finance)
 * Marin Jankovski (Infrastructure)
+* Taylor McCaslin (Product)
 
 ## ESG | Sustainability Programs
 
 ### Compliance & Reporting
 
-Like all functions at GitLab, transparency is a core focus. Every year GitLab publishes an annual ESG report where we share our approach to managing our key ESG focus areas, provide updates on programs and policies, achievements to date, metrics and targets, and plans for the future.
+Like all functions at GitLab, transparency is a core focus. Every year GitLab publishes an annual sustainability report where we share our approach to managing our key sustainability focus areas, provide updates on programs and policies, achievements to date, metrics and targets, and plans for the future.
 
-* [FY23 ESG Report](/handbook/legal/esg/fy23-esg-report/)
+* [FY25 Sustainability Report](https://res.cloudinary.com/about-gitlab-com/image/upload/v1753130195/cbvd3rruki1ahfl0l9ur.pdf)
 * [FY24 ESG Report](/handbook/company/esg/)
+* [FY23 ESG Report](/handbook/legal/esg/fy23-esg-report/)
 
-GitLab is subject to new ESG regulation in 2026, which will require public disclosure of a wide range of ESG topics, such as greenhouse gas emissions, climate risk, diversity, business ethics, and more. The Sustainability team is working cross-functionally to prepare GitLab for upcoming compliance with these regulations.
+The Sustainability team works cross-functionally to prepare GitLab for compliance with ESG regulations.
 
 The Sustainability team also supports internal teams with customer ESG questionnaires and RFPs. Customers and prospective customers are increasingly asking about GitLab's Sustainability programs, including questions related to GitLab's climate commitments and greenhouse gas emissions. Many of our customers are also subject to ESG regulation and we expect customer ESG questions to continue to increase as they look to better align to new regulations.
 
@@ -96,24 +97,34 @@ GitLab's Climate Action Program consists of four pillars:
 
 1. **Measure & Report:** Every year GitLab conducts an annual greenhouse gas (GHG) inventory in alignment with the GHG Protocol, the global best practice carbon accounting standard. We publish the results of the inventory in our annual ESG report and have the data assured by a third-party. In 2026, GitLab is subject to new regulations in the US and the EU that will make these disclosures mandatory.
 
-2. **Act:** As a fully remote software company, the vast majority of our emissions come from our suppliers. Please see the [Sustainable Procurement Program](#sustainable-procurement-program) for more information. The Sustainability team continues to explore other ways to reduce emissions and is doing further analysis on additional reduction pathways.
+2. **Act:** GitLab is taking action to reduce our carbon emissions. As a fully remote software company, the majority of our emissions come from our suppliers. Engaging our suppliers to measure their carbon emissions and set their own reduction targets is a critical component of our reduction pathway, which is why we have set an aspirational supplier engagement target. Please see the [Sustainable Procurement Program](#sustainable-procurement-program) for more information. The Sustainability team continues to explore other ways to reduce emissions and is doing further analysis on additional reduction pathways.
 
-3. **Engage:** This includes engaging GitLab team members in climate education and action. In 2024, we launched the [GitLab Team Member Sustainability Guide](/handbook/legal/esg/team-member-sustainability-guide/), providing actionable steps team members can take at home to minimize their environmental impact. More to come on this!
+3. **Engage:** This includes engaging GitLab team members in climate education and action. In 2024, we launched the [GitLab Team Member Sustainability Guide](/handbook/legal/esg/team-member-sustainability-guide/), providing actionable steps team members can take at home to minimize their environmental impact. In FY26, we launched our partnership with [Mammoth Climate](https://www.mammothclimate.io/en), a climate literacy and challenges platform, to further engage team members with educational materials, activities, and rewards
 
-4. **Accelerate:** While GitLab works to reduce our emissions, we are also committed to accelerating climate solutions by purchasing high quality carbon credits to cover a portion of our carbon footprint. We are proud to partner with [Rubicon Carbon](https://rubiconcarbon.com/) to purchase a diversified portfolio of high quality carbon credits, financing carbon removal projects that meet Rubicon's high standards of quality. For more information on Rubicon's Carbon Integrity Framework, check out [this webinar](https://www.youtube.com/watch?v=fuwTxwZLAyc&t=1s).
+4. **Accelerate:** While GitLab works to reduce our emissions, we are also committed to accelerating climate solutions by purchasing high quality carbon credits to cover a portion of our carbon footprint. We are proud to partner with [Rubicon Carbon](https://rubiconcarbon.com/) to purchase a diversified portfolio of high quality carbon credits, financing carbon removal projects that meet Rubicon's [high standards of quality](https://drive.google.com/file/d/1nZgd4nRqNQibnYaJI_MVAfkv0giGvlqj/view).
 
 #### Sustainable Procurement Program
 
-GitLab tracks supplier emissions as part of our annual GHG inventory. We also track our suppliers’ year over year progress made to reduce emissions.
+In FY25, GitLab set an aspirational science-aligned supplier engagement target to reduce our Scope 3 emissions: 70% of our suppliers (by emissions) will have science-aligned climate targets by FY29.
 
 Our sustainable procurement program includes the following initiatives:
 
 * Annual emissions survey to request data from suppliers in an effort to improve the accuracy of our footprint
 * Use strategic business reviews to understand key barriers suppliers face when measuring and reporting their emissions
 * Provide resources and training to suppliers on how to measure and reduce their greenhouse gas emissions
-* Provide resources and training to team members responsible for supplier selection on our new expectations of suppliers
+* Provide resources and training to team members responsible for supplier selection on our new expectations of suppliers, aligned with applicable laws.
 
 We look forward to sharing updates on this new initiative.
+
+#### GreenDevOps
+
+The Green DevOps Working Group at GitLab aims to embed sustainability throughout the software development lifecycle to reduce environmental impact while unlocking operational and business value. 
+
+Its core objectives include lowering carbon emissions and energy use, integrating green practices into business processes, enhancing customer capabilities to meet regulatory and sustainability goals, and positioning GitLab as a leader in sustainable DevOps and green software.
+
+Workstreams address areas such as cloud sustainability, CI/CD energy consumption tracking and reduction, community innovation and engagement, sustainable AI and procurement, and reporting. Each workstream is led by the Sustainability team and the relevant functional team member. 
+
+Customers who are interested in providing insights and feedback on sustainability features are encouraged to contact the Sustainability Team at esg@gitlab.com for more information.
 
 ### GiveLab
 
@@ -189,7 +200,7 @@ Team member participation is voluntary, should not interfere with work commitmen
 
 #### How to Request Volunteer Time Off
 
-Team Members taking time off to volunteer should communicate time off in advance with their manager. To request volunteer time off, follow the [Paid Time Off](/handbook/people-group/paid-time-off/#paid-time-off) procedures outlined in our handbook and reach out to People Connect via HelpLab should you have any concerns. A step-by-step guide on how to request paid time off can be found [here](https://docs.google.com/document/d/1CZvTbPfvCOHDqA9riifMNNN0wsZyaxIql14cj_M5TK8/edit?tab=t.0). Note that volunteer time off should be used towards acceptable volunteer activities and in adherence with our [GitLab Philanthropy Policy](/handbook/legal/philanthropy-policy/).
+Team Members taking time off to volunteer should communicate time off in advance with their manager. To request volunteer time off, follow the [Paid Time Off](/handbook/people-group/paid-time-off/#paid-time-off) procedures outlined in our handbook and reach out to People Operations via HelpLab should you have any concerns. A step-by-step guide on how to request paid time off can be found [here](https://docs.google.com/document/d/1CZvTbPfvCOHDqA9riifMNNN0wsZyaxIql14cj_M5TK8/edit?tab=t.0). Note that volunteer time off should be used towards acceptable volunteer activities and in adherence with our [GitLab Philanthropy Policy](/handbook/legal/philanthropy-policy/).
 
 #### Expenses and Reimbursements for Participation
 
@@ -254,7 +265,6 @@ The time commitment for a GiveLab Champion is estimated to be 3-5 hours per quar
 * Rendi Miller (Finance)
 * Emily Plotkin (Legal)
 * Kim Buncle (Legal)
-* Lauren Lopez (Legal)
 * Alisha Ward (Marketing)
 * Darwin Sanoy (Marketing)
 * Kristof Goossens (Marketing)

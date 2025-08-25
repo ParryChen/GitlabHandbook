@@ -9,7 +9,7 @@ When everyone can contribute, consumers become contributors, and we greatly incr
 
 Product marketing managers at GitLab help tell the story about the value of how GitLab helps to unlock the potential of sharing and contribution. As a Product Marketing Manager, you understand our customers, our community, and the challenges they face.  You write about their story and help them understand how GitLab can help them become the heroes they really are.
 
-We work in a unique way at GitLab, where flexibility meets a high paced, pragmatic way of working. And everything we do is in the open. We recommend looking at our [product marketing handbook](/handbook/marketing/strategic-marketing/) to get started.
+We work in a unique way at GitLab, where flexibility meets a high paced, pragmatic way of working. And everything we do is in the open. We recommend looking at our [product marketing handbook](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/) to get started.
 
 ### Job Grade
 
@@ -344,7 +344,7 @@ As a Product Marketing Manager, Market Insights, you will bring your market know
 
 ### Exec Engagement (Channel)
 
-#### Responsibilites
+#### Responsibilities
 
 - Work with our marketing, operations and sales teams to build the foundation for a world class global partner marketing program that will drive customer acquisition and revenue growth for GitLab.
 - develop programs focused on engagement programs that target our partner Executive team including but not limited to: Partner Summit, Executive Roundtables, Partner Awards and much, much more.  These programs will scale to support our growing partner and channel ecosystems.

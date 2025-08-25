@@ -25,6 +25,8 @@ EM: {{< member-by-gitlab "ryaanwells" >}}
 
 ### Security Insights
 
+PM: {{< member-by-gitlab "mclausen35" >}}
+
 EM: {{< member-by-gitlab "nmccorrison" >}}
 
 {{< member-and-role-by-gitlab "bwill" "svedova" "charlieeekroon" "dpisek" "lorenzvanherwaarden" "wandering_person" "sming-gitlab" "subashis" >}}
@@ -43,4 +45,4 @@ PM: {{< member-by-gitlab "g.hickman" >}}
 
 EM: {{< member-by-gitlab "alan" >}}
 
-{{< member-and-role-by-gitlab "aturinske" "sashi_kumar" "mcavoj" "Andyschoenen" "bauerdominic" "arfedoro" "mc_rocha" >}}
+{{< member-and-role-by-gitlab "aturinske" "sashi_kumar" "mcavoj" "Andyschoenen" "bauerdominic" "arfedoro" "mc_rocha" "imam_h" >}}

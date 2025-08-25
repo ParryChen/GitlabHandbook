@@ -20,21 +20,27 @@ Security Compliance maintains GitLab's position as the most trusted DevSecOps pl
 1. [Security certifications and attestations](../security-compliance/certifications/)
    - Gap Analysis Program: feasibility analysis for certification expansion
    - External Audit coordination and execution
+
 1. [Continuous Monitoring of GitLab's Security Controls](/handbook/security/security-assurance/security-compliance/sec-controls/) which are mapped to applicable regulatory requirements and security certifications/frameworks we have committed to.
-   - [Policy-as-code](./policy-as-code.md)
-   - [Automated evidence collection and control testing](./automated-control-testing.md)
-   - [User Access Reviews](./access-reviews.md)
-   - [Risk-based control testing](./risk-based-control-testing.md)
-   - [PCI Internal Control Review](./pci-internal-control-review.md)
-   - [FedRAMP Continuous Monitoring](./fedramp-compliance.md)
+
+- [Policy-as-code](policy-as-code.md)
+- [Automated evidence collection and control testing](automated-control-testing.md)
+- [User Access Reviews](access-reviews.md)
+- [Risk-based control testing](risk-based-control-testing.md)
+- [PCI Internal Control Review](pci-internal-control-review.md)
+- [FedRAMP Continuous Monitoring](fedramp-compliance.md)
+
 1. [Observation and Remediation Management](../observation-management-procedure.md)
-   - Identify control weaknesses and gaps (observations)
-   - Provide remediation recommendations and guidance
-   - Track remediation to completion
+
+- Identify control weaknesses and gaps (observations)
+- Provide remediation recommendations and guidance
+- Track remediation to completion
+
 1. Industry and Regulatory Monitoring and Insights
    - Monitoring drafts and changes to relevant laws, executive orders, directives, regulations, policies, standards, and guidelines.
    - Collaborating on responses to relevant RFIs, RFQs, RFPs, and requests for public comment.
    - Monitoring changes to government contractual language that could impact public sector security and compliance posture.
+
 1. Dogfooding
     - We use the GitLab product to perform our core competencies
     - We recommend GitLab feature solutions to remediate observations and reduce risk
@@ -46,11 +52,13 @@ We use agile program management and project management best practices to organiz
 
 ### Core Processes
 
-The single source of truth for all of in-progress work is the Security Compliance [team top-level epic](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/-/epics/289), which has detailed status updates, along with the [team epic board](https://gitlab.com/groups/gitlab-com/-/epic_boards/1063538?label_name[]=seccomp-roadmap) which we use to visualize workflow status and compare to our [roadmap](https://docs.google.com/presentation/d/1TEJzAkdoi_U-ubg7qhj1ZUpi2_VQYNF5DTOT5Mj1Mqo/edit?usp=sharing). All work that is directly associated with our roadmap should take place via these and issues should be opened in the [Security Compliance Team Issue Tracker project](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance/team). This is important for two reasons: It allows us to work efficiently by centralizing and organizing our work in a single place using a robust labeling scheme and it allows us to report on various operational metrics (performance indicators).
+The single source of truth for all of in-progress work is the Security Compliance [team top-level epic](https://gitlab.com/groups/gitlab-com/gl-security/security-assurance/-/epics/289), which has detailed status updates, along with the [team epic board](https://gitlab.com/groups/gitlab-com/-/epic_boards/1063538?label_name[]=seccomp-roadmap) which we use to visualize workflow status and compare to our [roadmap](https://docs.google.com/presentation/d/1TEJzAkdoi_U-ubg7qhj1ZUpi2_VQYNF5DTOT5Mj1Mqo/edit?usp=sharing). All work that is directly associated with our roadmap should take place in these and issues should be opened in the [Security Compliance Team Issue Tracker project](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance/team). This is important for two reasons: It allows us to work efficiently by centralizing and organizing our work in a single place using a robust labeling scheme and it allows us to report on various operational metrics (performance indicators).
 
 Much of our work related to the [FedRAMP Authorization Program](/handbook/security/security-assurance/security-compliance/fedramp-compliance/) is unfortunately not visible to the rest of GitLab due to regulatory mandates outside of our control. In order to bring as much transparency and visibility into our work, and to continue to track basic metrics, it is critical that we continue to use our epic board and issue tracker as much as possible, even if used to track high-level tasks with links to detailed issues within the authorization boundary.
 
-### <details><summary> How We Work</summary>
+### How We Work
+
+<details><summary>How We Work</summary>
 
 #### Epic hierarchy
 
@@ -82,7 +90,7 @@ Each epic has a single DRI who is ultimately responsible for delivering the proj
 
 The DRI needs to:
 
-1. Work with others to move issues through the boards (e.g. from triage to in progress to complete)
+1. Work with others to move issues through the boards, for example, moving from triage to in progress to complete
 1. Ensure epic and any nested child epics and issues are using the appropriate labels
 1. Ensure the epic meets criteria outlined in epic structure (next section)
 1. Provide status updates on the epic each week including accomplishments, what's next, overall health status, and any blockers
@@ -164,13 +172,14 @@ Prior to the start of a new quarter, the team will spend time refining the epic 
 - Exit criteria (break down the work into smaller, logical chunks and highlight dependencies and predecessors)
 
 When the above information is being added, the Epic will move from Triage to Ready status. The goal is to start each quarter with our planned roadmap items for that quarter in the Ready list.
+
 </details>
 
 ### Engagement Model
 
 - Slack
   - Feel free to tag `@sec-compliance-team` to reach the entire Security Compliance team
-  - The `#sec-assurance` slack channel is the best place for questions relating to our team
+  - The `#security-help` or `#security-discuss` slack channel is the best place for questions relating to our team (you can also tag @security-assurance)
 - Tag us in GitLab
   - `@gitlab-com/gl-security/security-assurance/security-compliance`
 
@@ -178,9 +187,9 @@ When the above information is being added, the Epic will move from Triage to Rea
 
 | **Key Metric** | **Why It Matters** | **How it's Calculated** | **Target Thresholds** | **Measurement Frequency** | **Reporting Mechanism** | **Additional Notes** |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| Median Time to Remediate| This metric tracks our ability to remediate compliance observations compared to our SLAs.| A calculation of the time between and issues being created and closed within the [observation project](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/observation-management) broken out by quarter and each risk level.| High = 6 months, Medium = 1 year | Quarterly | [Tableau Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/ObservationMetrics/SecCompOperationalMetrics?:iid=1)| n/a|
+| Average Time to Remediate| This metric tracks our ability to remediate compliance observations compared to our SLAs.| A calculation of the time between and issues being created and closed within the [observation project](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/observation-management) broken out by quarter and each risk level.| Remediation SLAs: Critical = 3 months, High = 6 months, Medium = 1 year, Low = 1.5 years | Quarterly | [Tableau Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/ObservationKPI/ObservationKPIs?:iid=1)| Observations will be escalated to management when the following criteria are met: the observation is critical or high risk, AND the observation relates to a top 5 risk within the SRQ/StORM program and lacks an assigned remediation owner or timeline for completion.|
 | TCV / ARR of new business opportunities by certification | This metric tracks demand ($) for certifications to prioritize efforts with Product and Engineering | We are working on adding a drop-down field to Salesforce to capture customer certification requests.| TBD | TBD| TBD | This is not complete. We are working with the sales team to make this possible.|
-| Compliance posture by NIST CSF function and category (% of controls passing) | Demonstrates the level of control effectiveness in each function/category, helping management understand which areas are strong or need improvement.| We leverage the testing consculsions for the assessments completed in the fiscal year for each NIST CSF category and function area.| 90% or greater passing in each function and category | Annual | [Tableau Dashboard](https://10az.online.tableau.com/#/site/gitlab/views/FY24SecCompControlMonitoringResults/FY24CMResults?%3Aiid=1)| n/a|
+| Compliance posture by NIST CSF function and category (% of controls passing) | Demonstrates the level of control effectiveness in each function/category, helping management understand which areas are strong or need improvement.| We leverage the testing consculsions for the assessments completed in the fiscal year for each NIST CSF category and function area.| 90% or greater passing in each function and category | Quarterly | tbd | This is not complete yet. Given the Hyperproof and GAS GRC tool transistion, and move to GCFv4, we have not completed this for FY26 data yet. Target completion Early Q3.|
 | Number of compliance findings (Observations) that are fresh| This metrics captures our ability to stay engaged with remediation owners and activities that affect our certifications and security posture. | This looks at the last updated date of the open issues in the observation management repo.| 80% of issues are fresh| Real-time| [Tableau Dashabord](https://10az.online.tableau.com/#/site/gitlab/views/ObservationMetrics/SecCompOperationalMetrics?:iid=1)| n/a|
 
 ## FY26 Strategic Initiatives
@@ -197,11 +206,11 @@ When the above information is being added, the Epic will move from Triage to Rea
 
 This charter will be reviewed and updated quarterly to ensure alignment with:
 
-1. [GitLab Strategy](/handbook/company/strategy/)
+1. GitLab Strategy
 1. [Security Division Mission and Vision](/handbook/security/#i-classfas-fa-rocket-idbiz-tech-iconsi-security-vision-and-mission)
 1. [Security's Multi-year Strategy](https://internal.gitlab.com/handbook/security/information_security_goals_and_priorities/) (internal only)
 1. [Security Assurance Mission and Vision](/handbook/security/security-assurance/#i-classfas-fa-rocket-idbiz-tech-iconsi-security-assurance-mission-and-vision)
-1. Security Assruance Multi-year Strategy - In Development
+1. [Security Assruance Multi-year Strategy](https://internal.gitlab.com/handbook/security/security-assurance/security_assurance_strategy/)
 
 Next scheduled review: [2025-07-31]
 

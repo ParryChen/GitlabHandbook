@@ -21,9 +21,8 @@ You can consider using the [kibana workflow](/handbook/support/workflows/kibana/
 
 #### Paid Subscriptions
 
-Requester must be a Group Owner of a pre-existing paid namespace.
-
-- Must [verify](/handbook/support/workflows/account_verification/) that this is who is making the request and should be in alignment with support for [Enterprise Users](/handbook/support/workflows/gitlab-com_overview#enterprise-users)
+- Only a Group Owner of a pre-existing paid namespace can make a request.
+- [Account ownership verification](/handbook/support/workflows/account_verification/) **must** be completed before any log requests are processed.
 
 > NOTE: A user cannot upgrade to a paid subscription to gain access to logging requests.
 
@@ -54,11 +53,15 @@ We cannot provide the following information:
 
 ### Sending logs and other Personal Data
 
+**Do not share logs or personal data until [account ownership](/handbook/support/workflows/account_verification/) has been verified.**
+
 Any [Personal Data](/handbook/support/workflows/personal_data_access_account_deletion/) information that is pulled by the Security Incident Response Team (SIRT),
-such as a log request, needs to be delivered compressed and password protected to the requestor with the following guidelines:
+such as for a [log request](/handbook/security/customer-requests/), needs to be delivered compressed and password protected to the requestor with the following guidelines:
 
 - The password should be a random string of at least 10+ characters including numbers, lower and upper case letters.
 - The password protected file should be attached to the ZenDesk ticket, and the password needs to be sent separately through your email account directly to the customer's email address.
+  - Use the command `zip -er [TicketNumber].zip filename` or other encryption tool to encrypt the file.
+  - Use 1Password to generate the random secure password for the encryption.
 - Once the customer had successfully received and opened the files you should delete the pulled data from your computer and the email from your mailbox.
 
 If the log files are too large to attach to the ticket in ZenDesk, refer to the [Provide large files to GitLab support](https://about.gitlab.com/support/providing-large-files/) page.

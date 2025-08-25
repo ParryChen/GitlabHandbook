@@ -163,8 +163,8 @@ The site uses the concept of page bundles, sections, and leaf pages.  A section 
 
 In general, Handbook URLs should describe their content and be as clean and easy to remember as possible.
 
-Directories (folders) and pages should use lowercase `a-z` and hyphen `-`, except for `_index.md`. Uppercase `A-Z` is allowed but discouraged.
-While Git and Hugo allow any UTF-8 character to be used in the file path, using other characters (such as a space) can cause issues with the pipeline.
+Directories (folders) and pages should use lowercase `a-z`, hyphen `-`, and underscore `_`.
+While Git and Hugo allow any UTF-8 character to be used in the file path, using other characters (such as a space) can cause issues with the pipeline, and thus, disallowed.
 
 Section:
 
@@ -324,6 +324,11 @@ Newly broken (only in "linkcheck.json", 3 issues):
    1. Did the MR change a heading that is being linked to? If so, you'll need to update the linked anchor to match the new heading.
    1. If you're linking to a heading, does it exists? Check the file in the repository instead of on the website. The links are checked pre-build, so generated content (from shortcodes and includes) don't "exist" for the link checker.
       - If the page you're linking to has a large amount of generated content (such as performance indicator pages), you can [add an exclusion to `hugolint`](https://gitlab.com/gitlab-com/content-sites/handbook-tools/hugolint/#configuration) in the relevant configuration file.
+
+#### Community contributions
+
+Pipelines for community contributions to the handbook from private forks will fail.
+Contributors should use a public fork, or preferably [the community fork](https://gitlab.com/gitlab-community/meta#gitlab-community-forks).
 
 ### Fixing default branch errors
 

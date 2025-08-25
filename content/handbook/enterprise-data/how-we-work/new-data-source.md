@@ -109,66 +109,7 @@ SELECT object_delete(json_data,'id','address')
 
 ```
 
-In this situation, you can **exclude** the column that shouldn't be processed for various reasons ([RED data](/handbook/security/data-classification-standard/#red), PII data, no value for the data or other minimization principles).
-
-#### Extraction solution
-
-The Data Team has different instruments available to extract data out of source systems (randomly ordered):
-
-- Custom made (via Python)
-- Fivetran
-- Meltano
-- Snowflake data share
-- Stitch
-- [Snowpipe](https://docs.snowflake.com/en/user-guide/data-load-snowpipe-intro)
-- [Snowflake task](https://docs.snowflake.com/en/user-guide/tasks-intro)
-
-The decision for which instrument to use, is **always** based on the combination of:
-
-1. Implementation effort.
-2. Maintenance effort.
-3. Ability to extend and adjust.
-
-Its the Data Team that determines which instrument is used. The following decision diagram is used to determine the right extraction solution:
-
-```mermaid
-graph LR
-
-%%descisions
-    api_available{API Available?}
-    data_bucket{Data available in the gcp or s3 bucket?}
-    fivetran_connector_available{Fivetran connector viable?}
-    stitch_connector_available{Stitch connector viable?}
-    data_is_ext_snowflake_sources{Data is in different Snowflake Account}
-    singer_option{Singer Tap viable?}
-    streaming{Need to low-latency load?}
-%%end solutions
-    Custom([Custom development])
-    Fivetran([Fivetran])
-    Singer([Singer])
-    Stitch([Stitch])
-    Snowflake_datashare([Snowflake data share])
-    Snowpipe([Snowpipe])
-    Snowflake_task([Snowflake task])
-%%flow
-    ds_request[New Request]-->data_bucket
-    data_bucket-->|No|api_available
-    data_bucket-->|Yes|streaming
-    streaming-->|Yes|Snowpipe
-    streaming-->|No|Snowflake_task
-    api_available-->|No|data_is_ext_snowflake_sources
-    api_available-->|Yes|fivetran_connector_available
-    stitch_connector_available-->|Yes|Stitch
-    fivetran_connector_available-->|Yes|Fivetran
-    fivetran_connector_available-->|No|stitch_connector_available
-    stitch_connector_available-->|No|singer_option
-    singer_option-->|Yes|Singer
-    singer_option-->|No|Custom
-    data_is_ext_snowflake_sources-->|Yes|Snowflake_datashare
-    data_is_ext_snowflake_sources-->|No|Custom
-```
-
-Custom development is a solution designed and developed by the GitLab Data Team. Examples of this are the current PGP and the Zuora Rev Pro extraction.
+In this situation, you can **exclude** the column that shouldn't be processed for various reasons ([RED data](/handbook/security/standards/data-classification-standard/#red), PII data, no value for the data or other minimization principles).
 
 #### Access request
 
@@ -213,7 +154,7 @@ When the execution could not continue due to the need of external intervention, 
 
 ## Red Data
 
-Red data (according to the GitLab [Data Classification Policy](/handbook/security/data-classification-standard/#data-classification-levels) is not allowed to be stored in our Data Platform (Snowflake). Therefore we will not bring in/connect new data sources that are listed in the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) with `data_classification: Red` unless there is a mission critical business reason. There is an exception process available which will enable us to evaluate the needs on a case-by-case basis and this process will require approval from BT/Data VP-level, Security and Privacy. Evaluating the business reason and obtaining approvals are part of the triage process and are governed via the new data source [template](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=[New%20Request]%20New%20Data%20Source).
+Red data (according to the GitLab [Data Classification Policy](/handbook/security/standards/data-classification-standard/#data-classification-levels) is not allowed to be stored in our Data Platform (Snowflake). Therefore we will not bring in/connect new data sources that are listed in the [tech stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) with `data_classification: Red` unless there is a mission critical business reason. There is an exception process available which will enable us to evaluate the needs on a case-by-case basis and this process will require approval from BT/Data VP-level, Security and Privacy. Evaluating the business reason and obtaining approvals are part of the triage process and are governed via the new data source [template](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=[New%20Request]%20New%20Data%20Source).
 
 **Note:** The exception process must be fulfilled to either **connect** a system with Red data and/or to **extract** Red data (fields) from that system.  However, the business case to extract Red data (fields) under the exception process will necessitate a higher standard of review than a business case that only requires connecting a Red data system without extraction of Red data (fields).  Where extraction of Red data (fields) is approved under the exception process, masking will be applied in the Data Platform (Snowflake) as described in the proceeding section.
 
@@ -228,7 +169,7 @@ When extracting new data towards Snowflake and the data source is not listed or 
 
 ## Personal data
 
-Extracting [Personal Data](/handbook/legal/privacy/#:~:text=DPIAs%20here.-,Personal%20Data,-Any%20data%2C%20individually) into the Data Platofrm (Snowflake) is allowed, but it will require additional review from our Legal Privacy team and, where applicable, the People Team. When requesting to add a new data source, the team member that requests the upstream system/data source is responsible to indicate if the data source contains personal data and which data elements it concerns. If a team member doesn't have enough knowledge to determine whether certain infomration is Personal Data, they should tag a subject matter expert and, if needed, a data engineer.
+Extracting [Personal Data](/handbook/legal/privacy/#privacy-terms) into the Data Platofrm (Snowflake) is allowed, but it will require additional review from our Legal Privacy team and, where applicable, the People Team. When requesting to add a new data source, the team member that requests the upstream system/data source is responsible to indicate if the data source contains personal data and which data elements it concerns. If a team member doesn't have enough knowledge to determine whether certain infomration is Personal Data, they should tag a subject matter expert and, if needed, a data engineer.
 
 Please note that "pseudonymized" data is still Personal Data under privacy legislation.
 

@@ -14,7 +14,7 @@ All of the benefits listed below are administered and managed by [Remote](https:
 
 ### Medical & Dental
 
-Remote will offer healthcare through Remote. See [Benefits Guide](https://remote.com/benefits-guide/brazil) for the complete list of benefits offered through Remote. . Team members have the option to add dependents to the healthcare plan at an additional cost.
+Remote will offer healthcare through Remote. GitLab Team Members are enrolled in the Standard Remote Plan. See [Benefits Guide](https://remote.com/benefits-guide/brazil) for the complete list of benefits offered through Remote. . Team members have the option to add dependents to the healthcare plan at an additional cost.
 
 Team Members hired prior to April 2022 are legacied in to the medical allowance policy. Team Members hired after April 2022 are not eligible for this policy.
 
@@ -242,6 +242,11 @@ An employee with an annual salary of 800 000 SEK.
 - the 2024 IBA (income base amount) is 76 200 SEK. This means that 7,5 IBA x 76 200 is= 571 500
 - Up to a salary of 571 500 the employee has 4,5% contribution (coming from the employer), and above 571 500 (up to 800 000) they have a 30% contribution. There is also a roof of 30% IBA, so if an employee has an annual salary over 30 IBA (2 286 000 SEK), there would be no contribution beyond that level.
 To the top of that amount, 24,26% taxes should be added.
+
+#### Voluntary Pension Contributions
+
+Team Members have the option to enroll in additional voluntary contributions (AVC) starting 1 November 2025. This benefit is funded by voluntary contributions through salary exchange. 
+Team Members who participate in this program will benefit from a tax reduction and increase in overall savings. 
 
 ### Life Insurance
 

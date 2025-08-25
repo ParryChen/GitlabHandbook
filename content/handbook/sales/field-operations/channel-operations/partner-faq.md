@@ -194,7 +194,7 @@ Yes, for the customer's overall license count to be accurate during the renewal,
 
 <details>
 <summary markdown="span">
-My customer is concerned they won't be able to renew their instance before their grace period expires and they lose access. Can a temp license extension be granted to have additional time to process the renewal?
+My customer is concerned they won't be able to renew their instance before they lose access. Can a temp license extension be granted to have additional time to process the renewal?
 </summary>
 
 On a case-by-case basis, your GitLab sales representative can request a temporary license extension in order to prevent loss of access to a subscription. Please contact your sales team for more information.
@@ -318,6 +318,6 @@ The customer must add Compute Minutes via the same procurement path as the origi
 1. Work with your GitLab Sales Rep to obtain a quote for additional Compute Minutes.
 2. Request that the GitLab Sales Rep submit an internal support ticket to provide additional Compute Minutes so the customer can get back online while the quote and order process is being completed.
 
-For additional information, the Support team's process can be found [here](/handbook/support/license-and-renewals/workflows/saas/compute_minutes/#process-for-authorising-additional-compute-minutes-for-customers-as-an-act-of-goodwill).
+For additional information, the Support team's process can be found [here](/handbook/support/license-and-renewals/workflows/saas/compute_minutes_and_storage/#process-for-authorising-additional-compute-minutes-for-customers-as-an-act-of-goodwill).
 
 </details>

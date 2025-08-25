@@ -29,15 +29,17 @@ We're happy to help you achieve your goals with Data. As a central shared servic
 
 The Data Team strives to spend the majority of its time developing and operating the Enterprise Data Platform and related systems, keeping fresh data flowing through the system, regularly expanding the breadth of data available for analysis, and delivering high-impact strategic projects. We categorize our work using the framework outlined below.
 
-| Rank | Priority | Description| Target Allocation | Prioritization Method |
-| --- | --- | --- | --- | --- |
-| 1  | Production Operations | Activities required to maintain efficient and reliable data services, including triage, bug fixes, and patching to meet established [Service Level Objectives](/handbook/enterprise-data/platform/#data-sources). | 10-20% (may fluctuate depending on incident frequency and complexity) | As needed |
-| 2  | Data Team OKRs | The Data Team identifies strategic-level OKRs in collaboration with partner teams each quarter. | 50-65% | Prioritized through the monthly [Data Leadership Forum](/handbook/enterprise-data/how-we-work/#data-leadership-forum) and committed to during our [quarterly planning process](/handbook/enterprise-data/how-we-work/planning/) |
-| 3  | Other | Other tactical work that is requested on an ad-hoc basis throughout the quarter | 15-25% | Prioritized on an ongoing basis and committed to during our [iteration planning process](/handbook/enterprise-data/how-we-work/#quarterly-and-iteration-planning). Other work that has a weight of 8 issue points or higher and is important or urgent may necessitate discussion at the Data Leadership Forum for key result prioritization and scheduling. |
+| Work Category | Description| Prioritization Method |
+| --- | --- | --- | 
+| Production Maintenance | Activities required to maintain efficient and reliable data services, including triage, bug fixes, and patching to meet established [Service Level Objectives](/handbook/enterprise-data/platform/#data-sources). | Based on severity and impact |
+| Data Team OKRs | The Data Team identifies strategic-level OKRs in collaboration with partner teams each quarter. | Prioritized through the Data Steering Committee and committed to during our [quarterly planning process](/handbook/enterprise-data/how-we-work/planning/) |
+| Business Operations | Data work and business engagement that is requested on an ad-hoc basis throughout the quarter. Includes foundational work to mature the Enterprise Data Ecosystem. | Prioritized on an ongoing basis and committed to during our [iteration planning process](/handbook/enterprise-data/how-we-work/planning/#twice-weekly-iteration-planning). |
 
-We use [scoped labels in GitLab](/handbook/enterprise-data/how-we-work/#issue-labeling) to track our issues across these priorities.
+The allocation of capacity across Production Maintenance, Data Team OKRs, and Business Operations will be determined by each pillar on a quarter-by-quarter basis in the planning file. The target allocation varies by data team pillar and needs of the business. The allocation will consider the amount of Production Maintenance support needed from the pillar, strategic initiatives that the pillar needs to support, and business operations projects that require support. Within each Work Category, issues are prioritized independently and can use the scoped Priority Label with priorities 1, 2, or 3 as options.
 
-In addition to the above priorities focused on operating and developing the Enterprise Data Platform and related systems, the Enterprise Data Team spends 5 to 10% of our time each quarter on learning and experimentation. This time is used to learn new skills, experiment with new technologies, and improve the data program. These learning and experimentation issues are prioritized between the team member and their manager while considering Individual Growth Plans and ways to improve the data program.
+We use [scoped labels in GitLab](/handbook/enterprise-data/how-we-work/#issue-labeling) to track and prioritize our issues across these work categories.
+
+In addition to the above work categories focused on operating and developing the Enterprise Data Platform and related systems, the Enterprise Data Team spends time each quarter on learning and experimentation. This time is used to learn new skills, experiment with new technologies, and improve the data program. These learning and experimentation issues are prioritized between the team member and their manager while considering Individual Growth Plans and ways to improve the data program.
 
 ### Project Intake
 
@@ -49,20 +51,138 @@ Here's the process to follow to create a new Data issue:
 4. Leave the **Assignees** blank. The Data Team will process your request as a part of our [Daily Triage](/handbook/enterprise-data/how-we-work/triage/).
 <!--need to review the activities that are part of triage process -->
 
+### Backlog Management and Prioritization
+
+The Data Team backlog consists of all issues that the Data team could work on, but have not yet started development work on. This includes issues in the `workflow::2 - waiting for prioritization`, `workflow::3 - refinement`, and `workflow::4 - ready to develop` stages. These issues have been validated during triage and determined to warrant development. 
+
+#### Backlog Definition
+
+**What constitutes the backlog:**
+
+- This includes issues in the `workflow::2 - waiting for prioritization`, `workflow::3 - refinement`, and `workflow::4 - ready to develop` stages
+- Issues that have been triaged and scoped with sufficient detail
+- Work that has been determined to provide business value and warrants development resources
+
+**What is not part of the backlog:**
+
+- Issues still in `workflow::1 - triage & validation` (not yet validated)
+- Issues in `workflow::5 - development` or beyond (development work has already started)
+- Issues marked as won't-fix or closed during triage
+
+#### Prioritization Framework
+
+##### Strategic Projects (Data Team OKRs)
+
+**Characteristics:**
+
+- Large-scale initiatives aligned with company objectives
+- Require significant cross-functional coordination
+- Typically span (multiple) quarter(s) or have substantial scope
+- Should be labeled as `Data Team OKRs`
+
+**Scheduling Process:**
+
+- Scheduled quarterly through Data Steering Committee collaboration
+- Reviewed and prioritized during quarterly planning cycles
+- Require [Opportunity Canvas](https://gitlab.com/gitlab-data/analytics/-/issues) documentation for evaluation
+- Subject to [Data Steering Committee](/handbook/enterprise-data/how-we-work/#data-steering-committee) review and approval
+
+##### Business Operations Projects
+
+**Characteristics:**
+
+- Smaller, tactical improvements supporting day-to-day operations
+- Can typically be completed within shorter timeframes (weeks to months)
+- Support specific business partner needs or operational efficiency
+- May be reactive to urgent business requirements
+
+**Scheduling Process:**
+
+- Scheduled on an ongoing basis by Data Team Members.
+  - Teams may use the `quarter::` label, which indicates **team-prioritized work** for the current quarter. **When available for new issues, team members should pick from quarterly-labeled issues first.** This label is not a final commitment and issues may have this label added/removed throughout the quarter as new information/priorities arise.
+- Coordinated with relevant Business Partners when appropriate
+- Can be prioritized and picked up as team member capacity allows
+- Should align with team member expertise and current workload
+
+#### Data Team Member Empowerment
+
+Data Team Members are empowered to make scheduling decisions independently for Business Operations projects, following GitLab's [Manager of One](/handbook/values/#managers-of-one) principle. Team members should:
+
+1. **Assess their current availability and workload** - Review ongoing commitments and capacity
+2. **Evaluate business impact and urgency** - Consider both immediate needs and strategic value
+3. **Make autonomous decisions** on what work to prioritize and pick up next
+4. **Communicate decisions transparently** - Update issue assignments and stakeholders promptly
+5. **Consult with their manager when needed** - Seek guidance for complex decisions or when additional support is required
+
+#### Dynamic Prioritization and Workload Management
+
+Priorities can shift based on changing business needs, urgent issues, or new strategic initiatives. Our approach to backlog management recognizes this reality and empowers team members to adapt dynamically while maintaining transparency and accountability.
+
+When higher priority work emerges (either by identifying by themselves, by Business Partners or their manager), team members should pause ongoing initiatives in favor of more critical items. However, the approach to priority changes differs based on the type of work:
+
+##### "Just Do It Now" Approach:**
+
+For tasks that are simple and direct enough to be completed immediately with little disruption to other work or need guidance from other team members, team members are empowered to use the "just do it now" approach. This builds on our empowerment principles and provides a streamlined way to address straightforward issues, helping to reduce backlog buildup. Examples include quick documentation updates, simple configuration changes, or minor bug fixes.
+
+**KRs and Strategic Projects:**
+For KRs, which are generally larger multi-quarter spanning work, priority changes should require broad alignment. KRs typically require contributions from multiple teams, and if one team member gets pulled into higher priority work, it must be discussed based on the overall impact to the KR and other team members' work. Before pausing or deprioritizing KR-related work, team members should consult with their manager and relevant stakeholders to assess the broader implications.
+
+**Business Operations Projects:**
+Prioritization flexibility works well for business operations initiatives. When higher priority work emerges, team members can pause ongoing Business Operations projects, move existing issues back to the backlog (`workflow::2 - waiting for prioritization`), inform stakeholders of the change and provide updated timelines, then unassign yourself from paused work and update labels appropriately.
+
+This approach ensures that stakeholders always have visibility into what's happening and why, even when priorities shift, while recognizing the different coordination requirements for different types of work.
+
+Team members should avoid carrying too many simultaneous initiatives, but what constitutes "too many" depends on several factors. 
+
+- Individual team member experience and capacity
+- Complexity and type of work
+- Current business priorities and deadlines
+- External dependencies and collaboration requirements
+
+Rather than imposing rigid rules, we trust team members to use their judgment and consult with their manager when uncertain about their capacity. This approach aligns with GitLab's Manager of One principle.
+
+#### Assignment Meaning and Expectations
+
+When a Data Team Member assigns themselves to an issue, it indicates:
+
+- **Ownership** of the issue through to completion
+- **Responsibility** for proactive communication and regular updates
+- **Commitment** to deliver within reasonable and communicated timeframes
+- **Authority** to make technical decisions related to the work
+
+#### Backlog Visibility and Management
+
+### Labeling and Tracking
+
+Proper labeling and assignment of issues serves as the foundation for our backlog visibility and team coordination.
+
+The current backlog size becomes immediately visible through all issues marked with `workflow::2 - waiting for prioritization`, `workflow::3 - refinement`, and `workflow::4 - ready to develop`, including a size estimate. This gives us a clear picture of validated work that's ready to be picked up, helping both team members identify their next priorities and managers understand the volume of committed work ahead. Similarly, active work is represented by issues assigned to team members and progressing through development stages, providing insight into what's currently being delivered.
+
+Labeling helps identifying potential bottlenecks before they become problems. When we can see team members with excessive concurrent assignments, it becomes possible to redistribute work, provide additional support, or help prioritize competing demands. This visibility is crucial for maintaining sustainable work practices and preventing burnout.
+
+### Monitoring and Metrics
+
+Team leads and managers should regularly review:
+
+- Backlog size and aging of issues
+- Team member workload distribution
+- Time spent on strategic vs. operational work
+- Stakeholder satisfaction with response times
+
 **New Issue**
 
 | Request Type | Issue Template To Choose |
 | ----- | ----- |
 | [General Data Team Support](https://gitlab.com/gitlab-data/analytics/-/issues) | `[Request] Create Standard Data Team Issue` _(note: this is the default, most commonly used template for P3 / tactical requests and Data Team support. If you are not sure where to start, start here)_ |
-| [OKR-Level Project Request](https://gitlab.com/gitlab-data/analytics/-/issues) | `[Request] Create Opportunity Canvas` _(note: this template is required for large-scale, P2 work like OKRs to be reviewed and prioritized in the Data Leadership Forum)_|
+| [OKR-Level Project Request](https://gitlab.com/gitlab-data/analytics/-/issues) | `[Request] Create Opportunity Canvas` _(note: this template is required for large-scale, P2 work like OKRs to be reviewed and prioritized in the Data Steering Committee)_|
 | [Add Data Source](https://gitlab.com/gitlab-data/analytics/-/issues) | `[Request] New Data Source` |
 | [Data Quality Issue](https://gitlab.com/gitlab-data/analytics/-/issues) | `[Report] Data Quality Problem` |
 
-### Data Leadership Forum
+### Data Steering Committee
 
-The monthly Data Leadership Forum includes representation from partner teams across GitLab (Marketing, Sales, Customer Success, Finance, IT, Support, Product, Engineering, People, Security, Legal) and is used to oversee and drive the strategic direction of GitLab data management and analytics initiatives, including project prioritization. The forum ensures that data is leveraged effectively to support business goals, improve decision-making processes, and drive innovation. It acts as a governing body to establish policies, standards, and best practices for data governance, data quality, data privacy, and data security.
+The Data Steering Committee includes representation from partner teams across GitLab (Marketing, Sales, Customer Success, Finance, IT, Support, Product, Engineering, People, Security, Legal) and is used to oversee and drive the strategic direction of GitLab data management and analytics initiatives, including project prioritization. The forum ensures that data is leveraged effectively to support business goals, improve decision-making processes, and drive innovation. It acts as a governing body to establish policies, standards, and best practices for data governance, data quality, data privacy, and data security.
 
-In order for OKRs / projects to be prioritized through the Data Leadership Forum, an opportunity canvas is required. An opportunity canvas is a specific [issue template](https://gitlab.com/gitlab-data/analytics/-/issues) that contains detailed information about the work that is being requested, the expected business impact from that work, a rough estimate of the level of effort to accomplish the work, and known risks/dependencies. The opportunity canvas also includes a business value score based on our [Value Calculator](/handbook/enterprise-data/how-we-work/#data-team-value-calculator), which is one factor in prioritizing and ranking our backlog of work.
+In order for OKRs / projects to be prioritized through the Data Steering Committee, an opportunity canvas is required. An opportunity canvas is a specific [issue template](https://gitlab.com/gitlab-data/analytics/-/issues) that contains detailed information about the work that is being requested, the expected business impact from that work, a rough estimate of the level of effort to accomplish the work, and known risks/dependencies. The opportunity canvas also includes a business value score based on our [Value Calculator](/handbook/enterprise-data/how-we-work/#data-team-value-calculator), which is one factor in prioritizing and ranking our backlog of work.
 
 In the instance that a new project is raised mid-quarter and is proposed to be prioritized sooner than the next quarterly planning cycle, the forum will review the Opportunity Canvas for the new project, determine if the business value and impact warrants re-prioritization, and will come to a decision on the necessary trade-offs (i.e. to prioritize that new work, other planned work must be deprioritized).
 
@@ -102,6 +222,7 @@ There are several types of documentation we use to capture the topics. Noted the
 - [**Internal handbook**](https://internal.gitlab.com/) - Items which explain the same category as the public handbook, with the difference that the internal handbook contains [internal information](/handbook/communication/confidentiality-levels/#internal)
 - **Readme.md** file - Specific information related to the code where the README.md file resides, which explains **how** to use that code. If more explanation is needed, a good practice is to either use and/or link to a Handbook article.
 - [**Runbooks**](https://gitlab.com/gitlab-data/runbooks) - Context which explains **how** to solve the issue in production or **how** to sort out other problems. The vital thing is to understand that runbook is a guideline of problem-solving approach
+- [**WIKI**](https://gitlab.com/gitlab-data/analytics/-/wikis/GitLab-Data-Team-Wiki) - Items that require regular updates, similar to epics but they span for longer periods of time, e.g. overall Data Team engagement in the quote-to-cash projects.
 
 Matrix with the explanation when to use which documentation type:
 
@@ -117,6 +238,7 @@ Matrix with the explanation when to use which documentation type:
 | Basic context about the project from the technical perspective         | README.md |
 | Solution of how to fix the Triage issue                                | Runbooks |
 | Exploration article (ie. Design spike) of how to pseudonimize the data | Runbooks |
+| Review current progress or effort on QtC projects                      | WIKI |
 
 ### Data Team Value Calculator
 <!-- read through this and make adjustments -->
@@ -127,7 +249,7 @@ The calculator below is based on the following [Value Calculator](https://docs.g
 
 ### Quarterly and Iteration Planning
 
-Our planning process is called the [Planning Drumbeat](/handbook/enterprise-data/how-we-work/planning) and it encompasses Quarterly Planning and [Iteration Planning](/handbook/enterprise-data/how-we-work/planning/#iteration-planning). The Planning Drumbeat is one of the most important activities the Data Team performs because it helps us align our work with the broader company, while remaining agile enough to manage shifting business priorities.
+Our planning process is called the [Planning Drumbeat](/handbook/enterprise-data/how-we-work/planning) and it encompasses Quarterly Planning and [Iteration Planning](/handbook/enterprise-data/how-we-work/planning/#twice-weekly-iteration-planning). The Planning Drumbeat is one of the most important activities the Data Team performs because it helps us align our work with the broader company, while remaining agile enough to manage shifting business priorities.
 
 #### Quarterly KR Status Reporting
 
@@ -142,7 +264,50 @@ Process:
     - Update the % complete field on the KR.
     - Update the Health Status field to indicate whether the KR is `On Track`, `Needs Attention`, or `At Risk`.
 
-##### Introducing a new data source
+### DataPulse
+
+DataPulse is a monthly rhythm for team members to provide status updates on Key Results and Business Operations initiatives.  The goal is for everyone to stay informed about project statuses, identify new opportunities, and maintain alignment across our various workstreams.
+
+Our process will have three key components:
+
+#### 1. Async written updates about the status of the Key Result and Business Operations
+
+Monthly updates, captured in the Key Result or Business Operations issues and epics (this part we are already doing and will not change):
+ 
+- Status of project work
+- Challenges and proposed solutions
+
+#### 2. Asynchronous Video Updates (Due 1 week before Monthly Q&A)
+
+**For Key Result and Business Operations DRIs**
+Each DRI (and team) will record a brief, maximum 5-minute, video update covering:
+ 
+- Intro/context about the business problem that we addressing in the Key Result or Business Operations
+- Status update
+- Challenges and proposed solutions
+- Business stakeholder feedback and engagement
+- New opportunities identified
+
+Within your KR and Business Operations teams, please develop a plan for these monthly updates. As the DRI, you're accountable for aligning on this approach with your project team. 
+
+**Recording Guidelines:**
+  
+- These videos don't need to be perfect - aim for a conversational tone.
+- Consider using time in an existing meeting with the KR team to create this recording. No slides / materials are required.
+- Include mentions of team members who are part of your work.
+- Upload your video to our Data Team YouTube playlist one week before our scheduled Q&A session. Include the month and year in the title of the recording and add a link to the video in the Key Result or Business Operations epic/issue.
+- This is your chance to share your work with team members who you don’t collaborate with on a regular basis - take advantage of it!
+
+#### 3. Monthly Q&A Session (6am PST / 2pm PST options)
+
+We'll meet for a focused Q&A session to discuss the updates shared in the videos. This allows us to:
+  
+- Dive deeper into specific areas of interest
+- Address questions that arise from the video updates
+- Collaborate on resolving challenges
+- Align on next steps
+
+#### Introducing a new data source
 <!-- Amie to check with Dennis on this -->
 Introducing a new data source requires a _heavy lift_ of understanding that new data source, mapping field names to logic, documenting those, and understanding what issues are being delivered.
 Usually introducing a new data source is coupled with replicating an existing dashboard from the other data source.
@@ -163,9 +328,9 @@ Data Team Incidents can be reviewed in [Incident Overview page](https://gitlab.c
 
 | Stage (Label)                     | Responsible        | An Item Is Added to This Stage When                  | Criteria to Progress to Next Stage                                                                                                   |
 | --------------------------------- | ------------------ | ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| `workflow::1 - triage`            | Data Triager       | A new request has been created                       | A clear problem statement & business value statement are included in the issue, and appropriate labels (Priority, Champion, and Team) have been applied. |
-| `workflow::2 - validation`        | Data               | Enough information is included to inform a Do / Won't Do Decision    | The business value is clear; the work warrants development and is expected to be refined & prioritized. If not, a description for why the work won't be done will be added and the issue will be closed. |
-| `workflow::3 - refinement`        | Data, Business DRI | The issue is actively being scoped & refined         | Technical solution & expected outcome are included in the issue, and the issue has a numerical weight applied. The technical solution should have enough detail and clarity that another developer (other than the one doing the validation) would be able to pick it up. |
+| `workflow::1 - triage & validation` | Data Triager       | A new request has been created                       | A clear problem statement & business value statement and expected outcome are included in the issue, and appropriate labels (Work Category, Champion, and Team) have been applied. The issue has a numerical weight applied by the Data Triager. If the work does not warrant development, a description for why the work won't be done will be added, and the issue will be closed. |
+| `workflow::2 - waiting for prioritization` | Data              | The issue is scoped, sized and warrants development. | Work is prioritized and implementation timelines are agreed upon. |
+| `workflow::3 - refinement`        | Data, Business DRI | The issue is actively being refined         | The technical solution have enough detail and clarity that (another) developer (other than the one doing the refinement) would be able to pick it up. |
 | `workflow::4 - ready to develop`  | Data               | The issue is fully scoped & refined                  | Work is picked up for development  |
 | `workflow::5 - development`       | Data               | Development work has started                         | Item is actively being worked on.  |
 | `workflow::6 - review` | Data, Business DRI | Development work is ready for, or currently, being reviewed | All work is completed. |
@@ -199,10 +364,13 @@ Think of each of these groups of labels as ways of bucketing the work done.
 
 All issues should get the following classes of labels assigned to them:
 
-- **Team:** The Data Team that will perform the work (i.e. Data Platform, Analytics Engineering, Data Science, BI, Data Governance)
-- **Champion:** The team who has requested the work (may be a functional partner team, or the Data Team itself)
-- **Workflow:** The status of the work
-- **Priority:** Whether the work is P1 (Operational), P2 (OKR), or P3 (Other)
+- **Team:** The Data Team responsible for performing the work. This could be one of the following: Data Platform, Analytics Engineering, Data Science, BI, or Data Governance.
+- **Champion:** The team requesting the work. This may be a functional partner team or the Data Team itself.  
+- **Workflow:** The current status of the work. All issues should start with the `workflow::1 - triage` label. The team performing the work is responsible for updating the workflow status as the work progresses.  
+- **Priority:** The priority level of the work, categorized as follows:  
+  - **P1**: Operational (highest urgency)  
+  - **P2**: OKR-related work (objective-driven)  
+  - **P3**: Other (lower priority or non-urgent tasks)  
 
 Effective in January 2025, we use a Bot on the Data Team project to check that the Team, Champion, Workflow, and Priority labels have been applied to issues after 14 days of being opened. The bot sends a reminder in the issue to add the missing labels. The first triage response for adding labels is the team member that opens the issue. The 2nd triage response for adding labels is the Data Analyst, Data Scientist, Analytics Engineer, and Data Engineer that are on triage. Issues that do not have Team, Champion, Workflow, and Priority labels applied after 30 days are automatically closed. If an issue is closed due to not having the required labels, team members have the option to reopen the closed issue and apply the labels to meet the issue refinement requirements.
 
@@ -213,7 +381,7 @@ Optional labels that are useful to communicate state or other priority:
   - Tool: (Tableau, dbt, Stitch, Airflow, etc.)
   - Pod: [Data team pod](/handbook/enterprise-data/organization/#data-team-organization) that is scheduling the work
 - **Business Logic Change**: This label is applied for any business logic changes such as adding new dimensions, facts, marts, changing joins, adding new calculated fields.
-- **Opportunity Canvas**: This label is auto-applied on the Opportunity Canvas template, but can also be applied to work that has converted into a large-scale project. This label will be used to identify topics for discussion and prioritization at the [monthly Data Leadership forum](/handbook/enterprise-data/how-we-work/#prioritization).
+- **Opportunity Canvas**: This label is auto-applied on the Opportunity Canvas template, but can also be applied to work that has converted into a large-scale project. This label will be used to identify topics for discussion and prioritization at the [monthly Data Steering Committee](/handbook/enterprise-data/how-we-work/#work-categorization-and-prioritization).
 
 #### Epic Labeling
 

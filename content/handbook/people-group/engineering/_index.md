@@ -21,7 +21,7 @@ Quick navigation to some of our other pages.
 
 | **Page** | **Description** |
 |---|---|
-| [Career Mobility](/handbook/people-group/engineering/career-mobility) | Our automation flow on how we streamile on processes. |
+| [Organization Change](/handbook/people-group/engineering/organization-change) | Our automation flow on how we streamile on processes. |
 | [Employment Issues](/handbook/people-group/engineering/employment-issues) | Information regarding our onboarding and offboarding issue automations. |
 | [Nominator Bot](/handbook/people-group/engineering/nominatorbot) | Information regarding our custom Slack app, how to use it, FAQ's, and engineer guides. |
 | [Offboarding](/handbook/people-group/engineering/offboarding) | Our `offboarding` automation flow and everything you may need to know regarding this. |
@@ -37,7 +37,7 @@ or tools ([like Workday](/handbook/people-group#using-workday)) or anything rela
 [creating an issue](https://gitlab.com/gitlab-com/people-group/peopleops-eng/people-group-engineering/-/issues/new)
 in the People Group Engineering project. All issues are reviewed and prioritized to a specific team through our [kanban board](https://gitlab.com/groups/gitlab-com/people-group/peopleops-eng/-/boards/2641488). If you require general support with MR's, kindly collaborate with all of GitLab team members in [`#mr-buddies`](https://gitlab.slack.com/archives/CLM8K5LF4) in slack.
 
-If you are looking for help regarding general inquiries such as: payroll, paid time off, benefits, etc. Please reach out to our People Connect team via HelpLab.
+If you are looking for help regarding general inquiries such as: payroll, paid time off, benefits, etc. Please reach out to our People Operations team via HelpLab.
 
 If you are looking to bring the People Group Engineering team into a discussion/issue/merge request on GitLab, please utilize our group tag: `@gl-people-engineering` to ping the appropriate team members.
 
@@ -146,7 +146,7 @@ We've build several automations and tools to support our People Group. In the fo
 ### Team member's employment
 
 - [Onboarding Automations](/handbook/people-group/engineering/onboarding)
-- [Career Mobility Automations](/handbook/people-group/engineering/career-mobility)
+- [Organization Change Automations](/handbook/people-group/engineering/organization-change)
 - [Offboarding Automations](/handbook/people-group/engineering/offboarding)
 
 ### Supportive tools for People Group
