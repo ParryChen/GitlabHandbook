@@ -53,7 +53,7 @@ The following people are members of the [Developer Tooling group](developer-tool
 
 The following people are members of the [Feature Readiness group](feature-readiness):
 
-{{< team-by-manager-slug "pjphillips" team="Feature Readiness(.*)" >}}
+{{< team-by-manager-slug manager="pjphillips" team="Feature Readiness(.*)" >}}
 
 The following people are members of the [Performance Enablement group](performance-enablement):
 
