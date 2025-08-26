@@ -1,5 +1,5 @@
 ---
-title: "Database Operations Team  (formerly known as the Database Reliablity Engineering (DBRE) team)"
+title: "Database Operations Team  (formerly known as the Database Reliability Engineering (DBRE) team)"
 ---
 
 ## Mission
@@ -22,18 +22,18 @@ Systems and services we are primarily responsible for:
 
 - PostgreSQL Core (VM)
 - PostgreSQL Core (PGaaS) (coming soon)
-- PostgreSQL High Availability and Load Balancing (e.g. Patroni, PGBouncer, consul, PostgreSQL Replication etc.)
+- PostgreSQL High Availability and Load Balancing (e.g. Patroni, PgBouncer, Consul, PostgreSQL Replication etc.)
 - PostgreSQL Disaster Recovery (backup/restore and other techniques)
 - Database Observability (Prometheus instrumentation, workload analysis etc.)
 - Support & troubleshooting of GitLab applications, specifically related to their use of and interaction with the PostgreSQL ecosystem.
 
-- Self-Hosted Clickhouse (coming soon)
+- Self-Hosted ClickHouse (coming soon)
 
 Systems or services explicitly not owned by us:
 
 | System name | Description | Owner and supported by | Extra info/Open questions |
 |-------------|-------------|------------------------|---------------------------|
-| Redis | There are several use cases such as caching, rate-limiting, sidekiq queueing. | [Scalability Group](/handbook/engineering/infrastructure/team/scalability/) | [Redis Architecture](/handbook/engineering/infrastructure/production/architecture/#redis-architecture) |
+| Redis | There are several use cases such as caching, rate-limiting, Sidekiq queueing. | [Scalability Group](/handbook/engineering/infrastructure/team/scalability/) | [Redis Architecture](/handbook/engineering/infrastructure/production/architecture/#redis-architecture) |
 | Data team systems |          | Data team |                          |
 | Self Managed databases|           | Self managed Support |               |
 
@@ -64,12 +64,29 @@ and [performance](/handbook/engineering/infrastructure/performance-indicators/#g
 - Backup and Recovery SLOs
 - General database availability(Uptime)
 
+### Weekly epic updates
+
+The team's progress on our priority work items are tracked weekly by Infrastructure management using messages on epics.
+
+- Once a week, [on a Friday](https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries/-/merge_requests/205),
+  automation walks our epics starting from the top level epic that is configured for DBO.
+- Assignees to each epic are asked to provide an update on progress. If you're working on an epic and don't get
+  notified, add yourself as an assignee.
+- Updates should be provided before midday (UTC) on Wednesday to ensure they're included in the review process:
+  - The Data Access engineering manager can then review and ask for clarification.
+  - The summary for the whole of Data Access needs to be completed on Thursday, latest.
+  - The summaries of all teams are discussed in [Grand Review](../../#grand-review) on Friday.
+- Updates to the epic comments:
+  - The automation runs every hour and will sync any changes from our epics into the management summary.
+  - Any changes made between Wednesday midday (UTC) and when the new thread is created on Friday could be missed
+    from weekly reporting, so save them for the new thread at the end of the week.
+
 ## Key Technical Skills
 
-The team is comprised of Database Operations engineeers with varying levels of expertise in:
+The team is comprised of SREs and Database Reliability Engineers with expertise that includes:
 
 - Supporting PostgreSQL in large production environments.
-- Infrastucture automation and configuration management, using tools such as Chef, Ansible, Terraform, etc.
+- Infrastructure automation and configuration management, using tools such as Chef, Ansible, Terraform, etc.
 - PostgreSQL internals, tuning & optimization, SQL and PL/pgSQL.
 
 ## Common Links
@@ -84,9 +101,9 @@ The following tools can be helpful:
 - [Private Grafana](https://dashboards.gitlab.net/): for both application and system level performance data.
 - [Performance Bar](https://docs.gitlab.com/ee/administration/monitoring/performance/performance_bar.html): type `pb` in GitLab and a bar with performance metrics will show up at the top of the page. This tool is especially useful for viewing the queries executed and their timings.
 
-If you have identified a Postgres Performance Problem and want to dive deeper, we reccomend these runbooks and dashboards. They are best used together, with the runbooks explaining how to understand the dashboards.
+If you have identified a PostgreSQL Performance Problem and want to dive deeper, we recommend these runbooks and dashboards. They are best used together, with the runbooks explaining how to understand the dashboards.
 
-Dashboards: 
+Dashboards:
 
 - [Postgres node performance overview (high-level)](https://dashboards.gitlab.net/d/postgres-ai-node-performance-overview)
 - [Postgres aggregated query performance analysis](https://dashboards.gitlab.net/d/postgres-ai-NEW_postgres_ai_02)
