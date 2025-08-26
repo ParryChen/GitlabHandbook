@@ -66,6 +66,6 @@ Generate my daily standup summary by reviewing my GitLab activity from the past 
 * Do not use sub-bullets
 * Always include MR/issue numbers (!XXXX, #XXXX)
 * Bold important status indicators (**BLOCKED**, **Failing CI**)
-* Group related commits/activities for the same feature
-* Include metrics where helpful (e.g., "3 approvals received")
+* Group related activities for the same feature
+* Include metrics where helpful (e.g., "1 approval received")
 ```
