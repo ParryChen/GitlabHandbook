@@ -4,9 +4,9 @@ status: proposed
 creation-date: "2025-03-20"
 authors: [ "@gonzoyumo" ]
 coaches: [  ]
-dris: [ "@johncrowley", "@thiagocsf" ]
+dris: [ ]
 owning-stage: "~devops::secure"
-participating-stages: [Application Security Testing]
+participating-stages: []
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
 toc_hide: true
 ---
@@ -21,19 +21,21 @@ For long pages, consider creating a table of contents.
 
 ## Summary
 
-The dependency scanning feature is expanding beyond CI pipelines to support multiple scanning contexts.
-To maintain consistency and avoid duplicate implementations across these contexts, we propose creating an on-demand Dependency Scanning service capable of analyzing components in a generalized manner.
+GitLab's dependency scanning capabilities are evolving beyond traditional CI pipelines to serve multiple scanning contexts.
+To ensure consistency and eliminate code duplication, we propose an on-demand Dependency Scanning service that provides
+generalized component analysis.
 
 ## Motivation
 
-The development of Continuous Vulnerability Scanning led to implementing the GitLab SBOM Vulnerability Scanner in the Rails backend.
-Our new Dependency Scanning using SBOM feature was designed to reuse this same scanner.
-However, based on user feedback, we must reconsider our approach to provide scan results back into running CI pipelines.
-This requires a stateless approach to our vulnerability scanner logic and that it can send results back to the CI job.
+Continuous Vulnerability Scanning introduced the GitLab SBOM Vulnerability Scanner as our core scanning engine within the Rails backend.
+Initially, our new CI pipeline workflow with SBOM-based Dependency Scanning approach was designed to reuse this scanner, with the downside of
+exclusively offering post-pipeline analysis. However, user feedback has shown the need to maintain real-time scan results within active CI pipelines,
+requiring us to reconsider this strategy.
 
-Additionally, upcoming features on our roadmap require scanning capabilities in various contexts.
-So far, the go to solution was to rely on CI pipelines, as demonstrated by our Container Scanning for the Registry implementation.
-Though, this approach presents unnecessary complexity and limitations and this dependency on CI pipelines will increasingly hinder adoption of upcoming features.
+Additionally, upcoming features on our roadmap require scanning capabilities in various contexts, and also decoupled from vulnerability management processes.
+So far, the go to solution was to continue to rely on CI pipelines, as demonstrated by our Container Scanning for the Registry implementation.
+Though, this approach presents unnecessary complexity, limitations, and workarounds to bypass the vulnerability management process.
+This dependency on CI pipelines will also increasingly hinder adoption of these features.
 
 Example use cases requiring scanning capabilities outside CI pipelines include:
 
@@ -41,21 +43,21 @@ Example use cases requiring scanning capabilities outside CI pipelines include:
 - Web IDE scanning
 - Package registry scanning
 - Dependency firewall
-- And others
 
 ### Goals
 
 - Design a Dependency Scanning service that can operate with minimal requirements and report detected vulnerabilities for a given list of components.
-- Reuse the existing GitLab SBOM Vulnerability Scanner to maintain a single implementation of our scanner logic.
+- Reuse the existing GitLab SBOM Vulnerability Scanner to maintain a single implementation of our scanning engine.
 - Support all GitLab deployment types (gitlab.com, self-managed, dedicated) including offline environments.
 
 ### Non-Goals
 
 - Define a public API for service consumption - instead, provide an internal interface that multiple ad hoc APIs or services can consume with their own needs
+- Cover Container Scanning related workfklows - while similar in many ways, Container Scanning workflows present some specificities that require distinct handling
 
 ## Proposal
 
-Create a generic Dependency Scanning service class in the Rails application that:
+Create a generic Dependency Scanning service layer in the Rails application that:
 
 1. Takes a collection of components and configuration as input
 2. Performs security analysis using the GitLab SBOM Vulnerability Scanner
@@ -63,10 +65,10 @@ Create a generic Dependency Scanning service class in the Rails application that
 
 ### Advantages
 
-- Focuses exclusively on security analysis using a single implementation: the GitLab SBOM Vulnerability Scanner
-- Enables various scanning contexts to use the service:
-  - Without additional requirements (the rails application and background jobs are core components available in all installations)
-  - With different entrypoints based on needs (internal/public HTTP API, internal service calls)
+- **Single Source of Truth**: By centralizing security analysis through the proven GitLab SBOM Vulnerability Scanner, we eliminate implementation divergence and maintain consistent vulnerability detection across all contexts.
+- **Flexible and future-proof**: The service architecture enables various scanning contexts:
+  - Without additional infrastructure requirements - the rails application and background jobs (sidekiq) are core components available in all installations
+  - With different entrypoints based on needs - internal or public API, internal service calls
   - With different input formats that can be pre-processed into the required format
   - With different output formats through specialized presentation layers
 
@@ -182,10 +184,6 @@ flowchart TD
     class CI_PRESENTER,DB_PRESENTER,IDE_PRESENTER,WEBIDE_PRESENTER,DEPS_FW_PRESENTER presenterStyle
     class DS_REPORT,IDE_ALERTS,WEBIDE_ALERTS,VULN_REPORT,DEPS_FW_BLOCK outputStyle
 ```
-
-## Implementation Details
-
-TODO
 
 ## Alternative Solutions
 
