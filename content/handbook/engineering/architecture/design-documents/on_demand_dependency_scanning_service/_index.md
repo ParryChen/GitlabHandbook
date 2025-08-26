@@ -12,7 +12,7 @@ toc_hide: true
 ---
 
 <!-- This renders the design document header on the detail page, so don't remove it-->
-{{< design-document-header >}}
+{{< engineering/design-document-header >}}
 
 <!--
 Don't add a h1 headline. It'll be added automatically from the title front matter attribute.
@@ -67,7 +67,7 @@ Create a generic Dependency Scanning service layer in the Rails application that
 
 - **Single Source of Truth**: By centralizing security analysis through the proven GitLab SBOM Vulnerability Scanner, we eliminate implementation divergence and maintain consistent vulnerability detection across all contexts.
 - **Flexible and future-proof**: The service architecture enables various scanning contexts:
-  - Without additional infrastructure requirements - the rails application and background jobs (sidekiq) are core components available in all installations
+  - Without additional infrastructure requirements - the rails application and background jobs (Sidekiq) are core components available in all installations
   - With different entrypoints based on needs - internal or public API, internal service calls
   - With different input formats that can be pre-processed into the required format
   - With different output formats through specialized presentation layers
@@ -200,13 +200,13 @@ Note that this could be considered further if we face performance limitations wi
 
 Multiple scanning contexts could reuse the generic scanner without depending on the Rails platform, either by bundling the gem or executing the container.
 
-Though, the GitLab SBOM Vulnerability Scanner still requires access to the PMDB data to function, which is currently available via the GitLab rails application DB. This approach would
-then require an API on the rails platform that the SBOM Scaner could use to fetch advisory data.
+Though, the GitLab SBOM Vulnerability Scanner still requires access to the PMDB data to function, which is currently available with the GitLab rails application DB. This approach would
+then require an API on the rails platform that the SBOM Scanner could use to fetch advisory data.
 
-Additionally, some scanning contexts might lack the infrastructure to either run the scan directly (gem) or orchestrate the container execution. This would lead to additional complexity and requirements (e.g., triggering a CI pipeline to execute the workload and find a way to collect results).
+Additionally, some scanning contexts might lack the infrastructure to either run the scan directly (gem) or orchestrate the container execution. This would lead to additional complexity and requirements like triggering a CI pipeline to execute the workload and find a way to collect results.
 
 ## References
 
-- [Dependency Scanning Analyzer](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/dependency_scanning_analyzer/)
+- [Dependency Scanning Analyzer](../dependency_scanning_analyzer/_index.md)
 - [GitLab SBOM Vulnerability Scanner](https://docs.gitlab.com/ee/user/application_security/sbom/)
 - [Continuous Vulnerability Scanning](https://docs.gitlab.com/ee/user/application_security/vulnerability_report/)
