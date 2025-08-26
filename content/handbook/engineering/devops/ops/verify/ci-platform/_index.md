@@ -43,6 +43,7 @@ Engineering Manager responsibilities:
 - Evaluates realistic delivery capacity
 
 Team member responsibilities:
+
 - Selects next set of issues from their projects to meet roadmap timelines
 - Surfaces risks and timeline impacts early
 
@@ -56,18 +57,18 @@ Instrumentation is a key requirement for all features to measure impact and effe
 
 ### Issue Management
 
-#### Async Issue Updates
+#### Workflow
 
-The purpose of async updates is to communicate progress and allow others to prepare for upcoming work as necessary. In an all-remote culture, we keep the updates asynchronous and put them directly in the issues.
+We use the the issue status field to note the current state of the issue.
 
-The async update communicates the progress and confidence using an issue comment and the milestone health status. Add a comment in your issue with the title `Async Update` once per week, or when something notable happens with regard to the issue. It's preferable to update the issue rather than the related merge requests.
-
-The async update comment should include:
-
-- what percentage complete the work is, in other words, how much work is done to put all the required MRs in review
-- the confidence of the person that their estimate is correct
-- notes on what was done and/or if review has started
-- brings issues/blockers as soon as identified that can impact delivery of the work being done
+- **New/Start**: issues that have just been created
+- **Problem Validation**: applies to features and bugs we want to work on but have not a clear proposal or implementation details (need refinement)
+- **Blocked**: issues that require other issues to be completed first
+- **Ready for development**: issues that have a clear implementation and have [weight set](#issue-weighting-guidelines)
+- **In dev**: work has started and is currently in progress
+- **In review**: all related MRs are now in the review process
+- **Verification**: all MRs have been merged and are waiting to be verified in pre/staging/production
+- **Complete**: all has been verified, the issue can be closed
 
 #### Issue Weighting Guidelines
 
@@ -76,9 +77,35 @@ The async update comment should include:
 | 1: Trivial | Well understood, no investigation needed, exact solution known | ≥90% |
 | 2: Small | Well understood, minimal investigation needed, few surprises expected | ≥75% |
 | 3: Medium | Well understood but requires investigation, some surprises expected | ≥60% |
-| Larger | Should be broken down into smaller issues | ≥50% |
+| 4: Large | Basic understanding, requires further investigation, can potentially be broken down as the work progresses | ≥50% |
+| Larger | Should be broken down into smaller issues | ≥40% |
 
 An issue with weight 1 should take no more than 2 days to complete.
+
+#### Async Status Updates
+
+The purpose of async updates is to communicate progress and allow others to prepare for upcoming work as necessary. In an all-remote culture, we keep the updates asynchronous and put them directly in the issues.
+
+The async update communicates the progress and confidence using an issue comment and the milestone health status. Add a comment in your issue with the title `Async Update` once per week, or when something notable happens with regard to the issue. It's preferable to update the issue rather than the related merge requests.
+
+The async update comment should include:
+
+
+```markdown
+## Async Status Update yyyy-mm-dd
+
+- **Progress & Status**: _What progress have you made? What's the current state?_
+- **Next Steps**: _What are your planned next actions?_
+- **Blockers**: _Are you blocked or need assistance with this?_
+- **How confident are you that this will make it to the current milestone?**
+    - [ ] Not confident
+    - [ ] Slightly confident
+    - [ ] Very confident
+
+_Remember to update the issue status!_
+
+/cc @jaime
+```
 
 ### Async Collaboration
 
