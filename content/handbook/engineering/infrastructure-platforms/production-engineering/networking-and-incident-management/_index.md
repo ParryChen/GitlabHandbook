@@ -7,7 +7,7 @@ description: "Provides platform systems and operational interfaces that enable r
 
 We provide protection for GitLab from two vectors:
 
-- We provide a networking platform to provide teams with the first line of defence in how traffic is allowed into our systems
+- We provide a networking platform to provide teams with the first line of defense in how traffic is allowed into our systems
 - We manage the response system through our incident management process and tooling for when GitLab needs to respond to any incidents.
 
 We seek to build and evolve the networking infrastructure that powers GitLab with focus on developing innovative networking solutions that scale with GitLab's growth. We empower teams at GitLab to feel confident in responding to incidents involving their services.
@@ -15,7 +15,7 @@ We seek to build and evolve the networking infrastructure that powers GitLab wit
 ## Vision
 
 1. **Excellence in networking infrastructure** We will drive GitLab's networking capabilities for GitLab forward by building scalable, secure, and efficient solutions. This includes evolving our edge services, load balancing, rate limiting, and network security to meet the growing demands of all GitLab platforms. Through centralized networking tooling and infrastructure, we create a foundation that supports GitLab's continued growth and innovation.
-1. **Service ownership and standardized incident response** We will enable teams to operate their own services confidently by providing teams with the frameworks and tooling to confidently respond to any problems they might run into.
+1. **Service ownership and standardized incident response** We will enable teams to operate their own services confidently by providing teams with the frameworks and tooling to confidently respond to any problems as they arise.
 
 ## Ownership and Responsibilities
 
