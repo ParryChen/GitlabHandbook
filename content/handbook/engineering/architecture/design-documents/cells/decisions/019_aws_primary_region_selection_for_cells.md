@@ -17,19 +17,20 @@ This ADR documents the decision to use **`us-east-1` (Northern Virginia)** as th
 
 ## Context
 
-As part of the Cells architecture evolution, we are moving from GCP to AWS for Cells deployment while maintaining critical infrastructure components like the Topology Service in GCP. This cross-cloud architecture requires careful consideration of network latency to ensure optimal performance.
+As part of the Cells architecture evolution, we are using AWS to provision our first Cells while maintaining critical infrastructure components like the Topology Service in GCP. This cross-cloud architecture requires careful consideration of network latency to ensure optimal performance.
 
-The Topology Service, hosted in GCP, is a critical component that Cells must communicate with for:
+The cross-cloud communication between AWS Cells and GCP infrastructure impacts:
 
-- Organization classification and routing
-- Cell discovery and health checks
-- Configuration management
+- Organization classification and routing.
+- Data migration when moving organizations from Legacy Cell to Cells.
+- Cell discovery and health checks.
+- Configuration management.
 
 Given this architecture, the latency between AWS-hosted Cells and the GCP-hosted Topology Service directly impacts:
 
-- User request routing performance
-- Overall system responsiveness
-- Cell operational efficiency
+- The latency to [Claim a resource](../topology_service.md#claim-service).
+- Data transfer speed when migrating organizations from Legacy Cell to Cell.
+- SSH Routing for Git traffic.
 
 ## Problem Statement
 
@@ -39,12 +40,13 @@ We need to determine the optimal AWS region for hosting Cells that minimizes lat
 - Future scalability requirements
 - Geographic distribution of traffic
 - Disaster recovery capabilities
+- Availbility of features
 
 ## Testing Methodology
 
 ### Test Infrastructure
 
-- **Load Testing Tool**: k6 with custom scripts for generating consistent load
+- **Load Testing Tool**: k6 with [custom script](https://gitlab.com/sxuereb/cells-aws/-/blob/2fdcf7bd6fbee0431b06683bec40fde4d83a1a88/classify.js) for generating consistent load.
 - **Test Duration**: 5 runs of 360 seconds each per region
 - **Virtual Users**: 100 concurrent connections
 - **Target Endpoint**: `https://topology-rest.gitlab.net/v1/classify` (Production Topology Service)
@@ -99,20 +101,6 @@ The following results represent the average across 5 test runs for each region:
    - us-east-1: ~3,589 requests/second
    - us-east-2: ~2,031 requests/second
 
-### Detailed Test Results Summary
-
-#### us-east-1 Performance (5 runs)
-
-- Consistent sub-33ms P95 latency across all runs
-- Stable performance with minimal variance
-- Average throughput: 3,556-3,684 req/s
-
-#### us-east-2 Performance (5 runs)
-
-- P95 latency consistently above 50ms
-- Higher variance between runs
-- Average throughput: 2,025-2,040 req/s
-
 ## Decision
 
 We will use **`us-east-1` (Northern Virginia)** as the primary region for AWS Cells deployment.
@@ -124,3 +112,22 @@ We will use **`us-east-1` (Northern Virginia)** as the primary region for AWS Ce
 3. **Geographic Proximity**: Closest AWS region to GCP's us-east1 where Topology Service is hosted
 4. **Network Path Optimization**: Shorter network paths between Northern Virginia and GCP's eastern regions
 5. **Consistency**: More stable performance characteristics across test runs
+
+## Consequences
+
+### Positive Consequences
+
+1. **Improved Performance**: Lower latency translates to faster response times for Cell operations.
+2. **Better Scalability**: Higher throughput capacity allows for more efficient resource utilization.
+3. **Optimal Data Transfer**: Reduced latency benefits organization migrations from Legacy Cell to Cells.
+4. **Feature Availability**: Access to the latest AWS features as they typically launch in us-east-1 first.
+
+### Negative Consequences
+
+1. **Regional Concentration Risk**: `us-east-1` historically experiences the most AWS incidents due to its high concentration of infrastructure.
+2. **Reliability Concerns**: Higher incident rate compared to other AWS regions may impact overall system reliability.
+
+### Mitigations
+
+1. **Multi-AZ Deployment**: Deploy across multiple availability zones within us-east-1 to mitigate AZ-specific failures
+2. **Secondary Region Readiness**: Maintain us-east-2 as a backup_region with Geo.
