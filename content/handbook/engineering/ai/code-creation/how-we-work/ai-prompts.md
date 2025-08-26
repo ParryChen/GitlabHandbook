@@ -28,8 +28,8 @@ Generate my daily standup summary by reviewing my GitLab activity from the past 
 
 1. Identify my GitLab user ID for filtering
 2. Query merge requests (last 72 hours):
-   * `author_id=me` with states: merged, opened, closed
-   * `assignee_id=me` or `reviewer_id=me` with state: opened
+   - `author_id=me` with states: merged, opened, closed
+   - `assignee_id=me` or `reviewer_id=me` with state: opened
 3. Query commits authored by me in the last 72 hours
 4. Query issues with my recent activity (assigned, commented, created) from last 72 hours
 5. Fetch recent discussions/comments I've participated in within the last 72 hours
@@ -38,34 +38,34 @@ Generate my daily standup summary by reviewing my GitLab activity from the past 
 
 ### What have you done since last report?
 
-* Merged MRs with title and number
-* Resolved or closed issues with brief context
-* Code reviews completed (approved/commented on others' MRs)
-* Commits pushed to active branches/MRs
-* Progress on open MRs (addressed feedback, updated code)
+- Merged MRs with title and number
+- Resolved or closed issues with brief context
+- Code reviews completed (approved/commented on others' MRs)
+- Commits pushed to active branches/MRs
+- Progress on open MRs (addressed feedback, updated code)
 
 ### What will you do today?
 
-* Continue work on open MRs (specify which ones and next steps)
-* MRs assigned to me for review
-* Issues to investigate or start
-* Follow-ups needed from yesterday's work
-* Meetings or planning sessions related to development work
+- Continue work on open MRs (specify which ones and next steps)
+- MRs assigned to me for review
+- Issues to investigate or start
+- Follow-ups needed from yesterday's work
+- Meetings or planning sessions related to development work
 
 ### Anything blocking your progress?
 
-* MRs waiting on reviews from others (include reviewer names)
-* Blocked MRs with external dependencies
-* Stalled reviews (no activity \> 2 days)
-* Waiting on decisions or clarifications
-* Technical blockers or access issues
+- MRs waiting on reviews from others (include reviewer names)
+- Blocked MRs with external dependencies
+- Stalled reviews (no activity \> 2 days)
+- Waiting on decisions or clarifications
+- Technical blockers or access issues
 
 ## Formatting Guidelines
 
-* Use bullet points with 1-2 sentances per item
-* Do not use sub-bullets
-* Always include MR/issue numbers (!XXXX, #XXXX)
-* Bold important status indicators (**BLOCKED**, **Failing CI**)
-* Group related activities for the same feature
-* Include metrics where helpful (e.g., "1 approval received")
+- Use bullet points with 1-2 sentances per item
+- Do not use sub-bullets
+- Always include MR/issue numbers (!XXXX, #XXXX)
+- Bold important status indicators (**BLOCKED**, **Failing CI**)
+- Group related activities for the same feature
+- Include metrics where helpful (e.g., "1 approval received")
 ```
