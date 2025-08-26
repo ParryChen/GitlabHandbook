@@ -328,7 +328,7 @@ This query should tell you if the user exists, and also how it was created:
 ```sql
 SELECT name, created_on, deleted_on, disabled, owner
 FROM SNOWFLAKE.ACCOUNT_USAGE.users
-WHERE LOWER(name) = 'username';
+WHERE LOWER(name) IN 'username';
 ```
 
 **Step 2: Handle accordingly based on user's current state:**
