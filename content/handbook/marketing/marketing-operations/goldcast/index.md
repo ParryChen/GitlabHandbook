@@ -1043,7 +1043,7 @@ Goldcast can generate several types of content, including:
 - [Bullet-pointed "Takeaways"](https://help.goldcast.io/en_US/repurpose-videos/25884269906459-Content-Lab-Create-Takeaway-Posts-From-Your-Video)
 - [Custom text posts](https://help.goldcast.io/en_US/repurpose-videos/25884485175579-Content-Lab-Create-Custom-Text-Posts-From-Your-Video)
 
-### Brank Kit
+### Brand Kit
 
 All generated content uses what is called a "brand kit," which directs all generated assets to fit GitLab's branding. The following are brand guidelines that can be set within [Brand Kit](https://help.goldcast.io/en_US/brand-kit-settings/23455342212891-how-to-add-elements-to-your-brand-kit):
 
