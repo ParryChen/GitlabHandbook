@@ -72,7 +72,7 @@ The team's progress on our priority work items are tracked weekly by Infrastruct
   automation walks our epics starting from the top level epic that is configured for DBO.
 - Assignees to each epic are asked to provide an update on progress. If you're working on an epic and don't get
   notified, add yourself as an assignee.
-- Updates should be provided before midday (UTC) on Wednesday:
+- Updates should be provided before midday (UTC) on Wednesday to ensure they're included in the review process:
   - The Data Access engineering manager can then review and ask for clarification.
   - The summary for the whole of Data Access needs to be completed on Thursday, latest.
   - The summaries of all teams are discussed in [Grand Review](../../#grand-review) on Friday.
