@@ -37,7 +37,7 @@ Argo is a translation service used by the localization team to manage files and 
 
 #### I want to be able to approve content change MRs for my locale, how do I do that?
 
-Make sure you are added to the appropriate `CODEOWNERS` file in the [repository for the appropriate locale](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob/main/.gitlab/CODEOWNERS?ref_type=heads).
+Make sure you are added to the appropriate `CODEOWNERS` file in the [repository for the appropriate locale](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob/main/.gitlab/CODEOWNERS?ref_type=heads). To do this, ask in `#digital-experience-team`
 
 At a bare minimum, make sure the **check the review app** before pushing to production! As an additional safeguard, we would recommend having another reviewer sanity check content whenever a change is substancial. While that may not always be possible, it helps to prevent regressions especially during the first pass at a page being localized.
 
