@@ -160,6 +160,7 @@
       url: /handbook/engineering/development/sec/secure/
   - name: Infrastructure Platforms Department
     url: /handbook/engineering/infrastructure-platforms/
+    links:
     - name: Production Engineering
       url: /handbook/engineering/infrastructure-platforms/production-engineering/
     - name: Developer Experience
