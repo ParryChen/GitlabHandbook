@@ -83,7 +83,7 @@ The team's progress on our priority work items are tracked weekly by Infrastruct
 
 ## Key Technical Skills
 
-The team is comprised of Database Operations engineers with varying levels of expertise in:
+The team is comprised of SREs and Database Reliability Engineers with expertise that includes:
 
 - Supporting PostgreSQL in large production environments.
 - Infrastructure automation and configuration management, using tools such as Chef, Ansible, Terraform, etc.
