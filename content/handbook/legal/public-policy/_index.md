@@ -4,21 +4,19 @@ title: Public Policy
 
 ## Our Mission
 
-The Public Policy function enables GitLab to unlock value for customers, compete and innovate as freely as possible while advancing our company values by:
+The Public Policy function enables GitLab to compete and innovate as freely as possible while advocating for sound governance that benefits our customers and the broader technology community. We do so by:
 
-- **Anticipating & Analyzing:** Providing advance notice and analysis of relevant policy developments and collaborating cross-functionally to guide necessary internal preparations or responses.
-
-- **Advocating & Shaping:** Proactively engaging with industry peers and policymakers to shape emerging policies that balance innovation and security, create value for GitLab customers, and draw on our open source heritage of collaborative development and shared knowledge.
-
-- **Building Trust & Credibility:** Establishing GitLab as a trusted partner to governments and a thoughtful participant in policy debates, leveraging our unique perspective as the most comprehensive, intelligent DevSecOps platform for software innovation, our commitment to transparency, and our experience as a global, all-remote organization that serves diverse markets and communities.
+- **Anticipating & Analyzing**: Providing advance notice and analysis of relevant global policy developments and collaborating cross-functionally to guide necessary internal preparations or responses.
+- **Advocating & Shaping**: Proactively engaging with industry peers and policymakers to inform policy development in ways that support innovation, enhance security, and benefit our customers.
+- **Building Trust & Credibility**: Establishing GitLab as a trusted partner to policymakers by leveraging our unique perspective as the most comprehensive, intelligent DevSecOps platform for software innovation and our experience as a global, all-remote organization that serves diverse markets and communities.
 
 ## Our Approach
 
-Situated within GitLab's Legal and Corporate Affairs Team (LACA), GitLab's Public Policy team advocates for policies that enable innovation while addressing governments' legitimate security, privacy, and governance objectives. While we work closely with colleagues in the Revenue Organization and support policies that enable GitLab to do business with governments, the Public Policy team is separate and distinct from GitLab's Public Sector function. For additional information on GitLab's Public Sector teams, please see the [corresponding page in our Handbook](/handbook/sales/public-sector/).
+Situated within GitLab's Legal and Corporate Affairs Team (LACA), GitLab's Public Policy team serves as GitLab's primary interface with policymakers, and advocates for policies that enable innovation while addressing governments' legitimate security, privacy, and governance objectives. While we collaborate with GitLab's Public Sector team on shared objectives, our focus is on policy advocacy rather than government sales.
 
-The Public Policy team supports practical, technology-neutral government policies that recognize the unique value of open source development and the critical role of intelligent DevSecOps platforms in modern digital infrastructure.
+The Public Policy team supports practical government policies that recognize the unique value of open source development and the critical role of intelligent DevSecOps platforms in modern digital infrastructure.
 
-Our advocacy emphasizes that effective policy should:
+We focus on public policy areas including artificial intelligence governance; customer choice and public sector modernization; privacy, cybersecurity, and data governance; open source software policy; and sustainability. Our advocacy emphasizes that effective policy should:
 
 - Support competitive markets that drive innovation and customer value
 - Recognize the security benefits of transparency and community review inherent in open source approaches
@@ -26,35 +24,27 @@ Our advocacy emphasizes that effective policy should:
 - Enable organizations to maintain control over their technology choices and implementation
 - Foster international cooperation and interoperability in digital governance
 
-## Key Policy Focus Areas
+## How we support GitLab
 
-### Artificial Intelligence Governance
+### Cross-Functional Collaboration
 
-GitLab champions the secure, responsible development and deployment of AI technologies that enhance developer productivity. We advocate for transparency in AI systems and policies that allow organizations to maintain control over their AI implementations. Our position emphasizes that AI should augment human capabilities rather than replace human oversight in critical development processes. We support risk-based governance frameworks that clearly and proportionately delineate responsibilities along the AI value chain and promote a safe, decentralized AI ecosystem.
+- The Public Policy team works closely with Legal, Security, Product, and other functions to ensure policy considerations are integrated into business planning and that GitLab's positions reflect our values and customer needs.
 
-For additional information please visit our [AI Transparency Center](https://about.gitlab.com/ai-transparency-center/).
+### Policy Intelligence and Early Warning
 
-### Customer Choice and Public Sector Modernization
+- We provide early warning of changes that may affect GitLab's business or customers and enable proactive preparation for regulatory compliance requirements.
 
-As a best-in-class DevSecOps platform, we support policies that promote fair competition, interoperability and innovation in technology markets and give customers meaningful choice in their technology solutions. GitLab is proud to serve as a trusted partner and service provider to governments. We advocate for procurement policies and frameworks that prioritize mission outcomes and enable public sector customers to adopt innovative, fit-to-purpose technologies - including commercial AI technologies.
+### Thought Leadership and Communications
 
-### Privacy, Cybersecurity and Data Governance
+- The team develops position papers, regulatory submissions, policy briefs, and other materials that establish GitLab as a trusted voice in policy debates, help shape new technology policies, and support the company's broader business, communications and marketing objectives.
 
-GitLab supports [secure-by-design approaches](https://about.gitlab.com/blog/secure-by-design-principles-meet-devsecops-innovation-in-gitlab-17/) that integrate protection throughout the development lifecycle. We advocate for practical [privacy](/handbook/legal/privacy/#what-data-privacy-means) and security compliance frameworks that protect sensitive data while enabling efficient software development workflows, and support policies that facilitate secure cross-border data flows.
+### Customer and Partner Support
 
-For additional information on security and compliance at GitLab, please visit our [Trust Center](https://about.gitlab.com/security/).
-
-### Open Source Software Policy
-
-GitLab began as an open source project in 2011 and remains deeply rooted in the principles of collaborative development and shared knowledge. Our [open-core approach](/handbook/company/stewardship/) engenders trust with our customers and enables us to maintain our high velocity of innovation. We believe open source approaches deliver customer value, enhance transparency, accelerate innovation, and strengthen security through community review. This heritage of collaborative development informs our policy advocacy, where we champion policies that recognize the strategic value of open source software and support its adoption in both public and private sectors. Our commitment to transparency and community-driven innovation positions GitLab as a unique voice in technology policy discussions, drawing on decades of experience in fostering secure, collaborative software development at scale.
-
-### Sustainability
-
-We support practical policies that recognize the environmental benefits of efficient software development practices and distributed work models. GitLab advocates for technology solutions that help organizations achieve sustainability goals while maintaining operational efficiency. For more information on GitLab's Sustainability strategy, please see our [Sustainability Page](/handbook/legal/esg/) in the GitLab Handbook. Our latest ESG report can be found [here](https://about.gitlab.com/environmental-social-governance/).
+- We provide policy expertise to support customer conversations and help partners understand the policy landscape affecting their use of GitLab.
 
 ## External Organization and Partnership Management
 
-The Public Policy team serves as GitLab's primary interface with policy-focused external organizations, trade associations, and non-profit organizations. Our external engagement strategy focuses on:
+In addition to direct engagement with regulators and lawmakers, the Public Policy team serves as GitLab's primary interface with policy-focused external organizations, trade associations, and non-profit organizations. Our external engagement strategy focuses on:
 
 ### Industry Associations and Coalitions
 
@@ -72,37 +62,19 @@ We engage with international organizations and multi-stakeholder initiatives on 
 
 We collaborate with foundations, academic institutions and other policy-focused non-profit organizations to contribute to the evidence base for effective technology policy and promote the understanding of software development security and efficiency.
 
-## How We Support GitLab
-
-### Cross-Functional Collaboration
-
-The Public Policy team works closely with Legal, Security, Product, and other functions to ensure policy considerations are integrated into business planning and that GitLab's positions reflect our values and customer needs.
-
-### Policy Intelligence and Early Warning
-
-We provide early warning of changes that may affect GitLab's business or customers and enable proactive preparation for regulatory compliance requirements.
-
-### Thought Leadership and Communications
-
-The team develops position papers, regulatory submissions, policy briefs, and other materials that establish GitLab as a trusted voice in policy debates, help shape new technology policies, and support the company's broader business, communications and marketing objectives.
-
-### Customer and Partner Support
-
-We provide policy expertise to support customer conversations and help partners understand the policy landscape affecting their GitLab implementations.
-
 ## How to Reach Us
 
 ### General Inquiries
 
-For general questions about GitLab's policy positions or regulatory developments affecting the technology sector, reach out via Slack at #public-policy or email srizzo@gitlab.com.
+For general questions about GitLab's policy positions or regulatory developments affecting the technology sector, reach out via email to publicpolicy@gitlab.com.
 
 ### External Engagement Requests
 
-If you receive requests from government officials or policy organizations seeking GitLab's input, or if you identify opportunities for policy engagement, please forward these to srizzo@gitlab.com or create an issue in our project.
+If you receive requests from government officials or policy organizations seeking GitLab's input, or if you identify opportunities for policy engagement, please forward these to publicpolicy@gitlab.com or create an issue in the [Legal and Compliance project](https://gitlab.com/gitlab-com/legal-and-compliance).
 
 ### Media and Speaking Opportunities
 
-For policy-related media requests or speaking opportunities at policy conferences, coordinate through the Public Policy team to ensure consistent messaging and appropriate subject matter expertise.
+For media requests or external speaking opportunities, please reach out to press@gitlab.com or via Slack in the #external-comms channel before engaging.
 
 ## Get Involved
 
@@ -113,7 +85,5 @@ Team members in different markets are valuable sources of intelligence about loc
 ### Customer Policy Insights
 
 If you interact with customers facing regulatory challenges or policy uncertainty, please share these insights with the Public Policy team. Customer experiences help us understand the real-world impact of policy developments and inform our advocacy.
-
----
 
 *For additional information about GitLab's Public Policy function or to suggest improvements to this handbook page, please reach out via the channels listed above.*
