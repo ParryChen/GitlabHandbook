@@ -19,7 +19,7 @@ We think this could save up to an hour per week (10-15 minutes per day) per engi
 
 This prompt looks at your activity over the past 72 hours. This is likely more than we need, but it will catch multiple days like over a weekend. LLMs seem to have a hard time knowing the current time and do not know when you last updated your standup, so having a few days of activity will give us a good chance of catching all activity.
 
-```
+```markdown
 ## Objective
 
 Generate my daily standup summary by reviewing my GitLab activity from the past 72 hours.
