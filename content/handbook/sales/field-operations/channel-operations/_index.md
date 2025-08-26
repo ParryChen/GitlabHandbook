@@ -33,7 +33,7 @@ If you are reporting a problem, have suggestions, or changes requests, please op
 
 #### The Ecosystem Operations Issue Board
 
-On the [Ecosystem Operations Issue Board](https://gitlab.com/groups/gitlab-com/-/boards/2552402?&label_name[]=Channel%20Ops), each column represents a type of request (feature request, alliances, data & reporting, etc.). When you submit a request to the Ecosystem Operations board, the team will assign the issue and add the corresponding tags. The Ecosystem Operations Board also uses progress tags on issues to show the status of open issues. Each issue is updated regularly with notes and progress tags and should be checked before reaching out to the team for status updates.
+On the [Ecosystem Operations Issue Board](https://gitlab.com/groups/gitlab-com/-/boards/2552402?label_name[]=Partner%20Ops), each column represents a type of request (feature request, alliances, data & reporting, etc.). When you submit a request to the Ecosystem Operations board, the team will assign the issue and add the corresponding tags. The Ecosystem Operations Board also uses progress tags on issues to show the status of open issues. Each issue is updated regularly with notes and progress tags and should be checked before reaching out to the team for status updates.
 
 To open an issue with Ecosystem Operations and select [New Issue](https://gitlab.com/gitlab-com/sales-team/field-operations/channel-operations/-/issues).
 
@@ -1052,7 +1052,7 @@ See [IBM (OEM) Partner Requests & QTC Process](https://docs.google.com/document/
 
 ### Channel Partner Private Offers (CPPO and MCPO)
 
-- For more information on our AWS CPPO Program, please reference the following [program guide.](https://docs.google.com/document/d/11P1Iva6ksIuw-UrxCvq5G5i2k0a-cplxAsCKi4msjpY/edit)
+- For more information on our AWS CPPO Program, please reference the following [program guide.](https://docs.google.com/document/d/1j4bYyki0k9SR5uMT8zkSrreMCnDE17ZxRe1MYcxcAo0/edit?tab=t.0#heading=h.rjkfvf6ekeis)
 - For more information on our GCP MCPO Program, please reference the following [program guide.](https://docs.google.com/document/d/1S6bg1d6CobRVqqmJ-d9UT7ohZqGjgFb08v3-wjyiFbI/edit?tab=t.0)
 
 ### Registering Opportunities with Marketplace Providers
