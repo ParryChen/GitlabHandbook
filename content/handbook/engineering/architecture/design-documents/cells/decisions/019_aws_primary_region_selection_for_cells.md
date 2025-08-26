@@ -126,8 +126,10 @@ We will use **`us-east-1` (Northern Virginia)** as the primary region for AWS Ce
 
 1. **Regional Concentration Risk**: `us-east-1` historically experiences the most AWS incidents due to its high concentration of infrastructure.
 2. **Reliability Concerns**: Higher incident rate compared to other AWS regions may impact overall system reliability.
+3. **Quota Request Delays**: As the busiest AWS region, us-east-1 may have longer processing times for quota increase requests needed for Cell provisioning, potentially impacting deployment timelines
 
 ### Mitigations
 
 1. **Multi-AZ Deployment**: Deploy across multiple availability zones within us-east-1 to mitigate AZ-specific failures
 2. **Secondary Region Readiness**: Maintain us-east-2 as a backup_region with Geo.
+3. **Proactive Quota Management**: Submit quota increase requests well in advance of Cell provisioning needs and maintain buffer capacity to account for potential delays
