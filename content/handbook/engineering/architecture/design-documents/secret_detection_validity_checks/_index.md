@@ -15,6 +15,8 @@ toc_hide: true
 
 ## Summary
 
+Verify the validity and liveness of Secret Detection findings by programmatically checking them against their issuing services. This enables security teams to prioritize remediation of active secrets over revoked or inactive credentials.
+
 Implement direct partner API integration from GitLab monolith using Sidekiq workers for token validation. This approach replaces the previously proposed Secret Detection Response Service (SDRS) architecture with a simpler, more maintainable solution that leverages existing GitLab infrastructure.
 
 ## Motivation
