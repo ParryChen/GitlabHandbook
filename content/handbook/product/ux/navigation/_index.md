@@ -1,6 +1,6 @@
 ---
 title: "GitLab Navigation"
-description: "The group::engagement team owns the navigation structures of the GitLab product. Please review this information if you plan to propose changes to GitLab navigation."
+description: "Navigation refers to elements that aid users in moving around GitLab, which includes organization and wayfinding clues."
 ---
 
 # Navigation Ownership
