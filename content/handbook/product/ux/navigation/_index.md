@@ -8,6 +8,7 @@ description: "Navigation refers to elements that aid users in moving around GitL
 Navigation ownership is split between [Growth: Engagement](/handbook/product/categories/#engagement-group) and [Foundations: Design System](/handbook/product/categories/#design-system-group). Use the RACI matrix below to determine which team is responsible for each task.
 
 ## Key
+
 - **R** = Responsible (does the work)
 - **A** = Accountable (final decision maker)
 - **C** = Consulted (provides input)
