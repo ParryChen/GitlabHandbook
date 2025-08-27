@@ -800,8 +800,6 @@ Note: Access more controls and settings by clicking your profile icon (or initia
 - Detailed attendee numbers (available to Producers but not Speakers)
 - Additional backstage controls and settings
 
-![Goldcast Stage Console](/images/marketing/marketing-operations/goldcast/goldcast_console.png)
-
 ### Best Practices & Recommendations
 
 _Dry Run Tips_
