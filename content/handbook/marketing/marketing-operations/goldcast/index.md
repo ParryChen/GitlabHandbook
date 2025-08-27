@@ -618,6 +618,8 @@ More about managing registrants [here](https://help.goldcast.io/en_US/managing-r
 - [Field Management](https://help.goldcast.io/en_US/registration-page-form/16630571612443-creating-and-editing-registration-forms): Add/remove registration fields
 - [Custom Fields](https://help.goldcast.io/general-integrations/26870942552603-custom-field-mapping?from_search=198551432&swifty_search_highlight=custom+fields): Consult Marketing Ops before adding Marketo custom fields
 
+![Goldcast Registrants, Pixels, Form](/images/marketing/marketing-operations/goldcast/goldcast_registration_management.png)
+
 #### Analytics
 
 _Available Data_ 
@@ -643,6 +645,8 @@ More about Magic Links [here](https://www.goldcast.io/blog-post/attendee-experie
 **Marketo Integration**
 
 - If token sync fails, find FORM ID and EVENT ID in Integrations menu
+
+[Goldcast Marketo Integration Tab](/images/marketing/marketing-operations/goldcast/goldcast_integration_formid.png)
 
 **Access Issues**
 
@@ -823,6 +827,74 @@ _During the Event_
 - Remember that speakers must join the live stage - audiences won't see them automatically
 - Always click `Leave Stage` when finished - attendees can see speakers even after session ends
 - Keep an eye on Backstage Chat messages for internal updates/questions 
+
+## How to quickly set up a [DRY RUN] Goldcast event
+
+Instead of building dry run events from scratch using templates, you can efficiently create dry run events by duplicating your fully configured real event.
+
+_Note:_ This process is only applicable if your actual Goldcast event is already complete (assets, speakers, event title, description, and all needed settings are added).
+
+### Step-by-Step Process**
+
+Step 1: Complete your real event set up 
+
+- Finish all event configuration (speakers, assets, slides, settings)
+- Verify all uploads and integrations are working
+- Ensure event is ready for production
+
+Step 2: Duplicate your Event
+
+_Event_ 
+
+In the Events list, click the event you’d like to duplicate. This brings you to the Event dashboard > `Edit Event` > Scroll down and click the `Duplicate Event` button. 
+
+![Goldcast Duplicate Button](/images/marketing/marketing-operations/goldcast/goldcast_duplicate_event.png)
+
+_Webinar_ 
+
+In the Events list, click the webinar you’d like to duplicate. This brings you to the Webinar Dashboard > Edit Event` > Scroll down and click the `Duplicate Event` button. 
+
+Step 3: Modify for Dry Run 
+
+- Choose Workspace, enter your Event Title, Select the start time, date, and timezone of the event.
+
+![Goldcast Edit Duplicated Event](/images/marketing/marketing-operations/goldcast/goldcas_duplicateevent_edit.png)
+
+_Heads up:_ use the checkboxes to select if you want to copy speakers, send invites etc.
+
+![Goldcast Checkboxes](/images/marketing/marketing-operations/goldcast/goldcast_checkboxes.png)
+
+**Note: To differentiate your DRY RUN from real events in Goldcast, please add a [DRY RUN] prefix to the event title.**
+
+- Date/Time: Update to your dry run date and time 
+- Event Type: Toggle "Test event" ON
+- Registration Limit: Test event becomes non-test event at **10 registrants**. [More info](https://help.goldcast.io/en_US/event-settings/what-is-a-test-event-how-to-create-one/).
+
+Step 4: Verification Checklist
+
+- All assets and slides copied properly
+- Magic links generated for dry run event
+- You do not have more than 9 users in your DRY RUN event
+
+More about duplicating events or webinars [here](https://help.goldcast.io/en_US/event-settings/16634914050203-duplicating-events). 
+
+#### Important notes 
+
+- Please note that when you duplicate your event, some information is not duplicated
+ - a. Date, Time, and Timezone (You set the date, time, and time zone when duplicating an event)
+ - b. List of Registrants (When duplicating an event, people who registered for the original event are not automatically registered for your duplicated event. You can duplicate your event and create a dry run even if you already have registrants for your real event.)
+ - c. By default, the session redirection strategy is set to Automatic for all duplicated events
+ - d. Settings and Activities (like Marketo integration - meaning when you create a duplicated event, it will not create a Marketo program automatically)
+ 
+What will be duplicated? 
+
+- Agenda
+- Speakers (Please note that you can choose not to copy speakers over by disabling the Copy Speakers checkbox in the Duplicate Event pop up message.)
+- Assets (slides, videos, polls, surveys, resources)
+- Engagement settings (Q&A settings, etc.)
+- Event branding, including look & feel settings
+- Email settings
+- Rooms and booths
 
 ## On-Demand Settings
 
