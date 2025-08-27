@@ -530,7 +530,7 @@ Within a Goldcast event, the menu arrangement differs in placement but carries m
 
 #### Event Navigation Tabs 
  
-- **Event Dashboard** - Core event management and settings
+- **Event Dashboard** - Contains the look and feel information along with features enabled on the event, such as captions, on demand or whether the event is in test mode
 - **Registration** - Registrant management (custom Magic links)
 - **Program** - Program management (Agenda, Speakers, Staff, Rooms, Booths)
 - **Look & Feel** - UI of the event
@@ -554,8 +554,8 @@ _Edit Event Menu (Event Dashboard)_
 
 **Asset Management are done in Program > Agenda > Edit Session Details**
 
-- Upload slides, videos, polls, and surveys
-- Manage downloadable content
+- Upload [slides](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#slides-8), videos, [polls](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#polls-11), [video](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#video-9) and surveys
+- Manage [downloadable content](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#resources-12) and [Q&A](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#qa-13) tab 
 - Buffer video configuration
 
 ![Goldcast Edit Event](images/marketing/marketing-operations/goldcast/goldcast_edit_event1.png)
@@ -564,17 +564,23 @@ _Edit Event Menu (Event Dashboard)_
 
 #### Program Menu for Events
 
-**Dashboard**
-
-Within an Event, the Dashboard contains the look and feel information along with features enabled on the event, such as captions, on demand or whether the event is in test mode.
-
 **Agenda Management**
 
 Under the Program menu, the `Agenda` controls the event's session times. When adding or removing sessions, the times and dates must adhere to the original window given during event creation. If the window needs to be changed, that can be done in the `Edit Event` menu. For events that require a `pre-recorded` video to be played followed by a `live` broadcast, such as a Q&A, it's recommended to include 2 sessions for each broadcast, appropriately labeled for the broadcast type. Notice the `Settings` button on the right: Keep `Session Redirection Strategy` set to `Automatic` for the easiest transitions between sessions.
 
-**Breaks**
+More about setting up Agenda [here](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda). 
 
-It's also possible to add breaks between sessions. During the breaks between session times or when nothing is playing on the stage, the audience will see the asset loaded in as the buffer video. Note the template comes pre-made with a 3 second buffer video but this can be swapped out. 
+_Breaks_
+
+It's also possible to add [breaks](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#breaks-18) between sessions. During the breaks between session times or when nothing is playing on the stage, the audience will see the asset loaded in as the buffer video. Note the template comes pre-made with a 3 second buffer video but this can be swapped out. 
+
+**Speakers** 
+
+To add a new speaker, click on `New Speaker` button on the right side and paste an email address.
+
+**Staff (Producers and Coordinators)** 
+
+To add a new staff member, click on `New Staff` button on the right side and paste an email address.
 
 **Rooms**
 
