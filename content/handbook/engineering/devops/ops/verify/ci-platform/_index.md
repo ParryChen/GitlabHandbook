@@ -59,7 +59,7 @@ Instrumentation is a key requirement for all features to measure impact and effe
 
 #### Workflow
 
-We use the the issue status field to note the current state of the issue.
+We use the issue status field to note the current state of the issue.
 
 - **New/Start**: issues that have just been created
 - **Problem Validation**: applies to features and bugs we want to work on but have not a clear proposal or implementation details (need refinement)
@@ -97,9 +97,9 @@ The async update comment should include:
 - **Next Steps**: _What are your planned next actions?_
 - **Blockers**: _Are you blocked or need assistance with this?_
 - **How confident are you that this will make it to the current milestone?**
-    - [ ] Not confident
-    - [ ] Slightly confident
-    - [ ] Very confident
+  - [ ] Not confident
+  - [ ] Slightly confident
+  - [ ] Very confident
 
 _Remember to update the issue status!_
 
