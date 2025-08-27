@@ -800,23 +800,31 @@ Note: Access more controls and settings by clicking your profile icon (or initia
 - Detailed attendee numbers (available to Producers but not Speakers)
 - Additional backstage controls and settings
 
+![Goldcast Stage Console](/images/marketing/marketing-operations/goldcast/goldcast_console.png)
+
 ### Best Practices & Recommendations
 
-_Pre-Event Preparation_
+_Dry Run Tips_
 
-- Join the event before scheduled time to get familiar with settings
+- Each speaker needs different magic link for a dry run event (please do not use real event magic links)
+- Meet in Zoom first, then enter your Goldcast DRY RUN event, but shut down Zoom once in Goldcast
+- Practice going on/off stage, muting/unmuting, screen sharing 
+- Test slide sharing, video sharing, polls, surveys
+- Practice stage layout changes, chat messages, Q&A tabs
+
+_Pre-Event Preparation (Real Event)_
+
+- Be backstage at least 10 minutes before session start time to confirm last minute things with your team
 - Test microphone, camera, speaker, virtual backgrounds, and screen sharing during tech check
-- Set up polls, surveys, and Q&A moderation settings in advance
+- Set up polls, surveys, and Q&A moderation settings should be already done
 
 _During the Event_
 
 - Join from a noise-free environment with a good headset for audio clarity
 - Ensure stable, fast internet connection
-- Be backstage at least 10 minutes before session start time
 - Remember that speakers must join the live stage - audiences won't see them automatically
 - Always click `Leave Stage` when finished - attendees can see speakers even after session ends
-
-![Goldcast Stage Console](/images/marketing/marketing-operations/goldcast/goldcast_console.png)
+- Keep an eye on Backstage Chat messages for internal updates/questions 
 
 ## On-Demand Settings
 
