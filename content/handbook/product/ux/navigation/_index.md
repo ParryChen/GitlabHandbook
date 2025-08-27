@@ -31,7 +31,7 @@ Navigation ownership is split between [Growth: Engagement](/handbook/product/cat
 | **Implement component functionality** | R/C | R/C | Technical implementation of layout components. *Example: Resizable panels, responsive behavior* |
 | **Collaborate on cross-functional changes** | R/C | R/C | Changes requiring both structural and content considerations. *Example: Right-to-left language support* |
 
-## Collaboration Principles
+## Collaboration principles
 
 1. **Templates without Content**: Design System defines structural templates and regions; Growth defines content within those regions
 1. **Guidelines over Requirements**: Design System provides flexible principles rather than rigid rules
