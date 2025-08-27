@@ -98,11 +98,11 @@ There are many different types of [Problem Validation research](/handbook/produc
 1. [Jobs to be Done (JTBD)](/handbook/product/ux/jobs-to-be-done/): This framework is a type of [foundational research](/handbook/product/ux/ux-research/foundational-research/) meant to learn the job(s) that customers want to accomplish within their roles. Jobs allow us to define the circumstances, goals, and outcomes of customers' work.
    - **Example**: By interviewing users, we learn that have a main job of tracking metrics to show the health of their application, so they can identify when the application is failing. This insight would suggest a gap we could fill in GitLab by adding a page for displaying application metrics.
 1. [Diary study](/handbook/product/ux/ux-research/diary-studies/): This method is used to gain feedback from users over a period of time, so we can uncover changes that occur over days, weeks, or months.
-   - **Example**: When gathing feedback about how users engage with a major change to GitLab's navigation bar, we observe that GitLab admins continuously struggle from one month to the next with locating the admin area to adjust settings. This insight would suggest we need to surface the admin area in the user interface since it is not easy to find over time.
+   - **Example**: When gathering feedback about how users engage with a major change to GitLab's navigation bar, we observe that GitLab admins continuously struggle from one month to the next with locating the admin area to adjust settings. This insight would suggest we need to surface the admin area in the user interface since it is not easy to find over time.
 
 Questions to ask to learn whether a change to the navigation is needed:
 
-1. What are the main tasks assocaiated with your current role?
+1. What are the main tasks associated with your current role?
 1. Why are those tasks important? What would happen if you could not complete those tasks?
 1. Show me how you perform a specific task using your existing tools.
 1. What, if anything, would you improve about the process of completing that task?
