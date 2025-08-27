@@ -93,10 +93,11 @@ All of below steps are completed as the GitLab user profile:
 
 ![Verification](/uploads/2e48b7ab44ac4533b91a5a9b3db8f4da/Screenshot_2025-08-20_at_2.09.03_pm.png)
 ![debug](/uploads/b46657ce071c9cd40d6354a4f8266ff6/Screenshot_2025-08-20_at_2.10.45_pm.png)
+
 ## Connect LS with Local GDK Changes for Duo Development
 
 1. Setup a GDK profile
-1. Follow the two steps outlined in the doc
+1. Follow the two steps outlined in the [doc](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp#connect-ls-with-local-gdk-changes-for-duo-development)
 
 In VSCode, check for "GitLab Language Server" logs in the output pane and see there are any errors. If you come across token errors like below, then go to GitLab Workflow extension setting and make sure ignore TLS/SSL cert errors option is ticked:
 
