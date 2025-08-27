@@ -528,41 +528,65 @@ _Content Viewing_
 
 Within a Goldcast event, the menu arrangement differs in placement but carries much of the same information and options. Key differences are placement of the menu options and access to menus for `Agenda`, `Rooms` and `Booths` management differ. See below for more detail
 
-#### Edit Event Menu
+#### Event Navigation Tabs 
+ 
+- **Event Dashboard** - Core event management and settings
+- **Registration** - Registrant management (custom Magic links)
+- **Program** - Program management (Agenda, Speakers, Staff, Rooms, Booths)
+- **Look & Feel** - UI of the event
+- **Email** - Coordination of your email communications
+- **Recording** - An event recording will appear in this tab after the event
+- **Integrations** - Marketo integration settings (typically pre-configured)
+- **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side)
+- **Edit Event** - Event configuration
 
-Multiple ways to edit your event are within this menu, including but not limited to: 
+![Goldcast Event Tabs](/images/marketing/marketing-operations/goldcast/goldcast_eventtabs.png)
 
-- Changing the name, description, time and tags of the event
-- Toggling on/off waitlist, captions, registration limit, test event and convert to on-demand functionalties
-- Upload functionality for your event's assets, such as slides, videos, polls, post-event surveys and downloaded content
-- Changing your events from Live to Pre-recorded broadcast types. RTMP is also available (broadcasting to or from a separate webcast service) but as an org GitLab is unlikely to use this 
-- Attendee privacy and attendee chat settings
+More about Goldcast Event Tabs [here](https://help.goldcast.io/en_US/virtual-events/16616311404315-getting-started-with-goldcast-setting-up-running-an-event). 
 
-#### Webinar Primary Menu
+_Edit Event Menu (Event Dashboard)_
 
-Much of the primary look and feel + external facing event information is found in this menu
+- Team Workspace, Event Title, Description, Tags, Date and Time
+- Event type: Virtual (online), Field (in-person), or Hybrid (both)
+- Waitlist, registration limits, calendar invite, timezone
+- Primary language, captions, subtitles
+- Test event and on-demand conversion toggles
 
-- Inviting speakers and staff to your event takes place in this menu - which automatically send invite emails to those individuals
-- Upload information about your event's speakers and staff on this menu, such as names, titles and photos
-- Renaming the speakers tab and supplying a description in this section also an option
+**Asset Management are done in Program > Agenda > Edit Session Details**
 
-Viewing as an registrant or making changes to your emails, event stage and registration page also appear in the dashboard. Changes to email are likely unneeded due to the schedule and template already being set, however,
+- Upload slides, videos, polls, and surveys
+- Manage downloadable content
+- Buffer video configuration
 
-To make changes to the registration page or event stage, hover over either and select `Design`. Landing pages are customized via a block system, where blocks can be added, hidden or entirely removed. Note that Speaker info will be added to landing pages once Speakers are loaded into the event. The included templates for the landing page and event stage are the suggested starting place and are customizable from there. It's a good idea to explore and customize the Event Stage so producers know what features to expect during the live event. 
+![Goldcast Edit Event](images/marketing/marketing-operations/goldcast/goldcast_edit_event1.png)
 
-Lastly, AI created content based on your even can be sorted and viewed here. This section only occurs after the event has concluded and the platform has had time to process the recording.
+![Goldcast Edit Event2](/images/marketing/marketing-operations/goldcast/goldcast_edit_event2.png)
 
 #### Program Menu for Events
 
+**Dashboard**
+
 Within an Event, the Dashboard contains the look and feel information along with features enabled on the event, such as captions, on demand or whether the event is in test mode.
+
+**Agenda Management**
 
 Under the Program menu, the `Agenda` controls the event's session times. When adding or removing sessions, the times and dates must adhere to the original window given during event creation. If the window needs to be changed, that can be done in the `Edit Event` menu. For events that require a `pre-recorded` video to be played followed by a `live` broadcast, such as a Q&A, it's recommended to include 2 sessions for each broadcast, appropriately labeled for the broadcast type. Notice the `Settings` button on the right: Keep `Session Redirection Strategy` set to `Automatic` for the easiest transitions between sessions.
 
+**Breaks**
+
 It's also possible to add breaks between sessions. During the breaks between session times or when nothing is playing on the stage, the audience will see the asset loaded in as the buffer video. Note the template comes pre-made with a 3 second buffer video but this can be swapped out. 
 
-Enable `Rooms` to allow the audience to socialize across rooms during the event. Enable appropriate settings for your audience Rooms
+**Rooms**
 
-Enable `Booths` to let the audience explore themed GitLab content or sponsored content. More info [here](https://help.goldcast.io/rooms-booths/16633523675419-how-to-create-booths)
+Enable `Rooms` to allow the audience to socialize across rooms during the event. Enable appropriate settings for your audience Rooms.
+
+More about Rooms [here](https://help.goldcast.io/en_US/rooms-booths). 
+
+**Booths**
+
+Enable `Booths` to let the audience explore themed GitLab content or sponsored content. 
+
+More about Booths [here](https://help.goldcast.io/en_US/rooms-booths). 
 
 #### Registration Menu
 
@@ -626,6 +650,13 @@ More about Magic Links [here](https://www.goldcast.io/blog-post/attendee-experie
 - Ensure Session Redirection Strategy set to Automatic
 
 More troubleshooting cases and solutions are available [here](https://help.goldcast.io/en_US/troubleshooting).
+
+#### Tech Check Process
+
+Goldcast performs a quick tech check to ensure microphone, camera, and speaker are connected and working properly. In addition to that you can add a virtual background and test screen sharing.
+
+More about System Check for Speakers [here](https://help.goldcast.io/troubleshooting/9188871212699-speaker-system-check-troubleshooting?from_search=198916356&swifty_search_highlight=system+check).
+More about System Check for Attendees [here](https://help.goldcast.io/troubleshooting/9913409604891-attendee-system-check-troubleshooting?from_search=198916356&swifty_search_highlight=system+check).
 
 ## Inside an Event
 
