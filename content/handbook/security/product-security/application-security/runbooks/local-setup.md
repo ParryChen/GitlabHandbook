@@ -110,6 +110,7 @@ In VSCode, check for "GitLab Language Server" logs in the output pane and see th
 ```
 
 ![Setup_language_server](/uploads/308c40219e2fba399b6a581ee07c8721/Screenshot_2025-08-20_at_11.21.43_am.png)
+
 1. Restart the extension and to check if it's working, open a GDK folder (git clone a GDK project locally, make sure it has Duo enabled) and check the logs for errors, an example of a working agentic workflow log:
 
 ```bash
