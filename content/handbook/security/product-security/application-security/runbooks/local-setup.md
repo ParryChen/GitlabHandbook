@@ -66,6 +66,7 @@ Once the install is done you can confirm it is working by looking into `http://<
 1. Gitlab Agent should be added on left tool bar
 
 ## Link the VS Code Duo extension to Language Server
+
 Note: these steps are a more detailed version of the general steps in the [documentation](Need_TO_UPDATE_URL). Follow the docs [to link the VS Code extension to the Language Server](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp/-/blob/main/README.md#connect-to-ls-in-the-vs-code-extension).
 
 All of below steps are completed as the GitLab user profile:
@@ -101,23 +102,23 @@ All of below steps are completed as the GitLab user profile:
 
 In VSCode, check for "GitLab Language Server" logs in the output pane and see there are any errors. If you come across token errors like below, then go to GitLab Workflow extension setting and make sure ignore TLS/SSL cert errors option is ticked:
 
-```
+```bash
 2025-08-20T10:54:14:972 [warning]: Both PAT and OAuth token checks failed: PAT Token: {"valid":false,"reason":"unknown","message":"Token validation failed: Error: request to https://gdk.test:3443/api/v4/personal_access_tokens/self failed, reason: unable to verify the first certificate"}, OAuth Token: {"valid":false,"reason":"unknown","message":"Token validation failed: Error: request to https://gdk.test:3443/oauth/token/info failed, reason: unable to verify the first certificate"}
 2025-08-20T10:54:14:973 [info]: [CodeSuggestionsInstanceTelemetry] Instance Telemetry: GitLab Duo Code Suggestions telemetry is always enabled in self-managed instances.
 2025-08-20T10:54:14:973 [warning]: Token is invalid. Token validation failed: Error: request to https://gdk.test:3443/api/v4/personal_access_tokens/self failed, reason: unable to verify the first certificate. Reason: unknown
 2025-08-20T10:54:14:973 [warning]: Token is invalid. No token provided. Reason: invalid_token
 ```
+
 ![Setup_language_server](/uploads/308c40219e2fba399b6a581ee07c8721/Screenshot_2025-08-20_at_11.21.43_am.png)
 1. Restart the extension and to check if it's working, open a GDK folder (git clone a GDK project locally, make sure it has Duo enabled) and check the logs for errors, an example of a working agentic workflow log:
 
-```
+```bash
 2025-08-20T11:13:46:002 [info]: [Duo Agentic Chat Plugin] Received new event
 2025-08-20T11:13:46:002 [debug]: [WebviewInstanceMessageBus:agentic-duo-chat:8327ccee-1b85-48ba-abd6-eb4cfb5e3f1f] Sending notification: workflowCheckpoint
 2025-08-20T11:13:46:002 [debug]: [WebviewInstanceMessageBus:agentic-duo-chat:8327ccee-1b85-48ba-abd6-eb4cfb5e3f1f] Sending notification: workflowStatus
 2025-08-20T11:13:46:503 [debug]: [WorkflowTokenService] Reusing existing valid token for workflow "3"
 2025-08-20T11:13:46:503 [debug]: [DuoWorkflowNodeExecutor][3] Received new checkpoint: {"workflowStatus":"RUNNING"}
 ```
-
 
 ### Step through execution chains
 
