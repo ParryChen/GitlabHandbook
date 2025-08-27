@@ -31,14 +31,10 @@ Navigation ownership is split between [Growth: Engagement](/handbook/product/cat
 ## Collaboration Principles
 
 1. **Templates without Content**: Design System defines structural templates and regions; Growth defines content within those regions
-
-2. **Guidelines over Requirements**: Design System provides flexible principles rather than rigid rules
-
-3. **Extensible Framework**: Growth can extend the system and contribute patterns back to Design System
-
-4. **Consultation First**: Teams consult each other before major changes, even in primary ownership areas
-
-5. **Disagree and Commit**: Accountable party makes final decisions when alignment isn't reached
+1. **Guidelines over Requirements**: Design System provides flexible principles rather than rigid rules
+1. **Extensible Framework**: Growth can extend the system and contribute patterns back to Design System
+1. **Consultation First**: Teams consult each other before major changes, even in primary ownership areas
+1. **Disagree and Commit**: Accountable party makes final decisions when alignment isn't reached
 
 ## Escalation Process
 
