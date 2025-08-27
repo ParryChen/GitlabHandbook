@@ -9,6 +9,7 @@ Implement partner token validation through direct API calls from GitLab's monoli
 ## Context
 
 Following discovery work in [#527125](https://gitlab.com/gitlab-org/gitlab/-/issues/527125) and consultation with infrastructure team, we determined that:
+
 - All partner APIs are publicly accessible
 - No protected credentials need to be managed
 - Monolith-first approach provides better operational support
@@ -21,6 +22,7 @@ Make partner API calls directly from Sidekiq workers within the GitLab monolith,
 ## Consequences
 
 **Benefits:**
+
 - Leverages existing SRE on-call support
 - Uses established security release process
 - Works for self-managed by default
@@ -28,6 +30,7 @@ Make partner API calls directly from Sidekiq workers within the GitLab monolith,
 - No additional infrastructure required
 
 **Drawbacks:**  
+
 - Partner API changes require monolith changes
 - Mixed security contexts in the same codebase
 - Need careful rate limit management per partner

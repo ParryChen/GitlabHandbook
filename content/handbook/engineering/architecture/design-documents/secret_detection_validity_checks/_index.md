@@ -12,7 +12,6 @@ toc_hide: true
 
 {{< engineering/design-document-header >}}
 
-
 ## Summary
 
 Verify the validity and liveness of Secret Detection findings by programmatically checking them against their issuing services. This enables security teams to prioritize remediation of active secrets over revoked or inactive credentials.
@@ -114,6 +113,7 @@ Based on security analysis in [#527125](https://gitlab.com/gitlab-org/gitlab/-/i
 **Risk:** Malicious users could flood Sidekiq with verification requests by generating `gl-secret-detection-report.json` files with numerous secrets across multiple pipelines.
 
 **Mitigations:**
+
 - Implement per-project rate limiting for token validation requests
 - Add circuit breaker pattern for partner API failures
 - Monitor and alert on unusual validation patterns
@@ -123,6 +123,7 @@ Based on security analysis in [#527125](https://gitlab.com/gitlab-org/gitlab/-/i
 **Risk:** Parsing third-party API responses exposes the monolith to malformed data injection and unexpectedly large responses.
 
 **Mitigations:**
+
 - Strict response size limits (max 10KB per response)
 - Response schema validation before parsing
 - Timeout enforcement on API calls
@@ -133,6 +134,7 @@ Based on security analysis in [#527125](https://gitlab.com/gitlab-org/gitlab/-/i
 **Risk:** Partner API keys stored in monolith could be exposed in self-managed instances.
 
 **Mitigations:**
+
 - Current partner APIs (AWS, GCP, Postman) use public endpoints - no credentials needed
 - For future private APIs, use encrypted settings with key rotation
 - Implement allowlist of permitted partner endpoints
@@ -143,6 +145,7 @@ Based on security analysis in [#527125](https://gitlab.com/gitlab-org/gitlab/-/i
 **Risk:** Malicious or malformed tokens could exploit partner APIs or our validation logic.
 
 **Mitigations:**
+
 - Token format validation before API calls
 - Length limits on token values (max 4KB)
 - Character set validation
@@ -157,6 +160,7 @@ Implement comprehensive monitoring to detect security issues
 ### SDRS Service Approach (Withheld)
 
 Initially proposed separate service architecture. Rejected after discovering:
+
 - All partner APIs are public
 - No protected credentials needed
 - Added infrastructure complexity for self-managed
