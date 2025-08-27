@@ -18,7 +18,7 @@ Coverage includes identified risk sources:
 | 2 | [Security Policy Exceptions](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-compliance-commercial-and-dedicated/exceptions/-/issues/?sort=created_asc&state=opened&first_page_size=100) | Sec Compliance | Phase 1 |
 | 3 | [Product Risk Register](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/storm-risk-register/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=Department%3A%3AProduct%20Security&first_page_size=100) | ProdSec | TBD |
 | 4 | [TPRM Security Notices](https://gitlab.com/gitlab-com/gl-security/security-assurance/security-risk-team/third-party-vendor-security-management/-/issues/?sort=created_date&state=opened&label_name%5B%5D=TPRM%3ASecurity%20Notice&first_page_size=100) | Sec Risk | Phase 1 |
-| 5 | [Vulnerabilities](https://gitlab.com/groups/gitlab-com/gl-security/product-security/vulnerability-management/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=bug%3A%3Avulnerability&first_page_size=100) | Vuln Mgmt | TBD |
+| 5 | [Vulnerabilities](https://gitlab.com/groups/gitlab-com/gl-security/product-security/vulnerability-management/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=bug%3A%3Avulnerability&first_page_size=100) | Vuln Mgmt. | TBD |
 | 6 | Incidents | SIRT | TBD |
 | 7 | Red Team Recommendations (~RTRec::) | Red Team | Phase 1 |
 | 8 | [Inventory findings](https://gitlab.com/gitlab-com/gl-security/product-security/inventory/-/issues) | Sec Architecture | Phase 1 |
@@ -36,10 +36,21 @@ Coverage includes identified risk sources:
 |Role | Responsibility|
 |--|--|
 | Risk Manager| Responsible for being the DRI through the issue's lifecycle including verifying and fine tuning recommended remediation plans in order to meet requirements.|
-| Remedation Owner| Validates issue, confirms assignee, due date, finalizes remediation plan and conducts remediation activity based on defined remediation SLA’s.|
+| Remedation Owner| Validates issue, confirms assignee, due date, finalizes remediation plan and conducts remediation activity based on defined remediation SLAs.|
 | Managers to executive leadership| Responsible for escalation as necessary and resource allocation for remediation activity.|
 
 ## Procedure
+
+The risk management flow can be seen below:
+
+graph TD;
+    A[Security Risk Identification] --> B[Risk Rating]
+    B --> C[Recommendation]
+    C --> D[Business Acknowledgment]
+    D --> E[Action Plan]
+    E --> F[Security Acknowledgment]
+    F --> G[Monitoring]
+    G --> H[Remediation/Closure]
 
 ### Identification
 
@@ -49,7 +60,7 @@ Once identified, the risk should be opened in a issue following the team's stand
 
 #### Drafting Risk Description Guidance
 
-The description should include the who, what, when, where, why, and how related to the risk. As a review step, if you knew nothing about this risk could you understand the finding, how it was identified, and the effect it has on objectives? Consider leveraging the 4C’s model:
+The description should include the who, what, when, where, why, and how related to the risk. As a review step, if you knew nothing about this risk could you understand the finding, how it was identified, and the effect it has on objectives? Consider leveraging the 4Cs model:
 
 - Condition - current state
 - Criteria - desired state based on policy, requirement, control, regulation, etc.
@@ -67,7 +78,6 @@ Required labels need to be applied to enable prioritization and reporting and me
 | **Division**| `Division:: Security`| To identify the security division issues|
 | **Priority** | `priority::1`, `priority::2`, `priority::3`, `priority::4` | Aligns with GitLab standard priority framework |
 | **Severity** | `severity::1`, `severity::2`, `severity::3`, `severity::4` | Aligns with GitLab standard severity framework |
-| **Type** | `type::bug`, `type::maintenance`, or team-specific types | For vulnerabilities/defects vs improvements |
 | **Team** | `team::[team-name]` | `team::sec-compliance`, `team::prodsec` |
 | **Risk Type** | `risk-type::vulnerability`, `risk-type::compliance`, `risk-type::policy`, `risk-type::configuration`, `risk-type::process` | Risk categorization |
 
@@ -134,7 +144,9 @@ When assigning priority and severity ratings, consider these factors:
 
 ## Recommendations
 
-Develop detailed reccomendations/remediation plans following this structure:
+Recommendations reflect how the risk/observation will be addressed. ISO 31000
+
+Develop detailed recommendations/remediation plans following this structure:
 
 ```markdown
 
