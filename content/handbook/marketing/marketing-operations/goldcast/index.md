@@ -881,10 +881,11 @@ More about duplicating events or webinars [here](https://help.goldcast.io/en_US/
 #### Important notes 
 
 - Please note that when you duplicate your event, some information is not duplicated
- - a. Date, Time, and Timezone (You set the date, time, and time zone when duplicating an event)
- - b. List of Registrants (When duplicating an event, people who registered for the original event are not automatically registered for your duplicated event. You can duplicate your event and create a dry run even if you already have registrants for your real event.)
- - c. By default, the session redirection strategy is set to Automatic for all duplicated events
- - d. Settings and Activities (like Marketo integration - meaning when you create a duplicated event, it will not create a Marketo program automatically)
+
+ a. Date, Time, and Timezone (You set the date, time, and time zone when duplicating an event)
+ b. List of Registrants (When duplicating an event, people who registered for the original event are not automatically registered for your duplicated event. You can duplicate your event and create a dry run even if you already have registrants for your real event.)
+ c. By default, the session redirection strategy is set to Automatic for all duplicated events
+ d. Settings and Activities (like Marketo integration - meaning when you create a duplicated event, it will not create a Marketo program automatically)
  
 What will be duplicated? 
 
