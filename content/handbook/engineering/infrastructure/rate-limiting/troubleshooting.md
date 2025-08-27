@@ -14,6 +14,8 @@ in order to find where a customer's request has been rate limited, and why.
 
 Rate limited requests will return a `429 - Too Many Requests` response.
 
+Note that in cases an IP Block may present as a Rate Limit response. If no evidence is found of a Rate Limit issue using these steps then [Request Further Assistance](#requesting-further-assistance)
+
 Following these troubleshooting guides for other status codes may still be beneficial.
 
 ## What layer is rate limiting the request?
