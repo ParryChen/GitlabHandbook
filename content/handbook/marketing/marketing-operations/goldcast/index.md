@@ -554,7 +554,7 @@ _Edit Event Menu (Event Dashboard)_
 
 **Asset Management are done in Program > Agenda > Edit Session Details**
 
-- Upload [slides](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#slides-8), videos, [polls](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#polls-11), [video](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#video-9) and surveys
+- Upload [slides](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#slides-8), [polls](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#polls-11), [videos](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#video-9) and surveys
 - Manage [downloadable content](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#resources-12) and [Q&A](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#qa-13) tab 
 - Buffer video configuration
 
