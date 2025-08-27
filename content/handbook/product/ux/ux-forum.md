@@ -121,7 +121,7 @@ For more tips, see the [communication handbook page](/handbook/communication/#pr
 
 ## Hosting
 
-Product Design Managers take turns hosting the UX Forum. Managers can use the [UX Forum issue template](https://gitlab.com/gitlab-org/gitlab-design/-/issues/new?issuable_template=UX%20Forum) to create tracking issues for each session. See [how to use templates](https://docs.gitlab.com/user/project/description_templates/#use-the-templates). The current host generally creates the issue for the next host.
+Product Design Managers take turns hosting the UX Forum. Managers can use the [UX Forum issue template](https://gitlab.com/gitlab-org/gitlab-design/-/issues/new?issuable_template=UX%20Forum) to create tracking issues for each session. See [how to use templates](https://docs.gitlab.com/user/project/description_templates/#use-the-templates). The current host creates the issue for the next host.
 
 ### Recording the sessions
 
