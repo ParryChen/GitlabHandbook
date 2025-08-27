@@ -1,12 +1,12 @@
 ---
-title: Direct Partner API Integration for Token Validation
-status: proposed
-creation-date: "2025-01-27"
+title: Validity Checks for Secret Detection findings
+status: ongoing
+creation-date: "2025-07-08"
 authors: [ "@craigmsmith, @atiwari71 @ngeorge1" ]
-coach: [ @theoretick ]
+coach: [ "@theoretick" ]
 DRIs: [ "@craigmsmith, @atiwari71, @abellucci, @amarpatel" ]
 owning-stage: "~devops::secure"
-participating-stages: [ "~devops::secure" ]
+participating-stages: [ "~devops::application security testing" ]
 toc_hide: true
 ---
 
