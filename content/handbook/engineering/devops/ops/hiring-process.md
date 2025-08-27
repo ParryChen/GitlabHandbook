@@ -14,26 +14,26 @@ The process for Ops is a mix of the current [hiring manager (HM) tasks](/handboo
 
 ### Step 1. Identify hiring need
 
-[Identify hiring need](/handbook/hiring/#step-1hm-identifying-hiring-need)
+[Identify hiring need](/handbook/hiring
 
 1. Work with Product Manager as they are DRI of headcount planning, Finance, and Talent Acquisition to [include vacancy in the hiring plan](/handbook/finance/financial-planning-and-analysis/#hiring-plan-process).
-1. [Create or Review the Job Family](/handbook/hiring/#create-or-review-the-job-family-dri-hiring-manager)
+1. [Create or Review the Job Family](/handbook/hiring)
 
 ### Step 2. Kickoff
 
-1. [Create Kickoff](/handbook/hiring/#step-3-complete-kick-off-session-agree-on-priority-level--complete-a-sourcing-session)
+1. [Create Kickoff](/handbook/hiring)
 1. Request a GitLab Hiring Plan ID (GHPID) from Director of Engineering, Ops (@sgoldstein)
 1. Once the GHPID has been requested the assigned recruiter will create a kickoff issue in the [gl-talent-acquisition/req-intake project](https://gitlab.com/gl-talent-acquisition/req-intake/) and mention you on it.  Once the kickoff issue is created confirm that:
     1. There is a separate kickoff issue for each req you are hiring (each unique GHPID).  For identical roles, one kickoff issue can just be a link to another, but having a separate issue for each req is valuable for tracking purposes.
     1. The kickoff issue has the ~section::ops label applied so we can track in [this board](https://gitlab.com/gl-talent-acquisition/req-intake/-/boards/3516477?label_name[]=section%3A%3Aops) (confidential) and use it as the single source of truth (SSOT)
     1. If you have not received a kickoff issue within 3 business days of requesting the GHPID escalate this by mentioning @sgoldstein in the #doe-ops slack channel.
-1. [Complete Kickoff](/handbook/hiring/#step-2hm-complete-kick-off)
+1. [Complete Kickoff](/handbook/hiring)
 1. Add the new vacancy to the handbook https://gitlab.com/gitlab-com/www-gitlab-com/-/tree/master/data/team_members/vacancy
 
 ### Step 3. Setup job in Greenhouse
 
-1. Work with TA to [open the vacancy in Greenhouse](/handbook/hiring/#open-requisition-in-greenhouse-dri-recruiter)
-1. [Setup scoreboard](/handbook/hiring/#step-3hm-setup-scorecard-and-prepare-interview-team)
+1. Work with TA to [open the vacancy in Greenhouse](/handbook/hiring)
+1. [Setup scoreboard](/handbook/hiring)
 1. Publish job ad **internally**. External job ads will be posted from the corresponding Evergreen requisition.
     1. [Optional] Add additional questions to the application, such as number of years of Rails experience, or qualities relevant to your role
 1. Add your own manager as a hiring manager in the req
@@ -63,7 +63,7 @@ The process for Ops is a mix of the current [hiring manager (HM) tasks](/handboo
 
 In addition to reviewing candidates in the Evergreen req, you may also wish to do sourcing for your team-specific role. The main purpose of sourcing is to **Identify and engage top talent.**
 
-1. Get a [recruiter LinkedIn account](/handbook/hiring/#for-gitlab-hiring-managers-and-team-members) and setup
+1. Get a [recruiter LinkedIn account](/handbook/hiring) and setup
 1. Setup LinkedIn for sourcing, for example:
     1. Create your own templates
     1. Create projects for each of your open positions or make sure you are invited to
@@ -91,7 +91,7 @@ To speed up scheduling screening calls, integrate Calendly with Greenhouse follo
 
 1. Schedule screening calls (3-6 per week)
 1. Tag TA on the candidates Greenhouse profile so they can support with screening calls. and work with TA in case they have capacity to do the screening
-1. [Screening](/handbook/hiring/#screening). Don't forget to introduce the TA to the prospect at the start of the team interview stage so they can build a relationship with the candidate and ensure a consistent experience.
+1. [Screening](/handbook/hiring). Don't forget to introduce the TA to the prospect at the start of the team interview stage so they can build a relationship with the candidate and ensure a consistent experience.
 
 ### Step 7. Continuous check-in
 
@@ -121,8 +121,8 @@ If you're unable to submit it within that timeframe, please reach out to the Hir
 
 ### Step 11. References
 
-1. [Request references](/handbook/hiring/#step-6-references)
-1. [Complete references](/handbook/hiring/#step-7hm-complete-references)
+1. [Request references](/handbook/hiring)
+1. [Complete references](/handbook/hiring)
 
 ### Step 12. Justification
 

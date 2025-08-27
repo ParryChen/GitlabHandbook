@@ -100,9 +100,9 @@ For each vacancy there should be a:
 ## Source-a-thons
 
 A source-a-thon is a synchronous or asynchronous activity where one or more individuals gets together to actively look for candidates.
-If you want to participate, make sure you [upgrade your LinkedIn Account](/handbook/hiring/#upgrading-your-linkedin-account).
+If you want to participate, make sure you [upgrade your LinkedIn Account](/handbook/hiring).
 
-More general information about this activity is on the [general Source-a-thon page](/handbook/hiring/#source-a-thons).
+More general information about this activity is on the [general Source-a-thon page](/handbook/hiring).
 
 ### AMER - Sip 'n Source
 

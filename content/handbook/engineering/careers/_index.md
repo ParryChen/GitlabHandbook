@@ -444,7 +444,7 @@ If you wish to apprentice with an Engineering team, start by speaking with your 
 
 ## Associates Engineers
 
-Learn more about the career and skill growth support we provide our Associate Engineers [here](/handbook/hiring/).
+Learn more about the career and skill growth support we provide our Associate Engineers [here](/handbook/hiring/associate-engineer-development/).
 
 As of 2024 this is currently being piloted with the Core Development and Expansion sub-departments.
 
