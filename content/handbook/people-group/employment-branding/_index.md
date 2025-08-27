@@ -93,7 +93,7 @@ Spread the word about life at GitLab by becoming a GitLab talent ambassdor.
 1. Sales managers, celebrate your sales team's quota achievements by posting one of [these Sales Quota Acheivement Social Cards](https://docs.google.com/presentation/d/1D8AHlzlpmStVdIHVQnhEgNIEBFHAjFBAy2Qk4HxkV1I/edit#slide=id.p) to recognize their achievement.
 1. Include the #LifeatGitLab hashtag and the [link to our careers page](https://about.gitlab.com/jobs/) in your posts.
 
-Whether you're a hiring manager or an individual contributor, [this page](handbook/people-group/employment-branding/) outlines additional steps you can take to help represent our talent brand and attract more great people to join the team.
+Whether you're a hiring manager or an individual contributor, [this page](/handbook/people-group/employment-branding/) outlines additional steps you can take to help represent our talent brand and attract more great people to join the team.
 
 ### Additional talent brand resources
 

@@ -14,7 +14,7 @@ The process for Ops is a mix of the current [hiring manager (HM) tasks](/handboo
 
 ### Step 1. Identify hiring need
 
-[Identify hiring need](/handbook/hiring
+[Identify hiring need](/handbook/hiring)
 
 1. Work with Product Manager as they are DRI of headcount planning, Finance, and Talent Acquisition to [include vacancy in the hiring plan](/handbook/finance/financial-planning-and-analysis/#hiring-plan-process).
 1. [Create or Review the Job Family](/handbook/hiring)

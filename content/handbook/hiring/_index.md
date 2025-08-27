@@ -34,8 +34,8 @@ We strive to be as transparent as possible, but these sections are only availabl
 
 ### Team Process Pages
 
-- [Talent Acquisition Productivity](/handbook/hiring/meetings)
-- [Talent Acquisition Alignment](/handbook/hiring/recruiting-alignment/)
+- [Talent Acquisition Productivity](/handbook/hiring)
+- [Talent Acquisition Alignment](/handbook/hiring)
 - [Triad Process](/handbook/hiring/)
 - [Quarterly Updates](https://internal.gitlab.com/handbook/people-group/talent-acquisition/quarterly-updates/) Note: Internal only
 
@@ -109,7 +109,7 @@ Please find pages for potential and active applicants below.
 - [Post an **internal** job](/handbook/hiring/)
 - [Post an **external** job](/handbook/hiring)
 - [Using Rules](/handbook/hiring/)
-- [Auto-tags](/handbook/hiring/greenhouse/#auto-tags)
+- [Auto-tags](/handbook/hiring)
 - {{% details summary="Tips and Tricks" %}}
 - Salary transparency: In select US states, GitLab discloses salaries in job descriptions in accordance with local laws. Total Rewards will add this information to the job's approvals page. When you create your *external* job post, utilize Pay Transparency Rules and select Hiring in the USA. If the job will not be posted in the US, select N/A.
 - EEOC questions should be checked off in the US only
@@ -278,7 +278,7 @@ There are no perfect or required ways to set up your Greenhouse notifications, b
 
 **[Emerging Talent](/handbook/hiring/)**
 
-- [Associate Engineer Development](/handbook/hiring/associate-engineer-development/)
+- [Associate Engineer Development](/handbook/hiring)
 
 ## Global Hiring Resources
 
@@ -339,7 +339,7 @@ Processing for Italy (Dirigenti) could take up to a month, so we recommend start
 
 ## Other Hiring Pages
 
-- [Greenhouse](/handbook/hiring/greenhouse/)
+- [Greenhouse](/handbook/hiring)
 
 ## Additional Resources
 
@@ -348,7 +348,7 @@ Processing for Italy (Dirigenti) could take up to a month, so we recommend start
 - [Benefits](/handbook/total-rewards/benefits/)
 - [Compensation](/handbook/total-rewards/compensation/)
 - [Contracts](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/)
-- [GitLab talent ambassador](handbook/people-group/employment-branding//)
+- [GitLab talent ambassador](/handbook/people-group/employment-branding/)
 - [Onboarding](/handbook/people-group/general-onboarding/)
 - [Stock options](/handbook/total-rewards/stock-options/)
 - [Visas](/handbook/people-group/visas/)
