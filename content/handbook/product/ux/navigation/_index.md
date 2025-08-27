@@ -13,6 +13,8 @@ Navigation ownership is split between [Growth: Engagement](/handbook/product/cat
 - **C** = Consulted (provides input)
 - **I** = Informed (kept in the loop)
 
+## RACI table
+
 | Task/Role | Growth Team | Design System Team | Notes & Examples |
 |-----------|-------------|-------------------|------------------|
 | **Define structural framework and templates** | C | R/A | Container structures, grid systems, page templates. *Example: Creating slots for navigation chrome* |
@@ -36,13 +38,13 @@ Navigation ownership is split between [Growth: Engagement](/handbook/product/cat
 1. **Consultation First**: Teams consult each other before major changes, even in primary ownership areas
 1. **Disagree and Commit**: Accountable party makes final decisions when alignment isn't reached
 
-## Escalation Process
+## Escalation process
 
 - **Layout vs. Navigation conflicts**: Escalate to both team leads
 - **Feature vs. System prioritization**: Escalate to product leadership
 - **Emerging ownership questions**: Address in regular sync meetings before they become blockers
 
-# Requesting a Navigation change
+# Requesting a navigation change
 
 > Note: a [Code Owners approval rule](https://docs.gitlab.com/user/project/codeowners/) is in place to prevent unapproved changes to the navigation. If you have not followed this process, your Merge Request will be blocked.
 
