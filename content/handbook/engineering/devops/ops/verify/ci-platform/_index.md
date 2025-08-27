@@ -90,7 +90,6 @@ The async update communicates the progress and confidence using an issue comment
 
 The async update comment should include:
 
-
 ```markdown
 ## Async Status Update yyyy-mm-dd
 
