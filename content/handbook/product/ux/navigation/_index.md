@@ -1,9 +1,52 @@
 ---
 title: "GitLab Navigation"
-description: "The group::personal productivity team owns the navigation structures of the GitLab product. Please review this information if you plan to propose changes to GitLab navigation."
+description: "The group::engagement team owns the navigation structures of the GitLab product. Please review this information if you plan to propose changes to GitLab navigation."
 ---
 
-The [`group::personal productivity` team](/handbook/product/categories/#personal-productivity-group) owns the navigation structures of the GitLab product. Please review this information if you plan to propose changes to GitLab navigation.
+# Navigation Ownership
+
+Navigation ownership is split between [Growth: Engagement](/handbook/product/categories/#engagement-group) and [Foundations: Design System](/handbook/product/categories/#design-system-group). Use the RACI matrix below to determine which team is responsible for each task.
+
+## Key
+- **R** = Responsible (does the work)
+- **A** = Accountable (final decision maker)
+- **C** = Consulted (provides input)
+- **I** = Informed (kept in the loop)
+
+| Task/Role | Growth Team | Design System Team | Notes & Examples |
+|-----------|-------------|-------------------|------------------|
+| **Define structural framework and templates** | C | R/A | Container structures, grid systems, page templates. *Example: Creating slots for navigation chrome* |
+| **Establish component relationships and hierarchy** | C | R/A | How components nest, visual hierarchy guidelines. *Example: Panel structure, borders, padding* |
+| **Create layout patterns and responsive design** | C | R/A | Grid systems, breakpoints, layout templates. *Example: Main page template with defined regions* |
+| **Define navigation architecture and user flows** | R/A | C | Menu structures, information architecture, user pathways. *Example: How users move between features* |
+| **Determine content placement and prominence** | R/A | I | What goes where, CTA's within defined templates, feature discovery. *Example: What content fills the navigation slots* |
+| **Optimize conversion paths and user experience** | R/A | I | Funnel optimization, feature positioning. *Example: AI panel placement, trial widget positioning* |
+| **Extend existing layout framework** | R/A | C | Adding new regions or modifying templates. *Example: Adding bottom toolbar, changing panel count from 3 to 4* |
+| **Maintain design system consistency** | C | R/A | Ensuring reusability and portability across teams. *Example: Panel components usable by other teams* |
+| **Establish design principles and guidelines** | C | R/A | High-level design standards and best practices. *Example: Visual hierarchy rules, color modes* |
+| **Make application-specific navigation decisions** | R/A | C | Product-specific navigation choices within framework. *Example: Logo placement, navigation themes* |
+| **Implement component functionality** | R/C | R/C | Technical implementation of layout components. *Example: Resizable panels, responsive behavior* |
+| **Collaborate on cross-functional changes** | R/C | R/C | Changes requiring both structural and content considerations. *Example: Right-to-left language support* |
+
+## Collaboration Principles
+
+1. **Templates without Content**: Design System defines structural templates and regions; Growth defines content within those regions
+
+2. **Guidelines over Requirements**: Design System provides flexible principles rather than rigid rules
+
+3. **Extensible Framework**: Growth can extend the system and contribute patterns back to Design System
+
+4. **Consultation First**: Teams consult each other before major changes, even in primary ownership areas
+
+5. **Disagree and Commit**: Accountable party makes final decisions when alignment isn't reached
+
+## Escalation Process
+
+- **Layout vs. Navigation conflicts**: Escalate to both team leads
+- **Feature vs. System prioritization**: Escalate to product leadership
+- **Emerging ownership questions**: Address in regular sync meetings before they become blockers
+
+# Requesting a Navigation change
 
 > Note: a [Code Owners approval rule](https://docs.gitlab.com/user/project/codeowners/) is in place to prevent unapproved changes to the navigation. If you have not followed this process, your Merge Request will be blocked.
 
