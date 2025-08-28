@@ -75,7 +75,7 @@ All of below steps are completed as the GitLab user profile:
    - vscode extension is in /Users/<USERNAME>/Projects/gitlab-vscode-extension
 1. Have the two project open side by side in a terminal for better setup.
 1. For gitlab-vscode-extension project, follow below steps:
-   - Run:  `npm install`
+   - Run: `npm install`
    - Run extension in dev mode:
        1. Open the project in vscode
        1. Run the View: Show Run and Debug command (Cmd+Shift+P).
