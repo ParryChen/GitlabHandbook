@@ -13,7 +13,7 @@ When evaluating security issues or MRs, it can be useful to have a way to reprod
    - install in gdk, or choose the folder name
    - install with `mise`
    - once the install finihed do a `gdk restart` to make sure all services started
-1. Once the install is done login with `root` / `5iveL!fe`  and change the default password
+1. Once the install is done login with `root` / `5iveL!fe` and change the default password
 1. Apply the license, either via [admin/settings/addlicense](http://localhost:3333/admin/application_settings/general#js-add-license-toggle) or using the [rails console(https://docs.gitlab.com/administration/license_file/#add-a-license-through-the-console)].
 1. Check if the licese was applied correctly in admin/subscription(http://localhost:3000/admin/subscription)
 
