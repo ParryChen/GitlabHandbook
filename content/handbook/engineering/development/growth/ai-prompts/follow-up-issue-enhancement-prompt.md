@@ -244,13 +244,6 @@ This process should evolve based on team feedback and results. Regular review se
 - Quality improvements and suggestions
 - Tool limitations and workarounds
 
-## Related Resources
-
-- [GitLab Issue Templates](link-placeholder)
-- [Code Review Guidelines](link-placeholder)
-- [Technical Debt Management Process](link-placeholder)
-- [Duo Agent Documentation](link-placeholder)
-
 ---
 
 **Last Updated**: [28/08/2025]
