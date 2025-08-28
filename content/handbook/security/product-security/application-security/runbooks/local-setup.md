@@ -52,7 +52,7 @@ Once the install is done move to the `gdk/gitlab` and run the following commands
 
 ![Screenshot_2025-07-31_at_3.24.46_pm](/uploads/2d4a8ed1a43eacf1f4f2dc3ae9dcec18/Screenshot_2025-07-31_at_3.24.46_pm.png)
 
-Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `AI Gateway URL: http://127.0.0.1:5052`. For debugging use  `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
+Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `AI Gateway URL: http://127.0.0.1:5052`. For debugging use `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
 
 ## Enable Duo with VS code
 
