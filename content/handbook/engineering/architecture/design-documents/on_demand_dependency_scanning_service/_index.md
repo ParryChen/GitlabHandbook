@@ -53,7 +53,7 @@ Example use cases requiring scanning capabilities outside CI pipelines include:
 ### Non-Goals
 
 - Define a public API for service consumption - instead, provide an internal interface that multiple ad hoc APIs or services can consume with their own needs
-- Cover Container Scanning related workfklows - while similar in many ways, Container Scanning workflows present some specificities that require distinct handling
+- Cover Container Scanning related workflows - while similar in many ways, Container Scanning workflows present some specificity that requires distinct handling
 
 ## Proposal
 
@@ -200,7 +200,7 @@ Note that this could be considered further if we face performance limitations wi
 
 Multiple scanning contexts could reuse the generic scanner without depending on the Rails platform, either by bundling the gem or executing the container.
 
-Though, the GitLab SBOM Vulnerability Scanner still requires access to the PMDB data to function, which is currently available with the GitLab rails application DB. This approach would
+Though, the GitLab SBOM Vulnerability Scanner still requires access to the Package Metadata DB data to function, which is currently available with the GitLab rails application DB. This approach would
 then require an API on the rails platform that the SBOM Scanner could use to fetch advisory data.
 
 Additionally, some scanning contexts might lack the infrastructure to either run the scan directly (gem) or orchestrate the container execution. This would lead to additional complexity and requirements like triggering a CI pipeline to execute the workload and find a way to collect results.
