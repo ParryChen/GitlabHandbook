@@ -54,7 +54,7 @@ Recommended sites:
 
 ### Sending an E-Card
 
-Another nice way to celebrate someone, express your appreciation or show support to a team member is by creating an e-card and having team members sign the card via DocuSign. Have fun with this, get creative when making the card using google docs, google slides or a program of your choice.
+Another nice way to celebrate someone, express your appreciation or show support to a team member is by creating an e-card and having team members sign the card with DocuSign. Have fun with this, get creative when making the card using google docs, google slides or a program of your choice.
 An example can be found [here](https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:6034eed9-38e3-440e-bf5a-297905e13f06).
 Once you have your card created:
 
