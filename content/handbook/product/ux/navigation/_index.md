@@ -16,7 +16,7 @@ Navigation ownership is split between [Growth: Engagement](/handbook/product/cat
 
 ### RACI table
 
-| Task/Role | Growth Team | Design System Team | Notes & Examples |
+| Task/Role | Engagement Team | Design System Team | Notes & Examples |
 |-----------|-------------|-------------------|------------------|
 | **Define structural framework and templates** | C | R/A | Container structures, grid systems, page templates. *Example: Creating slots for navigation chrome* |
 | **Establish component relationships and hierarchy** | C | R/A | How components nest, visual hierarchy guidelines. *Example: Panel structure, borders, padding* |
