@@ -29,7 +29,7 @@ No action is required by team members in order to receive these gifts! If you ar
 
 Please note: the New Hire and Anniversary Swag links are provided specifically for the redemption of preselected items. These items are not eligible for exchange or conversion to swag shop credit.
 
-If you have any questions or need further assistance regarding New Hire or Anniversary Swag, please don't hesitate to reach out to the People Operations team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=4c1e3345478c069067429ee0026d43dc).
+If you have any questions or need further assistance regarding New Hire or Anniversary Swag, please don't hesitate to reach out to the People Operations team through [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=4c1e3345478c069067429ee0026d43dc).
 
 ### Team Member Birthdays
 
