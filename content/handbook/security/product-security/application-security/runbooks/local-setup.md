@@ -21,7 +21,7 @@ When evaluating security issues or MRs, it can be useful to have a way to reprod
 
 Prerequisites: 
 
-- working GDK intall 
+- Working GDK intall 
 - GCP console access. Log in to [gcp console](https://console.cloud.google.com) if you have access to `ai-enablement-dev-69497ba7` project. If access is needed, submit an AR with [this](https://gitlab.com/gitlab-com/gl-security/corp/infra/issue-tracker/-/issues/new?issuable_template=gcp_group_account_iam_update_request)
 - gcloud CLI is installed. Run `glcoud init` to setup the default configuration
 - Anthropic license key. Submit an access request here using the `Anthropic_Console_Access_Request`. [This link](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=Anthropic_Console_Access_Request) should start a new issue with the template applied.
