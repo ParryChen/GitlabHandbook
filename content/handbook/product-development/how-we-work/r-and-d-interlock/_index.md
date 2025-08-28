@@ -514,9 +514,22 @@ Generally, where implementation work can be public, use an [internal note](https
 If the implementation work is not in the `gitlab-org/` group, a separate interlock epic should be created using the [provided template](https://gitlab.com/groups/gitlab-org/-/epics/new?description_template=interlock_template). Each interlock epic should be linked to its corresponding workstream epic, allowing for easy navigation and drilldown into the actual implementation work. The interlock epic should be used to discuss anything related to the interlock process, and regularly updated with a summary on its "health" and progress.
 
 ## R&D Interlock Planning Timelines
-Q2FY27 Sep. 1 - Sep. 30
-Q3FY27 Oct. 15 - Nov. 15
-Q4FY27 Jan. 5 - Jan. 30th
+
+- Q2FY27 Sep. 1 - Sep. 30
+- Q3FY27 Oct. 15 - Nov. 15
+- Q4FY27 Jan. 5 - Jan. 30th
+
+## Best Practices 
+1. **Focus on Alignement with Business Objectives, Not Amount of Epics **
+R&D Interlock items need to be directly tied back to our investment themes. Each investment theme should have maximum 8 R&D Interlock items. Focus on what is most aligned to business objectives and goals. Directly work with your leadership to confirm alignment. 
+2. ** Interlock Capacity**
+Interlock items should encompass 70% of your teams capacity at maximum. We do not encourage any higher do to shifting business needs, resourcing, and capacity challenges that may take additional bandwith to complete R&D priorities; you want to ensure your team has clearance to deliver.
+3. **Keep commitment top of mind**
+When your team commits to an interlock item; this means your team is willing to priortize this work and depriortize other intiatives. 
+4. **Cross-functional priority alignment**
+If you interlock with another team on their product and/or delivery - you are commiting to driving your responsibilites forward and depriortizing other work to meet GitLab business goals. 
+5. **Plan Early**
+As we start a continous planning process it is critical to start working with teams as early as possible. Plan a sync call in the middle of interlock planning to create a placeholder for applicable stakeholders to ensure dedicated time for alignment. 
 
 ### GitLab's Product Roadmap R&D Interlock Process
 
@@ -530,7 +543,7 @@ Q4FY27 Jan. 5 - Jan. 30th
         <td><strong>1. Feature Alignment</strong></td>
         <td>
             <ol>
-                <li><strong>PM/EM:</strong> Create epic using the interlock template</li>
+                <li><strong>PM + EM:</strong> Create epic using the interlock template</li>
                 <li><strong>PM:</strong> Add initial epic description, customer impact, ARR estimates</li>
                 <li><strong>PM:</strong> Apply "Interlock status::Proposal in progress" label</li>
                 <li><strong>PM:</strong> Apply section, stage, group labels</li>
@@ -551,11 +564,11 @@ Q4FY27 Jan. 5 - Jan. 30th
         <td><strong>2. R&D Alignment Discussion</strong></td>
         <td>
             <ol>
-                <li><strong>EM:</strong> Add technical details, assessment, scoping, funding info & due diligence</li>
+                <li><strong>EM:</strong> Add technical details, assessment, scoping, funding info, anticipated milestone & due diligence</li>
                 <li><strong>UX:</strong> Add design complexity assessment and resource needs</li>
-                <li><strong>PM/EM/UX:</strong> Collaborate on epic (comments or sync meetings)</li>
-                <li><strong>PM/EM/UX:</strong> Confirm choices and update to "Interlock status::Ready for review"</li>
-                <li><strong>PM/EM:</strong> Add appropriate priority label (P1/P2/P3 or E1/E2/E3)</li>
+                <li><strong>PM + EM+ UX:</strong> Collaborate on epic (comments or sync meetings)</li>
+                <li><strong>PM + EM + UX:</strong> Confirm choices and update to "Interlock status::Ready for review"</li>
+                <li><strong>PM + EM:</strong> Add appropriate priority label (P1/P2/P3 or E1/E2/E3)</li>
                 <li><strong>PM:</strong> Mention GPM/Director to request review</li>
             </ol>
         </td>
@@ -571,11 +584,11 @@ Q4FY27 Jan. 5 - Jan. 30th
         <td><strong>3. GPM/Director Review</strong></td>
         <td>
             <ol>
-                <li><strong>GPM/Director/UX Director:</strong> Review details on epic</li>
-                <li><strong>GPM/Director/UX Director:</strong> Ask questions via comments</li>
-                <li><strong>GPM/Director:</strong> If approved, update to "Interlock status::GPM/Director approved"</li>
-                <li><strong>GPM/Director:</strong> If not approved, update to "Interlock status::Alternate proposed" and provide feedback</li>
-                <li><strong>PM/EM/UX:</strong> If alternate proposed, address feedback and restart process</li>
+                <li><strong>GPM + Eng Director + UX Director:</strong> Review details on epic</li>
+                <li><strong>GPM + Eng Director + UX Director:</strong> Ask questions via comments</li>
+                <li><strong>GPM + Eng Director:</strong> If approved, update to "Interlock status::GPM/Director approved"</li>
+                <li><strong>GPM + Director:</strong> If not approved, update to "Interlock status::Alternate proposed" and provide feedback</li>
+                <li><strong>PM + EM + UX:</strong> If alternate proposed, address feedback and restart process</li>
             </ol>
         </td>
         <td>
@@ -589,9 +602,9 @@ Q4FY27 Jan. 5 - Jan. 30th
         <td><strong>4. GTM Alignment Discussion</strong></td>
         <td>
             <ol>
-                <li><strong>PM/PMM:</strong> Review P-track items for external visibility</li>
-                <li><strong>PM/PMM:</strong> Discuss external communication strategy</li>
-                <li><strong>PM/PMM:</strong> Agree on proposed GTM tier (T1/T2/T3)</li>
+                <li><strong>PM + PMM:</strong> Review P-track items for external visibility</li>
+                <li><strong>PM + PMM:</strong> Discuss external communication strategy</li>
+                <li><strong>PM + PMM:</strong> Agree on proposed GTM tier (T1/T2/T3)</li>
                 <li><strong>PM:</strong> Add appropriate GTM tier label if applicable</li>
                 <li><strong>PM:</strong> Mention VP to request final review</li>
             </ol>
@@ -608,10 +621,12 @@ Q4FY27 Jan. 5 - Jan. 30th
         <td>
             <ol>
                 <li><strong>VP:</strong> Review epic details and prioritizer assignments</li>
-                <li><strong>VP:</strong> Ask questions via comments</li>
+                <li><strong>VP:</strong> Review all epics under associated investment theme. Ensure there are less than 9 commitments. If there are more, repriortize against business needs and add interlock non-essential label to issue that are not as signficant to business goals.</li>
+                <li><strong>VP:</strong> Ask questions via comments. Leave a comment explaining justification if issue is labeled as non-essential. </li>
                 <li><strong>VP:</strong> If approved, update to "Interlock status::VP approved"</li>
                 <li><strong>VP:</strong> If not approved, update to "Interlock status::Alternate proposed" and provide feedback</li>
-                <li><strong>PM/EM/UX:</strong> If alternate proposed, address feedback and restart process</li>
+                <li><strong>PM + EM + UX:</strong> If alternate proposed, address feedback and restart process</li>
+                <li><strong>PM + EM + UX:</strong> If epic is labeled as non-essential, connect with leader on next steps of the deliverable and if there is nessescary adjustments to capacity (i.e. redirect focus on another deliverable, or continue work)</li>
             </ol>
         </td>
         <td>
@@ -641,6 +656,14 @@ Q4FY27 Jan. 5 - Jan. 30th
         </td>
     </tr>
 </table>
+
+### R&D Interlock Process Review
+For issues in the next two upcoming quarters, **PM + EM** will:
+
+- Review item and verify confidence in delivery
+If there are major dependencies or risk, manage concerns to leaders for review and reschedule
+- Ensure appropriate delivery milestone is present in labels
+- Ensure health status label is updated and accurate 
 
 ### When NOT to use this process
 
@@ -730,5 +753,12 @@ The Plan stage has an incredible product roadmap for this year, with many items 
    - **A:** Of course, let us know if you have any questions about filter criteria or label usage.
 1. **Q:** Do I need to make my epic confidential since I'm mentioning customer information?
    - **A:** Use an [internal note](https://docs.gitlab.com/user/discussions/#add-an-internal-note) by default for interlock discussion. If implementation should be non-public, then make the [epic confidential](https://docs.gitlab.com/user/group/epics/manage_epics/#make-an-epic-confidential).
-
+1. **Q:** Are EMs or PMs responsible for creating the epic for interlock planning?
+   - **A:** The mean is mean to be the main DRI for the creation of the interlock epic, in partnership with their EM. 
+1. **Q:** It isn't clear how to adjust timelines after interlock has taken place? How can I do that? Can I move my delivery timeline up or back?
+   - **A:** Teamamkes should use a change request for any adjustment that need to take place. You can update your delivery forwards or backwards with appropriate leadership approval.
+ 1. **Q:** Currently, our timelines are difficult to deliver. We are interlocking with teams, but there is current ambiguity in teams we must interlock with - does that mean we shouldn't interlock at all if we don't have clarity?
+   - **A:** No, your teams should still work together to interlock. There is ambiguity in the process that still needs to be defined. Your teams can make a commitment to partner and execute once there is additional clarity on ambigious areas of development. For now, please operate towards these date with the caveat we may not have 100% certainty given additional information may be needed for further interlock. Ultimately, the deadlines are a goal to guide the process along in a timely manner to ensure that each 'phase' has an adequate amount of time but will be further reviewed for future planning iterations.
+1. **Q:** I'm having a hard time with the current process and I need more guidance. Where can I go for help?
+   - **A:** If you have any questions interlock process, please send a message in #r-and-d-planning-leads. We also have R&D Interlock office every other week where you can attend and understand the latest status of interlock. 
 </details>
