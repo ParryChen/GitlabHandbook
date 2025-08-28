@@ -57,6 +57,7 @@ We define some specific rules below, but in general we want to remember to alway
 - The Red Team will make an effort to avoid triggering on-call incidents outside of normal business hours. In general, this means not conducting attack techniques during hours when it is a weekend or holiday globally. If the goal of an operation is to specifically test out-of-hours processes, this needs to approved.
 - SIRT will not proactively monitor specific Red Team resources. If any alerts or standard incident response procedures lead to these resources, of course they may be investigated by SIRT. The intent of this rule is to avoid prematurely uncovering a Red Team operation in an unrealistic manner. These resources include:
   - Red Team members' laptops
+  - Red Team's group project inside Google Cloud
   - Red Team's private projects on GitLab.com
   - Red Team's private Slack channels and direct messages
 
@@ -136,6 +137,8 @@ At this time, the Red Team **will not**:
 
 - Attempt to access resources inside a GitLab team member's home (wireless networks, non-GitLab machines, etc).
 - Attempt to access the camera or microphone on any device without explicit permission from its owner.
+- Attempt to socially engineer team members by targeting their personal email addresses or social networks not affiliated with their GitLab employment.
+- Directly call or SMS team member's personal phone numbers, except in the case where these numbers are shared publicly for GitLab work-related purposes.
 - Attempt to access the web browsing history of any team member.
 - Attempt to gain access to anything that is not strictly work-related and managed/owned by GitLab.
 
