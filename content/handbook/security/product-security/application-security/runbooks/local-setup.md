@@ -67,7 +67,7 @@ Once the install is done you can confirm it is working by looking into `http://<
 
 ## Link the VS Code Duo extension to Language Server
 
-Note: these steps are a more detailed version of the general steps in the [documentation](Need_TO_UPDATE_URL). Follow the docs [to link the VS Code extension to the Language Server](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp/-/blob/main/README.md#connect-to-ls-in-the-vs-code-extension).
+Note: these steps are an expansion from the [existing steps in documentation](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp/-/blob/main/README.md#connect-to-ls-in-the-vs-code-extension).
 
 All of below steps are completed as the GitLab user profile:
 
