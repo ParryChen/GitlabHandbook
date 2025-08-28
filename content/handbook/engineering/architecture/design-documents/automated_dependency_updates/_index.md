@@ -186,24 +186,59 @@ reside in this module, and have the following references.
 
 ### Image maintenance
 
-TODO: investigate the following.
+To complete dependency updates, we'll require access to the necessary
+interpreters, compilers, and package managers. There are two viable approaches
+to achieve this, both of which utilize containers.
 
-- Why did dependabot-core migrate from a
-[monolithic image](https://github.com/dependabot/dependabot-core/blob/25dd534955500aebd0150e4c92fa919f841f65fe/README.md#dependabot-script).
-- How many images will we need to build if we keep them separate?
-- What's the security status of the individual images?
+1. Monolithic image with a comprehensive set of bundled dependencies.
+1. Multiple images segmented by environments
+
+The clear choice between the two is to create and maintain multiple images. We
+have tried the monolithic image approach in other projects, and have found this
+approach to have too many drawbacks. For one, monolithic images tend to be
+enormous in size. This means that they take substantially longer to build,
+compress, and upload to the container registry. In addition to that, the blast
+area of bugs in monolithic images are much higher. Instead of causing a single
+damage to a single ecosystem, a monolithic image risks causing damage to all of
+the ecosystems it contains. For these reasons, we will be going with a
+multi-image approach, where each ecosystem will have its own container image.
 
 ### Dependency management insights
 
-TODO: how can users interact with open merge requests and jobs?
+Customers should be able to view open dependency updates and the current status
+of such updates. There are some options in this regard.
+
+1. Update the merge requests page to surface this information.
+1. Create a new dashboard type under Security
+
+#### Option 1 - Update the merge request page
+
+This option will let us iterate quickly, and requires the least amount of work.
+We can leverage the existing merge request page to surface merge requests
+created by the dependency management bot. This list will have the proper
+approval statuses surface, pipeline status, last updated status, and all the
+other details already visible for normal merge requests. The downside is that we
+won't have any visibility into any vulnerabilities that will be addressed.
+
+#### Option 2 - Create a new Security dashboard type
+
+This option has a higher upfront cost, but it allows us to tailor the experience
+to the dependency management, and vulnerability resolution context. With this
+new view, we'll surface the following pieces of information.
+
+- Vulnerabilities resolved by the dependency update. We currently do this with
+the merge request widget, and should be able to re-use, or build from this work.
+- Status of the pipeline, and any fixes applied by Duo.
+- Merge request age. This piece of information can help prioritize merge
+requests that have gone stale.
 
 ### Usage metrics and observability
 
-TODO: define the following.
-
-- How can we detect and action job failures?
-- What's the minimal amount of telemetry we can collect to proactively
-  build with our customer's feature usage in mind?
+GitLab allows customers to [analyze GitLab usage](https://docs.gitlab.com/user/analytics/).
+This feature set allows users to view things like AI Impact Analytics, and CI/CD
+analytics. Data like this helps customers visualize the impact of adopting
+features like dependency management with vulnerability resolution, so we'll be
+surfacing this here as well.
 
 ## Alternative Solutions
 
