@@ -17,10 +17,10 @@ This information will help you understand KCS and its benefits to GitLab.
 
 KCS and Knowledge arent just about efficiency (although its important!) it's about creating connections between GitLab and our Customers!  We will show the story of why it's important through metrics, but we also want to see real world examples of how it can impact us here at Gitlab! Here's an example :
 
-- **Before KCS**:
+- **Before KCS**
     Customer submits an urgent ticket at 2am. The Support engineer spends 45 minutes researching the issue (from older issues, from documentation resources, handbook), they ask messages in slack (but maybe an expert isn't in the same timezone and is sound asleep) Multiple hours can go by waiting for help and frustration builds.
 
-- **After KCS**:
+- **After KCS**
     The customer submits an urgent ticket. The Support Engineer searches for knowledge and immediately finds a relevant knowledge article.  Resolution happens within 10 minutes.  The customer receives help, the knowledge article and the issue is resolved quickly. The Support Engineer can move on to the next issue!
 
 Our Goal is to not only create efficiencies with knowledge and KCS but to help our Customers, help our internal support team members!
@@ -28,4 +28,3 @@ Our Goal is to not only create efficiencies with knowledge and KCS but to help o
 ### Content and Links for KCS
 
 - [Consortium for Service Innovation](https://www.serviceinnovation.org/kcs/) 
-- [Knowledge and KCS Slides](https://docs.google.com/presentation/d/1c0KH0clLx0fCLlfTWKzfue1kzM9LHvcWfu4xe_IXHL4/edit?slide=id.g3453c08cbfa_0_817#slide=id.g3453c08cbfa_0_817)

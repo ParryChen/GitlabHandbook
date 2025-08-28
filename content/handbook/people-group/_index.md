@@ -101,7 +101,7 @@ This table lists the aliases to use, when you are looking to reach a specific gr
 
 ## People Group Program Calendar for Managers and Team Members
 
-On [this page](/handbook/people-group/calendars) you can find our People Manager Calendar and All Team Member Calendar. The goal of these pages is to ensure that team members and People Managers can plan ahead and have an overview of upcoming programs and timelines.
+On [this page]https://theloop.gitlab.com/home you can find our People Manager Calendar and All Team Member Calendar. The goal of these pages is to ensure that team members and People Managers can plan ahead and have an overview of upcoming programs and timelines.
 
 ### Communication on People Programs that require action
 
@@ -145,7 +145,7 @@ Most tasks/requests from the People Business Partners for the People Operations 
 
 ## People Operations Responsibilities & Response Timeline
 
-Please note that the source of truth for role responsibilites is the job family for the [People Operations Team](/job-families/people-group/people-operations). The table below is meant to provide a quick overview of some of the core responsibilities for the team.
+Please note that the source of truth for role responsibilities is the job family for the [People Operations Team](/job-families/people-group/people-operations). The table below is meant to provide a quick overview of some of the core responsibilities for the team.
 
 ### People Operations Team
 
@@ -289,6 +289,5 @@ We encourage everyone to have an ongoing conversation about career growth with t
 - [Underperformance](/handbook/leadership/underperformance/)
 - [Visas](/handbook/people-group/visas/)
 - [Leadership handbook](/handbook/leadership/)
-- [People Group READMEs](/handbook/people-group/readmes)
 - [People Key Performance Indicators](/handbook/people-group/people-success-performance-indicators/#key-performance-indicators)
 - [People Performance Indicators](/handbook/people-group/people-success-performance-indicators/#regular-performance-indicators)

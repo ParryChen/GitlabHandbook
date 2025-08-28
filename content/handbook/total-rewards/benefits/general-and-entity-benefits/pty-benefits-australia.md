@@ -42,10 +42,10 @@ Waiting period for pre-existing conditions: 12-month waiting period applies for 
 
 #### Monthly Plan Premium
 
-GitLab will be covering the monthly premium cost *(up to 350 AUD)* of your elected coverage to cover yourself and dependents (if applicable).
-Please note: In addition to the monthly premium credit (up to 350 AUD), GitLab will also cover any fringe benefit tax associated.
+GitLab will be covering the monthly premium cost *(up to 500 AUD)* of your elected coverage to cover yourself and dependents (if applicable).
+Please note: In addition to the monthly premium credit (up to 500 AUD), GitLab will also cover any fringe benefit tax associated.
 
-Up to 350 AUD will be applied to your monthly premium rate when going through your enrollment on BUPA's employer portal. You will be responsible for paying any premiums that may exceed the 350 AUD applied subsidy. *Plan rates can be seen through the [GitLab BUPA employer portal](https://www.bupa.com.au/corporate/gitlab) when reviewing your plan & extra options.*
+Effective 2025-08-01, up to 500 AUD will be applied to your monthly premium rate when going through your enrollment on BUPA's employer portal. You will be responsible for paying any premiums that may exceed the 500 AUD applied subsidy. *Plan rates can be seen through the [GitLab BUPA employer portal](https://www.bupa.com.au/corporate/gitlab) when reviewing your plan & extra options.*
 Payment details will be required to complete your enrollment process on BUPA.
 
 #### Enrolling
@@ -69,7 +69,7 @@ The Total Rewards team will inform BUPA of leaves on a monthly basis.
 If you have any questions on the plan, help enrolling on BUPA's portal, have any other questions comparing your current plan with BUPA's offerings - you can reach out to BUPA for direct plan support at *1300-662-074* or utilize their virtual chat support on the portal for basic questions.
 
 Additionally, please feel free to reach out to our consultants, WTW, for direct support and assistance on any enrollment, plan, or questions you may have with the medical plan.
-Please email *paul.dervan@wtwco.com* and cc' *total-rewards@gitlab.com*
+Please email *fred.mills@wtwco.com* and cc' *total-rewards@gitlab.com*
 
 ### Superannuation
 
@@ -660,4 +660,4 @@ GitLab's KiwiSaver contributions will be 3% on top of base salary. Team members 
 
 ### Life Insurance
 
-GitLab does not plan at this time to offer Life Insurance benefits because New Zealanders can access [government payments and services](https://www.workandincome.govt.nz/providers/health-and-disability-practitioners/health-and-disability-related-benefits.html) to help if they get ill, injured or have a disability.
+GitLab does not plan at this time to offer Life Insurance benefits because New Zealanders can access [government payments and services](https://www.workandincome.govt.nz/providers/health-and-disability/helping-people-into-work/index.html) to help if they get ill, injured or have a disability.
