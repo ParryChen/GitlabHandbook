@@ -75,7 +75,7 @@ All of below steps are completed as the GitLab user profile:
 1. Clone the [gitlab-lsp](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp) project in the same path as your VS Code extension project, for example:
    - LSP is in /Users/<USERNAME>/Projects/gitlab-lsp
    - vscode extension is in /Users/<USERNAME>/Projects/gitlab-vscode-extension
-1. Have the two project open side by side in terminal for better setup.
+1. Have the two project open side by side in a terminal for better setup.
 1. For gitlab-vscode-extension project, follow below steps:
    - Run:  npm install
    - Run extension in dev mode:
