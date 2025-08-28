@@ -520,14 +520,19 @@ If the implementation work is not in the `gitlab-org/` group, a separate interlo
 - Q4FY27 Jan. 5 - Jan. 30th
 
 ## Best Practices 
+
 1. **Focus on Alignement with Business Objectives, Not Amount of Epics **
 R&D Interlock items need to be directly tied back to our investment themes. Each investment theme should have maximum 8 R&D Interlock items. Focus on what is most aligned to business objectives and goals. Directly work with your leadership to confirm alignment. 
+
 2. ** Interlock Capacity**
 Interlock items should encompass 70% of your teams capacity at maximum. We do not encourage any higher do to shifting business needs, resourcing, and capacity challenges that may take additional bandwith to complete R&D priorities; you want to ensure your team has clearance to deliver.
+
 3. **Keep commitment top of mind**
 When your team commits to an interlock item; this means your team is willing to priortize this work and depriortize other intiatives. 
+
 4. **Cross-functional priority alignment**
 If you interlock with another team on their product and/or delivery - you are commiting to driving your responsibilites forward and depriortizing other work to meet GitLab business goals. 
+
 5. **Plan Early**
 As we start a continous planning process it is critical to start working with teams as early as possible. Plan a sync call in the middle of interlock planning to create a placeholder for applicable stakeholders to ensure dedicated time for alignment. 
 
@@ -658,6 +663,7 @@ As we start a continous planning process it is critical to start working with te
 </table>
 
 ### R&D Interlock Process Review
+
 For issues in the next two upcoming quarters, **PM + EM** will:
 
 - Review item and verify confidence in delivery
@@ -745,20 +751,30 @@ The Plan stage has an incredible product roadmap for this year, with many items 
 
 1. **Q:** Why are we using epics instead of issues?
    - **A:** In future iterations, as the Plan features mature, our goal is to get this process into the Roadmap view, and eventually, connect the workstream to the strategy (plan) to enable drill down and progress information.
+
 1. **Q:** Why don't we create these epics in a separate group from `gitlab-org`?
    - **A:** I've learned that we have hundreds of internal groups that the SRE team has to keep safe. Rather than piling on, I've chosen to use the main `gitlab-org` group as a boring solution. If this causes noise or concern we can revisit the decision.
+
 1. **Q:** Is there a reason why we can't use the native health status widget instead of labels?
    - **A:** We are using labels for health status until epic boards can utilize the [health status](https://docs.gitlab.com/user/group/epics/manage_epics/#health-status) feature
+
 1. **Q:** Can I save my own views for this process?
    - **A:** Of course, let us know if you have any questions about filter criteria or label usage.
+
 1. **Q:** Do I need to make my epic confidential since I'm mentioning customer information?
    - **A:** Use an [internal note](https://docs.gitlab.com/user/discussions/#add-an-internal-note) by default for interlock discussion. If implementation should be non-public, then make the [epic confidential](https://docs.gitlab.com/user/group/epics/manage_epics/#make-an-epic-confidential).
+
 1. **Q:** Are EMs or PMs responsible for creating the epic for interlock planning?
    - **A:** The mean is mean to be the main DRI for the creation of the interlock epic, in partnership with their EM. 
+
 1. **Q:** It isn't clear how to adjust timelines after interlock has taken place? How can I do that? Can I move my delivery timeline up or back?
    - **A:** Teamamkes should use a change request for any adjustment that need to take place. You can update your delivery forwards or backwards with appropriate leadership approval.
- 1. **Q:** Currently, our timelines are difficult to deliver. We are interlocking with teams, but there is current ambiguity in teams we must interlock with - does that mean we shouldn't interlock at all if we don't have clarity?
+
+1. **Q:** Currently, our timelines are difficult to deliver. We are interlocking with teams, but there is current ambiguity in teams we must interlock with - does that mean we shouldn't interlock at all if we don't have clarity?
    - **A:** No, your teams should still work together to interlock. There is ambiguity in the process that still needs to be defined. Your teams can make a commitment to partner and execute once there is additional clarity on ambigious areas of development. For now, please operate towards these date with the caveat we may not have 100% certainty given additional information may be needed for further interlock. Ultimately, the deadlines are a goal to guide the process along in a timely manner to ensure that each 'phase' has an adequate amount of time but will be further reviewed for future planning iterations.
+
+
 1. **Q:** I'm having a hard time with the current process and I need more guidance. Where can I go for help?
    - **A:** If you have any questions interlock process, please send a message in #r-and-d-planning-leads. We also have R&D Interlock office every other week where you can attend and understand the latest status of interlock. 
+
 </details>
