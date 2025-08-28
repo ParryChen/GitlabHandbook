@@ -338,7 +338,7 @@ Leads with certain criteria will be automatically labeled as **Do Not Call** and
 
 #### Outreach Handbook Page
 
-Link to the [Marketing Outreach Handbook Page](https://handbook.gitlab.com/handbook/marketing/marketing-operations/outreach/)
+Link to the [Marketing Outreach Handbook Page](/handbook/marketing/marketing-operations/outreach/)
 
 #### Sales Dev Sequence Creation Process
 
