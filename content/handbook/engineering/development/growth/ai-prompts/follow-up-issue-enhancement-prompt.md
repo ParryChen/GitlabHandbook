@@ -16,7 +16,7 @@ When creating follow-up issues from merge request discussions, GitLab generates 
 - No implementation guidance
 - Vague acceptance criteria
 
-This leads to technical debt accumulation through unaddressed, poorly-defined issues. Additionally, it makes it very difficult for engineers other than the original author to pick up these issues due to the lack of context.
+This may lead to technical debt accumulation through unaddressed, poorly-defined issues. Additionally, it makes it very difficult for engineers other than the original author to pick up these issues due to the lack of context.
 
 ## The Solution
 
