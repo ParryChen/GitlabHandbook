@@ -514,6 +514,7 @@ Generally, where implementation work can be public, use an [internal note](https
 If the implementation work is not in the `gitlab-org/` group, a separate interlock epic should be created using the [provided template](https://gitlab.com/groups/gitlab-org/-/epics/new?description_template=interlock_template). Each interlock epic should be linked to its corresponding workstream epic, allowing for easy navigation and drilldown into the actual implementation work. The interlock epic should be used to discuss anything related to the interlock process, and regularly updated with a summary on its "health" and progress.
 
 ## R&D Interlock Planning Timelines
+
 Q2FY27 Sep. 1 - Sep. 30
 Q3FY27 Oct. 15 - Nov. 15
 Q4FY27 Jan. 5 - Jan. 30th
