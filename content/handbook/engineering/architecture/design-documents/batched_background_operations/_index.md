@@ -338,15 +338,18 @@ module Gitlab
     class DeleteAllDoneTodos < BatchedOperationJob
       feature_category <feature_category>
 
+      # rubocop:disable Database/AvoidScopeTo -- supporting index: index_todos_on_user_id_and_id_done ON todos USING btree (user_id, id) WHERE ((state)::text = 'done'::text);
+      scope_to ->(relation) { relation.with_state(:done).where("user_id = ?", user_id) }
+
       cursor(:id)
 
       def perform
         each_sub_batch do |sub_batch|
-          sub_batch.with_state(:done)
-                   .where("user_id = ? AND updated_at < ?", user_id, delete_until.to_fs(:db))
+          sub_batch.where("updated_at < ?", delete_until.to_fs(:db))
                    .delete_all
         end
       end
+      # rubocop:enable Database/AvoidScopeTo
     end
   end
 end
