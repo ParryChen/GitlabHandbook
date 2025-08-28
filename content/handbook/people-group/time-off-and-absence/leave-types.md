@@ -16,15 +16,15 @@ Please note that GitLab also has an [Incident Response Plan](/handbook/people-gr
 <<details markdown="1">
 <summary>Request Process</summary>
 
-## How to Request:
+## How to Request
 
 We realize that advance notice may not always be possible in these circumstances. You should notify your manager as soon as you're able and enter dates in Workday when you can.
 
 1. Notify Your Manager: Inform your manager about your need for emergency leave as soon as possible. You only need to share details you're comfortable discussing. You can also work directly with the Absence Management team if you prefer (email leaves@gitlab.com).
-  - More information about Communicating Unplanned Time Away found here!
+- More information about Communicating Unplanned Time Away found here!
 1. Document in Workday: Enter your emergency leave request through the Workday app or Slack integration:
-  - Select the day(s) you need > Click "Leaves" > Click "Emergency Leave" > Optional: add a comment > Click "Submit"
-  - The Absence Management team will receive notification and contact you within 48 hours to confirm dates and provide additional information
+- Select the day(s) you need > Click "Leaves" > Click "Emergency Leave" > Optional: add a comment > Click "Submit"
+- The Absence Management team will receive notification and contact you within 48 hours to confirm dates and provide additional information
 
 </details>
 
