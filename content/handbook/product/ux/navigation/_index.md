@@ -27,7 +27,7 @@ Navigation ownership is split between [Growth: Engagement](/handbook/product/cat
 | **Extend existing layout framework** | R/A | C | Adding new regions or modifying templates. *Example: Adding bottom toolbar, changing panel count from 3 to 4* |
 | **Maintain design system consistency** | C | R/A | Ensuring reusability and portability across teams. *Example: Panel components usable by other teams* |
 | **Establish design principles and guidelines** | C | R/A | High-level design standards and best practices. *Example: Visual hierarchy rules, color modes* |
-| **Make application-specific navigation decisions** | R/A | C | Product-specific navigation choices within framework. *Example: Logo placement, navigation themes* |
+| **Make application-specific navigation decisions** | R/A | C | Product-specific navigation choices within framework. *Example: Logo placement* |
 | **Implement component functionality** | R/C | R/C | Technical implementation of layout components. *Example: Resizable panels, responsive behavior* |
 | **Collaborate on cross-functional changes** | R/C | R/C | Changes requiring both structural and content considerations. *Example: Right-to-left language support* |
 
