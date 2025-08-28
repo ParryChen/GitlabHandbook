@@ -144,7 +144,19 @@ When assigning priority and severity ratings, consider these factors:
 
 ## Recommendations
 
-Recommendations reflect how the risk/observation will be addressed. ISO 31000
+Recommendations reflect how the risk/observation will be addressed. ISO 31000 recommends applying one or more of the following approaches:
+
+1. Avoid - Deciding not to start or continue with an activity that gives rise to the risk, or removing the risk source altogether
+2. Mitigate - Introducing controls that reduce either the likelihood of the risk occuring or the impact.
+3. Transfer - Sharing the risk with a third-party through contracts, outsourcing, or insurance.
+4. Accept - Making an informed decision to take the risk.
+
+When writing recommendations, consider the [SMART framework](/handbook/security/critical-projects/#smart-and-not-an-okr) and the 4As:
+
+1. Appropriate – Relevant to the problem, context, and stakeholders; addresses the real issue at hand.
+1. Actionable – Clearly states what needs to be done, by whom, and when.
+1. Achievable – Realistic given available resources, skills, and constraints.
+1. Agreed – Stakeholders buy into the recommendation, increasing the likelihood of ownership and follow-through.
 
 Develop detailed recommendations/remediation plans following this structure:
 
