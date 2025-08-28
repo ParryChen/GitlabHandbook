@@ -88,7 +88,7 @@ All of below steps are completed as the GitLab user profile:
     1. Run `GITLAB_WORKFLOW_PATH=/Users/<USERNAME>/Projects/gitlab-vscode-extension code .`
     1. Run the Attach to VS Code Extension launch task.
     1. Run `npm run watch -- --editor=vscode --packages agentic-duo-chat webview-duo-workflow duo-chat duo-chat-v2 webview-duo-chat webview-duo-chat-v2 webview-vuln-details`
-1. Verification: to verify it's working, first make sure you have enabled the GitLab debugging option in the Duo Workflow extension setting and then restart the extension:
+1. Verification: to verify it's working, first make sure you have enabled the GitLab debugging option in the Duo Workflow extension setting and then restart the extension so that you can see debug logs:
 
 ![Verification](/uploads/2e48b7ab44ac4533b91a5a9b3db8f4da/Screenshot_2025-08-20_at_2.09.03_pm.png)
 ![debug](/uploads/b46657ce071c9cd40d6354a4f8266ff6/Screenshot_2025-08-20_at_2.10.45_pm.png)
