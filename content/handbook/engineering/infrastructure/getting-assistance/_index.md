@@ -45,7 +45,7 @@ We can help with:
 1. Runway
 1. Fleet Management
 
-Our Slack channel is: [fg_runway](https://gitlab.enterprise.slack.com/archives/C05G970PHSA)
+Our Slack channel is: [#f_runway](https://gitlab.enterprise.slack.com/archives/C05G970PHSA)
 
 #### Networking and Incident Management
 
