@@ -42,7 +42,7 @@ Please consider the lessons below as additional resources. As a starting point, 
 ## Official Goldcast Resources
 
 - The [Goldcast Knowledge Base](https://help.goldcast.io/) houses a plethora of step-by-step guides that walk through all aspects of the platform
-- The [Goldcast Hall-of-Fame](https://www.goldcast.io/customer-stories/) shares multitudes of customer stories and their use cases of the Goldcast platform
+- The [Goldcast Hall-of-Fame](https://www.goldcast.io/customer-stories/) shares multiple customer stories and their use cases of the Goldcast platform
 - The [Goldcast Blog](https://www.goldcast.io/blog/) shares additional ways to leverage the platform and other relevant updates from Goldcast
 
 ### Official Goldcast Recommended Resources
@@ -58,7 +58,7 @@ Please consider the lessons below as additional resources. As a starting point, 
 - [Webinars Powered by Smart Technology](https://help.goldcast.io/en_US/webinars-powered-by-smart-event-technology/)
 - [Webinars vs Events](https://help.goldcast.io/en_US/QA-event-setup/webinars-vs-events/)
 - [Running an Event](https://help.goldcast.io/en_US/running-an-event/)
-- [Enchanced Stage Controls](https://help.goldcast.io/en_US/enhanced-stage-controls/)
+- [Enhanced Stage Controls](https://help.goldcast.io/en_US/enhanced-stage-controls/)
 - [Captions and Subtitles](https://help.goldcast.io/en_US/event-settings/16696845638683-captions-and-translated-subtitles/)
 - [How to Create Booths](https://help.goldcast.io/rooms-booths/16633523675419-how-to-create-booths/)
 - [Content Lab](https://help.goldcast.io/en_US/content-lab-home/)
