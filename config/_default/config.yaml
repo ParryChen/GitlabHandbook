@@ -104,6 +104,7 @@ markup:
       unsafe: true
   highlight:
     tabWidth: 2
+    noClasses: false
   tableOfContents:
     startLevel: 2
     endLevel: 4
