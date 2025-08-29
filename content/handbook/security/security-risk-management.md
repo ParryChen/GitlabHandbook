@@ -170,7 +170,6 @@ Additional helpful guidance from the Red Team can be found [here](/handbook/secu
 
 As mentioned abovce, getting stakeholder buy-in greatly increases the likelihood that the issue will be addressed. Tag the risk owner in the issue for acknowledgment and offer to create an issue in their project.
 
-
 ### Remediation Plan
 
 Using your recommendation, work with the appropriate owner group to develop a [SMART](/handbook/security/critical-projects/#smart-and-not-an-okr) remediation plan. 
@@ -202,12 +201,11 @@ Using your recommendation, work with the appropriate owner group to develop a [S
 - Risk acceptance criteria if remediation not feasible
 
 #### Implementation Timeline
+
 | Phase | Activities | Owner | Target Date | Status |
 |-------|------------|-------|-------------|---------|
 | 1 | [Activity] | [Owner] | [Date] | [Status] |
 | 2 | [Activity] | [Owner] | [Date] | [Status] |
-
-
 
 ### Security Acknowledgment
 
