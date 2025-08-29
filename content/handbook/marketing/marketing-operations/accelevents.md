@@ -25,7 +25,7 @@ Marketo programs created by Accelevents are assigned a name based on the URL of 
 
 Specific fields within Accelevents run through automations to clean the data for Marketo. Due to conditional formatting on the Accelevents registration form differing from Marketo's conditional formatting, Marketo moves data around for `State`, `Province` and `Territory` values via [this smart campaign](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC63981A1ZN19). Accelevents collects data on those fields separately, Marketo combines them all to the `State` field.
 
-The Marketo sync for events using the `Internal GitLab Template` template has been deactivated at the template level. Using the `GitLab Epic Conference Template` template will sync as normal. If an event will be for internal staff only and there is no need to collect prospect data for sales outreach, please insure the sync has been deactivated for that event by toggling off the Marketo sync. Find this setting by clicking into the event's `Settings` -> `Integrations`. 
+The Marketo sync for events using the `Internal GitLab Template` template has been deactivated at the template level. Using the `GitLab Epic Conference Template` template will sync as normal. If an event will be for internal staff only and there is no need to collect prospect data for sales outreach, please ensure the sync has been deactivated for that event by toggling off the Marketo sync. Find this setting by clicking into the event's `Settings` -> `Integrations`. 
 
 ### Fields Being Synced to Marketo
 
