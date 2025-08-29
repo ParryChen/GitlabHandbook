@@ -212,6 +212,6 @@ Each project requires a DRI responsible for:
 
 - **Comprehensive Planning:** Detailed migration and improvement roadmaps with rollback procedures and security operations continuity planning
 - **Stakeholder Communication:** Regular updates through established DCI framework with security operations leadership involvement
-- **Continuous Monitoring:** Proactive identification of system degradation with minimal impact on security operations
+- **Continuous Monitoring:** Proactive identification of system degradation in order to minimize impact on security operations
 - **Cross-Team Collaboration:** Shared responsibility model for critical functions within security operations
 - **Compliance Preparedness:** Proactive audit readiness through regular compliance data validation and retention policy enforcement
