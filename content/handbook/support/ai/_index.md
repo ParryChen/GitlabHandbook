@@ -148,12 +148,20 @@ You'll know AI is hurting when:
 - Customers or colleagues notice a drop in your response quality
 - Colleagues notice you're not building necessary technical expertise
 
-## How to Use AI Tools: Selection and Use Cases
-
-The following use cases demonstrate practical applications of AI tools in GitLab Support workflows. Each example includes the specific tool used and workflow context to help you identify similar opportunities in your own work.
+## How to Use AI Tools
 
 > [!important]
 > When using AI tools with customer data, follow GitLab's Data Classification Standard and select appropriate tools based on data sensitivity. See [Responsible AI use in customer tickets](#responsible-ai-use-in-customer-tickets) for guidelines on tool selection and data handling requirements.
+
+### Tool selection
+
+When using AI, it is crucial to select the right AI tools and models for your work, whether you need an LLM like Claude Sonnet 4 or integrated tools like GitLab Duo Chat and ZenDuo.
+
+See [AI tool selection](./ai-tool-selection.md).
+
+### Use cases
+
+The following use cases demonstrate practical applications of AI tools in GitLab Support workflows. Each example includes the specific tool used and workflow context to help you identify similar opportunities in your own work.
 
 1. Ticket Summarization with ZenDuo
 
@@ -169,7 +177,7 @@ The following use cases demonstrate practical applications of AI tools in GitLab
 
 1. Ticket Analysis and Insights
 
-   Support Engineers can upload entire customer tickets as files to GitLab Duo Agentic Chat/GitLab Duo Workflow to:
+   Support Engineers can upload entire customer tickets as files to GitLab Duo Agentic Chat/GitLab Duo Agentic Flows to:
 
    - Parse ticket data and offer insights
    - Spot details they might have missed
@@ -228,9 +236,9 @@ The following use cases demonstrate practical applications of AI tools in GitLab
    - Parse complex diagnostic information
    - Identify patterns in system logs
 
-1. Workflow Automation with GitLab Duo Workflow
+1. Workflow Automation with GitLab Duo Agentic Flows
 
-   Support Engineers can use GitLab Duo Workflow for:
+   Support Engineers can use GitLab Duo Agentic Flows for:
 
    - Complex multi-step analysis tasks
    - Accessing GitLab's entire codebase, issues, MRs, and documentation
