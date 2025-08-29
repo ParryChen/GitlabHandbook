@@ -195,6 +195,7 @@ Each project requires a DRI responsible for:
 ### Strategic Alignment Metrics
 
 - **Security Coverage:** Percentage of critical assets with appropriate logging supporting security operations monitoring
+- **Cost-Effective Coverage:** Balance of security value (detections, investigations, compliance) to logging costs, ensuring efficient resource allocation
 - **Innovation Impact:** New detection capabilities enabled through logging infrastructure improvements
 
 ## Risk Management and Mitigation
