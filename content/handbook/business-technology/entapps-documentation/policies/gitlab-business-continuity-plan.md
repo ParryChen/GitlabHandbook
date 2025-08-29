@@ -38,7 +38,7 @@ Upon activation SIRT will ping the #BCP_Events channel for triage.
 
 #### Engagement message template
 
-When the BCP is triggers, a thread will be opened in #BCP_Events tagging all members using the template below.
+When the BCP is triggered, a thread will be opened in #BCP_Events tagging all members using the template below.
 
 > @here, GitLab's Business Continuity Plan has been invoked in response to a SIRT incident. Tagged stakeholders should review incident details to determine whether action is necessary.
 
