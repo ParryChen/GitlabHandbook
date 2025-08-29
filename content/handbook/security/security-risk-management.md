@@ -36,7 +36,7 @@ Coverage includes identified risk sources:
 |Role | Responsibility|
 |--|--|
 | Risk Manager| Responsible for being the DRI through the issue's lifecycle including verifying and fine tuning recommended remediation plans in order to meet requirements.|
-| Remedation Owner| Validates issue, confirms assignee, due date, finalizes remediation plan and conducts remediation activity based on defined remediation SLAs.|
+| Remediation Owner| Validates issue, confirms assignee, due date, finalizes remediation plan and conducts remediation activity based on defined remediation SLAs.|
 | Managers to executive leadership| Responsible for escalation as necessary and resource allocation for remediation activity.|
 
 ## Procedure
@@ -153,14 +153,14 @@ When assigning priority and severity ratings, consider these factors:
 Recommendations reflect how the risk/observation will be addressed. ISO 31000 recommends applying one or more of the following approaches to treating risks:
 
 - Avoid - Deciding not to start or continue with an activity that gives rise to the risk, or removing the risk source altogether
-- Mitigate - Introducing controls that reduce either the likelihood of the risk occuring or the impact.
+- Mitigate - Introducing controls that reduce either the likelihood of the risk occurring or the impact.
 - Transfer - Sharing the risk with a third-party through contracts, outsourcing, or insurance.
 - Accept - Making an informed decision to take the risk.
 
 Recommendations should:
 
 - Address the root cause - If this can't be done, the recommendation should reduce the likelihood or impact of the risk.
-- Be low-context. 
+- Be low-context.
 - Achievable – Realistic given available resources, skills, and constraints.
 - Actionable – Clearly states what needs to be done, by whom, and when.
 
@@ -168,11 +168,11 @@ Additional helpful guidance from the Red Team can be found [here](/handbook/secu
 
 ### Business Acknowledgement
 
-As mentioned abovce, getting stakeholder buy-in greatly increases the likelihood that the issue will be addressed. Tag the risk owner in the issue for acknowledgment and offer to create an issue in their project.
+As mentioned above, getting stakeholder buy-in greatly increases the likelihood that the issue will be addressed. Tag the risk owner in the issue for acknowledgment and offer to create an issue in their project.
 
 ### Remediation Plan
 
-Using your recommendation, work with the appropriate owner group to develop a [SMART](/handbook/security/critical-projects/#smart-and-not-an-okr) remediation plan. 
+Using your recommendation, work with the appropriate owner group to develop a [SMART](/handbook/security/critical-projects/#smart-and-not-an-okr) remediation plan.
 
 #### Immediate Actions (if applicable for Critical/High risks)
 
@@ -206,6 +206,10 @@ Using your recommendation, work with the appropriate owner group to develop a [S
 |-------|------------|-------|-------------|---------|
 | 1 | [Activity] | [Owner] | [Date] | [Status] |
 | 2 | [Activity] | [Owner] | [Date] | [Status] |
+
+#### Risk Acceptance
+
+There may be instances where we decide to take or accept the risk rather than avoid, mitigate, transfer it. If risk acceptance is desired, follow the Security Division Risk Acceptance process. ([in-progress](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/14542/diffs))
 
 ### Security Acknowledgment
 
