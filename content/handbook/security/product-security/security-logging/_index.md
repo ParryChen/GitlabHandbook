@@ -55,6 +55,12 @@ Further details can be found in the [job family description](/job-families/secur
 - Designing, managing, and maintaining security logging and monitoring infrastructure that supports security operations excellence
 - Documenting tools, systems, and processes to support effective security operations
 
+**Compliance and Audit Support**
+
+- Supporting internal and external audit processes through data extraction, analysis, and reporting from SIEM platforms
+- Collaborating with GRC teams to ensure logging infrastructure meets regulatory and compliance requirements
+- Maintaining data retention policies that support compliance obligations
+
 **Internal Customer Support**
 
 - Working with internal GitLab security operations teams to ensure reliable access to logging data
@@ -68,6 +74,11 @@ Further details can be found in the [job family description](/job-families/secur
 - Working closely with SIRT to ensure log aggregation infrastructure supports incident response workflows
 - Collaborating with security operations teams to identify and address logging gaps
 - Supporting continuous security monitoring and threat hunting through comprehensive log availability
+
+**Compliance and Governance Coordination**
+
+- Partnering with GRC team to fulfill audit data requests and compliance reporting requirements
+- Working with Legal team to ensure logging practices align with data protection regulations
 
 **Strategic Planning and Optimization**
 
@@ -131,6 +142,12 @@ We operate as an internal customer-focused and customer-driven team within secur
   - Bridge security logging and infrastructure teams during platform improvements
   - Shared capacity planning and cost forecasting for security logging platforms
 
+### Governance, Risk, and Compliance (GRC) Partnership
+
+- **GRC Responsibilities:**
+  - Define compliance logging requirements based on regulatory frameworks and internal policies
+  - Coordinate audit planning and timeline communication with Security Logging team
+
 ### Broader Security Operations Integration
 
 - **Security Operations Teams Responsibilities:**
@@ -164,6 +181,11 @@ Each project requires a DRI responsible for:
 - **Data Quality:** Log completeness, accuracy, and timeliness metrics
 - **Security Operations Support:** Response time to security team requests and issue resolution
 
+### Compliance and Audit Metrics
+
+- **Data Retention Compliance:** Adherence to regulatory data retention requirements across log sources
+- **Regulatory Coverage:** Percentage of compliance requirements supported by logging infrastructure
+
 ### Operational Excellence Indicators
 
 - **Cost Optimization:** Efficient resource utilization and cost management
@@ -183,6 +205,7 @@ Each project requires a DRI responsible for:
 - **Data Loss Prevention:** Ensuring continuity during platform improvements without impacting security operations capabilities
 - **Security Operations Adaptation:** Managing security operations team transitions during platform enhancements
 - **Resource Optimization:** Balancing comprehensive coverage with cost efficiency while meeting security operations requirements
+- **Compliance Data Availability:** Risk of audit findings due to insufficient logging coverage or data retention gaps
 
 ### Mitigation Strategies
 
@@ -190,3 +213,4 @@ Each project requires a DRI responsible for:
 - **Stakeholder Communication:** Regular updates through established DCI framework with security operations leadership involvement
 - **Continuous Monitoring:** Proactive identification of system degradation with minimal impact on security operations
 - **Cross-Team Collaboration:** Shared responsibility model for critical functions within security operations
+- **Compliance Preparedness:** Proactive audit readiness through regular compliance data validation and retention policy enforcement
