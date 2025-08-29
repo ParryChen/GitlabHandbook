@@ -43,6 +43,7 @@ Coverage includes identified risk sources:
 
 The risk management flow can be seen below:
 
+```mermaid
 graph TD;
     A[Security Risk Identification] --> B[Risk Rating]
     B --> C[Recommendation]
@@ -51,6 +52,7 @@ graph TD;
     E --> F[Security Acknowledgment]
     F --> G[Monitoring]
     G --> H[Remediation/Closure]
+```
 
 ### Identification
 
@@ -67,6 +69,8 @@ The description should include the who, what, when, where, why, and how related 
 - Cause - root cause of the observation
 - Consequence - actual or potential effect on objectives/assets
 
+For additional helpful risk drafting guidance from the Prod Sec department can be found [here](/handbook/security/product-security/security-platforms-architecture/risk-register/well-articulated-prodsec-risks/#what-makes-a-well-articulated-risk).
+
 #### Required Labels
 
 Required labels need to be applied to enable prioritization and reporting and metrics. These labels are as follows:
@@ -80,6 +84,7 @@ Required labels need to be applied to enable prioritization and reporting and me
 | **Severity** | `severity::1`, `severity::2`, `severity::3`, `severity::4` | Aligns with GitLab standard severity framework |
 | **Team** | `team::[team-name]` | `team::sec-compliance`, `team::prodsec` |
 | **Risk Type** | `risk-type::vulnerability`, `risk-type::compliance`, `risk-type::policy`, `risk-type::configuration`, `risk-type::process` | Risk categorization |
+| **STORM Risk** | `STORM RISK:#` | To enable risk reporting |
 
 #### Optional Labels
 
@@ -145,61 +150,64 @@ When assigning priority and severity ratings, consider these factors:
 
 ### Recommendations
 
-Recommendations reflect how the risk/observation will be addressed. ISO 31000 recommends applying one or more of the following approaches:
+Recommendations reflect how the risk/observation will be addressed. ISO 31000 recommends applying one or more of the following approaches to treating risks:
 
 - Avoid - Deciding not to start or continue with an activity that gives rise to the risk, or removing the risk source altogether
 - Mitigate - Introducing controls that reduce either the likelihood of the risk occuring or the impact.
 - Transfer - Sharing the risk with a third-party through contracts, outsourcing, or insurance.
 - Accept - Making an informed decision to take the risk.
 
-When writing recommendations, use the [SMART framework](/handbook/security/critical-projects/#smart-and-not-an-okr) and the 4As:
+Recommendations should:
 
-- Appropriate – Relevant to the problem, context, and stakeholders; addresses the real issue at hand.
-- Actionable – Clearly states what needs to be done, by whom, and when.
+- Address the root cause - If this can't be done, the recommendation should reduce the likelihood or impact of the risk.
+- Be low-context. 
 - Achievable – Realistic given available resources, skills, and constraints.
-- Agreed – Stakeholders buy into the recommendation, increasing the likelihood of ownership and follow-through.
+- Actionable – Clearly states what needs to be done, by whom, and when.
+
+Additional helpful guidance from the Red Team can be found [here](/handbook/security/security-operations/red-team/how-we-operate/#security-recommendations-across-gitlab).
 
 ### Business Acknowledgement
 
 As mentioned abovce, getting stakeholder buy-in greatly increases the likelihood that the issue will be addressed. Tag the risk owner in the issue for acknowledgment and offer to create an issue in their project.
 
-```markdown
 
 ### Remediation Plan
 
-### Immediate Actions (if applicable for Critical/High risks)
+Using your recommendation, work with the appropriate owner group to develop a [SMART](/handbook/security/critical-projects/#smart-and-not-an-okr) remediation plan. 
+
+#### Immediate Actions (if applicable for Critical/High risks)
 
 - List urgent steps to reduce immediate risk
 - Assign responsible individuals
 - Set short-term deadlines (24-72 hours)
 
-### Short-term Actions (Current Quarter)
+#### Short-term Actions (Current Quarter)
 
 - Primary remediation activities
 - Resource requirements and assignments
 - Milestone dates and deliverables
 - Testing and validation procedures
 
-### Long-term Actions (Multi-quarter if needed)
+#### Long-term Actions (Multi-quarter if needed)
 
 - Strategic improvements or large-scale changes
 - Project planning requirements
 - Budget and resource planning
 - Success metrics and monitoring
 
-### Contingency Planning
+#### Contingency Planning
 
 - Alternative approaches if primary plan fails
 - Compensating controls for interim protection
 - Risk acceptance criteria if remediation not feasible
 
-## Implementation Timeline
+#### Implementation Timeline
 | Phase | Activities | Owner | Target Date | Status |
 |-------|------------|-------|-------------|---------|
 | 1 | [Activity] | [Owner] | [Date] | [Status] |
 | 2 | [Activity] | [Owner] | [Date] | [Status] |
 
-```
+
 
 ### Security Acknowledgment
 
