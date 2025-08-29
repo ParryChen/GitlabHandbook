@@ -676,40 +676,10 @@ Investment Products (Rating, Sector Concentration, Issuer Concentration)
 
 ### Prepaid Expense Policy
 
-**Purpose**
+All guidance regarding the Prepaid Expense Policy and the recognition of prepaid expenses shall be based on the following internal issue: 
+https://gitlab.com/gitlab-com/Finance-Division/accounting-team/accounting-project/-/issues/463
 
-This policy describes the methodology used to monitor and account for GitLab's prepaid expenses.
 
-{{% alert color="warning" %}}
-**Effective 2022-04-01 a new Accounting Prepaid Automation Process has been implemented. Please click [here](https://internal.gitlab.com/handbook/finance/accounting/prepaid/) to learn more about the process, which utilizes Coupa.**
-{{% /alert %}}
-
-**Prepaid Expenses Defined**
-
-A [*Prepaid Expense*](https://www.investopedia.com/terms/p/prepaidexpense.asp?ad=dirN&qo=investopediaSiteSearch&qsrc=0&o=40186) arises when a cash disbursement is made for goods and services prior to realizing the associated benefits of the underlying goods and services. These transactions are recorded as assets until the goods and services are realized, at which point an expense is recorded. Our minimum threshold for recording prepaid expenses is [$5,000 USD](/handbook/total-rewards/compensation/#exchange-rates)
-
-**Identification and Recording of Prepaid Expenses**
-
-Once a purchase request makes it through the [company approval workflow](../procurement/), Accounting will take the following steps to ensure prepaid expenses are recorded accurately:
-
-1. The amount involved is **equal to or exceeds $5,000**. Prepaid expenses below $5,000 must be recorded as period expense immediately as incurred.
-1. The prepayment is for a time period **greater than 12 months**; (period of time is excluded for the Deposit of an event)
-1. **if an amount is equal or greater than $50,000 on a single item in one invoice, it can be capitalized if the prepayment time period spans across fiscal quarters**.
-1. Any **deposits** made for events in Marketing, Corporate or other departments of less than $5,000 USD will be recognized as an expense immediately on the day the invoice is received regardless of whether the event has taken place or not.
-
-    The $5,000 clip level normally applies per invoice or per item. However, situations may exist that would require exercising business judgement on a case by case basis (i.e. any clip level by total amount of purchase per vendor). Also, there are situations when each individual prepaid may not meet the clip level but as a whole, these prepayments are similar in nature and are purchased in a bulk and therefore, the total amount of all the prepaid should be combined and used to decide if the prepayment should be recorded. Any exceptions should be pre-approved by the Corporate Controller or PAO.
-
-    Amortization is recorded straight line based on a mid-month amortization method as follows:
-    If the first month of service begins on the 1st to the 15th of the month, a full month amortization will be recorded in the current month.  If the first month of service begins on the 16th to the last day of the month, amortization will begin on the 1st day of the subsequent month.
-
-    Mid-Month Amortization Method does not apply to prepaid expenses with a monthly amortization equal to or greater than 50,000 USD or if the amortization if spread only over 1 period.  If monthly amortization is equal to or more than 50,000 USD, the first month amortization will be calculated based on actual number of days where services were rendered.
-
-    Prepaid Not Paid:  For any prepaid expenses not processed for payment, an adjustment for "prepaid not paid" is posted to the respective prepaid expense account and AP manual adjustment account (GL Account 2001).  A prepaid expense is not treated as an asset if a liability remains in the AP sub-ledger.  Prepaid not paid adjustments are performed on a quarterly basis at minimum.
-    Any deposits paid which will be held for more than 12 months such as security deposits or deposits to retain consultants will be booked to Security & Other Deposits (GL Account 1620)
-
-    Prepaid Bonuses with a Clawback will be recorded to Prepaid Bonus w/Clawback (GL Account 1152) and will be amortized in accordance with the bonus agreement terms, using the mid-month convention.
-
-1. Finally, the balance is reviewed one last time when the Senior Accounting Manager performs a review of the financials prior to closing the period.
 
 **Contribute related expenses**
 
