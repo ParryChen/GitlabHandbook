@@ -61,16 +61,6 @@ repository statistics or showing related files when browsing through repository.
   requests and other entities).
 - Allow querying graph DB with LLM-generated Cypher queries
 
-### Non-Goals
-
-- Implementation of repository parser. For more details on the parser, see the
-  [Knowledge Graph First iteration](https://gitlab.com/groups/gitlab-org/-/epics/17514).
-  For purposes of this document, the expectation is that the repository
-  parser will be a either a library or a standalone application which will be
-  called on graph nodes. It will accept repository files on input and produce
-  parsed data (graph nodes and edges) in a format accepted by graph DB service,
-  for example CSV or JSON files.
-
 ## Proposal
 
 - Store knowledge graphs for repositories in file-embedded Kuzu DBs (each
@@ -89,40 +79,62 @@ repository statistics or showing related files when browsing through repository.
 Because there is already [Exact Code Search (Zoekt)](/handbook/engineering/architecture/design-documents/code_search_with_zoekt)
 which uses similar architecture as knowledge graph, it would be best to make the
 existing Zoekt infrastructure more generic so it will support both Zoekt
-searching and graph database searching. Then we can deploy graph database
-together with Zoekt on the same nodes. The major benefit is that we can
+searching and providing access to knowledge graph. The major benefit is that we can
 re-use existing Zoekt logic (nodes management on Rails side) and infrastructure
 (deployment of Zoekt nodes) and node logic itself (Zoekt Webservice and
 Indexer).
 
-```mermaid
-flowchart TD
-    subgraph GitLab Rails
-    T1[Duo Chat Tool] -->|Cypher query for project X| K(Knowledge graph layer)
-    T2[Other service] -->|Cypher query for project Y| K(Knowledge graph layer)
-    end
-    K --> |Cypher query for project X| GA1(zoekt-webservice)
-    K --> |Cypher query for project Y| GA2(zoekt-webservice)
-    subgraph zoekt node 1
-    GA1 -->K1[Kuzu DB X]
-    GA1 -->K2[Kuzu DB A]
-    GA1 -->K3[Kuzu DB B]
-    end
-    subgraph zoekt node 2
-    GA2 -->K21[Kuzu DB Y]
-    GA2 -->K22[Kuzu DB C]
-    GA2 -->K23[Kuzu DB D]
-    end
-```
-
-### Graph node (Zoekt node)
+### Graph node
 
 Each repository will be stored in a separate [Kuzu graph database](https://kuzudb.com/). Kuzu is a
-file-embedded graph DB, each graph is stored in a directory. Because Kuzu is an
-embeddable file DB, we will implement a simple API layer which accepts requests
-from GitLab Rails server, opens repository graph DB and executes a query.
-Because we plan to re-use existing gitlab-zoekt service, this graph DB API layer
-will be added to gitlab-zoekt API.
+file-embedded graph DB and each graph is stored in a separate file on disk.
+These graph DB files will be stored on nodes. On each node will run a GitLab
+Knowledge Graph (GKG) service which will manage creation of these graphs
+(indexing) and accessing these graphs (querying). On each node will also run a
+Zoekt service which will act as a proxy between Rails and the GKG service.
+
+These services will run in separate containers within the same Kubernetes Pod.
+
+#### Container Architecture
+
+```mermaid
+flowchart TD
+    subgraph "Kubernetes Pod"
+      subgraph "Zoekt Indexer Container"
+        ZI[zoekt-indexer proxy]
+      end
+      subgraph "Zoekt Webserver Container"
+        ZW[zoekt-webserver proxy]
+      end
+      subgraph "Knowledge Graph Indexer Container"
+        KGIL[KG Indexer Service]
+      end
+      subgraph "Knowledge Graph Web Container"
+        KGWS[KG Web Service]
+      end
+      subgraph "Shared Storage"
+        PVC[Persistent Volume]
+      end
+    end
+
+    ZI --> |HTTP POST /api/index| KGIL
+    ZW --> |HTTP GET /api/query| KGWS
+    ZI --> |writes git repo to| PVC
+    KGIL --> |writes graph to| PVC
+    KGWS --> |reads graph from| PVC
+```
+
+The pod contains the following containers:
+
+- `zoekt-indexer` and `zoekt-webserver` act as lightweight
+  proxies handling authentication, node registration, and task orchestration
+- `gkg-indexer` - long-running Rust service for Knowledge
+  Graph indexing jobs via internal HTTP API
+- `gkg-webserver` - long-running Rust HTTP server for graph
+  queries and MCP (Model Context Protocol)
+
+All containers share the same persistent volume for data storage, enabling the
+Knowledge Graph services to access the same data plane as the Zoekt services.
 
 Kuzu database will be used also on [client side](https://gitlab.com/groups/gitlab-org/-/epics/17516),
 so in future we can consider also re-using server-side database on client
@@ -222,8 +234,8 @@ Because of similarities between knowledge graph and Zoekt searching, we will
 extend existing [Zoekt infrastructure](/handbook/engineering/architecture/design-documents/code_search_with_zoekt)
 to serve also graph databases:
 
-- on server side, Zoekt search models and services will be separate from graph
-  models and services. But because we want to re-use Zoekt infrastructure, Zoekt
+- on the server side, Zoekt search models and services will be separate from graph
+  models and services. But because we want to re-use Zoekt infrastructure, the Zoekt
   Node model will be associated both with Zoekt models and also with knowledge
   graph models. It might look like this:
 
@@ -265,53 +277,55 @@ re-using Zoekt Node model for both services.
 
 #### Creating or updating a repository
 
-Parsing will be done on Zoekt nodes. When a graph database for a project
-repository should be updated (either because it was changed or because its graph
-doesn't exist yet):
+Indexing will be done on Zoekt nodes using a dedicated process approach.
+[Knowledge graph indexer](https://gitlab.com/gitlab-org/rust/knowledge-graph/)
+will be used for indexing a repository and creating / updating Kuzu database for
+the repository.
 
-- For each repository GitLab maintains: a primary node node for the repository
-  (e.g. first replica), a list of replicas where the repository is synced, a
-  list of replicas where the repository should be synced and a list of of nodes
-  from where the repository should be removed
-- Each graph node periodically checks GitLab Rails for a list of tasks which should be
-  executed on the node
-- The graph node fetches repository files and executes the parser on these files
-- The graph node stores parser's output data in the graph database
-- The graph node reports back to GtiLab Rails that the graph database was
-  updated
-- Rails updates replica's status in DB and schedules task for other replica
-  nodes to copy parsed data from the primary node
+Based on the evaluation in [issue #168](https://gitlab.com/gitlab-org/rust/knowledge-graph/-/issues/168),
+the team has decided to move away from FFI-based integration and adopt a dedicated
+process model. The GitLab Knowledge Graph (GKG) functionality will be encapsulated within its
+own long-running process and deployed as a "sidecar" container within the same
+Kubernetes pod as the Zoekt containers.
+
+The existing `gitlab-zoekt-indexer` service will evolve to act as a proxy
+responsible for JWT authentication, node registration, task management, and
+Gitaly interaction, while forwarding all knowledge graph-specific indexing and
+querying requests to the dedicated Rust process over an internal API. In the future
+we plan to re-evaluate if this proxy is still needed or if it's better to move the
+remaining logic to the GKG service.
+
+When a graph database for a project repository should be updated:
+
+- For each repository GitLab maintains: a primary node for the repository, a list
+  of replicas where the repository is synced, a list of replicas where the repository
+  should be synced and a list of nodes from where the repository should be removed
+- The Zoekt Indexer service periodically checks GitLab Rails for tasks, fetches
+  git repositories (using Gitaly) and stores them to a directory, then sends an
+  HTTP request to index the repository to the GKG indexing service.
+- The GKG indexer service stores the parser's output data in the graph database
+- The Zoekt Indexer reports the indexing result back to Rails
+- Rails updates replica's status in DB and schedules tasks for other replica nodes
 
 ```mermaid
 sequenceDiagram
     box Rails
     participant A as Internal API
-    participant W as Worker
-    participant DB as Rails DB
     end
-    box Graph node1
+    box Zoekt indexer container (currently named Zoekt)
     participant G as Graph API
-    participant P as Parser
     end
-    box Graph node2
-    participant G2 as Graph API
+    box Knowledge graph indexing container
+    participant GKG
     end
-    W->>DB: find primary node for repoX
-    DB-->>W: node1
-    W->>DB: create task for node1 to index repoX
     G->>A: GET (periodic check for DBs to parse)
-    A-->>G: return task to index repoX
-    G->>P: Parse repository (call parser library/CLI)
-    P-->>G: Graph data
-    G->>G: create new DB repoX.new
-    G->>G: if repoX already exists, close connections to the repo
-    G->>G: replace repoX with repoX.new
-    G-->>A: OK
-    A->>DB: update status/metadata in DB for replica and node
-    G2->>A: GET (periodic check for DBs to sync)
-    A-->>G2: return list of tuples (repo, source node): [repoX:node1]
-    G2->>G: GET repoX
-    G-->>G2: send repoX
+    A-->>G: [{task_id: 1, task_type: 'index_repo', payload: {namespace_id: 123}}]
+    G->>G: use gitaly to fetch repo 123
+    G->>GKG: POST /api/index?repo_dir=/tmp/repo123&namespace_id=123
+    GKG->>GKG: parse repository in the directory
+    GKG-->>G: {status: "success", payload: {knowledge graph specific payload data}}
+    G->>A: POST {task_id: 1, status: success, payload: {payload response from GKG}}
+    A-->>G: OK
 ```
 
 #### Adding a new graph node
@@ -374,27 +388,45 @@ limited by following factors:
 Kuzu supports Cypher query language, which is a common language used for graph
 databases.
 
-All requests to graph nodes should go through GitLab Rails which takes care of
-authentication (of end users) and authorization (checking if a user can access a
-repository). Whoever can read project's repository should have access to the
-graph database for this repository.
+All requests to graph nodes go through GitLab Rails which handles authentication
+and authorization. The requests are then routed through the Go proxy to the
+dedicated Knowledge Graph web service.
 
-- In GitLab Rails there will be a simple abstraction layer/interface which can
-  be used to query knowledge graph for a repository. This layer will take care
-  of permission checks, finding primary node for the repository and sending the
-  request to the graph node and processing the response. As an input it will
-  accept a cypher query and a project ID (on which we want to run the query).
-  Note: instead of using primary node, we could also use replica (as long as we
-  always pick same replica).
-- Although queries could be served also by any replica, the primary node for the
-  repository should be used because any follow-up queries would re-use already
-  opened DB connection
-- Kuzu databases on graph nodes will be always opened in read-only mode for
-  security reason (we need write mode only when updating the DB which will be
-  done separately from querying it)
-- There will be a maximum timeout set for running a Cypher query, e.g. 15s to
-  mitigate any long-running requests and exhausting maximum number of DB
-  connections
+- In GitLab Rails there is a simple abstraction layer/interface for querying
+  knowledge graph for a repository. This layer handles permission checks, finds
+  the primary node for the repository, and sends the request to the graph node
+  via the Go proxy.
+- The Zoekt Webserver forwards query requests to the dedicated GKG web service running in the same pod
+- The GKG web service maintains connection pools and handles all Kuzu database
+  operations
+- Kuzu databases are opened in read-only mode for security reason (write mode is only
+  used during indexing by the separate indexer service)
+- Maximum timeout is set for Cypher queries (e.g. 15s) to prevent long-running
+  requests from exhausting DB connections
+
+```mermaid
+flowchart TD
+    subgraph GitLab Rails
+    T1[Duo Chat Tool] -->|Cypher query for project A| K(Knowledge graph layer)
+    T2[Other service] -->|Cypher query for project X| K(Knowledge graph layer)
+    end
+    K --> |Cypher query for project A| GA1(zoekt-webservice)
+    K --> |Cypher query for project X| GA2(zoekt-webservice)
+    subgraph zoekt node 1
+    GA1 -->GKG1(Knowledge Graph service)
+    GKG1 -->K1[Kuzu DB A]
+    GKG1 -->K2[Kuzu DB B]
+    GKG1 -->K3[Kuzu DB C]
+    end
+    subgraph zoekt node 2
+    GA2 -->GKG2(Knowledge Graph service)
+    GKG2 -->K4[Kuzu DB X]
+    GKG2 -->K5[Kuzu DB Y]
+    GKG2 -->K6[Kuzu DB Z]
+    end
+```
+
+#### Query Flow
 
 ```mermaid
 sequenceDiagram
@@ -403,16 +435,21 @@ sequenceDiagram
     participant A as Knowledge graph layer
     participant DB as Rails DB
     end
-    box Graph node1
-    participant G as Graph API
+    box Graph node1 pod
+    participant GP as Zoekt Indexer
+    participant KGWS as GKG Web Service
     end
     T->>A: Cypher query on repoX
     A->>DB: find primary node for repoX
     DB-->>A: node1
-    A->>G: GET (Cypher query for repoX)
-    G->>G: open repoX DB if not yet opened
-    G->>G: run Cypher query
-    G-->>A: query result
+    A->>GP: POST /kg/api/query (Cypher query for repoX)
+    GP->>KGWS: POST /api/query (forward query)
+    KGWS->>KGWS: open repoX DB if not yet opened
+    KGWS->>KGWS: run Cypher query preprocessing
+    KGWS->>KGWS: run Cypher query
+    KGWS->>KGWS: run Cypher query postprocessing
+    KGWS-->>GP: query result
+    GP-->>A: query result
     A-->>T: query result
 ```
 
@@ -426,10 +463,7 @@ the repository.
 
 ### Communication protocol
 
-Because we will re-use Zoekt infrstructure, we will also use same protocol used
-by Zoekt. Zoekt currently uses REST, but is going to switch to gRPC. gRPC
-communication should be available also between Zoekt nodes (which we will need
-for copying databases to replicas).
+The architecture uses HTTP REST APIs for communication between components, but it's not a hard requirement and also gRPC communication can be considered.
 
 ### Known limitations
 
@@ -439,14 +473,54 @@ repositories in a big group structure).
 
 ### Observability
 
-Graph nodes will use existing monitoring, tracing and logging mechanisms to make
-sure that we can monitor these nodes and have enough data to investigate
-potential issues.
+The dedicated process architecture provides enhanced observability compared to the
+previous FFI approach, with each service exposing its own metrics, health checks,
+and structured logging.
 
-Similar metrics as for Zoekt indexer/service would be a good starting point.
-Most important metrics will be: disk usage, memory usage, number of open DB
-connections, number of requests, average bootstrap speed, parsing time,
-replication time.
+Both Zoekt and GKG services will expose an endpoint for checking its liveness and readiness.
+
+GKG service will expose an endpoint for Prometheus metrics such as:
+
+**KG Indexer Service**:
+
+- Indexing job duration and success rate
+- Repository parsing time
+- Database creation/update time
+- Queue depth and processing rate
+
+**KG Web Service**:
+
+- Query execution time and success rate
+- Number of open database connections
+- Connection pool utilization
+- Query complexity metrics
+
+**Shared Infrastructure Metrics**:
+
+- Disk usage for graph databases
+- Memory usage per container
+- Network traffic between services
+
+#### Logging
+
+- **Structured Logging**: JSON-formatted logs with correlation IDs
+- **Distributed Tracing**: OpenTelemetry integration for request tracing across services
+- **Log Aggregation**: Centralized logging with service-specific log streams
+
+#### Monitoring Integration
+
+The services will integrate with existing GitLab monitoring infrastructure:
+
+- Prometheus metrics collection
+- Grafana dashboards for KG-specific metrics
+- Alert rules for service health and performance thresholds
+- Integration with existing Zoekt monitoring for unified observability
+
+## Architecture Decision Records
+
+This design document includes the following architecture decisions:
+
+- [ADR-001: FFI vs Dedicated Process Integration](decisions/001_dedicated_processes.md) - Decision to move from FFI-based integration to dedicated process model
 
 ## Alternative Solutions
 
