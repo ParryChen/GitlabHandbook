@@ -177,7 +177,7 @@ Each project requires a DRI responsible for:
 ### Platform Performance Metrics
 
 - **System Reliability:** Uptime metrics for log ingestion pipeline supporting security operations SLAs
-- **Detection Effectiveness:** MTTS and MTTD trending with security operations benchmarks
+- **Logging Pipeline Efficiency:** MTTS (mean time to SIEM) trending with security operations benchmarks
 - **Data Quality:** Log completeness, accuracy, and timeliness metrics
 - **Security Operations Support:** Response time to security team requests and issue resolution
 
