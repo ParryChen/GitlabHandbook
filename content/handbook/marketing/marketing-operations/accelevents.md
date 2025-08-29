@@ -29,7 +29,6 @@ The Marketo sync for events using the `Internal GitLab Template` template has be
 
 ### Fields Being Synced to Marketo
 
-
 | Field Name | Sync Behavior |
 | ------ | ------ |
 |   First Name     |   Update if target is empty     |
