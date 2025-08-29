@@ -29,7 +29,7 @@ Please reach out to your aligned People Business Partner (PBP) to engage in the 
 | Jess Durbin       | Engineering - Core Development, Expansion |
 | Giuliana Lucchesi | CPMO (Product & Marketing), CISO (Security) |
 | Liz Kerr | Security - Product Security, Security Assurance, Corporate Security, Security Operations |
-| Brandi McDonald | CRO, Sales |
+| Brandi McDonald | CRO (Sales) |
 | Lauren Tepper     | Sales - AMER, Public Sector, Global Digital, Field Operations  |
 | Carlie Russell    | Sales - Partners, CSM & Renewals,  Solutions Architecture, Professional Services|
 | Jenny Burns       | Sales - EMEA |
