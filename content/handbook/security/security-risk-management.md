@@ -74,8 +74,8 @@ Required labels need to be applied to enable prioritization and reporting and me
 | Label Category | Options | Usage |
 |----------------|---------|-------|
 | **Workflow Status** | Use [GitLab work item status](https://docs.gitlab.com/user/work_items/status/) | Process tracking |
-| **Department**|`Department::[department-name]`|(or do we want to do product group?) Department that is responsible for remediation|
-| **Division**| `Division:: Security`| To identify the security division issues|
+| **Department**|`Department:[department-name]`| To identify interested department or where the issue originated from |
+| **Division**| `Division:Security`| To identify the security division issues|
 | **Priority** | `priority::1`, `priority::2`, `priority::3`, `priority::4` | Aligns with GitLab standard priority framework |
 | **Severity** | `severity::1`, `severity::2`, `severity::3`, `severity::4` | Aligns with GitLab standard severity framework |
 | **Team** | `team::[team-name]` | `team::sec-compliance`, `team::prodsec` |
@@ -88,6 +88,7 @@ Required labels need to be applied to enable prioritization and reporting and me
 | **System** | `system::[system-name]` | For affected systems |
 | **Fiscal Year and Quarter** | `FY25-Q3`, `FY25-Q4` | Planning alignment |
 | **Escalation** | `escalated::level-1`, `escalated::level-2` | When escalated |
+| **Product Group** | `group::authorization` | For action owning group |
 
 #### Team-Specific Labels (preserve existing conventions)
 
@@ -142,27 +143,29 @@ When assigning priority and severity ratings, consider these factors:
 - **Exploitability**: Ease of exploitation or occurrence
 - **Compensating Controls**: Existing mitigations that reduce severity
 
-## Recommendations
+### Recommendations
 
 Recommendations reflect how the risk/observation will be addressed. ISO 31000 recommends applying one or more of the following approaches:
 
-1. Avoid - Deciding not to start or continue with an activity that gives rise to the risk, or removing the risk source altogether
-2. Mitigate - Introducing controls that reduce either the likelihood of the risk occuring or the impact.
-3. Transfer - Sharing the risk with a third-party through contracts, outsourcing, or insurance.
-4. Accept - Making an informed decision to take the risk.
+- Avoid - Deciding not to start or continue with an activity that gives rise to the risk, or removing the risk source altogether
+- Mitigate - Introducing controls that reduce either the likelihood of the risk occuring or the impact.
+- Transfer - Sharing the risk with a third-party through contracts, outsourcing, or insurance.
+- Accept - Making an informed decision to take the risk.
 
-When writing recommendations, consider the [SMART framework](/handbook/security/critical-projects/#smart-and-not-an-okr) and the 4As:
+When writing recommendations, use the [SMART framework](/handbook/security/critical-projects/#smart-and-not-an-okr) and the 4As:
 
-1. Appropriate – Relevant to the problem, context, and stakeholders; addresses the real issue at hand.
-1. Actionable – Clearly states what needs to be done, by whom, and when.
-1. Achievable – Realistic given available resources, skills, and constraints.
-1. Agreed – Stakeholders buy into the recommendation, increasing the likelihood of ownership and follow-through.
+- Appropriate – Relevant to the problem, context, and stakeholders; addresses the real issue at hand.
+- Actionable – Clearly states what needs to be done, by whom, and when.
+- Achievable – Realistic given available resources, skills, and constraints.
+- Agreed – Stakeholders buy into the recommendation, increasing the likelihood of ownership and follow-through.
 
-Develop detailed recommendations/remediation plans following this structure:
+### Business Acknowledgement
+
+As mentioned abovce, getting stakeholder buy-in greatly increases the likelihood that the issue will be addressed. Tag the risk owner in the issue for acknowledgment and offer to create an issue in their project.
 
 ```markdown
 
-## Remediation Plan
+### Remediation Plan
 
 ### Immediate Actions (if applicable for Critical/High risks)
 
@@ -197,6 +200,17 @@ Develop detailed recommendations/remediation plans following this structure:
 | 2 | [Activity] | [Owner] | [Date] | [Status] |
 
 ```
+
+### Security Acknowledgment
+
+Security will validate that the following is in place:
+
+- Treatment plan or risk acceptance
+- Due date for follow-up/remediation testing
+- Required labels
+- Monitoring in place
+
+### Monitoring
 
 ### Recommendation Quality and Escalation
 
@@ -245,6 +259,10 @@ Policy: All recommendation issues must have required labels for metrics and repo
 - Trigger: Required label is missing from issue
 - Action: Add `missing-label` label and tag assignee for action
 - Exceptions: Issues in backlog are ignored
+
+### Remediation and Closure
+
+Most teams perform testing after a control is deployed. Leverage this documentation if possible and ensure completeness and accuracy of remediation evidence.
 
 ## References
 
