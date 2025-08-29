@@ -69,7 +69,7 @@ The Total Rewards team will inform BUPA of leaves on a monthly basis.
 If you have any questions on the plan, help enrolling on BUPA's portal, have any other questions comparing your current plan with BUPA's offerings - you can reach out to BUPA for direct plan support at *1300-662-074* or utilize their virtual chat support on the portal for basic questions.
 
 Additionally, please feel free to reach out to our consultants, WTW, for direct support and assistance on any enrollment, plan, or questions you may have with the medical plan.
-Please email *paul.dervan@wtwco.com* and cc' *total-rewards@gitlab.com*
+Please email *fred.mills@wtwco.com* and cc' *total-rewards@gitlab.com*
 
 ### Superannuation
 
@@ -660,4 +660,4 @@ GitLab's KiwiSaver contributions will be 3% on top of base salary. Team members 
 
 ### Life Insurance
 
-GitLab does not plan at this time to offer Life Insurance benefits because New Zealanders can access [government payments and services](https://www.workandincome.govt.nz/providers/health-and-disability-practitioners/health-and-disability-related-benefits.html) to help if they get ill, injured or have a disability.
+GitLab does not plan at this time to offer Life Insurance benefits because New Zealanders can access [government payments and services](https://www.workandincome.govt.nz/providers/health-and-disability/helping-people-into-work/index.html) to help if they get ill, injured or have a disability.
