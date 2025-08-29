@@ -83,7 +83,6 @@ Please find pages for potential and active applicants below.
 - [Recruiter Playbook](https://docs.google.com/document/d/17T9HUZTFPVz2-UqISHUQIM1jWbtvLPHaWSdN1_yZyPc/edit?tab=t.0#heading=h.q80b354hqvvz) - A comprehensive guide for recruiters on talent acquisition processes and best practices
 - [How to open headcount on R&D](/handbook/engineering/hiring/#hiring-practices)
 
-
 ## Talent Acquisition Programs
 
 ### Referrals
