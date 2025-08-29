@@ -6,36 +6,6 @@ When evaluating security issues or MRs, it can be useful to have a way to reprod
 
 ## How to setup a local GDK environment 
 
-## Local setup for Duo (LSP and AI Gateway with VS Code)
-
-The following sequence illustrates how an IDE extension authenticates with the GitLab instance and later Duo Workflow Service.
-
-```mermaid
-sequenceDiagram
-    participant ext as Editor Extension
-    participant lsp as GitLab Language Server
-    participant sm as GitLab
-    participant aigw as AI Gateway (GitLab-hosted)
-    participant dws as Duo Workflow Service (GitLab-hosted)
-
-    ext-->>lsp: Send workspace configuration
-    par Fetch Personal Access Token info
-        lsp->>+sm: GET /api/v4/personal_access_tokens/self
-        sm->>-lsp: 200 OK {...}
-    and Fetch OAuth token info
-        lsp->>+sm: GET /oauth/token/info
-        sm->>-lsp: 200 OK {...}
-        Note right of lsp: Store OAuth access token until just before expiry
-    end
-
-    loop Every ~120 minutes
-        lsp->>+sm: GET /api/v4/ai/duo_workflows/direct_access
-        sm->>+dws: Send GenerateToken request (gRPC)
-        Note right of dws: duo_workflow_service/server.py generates a signed JWT through the Cloud Connector library code.
-        dws->>-sm: ServiceResponse.success
-        sm->>-lsp: 200 OK {...}
-        Note right of lsp:  Store direct access details for Duo Workflow Service for ~120 minutes
-    end
 1. Request a license using [this form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) to `Request a team member license` with Ultimate and at least 100 seats (this would avoid removing the ~50 users allready added to the gdk at install)
 1. If you plan to replace an existing local install of a GDK or do the setup for [geo](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/howto/geo.md), first run in the existing gdk folder `gdk kill`. This will stop the processes and release the ports used by different services.
 1. General information about the gdk install steops can be found at [gitlab-development-kit](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/_index.md)
@@ -94,6 +64,36 @@ Once the install is done you can confirm it is working by looking into `http://<
 1. Gitlab Agent should be added on left tool bar
 
 ## Link the VS Code Duo extension to Language Server
+
+The following sequence illustrates how an IDE extension authenticates with the GitLab instance and later Duo Workflow Service.
+
+```mermaid
+sequenceDiagram
+    participant ext as Editor Extension
+    participant lsp as GitLab Language Server
+    participant sm as GitLab
+    participant aigw as AI Gateway (GitLab-hosted)
+    participant dws as Duo Workflow Service (GitLab-hosted)
+
+    ext-->>lsp: Send workspace configuration
+    par Fetch Personal Access Token info
+        lsp->>+sm: GET /api/v4/personal_access_tokens/self
+        sm->>-lsp: 200 OK {...}
+    and Fetch OAuth token info
+        lsp->>+sm: GET /oauth/token/info
+        sm->>-lsp: 200 OK {...}
+        Note right of lsp: Store OAuth access token until just before expiry
+    end
+
+    loop Every ~120 minutes
+        lsp->>+sm: GET /api/v4/ai/duo_workflows/direct_access
+        sm->>+dws: Send GenerateToken request (gRPC)
+        Note right of dws: duo_workflow_service/server.py generates a signed JWT through the Cloud Connector library code.
+        dws->>-sm: ServiceResponse.success
+        sm->>-lsp: 200 OK {...}
+        Note right of lsp:  Store direct access details for Duo Workflow Service for ~120 minutes
+    end
+```
 
 Note: these steps are an expansion from the [existing steps in documentation](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp/-/blob/main/README.md#connect-to-ls-in-the-vs-code-extension).
 
