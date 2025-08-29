@@ -73,6 +73,7 @@ The Learning & Development team has a number of resources to help team members l
 1. Slack: `#learninganddevelopment`
 1. Email Us: `learning@gitlab.com`
 
+
 ### Work With Us
 
 The [work with us](/handbook/people-group/learning-and-development/work-with-us/) page outlines issue templates and processes that are managed on our [Learning and Development issue board](https://gitlab.com/gitlab-com/people-group/learning-and-development/-/issues). We review and classify requests based on the scalability and possible organizational impact. Learning solutions that can be applied and used company-wide take priority. Our process includes:
@@ -84,6 +85,10 @@ The [work with us](/handbook/people-group/learning-and-development/work-with-us/
 - Assess dates of delivery with the course schedule and forecast a future date
 
 ## How we work
+
+### GitLab Product Training
+
+For in depth GitLab product training, check out the [Get Started with GitLab](https://university.gitlab.com/pages/getting-started) resources on GitLab University, and take a look at the various certifications available, which are freely accessibly for GitLab Team Members. The Talent Development team do not create learning content for product training. If you have any queries or requests for product training, please get in touch with the digital success team in the #digital-success Slack channel
 
 ### Tools
 
