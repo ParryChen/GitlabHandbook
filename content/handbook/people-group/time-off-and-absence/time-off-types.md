@@ -10,20 +10,21 @@ description:
 ### Overview
 
 GitLab offers a Flexible PTO policy that empowers team members to take the time they need while ensuring business continuity. This policy reflects our values of transparency, collaboration, and our GitLab's overall Philosophy to Time Away from Work.
-   - Our Flexible PTO policy means that as long as you have coordinated with your manager about your planned time off and made a coverage plan, you are free to take PTO.
-   - GitLab does not set a specific limit on the amount of PTO a team member can take per year. However, for time off exceeding 25 consecutive calendar days (including weekends and holidays), special permission is required from your Manager, People Business Partner, and the Absence Management Team at leaves@gitlab.com.
-   - All team members are encouraged to take adequate time off to recharge.
-   - Team members are not allowed to substitute PTO for sick time. If taking time off for medical needs or sick time, whether physical or mental-health-related, please follow our Sick Time Policy.
-   - We strongly recommend taking at least two consecutive weeks of time off and at minimum 25 days total throughout the year.
+
+- Our Flexible PTO policy means that as long as you have coordinated with your manager about your planned time off and made a coverage plan, you are free to take PTO.
+- GitLab does not set a specific limit on the amount of PTO a team member can take per year. However, for time off exceeding 25 consecutive calendar days (including weekends and holidays), special permission is required from your Manager, People Business Partner, and the Absence Management Team at leaves@gitlab.com.
+- All team members are encouraged to take adequate time off to recharge.
+- Team members are not allowed to substitute PTO for sick time. If taking time off for medical needs or sick time, whether physical or mental-health-related, please follow our Sick Time Policy.
+- We strongly recommend taking at least two consecutive weeks of time off and at minimum 25 days total throughout the year.
 
 ### PTO Protocols (Planning and Coordination)
 
-   - Discuss planned time off with your manager first and provide as much notice as possible, but at least twice as many days as your planned time off (e.g., 6 business days notice for 3 days off).
-   - Coordinate with your team and stakeholders, especially during popular holiday periods.
-   - Managers will evaluate PTO requests against team deliverables and business needs.
-      - If a manager needs to request changes to your PTO plans, they will do so within 48 hours and specify which goal or result may be impacted.
-      - If no compromise can be reached, escalate to your manager's manager.
-   - Some departments have specific windows when team presence is critical - check your department handbook page if applicable.
+- Discuss planned time off with your manager first and provide as much notice as possible, but at least twice as many days as your planned time off (e.g., 6 business days notice for 3 days off).
+- Coordinate with your team and stakeholders, especially during popular holiday periods.
+- Managers will evaluate PTO requests against team deliverables and business needs.
+   - If a manager needs to request changes to your PTO plans, they will do so within 48 hours and specify which goal or result may be impacted.
+   - If no compromise can be reached, escalate to your manager's manager.
+- Some departments have specific windows when team presence is critical - check your department handbook page if applicable.
 
 ### How to Enter PTO in Workday
 
@@ -75,8 +76,8 @@ For a general list of public holidays by country, follow these steps:
 <summary>Frequently Asked Public Holiday Questions</summary>
 
 ***Help! I’m receiving an error message, what does this mean?***
-   - All team members will see public holiday balance accrual in Workday. If you encounter an error when trying to submit a Public Holiday it is likely because you have met that limit. If you’d still like to have that day off, please utilize GitLab’s Flexible PTO policy.
-   - Public Holidays will be listed in Workday with a length of 1 day. You cannot take partial public holidays.
+- All team members will see public holiday balance accrual in Workday. If you encounter an error when trying to submit a Public Holiday it is likely because you have met that limit. If you’d still like to have that day off, please utilize GitLab’s Flexible PTO policy.
+- Public Holidays will be listed in Workday with a length of 1 day. You cannot take partial public holidays.
 
 ***I still have questions related to public holidays and/or how to categorize my time off, who can I ask?*** Please submit your question to the People Operations team via HelpLab. 
 
@@ -101,10 +102,10 @@ Bereavement leave at GitLab falls under our Flexible PTO framework, allowing tea
 <<details markdown="1">
 <summary>Key Principles</summary>
 
-   - **Flexible Duration**: There is no set limit on bereavement days. We recognize that grief is unique to each person and situation. You can take bereavement continuously or intermittently.
-   - **Inclusive Approach**: We don't restrict or tier leave based on relationship to the deceased. This includes loss of pregnancy (birthing and non-birthing parents), family members, friends, colleagues, and pets.
-   - **Manager Coordination**: As with all time off at GitLab, team members should coordinate with their manager about their needs and coverage plans.
-   - **Confidentiality**: Details shared about a loss will be treated with strict confidentiality and respect.
+- **Flexible Duration**: There is no set limit on bereavement days. We recognize that grief is unique to each person and situation. You can take bereavement continuously or intermittently.
+- **Inclusive Approach**: We don't restrict or tier leave based on relationship to the deceased. This includes loss of pregnancy (birthing and non-birthing parents), family members, friends, colleagues, and pets.
+- **Manager Coordination**: As with all time off at GitLab, team members should coordinate with their manager about their needs and coverage plans.
+- **Confidentiality**: Details shared about a loss will be treated with strict confidentiality and respect.
 
 </details>
 
@@ -126,9 +127,9 @@ At GitLab, we trust our team members. We do not require documentation or proof o
 <<details markdown="1">
 <summary>Pay and Benefits</summary>
 
-   - **Compensation**: Team members receive 100% of their weekly wages during bereavement leave
-   - **Benefits Continuation**: GitLab maintains your access to group benefits during leave, subject to benefit plan terms and local legislation
-   - **Health Insurance**: Coverage continues on the same terms as active employment, with team members responsible for their premium contributions.
+- **Compensation**: Team members receive 100% of their weekly wages during bereavement leave
+- **Benefits Continuation**: GitLab maintains your access to group benefits during leave, subject to benefit plan terms and local legislation
+- **Health Insurance**: Coverage continues on the same terms as active employment, with team members responsible for their premium contributions.
 
 </details>
 
@@ -150,10 +151,10 @@ Bereavement leave may run concurrently with or be supplemented by other job-prot
 <summary>Support Resources</summary>
 
 GitLab provides several resources to support team members experiencing grief:
-   - **Mental Health Benefits**: Access counseling services through our benefits provider, [Modern Health](/handbook/total-rewards/benefits/modern-health/)
-   - **Employee Assistance Program (EAP)**: Review your location's benefits for additional support services and resources that might be offered
-   - **Life Insurance Support**: Review your location's resources for support that might be offered
-   - **Peer Support**: Optional connection with other team members who have experienced similar losses
+- **Mental Health Benefits**: Access counseling services through our benefits provider, [Modern Health](/handbook/total-rewards/benefits/modern-health/)
+- **Employee Assistance Program (EAP)**: Review your location's benefits for additional support services and resources that might be offered
+- **Life Insurance Support**: Review your location's resources for support that might be offered
+- **Peer Support**: Optional connection with other team members who have experienced similar losses
 
 </details>
 
