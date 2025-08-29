@@ -27,7 +27,6 @@ Further details can be found in the [job family description](/job-families/secur
 | | |
 |---|---|
 |Daryn Wilkinson|[Manager, Security Engineering](/job-families/security/security-logging/)|
-|Dan Peric|[Senior Security Engineer](/job-families/security/security-logging/)|
 |Hiroki Suezawa|[Senior Security Engineer](/job-families/security/security-logging/)|
 |Cathy Song|[Senior Security Engineer](/job-families/security/security-logging/)|
 
