@@ -40,8 +40,6 @@ We strive to be as transparent as possible, but these sections are only availabl
 - [Triad Process](/handbook/hiring/)
 - [Quarterly Updates](https://internal.gitlab.com/handbook/people-group/talent-acquisition/quarterly-updates/) (*Internal only*)
 
-
-
 <details>
 <summary>Shared Definitions</summary>
 
@@ -81,6 +79,7 @@ Please find pages for potential and active applicants below.
 - [How to Complete a Contract - CES Process](/handbook/hiring/)
 
 ### Recruiter Processes
+
 - [Recruiter Playbook](https://docs.google.com/document/d/17T9HUZTFPVz2-UqISHUQIM1jWbtvLPHaWSdN1_yZyPc/edit?tab=t.0#heading=h.q80b354hqvvz) - A comprehensive guide for recruiters on talent acquisition processes and best practices
 - [How to open headcount on R&D](/handbook/engineering/hiring/#hiring-practices)
 
