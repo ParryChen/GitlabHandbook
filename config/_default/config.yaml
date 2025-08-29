@@ -40,6 +40,7 @@ params:
     sidebar_menu_truncate: 120
     navbar_logo: true
     footer_about_disable: true
+    showLightDarkModeMenu: true
   copyright: "GitLab"
   privacy_policy: https://about.gitlab.com/privacy/
   links:
@@ -102,7 +103,6 @@ markup:
     renderer:
       unsafe: true
   highlight:
-    style: tango
     tabWidth: 2
   tableOfContents:
     startLevel: 2
