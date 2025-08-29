@@ -99,10 +99,10 @@ In line with our value of transparency, communicate broadly when you will be awa
 
 - Document your knowledge and share it with others to help prevent [Key-person-risk](https://dynamicbusiness.com/locked/managing-key-person-risk.html). This is especially true for “subject matter experts” or SME, people with specialized knowledge of a project, tool, or subject.
 - Create and share a Google Doc listing all important projects/customer interactions with relevant details:
-   - Assign a covering team member for each project/customer.
-   - Specify which calls/meetings require attendance during your absence.
-   - Highlight high-priority topics and relevant issues.
-   - Include a section for comments by covering team members.
+  - Assign a covering team member for each project/customer.
+  - Specify which calls/meetings require attendance during your absence.
+  - Highlight high-priority topics and relevant issues.
+  - Include a section for comments by covering team members.
 
 </details>
 
@@ -142,6 +142,7 @@ Unplanned time away encompasses various situations that require immediate or une
 If an unexpected emergency occurs please contact your manager via Slack or email as soon as possible if you will be unavailable or unable to work. This will allow your manager to confirm your safety and reassign any critical work during your absence. Please make sure you’ve added at least one emergency contact in Workday. We will only contact your emergency contact if we are unable to reach you via Slack, email or phone.
 
 After notifying your manager, and as soon as reasonably practicable, please ensure you have:
+
 1. Entered your time off in Workday. If you aren’t sure how to classify your time-off within Workday (i.e. Out Sick, Bereavement, Emergency Leave), please reach out to the Absence Management team.
 1. Update your Slack and Google Calendar. If you have the Time Off by Deel integration this should occur automatically after entering your time into Workday. Note: the OOO event will not auto-decline your meetings.
 1. Set an out-of-office automated Gmail response including your away dates and identify someone to contact in your absence.
@@ -161,6 +162,7 @@ Please click on each of the time-off types listed below for more information.
 <summary>Manager Responsibilities</summary>
 
 If a team member has contacted you with an unexpected or emergency situation, you should:
+
 1. Confirm their safety and offer support
 1. Develop communication strategy with the team member
 1. Reassign or develop a coverage plan for the team member’s work as appropriate
@@ -196,12 +198,12 @@ Google Calendar Sync: Time away entries flow into Time Off by Deel and sync with
 <summary>Time Off by Deel Features</summary>
 
 - **Automatic Status Updates**: Sets OOO status in Slack and activates "Do Not Disturb" settings (requires individual permission setup).
-    - Important: This will **not** auto-decline all meetings on your Google Calendar.
+  - Important: This will **not** auto-decline all meetings on your Google Calendar.
 - **Roles and Task Handoffs**: Assign responsibilities to co-workers during absence. Accepted roles appear in Slack away messages.
-    - Important: Request permission before assigning a #channel to a role to avoid creating excessive notifications.
+  - Important: Request permission before assigning a #channel to a role to avoid creating excessive notifications.
 - **Monthly PTO Reminders**: Optional subscription to monthly prompts encouraging you to plan time off.
-   - Sent on the first working day of each month.
-   - To manage subscription: Go to Time Off by Deel app in Slack → Home tab → Notifications dropdown → Subscribe/Unsubscribe.
+  - Sent on the first working day of each month.
+  - To manage subscription: Go to Time Off by Deel app in Slack → Home tab → Notifications dropdown → Subscribe/Unsubscribe.
 - **Note**: Time Off by Deel syncs with Workday, Slack, and Time Off by Deel but it **does not** sync with GitLab.com. For absences over 48 hours, update your GitLab.com status with your out of office dates by clicking on your profile picture and selecting "Edit Status" (e.g., 'OOO Back on 2025-04-28'). This status is publicly accessible and helps you get skipped by [reviewer roulette](https://docs.gitlab.com/development/code_review/#reviewer-roulette).
 
 </details>
@@ -210,6 +212,7 @@ Google Calendar Sync: Time away entries flow into Time Off by Deel and sync with
 <summary>Checking Team Availability</summary>
 
 To see who is out of office:
+
 1. Open Time Off by Deel in Slack
 1. Select "Who's Out?" from the Home section dropdown
 1. Click "new search" to view absences by #channel, @usergroup, or @username

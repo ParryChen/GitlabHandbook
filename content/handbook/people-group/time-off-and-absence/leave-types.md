@@ -17,7 +17,7 @@ GitLab provides 16 weeks of paid Parental Leave, which must be used prior to the
 - You may take your Parental Leave all at once or split it into up to three segments.
 - When calculating leave dates, GitLab uses a 1/7 formula (1 week = 7 days), meaning if you return on a Monday, your leave ends on Sunday.
 - GitLab’s Parental Leave includes public holidays and scheduled Family and Friends Days that occur during your leave.
-    - **Note:** Some countries allow rollover of public holidays that occurred during Parental Leave. If eligible and you want to use them to extend your time away, enter these as "Public Holiday" in Workday with a note: "rolling over holidays which occurred while on parental leave." 
+  - **Note:** Some countries allow rollover of public holidays that occurred during Parental Leave. If eligible and you want to use them to extend your time away, enter these as "Public Holiday" in Workday with a note: "rolling over holidays which occurred while on parental leave." 
 
 ### Supplement with Paid Time Off
 
@@ -45,6 +45,7 @@ You may not extend paid parental leave through the use of Paid Caregiver Sick Le
 Eligible team members will receive 100% of their weekly wages through the GitLab Paid Parental Leave. If you live in a country or US state where a statutory benefit is available, you will be *required* to apply for statutory leave pay (if eligible), and GitLab will supplement your pay to equal 100% of your weekly wages. You will not receive more than 100% of your wages with statutory leave and Parental Leave combined.
 
 ***FAQ: I’m in a Sales role and receive commission. How is that impacted while on Parental Leave?***
+
 - For information about attainment, quota, or commissions while on parental leave, [this policy](https://internal.gitlab.com/handbook/sales/sales-commission/#leave-of-absences) found in the internal handbook may help. If this doesn't answer your questions or you have specific questions about your scenario, please submit a HelpLab ticket to the sales commission team directly, as they administer the Sales Incentives policies that apply for commission eligible team members on LOA.
 
 ### Returning to Work
@@ -58,13 +59,14 @@ About a week before your expected return, the Absence Management team will send 
 Returning to work after parental leave can be challenging as you balance new family responsibilities while reintegrating into a workplace that has evolved during your absence.
 
 To support this transition, GitLab offers team members the option to return at 50% capacity. This program is not tracked in Workday and does not require the Absence Management team’s review or approval. To utilize this benefit:
+
 - Discuss with your manager before starting leave or a few weeks prior to returning
 - Work together to determine a schedule that works for both you and your team
 - The standard guideline is two to four weeks at reduced capacity, though this can be adjusted based on individual needs
 - The 50% figure is flexible, and doesn’t always have to equate to working hours. Some options to consider would be:
-   - Adjusting the workload so you’re slowly ramping back up to a full plate - this won’t look the same for everyone - some team members may prefer to ramp up more quickly
-   - Adjust the working days/hours so instead of working 5-8hrs days it could be 4-10hrs, or you work really early in the morning/late in the evening
-   - Slowly increase the number of working days each week (i.e. 2 days the first week, 3 days the second, etc.)
+  - Adjusting the workload so you’re slowly ramping back up to a full plate - this won’t look the same for everyone - some team members may prefer to ramp up more quickly
+  - Adjust the working days/hours so instead of working 5-8hrs days it could be 4-10hrs, or you work really early in the morning/late in the evening
+  - Slowly increase the number of working days each week (i.e. 2 days the first week, 3 days the second, etc.)
 
 This transition period gives you space to adjust to your new normal without the pressure of a full workload, allowing time to resolve any unexpected childcare challenges or other family adjustments.
 
@@ -86,10 +88,13 @@ Please note that GitLab also has an [Incident Response Plan](/handbook/people-gr
 We realize that advance notice may not always be possible in these circumstances. You should notify your manager as soon as you're able and enter dates in Workday when you can.
 
 1. Notify Your Manager: Inform your manager about your need for emergency leave as soon as possible. You only need to share details you're comfortable discussing. You can also work directly with the Absence Management team if you prefer (email leaves@gitlab.com).
+
 - More information about Communicating Unplanned Time Away found here!
+
 1. Document in Workday: Enter your emergency leave request through the Workday app or Slack integration:
-   - Select the day(s) you need > Click "Leaves" > Click "Emergency Leave" > *Optional*: add a comment > Click "Submit"
-   - The Absence Management team will receive notification and contact you within 48 hours to confirm dates and provide additional information.
+
+- Select the day(s) you need > Click "Leaves" > Click "Emergency Leave" > *Optional*: add a comment > Click "Submit"
+- The Absence Management team will receive notification and contact you within 48 hours to confirm dates and provide additional information.
 
 </details>
 

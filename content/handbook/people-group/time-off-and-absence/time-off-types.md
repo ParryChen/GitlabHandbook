@@ -22,8 +22,8 @@ GitLab offers a Flexible PTO policy that empowers team members to take the time 
 - Discuss planned time off with your manager first and provide as much notice as possible, but at least twice as many days as your planned time off (e.g., 6 business days notice for 3 days off).
 - Coordinate with your team and stakeholders, especially during popular holiday periods.
 - Managers will evaluate PTO requests against team deliverables and business needs.
-   - If a manager needs to request changes to your PTO plans, they will do so within 48 hours and specify which goal or result may be impacted.
-   - If no compromise can be reached, escalate to your manager's manager.
+  - If a manager needs to request changes to your PTO plans, they will do so within 48 hours and specify which goal or result may be impacted.
+  - If no compromise can be reached, escalate to your manager's manager.
 - Some departments have specific windows when team presence is critical - check your department handbook page if applicable.
 
 ### How to Enter PTO in Workday
@@ -55,6 +55,7 @@ We encourage all team members to take time off for public holidays observed in t
 <summary>General List of Public Holidays</summary>
 
 For a general list of public holidays by country, follow these steps:
+
 1. Go to the [timeanddate.com](https://www.timeanddate.com/date/)
 1. Select ‘Holidays Worldwide’ from the Calendar dropdown menu.
 1. Select your country of residence
@@ -76,6 +77,7 @@ For a general list of public holidays by country, follow these steps:
 <summary>Frequently Asked Public Holiday Questions</summary>
 
 ***Help! I’m receiving an error message, what does this mean?***
+
 - All team members will see public holiday balance accrual in Workday. If you encounter an error when trying to submit a Public Holiday it is likely because you have met that limit. If you’d still like to have that day off, please utilize GitLab’s Flexible PTO policy.
 - Public Holidays will be listed in Workday with a length of 1 day. You cannot take partial public holidays.
 
@@ -85,9 +87,7 @@ For a general list of public holidays by country, follow these steps:
 
 ## Sick Time
 
-
 ## Caregiver Sick Time
-
 
 ## Bereavement
 
@@ -113,6 +113,7 @@ Bereavement leave at GitLab falls under our Flexible PTO framework, allowing tea
 <summary>Request Process</summary>
 
 We realize that advance notice may not always be possible in these circumstances. You should notify your manager as soon as you're able and enter dates in Workday when you can.
+
 1. **Notify Your Manager**: Inform your manager about your need for bereavement leave as soon as possible. You only need to share details you're comfortable discussing. You can also work directly with the Absence Management team if you prefer (email leaves@gitlab.com).
 1. **Document in Workday**: Enter your bereavement leave request through the Workday app or Slack integration:
       - Select the day(s) you need > Click "Time-Off" > Click "Bereavement" > *Optional*: add a comment > Click "Submit"
@@ -151,6 +152,7 @@ Bereavement leave may run concurrently with or be supplemented by other job-prot
 <summary>Support Resources</summary>
 
 GitLab provides several resources to support team members experiencing grief:
+
 - **Mental Health Benefits**: Access counseling services through our benefits provider, [Modern Health](/handbook/total-rewards/benefits/modern-health/)
 - **Employee Assistance Program (EAP)**: Review your location's benefits for additional support services and resources that might be offered
 - **Life Insurance Support**: Review your location's resources for support that might be offered
@@ -160,8 +162,6 @@ GitLab provides several resources to support team members experiencing grief:
 
 ## Volunteer
 
-
 ## Jury Duty
-
 
 ## Time Off in Lieu
