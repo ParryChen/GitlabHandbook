@@ -507,7 +507,7 @@ process.*
 
 ## GitLab Process
 
-The Interlock process has moved to GitLab epics within the `gitlab-org/` group, starting with planning quarter FY27-Q1. During the remainder of FY26, the team will participate in continous planning. Our goal is to deliver a 5 quarter roadmap that is in alignmnt with industry wide trends and maturing SaaS companes similar to GitLab. 
+The Interlock process has moved to GitLab epics within the `gitlab-org/` group, starting with planning quarter FY27-Q1. During the remainder of FY26, the team will participate in continuous planning. Our goal is to deliver a 5 quarter roadmap that is in alignmnt with industry wide trends and maturing SaaS companes similar to GitLab. 
 
 Generally, where implementation work can be public, use an [internal note](https://docs.gitlab.com/user/discussions/#add-an-internal-note) to make notes or discuss any sensitive information. Examples include, but are not limited to, customer names, ARR impact, and other business details that shouldn't be publicly visible.
 
@@ -528,13 +528,13 @@ R&D Interlock items need to be directly tied back to our investment themes. Each
 Interlock items should encompass 70% of your teams capacity at maximum. We do not encourage any higher do to shifting business needs, resourcing, and capacity challenges that may take additional bandwith to complete R&D priorities; you want to ensure your team has clearance to deliver.
 
 3. **Keep commitment top of mind**
-When your team commits to an interlock item; this means your team is willing to priortize this work and depriortize other intiatives. 
+When your team commits to an interlock item; this means your team is willing to prioritize this work and deprioritize other initiatives. 
 
 4. **Cross-functional priority alignment**
-If you interlock with another team on their product and/or delivery - you are commiting to driving your responsibilites forward and depriortizing other work to meet GitLab business goals. 
+If you interlock with another team on their product and/or delivery - you are committed to driving your responsibilities forward and deprioritizing other work to meet GitLab business goals. 
 
 5. **Plan Early**
-As we start a continous planning process it is critical to start working with teams as early as possible. Plan a sync call in the middle of interlock planning to create a placeholder for applicable stakeholders to ensure dedicated time for alignment. 
+As we start a continuous planning process it is critical to start working with teams as early as possible. Plan a sync call in the middle of interlock planning to create a placeholder for applicable stakeholders to ensure dedicated time for alignment. 
 
 ### GitLab's Product Roadmap R&D Interlock Process
 
