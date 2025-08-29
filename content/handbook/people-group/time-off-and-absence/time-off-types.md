@@ -162,6 +162,73 @@ GitLab provides several resources to support team members experiencing grief:
 
 ## Volunteer
 
+### Overview 
+
+GitLab encourages team members to volunteer within their community to take care of others. Volunteer time-off at GitLab falls under our Flexible PTO framework, allowing team members to take time off to support causes that matter to you and your personal commitment to GitLab’s values such as diversity, inclusion and belonging.
+
+<<details markdown="1">
+<summary>Request Process</summary>
+
+1. **Notify Your Manager**: Discuss and coordinate time-off with your manager in alignment with our Flexible PTO policy, providing as much notice as possible, but at least twice as many days as your planned time off (e.g., 6 business days notice for 3 days off).
+1. **Document in Workday**: You can enter Volunteer time directly into the Workday app, or through the Workday Slack integration.
+      - Select the day(s) you need to take > Click “Time-Off” > Click “Volunteer” > Optional: add a comment > Click “Submit”
+1. **Create a Coverage Plan**: Arrange appropriate coverage for your responsibilities, set expectations around communication during your absence, plan for your return to work.
+
+</details>
+
+### Discover GitLab’s Volunteering Opportunities with GiveLab
+
+GiveLab is GitLab’s Team Member Volunteer Program! Read more about how to get involved [here](/handbook/people-group/givelab-volunteer-initiatives/). 
+
 ## Jury Duty
 
-## Time Off in Lieu
+*This policy outlines GitLab's approach to jury duty and witness testimony leave. In locations where statutory laws mandate specific provisions, those legal requirements will supersede this policy.*
+
+### Overview
+
+GitLab will provide leave for any active team member who is summoned for jury duty or subpoenaed as a witness to attend a legal proceeding and who must take time off of work because of it, provided the team member gives reasonable notice to the company of the requirement to appear in court and as required by applicable law.
+
+<<details markdown="1">
+<summary>Eligibility & Entitlement</summary>
+
+This benefit is available to all team members on their first day of work.
+
+Team members on an authorized Leave for Jury Duty and/or Witness Testimony are eligible to pay for up to the equivalent of 25 full working days of such leave, unless otherwise provided by applicable law. Pay for this leave is not available for days when the employee otherwise would not be required to work, regardless of whether court is in session. Jury Duty and Witness Pay is paid at the eligible employee’s usual rate of pay based on a regularly scheduled workday.
+
+</details>
+
+<<details markdown="1">
+<summary>Request Process</summary>
+
+1. **Notify Your Manager**: Inform your manager as soon as you receive a jury duty summons. Discuss the potential duration and impact on your work responsibilities.
+1. **Document in Workday**: You can enter Jury Duty directly into the Workday app, or through the Workday Slack integration.
+      - Select the day(s) you need to take > Click “Time-Off” > Click “Jury Duty” > Optional: add a comment > Click “Submit”
+1. **Documentation**: Attach a copy of the “jury duty summons” to your entry, or email it to leaves@gitlab.com
+1. **Create a Coverage Plan**: Arrange appropriate coverage for your responsibilities, set expectations around communication during your absence, plan for your return to work
+
+We realize in some cases a 30-day notice period may not be possible. In these situations, you should notify your manager as soon as possible and enter the dates in Workday when you can. Please note that for audit and compliance purposes, all team members are required to use Workday as the single source of truth to accurately track and communicate all time off.
+
+</details>
+
+<<details markdown="1">
+<summary>Required Documentation</summary>
+
+A team member who has been summoned for jury duty or subpoenaed as a witness is required to advise their supervisor of the summons or subpoena as soon as is practical after receiving it and to provide the supervisor with a copy of the summons or subpoena. No Jury Duty Leave of Absence will be authorized until a copy of the jury summons or witness testimony is submitted.
+
+</details>
+
+<<details markdown="1">
+<summary>Pay while on Jury Duty</summary>
+
+Eligible team members will receive 100% of their weekly wages through the GitLab Paid Leave for Jury Duty and/or Witness Testimony.
+
+GitLab will continue to pay team member’s salaries in full unless the absence for jury duty exceeds 25 working days. If the absence exceeds 25 working days, the Absence Management will review the case and follow-up with team members on an individual basis.
+
+</details>
+
+<<details markdown="1">
+<summary>Coordination with other Leaves</summary>
+
+Jury Duty and/or Witness Testimony leave will run concurrently with or be supplemented by other forms of job-protected or income-replacement leave, depending on eligibility as required by law where applicable.
+
+</details>
