@@ -7,13 +7,13 @@ description: The R&D PMO is a team of Technical Program Managers working across 
 
 #### Vision
 
-The GitLab R&D PMO envisions a future where enterprise-grade program management enables GitLab to be the first choice DevSecOps platform for any company that delivers software.
+The GitLab R&D PMO delivers enterprise-grade program management to enable GitLab to be the first choice DevSecOps platform for any company that delivers software.
 
 #### Mission
 
 The R&D Program Management Organization accelerates GitLab's strategic goals by driving successful delivery, proactively managing risks, and ensuring cross-functional alignment.
 
-We accomplish this through proven approaches that enable customer value and drive GitLab's growth toward becoming a generational company with $2B in revenue.
+We accomplish this through proven program management approaches that enable customer value and drive GitLab's growth toward becoming a generational company with $2B in revenue.
 
 #### Values
 
