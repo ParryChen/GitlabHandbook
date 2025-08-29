@@ -35,11 +35,13 @@ The Marketo sync for events using the `Internal GitLab Template` template has be
 |   First Name     |   Update if target is empty     |
 |   Last Name     |   Update if target is empty     |
 | Email Address| Always update |
-|||
-|||
-|||
-|||
-|||
+|Country/Region|Always update|
+|State (US)| Update if target is empty|
+|State (AU)|Update if target is empty|
+|Province | Update if target is empty| 
+|Job Title| Update if target is empty|
+|Company Name| Update if target is empty|
+|Work phone number|Update if target is empty|
 |||
 |||
 |||
