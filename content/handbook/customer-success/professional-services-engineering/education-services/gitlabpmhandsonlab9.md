@@ -89,13 +89,13 @@ In this lab you'll configure a Scrum board and populate it with the same issues 
 
 1. Click **Create board**.
 
-   > We will now create three new lists for the board: a list with a **Status::Sprint Backlog** label, a list with a **Status::WIP** label, and a list with a **Status::QA** label.
+   > We will now create three new lists for the board: a list with a **Health::On Track** label, a list with a **Health::Needs Attention** label, and a list with a **Health::At Risk** label.
 
 1. In the top right corner, click **Create list**.
 
 1. Check that the **Label** radio button is selected in the Scope section of the list configuration pane.
 
-1. Open the **Value** drop-down, and select **Status::Sprint Backlog**.
+1. Open the **Value** drop-down, and select **Health::On Track**.
 
 1. Click **Add to board**.
 
@@ -111,7 +111,7 @@ In this lab you'll configure a Scrum board and populate it with the same issues 
 
 1. Check that the **Label** radio button is selected in the Scope section of the list configuration pane.
 
-1. Open the **Value** drop-down, and select **Status::QA**.
+1. Open the **Value** drop-down, and select **Health::At Risk**.
 
 1. Refresh the browser page to force the 3 new lists to appear in the same order that you created them.
 
