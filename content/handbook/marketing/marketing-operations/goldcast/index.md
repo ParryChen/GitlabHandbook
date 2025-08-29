@@ -798,6 +798,8 @@ From the Producer view during an event, you'll find key controls organized into 
 - **Important**: In automatic redirection, the LIVE tag stays visible for 30 minutes after session ends - content shared during this time will be visible to audience and captured in recording
 - 15-minute countdown timer appears before session ends to help with timing
 
+[Goldcast Console](/images/marketing/marketing-operations/goldcast/goldcast_console.png)
+
 Note: Access more controls and settings by clicking your profile icon (or initials) in the top right corner of the Stage. This includes:
 
 - Role assignments and permissions
