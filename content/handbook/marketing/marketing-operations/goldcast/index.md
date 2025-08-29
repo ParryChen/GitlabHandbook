@@ -502,6 +502,9 @@ _Speaker and Staff Management_
 - Invitations: Automatically sends invite emails when adding speakers/staff (with custom Magic links) 
  Note: If the speaker has been added to Goldcast before, once you add an email address all other information will be autopopulated.
 - Profile Setup: Upload name, title, and photo
+
+![Goldcast speaker creation](images/marketing/marketing-operations/goldcast/goldcast_create_speaker.png)
+
 - Customization: Rename speakers tab and add descriptions
 
 _Design and Branding_
@@ -540,7 +543,7 @@ Within a Goldcast event, the menu arrangement differs in placement but carries m
 - **Analytics** - Data collection and performance metrics of your event (for analytics outside of your event, please use “Reports” tab on the left side)
 - **Edit Event** - Event configuration
 
-![Goldcast Event Tabs](/images/marketing/marketing-operations/goldcast/goldcast_eventtabs.png)
+![Goldcast Event Tabs](/images/marketing/marketing-operations/goldcast/goldcast_integration_formid.png)
 
 More about Goldcast Event Tabs [here](https://help.goldcast.io/en_US/virtual-events/16616311404315-getting-started-with-goldcast-setting-up-running-an-event). 
 
@@ -558,7 +561,7 @@ _Edit Event Menu (Event Dashboard)_
 - Manage [downloadable content](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#resources-12) and [Q&A](https://help.goldcast.io/en_US/program-agenda/16629312472987-setting-up-your-event-agenda#qa-13) tab 
 - Buffer video configuration
 
-![Goldcast Edit Event](images/marketing/marketing-operations/goldcast/goldcast_edit_event1.png)
+![Goldcast Edit Event1](/images/marketing/marketing-operations/goldcast/goldcast_edit_event1.png)
 
 ![Goldcast Edit Event2](/images/marketing/marketing-operations/goldcast/goldcast_edit_event2.png)
 
@@ -646,7 +649,7 @@ More about Magic Links [here](https://www.goldcast.io/blog-post/attendee-experie
 
 - If token sync fails, find FORM ID and EVENT ID in Integrations menu
 
-[Goldcast Marketo Integration Tab](/images/marketing/marketing-operations/goldcast/goldcast_integration_formid.png)
+![Goldcast Marketo Integration Tab](/images/marketing/marketing-operations/goldcast/goldcast_integration_formid.png)
 
 **Access Issues**
 
@@ -798,7 +801,7 @@ From the Producer view during an event, you'll find key controls organized into 
 - **Important**: In automatic redirection, the LIVE tag stays visible for 30 minutes after session ends - content shared during this time will be visible to audience and captured in recording
 - 15-minute countdown timer appears before session ends to help with timing
 
-[Goldcast Console](/images/marketing/marketing-operations/goldcast/goldcast_console.png)
+![Goldcast Console](/images/marketing/marketing-operations/goldcast/goldcast_console.png)
 
 Note: Access more controls and settings by clicking your profile icon (or initials) in the top right corner of the Stage. This includes:
 
