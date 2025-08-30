@@ -2,7 +2,7 @@
 title: X-Ray knowledge graph
 status: proposed
 creation-date: "2025-04-14"
-authors: [ "@jprovaznik" ]
+authors: [ "@jprovaznik", "@dgruzd", "@michaelangeloio", "@OmarQunsulGitlab" ]
 coaches: [ "@shekharpatnaik" ]
 dris: [ "@jordanjanes", "@mnohr" ]
 owning-stage: "~devops::create"
@@ -88,9 +88,9 @@ Indexer).
 
 Each repository will be stored in a separate [Kuzu graph database](https://kuzudb.com/). Kuzu is a
 file-embedded graph DB and each graph is stored in a separate file on disk.
-These graph DB files will be stored on nodes. On each node will run a GitLab
+These graph DB files will be stored on nodes. Each node will run the GitLab
 Knowledge Graph (GKG) service which will manage creation of these graphs
-(indexing) and accessing these graphs (querying). On each node will also run a
+(indexing) and accessing these graphs (querying). Each node will also run the
 Zoekt service which will act as a proxy between Rails and the GKG service.
 
 These services will run in separate containers within the same Kubernetes Pod.
@@ -126,8 +126,8 @@ flowchart TD
 
 The pod contains the following containers:
 
-- `zoekt-indexer` and `zoekt-webserver` act as lightweight
-  proxies handling authentication, node registration, and task orchestration
+- `zoekt-orchestrator` act as lightweight proxy handling authentication,
+  node registration, and task orchestration
 - `gkg-indexer` - long-running Rust service for Knowledge
   Graph indexing jobs via internal HTTP API
 - `gkg-webserver` - long-running Rust HTTP server for graph
@@ -285,8 +285,8 @@ the repository.
 Based on the evaluation in [issue #168](https://gitlab.com/gitlab-org/rust/knowledge-graph/-/issues/168),
 the team has decided to move away from FFI-based integration and adopt a dedicated
 process model. The GitLab Knowledge Graph (GKG) functionality will be encapsulated within its
-own long-running process and deployed as a "sidecar" container within the same
-Kubernetes pod as the Zoekt containers.
+own long-running processes and deployed as a "sidecar" containers within the same
+Kubernetes pod as the Zoekt container.
 
 The existing `gitlab-zoekt-indexer` service will evolve to act as a proxy
 responsible for JWT authentication, node registration, task management, and
@@ -319,7 +319,7 @@ sequenceDiagram
     participant GKG
     end
     G->>A: GET (periodic check for DBs to parse)
-    A-->>G: [{task_id: 1, task_type: 'index_repo', payload: {namespace_id: 123}}]
+    A-->>G: [{task_id: 1, task_type: 'index_repo', payload: {namespace_id: 123, repo_id: 100}}]
     G->>G: use gitaly to fetch repo 123
     G->>GKG: POST /api/index?repo_dir=/tmp/repo123&namespace_id=123
     GKG->>GKG: parse repository in the directory

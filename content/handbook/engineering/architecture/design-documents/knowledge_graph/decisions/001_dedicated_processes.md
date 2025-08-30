@@ -16,7 +16,7 @@ the Omnibus constraints no longer apply to the Knowledge Graph service.
 
 ## Problem
 
-The FFI approach presented several significant challenges:
+The FFI approach presented several challenges:
 
 1. **Querying Complexity**: Knowledge Graph querying requires additional query building,
    connection establishment, and result type mapping, making FFI integration complex
@@ -33,8 +33,8 @@ The FFI approach presented several significant challenges:
 
 Move away from FFI-based integration and adopt a dedicated process model where:
 
-- Knowledge Graph functionality is encapsulated within its own long-running processes
-- Services are deployed as "sidecar" containers within the same Kubernetes pod as Zoekt containers
+- Knowledge Graph functionality is encapsulated within its own long-running processes in a separate stateful set
+- Services are deployed as "sidecar" containers within the same Kubernetes pod as Zoekt container
 - The existing `gitlab-zoekt-indexer` service acts as a proxy which handles
   authentication, processing incoming requests, fetching repository using Gitaly
   and forwarding requests to the Knowledge Graph Service
