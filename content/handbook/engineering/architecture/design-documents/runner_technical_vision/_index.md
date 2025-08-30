@@ -171,7 +171,67 @@ a relative priority which will affect queuing behavior.
 
 Arrows are the flow of data
 
-![Architecture Diagram](/images/handbook/engineering/architecture/design-documents/runner_technical_vision/tech-arch.drawio.png)
+```mermaid
+flowchart TD
+    %% Top-level standalone components
+    GitLab[GitLab]
+    Cache[Cache Service]
+    
+    %% Job Router standalone
+    Router[Job Router]
+    
+    %% GitLab Runner container with Plugin
+    subgraph RunnerContainer[GitLab Runner]
+        Runner[GitLab Runner]
+        Plugin[Fleeting Plugin]
+    end
+    
+    %% Environment container with Step Runner and Steps
+    subgraph EnvContainer[Environment]
+        StepRunner[Step Runner]
+        Steps[Steps]
+    end
+    
+    %% Primary Flow Path
+    GitLab -->|Push Job| Router
+    Router -->|Route Job| Runner
+    Runner -->|Run Job<br/>Steps| StepRunner
+    StepRunner -->|Run Steps| Steps
+    
+    %% Environment Management
+    Plugin -->|Create| EnvContainer
+    Runner -->|Resource<br/>Metrics| EnvContainer
+    
+    %% Direct Connections
+    GitLab -->|Download<br/>Steps| StepRunner
+    Steps -->|Upload and<br/>Download| Cache
+    GitLab -->|Download Repository /<br/>Upload Artifacts| Steps
+    
+    %% Feedback/Return Paths
+    Router -->|Lead<br/>Metrics| GitLab
+    Steps -->|Step Results| StepRunner
+    StepRunner -->|Step Results /<br/>Metrics| Runner
+    Runner -->|Step Results /<br/>Metrics / Spans| GitLab
+    
+    %% Plugin Connections
+    Runner <-->|Metrics| Plugin
+    
+    %% Legend
+    subgraph Legend[" "]
+        LegendExisting[Existing]
+        LegendAspirational[Aspirational]
+    end
+    
+    %% Styling for component status
+    classDef existing fill:#ffffff,stroke:#000000
+    classDef planned fill:#808080,stroke:#000000,color:#ffffff
+    classDef aspirational fill:#c0c0c0,stroke:#000000
+    
+    class GitLab,Runner,Plugin,StepRunner,Steps existing
+    class Cache,Router aspirational
+    class LegendExisting existing
+    class LegendAspirational aspirational
+```
 
 ## Resources ##
 
