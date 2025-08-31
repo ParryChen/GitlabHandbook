@@ -1,5 +1,5 @@
 ---
-title: X-Ray knowledge graph
+title: Server-side Knwoledge Graph
 status: proposed
 creation-date: "2025-04-14"
 authors: [ "@jprovaznik", "@dgruzd", "@michaelangeloio", "@OmarQunsulGitlab" ]
@@ -61,6 +61,18 @@ repository statistics or showing related files when browsing through repository.
   requests and other entities).
 - Allow querying graph DB with LLM-generated Cypher queries
 
+### Non-Goals
+
+- Implementation of repository parser. For more details on the parser, see the
+  [Knowledge Graph First iteration](https://gitlab.com/groups/gitlab-org/-/epics/17514)
+  and [Knowledge Graph Core Indexer](https://gitlab.com/groups/gitlab-org/-/epics/17517).
+  For purposes of this document, the expectation is that the repository
+  parser will be a either a standalone service which will be
+  used on graph nodes. It will accept repository files (or location where these
+  files are stored) and produce
+  parsed data (graph nodes and edges) in a format accepted by graph DB service,
+  for example CSV or JSON files.
+
 ## Proposal
 
 - Store knowledge graphs for repositories in file-embedded Kuzu DBs (each
@@ -81,8 +93,7 @@ which uses similar architecture as knowledge graph, it would be best to make the
 existing Zoekt infrastructure more generic so it will support both Zoekt
 searching and providing access to knowledge graph. The major benefit is that we can
 re-use existing Zoekt logic (nodes management on Rails side) and infrastructure
-(deployment of Zoekt nodes) and node logic itself (Zoekt Webservice and
-Indexer).
+(deployment of Zoekt nodes) and node logic itself (Zoekt service).
 
 ### Graph node
 
@@ -100,11 +111,8 @@ These services will run in separate containers within the same Kubernetes Pod.
 ```mermaid
 flowchart TD
     subgraph "Kubernetes Pod"
-      subgraph "Zoekt Indexer Container"
-        ZI[zoekt-indexer proxy]
-      end
-      subgraph "Zoekt Webserver Container"
-        ZW[zoekt-webserver proxy]
+      subgraph "Zoekt Container"
+        ZO[zoekt orchestrator proxy]
       end
       subgraph "Knowledge Graph Indexer Container"
         KGIL[KG Indexer Service]
@@ -117,9 +125,9 @@ flowchart TD
       end
     end
 
-    ZI --> |HTTP POST /api/index| KGIL
-    ZW --> |HTTP GET /api/query| KGWS
-    ZI --> |writes git repo to| PVC
+    ZO --> |HTTP POST /api/v1/index| KGIL
+    ZO --> |HTTP GET /api/v1/query| KGWS
+    ZO --> |writes git repo to| PVC
     KGIL --> |writes graph to| PVC
     KGWS --> |reads graph from| PVC
 ```
@@ -320,8 +328,8 @@ sequenceDiagram
     end
     G->>A: GET (periodic check for DBs to parse)
     A-->>G: [{task_id: 1, task_type: 'index_repo', payload: {namespace_id: 123, repo_id: 100}}]
-    G->>G: use gitaly to fetch repo 123
-    G->>GKG: POST /api/index?repo_dir=/tmp/repo123&namespace_id=123
+    G->>G: use gitaly to fetch repo 100 and save to disk
+    G->>GKG: POST /api/v1/index?repo_dir=/tmp/repo100&namespace_id=123
     GKG->>GKG: parse repository in the directory
     GKG-->>G: {status: "success", payload: {knowledge graph specific payload data}}
     G->>A: POST {task_id: 1, status: success, payload: {payload response from GKG}}
@@ -442,8 +450,8 @@ sequenceDiagram
     T->>A: Cypher query on repoX
     A->>DB: find primary node for repoX
     DB-->>A: node1
-    A->>GP: POST /kg/api/query (Cypher query for repoX)
-    GP->>KGWS: POST /api/query (forward query)
+    A->>GP: POST /kg/api/v1/query (Cypher query for repoX)
+    GP->>KGWS: POST /api/v1/query (forward query)
     KGWS->>KGWS: open repoX DB if not yet opened
     KGWS->>KGWS: run Cypher query preprocessing
     KGWS->>KGWS: run Cypher query
@@ -463,7 +471,7 @@ the repository.
 
 ### Communication protocol
 
-The architecture uses HTTP REST APIs for communication between components, but it's not a hard requirement and also gRPC communication can be considered.
+The architecture uses HTTP REST APIs for communication between components.
 
 ### Known limitations
 
@@ -486,14 +494,12 @@ GKG service will expose an endpoint for Prometheus metrics such as:
 - Indexing job duration and success rate
 - Repository parsing time
 - Database creation/update time
-- Queue depth and processing rate
 
 **KG Web Service**:
 
 - Query execution time and success rate
 - Number of open database connections
 - Connection pool utilization
-- Query complexity metrics
 
 **Shared Infrastructure Metrics**:
 

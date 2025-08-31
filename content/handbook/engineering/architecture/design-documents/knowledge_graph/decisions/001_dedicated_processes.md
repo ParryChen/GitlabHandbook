@@ -7,9 +7,10 @@ toc_hide: true
 ## Context
 
 The initial implementation used Foreign Function Interface (FFI) to integrate the
-Rust-based Knowledge Graph functionality within the Go-based `gitlab-zoekt-indexer`
+Rust-based Knowledge Graph indexing functionality within the Go-based `gitlab-zoekt-indexer`
 service. This approach was chosen to simplify deployment within Omnibus and reduce
-operational complexity.
+operational complexity. Exposing knowledge graph for querying was planned to be done
+directly from `gitlab-zoekt` service (not through FFI).
 
 However, after committing to the [segmentation strategy](../../selfmanaged_segmentation/_index.md),
 the Omnibus constraints no longer apply to the Knowledge Graph service.
@@ -18,16 +19,22 @@ the Omnibus constraints no longer apply to the Knowledge Graph service.
 
 The FFI approach presented several challenges:
 
-1. **Querying Complexity**: Knowledge Graph querying requires additional query building,
-   connection establishment, and result type mapping, making FFI integration complex
+1. **Querying Complexity**: Knowledge Graph querying now requires additional
+   query building, and result type mapping, which would require FFI usage
+   also for query pre-processing and post-processing
 2. **Separation of Concerns**: The Knowledge Graph's increasing complexity for both
-   indexing and querying, especially for server-side entities, led to business logic
-   being integrated into the Zoekt Indexer project under FFI constraints
+   indexing and querying makes will make it difficult to use from zoekt-indexer
 3. **Independent Upgrades**: The FFI model requires two upgrade maintenance points
    for any API changes - both the Knowledge Graph repo and the Zoekt indexer repo
 4. **Observability**: FFI makes it difficult to monitor and debug the Knowledge Graph
    components independently
 5. **Safety Concerns**: Unsafe FFI code poses potential security and stability risks
+6. **Bindings Library Dependency Issues**: Because Knowledge Graph static
+   library is quite big, there were issues with distributing this as part of Go
+   module. We also hit an issue with go-kuzu module which uses dynamically
+   linked library which is then missing in zoekt-indexer binary -
+   [issue 100](https://gitlab.com/gitlab-org/gitlab-zoekt-indexer/-/issues/100),
+   we would have to build static library for go-kuzu.
 
 ## Decision
 
@@ -68,3 +75,4 @@ This decision was made based on discussion in [issue #168](https://gitlab.com/gi
 - [Knowledge Graph Server Epic](https://gitlab.com/groups/gitlab-org/-/epics/17518)
 - [FFI vs Dedicated Process Discussion](https://gitlab.com/gitlab-org/rust/knowledge-graph/-/issues/168)
 - [Segmentation Strategy](../../selfmanaged_segmentation/_index.md)
+- [Knowledge Graph First iteration](https://gitlab.com/groups/gitlab-org/-/epics/17514) - a top-level epic for all Knowledge Graph work
