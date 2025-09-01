@@ -210,11 +210,10 @@ We also have a dashboard specifically for monitoring AI features: [Create: Code 
 
 #### Issue identification process
 
-1. Every week we check the kibana and grafana dashboards as per the calendar invite
-2. If we identify an endpoint or worker that meets our severity criteria we create an issue (if not created already) and label it based on our [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [priority](/handbook/product-development/how-we-work/issue-triage/#priority) criteria
+1. Every week we check the kibana and grafana dashboards listed above
+2. If we identify an endpoint or worker that contributes significantly to the error budget, we create an issue (if not created already) and label it based on our [severity](/handbook/product-development/how-we-work/issue-triage/#severity) and [priority](/handbook/product-development/how-we-work/issue-triage/#priority) criteria
    - If an issue is already created, check whether the severity/priority needs to be updated
-3. This issue should contain as much information on why it is the severity/priority as logs are often held for only 7 days
-4. Using a [specific performance issue board](https://gitlab.com/gitlab-org/gitlab/-/boards/2621072) we can keep track of our current issues and they will be prioritized accordingly during planning
+3. Performance issues are surfaced during planning automatically using a dedicated GLQL view, to priorize them accordingly
 
 ## Engineering Onboarding
 
