@@ -8,7 +8,7 @@ Implement partner token validation through direct API calls from GitLab's monoli
 
 ## Context
 
-Following discovery work in [#527125](https://gitlab.com/gitlab-org/gitlab/-/issues/527125) and consultation with infrastructure team, we determined that:
+Following discovery work in [#562364](https://gitlab.com/gitlab-org/gitlab/-/issues/562364) and consultation with infrastructure team, we determined that:
 
 - All partner APIs are publicly accessible
 - No protected credentials need to be managed

@@ -18,18 +18,23 @@ Verify the validity and liveness of Secret Detection findings by programmaticall
 
 Implement direct partner API integration from GitLab monolith using Sidekiq workers for token validation. This approach replaces the previously proposed Secret Detection Response Service (SDRS) architecture with a simpler, more maintainable solution that leverages existing GitLab infrastructure.
 
+See the [Verify validity/liveness of Secret Detection findings epic](https://gitlab.com/groups/gitlab-org/-/epics/13988) for more details.
+
 ## Motivation
 
 ### Goals
 
-- Enable partner token validation (AWS, GCP, Postman etc.) with strict rate limit compliance
-- Support both SaaS and self-managed deployments without additional infrastructure
-- Preserve error budgets by treating rate limits as expected conditions
+- **Provide token validity status** for both GitLab and partner tokens to Ultimate customers
+- **Enable partner token validation** (AWS, GCP, Postman etc.) with strict rate limit compliance  
+- **Support both SaaS and self-managed** deployments without additional infrastructure
+- **Preserve error budgets** by treating rate limits as expected conditions rather than failures
 
 ### Non-Goals
 
+- Cross Scanner Integration (extend to DAST)
+- Extending support to other [target types](../secret_detection/#target-types)
 - Building a generic API gateway service
-- Supporting arbitrary third-party validation endpoints
+- Supporting arbitrary third-party validation endpoints  
 - Real-time synchronous validation during scan execution
 
 ## Proposal
@@ -45,8 +50,10 @@ Implement token validation using Sidekiq workers with explicit rate limiting thr
 
 ## Challenges
 
-- **Rate limit compliance**: Partner limits are restrictive (eg. Postman: 5 req/s)
-- **Error budget preservation**: Must distinguish between rate limiting and failures
+- **Rate limit compliance**: Partner API limits are restrictive (e.g., Postman: 5 req/s)
+- **Error budget preservation**: Must distinguish between rate limiting and actual failures
+- **Refresh endpoint abuse protection**: Manual token status refresh functionality must be protected against malicious or excessive usage
+- **Feature-level abuse prevention**: Overall validity checks feature requires safeguards to prevent abuse, particularly around partner token status checking volume and frequency
 - **Future scalability**: May need dedicated partner endpoints for GitLab.com scale
 
 ## Design and implementation details
@@ -106,7 +113,7 @@ sequenceDiagram
 
 ## Security Considerations
 
-Based on security analysis in [#527125](https://gitlab.com/gitlab-org/gitlab/-/issues/527125), we've identified and mitigated the following risks:
+Based on security analysis in [#562364](https://gitlab.com/gitlab-org/gitlab/-/issues/562364), we've identified and mitigated the following risks:
 
 ### Denial of Service (DoS) Protection
 
