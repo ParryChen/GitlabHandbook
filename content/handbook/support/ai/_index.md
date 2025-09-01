@@ -272,6 +272,7 @@ These examples show that GitLab Support has deeply integrated AI into their dail
 [List the steps the customer provided]
 
 Please help me:
+
 1. Analyze the error messages/logs to identify the root cause
 1. Suggest potential solutions or troubleshooting steps
 1. Identify if this might be related to known issues or recent changes
@@ -289,6 +290,7 @@ Focus on GitLab-specific issues and provide actionable next steps."
 **Relevant Features:** [CI/CD, Runner, Security, etc.]
 
 Please help me:
+
 1. Find the most relevant official GitLab documentation links
 1. Identify any known workarounds or best practices
 1. Check for recent feature changes or deprecations that might be relevant
@@ -306,6 +308,7 @@ Prioritize official GitLab documentation and proven solutions from the GitLab co
 **Solution/Next Steps:** [The fix or troubleshooting steps]
 
 Please help me create a response that:
+
 1. Acknowledges their issue clearly and empathetically
 1. Explains the root cause in customer-friendly terms
 1. Provides clear, step-by-step resolution instructions
@@ -314,7 +317,6 @@ Please help me create a response that:
 1. Maintains GitLab's professional and helpful tone
 
 Make it technical enough to be useful but accessible to users with varying technical backgrounds."
-
 
 ## Responsible AI use in customer tickets
 
