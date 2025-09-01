@@ -205,7 +205,7 @@ To refresh the mappings and update the indexes you can (using the Support login)
 1. Click `Stack Management` (`Management` section right at the bottom)
 1. Click `Index Patterns`
 1. Click on the pattern you want to refresh
-1. Click the "refresh" (circular arrow) on the top right, between the star and trash can.
+1. Click the "refresh" (circular arrow) on the top right, between the star and trash can
 1. Click `Refresh` in the dialog
 
 The `Fields` count will go up.
