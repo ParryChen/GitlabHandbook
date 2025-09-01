@@ -165,6 +165,30 @@ along with Product.
 - Access grants and access tokens will be [routable](../cells/routable_tokens.md).
 - Each cell will have it's own OpenID keys, but the [keys endpoint](https://gitlab.com/oauth/discovery/keys) will
 include keys from all cells, so these keys are also synced to the Topology service.
+- Device authorization grant polling will use the Topology Service's [Event Bus](../cells/topology_service_event_bus.md) to enable communication
+between the application owning cell and user owning cell.
+
+### Event Bus Service
+
+The Topology Service provides an [Event Bus](../cells/topology_service_event_bus.md) that functions similar to distributed Redis, storing short-lived 
+messages that expire within minutes (max 60 minutes). This service is used for device authorization grant flows to enable secure communication 
+between cells and ensure token uniqueness.
+
+#### Interface
+
+The `EventBusService` interface is detailed in the [Event Bus design document](../cells/topology_service_event_bus.md).
+The service supports ephemeral key-value storage with the `DEVICE_CODE` bucket type for OAuth device authorization flows.
+
+#### Device Code Storage Mechanism
+
+When a device requests a device code:
+
+1. The Rails application creates a slot in the Event Bus using `DEVICE_CODE` bucket type and salted/hashed device code as bucket value
+2. The cell's public key is stored in the slot as JSON payload, attributed to the application owning cell
+3. When a user authorizes the device, the access token is encrypted using the cell's public key and stored in the same slot
+4. The device polls for authorization by checking the event bus slot
+5. Device codes are salted and hashed to prevent conflicts and enhance security
+6. The Event Bus ensures token uniqueness across the distributed system with a maximum TTL of 60 minutes
 
 ### Proposed Flow - Sequence Diagrams
 
@@ -294,31 +318,34 @@ sequenceDiagram
     participant Browser as User/Browser
     participant Router as HTTP Router
     participant TS as Topology Service
+    participant EB as Event Bus
     participant Cell0 as Application Owning Cell
     participant Cell1 as User Owning Cell
-    participant DB as Postgres
+    participant DB0 as App Cell DB
+    participant DB1 as User Cell DB
 
-    Note over Client, DB: OAuth 2.0 Device Authorization Grant Flow - GitLab as the OAuth Provider (Realm wide Application)
+    Note over Client, DB1: OAuth 2.0 Device Authorization Grant Flow - GitLab as the OAuth Provider (Realm wide Application)
     Client->>Router: Request device authorization
     Note right of Client: POST /oauth/authorize_device?<br/>client_id=client_123<br/>&scope=api
     Router->>Cell0: Request OAuth device authorization endpoint
     rect rgb(255, 255, 153)
         note right of Router: Routing based on client id
     end
-    Cell0->>DB: Lookup OAuth application and device grant
+    Cell0->>DB0: Lookup OAuth application
     Cell0->>Cell0: Validate OAuth Request parameters
-    Cell0->>DB: Store device credentials in oauth_device_grants
+    Cell0->>Cell0: Generate device_code and user_code
+    Cell0->>Cell0: Salt and hash device_code for bucket_value
+    Cell0->>EB: Create event bus slot
+    Note right of Cell0: bucket_type=DEVICE_CODE<br/>bucket_value=hashed_device_code<br/>cell_id=cell0<br/>data={"public_key": "...", "user_code": "..."}
     Cell0->>Router: Return device authorization response
-    rect rgb(255, 255, 153)
-        note left of Cell0: Add client id to verification URI
-    end
+    Note left of Cell0: Include verification URI with client_id
     Router->>Client: Return device authorization response
 
     Client->>Browser: Display user instructions
     Note right of Client: "To authorize this device:<br/>1. Go to: /oauth/device<br/>2. Enter code: BDWD-HQPK"
     Client->>Client: Start polling for authorization
 
-    Note over Browser, DB: User is already logged into Gitlab
+    Note over Browser, DB1: User is already logged into Gitlab
     Browser->>Router: Navigate to verification URI
     Note right of Browser: /oauth/device?client_id=client_123
     Router->>Cell1: Request device verification page
@@ -333,39 +360,42 @@ sequenceDiagram
     rect rgb(255, 255, 153)
         note right of Router : Routing based on user session cookie
     end
-    Cell1->>DB: Lookup OAuth device grant in local DB
-    Cell1->>TS: Lookup OAuth device grant by client id
-    TS->>Cell1: Return device grant details
-    rect rgb(255, 255, 153)
-        note right of TS : Device grants also need to be published to TS
-    end
-    Cell1->>DB: Store OAuth device grant in local DB
-    Cell1->>TS: Delete OAuth device grant by id
-    Cell1->>Router: Return device verification page with user code input field
-    Router->>Browser: Render device verification page
-    Browser->>Router: Enter user code
-    Router->>Cell1: Submit user code
-    rect rgb(255, 255, 153)
-        note right of Router: Routing based on user session cookie
-    end
-    Cell1->>DB: Lookup OAuth device grant
-    Cell1->>DB: Update OAuth device grant with user_id and set user_code to `null`
-    Note over Client, DB: Device polling for authorization
+    Cell1->>TS: Lookup OAuth application by client_id
+    TS->>Cell1: Return application details
+    Cell1->>Cell1: Generate access token for user
+    Cell1->>Cell1: Salt and hash device_code from user_code mapping
+    Cell1->>EB: Get event bus slot
+    Note right of Cell1: bucket_type=DEVICE_CODE<br/>bucket_value=hashed_device_code<br/>cell_id=cell1
+    EB->>Cell1: Return public key and device info
+    Cell1->>Cell1: Encrypt access token with public key
+    Cell1->>EB: Update event bus slot with encrypted token
+    Note right of Cell1: Same bucket, add encrypted_token to data
+    Cell1->>DB1: Store OAuth access token
+    Cell1->>Router: Return success page
+    Router->>Browser: Show authorization success
+
+    Note over Client, DB1: Device polling for authorization
     Client->>Router: Request OAuth token with device code
     Note right of Client: POST /oauth/token?<br/>grant_type=urn:ietf:params:oauth:grant-type:device_code<br/>&client_id=client_123&device_code=e71e3cf...
+    Router->>Cell0: Request OAuth token with device code
     rect rgb(255, 255, 153)
-        note right of Router: How do we route this to the user owning cell?
+        note right of Router: Routing to application owning cell
     end
-    Router->>Cell1: Request OAuth token with device code
-    Cell1->>DB: Lookup OAuth application in local DB
-    Cell1->>TS: Lookup OAuth application by client id
-    TS->>Cell1: Return application details
-    Cell1->>DB: Lookup OAuth device grant in local DB
-    Cell1->>DB: Lookup existing OAuth access token
-    Cell1->>DB: Delete OAuth device grant
-    Cell1->>DB: Store OAuth access token
-    Cell1->>Router: Return tokens
-    Router->>Client: Return tokens
+    Cell0->>Cell0: Salt and hash device_code for bucket_value
+    Cell0->>EB: Get event bus slot
+    Note right of Cell0: bucket_type=DEVICE_CODE<br/>bucket_value=hashed_device_code<br/>cell_id=cell0
+    EB->>Cell0: Return encrypted access token (if authorized)
+    alt Token found (user authorized)
+        Cell0->>Cell0: Decrypt access token with private key
+        Cell0->>EB: Destroy event bus slot
+        Note right of Cell0: Clean up after successful authorization
+        Cell0->>Router: Return decrypted access token
+        Router->>Client: Return tokens
+    else Token not found (authorization pending)
+        Cell0->>Router: Return authorization_pending error
+        Router->>Client: Return authorization_pending error
+        Note right of Client: Device continues polling
+    end
 ~~~
 
 </details>
