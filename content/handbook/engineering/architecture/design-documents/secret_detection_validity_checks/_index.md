@@ -2,7 +2,7 @@
 title: Validity Checks for Secret Detection findings
 status: ongoing
 creation-date: "2025-07-08"
-authors: [ "@craigmsmith, @atiwari71 @ngeorge1" ]
+authors: [ "@craigmsmith, @atiwari71, @ngeorge1" ]
 coach: [ "@theoretick" ]
 DRIs: [ "@craigmsmith, @atiwari71, @abellucci, @amarpatel" ]
 owning-stage: "~devops::secure"
