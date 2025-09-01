@@ -63,7 +63,7 @@ service EventBusService {
 
 enum BucketType {
   DEVICE_CODE = 0;
-  SESSION_HANDOFF = 1;
+  ID_TOKEN_HANDOFF = 1;
   NOTIFICATION = 2;
 }
 
@@ -212,13 +212,13 @@ When an OAuth application is deleted:
 3. Each cell cleans up associated tokens and grants
 4. Delivery confirmation ensures no cell misses the deletion
 
-#### Session Handoff
+#### ID Token Handoff
 
-Cross-cell session transfers use `SESSION_HANDOFF` bucket type:
+Cross-cell OAuth authentication transfers use `ID_TOKEN_HANDOFF` bucket type:
 
-1. Source cell creates temporary session data in ephemeral storage
-2. Target cell retrieves session data and establishes local session
-3. Automatic cleanup prevents session data leakage
+1. Source cell completes OAuth flow and creates encrypted identity data in ephemeral storage
+2. Target cell receives callback_handoff request with handoff ID and retrieves identity data
+3. Target cell establishes user session and automatic cleanup prevents data leakage
 
 ## Alternative Solutions
 

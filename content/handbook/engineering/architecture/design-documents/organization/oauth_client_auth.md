@@ -97,23 +97,23 @@ sequenceDiagram
 
 ## Proposal
 
-The OAuth client flow can be adapted quite easily if we leverage the new [multi-step authentication](login.md#new-multi-step-authentication-system)
-system and display the `Login with ...` options after the user has provided their email address. However, this does mean
-a slightly degraded user experience, when compared to other providers such as Slack.
+The OAuth client flow displays `Login with ...` options on all GitLab login pages (global and organization-specific).
+The cell that renders the login buttons handles the initial OAuth flow, then uses Event Bus ID token handoff to transfer 
+user authentication to the appropriate user-owning cell.
 
 ### Key Changes
 
-- Gitlab's "Step 1" Login page only displays an email input field
-- User is redirected to the org-specific Login page after they provide the email, where they can select `Login with` a provider
-- The user owning cell handles the entire OAuth flow
-- The organization id is embedded in the `state` parameter as a part of the OAuth authorization request
-- The router decodes the `state` parameter and routes the callback request to the correct cell
-- The decision on whether this user experience is acceptable should be taken along with Product
+- All GitLab login pages display the same `Login with ...` options
+- Each cell can have the same or different OAuth application IDs (preferably different for isolation)
+- The cell that renders the login buttons handles the OAuth flow until user information is available
+- Once user information is obtained, the handling cell uses Event Bus `ID_TOKEN_HANDOFF` to transfer authentication
+- The target cell receives the handoff via a `callback_handoff` endpoint with a secure slot identifier
+- This provides consistent user experience across all GitLab pages while maintaining cell isolation
 
 ### Proposed Flow - Sequence Diagram
 
 <details>
-<summary>Login with Google after Email is provided</summary>
+<summary>Login with Google from Organization-Specific Page</summary>
 
 ~~~mermaid
 sequenceDiagram
@@ -200,31 +200,44 @@ sequenceDiagram
 
 </details>
 
-### Alternative Flow
+### Event Bus ID Token Handoff Flow
 
-To provide a better user experience more in line with other providers such as Slack, we need to display the
-`Login with ...` options on the global GitLab Login page. This means that the OAuth flow is handled entirely by the
-legacy cell, until the user information is available. After this point, the legacy cell transfers the information to the
-user owning cell.
+To provide consistent user experience across all GitLab pages, `Login with ...` options are displayed on both 
+global and organization-specific login pages. The cell that renders the login page handles the OAuth flow until
+user information is available, then transfers the authentication to the user-owning cell.
 
-We could leverage the SAML IDP initiated flow for this purpose.
-The legacy cell would behave as the SAML IDP and use an IDP initiated login flow with the user owning cell, which acts
-as the SAML SP.
+We leverage the [Event Bus](../cells/topology_service_event_bus.md) `ID_TOKEN_HANDOFF` bucket type to securely pass 
+user identity tokens between cells via a callback handoff mechanism.
 
-### Key Changes - Alternative Flow
+### ID Token Handoff Mechanism
 
-- Gitlab's "Step 1" Login page displays the `Login with ...` options
-- The legacy cell handles the entire OAuth flow
-- Once the user information is available, the legacy cell invokes the Topology service to identify the user owning cell
-- The legacy cell initiates an IDP initiated SAML login flow with user owning cell
-- It posts a SAML response with the user email and external identity information embedded as SAML attributes to the org
-specific SAML login endpoint
-- The user owning cell handles this request and establishes a session for the user
+The Event Bus `ID_TOKEN_HANDOFF` bucket type enables secure transfer of user identity tokens between cells:
 
-### Proposed Alternative Flow - Sequence Diagram
+1. **Handling Cell**: Creates ephemeral slot with handoff ID as bucket_value, encrypted user identity data as payload
+2. **User Owning Cell**: Receives redirect to `callback_handoff` endpoint with handoff ID parameter
+3. **Target Cell**: Retrieves and decrypts user identity data using the handoff ID from Event Bus
+4. **Automatic Cleanup**: Event Bus automatically purges handoff data after use or TTL expiration (max 60 minutes)
+
+#### Callback Handoff Endpoint
+
+The callback handoff mechanism works as follows:
+
+- **Endpoint Pattern**: `o/org-path/auth/google_oauth2/callback_handoff?id=handoff_slot_id`
+- **Parameter**: `id` contains the Event Bus slot identifier for retrieving the handoff token
+- **Security**: Handoff ID is cryptographically secure and single-use
+- **Routing**: Router directs request to user-owning cell based on org-path
+
+The handoff data includes:
+
+- User identity information (email, provider, external UID)
+- OAuth credentials and profile data
+- Source cell identifier for audit purposes
+- Expiration timestamp for security
+
+### ID Token Handoff Flow - Sequence Diagram
 
 <details>
-<summary>Login with Google on global Login page</summary>
+<summary>Login with Google from Global Login Page</summary>
 
 ~~~mermaid
 sequenceDiagram
@@ -233,6 +246,7 @@ sequenceDiagram
     participant Cell0 as Legacy Cell
     participant Cell0_DB as Legacy Cell Database
     participant TS as Topology Service
+    participant EB as Event Bus
     participant Google as Google OAuth Provider
     participant Cell1 as User Owning Cell
     participant DB as User Owning Cell Database
@@ -248,7 +262,7 @@ sequenceDiagram
     note right of Browser: POST https://gitlab.com/users/auth/google_oauth2
     Router->>Cell0: Request Login with Google
     Cell0->>Cell0: Generate OAuth authorization request
-    Note right of Cell0: Omniauth builds authorization URL with:<br/>• client_id<br/>• response_type=code<br/>• scope=profile email<br/>• redirect_uri=/auth/google_oauth2/callback<br/>• state (CSRF protection)<br/>
+    Note right of Cell0: Omniauth builds authorization URL with:<br/>• client_id<br/>• response_type=code<br/>• scope=profile email<br/>• redirect_uri=/auth/google_oauth2/callback<br/>• state (CSRF protection)
     Cell0->>Browser: Redirect to Google authorization endpoint
     Note right of Cell0: HTTP 302 to Google OAuth URL<br/>https://accounts.google.com/oauth/authorize<br/>?client_id=...&scope=profile+email&response_type=code<br/>&redirect_uri=...&state=...
     Browser->>Google: Request Google authorization endpoint
@@ -268,24 +282,34 @@ sequenceDiagram
     Note right of Cell0: Build standardized auth hash:<br/>• provider: "google_oauth2"<br/>• uid: "google-user-id-123"<br/>• info: {name, email, image}<br/>• credentials: {token, expires_at}<br/>• extra: {raw_info} - handled by OmniAuth
     Cell0->>Cell0_DB: Lookup user by email or identity in the `identities` table
 
-    Note over Browser, DB: User not found in Legacy Cell
+    Note over Browser, DB: User not found in Legacy Cell - Session Handoff Required
 
     Cell0->>TS: Lookup user by email in TS
     TS->>Cell0: Provide org-info for email
-    Cell0->>Router: Post to org-specific IDP initiated SAML login page
-    note left of Cell0: POST /o/org-path/auth/saml/callback<br/>Generate SAMLResponse with <br/> email and Google identity attributes
-    Router->>Cell1: Submit request to org-specific IDP initiated SAML login page
+    Cell0->>Cell0: Generate secure handoff ID
+    Cell0->>Cell0: Encrypt user identity data with cell public key
+    Cell0->>EB: Create ID token handoff slot
+    Note right of Cell0: bucket_type=ID_TOKEN_HANDOFF<br/>bucket_value=handoff_id<br/>data={"user_info": "...", "oauth_credentials": "..."}
+    Cell0->>Browser: Redirect to organization callback handoff endpoint
+    Note right of Cell0: HTTP 302 to /o/org-path/auth/google_oauth2/callback_handoff?id=handoff_id
+
+    Browser->>Router: Request organization callback handoff endpoint
+    Router->>Cell1: Request organization callback handoff endpoint
     rect rgb(255, 255, 153)
       note right of Router: Routing based on org-path in URL
     end
 
-    Note over Cell1, DB: User Provisioning & Session Creation
-    Cell1->>Cell1: Decode and validate SAML response
-    Cell1->>Cell1: Extract user attributes
+    Note over Cell1, DB: User Provisioning & Session Creation via ID Token Handoff
+    Cell1->>EB: Get ID token handoff slot
+    Note right of Cell1: bucket_type=ID_TOKEN_HANDOFF<br/>bucket_value=handoff_id (from query param)
+    EB->>Cell1: Return encrypted user identity data
+    Cell1->>Cell1: Decrypt user identity data
+    Cell1->>EB: Destroy ID token handoff slot
+    Note right of Cell1: Clean up after successful handoff
     Cell1->>DB: Lookup user by email or identity in the `identities` table
     alt User exists without linked Google identity
         Cell1->>DB: Get user from the users table
-        Cell1->>DB: Link user to Google indentity - Insert into identities
+        Cell1->>DB: Link user to Google identity - Insert into identities
     else User does not exist
         Cell1->>DB: Insert into users
         Cell1->>DB: Insert into identities
