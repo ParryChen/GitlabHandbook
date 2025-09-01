@@ -195,7 +195,7 @@ To temporarily disable a filter, click the text of the filter to get a menu of o
 To re-enable a filter, click the text of the filter and select `Re-enable.` 
 ![Filter menu showing Re-enable option](/images/support/workflows/assets/dedicated_logs_re-enable_filter.png "Re-enable")
 
-##### Creating indexes for fields
+#### Creating indexes for fields
 
 Sometimes a field will not be indexed and you will not be able to filter on it. This is indicated by a warning triangle with a `!` next to the value for that field.
 
