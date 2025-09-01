@@ -197,7 +197,7 @@ To re-enable a filter, click the text of the filter and select `Re-enable.`
 
 #### Creating indexes for fields
 
-Sometimes a field will not be indexed and you will not be able to filter on it. This is indicated by a warning triangle with a `!` next to the value for that field.
+Sometimes an OpenSearch field will not be indexed and you will not be able to filter on it. This is indicated by a warning triangle with a `!` next to the value for that field.
 
 To refresh the mappings and update the indexes you can (using the Support login):
 
