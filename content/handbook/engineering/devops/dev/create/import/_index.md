@@ -254,7 +254,7 @@ The current doctors can be tagged with `@gitlab-org/foundations/import-and-integ
 
 #### Responsibilities
 
-- Engage with Support and PS on new [RFH issues](https://gitlab.com/gitlab-com/request-for-help/-/issues?label_name%5B%5D=Help%20group%3A%3Aimport%20and%20integrate)
+- Engage with Support and PS on new [RFH issues](https://gitlab.com/gitlab-com/request-for-help/-/issues/?sort=popularity&state=opened&label_name%5B%5D=Help%20group%3A%3Aimport&first_page_size=100)
 - Follow-up on long-lasting open issues
 - Assist the Support team on customer calls
 - Maintain team runbook documentation on how Milestone Doctors have successfully diagnosed problems
