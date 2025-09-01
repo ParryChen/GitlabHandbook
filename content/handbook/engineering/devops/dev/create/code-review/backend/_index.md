@@ -214,31 +214,6 @@ We also have a dashboard specifically for monitoring AI features: [Create: Code 
 3. This issue should contain as much information on why it is the severity/priority as logs are often held for only 7 days
 4. Using a [specific performance issue board](https://gitlab.com/gitlab-org/gitlab/-/boards/2621072) we can keep track of our current issues and they will be prioritized accordingly during planning
 
-#### Calendar Invites
-
-There are calendar invites that act as a reminder for backend team members
-to check these dashboards weekly on Monday:
-
-- APAC: Check performance dashboards - set on Monday 12AM UTC
-- AMER: Check performance dashboards - set on Monday 4PM UTC
-
-All backend team members are invited to appropriate calendar invites. This
-does not necessarily mean that we only need to take a look at them at those
-specific times.
-
-If a team member sees that an action or endpoint does not meet our target,
-they should create a performance issue if there's no existing one. If there's
-an existing one, team member can either update the issue, investigate or work
-on the issue (if they have spare time).
-
-#### Responsibilities of Issue Triage
-
-- Do a weekly review of the triage board and make sure these issues are investigated by assigning them to developers or performing the investigation
-- Coordinate with Product Manager to get those issues assigned to milestones so that they can be worked on in timely manner
-- Check issues in each column in the order of severity. `~missed-SLO` -> `~approaching-SLO` -> `~severity::1` -> `~severity::2` -> `~severity::3` -> `~severity::4`
-- Ensure the severity label is accurate based on the problem investigated
-- Our aim is getting to 0 issues in `~missed-SLO` column eventually and handle issues well before they get labeled as `~missed-SLO` and `~approaching-SLO`
-
 ## Engineering Onboarding
 
 Open an issue using the [Code Review onboarding template for Backend Engineers](https://gitlab.com/gitlab-com/create-stage/code-review-be/-/issues/new?description_template=onboarding) to get started with onboarding.
