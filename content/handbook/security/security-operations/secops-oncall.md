@@ -113,7 +113,6 @@ To ensure incidents are not left unattended, SIRT team members must complete the
 
 **Manager Responsibility**: Managers are accountable for ensuring that all assigned incidents are properly handed over before a team member’s time off. If this process is not completed, managers will ensure coverage for any outstanding incidents.
 
-
 ## SIRT On-Call Paging
 
 ### On-Call Paging Workflow
