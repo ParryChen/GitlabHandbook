@@ -507,7 +507,6 @@ process.*
 
 ## GitLab Process
 
-The Interlock process has moved to GitLab epics within the `gitlab-org/` group, starting with planning quarter FY27-Q1. During the remainder of FY26, the team will participate in continuous planning. Our goal is to deliver a 5 quarter roadmap that is in alignmnt with industry wide trends and maturing SaaS companes similar to GitLab. 
 
 Generally, where implementation work can be public, use an [internal note](https://docs.gitlab.com/user/discussions/#add-an-internal-note) to make notes or discuss any sensitive information. Examples include, but are not limited to, customer names, ARR impact, and other business details that shouldn't be publicly visible.
 
@@ -519,22 +518,22 @@ If the implementation work is not in the `gitlab-org/` group, a separate interlo
 - Q3FY27 Oct. 15 - Nov. 15
 - Q4FY27 Dec. 8 - Jan. 30th
 
-## Best Practices 
+## Best Practices
 
 1. **Focus on Alignment with Business Objectives, Not Amount of Epics**
-R&D Interlock items need to be directly tied back to our investment themes. Each investment theme should have maximum 8 R&D Interlock items. Focus on what is most aligned to business objectives and goals. Directly work with your leadership to confirm alignment. 
+R&D Interlock items need to be directly tied back to our investment themes. Each investment theme should have a maximum of 8 R&D Interlock items. Focus on what is most aligned with business objectives and goals. Directly work with your leadership to confirm alignment.
 
 2. **Interlock Capacity**
 Interlock items should encompass 70% of your teams capacity at maximum. We do not encourage any higher due to shifting business needs, resourcing, and capacity challenges that may take additional bandwidth to complete R&D priorities; you want to ensure your team has clearance to deliver.
 
 3. **Keep commitment top of mind**
-When your team commits to an interlock item; this means your team is willing to prioritize this work and deprioritize other initiatives. 
+When your team commits to an interlock item; this means your team is willing to prioritize this work and deprioritize other initiatives.
 
 4. **Cross-functional priority alignment**
-If you interlock with another team on their product and/or delivery - you are committed to driving your responsibilities forward and deprioritizing other work to meet GitLab business goals. 
+If you interlock with another team on their product and/or delivery - you are committed to driving your responsibilities forward and deprioritizing other work to meet GitLab business goals.
 
 5. **Plan Early**
-As we start a continuous planning process it is critical to start working with teams as early as possible. Plan a sync call in the middle of interlock planning to create a placeholder for applicable stakeholders to ensure dedicated time for alignment. 
+As we start a continuous planning process, it is critical to start working with teams as early as possible. Plan a sync call in the middle of interlock planning to create a placeholder for applicable stakeholders to ensure dedicated time for alignment.
 
 ### GitLab's Product Roadmap R&D Interlock Process
 
@@ -590,7 +589,7 @@ As we start a continuous planning process it is critical to start working with t
         <td>
             <ol>
                 <li><strong>GPM + Eng Director + UX Director:</strong> Review details on epic</li>
-                <li><strong>GPM + Eng Director + UX Director:</strong> Ask questions via comments</li>
+                <li><strong>GPM + Eng Director + UX Director:</strong> Ask questions using comments</li>
                 <li><strong>GPM + Eng Director:</strong> If approved, update to "Interlock status::GPM/Director approved"</li>
                 <li><strong>GPM + Director:</strong> If not approved, update to "Interlock status::Alternate proposed" and provide feedback</li>
                 <li><strong>PM + EM + UX:</strong> If alternate proposed, address feedback and restart process</li>
@@ -627,7 +626,7 @@ As we start a continuous planning process it is critical to start working with t
             <ol>
                 <li><strong>VP:</strong> Review epic details and prioritize assignments</li>
                 <li><strong>VP:</strong> Review all epics under associated investment theme. Ensure there are less than 9 commitments. If there are more, re-prioritize against business needs and add interlock non-essential label to issue that are not as significant to business goals.</li>
-                <li><strong>VP:</strong> Ask questions via comments. Leave a comment explaining justification if issue is labeled as non-essential. </li>
+                <li><strong>VP:</strong> Ask questions using comments. Leave a comment explaining the justification if issue is labeled as non-essential.</li>
                 <li><strong>VP:</strong> If approved, update to "Interlock status::VP approved"</li>
                 <li><strong>VP:</strong> If not approved, update to "Interlock status::Alternate proposed" and provide feedback</li>
                 <li><strong>PM + EM + UX:</strong> If alternate proposed, address feedback and restart process</li>
@@ -669,11 +668,11 @@ For issues in the next two upcoming quarters, **PM + EM** will:
 - Review item and verify confidence in delivery
   If there are major dependencies or risk, manage concerns to leaders for review and reschedule
 - Ensure appropriate delivery milestone is present in labels
-- Ensure health status label is updated and accurate 
+- Ensure health status label is updated and accurate
 
 ### When NOT to use this process
 
-Not all work requires going through this interlock process. Regular development work that doesn't require cross-functional alignment, significant resource commitment, or go-to-market coordination can continue to use standard workstream epics and issues. The R&D Interlock Process is exclusive to high priority business objectives per investment area across the GitLab platform. 
+Not all work requires going through this interlock process. Regular development work that doesn't require cross-functional alignment, significant resource commitment, or go-to-market coordination can continue to use standard workstream epics and issues. The R&D Interlock Process is exclusive to high priority business objectives per investment area across the GitLab platform.
 
 ### Benefits
 
@@ -681,7 +680,7 @@ Work proposed via the R&D Interlock process will benefit from:
 
 - **Executive visibility**: Items in this process receive visibility at the highest levels of the organization
 - **Go-to-market coordination**: Customer-facing items may be included in GTM planning depending on `GTM tier`, enabling sales and marketing alignment
-- **Resource commitment**: Formal engineering commitment at specified confidence levels; this means these teams are committed to delivering these investments and depriortizing other work in return
+- **Resource commitment**: Formal engineering commitment at specified confidence levels; this means these teams are committed to delivering these investments and de-prioritizing other work in return
 - **Cross-functional alignment**: Ensures Product, Engineering, and GTM teams are aligned on priorities
 - **External communication**: Select items may be included in public/customer-facing roadmaps
 
@@ -773,9 +772,9 @@ The Plan stage has an incredible product roadmap for this year, with many items 
    - **A:** Teams should use [a change request](#commitment-change-requests) for any adjustment that need to take place. You can update your delivery forwards or backwards with appropriate leadership approval.
 
 1. **Q:** Currently, our timelines are difficult to deliver. We are interlocking with teams, but there is current ambiguity in teams we must interlock with - does that mean we shouldn't interlock at all if we don't have clarity?
-   - **A:** No, your teams should still work together to interlock. There is ambiguity in the process that still needs to be defined. Your teams can make a commitment to partner and execute once there is additional clarity on ambigious areas of development. For now, please operate towards these date with the caveat we may not have 100% certainty given additional information may be needed for further interlock. Ultimately, the deadlines are a goal to guide the process along in a timely manner to ensure that each 'phase' has an adequate amount of time but will be further reviewed for future planning iterations.
+   - **A:** No, your teams should still work together to interlock. There is ambiguity in the process that still needs to be defined. Your teams can make a commitment to partner and execute once there is additional clarity on ambiguous areas of development. For now, please operate towards these dates with the caveat that we may not have 100% certainty, given that additional information may be needed for further interlock. Ultimately, the deadlines are a goal to guide the process along in a timely manner to ensure that each 'phase' has an adequate amount of time, but will be further reviewed for future planning iterations.
 
 1. **Q:** I'm having a hard time with the current process and I need more guidance. Where can I go for help?
-   - **A:** If you have any questions interlock process, please send a message in the [`#r-and-d-planning-leads` Slack channel](https://gitlab.enterprise.slack.com/archives/C08ESJBC0VB). We also have R&D Interlock office every other week where you can attend and understand the latest status of interlock. 
+   - **A:** If you have any questions interlock process, please send a message in the [`#r-and-d-planning-leads` Slack channel](https://gitlab.enterprise.slack.com/archives/C08ESJBC0VB). We also have R&D Interlock office every other week, where you can attend and understand the latest status of the interlock.
 
 </details>
