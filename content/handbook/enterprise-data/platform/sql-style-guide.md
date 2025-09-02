@@ -341,23 +341,63 @@ The configuration file that the Data Team uses can be found in the [GitLab Data 
 
 ### Aggregations 
 
-- When writing `GROUP BY` clauses in dbt models, prefer using an approach that makes aggregations **explicit and intentional**. This can be achieved by using the [group_by dbt macro](https://github.com/dbt-labs/dbt-utils?tab=readme-ov-file#group_by-source) as well as explicit or positional column references. **Avoid `GROUP BY ALL`,** since it can hide important changes in aggregation logic.  
+- Order columns in SELECT statements with non-aggregated columns first, followed by aggregated columns:
+    
+    ```sql
+    -- Preferred
+    SELECT
+        customer_id,
+        customer_name,
+        order_date,
+        product_category,
+        COUNT(*) AS order_count,
+        SUM(order_amount) AS total_amount,
+        MAX(order_date) AS latest_order_date
+    FROM orders
+    -- Either of the following  
+    GROUP BY customer_id, customer_name, order_date, product_category
+    GROUP BY 1, 2, 3, 4
+    {{ dbt_utils.group_by(n=4) }}
 
-```sql
-SELECT
-    customer_id,
-    region,
-    SUM(revenue) AS total_revenue
-FROM {{ ref('orders') }}
--- Either of the following is acceptable
-{{ dbt_utils.group_by(n=2) }}  
-GROUP BY customer_id, region
-GROUP BY 1, 2
+    -- vs
 
--- GROUP BY ALL should be avoided
-GROUP BY all
-```
+    -- Not Preferred
+    SELECT
+        COUNT(*) AS order_count,
+        customer_id,
+        SUM(order_amount) AS total_amount,
+        customer_name,
+        MAX(order_date) AS latest_order_date,
+        order_date,
+        product_category
+    FROM orders
+    GROUP BY customer_id, customer_name, order_date, product_category
+    ```
 
+- When writing `GROUP BY` clauses in dbt models, prefer using an approach that makes aggregations **explicit and intentional**. This can be achieved by using the [group_by dbt macro](https://github.com/dbt-labs/dbt-utils?tab=readme-ov-file#group_by-source) as well as explicit or positional column references. **Avoid** [GROUP BY ALL](https://docs.snowflake.com/en/sql-reference/constructs/group-by#label-group-by-all-columns), since it can hide important changes in aggregation logic.  
+
+    ```sql
+    -- Preferred
+    SELECT
+        customer_id,
+        region,
+        SUM(revenue) AS total_revenue
+    FROM {{ ref('orders') }}
+    -- Either of the following
+    {{ dbt_utils.group_by(n=2) }}  
+    GROUP BY customer_id, region
+    GROUP BY 1, 2
+
+    -- vs
+
+    -- Not Preferred
+    SELECT
+        customer_id,
+        region,
+        SUM(revenue) AS total_revenue
+    FROM {{ ref('orders') }}
+    GROUP BY ALL
+    ```
 
 ### Data Types
 
