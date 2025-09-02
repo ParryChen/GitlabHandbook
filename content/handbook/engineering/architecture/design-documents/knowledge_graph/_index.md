@@ -144,6 +144,10 @@ The pod contains the following containers:
 All containers share the same persistent volume for data storage, enabling the
 Knowledge Graph services to access the same data plane as the Zoekt services.
 
+The main reason for running `gkg-indexer` and `gkg-webserver` as separate
+services in separate containers is better isolation of indexing from querying
+and being able to set different resource limits for both services.
+
 Kuzu database will be used also on [client side](https://gitlab.com/groups/gitlab-org/-/epics/17516),
 so in future we can consider also re-using server-side database on client
 (client would just download the graph DB instead of re-indexing the repository
@@ -189,13 +193,46 @@ index 100 000 repositories.
 Apart from serving graph DB queries, the API layer on graph node will also allow
 graph DB management - creation, update, deletion of graph DBs.
 
-On repository creation/update, a graph node (gitlab-zoekt service) will accept a
+On repository creation/update, a graph node (Zoekt Orchestrator service) will accept a
 task to parse the repository. Parsing will be done on the graph node. Because
 Kuzu doesn't support multiple read-write connections to the same DB, a new DB
 for the repository will be created in a separate directory and then when import
 is finished we just replace directories. Running the parser and DB management
 (replacing DB with a new one, deletion of DB) will be controlled by
-gitlab-zoekt service.
+GKG indexer and webserver services.
+
+Because GKG indexer and GKG webserver are separate services, DB management will
+require coordination of both services.
+
+```mermaid
+sequenceDiagram
+    box Knowledge graph indexing container
+    participant GI as GKG indexer
+    end
+    box Knowledge graph webserver container
+    participant GW as GKG webserver
+    end
+    GI->>GI: index repo and store new graph DB to `updated_dbs/namespace_id` file
+    GI->>GW: POST /api/v1/graph_db/namespace_id {file: 'updated_dbs/namespace_id'}
+    GW->>GW: rename 'updated_dbs/namespace_id' to '<db_file_production_path>'
+    GW->>GW: re-open DB for new connections
+    GW-->>GI: OK
+```
+
+DB file deletion can use either a separate endpoint for notification or the same
+with different parameter to distinguish update and delete operations (file would
+be missing anyway).
+
+DB file replacement with a new file should be safe operation because this
+operation just unlinks the old file and replaces it with new file, so any
+processes with open DB connections will continue using the old file and any new
+connections will use the new file.
+
+The diagram above serves just to demonstrate possible flow, both API and notify
+approach is a subject to be changed during implementation.
+
+The above plan expects that both services will have access to the shared storage
+where DB files are stored. Re-opening DB connections.
 
 #### Authentication and authorization
 
@@ -299,7 +336,8 @@ Kubernetes pod as the Zoekt container.
 The existing `gitlab-zoekt-indexer` service will evolve to act as a proxy
 responsible for JWT authentication, node registration, task management, and
 Gitaly interaction, while forwarding all knowledge graph-specific indexing and
-querying requests to the dedicated Rust process over an internal API. In the future
+querying requests to the dedicated Rust process over an internal API. It's
+called "Zoekt Orchestrator" in diagram below. In the future
 we plan to re-evaluate if this proxy is still needed or if it's better to move the
 remaining logic to the GKG service.
 
@@ -308,11 +346,12 @@ When a graph database for a project repository should be updated:
 - For each repository GitLab maintains: a primary node for the repository, a list
   of replicas where the repository is synced, a list of replicas where the repository
   should be synced and a list of nodes from where the repository should be removed
-- The Zoekt Indexer service periodically checks GitLab Rails for tasks, fetches
-  git repositories (using Gitaly) and stores them to a directory, then sends an
+- The Zoekt Orchestrator service periodically sends heartbeat requests to GitLab Rails,
+  in response it receives indexing tasks, fetches git repositories (using Gitaly)
+  and stores them to a directory, then sends an
   HTTP request to index the repository to the GKG indexing service.
 - The GKG indexer service stores the parser's output data in the graph database
-- The Zoekt Indexer reports the indexing result back to Rails
+- The Zoekt Orchestrator reports the indexing result back to Rails
 - Rails updates replica's status in DB and schedules tasks for other replica nodes
 
 ```mermaid
@@ -320,13 +359,20 @@ sequenceDiagram
     box Rails
     participant A as Internal API
     end
-    box Zoekt indexer container (currently named Zoekt)
+    box Zoekt Orchestrator container (currently named Zoekt)
     participant G as Graph API
     end
     box Knowledge graph indexing container
-    participant GKG
+    participant GKG as GKG indexer
     end
-    G->>A: GET (periodic check for DBs to parse)
+    box Knowledge graph webserver container
+    participant GKGW as GKG webserver
+    end
+    G->>GKG: GET /health
+    GKG-->>G: OK
+    G->>GKGW: GET /health
+    GKGW-->>G: OK
+    G->>A: heartbeat request (and get list of tasks to process in response)
     A-->>G: [{task_id: 1, task_type: 'index_repo', payload: {namespace_id: 123, repo_id: 100}}]
     G->>G: use gitaly to fetch repo 100 and save to disk
     G->>GKG: POST /api/v1/index?repo_dir=/tmp/repo100&namespace_id=123
@@ -335,6 +381,11 @@ sequenceDiagram
     G->>A: POST {task_id: 1, status: success, payload: {payload response from GKG}}
     A-->>G: OK
 ```
+
+**Note**: Zoekt Orchestrator will periodically check health status of both GKG
+containers. If any of them will not respond, it will not send heartbeat requests
+to rails, so this node will be considered as "unavailable" both for idnexing and
+querying.
 
 #### Adding a new graph node
 
