@@ -101,9 +101,10 @@ Partner Account
 
 Opportunities
 
+- Channel Partner Quote Request 
 - Quote to Order/Discounts
 - SQS/Opp Splits Questions
-- CPPO
+- CPPO, MCPO, or DSOR
 - Link Reg to a Closed Opportunity
 
 Labra Referral
@@ -176,11 +177,13 @@ The Invoice Owner and Invoice Owner Contact on a partner quote represent the par
 
 #### Partner Quoting Requirements
 
-When a deal is being transacted via a Partner, and a discount other than the defined Program discount is being offered, a GitLab quote is **required**. At a minimum, a [Draft Proposal](/handbook/sales/field-operations/sales-operations/deal-desk/#how-to-create-a-draft-proposal) needs to be created and provided to the Partner. Discounted quotes not in SFDC and sent to a Partner are not permitted within any GEO or Sales Segment. This includes providing product and discounted pricing quote details in an email.
+When a deal is being transacted via a Partner, a GitLab quote is **required**. At a minimum, a [draft proposal](/handbook/sales/field-operations/sales-operations/deal-desk/#how-to-create-a-draft-proposal) needs to be created and provided to the Partner and the partner must include the order form number on their Purchase Order. Quotes provided to partners that are not in SFDC are not permitted within any GEO or Sales Segment. This includes providing product and discounted pricing quote details in an email.
 
 #### Partner Quoting Responsibilities
 
-Sales Reps and/or Renewal Managers are [responsible for quoting](/handbook/sales/field-operations/order-processing/#what-quotes-can-deal-desk-assist-me-with) and [PO remittance](/handbook/sales/field-operations/order-processing/#po-remittance) on all standard GitLab direct and partner opportunities.
+- Ecosystem Specialists are responsible for quoting **Select Partner** opportunities in EMEA and APJ (including AWS CPPO or GCP MCPO).
+- Field Sales teams are responbisble for all other partner quotes including **Open Partners**, AMER and PubSec regions, and direct (non-CPPO/MCPO AWS and GCP, or IBM OEM transactions
+- [PO remittance](/handbook/sales/field-operations/order-processing/#po-remittance) and customer communications tasks are owned by field sales teams.
 
 #### Partner Quoting Overview and Resources
 
@@ -196,6 +199,26 @@ Refer to the [Quote Studio Highspot page](https://gitlab.highspot.com/items/63c0
 - [Quoting MSP Deals](https://gitlab.highspot.com/items/641241c62d511fd525a390e1)
 
 Refer to the [partner billing information](/handbook/sales/field-operations/channel-operations/#billing-account-and-billing-account-contact-on-partner-account-record) section of this handbook for guidance on how to create or find partner billing records in SFDC and then use them for quoting.
+
+#### Channel Partner Quote Requests
+
+Take the following steps to request a channel quote for a Select Partner in EMEA or APJ. 
+
+##### Internal Requests
+
+1. From the SFDC Opportunity, click `Request Support` → `Ecosystem Ops` → `Quote Request`
+2. Complete the quote request form
+3. Click `Submit`. This routes to the Ecosystem Specialist’s case queue. A quote or a status update will be provided within 6 business hours.
+
+##### Partner Requests 
+
+1. Log into the partner portal at [www.partners.gitlab.com](www.partners.gitlab.com)
+2. Click on the `Common Requests` page
+3. Complete the quote request form
+4. Click `Submit`. This routes to the Ecosystem Specialist’s case queue. A quote or a status update will be provided within 6 business hours.
+
+Full Rules of Engagement for specific quote requst types can be found [here](insert highspot link).
+
 
 ### Transacting Through Distribution
 
@@ -240,9 +263,9 @@ GitLab sellers can also refer to the [partner billing section](/handbook/sales/f
 
 #### Rules of Engagement for Distributor Quotes and Orders
 
-Distributors work directly with GitLab Sellers on the quoting and ordering process. GitLab Sellers can leverage the [partner quoting resources](/handbook/sales/field-operations/channel-operations/#partner-quoting-overview-and-resources), [distributor contact information](/handbook/sales/field-operations/channel-operations/#distributor-requirements-and-coverage-by-geo-and-market), and [GitLab Sales FAQ - Selling with Partners](/handbook/sales/field-operations/channel-operations/sales-faq/) to aid in the quote and order process.
+Distributors work directly with GitLab Sellers and/or Ecosysetm Specialists on the quoting and ordering process. GitLab Sellers can leverage the [partner quoting resources](/handbook/sales/field-operations/channel-operations/#partner-quoting-overview-and-resources), [distributor contact information](/handbook/sales/field-operations/channel-operations/#distributor-requirements-and-coverage-by-geo-and-market), and [GitLab Sales FAQ - Selling with Partners](/handbook/sales/field-operations/channel-operations/sales-faq/) to aid in the quote and order process.
 
-If a reseller requests a quote directly from a distributor via the aliases above, any non-PubSec distributors may contact `partnersupport@gitlab.com` to request an official quote. Partner Support will forward the request to the GitLab Sales Rep that owns the customer account/opportunity for Sales to work the opportunity with the distributor, including creating and providing the quote.
+If a reseller requests a quote directly from a distributor via the aliases above, non-PubSec distributors may submit a quote request through the partner portal or work with their account executive. Distributors may contact `partnersupport@gitlab.com` if they are unsure of who their account executive is. Partner Support will forward the request to the GitLab Sales Rep that owns the customer account/opportunity for Sales to work the opportunity with the distributor, including creating and providing the quote (if applicable).
 
 If a GitLab Sales Rep is working directly with a reseller and needs to quote that reseller via a distributor (e.g., they are an Open partner), Sales can leverage the resources linked in this section above to create the quote and send to distribution.
 
@@ -273,7 +296,7 @@ Partners and GitLab Sellers frequently ask questions on how to collaborate with 
 
 ### Section I: Partner Sourced Deal Registration
 
-- **DR - Partner**: The reseller partner that 'submitted' the Partner Sourced Deal Registration that the GitLab Sales Team subsequently 'approved' in the system
+- **DR - Partner**: The reseller partner that 'submitted' the Partner Sourced Deal Registration that the GitLab subsequently 'approved' in the system
 - **DR - Partner Deal Type**:
   - _MSP_: The partner purchases _and owns_ the license on behalf of the customer
   - _Resale_: The partner is actually transacting the deal on their paper
@@ -294,7 +317,7 @@ Partners and GitLab Sellers frequently ask questions on how to collaborate with 
 
 ### Section III: Partner Contribution Data
 
-- **Referral**: A link to the Labra/AWS registration record
+- **Referral**: A link to the AWS/ACE co-sell registration record
 - **ESM/Cloud ESM Notes**: ESMs and Cloud ESMs enter partner opportuity notes and next steps here
 - **Alliance Partner Opp ID**: ESMs and Cloud ESMs enter the cloud partner (AWS or GCP) co-sell registration ID here
 - **Platform Partner**:  Customer's platform that GitLab is being deployed
@@ -431,7 +454,7 @@ Refer to the following sections for step-by-step instructions on how to process 
 
 GitLab's Ecosystem Sales Managers, Sales Reps, and Area Sales Managers collaborate to review and action Partner Sourced Deal Registration submissions. Refer to the [Partner Sourced Deal Registration: How it Works](/handbook/sales/field-operations/channel-operations/#partner-sourced-deal-registration-how-it-works) section for details on the review and approval process.
 
-**The SLA for GitLab to communicate with partners on a Partner Sourced Deal Registration is two business days. There must be contact with the registering partner within two business days, whether it be initial outreach to discuss the registration, a request for more information, approval, or rejection.**
+**The SLA for GitLab to communicate with partners on a Partner Sourced Deal Registration is two business days. There must be contact with the registering partner within two business days, whether it be initial outreach to discuss the registration, a request for more information, approval, or rejection.** Registrations will be auto-approved after 10 days of submission if not already actioned.
 
 There can only be one Partner Sourced Deal Registration approved for an opportunity, _as only one partner can source a deal_. As a reminder, Partner Sourced Deal Registrations are opportunity-based and partners cannot register an account.
 
