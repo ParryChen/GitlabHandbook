@@ -1,6 +1,6 @@
 ---
 title: "PSIRT Case Lifecycle"
-description: Description of how PSIRT will manage cases 
+description: Description of how PSIRT will manage cases
 ---
 Last updated: September 2, 2025
 
@@ -10,11 +10,11 @@ PSIRT Analysts and Engineers work together to investigate reports of security vu
 
 The PSIRT investigates reports from the following sources:
 
-- HackerOne  
-- Customer  
-- VAT  
-- Public/News  
-- Security Tooling with demonstrable exploitation  
+- HackerOne
+- Customer
+- VAT
+- Public/News
+- Security Tooling with demonstrable exploitation
 - Internal Security Research
 
 PSIRT raises an incident when a critical vulnerability is being actively exploited or is publicly known. See the [Unified Incident Severity Matrix](/handbook/engineering/infrastructure/incident-management/#severities) once it's in the handbook for details of how the PSIRT works within the GitLab incident process. Otherwise, reports are investigated, filed, and remediated within established SLAs.
@@ -22,7 +22,7 @@ PSIRT raises an incident when a critical vulnerability is being actively exploit
 ## PSIRT Case Investigation
 
 PSIRT cases have six stages. The first two stages, triage and assessment, are completed within PSIRT while the last four stages involve cross-functional work with multiple teams in Engineering and Delivery.
-  
+
 **Note:** The PSIRT triage process does not correspond to the Triage stage of a HackerOne case.
 
 | Stage | Triage | Assessment | Remediation | Validation | Release | Post-release |
@@ -39,23 +39,23 @@ The PSIRT Triage workflow ensures accurate initial assessment and proper routing
 
 The following workflow applies to all reports within the scope of PSIRT but may include steps that are only applicable to HackerOne reports.
 
-1. Monitor for new reports in [HackerOne](https://hackerone.com/bugs?organization_inbox_handle=gitlab_inbox&assigned_to_group_ids%5B%5D=108264&text_query=&end_date=&reported_to_team=&sort_direction=descending&sort_type=latest_activity&start_date=), email, and Slack.  
-2. Acknowledge Receipt  
+1. Monitor for new reports in [HackerOne](https://hackerone.com/bugs?organization_inbox_handle=gitlab_inbox&assigned_to_group_ids%5B%5D=108264&text_query=&end_date=&reported_to_team=&sort_direction=descending&sort_type=latest_activity&start_date=), email, and Slack.
+2. Acknowledge Receipt
    - Confirm receipt of the vulnerability report to the finder
-3. Completeness Check  
-   - Assess the report to determine if there are sufficient details to proceed  
+3. Completeness Check
+   - Assess the report to determine if there are sufficient details to proceed
    - If incomplete: Ask the finder for additional details before continuing
-4. Check for handoff  
-   - Handoff to Vulnerability Management   
-     1. If the report is of a published CVE that is not critical and has no GitLab specific POC, check the Known Exploited Vulnerabilities list  
-     2. If not on [KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog): Hand off to Vulnerability Management  
-   - Handoff to SecOps:  
-     1. If the report is of a published CVE that is critical and on the KEV list, trigger Heightened Watch  
+4. Check for handoff
+   - Handoff to Vulnerability Management
+     1. If the report is of a published CVE that is not critical and has no GitLab specific POC, check the Known Exploited Vulnerabilities list
+     2. If not on [KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog): Hand off to Vulnerability Management
+   - Handoff to SecOps:
+     1. If the report is of a published CVE that is critical and on the KEV list, trigger Heightened Watch
      2. If the report is within the SecOps scope, hand off to SecOps
-5. For remaining reports, validate the report  
-   - Review the report to determine if there is a potential vulnerability  
-   - If invalid: Inform the issue reporter and update the report as required, then disengage  
-   - If the report is potentially valid, classify the severity level (Critical, High, Medium, Low and complete the Triage Assessment section of the issue.  
+5. For remaining reports, validate the report
+   - Review the report to determine if there is a potential vulnerability
+   - If invalid: Inform the issue reporter and update the report as required, then disengage
+   - If the report is potentially valid, classify the severity level (Critical, High, Medium, Low and complete the Triage Assessment section of the issue.
 6. Open
 7. Assign to Security Engineer
 8. (HackerOne) Monitor report for additional details or requests for updates
@@ -66,29 +66,29 @@ The assessment phase is primarily a technical evaluation period where PSIRT Engi
 
 ### PSIRT Engineer Tasks
 
-1. Once assigned, complete technical vulnerability analysis  
-   - Vulnerability Reproduction: Confirm and reproduce the reported vulnerability  
-   - Platform and Version Identification: Determine all affected platforms and versions  
+1. Once assigned, complete technical vulnerability analysis
+   - Vulnerability Reproduction: Confirm and reproduce the reported vulnerability
+   - Platform and Version Identification: Determine all affected platforms and versions
    - Exploitability Research: Assess how easily the vulnerability can be exploited
-   - Severity Assessment: Evaluate the technical severity level  
-   - Impact Analysis: Conduct STRIDE methodology assessment to understand security impact  
-   - CVSS Scoring: Calculate the Common Vulnerability Scoring System score  
+   - Severity Assessment: Evaluate the technical severity level
+   - Impact Analysis: Conduct STRIDE methodology assessment to understand security impact
+   - CVSS Scoring: Calculate the Common Vulnerability Scoring System score
    - CWE Classification: Assign appropriate [Common Weakness Enumeration](/handbook/engineering/development/sec/secure/products/metrics/) category
-2. Record all findings and technical details in the PSIRT investigation issue  
-   - If GitLab is not impacted, identify reason and assign to Security Analyst for followup to finder   
+2. Record all findings and technical details in the PSIRT investigation issue
+   - If GitLab is not impacted, identify reason and assign to Security Analyst for followup to finder
    - If GitLab is impacted, complete assessment and file issue for Engineering remediation; ping Security Analyst to pay bounty and move HackerOne report to Triaged
-3. IOC Analysis: If the issue is critical, determine if Indicators of Compromise can be identified  
+3. IOC Analysis: If the issue is critical, determine if Indicators of Compromise can be identified
    - If Indicators of Compromise can be identified, open a joint PSIRT/SIRT investigation for SIRT to look for IOC exploitation markers.
-   - If exploitation is indicated, open SIRT incident  
+   - If exploitation is indicated, open SIRT incident
    - Otherwise, implement Heightened Watch
 
 ### PSIRT Analyst Tasks
 
-1. Complete Bounty and Administrative Tasks  
+1. Complete Bounty and Administrative Tasks
    - If GitLab is not impacted, follow up with finder
-   - If GitLab is impacted:  
-     - For HackerOne reports pay appropriate bounty and move issue to Triaged state in HackerOne  
-     - For other reports, follow up with finder  
+   - If GitLab is impacted:
+     - For HackerOne reports pay appropriate bounty and move issue to Triaged state in HackerOne
+     - For other reports, follow up with finder
    - If Heightened Watch, monitor for escalation to Incident
 
 ## PSIRT Remediation Workflow
@@ -96,7 +96,7 @@ The assessment phase is primarily a technical evaluation period where PSIRT Engi
 ### PSIRT Engineer Tasks
 
 1. In parallel with Remediation:
-   - Variant Hunting: Search for related vulnerabilities or attack vectors  
+   - Variant Hunting: Search for related vulnerabilities or attack vectors
    - Mitigation Identification: Identify potential mitigations and workarounds
 
 ## PSIRT Validation Workflow
@@ -105,8 +105,8 @@ The verification phase serves as a quality gate to ensure vulnerabilities are pr
 
 ### PSIRT Engineer Tasks
 
-1. [Validate Fix](/handbook/security/product-security/application-security/runbooks/verifying-security-fixes/) in MR Review  
-   - If fix is adequate, approve MR  
+1. [Validate Fix](/handbook/security/product-security/application-security/runbooks/verifying-security-fixes/) in MR Review
+   - If fix is adequate, approve MR
    - If fix is inadequate, approve MR and confirm affected platforms, versions, severity, CWE and CVSS score
 
 ## PSIRT Release Workflow
@@ -125,8 +125,7 @@ The post-release tasks are shared between engineers and analysts.
 
 ### PSIRT Analyst Tasks
 
-1. If the issue is critical, schedule a retrospective and prepare executive reporting. Work in conjunction with SIRT if the issue was a joint SIRT/PSIRT responsibility.  
+1. If the issue is critical, schedule a retrospective and prepare executive reporting. Work in conjunction with SIRT if the issue was a joint SIRT/PSIRT responsibility.
 2. Create and/or contribute to the [Release Retro issue](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/new?description_template=release_retro)
 3. Add to the Monthly Business Report (TBD)
 4. Ensure that the HackerOne report is closed.
-
