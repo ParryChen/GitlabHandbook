@@ -27,4 +27,3 @@ Everyone at GitLab uses our GitLab tool in their daily work. This page details i
 - [Edit this website locally](/handbook/about/editing-handbook/)
 - [Start using git on the command line](https://docs.gitlab.com/ee/topics/git/commands.html)
 - [Practical Handbook Edits](/handbook/about/editing-handbook/practical-handbook-edits/)
-- [How to solve a broken pipeline](/handbook/about/editing-handbook/#how-to-solve-a-broken-pipeline-in-a-merge-request)
