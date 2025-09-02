@@ -414,9 +414,10 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 ![Approved WFH Equipment List](/images/finance/expenses/approved-wfh-equipment-list.png)
 
-# Approved WFH Equipment List
+## Approved WFH Equipment List
 
-## **Computer Equipment/Other**
+### Computer Equipment/Other
+
 - Keyboard
 - Mouse
 - Webcam
@@ -429,17 +430,20 @@ The company will cover all work-related travel expenses. This includes lodging a
 - Replacement for Laptop battery
 - Replacement for Laptop charger
 
-## **Furniture**
+### Furniture
+
 - Desk or Work Table
 - Ergonomic office chair
 - Footrest
 - Laptop Stand
 
-## **Lighting & Environmental**
+### Lighting & Environmental
+
 - Desk Lamp or task lighting
 - Whiteboard or bulletin board
 
-## **Other**
+### Other
+
 - Printer, scanner, or all-in-one device
 - Shredder
 - Laptop bag/case
@@ -540,12 +544,12 @@ The company will cover all work-related travel expenses. This includes lodging a
 
 - To maintain your home office equipment, certain items may be required from time to time. Please see list below for acceptable office supplies and consumables.
 - Limit is set at $50.00 per month.
-
 ![Approved Office Supplies List](/images/finance/expenses/approved-office-supplies-list.png)
 
-# Approved Office Supplies List
+## Approved Office Supplies List
 
-## **Office Supplies**
+### Office Supplies
+
 - Printer ink, toner, and paper
 - Stapler
 - Hole punch
