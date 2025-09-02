@@ -54,6 +54,20 @@ graph TD;
     G --> H[Remediation/Closure]
 ```
 
+### Service Level Commitments
+
+These commitments establish standardized timing expectations for each phase of the security risk management process. They ensure consistent response times across all security teams and provide clear expectations to business stakeholders regarding when they can expect actions and responses during the risk lifecycle.
+
+| Phase | Duration |
+|-------|----------|
+| Risk Rating | 2 business days |
+| Recommendation Development | 1 business day |
+| Business Acknowledgment | 2 business days |
+| Action Plan Development | 5 business days |
+| Security Acknowledgment | 2 business days |
+| Monitoring Setup | 1 business day |
+| Remediation/Closure | Based on risk source and priority |
+
 ### Identification
 
 Each team in Security has their own defined workflows. One of the outputs of these workflows is a risk being identified that requires action or remediation. In order to normalize risks in order to assess priority, the following steps should be completed.
