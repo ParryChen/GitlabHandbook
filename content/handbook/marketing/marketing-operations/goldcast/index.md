@@ -451,7 +451,7 @@ Once connected, Marketo program tokens will automatically populate, confirming s
 
 | Scenario | Recommended Method | Template Choice |
 | ------ | ------ | ------ |
-|   Simple workflow, want auto-creation    |   Goldcast First    | Gitlab Primary Template (auto-Marketo) |
+|   Simple workflow, want auto-creation    |   Goldcast First    |Use this section to find individualGitlab Primary Template (auto-Marketo) |
 |   Need custom Marketo setup first |  Marketo First  | Gitlab Primary Template (w/o Marketo) |
 | Localized event | Goldcast First | Localized Template | 
 | Dry runs/Testing | Goldcast First | Gitlab Primary Template (auto-Marketo) |
@@ -639,7 +639,7 @@ _Available Data_
 _Magic Links_
 
 - Purpose: Direct access links emailed to registrants
-- Troubleshooting: Use this section to find individual attendee access links and share their custom link with them 
+- Troubleshooting: Use Analytics tab to find individual attendee access links and share their custom link with them 
 - Access: Available in Analytics dashboard
  _Note: Not all Goldcast data syncs to Marketo at launch. Export capabilities for additional data planned for future releases._
 
