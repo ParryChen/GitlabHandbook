@@ -424,6 +424,9 @@ _Note: Renaming doesn't affect sync or Goldcast event_
 
 1. Navigate to your program in Marketo
 2. Find Program ID in URL: classic/ME**00000**A1
+
+![Goldcast Marketo ID](images/marketing/marketing-operations/goldcast/goldcast_marketoid.png)
+
 3. Copy the number between the letters (e.g., 24014)
 
 #### Step 3: Goldcast Event Creation
