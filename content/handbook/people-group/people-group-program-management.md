@@ -26,6 +26,7 @@ Regardless of the team, our Program Management key competencies are consistent t
 ### Collaboration Framework
 
 When multiple Program Managers work on the same project:
+
 - The Program Manager from the DRI team leads end-to-end management
 - Other Program Managers partner from their team's prospective
 - Close Collaboration ensures unified execution
