@@ -354,7 +354,7 @@ Best For: Complex, multi-format events
 
 Users can start event creation in either Goldcast or Marketo. Choose based on your workflow preference and setup requirements.
 
-### Event Creation in Goldcast
+### Event Creation in Goldcast (Preferred method)
 
 #### Step 1: Initial Setup
 
