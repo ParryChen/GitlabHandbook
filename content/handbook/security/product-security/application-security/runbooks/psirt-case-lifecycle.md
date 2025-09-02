@@ -17,7 +17,7 @@ The PSIRT investigates reports from the following sources:
 - Security Tooling with demonstrable exploitation  
 - Internal Security Research
 
-PSIRT raises an incident when a critical vulnerability is being actively exploited or is publicly known. See the [Unified Incident Severity Matrix](https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/#severities) once it's in the handbook for details of how the PSIRT works within the GitLab incident process. Otherwise, reports are investigated, filed, and remediated within established SLAs.
+PSIRT raises an incident when a critical vulnerability is being actively exploited or is publicly known. See the [Unified Incident Severity Matrix](/handbook/engineering/infrastructure/incident-management/#severities) once it's in the handbook for details of how the PSIRT works within the GitLab incident process. Otherwise, reports are investigated, filed, and remediated within established SLAs.
 
 ## PSIRT Case Investigation
 
@@ -73,7 +73,7 @@ The assessment phase is primarily a technical evaluation period where PSIRT Engi
    - Severity Assessment: Evaluate the technical severity level  
    - Impact Analysis: Conduct STRIDE methodology assessment to understand security impact  
    - CVSS Scoring: Calculate the Common Vulnerability Scoring System score  
-   - CWE Classification: Assign appropriate [Common Weakness Enumeration](https://handbook.gitlab.com/handbook/engineering/development/sec/secure/products/metrics/) category
+   - CWE Classification: Assign appropriate [Common Weakness Enumeration](/handbook/engineering/development/sec/secure/products/metrics/) category
 2. Record all findings and technical details in the PSIRT investigation issue  
    - If GitLab is not impacted, identify reason and assign to Security Analyst for followup to finder   
    - If GitLab is impacted, complete assessment and file issue for Engineering remediation; ping Security Analyst to pay bounty and move HackerOne report to Triaged
@@ -126,7 +126,7 @@ The post-release tasks are shared between engineers and analysts.
 ### PSIRT Analyst Tasks
 
 1. If the issue is critical, schedule a retrospective and prepare executive reporting. Work in conjunction with SIRT if the issue was a joint SIRT/PSIRT responsibility.  
-2. Create and/or contribute to the Release Retro issue
+2. Create and/or contribute to the [Release Retro issue](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/appsec-team/-/issues/new?description_template=release_retro)
 3. Add to the Monthly Business Report (TBD)
 4. Ensure that the HackerOne report is closed.
 
