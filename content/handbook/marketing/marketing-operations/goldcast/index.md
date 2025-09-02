@@ -416,7 +416,7 @@ _Note: Renaming doesn't affect sync or Goldcast event_
 
 #### Step 1: Program Setup
 
-1. Duplicate the template: YYYYMMDD_EventName_Webcast_Goldcast_template
+1. Duplicate the template: `YYYYMMDD_EventName_Webcast_Goldcast_template`
 2. Move to appropriate quarter folder
 3. Follow standard naming convention
 
