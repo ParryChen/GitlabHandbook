@@ -18,7 +18,6 @@ The mission of the generational understanding [TMAG](/handbook/company/culture/i
 - [Rakhi Reddy](https://gitlab.com/rakhireddy) - Helping in Organising Events in APAC Timezone.
 - [Tomas Bulva](https://gitlab.com/tbulva) - Helping in Organising Events in AMER/EMEA Timezone.
 
-
 ## Executive sponsors
 
 - [Tim Zallmann](https://gitlab.com/timzallmann)
