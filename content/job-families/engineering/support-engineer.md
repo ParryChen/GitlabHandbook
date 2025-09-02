@@ -162,7 +162,7 @@ Support Engineers with verified US Citizenship may join the GitLab US Government
 
 There are a number of challenges that are unique when it comes to supporting the customer environments that an engineer may encounter in the US Government space. Some of those challenges may include highly sanitized and redacted troubleshooting information, inability to screen share or provide screenshots, etc. You can learn more about working on tickets in the US Government Support portal [here](/handbook/support/workflows/usgovernment_tickets/). If you look forward to the aforementioned challenges and meet the requirements for US Government Support, apply today!
 
-##### Requirements
+#### Requirements
 
 In addition to the above requirements for Global Support Engineers, you will need:
 
