@@ -73,7 +73,6 @@ The Learning & Development team has a number of resources to help team members l
 1. Slack: `#learninganddevelopment`
 1. Email Us: `learning@gitlab.com`
 
-
 ### Work With Us
 
 The [work with us](/handbook/people-group/learning-and-development/work-with-us/) page outlines issue templates and processes that are managed on our [Learning and Development issue board](https://gitlab.com/gitlab-com/people-group/learning-and-development/-/issues). We review and classify requests based on the scalability and possible organizational impact. Learning solutions that can be applied and used company-wide take priority. Our process includes:
