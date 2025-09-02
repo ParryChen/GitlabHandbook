@@ -149,7 +149,7 @@ The workflow ID can be found in the `workflowId` field.
 
 1. Go to your GitLab project
 1. Open the Duo Chat interface (chat icon in the sidebar or top navigation)
-1. **Browser Developer Tools**: Open browser dev tools (F12) → Network tab → look for API calls to `/ai/duo_chat` - the workflow ID is in the request/response
+1. Open browser dev tools (F12) → Network tab → look for GraphQL requests
 1. Ask Agentic Chat a question
 1. Open the `graphql` request
    1. Verify the goal in the variable section of the `Payload` of the GraphQL call matches the question you asked agentic chat.
