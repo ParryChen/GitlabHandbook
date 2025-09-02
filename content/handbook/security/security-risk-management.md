@@ -123,7 +123,7 @@ Use the standardized GitLab [priority](https://docs.gitlab.com/development/label
 
 #### Severity Rating (Technical Impact and Complexity)
 
-| Severity | Label | Definition | Examples | Remediation SLA |
+| Severity | Label | Definition | Examples | Remediation SLO |
 |----------|-------|------------|----------|-----------------|
 | **1 (Blocker)** | `severity::1` | Security issue that completely blocks normal operations or causes data loss | System compromise with no workaround, active data breach, critical control failure | Immediate mitigation required |
 | **2 (Critical)** | `severity::2` | Security issue with significant impact but complex workaround available | Critical vulnerabilities with limited exploit scenarios, major compliance gaps | 30 days for Critical vulnerabilities, 90 days for observations |
