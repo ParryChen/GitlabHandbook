@@ -19,6 +19,8 @@ The alignment process outlines a joint approach across product-driven and
 engineering-driven initiatives while ensuring clear communication channels with
 various stakeholders.
 
+Note: During the remainder of FY26 (through January 2026), the team will participate in continuous planning. Our goal is to deliver a 4-quarter roadmap that is in alignment with industry-wide trends and maturing SaaS companies similar to GitLab.
+
 ## Resource Allocation Framework
 
 We're establishing a balanced approach between product-led and
@@ -514,9 +516,9 @@ If the implementation work is not in the `gitlab-org/` group, a separate interlo
 
 ## R&D Interlock Planning Timelines
 
-- Q2FY27 Sep. 1 - Sep. 30
-- Q3FY27 Oct. 15 - Nov. 15
-- Q4FY27 Dec. 8 - Jan. 30th
+- FY27Q2 Sep. 1, 2025 - Sep. 30, 2025
+- FY27Qe Oct. 15, 2025 - Nov. 15, 2025
+- FY27Q4 Dec. 8, 2025 - Jan. 30th, 2026
 
 ## Best Practices
 
