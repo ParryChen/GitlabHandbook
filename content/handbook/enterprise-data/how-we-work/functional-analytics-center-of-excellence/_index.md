@@ -11,10 +11,11 @@ The FACE (functional analytics center of excellence) is a cross-functional group
 
 ## Context
 
-The [central data team](/handbook/enterprise-data/) serves as the hub for all of our ["spoke" functional analytical teams](/handbook/enterprise-data/#how-data-works-at-gitlab); however, we have an opportunity to establish spokes between the spokes. Enter: the creation of the functional analytics center of excellence (FACE).
+The [enterprise data team](/handbook/enterprise-data/) serves as the hub for all of our ["spoke" functional analytical teams](/handbook/enterprise-data/#how-data-works-at-gitlab); however, we have an opportunity to establish connectivity between the spokes. Enter: the creation of the functional analytics center of excellence (FACE).
 
 ## FACE Teams: what functional analytics teams are participating?
 
+All functional analytics teams are welcome to participate. We regularly see engagement from each of the following analytics teams:
 * [Product Data Insights](/handbook/product/groups/product-analysis/)
 * [Marketing Analytics](/handbook/marketing/strategy-performance/)
 * [HVS-FO Analytics](/handbook/sales/high-velocity-sales-fo-team/hvs_fo_data_ops/)          
@@ -30,8 +31,8 @@ The [central data team](/handbook/enterprise-data/) serves as the hub for all of
 
 ## Outputs of the FACE
 
-- **Cadence**: our teams will meet at least once every month if not more. We will knowledge share, align on joint quarterly projects, and develop/prioritize joint asks we have of the central data team. We will also have fun #StaySpoke.
-- **Consolidated asks to central data team**: we have an opportunity to streamline, consolidate, and prioritize our asks to the central data team. We also partner with the central data team on data program-level evaluations and decisions (eg BI tooling).
+- **Cadence**: our teams will meet at least once every month if not more. We will knowledge share, align on joint quarterly projects, and develop/prioritize joint asks we have of the enterprise data team. We will also have fun #StaySpoke.
+- **Consolidated asks to enterprise data team**: we have an opportunity to streamline, consolidate, and prioritize our asks to the enterprise data team. We also partner with the enterprise data team on data program-level evaluations and decisions (eg BI tooling).
 - **Subject Matter Expert Lookup**: we will develop a documented list of people and their associated areas of expertise. SME's will also be able to document their source of truth resources (eg snippets, dashboards, reports).
 - **Quarterly Projects**: we will propose and pick cross-functional projects for us to work on quarterly. This will make us all more efficient by assigning 1 DRI with 2 or more code reviewers.
 - **Peer Review + Assumptions Approval**: as a part of the quarterly projects, we will establish a code peer review and assumptions approval process that will ensure we will all be enthusiastic adopters of the ultimate output.
@@ -83,5 +84,5 @@ At times, presentations will contain data that is considered [SAFE](/handbook/le
 
 - Slack channel: `#functional_analytics_center_of_excellence`
 - Open an issue in our [Functional Analytics Center of Excellence](https://gitlab.com/gitlab-data/functional-analytics-center-of-excellence/) project
-- Join our biweekly meetings or monthly project turn and shares: ask in our Slack channel
+- Join our biweekly meetings or monthly project turn and shares: ask in our Slack channel or view upcoming events in the [Data Calendar](https://handbook.gitlab.com/handbook/enterprise-data/how-we-work/calendar/)
 - Read our [meeting notes](https://docs.google.com/document/d/1fQ8zO1t4q_YkwatAlfSleFIG5iugQhx3pOiTxqCs4kk/edit?usp=sharing) and watch meeting recordings [access required]
