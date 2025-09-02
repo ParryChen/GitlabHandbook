@@ -339,6 +339,26 @@ The configuration file that the Data Team uses can be found in the [GitLab Data 
 - CTEs with confusing or notable logic should be commented in file and documented in dbt docs.
 - CTEs that are duplicated across models should be pulled out into their own models.
 
+### Aggregations 
+
+- When writing `GROUP BY` clauses in dbt models, prefer using an approach that makes aggregations **explicit and intentional**. This can be achieved by using the [group_by dbt macro](https://github.com/dbt-labs/dbt-utils?tab=readme-ov-file#group_by-source) as well as explicit or positional column references. **Avoid `GROUP BY ALL`,** since it can hide important changes in aggregation logic.  
+
+```sql
+SELECT
+    customer_id,
+    region,
+    SUM(revenue) AS total_revenue
+FROM {{ ref('orders') }}
+-- Either of the following is acceptable
+{{ dbt_utils.group_by(n=2) }}  
+GROUP BY customer_id, region
+GROUP BY 1, 2
+
+-- GROUP BY ALL should be avoided
+GROUP BY all
+```
+
+
 ### Data Types
 
 - Use default data types and not aliases. Review the [Snowflake summary of data types](https://docs.snowflake.com/en/sql-reference/intro-summary-data-types) for more details. The defaults are:
