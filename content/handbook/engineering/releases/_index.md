@@ -18,24 +18,6 @@ GitLab has three different release types:
 * **[Auto-deploy](/handbook/engineering/deployments-and-releases/deployments/)**: GitLab process to deploy application changes to GitLab.com
 * **[Release managers](https://about.gitlab.com/community/release-managers/)**: DRI's to deliver GitLab releases and performing deployments to GitLab.com
 
-## Resources
-
-### Monthly release
-
-* [When do I need to have my MR merged in order for it to be included into the monthly release](/handbook/engineering/releases/monthly-releases#when-do-i-need-to-have-my-mr-merged-in-order-for-it-to-be-included-into-the-monthly-release)
-
-### Patch release
-
-If you're a GitLab engineer looking:
-
-* To include a bug fix in a patch release, please follow the steps on the [patch release runbook for GitLab engineers](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/patch/engineers.md).
-* To include a security fix in a patch release, please follow the steps on the [security runbook for GitLab engineers](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/security/engineer.md).
-
-### Internal release
-
-* If you're a GitLab engineer looking to fix a high-severity via an internal release, please follow the steps on the
-[internal release runbook for GitLab engineers](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/internal-releases/engineers.md?ref_type=heads).
-
 ### Links
 
 * [Release Manager schedule](https://about.gitlab.com/community/release-managers/)
