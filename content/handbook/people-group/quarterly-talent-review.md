@@ -18,6 +18,7 @@ Goals and benefits of the QTR include the ability to:
 The QTR report will be delivered to PBPs on the 15th day at the start of each quarter (dates below). This report will serve as the foundation for the discussions with division leaders.
 
 ### FY26 Talent QTR Report Dates
+
 - Q1 - May 22
 - Q2 - August 15th (async)
 - Q3 - October 15th
@@ -72,10 +73,10 @@ The QTR report is designed to provide division leadership with key organizationa
 - Executive summary of key takeaways
 - Leadership action items for follow-up
   - This slide will be updated at the beginning of each fiscal year with recommended actions for each division that are rooted in the data that is shared. This will serve as the core divisional Talent Strategy for the FY.
-  - Actions on this slide will continue to be tracked during each review and updated as needed depending on progress made and what each quarter’s data reveals.
+  - Actions on this slide will continue to be tracked during each review and updated as needed depending on progress made and what each quarter's data reveals.
 
 **5. Compensation**
 
 - Average compa-ratio
-- Key Talent aveerage compa-ratio
+- Key Talent average compa-ratio
 - Average compa-ratio by region
