@@ -23,7 +23,7 @@ relationships between directories, files, classes, functions, and dependencies
 through Cypher queries. The architecture includes a scalable approach with
 primary nodes and replicas for high availability, with all requests routed
 through GitLab Rails for authentication and authorization. This feature will
-enable Duo Chat to answer complex repository questions (like "where is method X
+enable AI features to answer complex repository questions (like "where is method X
 defined" or "what dependencies are used in file Y"), while also supporting
 non-AI use cases such as repository statistics and related file discovery when
 browsing code.
@@ -141,8 +141,7 @@ The pod contains the following containers:
 - `gkg-webserver` - long-running Rust HTTP server for graph
   queries and MCP (Model Context Protocol)
 
-All containers share the same persistent volume for data storage, enabling the
-Knowledge Graph services to access the same data plane as the Zoekt services.
+All containers will share the same persistent volume for data storage. This enables Knowledge Graph services to access the same data plan as the Zoekt Services, which is how the GKG services will operate on the gitaly fetched and saved by the Zoekt indexer. 
 
 The main reason for running `gkg-indexer` and `gkg-webserver` as separate
 services in separate containers is better isolation of indexing from querying
