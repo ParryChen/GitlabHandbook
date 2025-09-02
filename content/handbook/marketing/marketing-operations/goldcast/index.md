@@ -640,7 +640,8 @@ _Magic Links_
 
 - Purpose: Direct access links emailed to registrants
 - Troubleshooting: Use Analytics tab to find individual attendee access links and share their custom link with them 
-- Access: Available in Analytics dashboard
+- Access: Available in Analytics 
+
  _Note: Not all Goldcast data syncs to Marketo at launch. Export capabilities for additional data planned for future releases._
 
 More about Magic Links [here](https://www.goldcast.io/blog-post/attendee-experience-event-login). 
