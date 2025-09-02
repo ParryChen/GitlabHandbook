@@ -16,6 +16,7 @@ The [enterprise data team](/handbook/enterprise-data/) serves as the hub for all
 ## FACE Teams: what functional analytics teams are participating?
 
 All functional analytics teams are welcome to participate. We regularly see engagement from each of the following analytics teams:
+
 * [Product Data Insights](/handbook/product/groups/product-analysis/)
 * [Marketing Analytics](/handbook/marketing/strategy-performance/)
 * [HVS-FO Analytics](/handbook/sales/high-velocity-sales-fo-team/hvs_fo_data_ops/)          
@@ -84,5 +85,5 @@ At times, presentations will contain data that is considered [SAFE](/handbook/le
 
 * Slack channel: `#functional_analytics_center_of_excellence`
 * Open an issue in our [Functional Analytics Center of Excellence](https://gitlab.com/gitlab-data/functional-analytics-center-of-excellence/) project
-* Join our biweekly meetings or monthly project turn and shares: ask in our Slack channel or view upcoming events in the [Data Calendar](https://handbook.gitlab.com/handbook/enterprise-data/how-we-work/calendar/)
+* Join our biweekly meetings or monthly project turn and shares: ask in our Slack channel or view upcoming events in the [Data Calendar](/handbook/enterprise-data/how-we-work/calendar/)
 * Read our [meeting notes](https://docs.google.com/document/d/1fQ8zO1t4q_YkwatAlfSleFIG5iugQhx3pOiTxqCs4kk/edit?usp=sharing) and watch meeting recordings [access required]
