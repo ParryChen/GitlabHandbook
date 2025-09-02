@@ -117,17 +117,10 @@ For some roles, additional modules are also required. Your manager may direct yo
 
 | Module | Duration | Description |
 | ------ | -------- | ----------- |
-
-| [GitLab.com Administration
-Access](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=GitLab-com%20Admin) | 0.5 Day | Admin access is required for some tasks. Other trainings will
-direct you to complete this module. |
+| [GitLab.com Administration Access](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=GitLab-com%20Admin) | 0.5 Day | Admin access is required for some tasks. Other training modules will direct you to complete this module. |
 | [GitLab-com SaaS Account Basics](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?description_template=GitLab-com%20Saas%20Account%20Basics&%5Bissue%5Dtitle=YOUR%20NAME%20-%20GitLab-com%20SaaS%20Account%20Basics) | 4 Days | **(Associate Support Engineer only)** Understand the basics to answer GitLab.com (SaaS) account related tickets |
-
 | [License and Renewals](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?issuable_template=Subscriptions%20License%20and%20Renewals&%5Bissue%5Dtitle=YOUR%20NAME%20-%20Subscriptions%20License%20and%20Renewals) | 2 Weeks | Understand the basics to answer our product's License and Renewals related tickets |
-| [Shift
-Engineer](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?description_template=Shift%20Engineer)
-| 3 Days | **(Shift Engineer only)** Understand the responsibilities of the
-Shift Engineer role |
+| [Shift Engineer](https://gitlab.com/gitlab-com/support/support-training/-/issues/new?description_template=Shift%20Engineer)| 3 Days | **(Shift Engineer only)** Understand the responsibilities of the Shift Engineer role |
 
 When these modules are complete:
 
