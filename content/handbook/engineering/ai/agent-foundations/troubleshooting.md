@@ -104,7 +104,7 @@ The following is an example log output from Agentic Chat:
 
 ```bash
 2025-08-29T18:27:28:088 [debug]: [DuoWorkflowNodeExecutor][1234567] Running workflow: {
-        "goal": "This is an example question got Agentic Chat to show what happens in the logs",
+        "goal": "This is an example question for Agentic Chat to show what happens in the logs",
         "type": "chat",
         "existingWorkflowId": "1234567",
         "metadata": {
@@ -141,11 +141,11 @@ The workflow ID can be found in the `workflowId` field.
 
 1. Enable Debug Logging - In the GitLab Duo tools setting menu under `Advanced` expand the `GitLab Language Server` section set the `Logging`->`Log Level` setting to `debug`
 1. Ask Agentic Chat a question
-1. Open the `idea.log` log file in your desired debugger
+1. Open the `idea.log` log file in your preferred log viewer
    1. Search for `workflowId` in the logs.
        * Ensure that the goal matches the question you were asking.
 
-##### From Web Interface (GitLab.com)
+#### From Web Interface (GitLab.com)
 
 1. Go to your GitLab project
 1. Open the Duo Chat interface (chat icon in the sidebar or top navigation)
