@@ -22,7 +22,7 @@ graph TD
     DE --> DA[Development Analytics]
     click DA "/handbook/engineering/infrastructure-platforms/developer-experience/development-analytics"
     DE --> DT[Developer Tooling]
-    click DT "/handbook/engineering/infrastructure-platforms/developer-experience/developer-tooling"
+    click DT "/handbook/engineering/infrastructure-platforms/developer-experience/development-tooling"
     DE --> FR[Feature Readiness]
     click FR "/handbook/engineering/infrastructure-platforms/developer-experience/feature-readiness"
     DE --> PE[Performance Enablement]
