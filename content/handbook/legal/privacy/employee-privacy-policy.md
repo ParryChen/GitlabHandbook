@@ -1,27 +1,27 @@
 ---
-title: "Employee Privacy Policy"
-description: "This Employee Privacy Policy explains what types of personal data we may collect about our employees and how it may be used"
+title: "Team Member Privacy Policy"
+description: "This Team Meber Privacy Policy explains what types of personal data we may collect about our employees and how it may be used"
 ---
 
-This Employee Privacy Policy ("Privacy Policy") explains what types of personal data we may collect about our employees and how it may be used.
+This Team Member Privacy Policy ("Privacy Policy") explains what types of personal data we may collect about our employees consultants, individual contractors and contingent workers ("Team Member(s)") and how it may be used.
 
-While this Privacy Policy is intended to describe the broadest range of our data processing activities globally, those processing activities may be more limited in some jurisdictions based on the restrictions of their laws. For example, the laws of a country may limit the types of personal data we can collect or the manner in which we process that data. In those instances, we adjust our internal policies and practices to reflect the requirements of local law.
-
-For personal data collected under this Privacy Policy, the controller will be GitLab and the GitLab affiliates by which you are employed. For, (i) specific security concerns around your data, (ii) in the event you feel that you have not received proper attention to your data request, or (iii) have any other data privacy concerns, please contact GitLab Privacy Team by emailing [dpo@gitlab.com](mailto:dpo@gitlab.com).
-
-GitLab, Inc. is a global company with its headquarters in the U.S. This means that personal data may be used, processed, and transferred to the United States and other countries or territories and those countries or territories may not offer the same level of data protection as the country where you reside, including the European Economic Area.  However, GitLab will ensure that appropriate or suitable safeguards are in place to protect your personal data and that transfer of your personal data complies with applicable data protection laws. Where required by applicable data protection laws, GitLab has ensured that service providers (including other GitLab affiliates) sign standard contractual clauses as approved by the European Commission or other supervisory authority with jurisdiction over the relevant GitLab data exporter (which typically will be your employer).
+Before reading further, please note you have the right to object to the processing of your personal data where we rely on legitimate interest as our legal basis. This right is explained in detail below and you can exercise it by contacting us at dpo@gitlab.com.
 
 *Who is collecting your personal data (who is the data controller)?*
 
-The GitLab entity that is a party to your employment contract or contract for services or otherwise employs you will be the data controller of your personal data.  The following are the GitLab entities that act as controller:  GitLab, Inc., GitLab, LLC., GitLab BV, GitLab GK, GitLab GmbH, GitLab PTY Ltd, GitLab Canada Corp, GitLab IT BV, GitLab UK, Ltd., GitLab Ireland Ltd., GitLab Korea Limited, GitLab Singapore Pte Ltd., GitLab France S.A.S. and other GitLab subsidiaries throughout the globe (collectively "GitLab").
+For personal data collected under this Privacy Policy, the controller will be the GitLab entity that is a party to your employment contract, or contract for services, or otherwise employs you. You can find a list of the GitLab entities (collectively, “GitLab”) that act as a controller for your personal data [here](https://about.gitlab.com/company/visiting/).
 
-GitLab affiliates may act as processors on behalf of other GitLab affiliates and/ or controllers.  Furthermore, GitLab, its affiliates and subsidiaries participate in a group-wide IT system in order to harmonize GitLab's IT infrastructure and its use (the "System"). The System also may hold data on all employees, workers, individual contractors and contingent workers ("Staff"). Insofar the System serves to improve and harmonize most of the human resources ("HR") processes within GitLab. GitLab, Inc. in the U.S. is responsible for the System.
+If you are employed by a Professional Employment Organization (“PEO(s)”), your personal data may be processed according to both this Privacy Policy and any separate privacy policies published by your PEO as your Employer of Record.
 
-*Applicability of Other GitLab Privacy Policies*
+GitLab entities may act as controllers or processors on behalf of other GitLab entities and/or controllers. Furthermore, GitLab Inc, its affiliate entities and its subsidiaries participate in group-wide IT systems in order to harmonize GitLab’s IT infrastructure and its use. These systems may hold personal data on all Team Members. Insofar that these systems serve to improve and harmonize most of the [People Group](https://handbook.gitlab.com/handbook/people-group/) processes within GitLab, GitLab Inc. in the U.S. is responsible for these systems.
 
-The websites of GitLab (e.g., [about.gitlab.com](https://about.gitlab.com/)) have separate privacy policies and terms of use that apply to their use. Additionally, some of our third party products and services may have separate privacy policies and terms of use that apply to their use. Any personal data collected in connection with your use of those websites or products and services are not subject to this Privacy Policy.  If you are unsure how or if this Privacy Policy applies to you, please contact our Data Privacy Officer.
+*Applicability of other GitLab Privacy Policies*
 
-*Third Party Services*
+The websites of GitLab (e.g., [about.gitlab.com](https://about.gitlab.com/)) have separate privacy policies that apply to their use. If we collect, store, or process your personal data as part of the recruitment process, then the [Recruitment Privacy Policy](https://handbook.gitlab.com/handbook/hiring/candidate-faq/recruitment-privacy-policy/) will apply to that processing. 
+
+Additionally, some of our third-party products and services may have separate privacy policies that apply to their use. Any personal data collected in connection with your use of those websites or products and services are not subject to this Privacy Policy. If you are unsure how or if this Privacy Policy applies to you, please contact our Privacy Team at dpo@gitlab.com.
+
+*Third-Party Services*
 
 In some cases, you may provide personal data to third parties that GitLab works with or that provide services to GitLab.  This includes, those parties identified in the [Tech Stack Application YAML](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) ("Third Parties").
 
