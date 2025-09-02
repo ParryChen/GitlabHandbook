@@ -1013,9 +1013,7 @@ Event attendees can view the Goldcast UI in any of the previously mentioned lang
 
 #### Speaker Emails
 
-When adding speakers to an event, the Speaker Invite/Instructions email will be set to the Primary Language initially but can be switched to a standard English template in the Email Schedule section of the event.
-
-![Goldcast Speaker Instruction Email](images/marketing/marketing-operations/goldcast/goldcast_speakeremails.png)
+When adding speakers to an event, the Speaker Invite/Instructions email will be set to the Primary Language initially but can beswitched to a standard English template in the Email Schedule section of the event.
 
 If you would like to send a Primary Language email to one speaker and the standard English email to a different speaker, switch the Speaker Invite/Instructions email before adding one speaker or the other.
 
