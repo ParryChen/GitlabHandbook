@@ -451,7 +451,7 @@ Once connected, Marketo program tokens will automatically populate, confirming s
 
 | Scenario | Recommended Method | Template Choice |
 | ------ | ------ | ------ |
-|   Simple workflow, want auto-creation    |   Goldcast First    |Use this section to find individualGitlab Primary Template (auto-Marketo) |
+|   Simple workflow, want auto-creation    |   Goldcast First    | Gitlab Primary Template (auto-Marketo) |
 |   Need custom Marketo setup first |  Marketo First  | Gitlab Primary Template (w/o Marketo) |
 | Localized event | Goldcast First | Localized Template | 
 | Dry runs/Testing | Goldcast First | Gitlab Primary Template (auto-Marketo) |
