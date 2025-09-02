@@ -177,11 +177,11 @@ The workflow ID in this example is `1234567`
 
 When requesting assistance, please provide:
 
-- **Workflow ID**: Essential for tracing the specific execution
-- **Expected vs. Actual behavior**: What you expected to happen vs. what actually happened
-- **Steps to reproduce**: If the issue is reproducible
-- **Timestamp**: When the issue occurred (helps narrow down logs)
-- **Any error messages**: Screenshots or copied text of error messages
+* **Workflow ID**: Essential for tracing the specific execution
+* **Expected vs. Actual behavior**: What you expected to happen vs. what actually happened
+* **Steps to reproduce**: If the issue is reproducible
+* **Timestamp**: When the issue occurred (helps narrow down logs)
+* **Any error messages**: Screenshots or copied text of error messages
 
 ## Tips and tricks
 
