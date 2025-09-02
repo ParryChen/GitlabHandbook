@@ -17,10 +17,10 @@ The [central data team](/handbook/enterprise-data/) serves as the hub for all of
 
 * [Product Data Insights](/handbook/product/groups/product-analysis/)
 * [Marketing Analytics](/handbook/marketing/strategy-performance/)
-* [HVS-FO](/handbook/sales/high-velocity-sales-fo-team/hvs_fo_data_ops/)          
+* [HVS-FO Analytics](/handbook/sales/high-velocity-sales-fo-team/hvs_fo_data_ops/)          
 * [Sales Analytics](/handbook/sales/field-operations/sales-strategy/)
 * [People Analytics](/handbook/people-group/people-ops-tech-analytics/people-analytics/)
-* [Central Data Team](/handbook/enterprise-data/)
+* [Enterprise Data Team](/handbook/enterprise-data/)
 
 ## Objectives of the FACE
 
