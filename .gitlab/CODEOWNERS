@@ -79,7 +79,7 @@
 /content/handbook/company/culture/inclusion/erg-gitlab-diversability.md @jgladen @sarahwaldner @leeeee-gtlb
 /content/handbook/company/culture/inclusion/tmag-gitlab-generational-understanding.md @rallen3  @mdrussell @terrichu
 /content/handbook/company/culture/inclusion/tmrg-gitlab-gente.md @pmejia @romerg
-/content/handbook/company/culture/inclusion/tmrg-global-voices.md @eliran.mesika @twoodham @marin
+/content/handbook/company/culture/inclusion/tmrg-global-voices.md @eliran.mesika @marin @maw
 
 ^[customer-success]
 /content/handbook/customer-success/ @spatching @kgeorgeson
@@ -140,16 +140,16 @@
 /content/handbook/engineering/devops/ops/verify/runner/ @nicolewilliams
 /content/handbook/engineering/devops/ops/verify/ci-platform/ @cheryl.li @drew
 /content/handbook/engineering/development/processes/infra-dev-escalation/ @jameslopez
-/content/handbook/engineering/development/sec/ @twoodham @rvider @mmishaev
+/content/handbook/engineering/development/sec/ @rvider @mmishaev @maw
 /content/handbook/engineering/development/sec/software-supply-chain-security/ @adil.farrukh @jayswain @nrosandich @ken.mcdonald @mmishaev
 /content/handbook/engineering/development/sec/software-supply-chain-security/anti-abuse.md @jayswain
 /content/handbook/engineering/development/sec/software-supply-chain-security/authentication.md @adil.farrukh
 /content/handbook/engineering/development/sec/software-supply-chain-security/authorization.md @jayswain
 /content/handbook/engineering/development/sec/software-supply-chain-security/compliance.md @nrosandich
 /content/handbook/engineering/development/sec/software-supply-chain-security/pipeline-security/ @ken.mcdonald
-/content/handbook/engineering/development/sec/secure/ @twoodham
-/content/handbook/engineering/development/sec/secure/dynamic-analysis/ @mikeeddington @twoodham
-/content/handbook/engineering/development/sec/secure/composition-analysis/ @gonzoyumo @twoodham
+/content/handbook/engineering/development/sec/secure/ @maw
+/content/handbook/engineering/development/sec/secure/dynamic-analysis/ @mikeeddington @maw
+/content/handbook/engineering/development/sec/secure/composition-analysis/ @gonzoyumo @maw
 /content/handbook/engineering/development/sec/secure/vulnerability-research/ @idawson @dabeles
 /content/handbook/engineering/development/sec/secure/static-analysis/ @thiagocsf @adamcohen @jleasure @julianthome
 /content/handbook/engineering/development/sec/security-risk-management/ @dagron1 @rvider
@@ -182,7 +182,7 @@
 /content/handbook/engineering/infrastructure-platforms/data-access/git/ @pks-gitlab
 /content/handbook/engineering/infrastructure-platforms/tenant-scale/ @glopezfernandez @nhxnguyen
 /content/handbook/engineering/infrastructure-platforms/developer-experience/ @marin @amyphillips @pjphillips @mgamea @ndenisenko
-/content/handbook/engineering/infrastructure-platforms/gitlab-delivery/ @marin @mbursi @dawsmith @plu8 @denisra
+/content/handbook/engineering/infrastructure-platforms/gitlab-delivery/ @marin @mbursi @dawsmith @denisra
 /content/handbook/engineering/infrastructure-platforms/production-engineering/ @marin @rnienaber @lmcandrew @kkyrala @sabrams
 /content/handbook/engineering/careers/matrix/infrastructure @marin @sabrinafarmer @dawsmith @amyphillips @rnienaber @mbursi
 /content/handbook/engineering/deployments-and-releases/ @marin @mbursi @dawsmith @gitlab-org/delivery
@@ -190,7 +190,7 @@
 /content/handbook/engineering/infrastructure/ @marin @sabrinafarmer
 /content/handbook/engineering/infrastructure-platforms/capacity-planning.md @andrewn @gitlab-org/scalability @marin
 /content/handbook/engineering/infrastructure/team/cloud-connector/ @pjphillips
-/content/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/ @marin @denisra @plu8
+/content/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/ @marin @denisra @mbursi
 /content/handbook/engineering/infrastructure-platforms/emergency-change-processes.md @marin @sabrinafarmer
 /content/handbook/engineering/infrastructure/incident-management/ @dawsmith @rnienaber @marin
 /content/handbook/engineering/infrastructure/platforms/ @marin @rnienaber @amyphillips
@@ -233,7 +233,6 @@
 /content/handbook/engineering/readmes/mike-lockhart.md @mlockhart
 /content/handbook/engineering/readmes/mlunoe.md @mlunoe
 /content/handbook/engineering/readmes/nick-veenhof.md @nick_vh
-/content/handbook/engineering/readmes/rebecca-spainhower.md @rspainhower
 /content/handbook/engineering/readmes/ronnie-alfaro.md @ralfaro
 /content/handbook/engineering/readmes/savas-vedova.md @svedova
 /content/handbook/engineering/readmes/thong-kuah.md @tkuah
@@ -418,7 +417,6 @@
 /content/handbook/people-group/pronouns.md @klang @ahanselka @sheridam
 /content/handbook/people-group/talent-assessment.md @rallen3 @glucchesi @cbednarz
 /content/handbook/people-group/team-member-relations.md @atisdale @lyndemeiers @dgoodgame @AndreaWalsh @rallen3
-/content/handbook/people-group/using-gitlab-at-gitlab.md @rallen3 @glucchesi @cbednarz
 /content/handbook/people-policies/ @emilyplotkin @rallen3
 /content/handbook/people-policies/leave-of-absence/ @dgoodgame @teranay @JacquelineG @cgudgenov @rallen3
 /content/handbook/people-policies/leave-of-absence/us.md @dgoodgame @teranay @JacquelineG @cgudgenov @rallen3
@@ -547,7 +545,7 @@
 /content/handbook/security/product-security/security-platforms-architecture/ @jdicken
 /content/handbook/security/product-security/security-platforms-architecture/security-architecture/ @jdicken
 /content/handbook/security/product-security/security-platforms-architecture/security-research/ @jdicken
-/content/handbook/security/product-security/security-platforms-architecture/product-security-engineering/ @jdicken @maggiemartin
+/content/handbook/security/product-security/security-platforms-architecture/product-security-engineering/ @jdicken
 /content/handbook/security/security-assurance/ @tdilbeck @corey-oas @jlongo_gitlab @cynthiamiller
 /content/handbook/security/security-operations/ @cibericua @mcoons @cmoberly @rdickson1 @nslaughter @mjozenazemian
 /content/handbook/security/security-operations/security-logging/ @mcoons
@@ -694,7 +692,7 @@
 
 ## Please do not add or remove documents from the Controlled Documents section without checking with Security Governance. The Controlled Documents program is only for documents that are in-scope for Security Compliance's external audits. You can contact Security Governance in the #sec-assurance Slack channel.
 [Controlled-Documents]
-/content/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan.md @brobins @james.shen @NabithaRao @gitlab-com/egroup @gitlab-com/content-sites
+/content/handbook/business-technology/entapps-documentation/policies/gitlab-business-continuity-plan.md @brobins @james.shen @NabithaRao @cynthiamiller @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/gitlab-com/policies/backup/ @marin @andrashorvath @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/gitlab-com/policies/monitoring/ @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
 /content/handbook/engineering/infrastructure-platforms/database/_index.md @marin @sabrinafarmer @gitlab-com/egroup @gitlab-com/content-sites
