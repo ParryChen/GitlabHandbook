@@ -90,20 +90,24 @@ The Deal Registration definitions, eligibility, qualifications, and margin incen
 6. Select "Submit the deal" 
 7. Proceed through the review and approval process 
 
-#### Licensing Registration Requirements
+#### Deal Registration Approval Process
 
-Upon submission, a GitLab Account Executive will:
+1. Submitted registrations are routed to Ecosystem Operations for review
+2. Ecosystem Ops creates a new opportunity or links the existing opportunity to the registration
+  - **If an opportunity does not yet exist** 
+    - Ecosystem Ops approves the deal registration and creates the opportunity
+  - **If an opportunity exists in stages 0 through 2** 
+    - Ecosystem Ops links the opportunity and routes it to the ESM for approval
+    - If the ESM approves, the registration routes to the ASM for final approval
+    - If the ASM does not approve within 10 days, Ecosystem Ops approves the registration
+  - **If an opportunity exists in stages 3 through 6**
+    - Ecosystem Ops reviews the Sales Last Activity Date field
+    - If Sales Activity is present, Ecosystem Ops denies the registration
+    - If the opportunity has aged > 180 days since the last activity, Ecosystem Ops approves the registration 
+    - If the opportunity is a renewal with sourced growth, Ecosystem Ops routes it to the ESM for approval 
+      - If the ESM approves, the registration routes to the ASM for approval
+      - If the registration is not approved within 10 days of submission, Ecosystem Ops approves the registration
 
-- Review the application
-- Confirm if you're first to register the opportunity
-- Work with you to verify it's a qualified sales opportunity
-- Schedule a customer meeting to confirm:
-  - Complete and correct information
-  - Qualified sales opportunity exists 
-  - Customer hasn't selected an alternate GitLab reseller 
-  - Partner is eligible to win the business 
-
----
 
 ### Service Attached Registrations
 
