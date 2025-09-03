@@ -96,22 +96,40 @@ Event reports are essential for the Developer Relations team's strategic success
 
 ### How to create event reports
 
-Event report are created using Google Slides. They are organized in the Developer Relations team shared drive in `events > devrel-event-reports`. This folder is shared with all team members.
+Event reports are created using Google Slides and should be completed **within 2 weeks of event completion**. They are organized in the Developer Relations team shared Google Drive in `events > devrel-event-reports`. This folder is shared with all team members.
 
-To start a new event report, follow these steps:
+#### Creating the Report
 
-1. Locate the template for event reports on the top-level folder, `TEMPLATE: DevRel & Strategy event report: [EVENTNAME YEAR]`
-1. Make a copy of the slide deck
-1. Review the sections and add event results, customer learnings, product feedback, field insights, etc.
-   - The template provides optional sections, because sometimes, the audiences or the focus are different.
-   - You modify the structure, only ensure that the event and executive summary remains on the first slides.
-1. Add the results deck to the event epic or issue, which grouped in the main [event strategy epics for each fiscal year](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/-/epics?label_name%5B%5D=DevRel-Events).
-   - If an event issue does not exist yet, please retrospectively create it following the [Developer Advocacy workflow](/handbook/marketing/developer-relations/developer-advocacy/workflow/#issue-types): [event template](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/new?description_template=events) or [CFP template](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/new?description_template=cfp-meta)
-1. Optional: Create a read-out recording of the event report, and upload it to GDrive too.
-1. Share an update in Slack to announce the results,`#developer-relations` or `#whats-happening-at-gitlab`. Add a short summary of the results.
-1. Add the event report to the DevRel & Strategy end-of-week updates document.
+1. **Locate the template** for event reports in the top-level folder: `TEMPLATE: DevRel & Strategy event report: [EVENTNAME YEAR]`
+2. **Make a copy** of the template slide deck and rename it following the convention: `DevRel & Strategy Event Report: [EVENT NAME YEAR]`
+3. **Complete the report sections** with comprehensive event data:
+   - **Event results**: Attendance numbers, engagement metrics, booth traffic, demo requests
+   - **Customer learnings**: Key insights from developer conversations and feedback
+   - **Product feedback**: Feature requests, pain points, and improvement suggestions
+   - **Field insights**: Market trends, competitive intelligence, and community sentiment
+   - **Lead quality**: Qualified prospects and follow-up opportunities
 
-For questions or contributions, ask @dnsmichi as DRI.
+   *Note: The template provides optional sections since audiences and focus vary by event. You can modify the structure freely, but ensure the event overview and executive summary remain on the first slides.*
+
+#### Distribution & Follow-up
+
+1. **Link to event tracking**: Add the completed report to the corresponding event epic or issue in the main [event strategy epics for each fiscal year](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/-/epics?label_name%5B%5D=DevRel-Events).
+   - **No existing issue?** Create one retrospectively using the [Developer Advocacy workflow](/handbook/marketing/developer-relations/developer-advocacy/workflow/#issue-types):
+     - Use [event template](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/new?description_template=events) for general events
+     - Use [CFP template](https://gitlab.com/gitlab-com/marketing/developer-relations/developer-advocacy/developer-advocacy-meta/-/issues/new?description_template=cfp-meta) for speaking engagements and call-for-papers submissions
+
+2. **Optional: Create a read-out recording** of the event report and upload the recording to the same GDrive folder for stakeholders who prefer audio/visual summaries.
+
+3. **Share results in Slack**: Post an update in `#developer-relations` or `#whats-happening-at-gitlab` with:
+   - Key metrics (attendance, leads generated, demos given)
+   - Top 2-3 insights or learnings
+   - Link to the full report
+
+4. **Add to weekly updates**: Include the event report in the DevRel & Strategy end-of-week updates document for leadership visibility.
+
+#### Need Help?
+
+For questions, template access issues, or contributions to this process, contact @dnsmichi as DRI.
 
 ## Event Content
 
