@@ -31,7 +31,7 @@ PSIRT cases have six stages. The first two stages, triage and assessment, are co
 | **What** |  Initial review of a case to determine whether it requires a full assessment.  | Full validation and assessment for each platform, including impact, reproduction steps, CWE, CVSS, impacted versions, severity | SE:  Consultation on issue with Engineering and additional variant hunting  SA: Monitoring of caseload SLAs & any Heightened Watch criteria | Review of fix to determine sufficiency | Release of fix and notification to customers in a security release blog post  | Completion of monthly/quarterly reporting If critical, completion of retro and executive reporting. |
 | **Possible Outcomes** | Not valid Full assessment by PSIRT engineer Full assessment by PSIRT engineer with Heightened Watch Handover to SIRT Handover to Vulnerability Management  | Not valid File defect for Engineering File defect for Engineering with Heightened Watch Joint PSIRT/SIRT Incident  | Variants discovered and issue filed Mitigations and workarounds discovered  No additional information discovered Escalate Heightened Watch to Joint PSIRT/SIRT incident | No fix: Risk accepted by Engineering Approve MR for fix RejectMR for fix  | N/A |  |
 | **SLO** | 5 days from case open | Critical/High: 10 days from triage handoff Medium/Low: 20 days from triage handoff | Per GitLab SLAs:  Critical/High: 30 days Medium: 90 days Low: 180 days | N/A | N/A | Critical/High: 15 days from release Medium/Low: 30 days from release |
-| **HackerOne case state** | NewPending Program Review | Pending Program Review | Triaged | Triaged | Triaged | Closed |
+| **HackerOne case state** | New <br/> Pending Program Review | Pending Program Review | Triaged | Triaged | Triaged | Closed |
 
 ## PSIRT Triage Workflow
 
@@ -106,7 +106,7 @@ The verification phase serves as a quality gate to ensure vulnerabilities are pr
 ### PSIRT Engineer Tasks
 
 1. [Validate Fix](/handbook/security/product-security/application-security/runbooks/verifying-security-fixes/) in MR Review
-   - If fix is adequate, approve MR
+   - If fix is inadequate, reject MR
    - If fix is inadequate, approve MR and confirm affected platforms, versions, severity, CWE and CVSS score
 
 ## PSIRT Release Workflow
