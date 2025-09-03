@@ -339,10 +339,10 @@ The configuration file that the Data Team uses can be found in the [GitLab Data 
 - CTEs with confusing or notable logic should be commented in file and documented in dbt docs.
 - CTEs that are duplicated across models should be pulled out into their own models.
 
-### Aggregations 
+### Aggregations
 
 - Order columns in SELECT statements with non-aggregated columns first, followed by aggregated columns:
-    
+
     ```sql
     -- Preferred
     SELECT
@@ -354,7 +354,7 @@ The configuration file that the Data Team uses can be found in the [GitLab Data 
         SUM(order_amount) AS total_amount,
         MAX(order_date) AS latest_order_date
     FROM orders
-    -- Either of the following  
+    -- Either of the following
     GROUP BY customer_id, customer_name, order_date, product_category
     GROUP BY 1, 2, 3, 4
     {{ dbt_utils.group_by(n=4) }}
@@ -374,7 +374,7 @@ The configuration file that the Data Team uses can be found in the [GitLab Data 
     GROUP BY customer_id, customer_name, order_date, product_category
     ```
 
-- When writing `GROUP BY` clauses in dbt models, prefer using an approach that makes aggregations **explicit and intentional**. This can be achieved by using the [group_by dbt macro](https://github.com/dbt-labs/dbt-utils?tab=readme-ov-file#group_by-source) as well as explicit or positional column references. **Avoid** [GROUP BY ALL](https://docs.snowflake.com/en/sql-reference/constructs/group-by#label-group-by-all-columns), since it can hide important changes in aggregation logic.  
+- When writing `GROUP BY` clauses in dbt models, prefer using an approach that makes aggregations **explicit and intentional**. This can be achieved by using the [group_by dbt macro](https://github.com/dbt-labs/dbt-utils?tab=readme-ov-file#group_by-source) as well as explicit or positional column references. **Avoid** [GROUP BY ALL](https://docs.snowflake.com/en/sql-reference/constructs/group-by#label-group-by-all-columns), since it can hide important changes in aggregation logic.
 
     ```sql
     -- Preferred
@@ -384,7 +384,7 @@ The configuration file that the Data Team uses can be found in the [GitLab Data 
         SUM(revenue) AS total_revenue
     FROM {{ ref('orders') }}
     -- Either of the following
-    {{ dbt_utils.group_by(n=2) }}  
+    {{ dbt_utils.group_by(n=2) }}
     GROUP BY customer_id, region
     GROUP BY 1, 2
 
