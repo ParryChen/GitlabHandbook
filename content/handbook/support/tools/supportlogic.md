@@ -45,6 +45,7 @@ A "stale NRT" alert can be configured for any tickets where the customer has res
 NOTE: The following instructions assume you have already set up appropriate virtual teams of Support Engineers in SupportLogic.
 
 To set up this alert:
+
 1. Go to My Alerts in SupportLogic
 1. Click on + New Alert
 1. Select Standard Alert and press Create
@@ -61,7 +62,7 @@ To set up this alert:
 
 The following image shows the configuration.
 
-![Stale NRT Alert configuration](/static/images/support/SupportLogic-StaleNRT-alert.png)
+![Stale NRT Alert configuration](/images/support/supportlogic-stale-nrt-alert.png)
 
 </details>
 
