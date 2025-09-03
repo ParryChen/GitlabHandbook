@@ -1,29 +1,32 @@
 ---
-title: "Infrastructure Department Request for Help Process"
+title: "Infrastructure Platforms Department Request for Help Process"
 description: "Infrastructure Platforms standardized approach to manage RFH issues."
 ---
 
 # Background 
 
-The Infrastructure Platforms team is restructuring how inbound support requests are handled to address challenges with the #infrastructure-lounge Slack channel, which has 800 members and generates approximately 200 messages per month, creating constant interrupts for team members.
+The Infrastructure Platforms department is restructuring how inbound support requests are handled to help us triage and respond to requests within in a reasonable amount of time. 
+
+Our current model of team members responding to Slack questions is no longer scaling. As an example, the #infrastructure-lounge Slack channel has 800 members and generates approximately 200 messages per month. Without a process we're creating constant interrupts for team members and missing urgent requests in the noise. 
 
 ## Current Challenges
 
 - Scale Problem: Every message in #infrastructure-lounge becomes an interrupt for nearly all Infrastructure Platform engineers
 - Inconsistent Response: Not every team member gets the help they need due to irregular message handling
 - Bystander Effect: Questions without clear ownership often go unanswered
-- Knowledge Gaps: Requestors often don't know which team to ask
+- Knowledge Gaps: Requesters often don't know which team to ask
 
 # New Process Overview
 
 ## Philosophy
 
-This process should be as generic as possible, leaving as much of the decision making in the individual teams and groups as possible, while still offering guidance on the best way to solve this common problem.
+This process should be as generic as possible, leaving as much of the decision making in the individual teams and groups as possible, while still offering guidance on the best way to solve this common problem. 
+
+We want to enable teams with a process and tools that can help, but each team is different and should use the approach that works best for them. 
 
 It should limit duplication of data and issue templates.
 
 It should have a single source of truth on how to request help that we direct people to for all group level questions.
-
 
 ## Structure
 
@@ -33,7 +36,7 @@ It should have a single source of truth on how to request help that we direct pe
 - Implement a triage process for general questions
 - Establish SLA expectations (typically 1 business day response time)
 - Create a Slack workflow automation for general questions
-- Implement a continous improvement process
+- Implement a continuous improvement process
 
 2. For General Infrastructure Questions:
 
