@@ -39,13 +39,13 @@ steps:
 
 The following people are permanent members of the Create:Source Code BE Team:
 
-{{< team-by-manager-role role="Senior Engineering Manager(.*)Create:Source Code" team=".*(Backend).*Create:Source Code" >}}
+{{< team-by-manager-role role="Engineering Manager, Create:Source Code" team=".*(Backend).*Create:Source Code" >}}
 
 ## Stable counterparts
 
 The following people of other functional teams are our stable counterparts:
 
-{{< engineering/stable-counterparts role="(Product Manager|Frontend Engineer|Technical Writer|Software Engineer in Test|Senior Security Engineer).*(Create:Source Code|Create \(Source)|Dev\:Create" >}}
+{{< engineering/stable-counterparts role="(Product Manager|Frontend Engineer|Senior Engineering Manager|Technical Writer|Software Engineer in Test|Senior Security Engineer).*(Create:Source Code|Create \(Source)|Dev\:Create" >}}
 
 ## Common Links
 
@@ -326,7 +326,7 @@ The Triage Report can be quite long, and it important to deal with it efficientl
 
 ### Engineering cycle
 
-The engineering cycle is centered around the [GitLab Release Date every month](/handbook/engineering/releases/#timelines). This is the only fixed date in the month, and the table below indicates how the other dates can be determined in a given month.
+The engineering cycle is centered around the [GitLab Release Date every month](/handbook/engineering/releases/monthly-releases#timelines). This is the only fixed date in the month, and the table below indicates how the other dates can be determined in a given month.
 
 #### Iteration documents
 
