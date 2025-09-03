@@ -154,7 +154,7 @@ These [frequently asked questions](/handbook/engineering/infrastructure/incident
 
 ### Availability
 
-[Error budgets](/handbook/engineering/error-budgets) are tracked weekly and monthly to understand the reliability of a service aligned to [.com availability](/handbook/engineering/error-budgets/#budget-allocation). When a given teams error budget is "in the red" for a period of 2 weeks, it will be reported on in the [FY26 Product Quality Standup](https://docs.google.com/document/d/18N4_OmA4JLG5wxZfq2irYk6FUVNXP-Arkk691lm35vo/edit?tab=t.0#heading=h.yoksgpvi6fh) until enough weeks have passed in the green to stabilize (minimally a full 28-day period).
+[Error budgets](/handbook/engineering/error-budgets) are tracked weekly and monthly to understand the reliability of a service aligned to [.com availability](/handbook/engineering/error-budgets/#budget-allocation). When a given team's error budget is "in the red" for a period of 2 weeks, it will be reported on in the [FY26 Product Quality Standup](https://docs.google.com/document/d/18N4_OmA4JLG5wxZfq2irYk6FUVNXP-Arkk691lm35vo/edit?tab=t.0#heading=h.yoksgpvi6fh) until enough weeks have passed in the green to stabilize (minimally a full 28-day period).
 
 ### Cross-Functional Collaboration
 
