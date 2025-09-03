@@ -16,8 +16,6 @@ toc_hide: true
 
 Verify the validity and liveness of Secret Detection findings by programmatically checking them against their issuing services. This enables security teams to prioritize remediation of active secrets over revoked or inactive credentials.
 
-Implement direct partner API integration from GitLab monolith using Sidekiq workers for token validation. This approach replaces the previously proposed Secret Detection Response Service (SDRS) architecture with a simpler, more maintainable solution that leverages existing GitLab infrastructure.
-
 See the [Verify validity/liveness of Secret Detection findings epic](https://gitlab.com/groups/gitlab-org/-/epics/13988) for more details.
 
 ## Motivation
@@ -65,6 +63,42 @@ Customers can opt in using Security Configurations. Once enabled, discovered tok
 - **Future scalability**: May need dedicated partner endpoints for GitLab.com scale
 
 ## Design and implementation details
+
+The validity checks capability relies on a three-phase rollout: Experiment, Beta, and GA. Each phase builds upon the previous to deliver a comprehensive token status checking experience.
+
+### Experiment Phase - GitLab Token Status Display
+
+The experiment phase focuses on GitLab tokens only and implements token status checking using a Sidekiq worker approach.
+When a Secret Detection scan is executed and its report is ingested, a Sidekiq worker will be triggered automatically. This worker will:
+
+- Process all GitLab tokens discovered during the scan
+- Check each token's current status in the Database
+- Assign one of three status values to the corresponding vulnerability finding:
+  - Unknown: Status check could not be completed
+  - Active: Token is currently active
+  - Inactive: Token is no longer active
+
+```mermaid
+sequenceDiagram
+    participant SD as Pipeline SD Scan
+    participant RW as Report Ingestion Worker
+    participant TW as Token Status Worker
+    participant DB as Database
+    Note over SD: gl-secret-detection-report.json
+    SD->>RW: Trigger report ingestion
+    RW->>TW: Trigger token status check
+    TW->>DB: Query token status in Database
+    DB-->>TW: Return status
+    TW->>DB: Update finding in Database
+```
+
+### Beta Phase - Enhanced User Experience and Controls
+
+The Beta phase focuses on improving user experience and providing customer controls for the validity checks feature.
+
+### GA Phase - Partner Integration
+
+The GA phase expands token status verification to include partner platform tokens, providing comprehensive visibility across GitLab and partner services.
 
 ### Architecture Overview
 
