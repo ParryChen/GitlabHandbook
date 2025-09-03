@@ -102,7 +102,7 @@ GitLab's sick time policy supports team members who need time away to recover fr
 
 - GitLab’s Sick Time policy is administered *concurrently* with any statutory sick leave for which you may be eligible.
 - Each GitLab team member may use up to 25 paid sick days, available from their first day of work. Eligibility is calculated on a rolling 12-month period.
- - *What does a rolling 12-month period mean?* A rolling 12-month calendar refers to a period that always spans exactly 12 consecutive months, but continuously shifts forward as time passes, so the start and end dates move forward together while maintaining a constant 12-month window.
+  - *What does a rolling 12-month period mean?* A rolling 12-month calendar refers to a period that always spans exactly 12 consecutive months, but continuously shifts forward as time passes, so the start and end dates move forward together while maintaining a constant 12-month window.
 
 ### Reporting Procedures
 
@@ -126,7 +126,7 @@ Sick absences that are 6 days or longer are considered a **leave of absence**.
 1. Notify the Absence Management Team by submitting a HelpLab ticket. This allows us to share more about the GitLab Sick Time Policy, review statutory benefits you may be eligible for, and walk you through any other next steps.
 1. Enter the time away in Workday by selecting the label "Out Sick".
 
- - *Note*: the Absence Management team may need to edit your entries or replace the entry with a Leave Type on your behalf.
+  - *Note*: the Absence Management team may need to edit your entries or replace the entry with a Leave Type on your behalf.
 
 1. Eligibility for GitLab’s Sick Time policy will require team members to provide evidence, in accordance with local requirements, supporting the need for Sick Leave. Please be aware that the exact documentation required may vary by location (i.e. medical certificate, doctor’s note, fit note, etc.). Please review your employment contract or your country’s Sick Time policy to determine what documentation may be needed.
 
@@ -165,9 +165,9 @@ GitLab's caregiver sick time policy supports team members who need time away to 
 ### Caregiver Sick Time Eligibility and Coverage
 
 - GitLab's Caregiver Sick Time policy is administered *concurrently* with any statutory family care leave for which you may be eligible.
- - If you live in a country or state where a statutory benefit is available, you will be required to apply for statutory leave pay (if eligible), and GitLab will supplement your pay to equal 100% of your weekly wages. You will not receive more than 100% of your wages with statutory leave and Caregiver Leave combined.
+  - If you live in a country or state where a statutory benefit is available, you will be required to apply for statutory leave pay (if eligible), and GitLab will supplement your pay to equal 100% of your weekly wages. You will not receive more than 100% of your wages with statutory leave and Caregiver Leave combined.
 - Each GitLab team member may use up to 25 paid caregiver sick days, available from their first day of work. Eligibility is calculated on a rolling 12-month period.
- - *What does a rolling 12-month period mean?* A rolling 12-month calendar refers to a period that always spans exactly 12 consecutive months, but continuously shifts forward as time passes, so the start and end dates move forward together while maintaining a constant 12-month window.
+  - *What does a rolling 12-month period mean?* A rolling 12-month calendar refers to a period that always spans exactly 12 consecutive months, but continuously shifts forward as time passes, so the start and end dates move forward together while maintaining a constant 12-month window.
 
 ### Reporting Procedures
 
@@ -191,11 +191,11 @@ Caregiver sick absences that are 6 days or longer are considered a **leave of ab
 1. Notify the Absence Management Team by submitting a HelpLab ticket. This allows us to share more about the GitLab Caregiver Sick Time Policy, review statutory benefits you may be eligible for, and walk you through any other next steps.
 1. Enter the time away in Workday by selecting the label "Caregiver Sick Time"
 
- - *Note*: the Absence Management team may need to edit your entries or replace the entry with a Leave Type on your behalf
+  - *Note*: the Absence Management team may need to edit your entries or replace the entry with a Leave Type on your behalf
 
 1. Eligibility for a leave of absence under GitLab's Caregiver Sick policy will require team members to provide evidence, in accordance with local requirements, supporting the need for Caregiver Leave. Please be aware that the exact documentation required may vary by location (i.e. medical certificate, doctor's note, fit note, etc.).
 
- - Team Members should submit the documentation to the Absence Management team (HelpLab ticket).
+  - Team Members should submit the documentation to the Absence Management team (HelpLab ticket).
 
 ### Pay While on Caregiver Sick Leave of Absence
 
