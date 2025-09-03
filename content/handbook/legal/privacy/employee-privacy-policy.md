@@ -3,19 +3,23 @@ title: "Team Member Privacy Policy"
 description: "This Team Meber Privacy Policy explains what types of personal data we may collect about our employees and how it may be used"
 ---
 
+### Introduction
+
 This Team Member Privacy Policy ("Privacy Policy") explains what types of personal data we may collect about our employees consultants, individual contractors and contingent workers ("Team Member(s)") and how it may be used.
 
 Before reading further, please note you have the right to object to the processing of your personal data where we rely on legitimate interest as our legal basis. This right is explained in detail below and you can exercise it by contacting us at dpo@gitlab.com.
 
-***Who is collecting your personal data (who is the data controller)?***
+While this Privacy Policy is intended to describe the broadest range of our data processing activities globally, those processing activities may be more limited in some jurisdictions based on the restrictions of their laws. For example, the laws of a country may limit the types of personal data we can collect or the manner in which we process that data. In those instances, we adjust our internal policies and practices to reflect the requirements of local law.
+
+***Who is Collecting Your Personal Data (who is the data controller)?***
 
 For personal data collected under this Privacy Policy, the controller will be the GitLab entity that is a party to your employment contract, or contract for services, or otherwise employs you. You can find a list of the GitLab entities (collectively, “GitLab”) that act as a controller for your personal data [here](https://about.gitlab.com/company/visiting/).
 
 If you are employed by a Professional Employment Organization (“PEO(s)”), your personal data may be processed according to both this Privacy Policy and any separate privacy policies published by your PEO as your Employer of Record.
 
-GitLab entities may act as controllers or processors on behalf of other GitLab entities and/or controllers. Furthermore, GitLab Inc, its affiliate entities and its subsidiaries participate in group-wide IT systems in order to harmonize GitLab’s IT infrastructure and its use. These systems may hold personal data on all Team Members. Insofar that these systems serve to improve and harmonize most of the [People Group](https://handbook.gitlab.com/handbook/people-group/) processes within GitLab, GitLab Inc. in the U.S. is responsible for these systems.
+GitLab entities may act as controllers or processors on behalf of other GitLab entities and/or controllers. Furthermore, GitLab Inc, its affiliate entities and its subsidiaries participate in group-wide IT systems in order to harmonize GitLab’s IT infrastructure and its use. These systems may hold personal data on all Team Members. Insofar that these systems serve to improve and harmonize most of the [People Group](https://handbook.gitlab.com/handbook/people-group/) processes within the company, GitLab Inc. in the U.S. is responsible for these systems.
 
-***Applicability of other GitLab Privacy Policies***
+***Applicability of Other GitLab Privacy Policies***
 
 The websites of GitLab (e.g., [about.gitlab.com](https://about.gitlab.com/)) have separate privacy policies that apply to their use. If we collect, store, or process your personal data as part of the recruitment process, then the [Recruitment Privacy Policy](https://handbook.gitlab.com/handbook/hiring/candidate-faq/recruitment-privacy-policy/) will apply to that processing. 
 
@@ -31,7 +35,7 @@ The use of some third-party websites and applications may be governed by separat
 
 ***What is Personal Data?***
 
-Personal data, also known as personally identifiable information, for purposes of this Privacy Policy means any information that (i) directly and clearly identifies an individual, or (ii) can be used in combination with other information to identify an individual. Personal data does not include such information if it is anonymous or if it has been rendered de-identified by removing personal identifiers.
+Personal data for the purposes of this Privacy Policy means any information that (i) directly and clearly identifies an individual; or (ii) can be used in combination with other information to indirectly identify an individual. Personal data that has been made anonymous or aggregated, meaning it has been rendered irreversibly de-identified by removing personal identifiers, legally ceases to be personal data and is no longer subject to this Privacy Policy.
 
 Examples of personal data include:
 
@@ -43,25 +47,35 @@ Examples of personal data include:
 - Names of family members.
 - Date of birth.
 
-*What is Sensitive Personal Data?*
+***What is Sensitive Personal Data?***
 
-Sensitive personal data is a subset of personal data that may be more sensitive in nature for the individual concerned.
+Sensitive personal data is a statutorily defined subset of personal data that may be more sensitive in nature for the individual concerned.
 
 Examples of sensitive personal data include:
 
-- Race and ethnic information.
-- Sexual orientation.
-- Political/religious beliefs.
-- Social security or other taxpayer/government issued identification numbers.
-- Financial information.
-- National identification number or passport information.
-- Health or medical information, including genetic information.
+- Race and ethnicity.
+- Sexual orientation or sex life.
+- Political or religious beliefs.
+- Health or medical information.
 - Criminal records.
-- And in some regions, such as the European Union, trade union membership.
+- Trade union membership.
+- Genetic and biometric information.
 
-*What Personal Data Do We Collect?*
+***What Personal Data Do We Collect?***
 
-We collect and maintain different types of personal data about you in accordance with applicable law. This includes the following:
+GitLab, either directly or through our service providers, will collect and maintain different types of personal data about you in accordance with applicable law. The table below includes, but is not limited to, the categories of personal data processed, the purposes for which we process your personal data, and our legal basis for the processing:
+
+| Category of Personal Data | Examples | Purpose of Processing | Legal Basis |
+| ------ | ------ | ------ | ------ |
+|  Identity Information | • Name<br>• Employee ID<br>• Date of birth<br>• Gender<br>• Marital status<br>• Photograph<br>• Military status<br>• Driver's license<br>• Background check results, including credit and criminal history (*where and as allowed by local jurisdiction*) | • Employment administration<br>• Identity verification<br>• Security screening | • Performance of the employment contract<br>• Legal obligation |
+|  Contact Information | • Home address<br>• Phone number<br>• Personal and work email addresses<br>• Emergency contact information | • Business communications<br>• Emergency notifications<br>• Benefits administration | • Performance of the employment contract<br>• Legal obligation |
+|  Health Information | • Physical limitations<br>• Disability status<br>• Medical conditions | • [Accommodation requirements](https://handbook.gitlab.com/handbook/people-policies/inc-usa/#reasonable-accommodation)<br>• Health and safety compliance<br>• Medical Leave<br>• Team Member support | • Performance of the employment contract<br>• Legal obligation<br>• Consent |
+|  Professional Details | • Resume<br>• Education<br>• Work history<br>• Professional certifications<br>• Language capabilities<br>• Training records | • Performance management<br>• Career Development<br>• Coaching and training | • Performance of the employment contract<br>• Legal obligation<br>• Consent<br>• Legitimate interests |
+
+
+
+
+
 
 - Name
 - Gender
