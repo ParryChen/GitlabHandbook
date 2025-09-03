@@ -1,5 +1,5 @@
 ---
-title: Server-side Knwoledge Graph
+title: Server-side Knowledge Graph
 status: proposed
 creation-date: "2025-04-14"
 authors: [ "@jprovaznik", "@dgruzd", "@michaelangeloio", "@OmarQunsulGitlab" ]

@@ -55,7 +55,7 @@ Move away from FFI-based integration and adopt a dedicated process model where:
 - Fault Isolation: KG crashes don't affect the Go service
 - Independent Lifecycle: Ship, roll back, scale KG without touching Go service
 - Better Observability: Dedicated processes expose their own health, metrics, and logs
-- Stable API: HTTP/gRPC provides schema validation and versioning
+- Conventional API semantics: HTTP/gRPC provides schema validation and versioning in a way that is common in the GitLab architecture which may make it easier to spot and resolve compatibility issues
 - Testability: Black-box testing directly against KG services
 
 ### Concerns
