@@ -3,7 +3,7 @@ title: Product Handbook
 description: "Most of the content in the product handbook talks about _how_ we do product at GitLab."
 ---
 
-## Welcome to the Product Team Handbook
+## Welcome to the Product Team Handbook - test
 
 - The Product Team is led by [Manav Khurana](/handbook/product/readmes/manav-readme/).
 - The Product Handbook focuses on *how* we do product at GitLab.
