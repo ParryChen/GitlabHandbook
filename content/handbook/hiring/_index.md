@@ -29,7 +29,6 @@ We strive to be as transparent as possible, but these sections are only availabl
 
 [Talent Acquisition Strategy](https://docs.google.com/document/d/1ollQaElBdOK18oUx2VBu9A8aeq0Sg35RmGG9c-DjooA/edit?tab=t.0#heading=h.8zhi3td2dwh9)
 
-
 <details>
 <summary>Shared Definitions</summary>
 
