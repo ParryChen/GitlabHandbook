@@ -37,7 +37,7 @@ PSIRT cases have six stages. The first two stages, triage and assessment, are co
 
 The PSIRT Triage workflow ensures accurate initial assessment and proper routing of vulnerabilities through the system based on their severity and characteristics.
 
-The following workflow applies to all reports within the scope of PSIRT but may include steps that are only applicable to HackerOne reports.
+The following workflow applies to all reports within the scope of PSIRT but may include steps that are only applicable to [HackerOne reports](/handbook/security/product-security/application-security/runbooks/hackerone-process/). 
 
 1. Monitor for new reports in [HackerOne](https://hackerone.com/bugs?organization_inbox_handle=gitlab_inbox&assigned_to_group_ids%5B%5D=108264&text_query=&end_date=&reported_to_team=&sort_direction=descending&sort_type=latest_activity&start_date=), email, and Slack.
 2. Acknowledge Receipt
@@ -52,11 +52,11 @@ The following workflow applies to all reports within the scope of PSIRT but may 
    - Handoff to SecOps:
      1. If the report is of a published CVE that is critical and on the KEV list, trigger Heightened Watch
      2. If the report is within the SecOps scope, hand off to SecOps
-5. For remaining reports, validate the report
+5. For remaining reports, open a GitLab issue using the Import procedure in Slack 
+6. Validate the report
    - Review the report to determine if there is a potential vulnerability
    - If invalid: Inform the issue reporter and update the report as required, then disengage
    - If the report is potentially valid, classify the severity level (Critical, High, Medium, Low and complete the Triage Assessment section of the issue.
-6. Open
 7. Assign to Security Engineer
 8. (HackerOne) Monitor report for additional details or requests for updates
 
