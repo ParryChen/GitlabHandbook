@@ -141,7 +141,7 @@ The pod contains the following containers:
 - `gkg-webserver` - long-running Rust HTTP server for graph
   queries and MCP (Model Context Protocol)
 
-All containers will share the same persistent volume for data storage. This enables Knowledge Graph services to access the same data plan as the Zoekt Services, which is how the GKG services will operate on the gitaly fetched and saved by the Zoekt indexer. 
+All containers will share the same persistent volume for data storage. This enables Knowledge Graph services to access the same data plan as the Zoekt Services, which is how the GKG services will operate on the gitaly fetched and saved by the Zoekt indexer.
 
 The main reason for running `gkg-indexer` and `gkg-webserver` as separate
 services in separate containers is better isolation of indexing from querying
@@ -228,7 +228,9 @@ processes with open DB connections will continue using the old file and any new
 connections will use the new file.
 
 The diagram above serves just to demonstrate possible flow, both API and notify
-approach is a subject to be changed during implementation.
+approach is a subject to be changed during implementation. Another option is
+just using simpler polling or inotify as discussed in [design
+issue](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15644#note_2719525072).
 
 The above plan expects that both services will have access to the shared storage
 where DB files are stored. Re-opening DB connections.
