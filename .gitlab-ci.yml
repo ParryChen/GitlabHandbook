@@ -210,10 +210,8 @@ build:
     - netstat -tuln | grep 1313 || echo "Port 1313 not listening"
     - echo "Requesting 404 page..."
     - curl --connect-timeout 10 --max-time 15 -o 404-temp.html http://127.0.0.1:1313/nonexistent-page-404-test || echo "curl completed"
-    # Kill server and clean up temp build
     - kill $SERVER_PID 2>/dev/null || true
     - rm -rf temp-404-build
-    # Process the 404 file
     - |
       if [ -f 404-temp.html ] && [ -s 404-temp.html ]; then
         echo "✓ Got 404 content ($(wc -c < 404-temp.html) bytes)"
