@@ -202,22 +202,20 @@ build:
     - find "public" -type f -name '*.html' -exec sed -i -e "s/content-sites\/handbook\/${PAGES_PREFIX}\/content-sites\/handbook\/${PAGES_PREFIX}/content-sites\/handbook\/${PAGES_PREFIX}/g" {} +
     - echo -e "\e[0Ksection_end:`date +%s`:group7\r\e[0K"
     - echo -e "\e[0Ksection_start:`date +%s`:group8\r\e[0KGroup 8"
-    - echo "Generating 404.html for GitLab Pages..."
-    - echo "Starting Hugo server..."
-    - hugo server --baseURL "http://localhost:1313" --port 1313 --bind 0.0.0.0 --disableLiveReload &
+    - echo "Starting Hugo server for 404 generation..."
+    - hugo server --baseURL "http://localhost:1313" --port 1313 --bind 0.0.0.0 --destination temp-404-build --disableLiveReload &
     - SERVER_PID=$!
     - echo "Server PID $SERVER_PID"
     # Check if the port is actually open
     - sleep 10
     - netstat -tuln | grep 1313 || echo "Port 1313 not listening"
-    - ps aux | grep hugo || echo "No hugo processes"
-    # Try a simple connection test first
-    - echo "Testing connection..."
-    - curl -v --connect-timeout 5 http://localhost:1313/ || echo "Connection failed"
-    # If that works, try the 404
+    # Try to get the 404
     - echo "Requesting 404 page..."
     - curl --connect-timeout 10 --max-time 15 -o 404-temp.html http://localhost:1313/nonexistent-page-404-test || echo "curl completed"
+    # Kill server and clean up temp build
     - kill $SERVER_PID 2>/dev/null || true
+    - rm -rf temp-404-build
+    # Process the 404 file
     - |
       if [ -f 404-temp.html ] && [ -s 404-temp.html ]; then
         echo "✓ Got 404 content ($(wc -c < 404-temp.html) bytes)"
@@ -225,7 +223,6 @@ build:
         rm 404-temp.html
       else
         echo "✗ Failed to get 404 content"
-        ls -la 404-temp.html 2>/dev/null || echo "404-temp.html does not exist"
         exit 1
       fi
     - echo -e "\e[0Ksection_end:`date +%s`:group8\r\e[0K"
