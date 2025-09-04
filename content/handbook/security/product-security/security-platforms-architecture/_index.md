@@ -7,7 +7,7 @@ Last Updated: July 1, 2025
 
 ## Mission Statement
 
-The Security Platforms and Architecture (SPA) team addresses complex security challenges facing GitLab and its customers to enable GitLab to be the most secure software factory platform on the market. Composed of [Security Architecture](/handbook/security/product-security/security-platforms-architecture/security-architecture/), [Security Research](/handbook/security/product-security/security-platforms-architecture/security-research/), and [Product Security Engineering](/handbook/security/product-security/security-platforms-architecture/product-security-engineering/), we focus on systemic product security risks and work cross-functionally to mitigate them while maintaining Engineering's development velocity.
+The Security Platforms and Architecture (SPA) team addresses complex security challenges facing GitLab and its customers to enable GitLab to be the most secure software factory platform on the market. Composed of [Security Architecture](/handbook/security/product-security/security-platforms-architecture/security-architecture/) and [Security Research](/handbook/security/product-security/security-platforms-architecture/security-research/), we focus on systemic product security risks and work cross-functionally to mitigate them while maintaining Engineering's development velocity.
 
 ## Value Proposition
 
