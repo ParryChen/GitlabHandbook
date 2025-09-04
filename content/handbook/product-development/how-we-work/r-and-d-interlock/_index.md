@@ -517,7 +517,7 @@ If the implementation work is not in the `gitlab-org/` group, a separate interlo
 
 - FY27Q2 Sep. 1, 2025 - Sep. 30, 2025
 - FY27Q3 Oct. 15, 2025 - Nov. 15, 2025
-- FY27Q4 Dec. 8, 2025 - Jan. 30th, 2026
+- FY27Q4 Dec. 8, 2025 - Jan. 30, 2026
 
 ## Best Practices
 
