@@ -516,23 +516,19 @@ If the implementation work is not in the `gitlab-org/` group, a separate interlo
 ## R&D Interlock Planning Timelines
 
 - FY27Q2 Sep. 1, 2025 - Sep. 30, 2025
-- FY27Qe Oct. 15, 2025 - Nov. 15, 2025
+- FY27Q3 Oct. 15, 2025 - Nov. 15, 2025
 - FY27Q4 Dec. 8, 2025 - Jan. 30th, 2026
 
 ## Best Practices
 
 1. **Focus on Alignment with Business Objectives, Not Amount of Epics**
 R&D Interlock items need to be directly tied back to our investment themes. Each investment theme should have a maximum of 8 R&D Interlock items. Focus on what is most aligned with business objectives and goals. Directly work with your leadership to confirm alignment.
-
 2. **Interlock Capacity**
 Interlock items should encompass 70% of your teams capacity at maximum. We do not encourage any higher due to shifting business needs, resourcing, and capacity challenges that may take additional bandwidth to complete R&D priorities; you want to ensure your team has clearance to deliver.
-
 3. **Keep commitment top of mind**
 When your team commits to an interlock item; this means your team is willing to prioritize this work and deprioritize other initiatives.
-
 4. **Cross-functional priority alignment**
 If you interlock with another team on their product and/or delivery - you are committed to driving your responsibilities forward and deprioritizing other work to meet GitLab business goals.
-
 5. **Plan Early**
 As we start a continuous planning process, it is critical to start working with teams as early as possible. Plan a sync call in the middle of interlock planning to create a placeholder for applicable stakeholders to ensure dedicated time for alignment.
 
@@ -664,11 +660,11 @@ As we start a continuous planning process, it is critical to start working with 
 
 ### R&D Interlock Process Review
 
-For issues in the next two upcoming quarters, **PM + EM** will:
+For epics interlocked for the next two upcoming quarters, **PM + EM** will:
 
 - Review item and verify confidence in delivery
   If there are major dependencies or risk, manage concerns to leaders for review and reschedule
-- Ensure appropriate delivery milestone is present in labels
+- Ensure appropriate delivery milestone is assigned
 - Ensure health status label is updated and accurate
 
 ### When NOT to use this process
@@ -776,6 +772,6 @@ The Plan stage has an incredible product roadmap for this year, with many items 
    - **A:** No, your teams should still work together to interlock. There is ambiguity in the process that still needs to be defined. Your teams can make a commitment to partner and execute once there is additional clarity on ambiguous areas of development. For now, please operate towards these dates with the caveat that we may not have 100% certainty, given that additional information may be needed for further interlock. Ultimately, the deadlines are a goal to guide the process along in a timely manner to ensure that each 'phase' has an adequate amount of time, but will be further reviewed for future planning iterations.
 
 1. **Q:** I'm having a hard time with the current process and I need more guidance. Where can I go for help?
-   - **A:** If you have any questions interlock process, please send a message in the [`#r-and-d-planning-leads` Slack channel](https://gitlab.enterprise.slack.com/archives/C08ESJBC0VB). We also have R&D Interlock office every other week, where you can attend and understand the latest status of the interlock.
+   - **A:** If you have any questions about the interlock process, please post a message in the [`#r-and-d-planning-leads` Slack channel](https://gitlab.enterprise.slack.com/archives/C08ESJBC0VB). We also have R&D Interlock office every other week, where you can attend and understand the latest status of the interlock.
 
 </details>
