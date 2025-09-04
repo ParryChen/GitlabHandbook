@@ -203,7 +203,7 @@ build:
     - echo -e "\e[0Ksection_end:`date +%s`:group7\r\e[0K"
     - echo -e "\e[0Ksection_start:`date +%s`:group8\r\e[0KGroup 8"
     - echo "Starting Hugo server for 404 generation..."
-    - CLEAN_BASEURL=$(echo "$HUGO_BASEURL" | sed 's|/$||')
+    - CLEAN_BASEURL=$(echo "$HUGO_BASEURL" | sed 's|/*$||')
     - hugo server --baseURL "$CLEAN_BASEURL" --port 1313 --bind 127.0.0.1 --destination temp-404-build --disableLiveReload &
     - SERVER_PID=$!
     - echo "Server PID $SERVER_PID and using baseURL $CLEAN_BASEURL"
