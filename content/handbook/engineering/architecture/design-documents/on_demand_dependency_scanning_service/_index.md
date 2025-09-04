@@ -3,8 +3,8 @@ title: "On-demand Dependency Scanning service"
 status: proposed
 creation-date: "2025-08-26"
 authors: [ "@gonzoyumo" ]
-coaches: [  ]
-dris: [ ]
+coaches: [ "@mbenayoun", "@theoretick" ]
+dris: [ "@nilieskou" ]
 owning-stage: "~devops::secure"
 participating-stages: []
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
@@ -52,7 +52,7 @@ Example use cases requiring scanning capabilities outside CI pipelines include:
 
 ### Non-Goals
 
-- Define a public API for service consumption - instead, provide an internal interface that multiple ad hoc APIs or services can consume with their own needs
+- Define a public API for service consumption - instead, provide an internal interface that multiple ad hoc services or public-facing APIs can consume with their own needs
 - Cover Container Scanning related workflows - while similar in many ways, Container Scanning workflows present some specificity that requires distinct handling
 
 ## Proposal
@@ -208,5 +208,5 @@ Additionally, some scanning contexts might lack the infrastructure to either run
 ## References
 
 - [Dependency Scanning Analyzer](../dependency_scanning_analyzer/_index.md)
-- [GitLab SBOM Vulnerability Scanner](https://docs.gitlab.com/ee/user/application_security/sbom/)
-- [Continuous Vulnerability Scanning](https://docs.gitlab.com/ee/user/application_security/vulnerability_report/)
+- [GitLab SBOM Vulnerability Scanner](../dependency_scanning/dependency_scanning_sbom/_index.md)
+- [Continuous Vulnerability Scanning](../application_security/continuous_vulnerability_scanning/_index.md)
