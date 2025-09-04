@@ -203,15 +203,15 @@ Did you know that it can be a document, an issue or a knowledge article?   Linki
 We have the capability to Link knowledge throughout the lifecycle of the ticket (not just at Resolution), however,  we should make sure we link before resolving the ticket completely. 
 :spiral_note_pad: Note: Not **EVER** ticket will require a link. Do not just link for the sake of linking. Link knowledge when it adds value, not just to check a box. It should be helpful!
 
- **When to Link:**
-  - When an article, document or issue is used to Solve the problem
-  - It Benefits the customer		
-  - It helped in your research of the support ticket
-  - Provides knowledge for you and the customers
+**When to Link:**
+- When an article, document or issue is used to Solve the problem
+- It Benefits the customer		
+- It helped in your research of the support ticket
+- Provides knowledge for you and the customers
 
-  **When NOT to Link:**q
-  - The article doesn't cover anything with the support ticket (doesn't help)
-  - The article wasn't really used to help support the issue
-  - Is being used to just to close (doesn't match the issue of the ticket)
+**When NOT to Link:**q
+- The article doesn't cover anything with the support ticket (doesn't help)
+- The article wasn't really used to help support the issue
+- Is being used to just to close (doesn't match the issue of the ticket)
 
 Link content when there's real value in the connection. The goal is to build intelligence around support tickets (What documentation helps, Where gaps exist, what could have been deflected).
