@@ -209,5 +209,5 @@ Additionally, some scanning contexts might lack the infrastructure to either run
 ## References
 
 - [Dependency Scanning Analyzer](../dependency_scanning_analyzer/_index.md)
-- [GitLab SBOM Vulnerability Scanner](../dependency_scanning/dependency_scanning_sbom/_index.md)
-- [Continuous Vulnerability Scanning](../application_security/continuous_vulnerability_scanning/_index.md)
+- [Dependency Scanning using SBOM](https://docs.gitlab.com/user/application_security/dependency_scanning/dependency_scanning_sbom/)
+- [Continuous Vulnerability Scanning](https://docs.gitlab.com/user/application_security/continuous_vulnerability_scanning/)
