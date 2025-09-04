@@ -75,6 +75,16 @@ The following people are members of the [Test Governance group](test-governance)
 
 {{< team-by-manager-slug "ndenisenko" >}}
 
+
+## Request for Help Process
+
+Please request all support via the RFH process below. This will allow us to prioritize requests against our planned project roadmaps.
+
+1. Creates an issue in the [Request for Help](https://gitlab.com/gitlab-org/quality/request-for-help) project. Please complete all sections of the template so we can quickly triage your request
+1. Developer Experience will triage the request within a week, adding appropriate labels and assigning team members based on the request type and priority. 
+1. For more urgent requests please feel free to tag the management team above. 
+
+
 ## Project Management
 
 All work is tracked in epics and issues. We follow the [The Infrastructure Platforms Project Management processes](/handbook/engineering/infrastructure/platforms/project-management/)
