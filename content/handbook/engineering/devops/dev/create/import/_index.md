@@ -237,7 +237,7 @@ testing.
 
 **Bug readiness**
 
-Bugs do not need to be perfectly understood before we work on them. The effort to fully understand a bug often is often
+Bugs do not need to be perfectly understood before we work on them. The effort to fully understand a bug is often
 most of the effort of fixing it. Consequently, proposed solutions in bug issues may be considered **suggestions** made
 on an imperfect understanding of the defect.
 
