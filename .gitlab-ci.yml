@@ -201,6 +201,15 @@ build:
     - echo -e "\e[0Ksection_start:`date +%s`:group7\r\e[0KGroup 7"
     - find "public" -type f -name '*.html' -exec sed -i -e "s/content-sites\/handbook\/${PAGES_PREFIX}\/content-sites\/handbook\/${PAGES_PREFIX}/content-sites\/handbook\/${PAGES_PREFIX}/g" {} +
     - echo -e "\e[0Ksection_end:`date +%s`:group7\r\e[0K"
+    - echo -e "\e[0Ksection_start:`date +%s`:group8\r\e[0KGroup 8"
+    - echo "Generating 404.html for GitLab Pages..."
+    - hugo server --bind 0.0.0.0 --port 1313 --baseURL "$HUGO_BASEURL" &
+    - SERVER_PID=$!
+    - sleep 8
+    - wget --tries=1 --timeout=20 -O public/404.html http://localhost:1313/nonexistent-page || echo "404 captured"
+    - kill $SERVER_PID 2>/dev/null || true
+    - if [ -f public/404.html ] && [ -s public/404.html ]; then echo "✓ 404.html generated"; else echo "✗ 404.html generation failed" && exit 1; fi
+    - echo -e "\e[0Ksection_end:`date +%s`:group8\r\e[0K"
     - echo "CI_PAGES_URL ${CI_PAGES_URL}"
     - echo "PAGES_PREFIX ${PAGES_PREFIX}"
     - echo "Base URL build ${CI_PAGES_URL}/$PAGES_PREFIX/"
