@@ -3,7 +3,7 @@
 # good title can help communicate what the design document is and should be considered
 # as part of any review.
 title: Automated dependency updates
-status: proposed
+status: ongoing
 creation-date: "2025-06-17"
 authors: [ "@hacks4oats" ]
 coaches: [ "@mbenayoun" ]
