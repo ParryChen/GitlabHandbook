@@ -203,7 +203,7 @@ build:
     - echo -e "\e[0Ksection_end:`date +%s`:group7\r\e[0K"
     - echo -e "\e[0Ksection_start:`date +%s`:group8\r\e[0KGroup 8"
     - echo "Generating 404.html for GitLab Pages..."
-    - hugo server --port 1313 &
+    - hugo server --baseURL "http://localhost:1313" --port 1313 --bind 0.0.0.0 &
     - SERVER_PID=$!
     - sleep 15
     - echo "Requesting 404 page..."
