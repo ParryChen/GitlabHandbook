@@ -100,7 +100,7 @@ The integration between Vault and GitLab works via a JWT-based authentication fl
 4. Additional configuration will be performed on the SRE/HashiCorp Vault side. More details can be found the [Vault runbook](https://runbooks.gitlab.com/vault/access/#onboarding-a-team-into-vault).
 
 > [!note]
-> For GitLab internal users, refer to the [SRE internal runbook](https://internal-handbook.gitlab.io/handbook/engineering/infrastructure/team/reliability/vault.html) for detailed setup instructions.
+> For GitLab internal users, refer to the [SRE internal runbook](https://runbooks.gitlab.com/vault/usage/) for detailed setup instructions.
 
 ### Step 2: Create the Terraform Configuration
 
