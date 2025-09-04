@@ -24,7 +24,7 @@ Our current model of team members responding to Slack questions in generalized c
 
 This process should be as generic as possible, leaving as much of the decision making in the individual teams and groups as possible, while still offering guidance on the best way to solve this common problem. 
 
-We want to enable teams with a process and tools that can help, but each team is different and should use the approach that works best for them. 
+It should enable teams with a process and tools that can help, but each team is different and should use the approach that works best for them.
 
 It should limit duplication of data and issue templates.
 
@@ -47,7 +47,7 @@ It should have a single source of truth on how to request help that we direct pe
 
 3. Team Responsibilities
 
-- Use Slack workflow automation with emoji reactions to route requests to appropriate team trackers
+- Use Slack workflow automation with emoji reactions to route requests to appropriate team trackers. See further down for guidance on how to do this.
 - Each team maintains their own issue templates and triage processes
 - Each team confirms that the single source of truth is updated to route people correctly
 - Implement a continous improvement process
