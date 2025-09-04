@@ -7,7 +7,7 @@ status: proposed
 creation-date: "2025-06-17"
 authors: [ "@hacks4oats" ]
 coaches: [ "@mbenayoun" ]
-dris: [ "@johncrowley", "@nilieskou" ]
+dris: [ "@connorgilbert", "@nilieskou" ]
 owning-stage: "~devops::application security testing"
 participating-stages: [ ~"devops::application security testing" ]
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
@@ -205,13 +205,17 @@ multi-image approach, where each ecosystem will have its own container image.
 
 ### Dependency management insights
 
-Customers should be able to view open dependency updates and the current status
-of such updates. There are some options in this regard.
+Customers should be able to view open dependency updates, the current status
+of such updates, and view if a vulnerability was closed by an automated
+dependency update. To accomplish this, the following options are available.
 
-1. Update the merge requests page to surface this information.
+1. Update the merge request list view to surface this information
 1. Create a new dashboard type under Security
+1. Enrich dependency list with references to merge requests that fix a
+   vulnerability
+1.
 
-#### Option 1 - Update the merge request page
+#### Update the merge request list view
 
 This option will let us iterate quickly, and requires the least amount of work.
 We can leverage the existing merge request page to surface merge requests
@@ -220,7 +224,7 @@ approval statuses surface, pipeline status, last updated status, and all the
 other details already visible for normal merge requests. The downside is that we
 won't have any visibility into any vulnerabilities that will be addressed.
 
-#### Option 2 - Create a new Security dashboard type
+#### Create a new dashboard type under Security
 
 This option has a higher upfront cost, but it allows us to tailor the experience
 to the dependency management, and vulnerability resolution context. With this
@@ -231,6 +235,19 @@ the merge request widget, and should be able to re-use, or build from this work.
 - Status of the pipeline, and any fixes applied by Duo.
 - Merge request age. This piece of information can help prioritize merge
 requests that have gone stale.
+
+#### Enrich the dependency list
+
+The dependency list already lists the number of vulnerabilities associated with
+each dependency, so we may be able to add an additional piece of data that
+highlights how many merge requests that resolve a vulnerability exist.
+
+#### Mention related merge request in vulnerability details
+
+The vulnerability page mentions the commit at which the vulnerability was no
+longer detected. You can then find any related merge requests by viewing the
+commit details. This can work, but hides the very important detail that the
+managed dependency update assisted with this resolution.
 
 ### Usage metrics and observability
 
