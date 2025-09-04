@@ -203,16 +203,16 @@ build:
     - echo -e "\e[0Ksection_end:`date +%s`:group7\r\e[0K"
     - echo -e "\e[0Ksection_start:`date +%s`:group8\r\e[0KGroup 8"
     - echo "Starting Hugo server for 404 generation..."
-    - hugo server --baseURL "http://127.0.0.1:1313" --port 1313 --bind 127.0.0.1 --destination temp-404-build --disableLiveReload &
-    - SERVER_PID=$!
-    - echo "Server PID $SERVER_PID"
-    - sleep 10
-    - netstat -tuln | grep 1313 || echo "Port 1313 not listening"
-    - echo "Requesting 404 page..."
-    - curl --connect-timeout 10 --max-time 15 -o 404-temp.html http://127.0.0.1:1313/nonexistent-page-404-test || echo "curl completed"
-    - kill $SERVER_PID 2>/dev/null || true
-    - rm -rf temp-404-build
-    - if [ -f 404-temp.html ] && [ -s 404-temp.html ]; then echo "✓ Got 404 content ($(wc -c < 404-temp.html) bytes)"; sed "s|http://127.0.0.1:1313|$HUGO_BASEURL|g" 404-temp.html > public/404.html; rm 404-temp.html; else echo "✗ Failed to get 404 content"; exit 1; fi
+#    - hugo server --baseURL "http://127.0.0.1:1313" --port 1313 --bind 127.0.0.1 --destination temp-404-build --disableLiveReload &
+#    - SERVER_PID=$!
+#    - echo "Server PID $SERVER_PID"
+#    - sleep 10
+#    - netstat -tuln | grep 1313 || echo "Port 1313 not listening"
+#    - echo "Requesting 404 page..."
+#    - curl --connect-timeout 10 --max-time 15 -o 404-temp.html http://127.0.0.1:1313/nonexistent-page-404-test || echo "curl completed"
+#    - kill $SERVER_PID 2>/dev/null || true
+#    - rm -rf temp-404-build
+#    - if [ -f 404-temp.html ] && [ -s 404-temp.html ]; then echo "✓ Got 404 content ($(wc -c < 404-temp.html) bytes)"; sed "s|http://127.0.0.1:1313|$HUGO_BASEURL|g" 404-temp.html > public/404.html; rm 404-temp.html; else echo "✗ Failed to get 404 content"; exit 1; fi
     - echo -e "\e[0Ksection_end:`date +%s`:group8\r\e[0K"
     - echo "CI_PAGES_URL ${CI_PAGES_URL}"
     - echo "PAGES_PREFIX ${PAGES_PREFIX}"
