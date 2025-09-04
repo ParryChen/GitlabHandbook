@@ -16,8 +16,9 @@ GitLab provides 16 weeks of paid Parental Leave, which must be used prior to the
 - We encourage you to begin your leave when your child arrives to maximize time with your family. If you prefer to start on a different date, please connect with the Absence Management team to review your request. 
 - You may take your Parental Leave all at once or split it into up to three segments.
 - When calculating leave dates, GitLab uses a 1/7 formula (1 week = 7 days), meaning if you return on a Monday, your leave ends on Sunday.
-- GitLab’s Parental Leave includes public holidays and scheduled Family and Friends Days that occur during your leave.
-  - **Note:** Some countries allow rollover of public holidays that occurred during Parental Leave. If eligible and you want to use them to extend your time away, enter these as "Public Holiday" in Workday with a note: "rolling over holidays which occurred while on parental leave." 
+- If your Parental Leave falls within the 4 scheduled Family and Friends Days, your parental leave will be extended by 4 days.
+- ***FAQ: What happens with public holidays while I'm on Parental Leave?***
+  - GitLab’s Public Holiday policy provides each team member with a public holiday balance to use flexibly to celebrate what’s important to them and must be used within that calendar year. Unused public holidays will not rollover to the next calendar year while on parental leave, unless statutorily required by law.
 
 ### Supplement with Paid Time Off
 
