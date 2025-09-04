@@ -14,23 +14,28 @@ The monthly release timelines are concentrated around the [release date](/handbo
 
 Overview of the steps involved on the self-managed release process:
 
-![Monthly release overview](/images/engineering/releases/self_managed_release_overview.png)
+![Monthly release overview](/images/engineering/releases/monthly-releases/monthly-release-overview.jpg)
 
-* [Diagram source](https://docs.google.com/presentation/d/1YRjA1dYCXNXp06VltDYlik1MdFyzUvaeXKk69mMPcA4/edit#slide=id.g2951f7d5d31_1_0)
+* [Diagram source](https://docs.google.com/presentation/d/1YRjA1dYCXNXp06VltDYlik1MdFyzUvaeXKk69mMPcA4/edit?slide=id.g362d36759e6_0_0#slide=id.g362d36759e6_0_0)
 
 The end-to-end process consists on the following stages:
 
 1. **First steps** - Initial steps to setup the monthly release, including setting up the release schedule and the deployment cadence.
-1. **GitLab.com deployments** - From the start of the milestone up to one week before the release date, GitLab.com receives multiple
-    deployments per day. For application changes to be included in a monthly release they need to be successfully deployed to GitLab.com.
-1. **Candidate commit** - One week before the release date a candidate commit is selected and broadcasted by release managers, the commit is usually
-    the current commit running on GitLab.com. In case of incidents on GitLab.com, a different commit might be choosen, this means that the availability and
-    stability of GitLab.com deployments will determine the cutoff date for inclusion in the release. This commit is announced in multiple Slack engineering channels, including
-    [#releases](https://gitlab.slack.com/archives/C0XM5UU6B), [#development](https://gitlab.slack.com/archives/C02PF508L), [#backend](https://gitlab.slack.com/archives/C8HG8D9MY), and [#frontend](https://gitlab.slack.com/archives/C0GQHHPGW).
-1. **Release candidate** - A test release candidate (RC) is created, along with a stable branch for the targeted [semver](https://semver.org) version. The release candidate package is built,
-    tested and deployed to the [pre environment](/handbook/engineering/infrastructure/environments/#pre). A successful outcome indicates this package can be used as the final version. At this point [release managers](https://about.gitlab.com/community/release-managers/) will
-    announce the final commit to be included in the release.
-1. **Tag** - Release managers tag the final version of the release based on the release candidate. The release is built and deployed to the [Release environment](/handbook/engineering/infrastructure/environments/#release).
+1. **GitLab.com deployments** - From the start of the milestone up to one week before the [release date](https://about.gitlab.com/releases), GitLab.com receives multiple 
+    deployments per day. For application changes to be considered in a self-managed release, they need to be successfully deployed to GitLab.com.
+1. **Initial release candidate** - On the second Wednesday of the month, one week before the release date, the initial release candidate (RC) 
+    and the stable branch are created. Usually, the stable branch  will use the current commit running on GitLab.com.
+      - The initial RC package is built, tested and deployed to the [pre](/handbook/engineering/infrastructure/environments/#pre) and [release environment](https://gitlab.com/gitlab-com/gl-infra/release-environments/-/blob/main/README.md?ref_type=heads).
+1. **Backport bug fixes** - Bug fixes are backported to the ongoing stable branch by engineers up to two days before the [release date] following 
+    the [backporting process](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/patch/engineers.md#patch-release-runbook-for-gitlab-engineers-backporting-bug-fixes-to-maintained-versions).
+      - Commits backported to the stable branch are deployed to a specific [release environment] of the release version.
+      - If required, [additional release candidates can be manually tagged](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/monthly/release-candidates.md#tagging-manually-using-chatops) before the final release candidate.
+1. **Final release candidate** - Two days before the release date, a final test release candidate (RC) is created.
+      - The final RC package is built, tested and deployed to the [pre](/handbook/engineering/infrastructure/environments/#pre) and [release environment](https://gitlab.com/gitlab-com/gl-infra/release-environments/-/blob/main/README.md?ref_type=heads).
+      - A successful outcome indicates this package can be used as the final version.
+1. **Tag** - One day before the release day, [release managers](https://about.gitlab.com/community/release-managers/) tag the final version of the release based on 
+    the final release candidate.
+      - The release is built and deployed to the [release environment](https://gitlab.com/gitlab-com/gl-infra/release-environments/-/blob/main/README.md?ref_type=heads).  
 1. **Release** - On the release day, the release packages are published.
 
 ### Timelines
