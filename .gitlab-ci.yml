@@ -206,8 +206,8 @@ build:
     - hugo server --baseURL "http://127.0.0.1:1313" --port 1313 --bind 127.0.0.1 --destination temp-404-build --disableLiveReload &
     - SERVER_PID=$!
     - echo "Server PID $SERVER_PID"
-    - sleep 10
-    - netstat -tuln | grep 1313 || echo "Port 1313 not listening"
+    - echo "Waiting for Hugo server to be ready..."
+    - for i in $(seq 1 30); do if curl -s --connect-timeout 2 http://127.0.0.1:1313/ >/dev/null 2>&1; then echo "✓ Server ready after $i seconds"; break; fi; if [ $i -eq 30 ]; then echo "✗ Server failed to start"; kill $SERVER_PID 2>/dev/null || true; exit 1; fi; sleep 1; done
     - echo "Requesting 404 page..."
     - curl --connect-timeout 10 --max-time 15 -o 404-temp.html http://127.0.0.1:1313/nonexistent-page-404-test || echo "curl completed"
     - kill $SERVER_PID 2>/dev/null || true
