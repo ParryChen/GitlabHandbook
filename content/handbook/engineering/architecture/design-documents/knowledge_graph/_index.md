@@ -229,8 +229,8 @@ connections will use the new file.
 
 The diagram above serves just to demonstrate possible flow, both API and notify
 approach is a subject to be changed during implementation. Another option is
-just using simpler polling or inotify as discussed in [design
-issue](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15644#note_2719525072).
+just using simpler polling or inotify as discussed in
+[design issue](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15644#note_2719525072).
 
 The above plan expects that both services will have access to the shared storage
 where DB files are stored. Re-opening DB connections.
