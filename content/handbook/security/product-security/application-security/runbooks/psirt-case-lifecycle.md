@@ -38,9 +38,9 @@ We have the following SLO to triage vulnerabilities:
 
 | | Critical/High | Medium | Low |
 | :---- | :---- | :---- | :---- |
-| Triage: | 5 days | 5 days | 5 days | 
-| Assessment: | 10 days from triage handoff | 20 days from triage handoff | 20 days from triage handoff | 
-| Post-Release: | 15 days from release | 30 days from release | 30 days from release |
+| Triage | 5 days | 5 days | 5 days | 
+| Assessment | 10 days from triage handoff | 20 days from triage handoff | 20 days from triage handoff | 
+| Post-Release | 15 days from release | 30 days from release | 30 days from release |
 
 ## PSIRT Triage Workflow
 
