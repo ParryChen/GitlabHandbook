@@ -206,9 +206,9 @@ We have the capability to Link knowledge throughout the lifecycle of the ticket 
 **When to Link:**
 
 - When an article, document or issue is used to Solve the problem
-- It Benefits the customer 		
-- It helped in your research of the support ticket
-- Provides knowledge for you and the customers
+- It Benefits the customer
+- It helped in your research for the support ticket
+- Provides knowledge for you and the customer
 
 **When NOT to Link:**
 
