@@ -213,7 +213,7 @@ dependency update. To accomplish this, the following options are available.
 1. Create a new dashboard type under Security
 1. Enrich dependency list with references to merge requests that fix a
    vulnerability
-1.
+1. Mention related merge request in vulnerability details
 
 #### Update the merge request list view
 
