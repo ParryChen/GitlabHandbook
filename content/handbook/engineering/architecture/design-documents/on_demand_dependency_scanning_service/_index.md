@@ -76,6 +76,7 @@ Create a generic Dependency Scanning service layer in the Rails application that
 
 - A generic service might lack the necessary context for certain optimizations
 - A single service for various scanning contexts will create a single point of failure
+- A rails service requires consumer to interface with the monolithic backend and related components. This calls for additional considerations to handle scalability, usage-based metering and limits, particularly when compared to CI based or user-owned cloud native solution.
 
 ## Architecture
 
