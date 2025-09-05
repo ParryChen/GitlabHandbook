@@ -109,7 +109,8 @@ Examples:
 
 ### Step 5: QA and Publishing 
 
-**QA Checklist**:  
+**QA Checklist**:
+
 - Designer: Verify desktop and mobile layouts
 - Designer: Verify visual requirements are met based on mockups 
 - Analyst: Verify tracking for all variants
@@ -120,7 +121,6 @@ Examples:
 **Launch Times**: Tuesday through Thursday are often preferred for launches, avoiding Monday (when user behavior can be irregular after the weekend) and Friday (to avoid weekend monitoring issues). And early in the day (morning hours of targeted audience) gives us time to monitor for issues and make adjustments if needed. 
 
 **Note**: If an experiment needs to be edited after its published, you must create a new experiment, otherwise the data can be skewed. 
-
 
 ### Step 6: Analysis and Next Steps
 
