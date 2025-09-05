@@ -252,6 +252,34 @@ Policy: Automated nudging when issues remain inactive
 - Action: After 30 days of inactivity, add `stale` label and add comment requesting status update and tag assignee
 - Exception: Issues labeled `ignore` or `blocked` are excluded
 
+<details>
+  <summary>Example Policy</summary>
+
+      - name: Nudge stale issues
+        conditions:
+          issue_type: issue
+          forbidden_labels:
+            - stale
+            - <blocked team label here>
+          state: opened
+          date:
+            attribute: updated_at
+            condition: older_than
+            interval_type: months
+            interval: 1
+        actions:
+          redact_confidential_resources: false
+          comment: |
+             {{author}} This issue has not been updated in 1 month.
+
+              If this issue is still relevant, please provide an update and/or update the workflow status.
+
+              The `stale` label has been applied to help track issues requiring attention.
+          labels:
+            - stale
+
+</details>
+
 1. **Missing Assignee Management**
 
 Policy: All recommendation issues must have designated owners
@@ -259,6 +287,35 @@ Policy: All recommendation issues must have designated owners
 - Trigger: Issues without assignees after 48 hours of creation
 - Action: Add `needs-assignee` label
 - Exception: Issues in backlog milestone may remain unassigned
+
+<details>
+  <summary>Example Policy</summary>
+      - name: Alert when issue has no assignees
+        conditions:
+          issue_type: issue
+          forbidden_labels:
+            - Missing_Assignee
+          ruby: resource[:assignees].empty?
+          state: opened
+        actions:
+          redact_confidential_resources: false
+          comment: |
+            {{author}}, This issue is missing an assignee.
+          labels:
+            - Missing_Assignee
+      - name: Remove Missing_Assignee label when there are assignees
+        conditions:
+          issue_type: issue
+          labels:
+            - Missing_Assignee
+          ruby: |
+            !resource[:assignees].empty?
+          state: opened
+        actions:
+          remove_labels:
+            - Missing_Assignee
+
+</details>
 
 1. **Past Due Issue Tracking**
 
@@ -268,6 +325,26 @@ Policy: Overdue issues require immediate attention and justification
 - Action: Add `overdue` label and comment requesting updated timeline
 - Exception: Issues with approved timeline extensions (documented in comments)
 
+<details>
+  <summary>Example Policy</summary>
+ - name: Comment on past due issues
+        conditions:
+          state: opened
+          issue_type: issue
+          forbidden_labels:
+            - overdue
+            - bot-ignore
+          ruby: |
+            past_due_date?
+        actions:
+          redact_confidential_resources: false
+          comment: |
+            {{author}} This issue is past due. Please review and update the timeline or mark as completed.
+          labels:
+            - overdue
+
+</details>
+
 1. **Due Date Enforcement**
 
 Policy: All recommendation issues must have realistic timelines
@@ -276,6 +353,24 @@ Policy: All recommendation issues must have realistic timelines
 - Action: Add `needs-due-date` label and request timeline from assignee
 - Exception: Research or discovery issues may use milestone dates instead
 
+<details>
+  <summary>Example Policy</summary>
+      - name: Comment no due date issues
+        conditions:
+          state: opened
+          issue_type: issue
+          forbidden_labels:
+            - missing_duedate
+          ruby: resource[:due_date].nil?
+        actions:
+          redact_confidential_resources: false
+          comment: |
+            {{author}} This issue has no due date. Please review and update the timeline or mark as completed.
+          labels:
+            - missing_duedate
+
+</details>
+
 1. **Required Labels Enforcement**
 
 Policy: All recommendation issues must have required labels for metrics and reporting
@@ -283,6 +378,31 @@ Policy: All recommendation issues must have required labels for metrics and repo
 - Trigger: Required label is missing from issue
 - Action: Add `missing-label` label and tag assignee for action
 - Exceptions: Issues in backlog are ignored
+
+<details>
+  <summary>Example Policy</summary>
+      - name: Alert when an issue is missing required labels
+        conditions:
+          issue_type: issue
+          forbidden_labels:
+            - Missing_Labels
+            - bot-ignore
+          ruby: |
+            [" list labels"].any? { |rl| !resource[:labels].any? { |l| l.start_with?(rl) } }
+          state: opened
+        actions:
+          redact_confidential_resources: false
+          comment: |
+            {{author}} this issue does not have an appropriate project work labels.
+
+            Please label it accordingly based on the Labeling Guide). The following labels are missing:
+
+            #{ [" list labels"].map{ |rl| "- #{ rl } #{ resource[:labels].any?{ |l| l.start_with?(rl) } ? ':white_check_mark:' : ':x:' }"}.join("\n") }
+
+            Once you add the missing labels, please remove the `Missing_Labels` label. If you are not a member of SecCompliance, please kindly ignore this message.
+          labels:
+            - Missing_Labels
+</details>
 
 ### Remediation and Closure
 
