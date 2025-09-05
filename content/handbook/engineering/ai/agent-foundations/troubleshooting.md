@@ -96,6 +96,14 @@ To enable enhanced logging for better troubleshooting, use the following Slack c
 
 This will enable detailed tracing in LangSmith, which provides the most comprehensive view of workflow execution including LLM completions, tool calls, and execution flow.
 
+#### Important Privacy and Security Considerations
+
+**⚠️ Data Privacy Warning**: Extended logging captures detailed workflow execution data in LangSmith, including LLM completions, tool calls, prompts, and model responses.
+
+- **NO [RED](../../../security/standards/data-classification-standard/#red) DATA**: Do not use Agentic Chat with [RED](../../../security/standards/data-classification-standard/#red) data when the `duo_workflow_extended_logging` feature flag is enabled
+- **Forward-only logging**: This feature only logs new interactions after it's enabled. If you experienced an issue before enabling the flag, you'll need to reproduce the issue after enabling the enhanced logging
+- **Access restrictions**: Only GitLab AI Engineering team members have access to the LangSmith logs for troubleshooting purposes
+
 ### Getting Your Workflow ID
 
 When reporting issues or requesting assistance, you'll need to provide your `workflow_id`. Here's how to find it in different interfaces:
