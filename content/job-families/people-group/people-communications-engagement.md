@@ -267,7 +267,6 @@ GitLab Cares / Workplace Safety Program Management
 - Manage the process for team member ergonomic evaluation requests
 - Implement recommendations for workplace safety improvements
 
-
 #### Manager, People Safety & Security Requirements
 
 - Bachelor's degree in Safety Management, Security Management, or related field or equivalent experience in similar roles
@@ -280,7 +279,6 @@ GitLab Cares / Workplace Safety Program Management
 - Outstanding written and verbal communication skills
 - Experience working in a remote or distributed team environment
 - Ability to use GitLab
-
 
 ## Performance Indicators
 
