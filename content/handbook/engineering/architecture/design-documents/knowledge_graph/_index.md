@@ -450,9 +450,11 @@ limited by following factors:
 
 ### Querying knowledge graph
 
-MCP tools exposed by GKG service will be used for querying graph. Originally we
-planned to support also running LLM-generated queries but this option will not
-be available ([issue discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15644#note_2719077871)).
+For now, only MCP tools exposed by GKG service will be used for querying a graph. Originally we
+planned to support also LLM-generated Cypher queries but this option will not
+be available for now ([issue discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15644#note_2719077871)).
+We will re-evaluate later if the ability to run LLM-generated queries will be
+added or not.
 
 All requests to graph nodes go through GitLab Rails which handles authentication
 and authorization. The requests are then routed through the Go proxy to the
@@ -608,7 +610,8 @@ approach but it has some major downsides:
   repository. Although we plan to use pre-defined MCP tools for querying
   knowledge graphs, this solution would be prone to
   query injections and there is a risk that a query could access other
-  repositories. More details about complexity of this task can be found in
+  repositories. If we decide later to add support of LLM-generated queries, then
+  this approach would be a blocker for it - more details about complexity of this task can be found in
   [this comment](https://gitlab.com/gitlab-org/code-creation/repo-knowledge-grapher/-/issues/13#note_2413607378)
 - Scalability: for SaaS there can be millions of repositories, if we eventually
   want to keep a knowledge graph for each repository, the database would be
