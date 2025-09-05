@@ -452,7 +452,8 @@ limited by following factors:
 
 For now, only MCP tools exposed by GKG service will be used for querying a graph. Originally we
 planned to support also LLM-generated Cypher queries but this option will not
-be available for now ([issue discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15644#note_2719077871)).
+be available for now because of concerns discussed in
+[this discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15644#note_2719077871).
 We will re-evaluate later if the ability to run LLM-generated queries will be
 added or not.
 
@@ -469,8 +470,9 @@ dedicated Knowledge Graph web service.
   operations
 - Kuzu databases are opened in read-only mode for security reason (write mode is only
   used during indexing by the separate indexer service)
-- There will be limits set for running DB queries to avoid resource exhaustion -
-  a timeout for query requests (e.g. 10s) and per-user rate-limit.
+- There should be limits set for running DB queries to avoid resource exhaustion, such as:
+  a timeout for query requests (e.g. 10s), a per-user or per-agent rate-limit,
+  a limit on maximum number of DB connections.
 
 ```mermaid
 flowchart TD
