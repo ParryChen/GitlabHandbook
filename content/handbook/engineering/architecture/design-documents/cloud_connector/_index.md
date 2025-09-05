@@ -14,7 +14,7 @@ toc_hide: true
 
 ## Summary
 
-The Cloud Connector team is now disbanded. These pages are kept for now to give historical context. 
+The Cloud Connector team is now disbanded. These pages are kept for now to give historical context.
 
 This design doc covers architectural decisions and proposed changes aligned with the team's technical vision.
 Refer to the [official architecture documentation](https://docs.gitlab.com/ee/development/cloud_connector/architecture.html)
@@ -68,6 +68,10 @@ The major areas we are focused on are:
   We will implement a new unit primitive-based configuration system by extracting it to an external library ([gitlab-cloud-connector](https://gitlab.com/gitlab-org/cloud-connector/gitlab-cloud-connector)) that will serve as the Single Source of Truth (SSoT).
   This library will be available as both a Ruby gem and a Python package. The decision was documented as [ADR-003](decisions/003_unit_primitives.md)
   - **Status:** In Progress.
+
+## Architecture
+
+The current Cloud Connector Architecture is documented on the [dedicated page](architecture.md).
 
 ## Decisions
 

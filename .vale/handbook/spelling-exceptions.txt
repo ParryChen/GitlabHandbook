@@ -578,6 +578,7 @@ idmapper
 Iglu
 IGPs
 IIFEs
+IJWTs
 Immer
 iMovie
 impactful
@@ -1339,6 +1340,7 @@ Ubuntu
 Udemy
 UIDs
 UIs
+UJWTs
 unapplied
 unapprove
 unapproved
