@@ -380,7 +380,6 @@ To each of your suggestions/comments please add the technical category of review
 Base your code reviews on all this information.
 ```
 
-
 #### Weekly Status Updates on Epics
 
 Each week we have to generate a status report of what happened during the week as a changelog on the epic per DRI.  The following is an AI prompt that can be used to generate this status report
