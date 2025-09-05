@@ -293,7 +293,7 @@ Policy: All recommendation issues must have designated owners
 <details>
   <summary>Example Policy</summary>
 
-    ```yaml
+  ```yaml
     - name: Alert when issue has no assignees
       conditions:
         issue_type: issue
@@ -318,7 +318,7 @@ Policy: All recommendation issues must have designated owners
         actions:
           remove_labels:
             - Missing_Assignee
-```
+  ```
 
 </details>
 
@@ -333,7 +333,7 @@ Policy: Overdue issues require immediate attention and justification
 <details>
   <summary>Example Policy</summary>
 
-    ```yaml
+  ```yaml
     - name: Comment on past due issues
       conditions:
         state: opened
@@ -349,7 +349,7 @@ Policy: Overdue issues require immediate attention and justification
             {{author}} This issue is past due. Please review and update the timeline or mark as completed.
           labels:
             - overdue
-```
+  ```
 
 </details>
 
@@ -364,7 +364,7 @@ Policy: All recommendation issues must have realistic timelines
 <details>
   <summary>Example Policy</summary>
 
-    ```yaml
+  ```yaml
     - name: Comment no due date issues
       conditions:
         state: opened
@@ -378,7 +378,7 @@ Policy: All recommendation issues must have realistic timelines
             {{author}} This issue has no due date. Please review and update the timeline or mark as completed.
           labels:
             - missing_duedate
-```
+  ```
 
 </details>
 
@@ -393,7 +393,7 @@ Policy: All recommendation issues must have required labels for metrics and repo
 <details>
   <summary>Example Policy</summary>
 
-    ```yaml
+  ```yaml
     - name: Alert when an issue is missing required labels
       conditions:
         issue_type: issue
@@ -414,7 +414,7 @@ Policy: All recommendation issues must have required labels for metrics and repo
             Once you add the missing labels, please remove the `Missing_Labels` label. If you are not a member of SecCompliance, please kindly ignore this message.
           labels:
             - Missing_Labels
-    ```
+  ```
 
 </details>
 
