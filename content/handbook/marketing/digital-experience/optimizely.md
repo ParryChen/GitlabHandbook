@@ -17,39 +17,19 @@ Anyone at GitLab can contribute an experiment idea.
    - **DEx Engineers**: Handle experiments requiring advanced configurations beyond the visual editor's capabilities.
    - **Marketing Analysts**: Manage audience targeting, traffic allocation, roll-out strategy, and success metrics definition.
 
-3. **Approval Process**: All experiments require approval from the Design Manager, Engineering Manager, Director of DEx, or Marketing Analyst before launching to production.
-
-4. **Localization Considerations**: When determining if separate experiments are needed for localized paths:
+3. **Localization Considerations**: When determining if separate experiments are needed for localized paths:
    - **Text-based variants**: Consult the Localization team to verify if translated text maintains the intended message. If the meaning differs significantly, create separate experiments for localized pages.
    - **Non-text variants**: Experiment only on the default English page.
 
 ### Step 2: Prioritization
 
-We use the following prioritization framework to evaluate experiments and incorporate them into work planning.
-
-#### Impact
-
-The Marketing Analyst will assess the experiment's business impact:
-
-- High traffic page: +2
-- Above the fold: +1
-- Conversion related (trial, contact sales, purchase): +2
-- Top-level navigation: +1
-- Addresses an existing issue: +1
-
-**Impact score**: Low: 0-2 points, Medium: 3-4 points, High: 5-7 points
-
-#### Effort
-
-The Engineering Manager will assess the design's implementation complexity:
-
-- **Low effort**: Less than 4 hours
-- **Medium effort**: Less than 2 days
-- **High effort**: More than 2 days
+The [DEx Experimentation Roadmap Google Sheet](https://docs.google.com/spreadsheets/d/1WWL40CEV8ZIi8uBSorbGg-uZWUty8tx2/edit?gid=1692352114#gid=1692352114) contains planned experiments and priority scoring. 
 
 ### Step 3: Design Experiment
 
-1. The Marketing Analyst will define:
+1. The DEx Designer will create mockups in Figma, which require review and approval by the Design Manager.
+
+2. The Marketing Analyst will define:
 
    - Audience targeting
    - Traffic allocation
@@ -57,31 +37,21 @@ The Engineering Manager will assess the design's implementation complexity:
    - Success metrics
    - Estimated duration
 
-   **Duration Calculation**:
-
-   1. Use the [Optimizely sample size calculator](https://www.optimizely.com/sample-size-calculator/#/?conversion=3&effect=20&significance=95)
-   2. Apply this formula: [(Sample size per variation) × (number of variants)] ÷ daily site traffic = estimated duration
-
-2. The DEx Designer will create mockups in Figma, which require review and approval by the Design Manager.
-
 ### Step 4: Optimizely Configuration
 
 #### Experiment Setup
 
-**Naming Convention**:
-
-```text
-[Page Name] - [Experiment Name]
-```
+**Naming Convention**: `[Page Path] - [Experiment Name]`
 
 Examples:
 
-- "Home - Hero Trial CTA"
-- "The Source - Sticky CTA"
+- Home - Hero Trial CTA 
+- /pricing/premium/ - Anchor Links Blue vs Green
+- /why-gitlab/ - Sticky CTA vs Fixed 
 
 **Description**: Include your hypothesis, design changes, and a link to the GitLab issue.
 
-**Target By**:
+**Target By (Page)**:
 
 1. Search for existing pages under "Saved Pages" first
 2. If the page doesn't exist, click "Create New Page"
@@ -129,25 +99,28 @@ Default to 100% unless the experiment is considered high risk; in such cases, gr
 - **Page View Metric**: Based on page hits (e.g., confirmation page)
 - **Custom Event Metric**: For all other events (requires Google Tag Manager integration)
 
-**Naming Convention**:
-
-```text
-[Metric Type] - [Page/Area Name] - [Element Name]
-```
+**Naming Convention**: `[Metric Type] - [Page/Area Name] - [Element Name]`
 
 Examples:
 
-- "Click - Home - Free Trial"
-- "Custom - Contact Sales - Form"
-- "Click - Navigation Menu - Platform"
+- Click - Home - Free Trial
+- Custom - /sales/ - Form
+- Click - Navigation Menu - Platform
 
-#### Integration
+### Step 5: QA and Publishing 
 
-**Required**: Enable "Google Analytics 4" tracking to send Optimizely experiment data to Google Analytics for further analysis.
+**QA Checklist**:  
+- Designer: Verify desktop and mobile layouts
+- Designer: Verify visual requirements are met based on mockups 
+- Analyst: Verify tracking for all variants
+- Analyst: Confirm metrics are tracking correctly on Optimizely and Google Analytics 
 
-### Step 5: Announcement
+**Approval Process**: All experiments require approval from the Design Manager, Engineering Manager, Director of DEx, or Marketing Analyst before launching to production.
 
-Once the experiment launches, announce it in the #digital-experience-team Slack channel for team visibility.
+**Launch Times**: Tuesday through Thursday are often preferred for launches, avoiding Monday (when user behavior can be irregular after the weekend) and Friday (to avoid weekend monitoring issues). And early in the day (morning hours of targeted audience) gives us time to monitor for issues and make adjustments if needed. 
+
+**Note**: If an experiment needs to be edited after its published, you must create a new experiment, otherwise the data can be skewed. 
+
 
 ### Step 6: Analysis and Next Steps
 
@@ -162,5 +135,9 @@ Once the experiment reaches statistical significance (ideally 95% confidence), t
   - Roll out the variant to 100% of traffic
   - Create a new Engineering issue to implement the winning design permanently
   - Turn off the experiment after the permanent implementation goes live
+ 
+- **If the control wins or data is inconclusive**: The Designer will turn off the experiment.
 
-- **If the control wins**: The Designer will turn off the experiment.
+### Step 7: Announcement
+
+Once the experiment launches, announce it in the #digital-experience-team Slack channel for team visibility. The Designer will update the  issue with next steps based on results. 
