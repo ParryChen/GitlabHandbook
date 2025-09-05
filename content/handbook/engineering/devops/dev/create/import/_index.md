@@ -225,7 +225,7 @@ An issue is more likely to be scheduled for development if it meets our definiti
 
 - What we're doing and why. This should contain enough context for someone unfamiliar with the issue to pick it up.
 - Links to relevant issues, blockers, UI designs, etc.
-- A clear list of functional requirements/acceptance critera for the change. This is useful for both implementation and
+- A clear list of functional requirements/acceptance criteria for the change. This is useful for both implementation and
 testing.
 - Non-functional requirements:
   - License level this feature applies to
@@ -233,6 +233,7 @@ testing.
   - [Instrumentation](https://docs.gitlab.com/development/internal_analytics/) requirements
   - Documentation changes
   - Performance requirements
+  - Testing requirements
 - The issue description has been updated to reflect any decisions made in the comments.
 
 **Bug readiness**
@@ -244,8 +245,8 @@ on an imperfect understanding of the defect.
 Try to include the at least:
 
 - Steps to reproduce
-- Current behaviour
-- Expected correct behaviour
+- Current behavior
+- Expected correct behavior
 
 Optionally, consider using the
 [`Bug` template](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Bug.md?ref_type=heads).
