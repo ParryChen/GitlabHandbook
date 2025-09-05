@@ -116,7 +116,6 @@ Generally, tests will run inside of the test stage of a CI/CD process.
 
 ## Task C. Creating a failable job
 
-
 1. To allow a job to fail, you can add the `allow_failure` attribute to a job. The job should look like the code below.
 
     ```yaml
