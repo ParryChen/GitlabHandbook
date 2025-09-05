@@ -254,19 +254,21 @@ Policy: Automated nudging when issues remain inactive
 
 <details>
   <summary>Example Policy</summary>
-      - name: Nudge stale issues
-        conditions:
-          issue_type: issue
-          forbidden_labels:
-            - stale
-            - <blocked team label here>
-          state: opened
-          date:
-            attribute: updated_at
-            condition: older_than
-            interval_type: months
-            interval: 1
-        actions:
+
+  ```yaml
+  - name: Nudge stale issues
+    conditions:
+      issue_type: issue
+      forbidden_labels:
+        - stale
+        - <blocked team label here>
+      state: opened
+      date:
+          attribute: updated_at
+          condition: older_than
+          interval_type: months
+          interval: 1
+      actions:
           redact_confidential_resources: false
           comment: |
              {{author}} This issue has not been updated in 1 month.
@@ -276,6 +278,7 @@ Policy: Automated nudging when issues remain inactive
               The `stale` label has been applied to help track issues requiring attention.
           labels:
             - stale
+```
 
 </details>
 
@@ -289,6 +292,8 @@ Policy: All recommendation issues must have designated owners
 
 <details>
   <summary>Example Policy</summary>
+
+    ```yaml
       - name: Alert when issue has no assignees
         conditions:
           issue_type: issue
@@ -313,6 +318,7 @@ Policy: All recommendation issues must have designated owners
         actions:
           remove_labels:
             - Missing_Assignee
+```
 
 </details>
 
@@ -326,7 +332,9 @@ Policy: Overdue issues require immediate attention and justification
 
 <details>
   <summary>Example Policy</summary>
- - name: Comment on past due issues
+
+```yaml
+      - name: Comment on past due issues
         conditions:
           state: opened
           issue_type: issue
@@ -341,6 +349,7 @@ Policy: Overdue issues require immediate attention and justification
             {{author}} This issue is past due. Please review and update the timeline or mark as completed.
           labels:
             - overdue
+```
 
 </details>
 
@@ -354,6 +363,8 @@ Policy: All recommendation issues must have realistic timelines
 
 <details>
   <summary>Example Policy</summary>
+
+    ```yaml
       - name: Comment no due date issues
         conditions:
           state: opened
@@ -367,6 +378,7 @@ Policy: All recommendation issues must have realistic timelines
             {{author}} This issue has no due date. Please review and update the timeline or mark as completed.
           labels:
             - missing_duedate
+```
 
 </details>
 
@@ -380,6 +392,8 @@ Policy: All recommendation issues must have required labels for metrics and repo
 
 <details>
   <summary>Example Policy</summary>
+
+    ```yaml
       - name: Alert when an issue is missing required labels
         conditions:
           issue_type: issue
@@ -400,6 +414,8 @@ Policy: All recommendation issues must have required labels for metrics and repo
             Once you add the missing labels, please remove the `Missing_Labels` label. If you are not a member of SecCompliance, please kindly ignore this message.
           labels:
             - Missing_Labels
+    ```
+    
 </details>
 
 ### Remediation and Closure
