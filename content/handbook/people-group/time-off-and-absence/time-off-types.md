@@ -47,9 +47,14 @@ As a global company, GitLab is committed to complying with all statutory require
 
 ### Overview 
 
-We encourage all team members to take time off for public holidays observed in their country. All team members will see a public holiday accrual balance in Workday. The balance is country specific and was determined based on the local and/or contractual requirements. As a company that prides itself on a [family & friends](/handbook/values/#family-and-friends-first-work-second) first approach no one is expected to attend calls on days they are not working or out of the office for an official public holiday. As a company that values [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion--belonging-competency), public holidays will not be pre-loaded to Workday, instead team members have the flexibility to elect different dates and celebrate what’s important to them, as long as they do not exceed the balance in Workday.
+As a company that prides itself on a [family & friends](/handbook/values/#family-and-friends-first-work-second) first approach no one is expected to attend calls on days they are not working or out of the office for an official public holiday. We encourage all team members to take time off for public holidays. As a company that values [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion--belonging-competency), public holidays will **not** be pre-loaded to Workday, instead team members have the flexibility to elect different dates and celebrate what’s important to them, as long as they do not exceed the balance in Workday.
 
-***Note***: Contractors of GitLab IT BV are eligible for general benefits but not entity-specific benefits (including public holidays). However, GitLab has chosen to provide a documented allocation of public holiday days annually as part of our commitment to supporting all team members. This allocation will remain at the current level and will not be increased, as it represents our consistent approach for contractors across the organization.
+- All team members will see a public holiday accrual balance in Workday.
+- The balance is country specific and was determined based on the local and/or contractual requirements.
+- Balances are reviewed and updated if appropriate annually, based on benchmarked data for “National Holidays”.*
+- The balance must be used within the calendar year, unused public holiday balances will **not** rollover to the following calendar year.
+
+* ***Note***: Contractors of GitLab IT BV are eligible for general benefits but not entity-specific benefits (including public holidays). However, GitLab has chosen to provide a documented allocation of public holiday days annually as part of our commitment to supporting all team members. This allocation will remain at the current level and will not be increased, as it represents our consistent approach for contractors across the organization.
 
 <<details markdown="1">
 <summary>General List of Public Holidays</summary>
