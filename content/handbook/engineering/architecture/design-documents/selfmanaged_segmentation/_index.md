@@ -615,7 +615,7 @@ Walking the decision tree, we get the following:
 Work to be done, progressing through [feature maturity](https://docs.gitlab.com/policy/development_stages_support/):
 
 1. Development
-    - Engage with the [Readiness Workflow](https://gitlab.com/gitlab-org/architecture/readiness#about-this-checklist)
+    - Engage with the [Readiness Workflow](https://gitlab.com/gitlab-org/architecture/readiness#overview)
     - An OpenBao container is made, with distroless UBI, and a FIPS build.
     - An OpenBao Helm chart is made, consuming the new container.
 1. Experimental
