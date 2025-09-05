@@ -50,7 +50,7 @@ Once the install is done move to the `gdk/gitlab` and run the following commands
 - Login with the admin user and you should see a new group named gitlab-duo `http://localhost:3000/gitlab-duo`. Add users to this group to get access to AI features at `http://localhost:3000/groups/gitlab-duo/-/group_members`.
 - Note: if you are testing GitLab Duo in GDK with multiple users, after inviting an user to GitLab Duo group, (as the admin) go to Settings > GitLab Duo > Assign seats and enable the "GitLab Duo Enterprise" option for that user.
 
-![seat_utilization](/static/images/security/readmes/1_seat_utilization.png)
+![seat_utilization](static/images/security/readmes/1_seat_utilization.png)
 
 Once the install is done you can confirm it is working by looking into `http://<your-gdk-url>/help/instance_configuration#ai_gateway_url` and look for `AI Gateway URL: http://127.0.0.1:5052`. For debugging use `gdk tail gitlab-ai-gateway`, this will show debug messages and AI responses.
 
@@ -137,7 +137,7 @@ In VSCode, check for "GitLab Language Server" logs in the output pane and see th
 2025-08-20T10:54:14:973 [warning]: Token is invalid. No token provided. Reason: invalid_token
 ```
 
-![Setup_language_server](/static/images/security/readmes/4_gitlab_workflow.png)
+![Setup_language_server](static/images/security/readmes/4_gitlab_workflow.png)
 
 1. Restart the extension and to check if it's working, open a GDK folder (git clone a GDK project locally, make sure it has Duo enabled) and check the logs for errors, an example of a working agentic workflow log:
 
