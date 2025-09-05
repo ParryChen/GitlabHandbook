@@ -254,7 +254,6 @@ Policy: Automated nudging when issues remain inactive
 
 <details>
   <summary>Example Policy</summary>
-
       - name: Nudge stale issues
         conditions:
           issue_type: issue
@@ -396,7 +395,6 @@ Policy: All recommendation issues must have required labels for metrics and repo
             {{author}} this issue does not have an appropriate project work labels.
 
             Please label it accordingly based on the Labeling Guide). The following labels are missing:
-
             #{ [" list labels"].map{ |rl| "- #{ rl } #{ resource[:labels].any?{ |l| l.start_with?(rl) } ? ':white_check_mark:' : ':x:' }"}.join("\n") }
 
             Once you add the missing labels, please remove the `Missing_Labels` label. If you are not a member of SecCompliance, please kindly ignore this message.
