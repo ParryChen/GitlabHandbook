@@ -294,27 +294,27 @@ Policy: All recommendation issues must have designated owners
   <summary>Example Policy</summary>
 
     ```yaml
-      - name: Alert when issue has no assignees
-        conditions:
-          issue_type: issue
-          forbidden_labels:
+    - name: Alert when issue has no assignees
+      conditions:
+        issue_type: issue
+        forbidden_labels:
             - Missing_Assignee
-          ruby: resource[:assignees].empty?
-          state: opened
-        actions:
+        ruby: resource[:assignees].empty?
+        state: opened
+      actions:
           redact_confidential_resources: false
           comment: |
             {{author}}, This issue is missing an assignee.
           labels:
             - Missing_Assignee
-      - name: Remove Missing_Assignee label when there are assignees
-        conditions:
-          issue_type: issue
-          labels:
+    - name: Remove Missing_Assignee label when there are assignees
+      conditions:
+        issue_type: issue
+        labels:
             - Missing_Assignee
-          ruby: |
+        ruby: |
             !resource[:assignees].empty?
-          state: opened
+        state: opened
         actions:
           remove_labels:
             - Missing_Assignee
@@ -333,15 +333,15 @@ Policy: Overdue issues require immediate attention and justification
 <details>
   <summary>Example Policy</summary>
 
-```yaml
-      - name: Comment on past due issues
-        conditions:
-          state: opened
-          issue_type: issue
-          forbidden_labels:
+    ```yaml
+    - name: Comment on past due issues
+      conditions:
+        state: opened
+        issue_type: issue
+        forbidden_labels:
             - overdue
             - bot-ignore
-          ruby: |
+        ruby: |
             past_due_date?
         actions:
           redact_confidential_resources: false
@@ -365,14 +365,14 @@ Policy: All recommendation issues must have realistic timelines
   <summary>Example Policy</summary>
 
     ```yaml
-      - name: Comment no due date issues
-        conditions:
-          state: opened
-          issue_type: issue
-          forbidden_labels:
+    - name: Comment no due date issues
+      conditions:
+        state: opened
+        issue_type: issue
+        forbidden_labels:
             - missing_duedate
-          ruby: resource[:due_date].nil?
-        actions:
+        ruby: resource[:due_date].nil?
+      actions:
           redact_confidential_resources: false
           comment: |
             {{author}} This issue has no due date. Please review and update the timeline or mark as completed.
@@ -394,15 +394,15 @@ Policy: All recommendation issues must have required labels for metrics and repo
   <summary>Example Policy</summary>
 
     ```yaml
-      - name: Alert when an issue is missing required labels
-        conditions:
-          issue_type: issue
-          forbidden_labels:
+    - name: Alert when an issue is missing required labels
+      conditions:
+        issue_type: issue
+        forbidden_labels:
             - Missing_Labels
             - bot-ignore
-          ruby: |
+        ruby: |
             [" list labels"].any? { |rl| !resource[:labels].any? { |l| l.start_with?(rl) } }
-          state: opened
+        state: opened
         actions:
           redact_confidential_resources: false
           comment: |
@@ -415,7 +415,7 @@ Policy: All recommendation issues must have required labels for metrics and repo
           labels:
             - Missing_Labels
     ```
-    
+
 </details>
 
 ### Remediation and Closure
