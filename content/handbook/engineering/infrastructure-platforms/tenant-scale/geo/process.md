@@ -385,7 +385,7 @@ Base your code reviews on all this information.
 Each week we have to generate a status report of what happened during the week as a changelog on the epic per DRI.  The following is an AI prompt that can be used to generate this status report
 
 ```markdown
-Generate an status update using the following format with markdown and achievements should highlight any closed issues within the last 7 days since the last statu update with a short(1 sentence to 2 sentences) summary of what the issue accomplishes for customers.  Blockers can be either left empty or use any issues in a status blocked.  Next would be any issues that has an assignee and has the status in dev or in review.
+Generate a status update using the following format with markdown and achievements should highlight any closed issues within the last 7 days since the last status update with a short(1 sentence to 2 sentences) summary of what the issue accomplishes for customers.  Blockers can be either left empty or use any issues in a status blocked.  Next would be any issues that have an assignee and have the status in dev or in review.
 
 <!-- Create a high level summary (optional) -->
 
