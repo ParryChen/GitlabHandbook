@@ -948,7 +948,7 @@ For the subscription tier where the feature is available, use `available_in` wit
 
   **Important note**: The GitLab Free tier is listed as `core` in the data file. This is intentional and the page templates will apply the proper tier name on the frontend.
 
-##### Offering (GitLab.com or self-managed)
+##### Offering
 
 Features can be made available on GitLab.com, GitLab Self-Managed, and GitLab Dedicated using the following fields:
 
