@@ -120,7 +120,7 @@ All of below steps are completed as the GitLab user profile:
     1. Run `npm run watch -- --editor=vscode --packages agentic-duo-chat webview-duo-workflow duo-chat duo-chat-v2 webview-duo-chat webview-duo-chat-v2 webview-vuln-details`
 1. Verification: to verify it's working, first make sure you have enabled the GitLab debugging option in the Duo Workflow extension setting and then restart the extension so that you can see debug logs:
 
-![Verification](/images/security/product-security/appsec/1_seat_utilization.png)
+![Verification](/images/security/product-security/appsec/2_debug_settings.png)
 ![debug](/images/security/product-security/appsec/3_debug_settings.png)
 
 ## Connect LS with Local GDK Changes for Duo Development
