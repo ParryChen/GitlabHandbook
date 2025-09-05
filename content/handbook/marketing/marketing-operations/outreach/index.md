@@ -148,7 +148,7 @@ Once you have access please take the following steps:
 - Request – XDR Managers submit a new sequence request issue on behalf of their XDRs when messaging gaps can’t be filled with a simple A/B test.
 - Manager Review – The XDR Manager checks the sequence setup (naming, tags, settings, tracking, applicability) and approves it.
 - Director Approval & Activation – The Director double-checks, launches the sequence, and sets a 60-day review date.
-- Performance Review – After 60 days, the Director and Manager review results to decide whether to keep, expand, or retire the sequence.
+- Performance Review – After 60 days, the Director , Ops, and/or the Manager review results to decide whether to keep, expand, or retire the sequence.
 
 Full Process Details → [BDR Sequence Creation Request Issue Template](https://gitlab.com/gitlab-com/marketing/sales-development/-/blob/main/.gitlab/issue_templates/BDR_Sequence_Creation_Request.md?ref_type=heads)
 
