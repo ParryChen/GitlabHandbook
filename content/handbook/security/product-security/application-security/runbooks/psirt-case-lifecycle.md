@@ -34,7 +34,7 @@ PSIRT cases have six stages. The first two stages, triage and assessment, are co
 
 ### SLO
 
-We have the following SLO to triage vulnerabilities:
+We have the following SLO to triage, assess, and complete post-release reporting on vulnerabilities:
 
 | | Critical/High | Medium | Low |
 | :---- | :---- | :---- | :---- |
