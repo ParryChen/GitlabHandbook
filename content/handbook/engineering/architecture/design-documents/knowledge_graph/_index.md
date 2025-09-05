@@ -41,8 +41,7 @@ For AI it will be especially useful for Duo Chat to answer user's questions
 about repository (for example "where is defined XYZ method", "from where we call
 method XYZ", "what dependencies are used in a file", "are there any unused
 methods", "what are commonly used functions"). So one of primary use-cases will
-be usage in Duo Chat. LLMs are able to build Cypher query tailored specifically
-for answering user's question if LLM knows the schema of graph database.
+be usage in Duo Chat.
 
 Having a knowledge graph will also be useful for non-AI use-cases - e.g. for
 repository statistics or showing related files when browsing through repository.
@@ -59,7 +58,7 @@ repository statistics or showing related files when browsing through repository.
 - But in future iterations we can expand knowledge graph beyond the source code
   (and track also other relationships - relationships with issues, merge
   requests and other entities).
-- Allow querying graph DB with LLM-generated Cypher queries
+- Allow querying graph DB using pre-defined [MCP tools](https://gitlab-org.gitlab.io/rust/knowledge-graph/mcp/tools/)
 
 ### Non-Goals
 
@@ -84,7 +83,7 @@ repository statistics or showing related files when browsing through repository.
   [gitlab-zoekt](https://gitlab.com/gitlab-org/gitlab-zoekt-indexer) service
   instead of creating a separate new service.
 - Create an abstraction layer on GitLab Rails side which can be used by other
-  services to query graph databases using Cypher query
+  services to query graph databases using MCP tools.
 
 ## Design and implementation details
 
@@ -248,7 +247,7 @@ similarly to how we use them between other components.
 Access to graph nodes will be allowed only from GitLab Rails. On Rails side
 there will be an abstraction layer which:
 
-- As an input it accepts a Cypher query and project ID
+- As an input it accepts an MCP tool query and project ID
 - It returns query result in response. It takes care of all business logic
   related to sending/processing the request.
 
@@ -354,6 +353,12 @@ When a graph database for a project repository should be updated:
 - The GKG indexer service stores the parser's output data in the graph database
 - The Zoekt Orchestrator reports the indexing result back to Rails
 - Rails updates replica's status in DB and schedules tasks for other replica nodes
+- For providing more replicas for a repository, we just schedule indexing
+  task also for other replica nodes where the repository should be available. In
+  other words, instead of distributing indexed repository from one node to
+  another, we just re-index the repository on each node. The reason is that
+  this is less complex solution and re-indexing should be fast (especially for
+  incremental updates).
 
 ```mermaid
 sequenceDiagram
@@ -445,8 +450,9 @@ limited by following factors:
 
 ### Querying knowledge graph
 
-Kuzu supports Cypher query language, which is a common language used for graph
-databases.
+MCP tools exposed by GKG service will be used for querying graph. Originally we
+planned to support also running LLM-generated queries but this option will not
+be available ([issue discussion](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15644#note_2719077871)).
 
 All requests to graph nodes go through GitLab Rails which handles authentication
 and authorization. The requests are then routed through the Go proxy to the
@@ -461,17 +467,17 @@ dedicated Knowledge Graph web service.
   operations
 - Kuzu databases are opened in read-only mode for security reason (write mode is only
   used during indexing by the separate indexer service)
-- Maximum timeout is set for Cypher queries (e.g. 15s) to prevent long-running
-  requests from exhausting DB connections
+- There will be limits set for running DB queries to avoid resource exhaustion -
+  a timeout for query requests (e.g. 10s) and per-user rate-limit.
 
 ```mermaid
 flowchart TD
     subgraph GitLab Rails
-    T1[Duo Chat Tool] -->|Cypher query for project A| K(Knowledge graph layer)
-    T2[Other service] -->|Cypher query for project X| K(Knowledge graph layer)
+    T1[Duo Chat Tool] -->|Tool query for project A| K(Knowledge graph layer)
+    T2[Other service] -->|Tool query for project X| K(Knowledge graph layer)
     end
-    K --> |Cypher query for project A| GA1(zoekt-webservice)
-    K --> |Cypher query for project X| GA2(zoekt-webservice)
+    K --> |Tool query for project A| GA1(zoekt-webservice)
+    K --> |Tool query for project X| GA2(zoekt-webservice)
     subgraph zoekt node 1
     GA1 -->GKG1(Knowledge Graph service)
     GKG1 -->K1[Kuzu DB A]
@@ -499,10 +505,10 @@ sequenceDiagram
     participant GP as Zoekt Indexer
     participant KGWS as GKG Web Service
     end
-    T->>A: Cypher query on repoX
+    T->>A: Tool query on repoX
     A->>DB: find primary node for repoX
     DB-->>A: node1
-    A->>GP: POST /kg/api/v1/query (Cypher query for repoX)
+    A->>GP: POST /kg/api/v1/query (Tool query for repoX)
     GP->>KGWS: POST /api/v1/query (forward query)
     KGWS->>KGWS: open repoX DB if not yet opened
     KGWS->>KGWS: run Cypher query preprocessing
@@ -599,9 +605,8 @@ approach but it has some major downsides:
   be stored in one big graph (we didn't find an open source solution where use
   multi-tenancy on repository level). This means that then we would have to make
   sure that each query accesses only nodes/edges which belong to the selected
-  repository. Because we plan to allow usage of LLM-generated Cypher queries
-  (not only usage of predefined queries), we would have to always parse, rewrite
-  and sanitize each Cypher query. Even with that this solution would be prone to
+  repository. Although we plan to use pre-defined MCP tools for querying
+  knowledge graphs, this solution would be prone to
   query injections and there is a risk that a query could access other
   repositories. More details about complexity of this task can be found in
   [this comment](https://gitlab.com/gitlab-org/code-creation/repo-knowledge-grapher/-/issues/13#note_2413607378)
@@ -611,3 +616,22 @@ approach but it has some major downsides:
   (which was our primary choice) we noticed performance degradation on creation
   of new records with growing size of database. [This issue](https://gitlab.com/gitlab-org/gitlab/-/issues/526014)
   contains more details about performance measurements done on Apache AGE.
+
+### One graph per node
+
+[comment](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/15644#note_2730046488)
+
+Another option could be having one database per node. We would still use
+multi-node Zoekt architecture, but instead of having many separate DBs, we would
+have one big DB per node.
+
+The benefit is that we do not have to operate one big DB, we still have the
+flexibility and scalability provided by Zoekt architecture. Also because
+databases would be smaller, this would also perform better.
+
+There are still some major downsides:
+
+- Scalability: Apache AGE could not scale well even if we use DB-per-node. The
+  amount of data would be still too big to perform fast. We would need to use
+  a different graph DB tool/project to our techstack.
+- Security: same as with "One graph database"
