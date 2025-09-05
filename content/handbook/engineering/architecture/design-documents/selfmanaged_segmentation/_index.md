@@ -677,3 +677,11 @@ remains the simple fact that including new features via Kubernetes deployment me
 is simpler for our wider organization. Making Cloud Native the first priority does not negate the
 concerns of stateful data services and requirements that we face today. We must remain
 vigilant of the customer SRE experience and do our best to ensure data security.
+
+## Deprecate the Omnibus GitLab
+
+We could, if so chosen, entirely deprecate the Omnibus. Stop making it as a major version, after a major announcement.
+Provide tooling to migrate to cloud native deployments, and essentially force all existing customers to transition.
+Effectively, the "mother of all" breaking changes.
+
+This was deemed to be far to detrimental to the customer base, and to our community as stewards of an open core product.
