@@ -52,36 +52,15 @@ in that specific monthly `self-managed release`.
 
 ### How can I determine if my merge request will make it into the monthly release?
 
-When we create release candidates, and when we create a new release package,
-the [Release Tools project](https://gitlab.com/gitlab-org/release-tools) will
-[add a label to the merge requests included](#labels-indicating-inclusion-in-upcoming-self-managed-release).
+Multiple tools are available to help determine if the merge request will be included in the upcoming monthly release. This section consolidates all available tooling for easy reference.
 
-For more information, refer to the [Auto-deploy status](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/deploy/auto-deploy.md#auto-deploy-status)
-command.
+#### Available tooling
 
-In the runup to the [release date](/handbook/engineering/releases/), release managers will also start announcing
-what commit will at the very least make it into the release. Such notifications
-are shared in Slack [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel and will look something like this (format is defined in the [release-tools monthly template](https://gitlab.com/gitlab-org/release-tools/-/blob/master/templates/monthly.md.erb)):
-
-> This is the candidate commit to be released on the [release date](/handbook/engineering/releases/).
-https://gitlab.com/gitlab-org/gitlab/commits/4033cb0ed66de77a4b5c1936e33de918edef558e
-
-The last commit to make it into the release will have a message similar to this:
-
-> :mega: Barring any show-stopping issues, this is the final commit to be released on the [release date](/handbook/engineering/releases/).
-https://gitlab.com/gitlab-org/gitlab/-/commits/13-1-stable-ee
-
-Merge Requests that have been included in the monthly release will receive [a label indicating inclusion](#labels-indicating-inclusion-in-upcoming-self-managed-release).
-
-### Monthly release information dashboard
-
-GitLab team members can view the [internal Grafana dashboard "Release Information"](https://dashboards.gitlab.net/d/delivery-release_info/delivery3a-release-information?orgId=1) for the following information:
-
-* Upcoming monthly release version
-* Upcoming monthly release date
-* Current status of the upcoming monthly release
-
-The metrics used to display this information are updated automatically throughout the [monthly releases process](#monthly-release-process).
+1. [Labels on merge requests](#labels-indicating-inclusion-in-upcoming-self-managed-release)
+1. [Merge request widget](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/deploy/auto-deploy.md#status-of-a-merged-mr-or-a-commit)
+1. [ChatOps commands `/chatops run release check <mr_link> <release_version>`](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/deploy/auto-deploy.md#status-of-a-merged-mr-with-respect-to-monthly-releases)
+1. [Release dashboard](#monthly-release-information-dashboard)
+1. [Slack announcements on #releases channel](#slack-announcements-on-releases-channel)
 
 ### Labels indicating inclusion in upcoming Self-managed release
 
@@ -93,8 +72,36 @@ likely be included in the upcoming Self-managed release.
 
 A merge request will receive the `released::published` label (which replaces the `released::candidate` label)
 when included in a packaged release, such as `13.6.0` or `13.5.2`, and deployed to
-[`release.gitlab.net`](/handbook/engineering/infrastructure/environments/#release) for both automated and manual testing. This label indicates that the
-MR will be published with the Self-managed release.
+[`release.gitlab.net`](/handbook/engineering/infrastructure/environments/#release) for both automated and manual testing. This label indicates that the MR will be published with the Self-managed release.
+
+### Monthly release information dashboard
+
+GitLab team members can view the [internal Grafana dashboard "Release Information"](https://dashboards.gitlab.net/d/delivery-release_info/delivery3a-release-information?orgId=1) for the following information:
+
+* Upcoming monthly release version
+* Upcoming monthly release date
+* Upcoming monthly release due date
+* Current status of the upcoming monthly release
+
+The due date for merge requests to be included in the upcoming monthly release is set to date when the stable branch will be created and the initial RC will be tagged. Past this point, no more features will be included in the release.
+
+The metrics used to display this information are updated automatically throughout the [monthly releases process](#monthly-release-process).
+
+#### Slack announcements on #releases channel
+
+In the runup to the [release date](/handbook/engineering/releases/), release managers will also start announcing
+what commit will at the very least make it into the release. Such notifications
+are shared in Slack [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel and will look something like this (format is defined in the [release-tools monthly template](https://gitlab.com/gitlab-org/release-tools/-/blob/master/templates/monthly.md.erb)):
+
+> :mega:  This is the most recent commit running on GitLab.com and this is guaranteed to be released on the 18th.
+https://gitlab.com/gitlab-org/security/gitlab/-/commits/<SHA>.
+
+The last commit to make it into the release will have a message similar to this:
+
+> :mega: The final release candidate has been tagged. Past this point, no new code can be added to the release that was not included in the final RC.
+
+Merge Requests that have been included in the monthly release will receive [a label indicating inclusion](#labels-indicating-inclusion-in-upcoming-self-managed-release).
+
 
 ## Frequently Asked Questions
 
@@ -159,7 +166,7 @@ In other words:
 
 For more detailed information:
 
-* Use the [internal dashboard](#monthly-release-information-dashboard) to verify the status of a merge request with respect to the monthly release.
+* Use the [available tooling](#how-can-i-determine-if-my-merge-request-will-make-it-into-the-monthly-release) to verify the status of a merge request with respect to the monthly release.
 * See [self-managed release timelines](#timelines).
 * Refer to [status of a merge request with respect to the monthly release](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/deploy/auto-deploy.md#status-of-a-merged-mr-with-respect-to-monthly-releases) documentation.
 
