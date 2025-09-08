@@ -37,7 +37,7 @@ A Technical Writing staff engineer reviews all new issues 2-3x per week and:
 
 ### Priority factors
 
-- Delivering [results for customers](../../../values/_index.md#-results-for-customers-results)
+- Delivering [results for customers](../../../values/_index.md#results)
 - Impact vs effort
 - Alignment with [Technical Writing team roadmap](https://gitlab.com/groups/gitlab-org/-/epics/17363)
 - Technical dependencies and blocking work
