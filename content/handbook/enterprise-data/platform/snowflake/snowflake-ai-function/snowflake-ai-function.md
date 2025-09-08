@@ -83,7 +83,7 @@ Snowflake provides several AI functions through the CORTEX namespace:
 | `SNOWFLAKE.CORTEX.EXTRACT_ANSWER` | Extract answers from text | Various LLMs | Document Q&A, information extraction |
 | `SNOWFLAKE.CORTEX.SUMMARIZE` | Generate text summaries | Various LLMs | Issue summaries, report generation |
 | `SNOWFLAKE.CORTEX.TRANSLATE` | Translate between languages | Built-in translation | Internationalization analysis |
-| `SNOWFLAKE.CORTEX.COMPLETE` | Text completion/generation | Various LLMs | Content generation, data enrichment |
+| [`SNOWFLAKE.CORTEX.COMPLETE`](https://internal.gitlab.com/handbook/enterprise-data/platform/ai_to_data/technical_documentation_ai_to_data/#snowflake-cortex-complete) | Text completion/generation | Various LLMs | Content generation, data enrichment |
 
 ### Available Models
 
