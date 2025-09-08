@@ -51,10 +51,6 @@ new MR with suggested changes.
 If there are new details that belong in the document, edit the document. Once
 a feature has become "implemented", major changes should get new blueprints.
 
-The canonical place for the latest set of instructions (and the likely source
-of this file) is
-[content/handbook/engineering/architecture/design-documents/_template.md](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/content/handbook/engineering/architecture/design-documents/_template.md).
-
 Document statuses you can use:
 
 - "proposed"
@@ -122,8 +118,7 @@ problem is not well-defined or design details not yet established.
 
 GitLab encrypts specific sensitive data inside the database; in particular, GitLab encrypts credentials that it holds on behalf of users (e.g., deployment credentials and similar). Encryption key rotation is a [recommended best practice](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf) (see section 5.3.6, subsection 6).
 
-After [considering the status quo, threat models, and implementation choices for new intra-database encryption](https://gitlab.com/gitlab-com/gl-security/product-security/data-security/data-security-team/-/issues/101), a designated working group [adopted](https://gitlab.com/gitlab-com/gl-security/product-security/data-security/data-security-team/-/issues/101#recommendation-of-the-working-group) the recommendation that we move to ActiveRecord Encryption for our intra-database encryption needs, specifically using envelope encryption with optional cloud-hosted key management systems and, where possible, allowing the use of [OpenBao](https://openbao.org/), part of [GitLab Secrets Manager](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/secret_manager/) (GLSM), to provide a unified access model for cloud KMS, cloud HSMs, and on-premises HSMs.
-
+After [considering the status quo, threat models, and implementation choices for new intra-database encryption](https://gitlab.com/gitlab-com/gl-security/product-security/data-security/data-security-team/-/issues/101), a designated working group [adopted](https://gitlab.com/gitlab-com/gl-security/product-security/data-security/data-security-team/-/issues/101#recommendation-of-the-working-group) the recommendation that we move to ActiveRecord Encryption for our intra-database encryption needs, specifically using envelope encryption with optional cloud-hosted key management systems and, where possible, allowing the use of [OpenBao](https://openbao.org/), part of [GitLab Secrets Manager](/handbook/engineering/architecture/design-documents/secret_manager/) (GLSM), to provide a unified access model for cloud KMS, cloud HSMs, and on-premises HSMs.
 
 ### Goals
 
@@ -142,7 +137,6 @@ List the specific goals / opportunities of the document.
   * Note that this includes the small number of ARE-encrypted fields currently in the database, as they do not use envelope encryption or cloud-backed encryption.
 * Optionally: use OpenBao's transit backend, where available, to facilitate communication with all cloud KMS and HSM types it supports.
 
-
 ### Non-Goals
 
 <!--
@@ -152,9 +146,8 @@ optional.
 - What is out of scope for this document?
 -->
 
-* OpenBao/GLSM deployment and configuration: while we will hope to utilize GLSM if it is available, its details are best left in its [own blueprint](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/secret_manager/). Where GLSM is not available, we will provide a non-GLSM-facilitated source of key material.
+* OpenBao/GLSM deployment and configuration: while we will hope to utilize GLSM if it is available, its details are best left in its [own blueprint](/handbook/engineering/architecture/design-documents/secret_manager/). Where GLSM is not available, we will provide a non-GLSM-facilitated source of key material.
 * Enterprise Bring Your Own Key (BYOK) functionality: while BYOK for intra-database encryption is enabled at a technical level by using cloud-backed envelope encryption, building the feature into the product is outside the scope of this blueprint, and can be completed as a fully-separate task after this blueprint. (Realistically, it should happen after the GA of Organizations.)
-
 
 ## Proposal
 
@@ -171,7 +164,7 @@ compared with the pros and cons of alternatives.
 
 We will migrate all encrypted fields in the monolith to [envelope encrypted](https://guides.rubyonrails.org/active_record_encryption.html#envelopeencryptionkeyprovider) fields using Active Record Encryption (ARE). We will use the functionality from the [`active_kms`](https://github.com/ankane/active_kms) library to back our envelope encryption with an appropriate cloud key management system (AWS KMS or Google Cloud KMS), where available; when this is not available, the primary KWK will be stored on disk.
 
-If [OpenBao / GitLab Secrets Manager](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/secret_manager/) is available in an environment and has the ability to [function as a key management proxy](XXX: link to the issue), we will use the [`transit` secrets engine](https://openbao.org/docs/secrets/transit/) to implement this functionality. (In this case, rather than writing code to speak to each cloud KMS, we will just write code to speak to OpenBao.)
+If [OpenBao / GitLab Secrets Manager](/handbook/engineering/architecture/design-documents/secret_manager/) is available in an environment and has the ability to [function as a key management proxy](XXX: link to the issue), we will use the [`transit` secrets engine](https://openbao.org/docs/secrets/transit/) to implement this functionality. (In this case, rather than writing code to speak to each cloud KMS, we will just write code to speak to OpenBao.)
 
 We will intentionally disable ARE's [deterministic encryption](https://guides.rubyonrails.org/active_record_encryption.html#deterministic-and-non-deterministic-encryption) feature, which allows (a very limited form of) string matching on encrypted attributes. This will improve our security posture as described in the ARE documentation, and since key rotation is not supported by ARE's deterministic encryption, it prevents us being stuck in a situation in the future where key rotation again requires major engineering effort.
 
@@ -190,9 +183,9 @@ Usually, the KWK is stored in a secure hardware element (like the [Apple Secure 
 
 Envelope encryption provides three key features:
 
-* Accessing encrypted data ultimately requires access to a KWK stored in a secure element, *without* requiring that *every* decryption operation be performed by that secure element.
+* Accessing encrypted data ultimately requires access to a KWK stored in a secure element, _without_ requiring that _every_ decryption operation be performed by that secure element.
 * Changing a KWK does not require re-encrypting every piece of data, but instead only re-encrypting the DEKs that are wrapped that KWK.
-* Migrating encrypted data between systems (e.g., between [Cells](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/)) does not require re-encrypting each piece of data, but instead only re-encrypting the DEKs that protect that data.
+* Migrating encrypted data between systems (e.g., between [Cells](/handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/)) does not require re-encrypting each piece of data, but instead only re-encrypting the DEKs that protect that data.
 
 Choosing the number of DEKs and KEKs in a system may be guided by the following ideas.
 
@@ -200,10 +193,9 @@ Assuming that the numbers `n`, `d`, and `k` represent the numbers of encrypted f
 
 * The case where `n` = `d` means that each piece of data will have its own DEK. This will cause each data decryption to require a KWK operation (performed by a secure element), which is costly and undesirable.
 * The case where `d` = `k` means that every piece of data in a system (e.g., a Cell) is encrypted by the same DEK. This minimizes the number of KWK operations needed (by maximizing the ability to cache the decrypted DEK in memory), but maximizes the harm an attacker can do by accessing a single decrypted DEK (e.g., on a running node).
-* [Organizations](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/) MAY share DEKs. Large Organizations SHOULD NOT share DEKs with other Organizations, where possible.
+* [Organizations](/handbook/engineering/infrastructure-platforms/tenant-scale/cells_and_organizations/) MAY share DEKs. Large Organizations SHOULD NOT share DEKs with other Organizations, where possible.
 
 Access permissions to the encrypted DEK will usually be granted in the same way as access to the ciphertext (that is, they're both stored in the database). The KWK can be controlled separately using the (necessarily) separate permissions scheme of the secure element. This opens the possibility to create multi-layered permissions schemes using one or more KWKs (a KWK can wrap another KWK which wraps a DEK, [and so on](https://en.wikipedia.org/wiki/Turtles_all_the_way_down)).
-
 
 #### Cloud-backed Envelope Encryption
 
@@ -246,6 +238,7 @@ Not all implementation details are fleshed out in this document at this time. Th
 
 
 ### Migrate Columns
+
 The workflow [proposed by Rèmy to accomplish a re-encryption](https://gitlab.com/groups/gitlab-org/-/epics/15420#process), and [used for a PoC migration](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/189940) is (roughly):
 
 1. Create a migration to add a new column `tmp_<field>`, and make appropriate changes to the model (utilizing tooling that will handle querying both columns during the transition).
