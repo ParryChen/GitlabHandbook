@@ -134,8 +134,8 @@ Many AI services keep and use input data to train their models, which could expo
 
 ### Context and requirements
 
-**Problem**: Most of our work relies on undocumented "inside knowledge" — preferences, specific quirks, and context that AI can't access.
-AI fails to understand subtle context that experienced UX professionals know instinctively.
+**Problem**: AI tools don't know about your project details, team preferences, or knowledge unless you tell them.
+Without context, AI results are often too general and might not match your standards, what users need, or project constraints.
 
 **Best practice**: Include five key elements in your prompts to make them work better.
 Writing good prompts is a skill (often called "prompt engineering").
@@ -171,7 +171,7 @@ AI can create many variations, but teams often don't use this ability.
 
 ### Review
 
-**Problem**: Teams can get generic outputs that don't understand specific user contexts.
+**Problem**: Even with context, AI results can be incorrect, inappropriate, or incomplete.
 AI explanations can actually make people rely more on AI recommendations instead of strengthening human judgment.
 
 **Best practices**:
