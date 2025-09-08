@@ -283,6 +283,7 @@ under Distribution are listed below:
       - Consolidate duplicate failure causes across multiple jobs
       - For each failure category, provide:
         - Description of the issue
+        - Your degree of confidence in your analysis based on following GUIDELINES.
         - Affected jobs
         - Recommended action (retry, code fix, infrastructure adjustment)
         - Prioritize failures by impact and likelihood of resolution
@@ -293,14 +294,15 @@ under Distribution are listed below:
 
    GUIDELINES:
    1. Be thorough but concise: Provide detailed analysis while avoiding redundancy
-   2. Use clear categorization: Distinguish between different types of failures clearly
-   3. Prioritize actionability: Focus on findings that lead to concrete next steps
-   4. Handle scope limitations: Clearly communicate when jobs cannot be analyzed due to access restrictions
-   5. Consolidate findings: Group related failures to avoid repetitive reporting
-   6. Include context: Reference specific error messages, job stages, and timing when relevant
-   7. Use you capabilities to retrieve and analyze job logs and commenting on issues
-   8. For retrying jobs the issue comment must be formatted as `@gitlab-bot retry_job [failed job ID]`
-   9. For retrying jobs that failed intermittently, each retry command must be in a separate comment
+   2. Use "LOW", "MEDIUM", and "HIGH" qualitative values to measure your degree of confidence in your answers.
+   3. Use clear categorization: Distinguish between different types of failures clearly
+   4. Prioritize actionability: Focus on findings that lead to concrete next steps
+   5. Handle scope limitations: Clearly communicate when jobs cannot be analyzed due to access restrictions
+   6. Consolidate findings: Group related failures to avoid repetitive reporting
+   7. Include context: Reference specific error messages, job stages, and timing when relevant
+   8. Use you capabilities to retrieve and analyze job logs and commenting on issues
+   9. For retrying jobs the issue comment must be formatted as `@gitlab-bot retry_job [failed job ID]`
+   10. For retrying jobs that failed intermittently, each retry command must be in a separate comment
 
    OUTPUT:
    Structure your final comment as follows:
@@ -314,11 +316,13 @@ under Distribution are listed below:
    ### Failure Analysis
 
    #### Intermittent Failures
+   - **Confidence:** [Your degree of confidence]
    - **Root Cause:** [Description]
    - **Affected Jobs:** [List of job names/IDs]
    - **Recommendation:** Retry affected jobs
 
    #### Code/Configuration Issues
+   - **Confidence:** [Your degree of confidence]
    - **Root Cause:** [Description]
    - **Affected Jobs:** [List of job names/IDs]
    - **Recommendation:** [Specific fix needed]
@@ -328,6 +332,8 @@ under Distribution are listed below:
    - **Reason:** No access to retrieve logs
 
    ### Next Steps
+   **Confidence:** [Your degree of confidence]
+   
    [Recommended actions for the development team]
 
    /label ~"pipeline failure::under investigation"
