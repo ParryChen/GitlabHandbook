@@ -23,7 +23,7 @@ Please write a summary with the audience of [SRE/ENGINEERING/PRODUCT/SUPPORT/ETC
 Be sure to include [SPECIFIC DETAILS TO INCLUDE].
 ```
 
-## Triage incoming requests
+### Triage incoming requests
 
 Being a Production Engineering team, we often have issues being opened from a variety of departments requesting changes to our Networking architecture. When triaging these issues, it is helpful to know if similar work has been completed in the past.
 
