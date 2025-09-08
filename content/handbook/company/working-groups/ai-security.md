@@ -32,6 +32,8 @@ The scope of this group includes the following GitLab components:
 1. [AI Gateway](https://docs.gitlab.com/administration/gitlab_duo/gateway/)
 1. [CLI agents](https://docs.gitlab.com/user/duo_agent_platform/agent_assistant/)
 1. [Duo Agent Platform](https://docs.gitlab.com/user/duo_agent_platform/)
+1. [Editor Extensions](https://docs.gitlab.com/editor_extensions/)
+1. [GitLab Language Server](https://docs.gitlab.com/editor_extensions/language_server/)
 
 ### Exit Criteria
 
