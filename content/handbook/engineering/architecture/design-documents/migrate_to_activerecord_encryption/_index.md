@@ -250,9 +250,17 @@ This process is straightforward, but intricate, with details that need to be che
 
 ### Workflow: Migrating Data Between GitLab Instances
 
-This section will lay out how to migrate data between GitLab instances after this blueprint has been completed; e.g., between Cells, or between Dedicated and GitLab.com. It will list what tooling needs to exist.
+First, the question: is/are the DEK(s) shared between objects that are to be moved to the new location, and objects that are not?
 
-At the risk of invoking the ghost of [Fermat's Last Theorem](https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem), I'm going to leave this as a TODO while this MR is still marked as draft. I'll come back here! [Pinky swear](https://en.wikipedia.org/wiki/Pinky_swear)!
+* **If yes:** generating a new DEK for the objects to be moved and re-encrypting them in place (before the migration) would be a best practice to avoid the same DEK being in use in two places, encrypted under two different KWKs.
+* **If no:** Proceed.
+
+The migration:
+1. Decrypt the DEKs for the objects to be migrated.
+2. Encrypt the DEKs under a KWK for the **new** environment (either an existing KWK or a new KWK), and store the newly-wrapped DEKs in the new environment.
+3. Copy the encrypted data from the old environment to the new environment; re-encryption is not needed.
+
+To facilitate this migration, we will need tooling to trigger the DEK re-encryption, in addition to existing tooling to copy data between databases.
 
 ## Alternative Solutions
 
