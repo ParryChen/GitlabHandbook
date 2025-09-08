@@ -23,6 +23,16 @@ Please write a summary with the audience of [SRE/ENGINEERING/PRODUCT/SUPPORT/ETC
 Be sure to include [SPECIFIC DETAILS TO INCLUDE].
 ```
 
+### Fix linting errors
+
+In the handbook and other markdown-based projects and files, it's easy to make linting mistakes, especially when working in the Web IDE. Use this prompt to have Duo Agent fix the changes for you.
+
+#### Prompt
+
+```text
+Can you fix the linting errors in [link-to-failing-job] for this MR?
+```
+
 ### Triage incoming requests
 
 Being a Production Engineering team, we often have issues being opened from a variety of departments requesting changes to our Networking architecture. When triaging these issues, it is helpful to know if similar work has been completed in the past.
