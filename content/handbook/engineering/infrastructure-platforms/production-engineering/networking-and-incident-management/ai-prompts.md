@@ -1,12 +1,13 @@
-
 ---
 title: "Production Engineering Networking and Incident Management Team AI prompts "
 description: Common prompts for use with Duo Chat
 ---
 
-# Networking and Incident Management Common AI Prompts
+Networking and Incident Management Common AI Prompts
+=====================================================
 
-## Announcement authoring
+Announcement authoring
+----------------------
 
 Networking and Incident Management builds platforms and manages tools that other teams throughout GitLab use. For example, we manage the incident management tooling and processes around incident management. We also build frameworks for adopting standardized networking infrastructure throughout engineering.
 
@@ -16,7 +17,7 @@ This prompt helps write a slack announcement for a given issue or merge request.
 
 ### Prompt
 
-```
+```text
 I need help drafting an announcement for this [MR/ISSUE/EPIC] on slack.
 
 Please write a summary with the audience of [SRE/ENGINEERING/PRODUCT/SUPPORT/ETC] in mind.
@@ -24,26 +25,28 @@ Please write a summary with the audience of [SRE/ENGINEERING/PRODUCT/SUPPORT/ETC
 Be sure to include [SPECIFIC DETAILS TO INCLUDE].
 ```
 
-## Triage incoming requests
+Triage incoming requests
+------------------------
 
 Being a Production Engineering team, we often have issues being opened from a variety of departments requesting changes to our Networking architecture. When triaging these issues, it is helpful to know if similar work has been completed in the past.
 
 ### Prompt
 
-```
+```text
 I'm triaging this issue for the Networking and Incident Management team. I want to know if there have been similar requests in the past from this or other teams. 
 Please search in [PROJECT] and provide me with any relevant issues or specific comments.
 
 These changes may take place in [PROJECT(S)], please find any MRs that may have solved similar problems in the past.
 ```
 
-## Find a discussion
+Find a discussion
+-----------------
 
 The history of our infrastructure and production environments is long and combined with the changing of teams and projects over time, it can be difficult to understand why some decisions were made or why certain things are the way they are. Use this prompt to find details about a historic discussion or decision.
 
 ### Prompt
 
-```
+```text
 I need to find a specific discussion about [TOPIC/DECISION]. Here's what I know about it:
 
 What was discussed:
@@ -78,13 +81,14 @@ Please help me find by:
 Context: This decision is needed for [WHY YOU NEED IT]. The discussion was about [PROVIDE MORE CONTEXT]. It's blocking [WHAT IT'S BLOCKING].
 ```
 
-## Map Service Dependencies for Incident Response
+Map Service Dependencies for Incident Response
+----------------------------------------------
 
 A prompt template for GitLab SREs to map service dependencies across GitLab's distributed architecture and understand failure cascades for effective incident response.
 
 ### Prompt
 
-```
+```text
 I'm a GitLab SRE mapping dependencies for [GITLAB SERVICE] (e.g., Rails API, Gitaly, Registry, Pages, CI Runner infrastructure). Here's the code/configuration:
 
 [PASTE SERVICE CODE, CONFIGURATION, OR HELM CHARTS]
@@ -109,13 +113,14 @@ Please analyze:
 Context: I'm updating [RUNBOOK/CELL ARCHITECTURE DOCS/INCIDENT RESPONSE PLAN] for [SPECIFIC INCIDENT TYPE/DEPENDENCY FAILURE SCENARIO] that could affect [GitLab.com/Dedicated instances].
 ```
 
-## Prepare MRs for Review
+Prepare MRs for Review
+----------------------
 
 Before submitting MRs for code review, use this prompt to have Duo give it a prereview, helping to reduce the back-and-forth with reviewers.
 
 ### Prompt
 
-```
+```text
 I'm about to submit [MR TITLE] for review and want to ensure a smooth review process. Here's what I have:
 
 Changes made:
