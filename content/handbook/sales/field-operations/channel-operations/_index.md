@@ -181,8 +181,8 @@ When a deal is being transacted via a Partner, a GitLab quote is **required**. A
 
 #### Partner Quoting Responsibilities
 
-- Ecosystem Specialists are responsible for quoting **Select Partner** opportunities in EMEA and APJ (including AWS CPPO or GCP MCPO).
-- Field Sales teams are responbisble for all other partner quotes including **Open Partners**, AMER and PubSec regions, and direct (non-CPPO/MCPO AWS and GCP, or IBM OEM transactions
+- Ecosystem Specialists are responsible for quoting Open and Select Partner opportunities in APJ (including AWS CPPO or GCP MCPO).
+- Field Sales teams are responbisble for all other partner quotes including AMER, EMEA, and PubSec regions, and direct (non-CPPO/MCPO AWS and GCP, or IBM OEM transactions
 - [PO remittance](/handbook/sales/field-operations/order-processing/#po-remittance) and customer communications tasks are owned by field sales teams.
 
 #### Partner Quoting Overview and Resources
@@ -202,7 +202,7 @@ Refer to the [partner billing information](/handbook/sales/field-operations/chan
 
 #### Channel Partner Quote Requests
 
-Take the following steps to request a channel quote for a Select Partner in EMEA or APJ. 
+Take the following steps to request a channel quote for Open or Select Partners in APJ. 
 
 ##### Internal Requests
 
