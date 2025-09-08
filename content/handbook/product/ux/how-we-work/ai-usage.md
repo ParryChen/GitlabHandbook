@@ -25,8 +25,12 @@ This page will be updated as new tools become available.
 Based on our [approved AI tools](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#approved-ai-tools) (internal), the main AI tools for UX work at GitLab are:
 
 - Claude (general purpose)
-- Dovetail (UX research)
+- Dovetail (past research and interview transcriptions)
+- [FigJam](https://help.figma.com/hc/en-us/articles/16822138920343-Use-AI-tools-in-FigJam) (whiteboards and diagrams)
+- [Figma Design](https://help.figma.com/hc/en-us/articles/23870272542231-Use-AI-tools-in-Figma-Design) (content, images, design, and basic prototypes)
+- [Figma Make](https://help.figma.com/hc/en-us/articles/31304412302231-Explore-Figma-Make) (functional prototypes and web apps)
 - GitLab Duo (GitLab and software development)
+- Rally (interview transcriptions)
 
 Our [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) may have other tools with AI features you can use for UX work.
 
@@ -41,15 +45,16 @@ Success comes from using AI smartly while keeping human judgment and focusing on
 ### Research and analysis
 
 **Prompts**: See [UX Research Prompts](https://gitlab.com/gitlab-com/office-of-the-ceo/ai-at-gitlab/ai-at-gitlab-usecases/-/issues/64) (internal).
-**Tools**: Claude, Dovetail, GitLab Duo.
+
+**Tools**: Unless otherwise noted, we recommend Claude for most activities because other tools are more prone to incorrect results. Other tools include Dovetail, GitLab Duo, Rally.
 
 - **Study plans**: Create research questions, survey questions, interview guides, and usability test tasks.
 - **Transcription and summary**: Turn interviews into text (transcription) and find themes.
-  Dovetail automatically transcribes videos. You can then look for patterns in Dovetail or download the transcription to use in Claude.
+  Dovetail and Rally automatically transcribe videos. Download the transcription to use in Claude.
 - **Finding patterns**: Spot trends across different data and user sessions.
 - **Initial coding**: Create starting themes from research data.
 - **Desk research**: Quickly summarize background info, related studies, and find references.
-  Use AI search in different tools: Dovetail for past studies, GitLab Duo for GitLab info, and Claude for web sources.
+  Dovetail for past studies, GitLab Duo for GitLab info, and Claude for web sources.
 - **Report summaries**: Write executive summaries from research results.
 - **Persona content**: Turn research insights into compelling persona stories.
 - **Proto-personas**: Draft hypothetical personas.
@@ -57,35 +62,33 @@ Success comes from using AI smartly while keeping human judgment and focusing on
 
 ### Content and UX writing
 
-**Tools**: Claude.
+**Tools**: Claude, Figma Design.
 
 - **UI text creation**: Create different versions of error messages, tooltips, and UI text.
 - **Tone changes**: Make content clearer, shorter, or match our brand voice.
 - **A/B test versions**: Generate different wordings for testing.
 
-### Ideas and prototyping
+### Design
 
-We are currently testing and choosing tools for AI prototyping in [this confidential issue](https://gitlab.com/gitlab-org/gitlab-design/-/issues/2816).
-
-**Tools**: Claude.
+**Tools**: Claude, Figma Design.
 
 - **Idea exploration**: Quickly create many design directions, use cases, or scenarios.
+  Claude for ideas in text and Figma Design for visual ideas.
 - **Real content**: Replace placeholder text with actual UI text.
 - **Wireframe starting points**: Use as first concepts, not final designs.
-- **Basic prototypes**: Build interactive prototypes that show ideas quickly (but they're generic and don't match Pajamas).
+- **Visual assets**: Create quick icons, illustrations, or concept art with Figma Design.
 - **Fake data — be careful**: Create user input for testing (like many form entries or user profiles).
   It can't predict or replace real human behavior, so always test with actual users.
 
-### Limited or unavailable uses
+### Prototyping
 
-Given our current [approved AI tools at GitLab](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#approved-ai-tools) (internal), some common uses aren't available to us yet or don't work well.
-This will likely change as our tools get better.
+We are currently testing and choosing tools for AI prototyping in [this confidential issue](https://gitlab.com/gitlab-org/gitlab-design/-/issues/2816).
 
-Some examples:
+**Tools**: Claude, Figma Design, Figma Make.
 
-- **Visual assets**: Create quick icons, illustrations, or concept art.
-- **Visual design ideas**: Find different visual approaches to a problem or solution.
-- **Design system prototypes**: Build interactive prototypes that follow Pajamas.
+- **Basic prototypes**: Add interactions to quickly turn designs into basic prototypes with Figma Design.
+- **Functional prototypes**: Build functional prototypes that show ideas quickly.
+  Figma Make can use Pajamas components, Claude uses generic UI components.
 
 ## When not to use AI
 
@@ -128,7 +131,7 @@ Many AI services keep and use input data to train their models, which could expo
 
 - Follow the [general purpose AI tool usage requirements](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/) (internal).
 - Only use the [approved AI tools](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#approved-ai-tools) (internal) and respect their data classification levels.
-  Some AI features in approved UX tools, like Dovetail, can be used according to their data classification level in the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).
+  Some AI features in approved UX tools, like Figma, can be used according to their data classification level in the [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml).
 - You may test other AI tools for competitive analysis if you follow the [benchmarking guidelines](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-product-ip/third-party-benchmarking-guidelines/) (internal) and the [public discussion guidelines](/handbook/legal/competitor-discussion-guidelines/).
 - Don't send sensitive or personal information to tools that haven't been approved for this.
 
