@@ -159,6 +159,7 @@ For more information, see [how to use AI for GitLab documentation](https://docs.
 | ✅ Do  | ❌ Don't |
 | --- | --- |
 | Use AI for boring work and brainstorming | Skip user research or testing |
+| Pick right AI mode for task | Use same AI mode for everything |
 | Keep humans involved at every step | Trust AI outputs blindly |
 | Check insights with real data | Put sensitive data into unknown tools |
 | Write detailed, context-rich prompts | Use AI content without editing |
@@ -184,6 +185,21 @@ Many AI services keep and use input data to train their models, which could expo
 - You may test other AI tools for competitive analysis if you follow the [benchmarking guidelines](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-product-ip/third-party-benchmarking-guidelines/) (internal) and the [public discussion guidelines](/handbook/legal/competitor-discussion-guidelines/).
 - Don't send sensitive or personal information to tools that haven't been approved for this.
 
+### Modes
+
+**Problem**: Using the same AI mode for every task can waste time or give poor results.
+Research mode for simple tasks wastes time, while standard mode for complex work can miss critical insights.
+
+**Best practice**: Pick the right AI mode for your task.
+To select a mode, you may need to turn on a setting or choose a different model.
+
+| Mode | When to use | Examples |
+|------|-------|----------|
+| **Standard/small/mini**<br>Change to a smaller mode for quicker responses | Simple questions with clear answers and enough context | - Writing button text<br>- Drafting test scripts<br>- Quick brainstorming |
+| **Web search**<br>Usually turned on by default | Need current info beyond AI's training | - Latest coding practices<br>- Recent security issues<br>- Competitor updates |
+| **Research** | Deep analysis needing multiple sources (10+ minutes) | - Competitive analysis reports<br>- Industry best practices<br>- Strategic planning |
+| **Thinking/reasoning** | Complex problems needing step-by-step work (20-60 seconds, worth the time for most UX work) | - Accessibility planning<br>- Information architecture planning<br>- User flow mapping |
+
 ### Context and requirements
 
 **Problem**: AI tools don't know about your project details, team preferences, or knowledge unless you tell them.
@@ -197,7 +213,7 @@ Writing good prompts is a skill (often called "prompt engineering").
 | Role definition | "You are a UX designer who specializes in developer tools with deep understanding of CI/CD workflows"<br>"Act as a DevSecOps engineer reviewing the merge request interface for security scanning results" |
 | Specific task with context | "Write 3 error messages for when a CI/CD pipeline fails because security problems were found during SAST scanning"<br>"Create 5 usability test tasks for developers setting up their first GitLab Runner" |
 | Complete background info | "Our users are software developers with 3–10 years experience who manage multiple repositories. They want clear feedback on build status and quick access to logs"<br>"This is for a DevSecOps platform. Users range from junior developers to senior SREs managing production deployments across multiple environments" |
-| Example | "Here's an example of a well-written error message from our current interface: “"<br>"Follow the style of these existing personas: …" |
+| Example | "Here's an example of a well-written error message from our current interface: …"<br>"Follow the style of these existing personas: …" |
 | Output format | "Use the attached research report template as a reference for structure"<br>"Format as a table with columns for: Pipeline Stage, Error Type, User Action Required, Documentation Link" |
 | Success criteria | "Each message should include the specific stage that failed, use standard Git terms, and give a clear command or action to fix it"<br>"Suggestions should follow GitLab's design system, be easy to scan for busy developers, and include relevant error codes" |
 
