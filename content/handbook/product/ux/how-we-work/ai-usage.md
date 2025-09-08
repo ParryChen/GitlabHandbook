@@ -157,7 +157,7 @@ AI can create many variations, but teams often don't use this ability.
 
 - Ask for multiple options (3–10 variations is usually enough).
 - Combine the best parts (phrases, structures, or concepts).
-- Improve through conversation.
+- Improve through conversation: ask follow-ups and refinements to previous responses.
 - Always apply human editing and expertise before sharing.
 
 **Example**:
