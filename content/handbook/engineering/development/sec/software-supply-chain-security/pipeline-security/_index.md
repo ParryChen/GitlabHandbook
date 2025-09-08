@@ -317,12 +317,22 @@ The Pipeline Security group supports the product marketing categories described 
 
 This synchronous meeting is to discuss anything that is blocking, or notable from the past week. This meeting acts as a team touchpoint. We have two sessions of this meeting each week - one for APAC/EMEA timezones and another for AMER timezones. We record each meeting so that everyone can benefit from the discussions asynchronously.
 
-#### Async Daily Standups
+#### Async Standups
 
-We use [geekbot](https://geekbot.com/) integrated with Slack for our daily async standup. The purpose of the daily standup meeting is to keep the team informed about what everyone is working on, and to surface blockers so we can eliminate them. The standup bot will run at 10am in the team members local time and ask 2 questions:
+We use [geekbot](https://geekbot.com/) integrated with Slack for our async standups. The purpose of the standup is to keep the team informed about what everyone is working on, and to surface blockers so we can eliminate them. The standup bot runs on Monday, Wednesday, and Friday at 10am in the team members local time.
 
-1. What will you do today?
-1. Anything blocking your progress?
+**Monday and Wednesday standups ask 3 questions:**
+
+1. What have you done since last update?
+2. What are you currently working on?
+3. Anything blocking your progress?
+
+**Friday standups ask 4 questions:**
+
+1. What have you done since last update?
+2. What are you currently working on?
+3. Anything blocking your progress?
+4. Summary: Provide a brief summary of all current Milestone activities. Links to Issue comment updates as mentioned in the "Issue progress updates" section can be used.
 
 #### Async Monthly Retrospectives
 
