@@ -202,20 +202,47 @@ To select a mode, you may need to turn on a setting or choose a different model.
 
 ### Context and requirements
 
-**Problem**: AI tools don't know about your project details, team preferences, or knowledge unless you tell them.
-Without context, AI results are often too general and might not match your standards, what users need, or project constraints.
+**Problem**: AI doesn't know your project details, preferences, or knowledge unless you manage what information it has access to.
+Without this, results can be too general and don't match your needs.
 
-**Best practice**: Include five key elements in your prompts to make them work better.
-Writing good prompts is a skill (often called "prompt engineering").
+**Best practice**: Context engineering means giving AI the right information at the right time for each task.
+You not only write good prompts, but you also manage the AI's knowledge.
 
-| Element | Examples |
+**1. Write context**: Use files that store project knowledge so you don't repeat yourself.
+Examples:
+
+- User personas and research findings
+- Design principles and guidelines
+- Technical limits and requirements
+- Style guides and component rules
+
+With Claude, [create a project with knowledge and instructions](https://support.anthropic.com/en/articles/9519177-how-can-i-create-and-manage-projects). For other tools, keep a "project context" folder with key files you can reference or share with AI when starting new tasks.
+
+**2. Select context**: Pull the right information into each conversation based on your current task.
+
+| Include | Examples |
 | --- | --- |
-| Role definition | "You are a UX designer who specializes in developer tools with deep understanding of CI/CD workflows"<br>"Act as a DevSecOps engineer reviewing the merge request interface for security scanning results" |
+| Role | "You're a UX designer for developer tools with deep understanding of CI/CD workflows"<br>"Act as a DevSecOps engineer reviewing the merge request interface for security scanning results" |
 | Specific task with context | "Write 3 error messages for when a CI/CD pipeline fails because security problems were found during SAST scanning"<br>"Create 5 usability test tasks for developers setting up their first GitLab Runner" |
 | Complete background info | "Our users are software developers with 3–10 years experience who manage multiple repositories. They want clear feedback on build status and quick access to logs"<br>"This is for a DevSecOps platform. Users range from junior developers to senior SREs managing production deployments across multiple environments" |
-| Example | "Here's an example of a well-written error message from our current interface: …"<br>"Follow the style of these existing personas: …" |
-| Output format | "Use the attached research report template as a reference for structure"<br>"Format as a table with columns for: Pipeline Stage, Error Type, User Action Required, Documentation Link" |
-| Success criteria | "Each message should include the specific stage that failed, use standard Git terms, and give a clear command or action to fix it"<br>"Suggestions should follow GitLab's design system, be easy to scan for busy developers, and include relevant error codes" |
+| Examples | "Here's a good error message from our app: …"<br>"Follow the style of these existing personas: …" |
+| Format | "Use this template format"<br>"Format as a table with columns: …" |
+| Success criteria | "Include the failed stage, use standard Git terms, use clear language, give next steps"<br>"Follow GitLab's design system, be easy to scan, and include error codes" |
+
+**3. Compress context**: When chats get long, summarize key decisions instead of repeating everything.
+Examples:
+
+- "Based on our discussion, we decided: (key points)"
+- "Main user problems: slow feedback, unclear errors"
+- "Using the guidelines we established earlier…"
+
+With Claude, you can [search and reference past chats](https://support.anthropic.com/en/articles/10185728-understanding-claude-s-personalization-features#h_4afb5dcf4b).
+
+**4. Isolate context**: Use different conversations for different types of work to avoid confusion. Approaches:
+
+- Separate chats for research vs. design vs. testing.
+- Different sessions for each user type or feature.
+- Switch AI "roles" between conversations (researcher vs. designer vs. writer).
 
 ### Improvement
 
