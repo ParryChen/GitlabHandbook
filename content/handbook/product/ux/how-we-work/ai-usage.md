@@ -168,9 +168,9 @@ AI can create many variations, but teams often don't use this ability.
 1. Round 4: Combine best parts, add team's style guide requirements.
 1. Final: Human polish for clarity and brand consistency.
 
-### Checking
+### Review
 
-**Problem**: Teams keep getting generic outputs that don't understand specific user contexts.
+**Problem**: Teams can get generic outputs that don't understand specific user contexts.
 AI explanations can actually make people rely more on AI recommendations instead of strengthening human judgment.
 
 **Best practices**:
@@ -197,7 +197,7 @@ This creates recommendations that aren't representative or that put specific gro
 - Watch for cultural assumptions in language and images.
 - Consider asking AI to self-check: "Does this contain any biased assumptions?"
 
-### Being open
+### Transparency
 
 **Problem**: Stakeholders and team members may not know when or how AI was used in research and design work, leading to trust issues and inability to properly judge the quality of insights.
 This lack of openness can also create ethical concerns about hidden AI involvement in user-facing decisions.
