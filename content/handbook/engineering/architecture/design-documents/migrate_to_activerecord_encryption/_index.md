@@ -2,14 +2,14 @@
 # This is the title of your design document. Keep it short, simple, and descriptive. A
 # good title can help communicate what the design document is and should be considered
 # as part of any review.
-title: Migrate to ActiveRecord::Encryption
-status: proposed
+title: Migrate to ActiveRecord Encryption
+status: postponed
 creation-date: "2025-08-29"
 authors: [ "@boconnor" ]
 coaches: [ "@grzesiek" ]
-dris: [ "@product-manager", "@engineering-manager" ]
-owning-stage: "~devops::<stage>"
-participating-stages: []
+# dris: [ "@product-manager", "@engineering-manager"
+owning-stage: "~devops::tenant scale"
+participating-stages: ["~Data Security Team", "~Department::Product Security" ]
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
 toc_hide: true
 ---
