@@ -367,7 +367,7 @@ REVOKE DATABASE ROLE SNOWFLAKE.COPILOT_USER FROM ROLE PUBLIC;
 - [dbt Guide](/handbook/enterprise-data/platform/dbt-guide/) - Data transformation best practices
 - [SQL Style Guide](/handbook/enterprise-data/platform/sql-style-guide/) - SQL coding standards
 - [Data Platform Overview](/handbook/enterprise-data/platform/) - Enterprise Data Platform architecture
-
+- [Interacting with Data Using AI](https://internal.gitlab.com/handbook/enterprise-data/platform/ai_to_data/)
 ### External Documentation
 
 - [Snowflake Cortex AI Functions](https://docs.snowflake.com/en/user-guide/snowflake-cortex/llm-functions)
