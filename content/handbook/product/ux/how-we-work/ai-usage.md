@@ -51,7 +51,7 @@ Success comes from using AI smartly while keeping human judgment and focusing on
 - **Study plans**: Create research questions, survey questions, interview guides, and usability test tasks.
 - **Transcription and summary**: Turn interviews into text (transcription) and find themes.
   Dovetail and Rally automatically transcribe videos. Download the transcription to use in Claude.
-- **Finding patterns**: Spot trends across different data and user sessions.
+- **Pattern finding**: Spot trends across different data and user sessions.
 - **Initial coding**: Create starting themes from research data.
 - **Desk research**: Quickly summarize background info, related studies, and find references.
   Dovetail for past studies, GitLab Duo for GitLab info, and Claude for web sources.
@@ -59,6 +59,15 @@ Success comes from using AI smartly while keeping human judgment and focusing on
 - **Persona content**: Turn research insights into compelling persona stories.
 - **Proto-personas**: Draft hypothetical personas.
   Clearly mark these as "based on assumptions" and plan to test them with real users later.
+
+## Whiteboarding and diagramming
+
+**Tools**: FigJam.
+
+- **Whiteboards**: Prepare boards for team exercises and meetings.
+- **Diagrams**: Create visual supports like diagrams, mind maps, flow charts, and timelines.
+- **Stickies**: Quickly sift through and categorize stickies to create alignment and outline next steps.
+- **Images**: Generate and edit images to go beyond text and stickies.
 
 ### Content and UX writing
 
@@ -68,7 +77,7 @@ Success comes from using AI smartly while keeping human judgment and focusing on
 - **Tone changes**: Make content clearer, shorter, or match our brand voice.
 - **A/B test versions**: Generate different wordings for testing.
 
-### Design
+### Designing
 
 **Tools**: Claude, Figma Design.
 
