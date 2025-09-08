@@ -4,7 +4,7 @@ title: "Docs Engineering: Feature prioritization and process"
 
 ## Overview
 
-The Docs Engineering team maintains GitLab's documentation platform using [kanban](https://en.wikipedia.org/wiki/Kanban_(development)) and milestone-based prioritization. We organize work into themes that balance new capabilities, platform health, and team productivity.
+The Docs Engineering team maintains the GitLab product documentation platform using [kanban](https://en.wikipedia.org/wiki/Kanban_(development)) and milestone-based prioritization. We organize work into themes that balance new capabilities, platform health, and team productivity.
 
 - [Docs website roadmap](https://gitlab.com/gitlab-org/technical-writing/team-tasks/-/issues/1455)
 - [Workflow kanban board](https://gitlab.com/groups/gitlab-org/-/boards/4340643)
@@ -28,8 +28,8 @@ in the appropriate project.
 A Technical Writing staff engineer reviews all new issues 2-3x per week and:
 
 - Applies [work type labels](../../groups/product-analysis/engineering/metrics.md#work-type-classification)
-- Adds additional [docs-specific labels](https://docs.gitlab.com/development/documentation/workflow/#available-labels) for further categorization
-- Sets a weight (1/3/8) for effort estimation on features. Weight is currently used solely for prioritization, not capacity planning or estimating completion dates.
+- Adds [docs-specific labels](https://docs.gitlab.com/development/documentation/workflow/#available-labels) for further categorization
+- Sets a weight (1/3/8) for effort estimation on features. Weight is used for prioritization, not capacity planning or estimating completion dates.
 - Assigns milestone based on priority and capacity.
 - Marks as **Ready for development** when actionable.
 
@@ -38,7 +38,7 @@ A Technical Writing staff engineer reviews all new issues 2-3x per week and:
 ### Priority factors
 
 - Delivering [results for customers](../../../values/_index.md#results)
-- Impact vs effort
+- Impact against effort
 - Alignment with [Technical Writing team roadmap](https://gitlab.com/groups/gitlab-org/-/epics/17363)
 - Technical dependencies and blocking work
 - 60/40 feature/maintenance target per [R&D guidelines](../../product-processes/cross-functional-prioritization.md)
