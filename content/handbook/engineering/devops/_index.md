@@ -124,8 +124,8 @@ Here are some curated resources to get you started:
 
 ### Slack Channels
 
-- #core_devops
-- #devops-principals
+- [#core_devops](https://gitlab.enterprise.slack.com/archives/CG7FPF4KT)
+- [#devops-principals](https://gitlab.enterprise.slack.com/archives/C09ADSQA22F)
 
 ### Performance Indicators
 
