@@ -2,7 +2,7 @@
 title: "Cloud Connector architecture"
 ---
 
-This page covers the general architecture of Cloud Connector in its most relevant state. It is meant to be read as a supplemental resource to the main [developer documentation](https://gitlab.com/gitlab-org/gitlab/-/blob/master/doc/development/cloud_connector/_index.md).
+This page covers the general architecture of Cloud Connector in its most recent state. It is meant to be read as a supplemental resource to the main [developer documentation](https://gitlab.com/gitlab-org/gitlab/-/blob/master/doc/development/cloud_connector/_index.md).
 
 ## Terms
 
@@ -15,7 +15,7 @@ terms:
 - **GitLab Self-Managed**: Any GitLab instance operated by a customer, potentially deployed to a private cloud.
 - **GitLab instance**: Any of the above.
 - **Backend service**: A GitLab-operated web service invoked by a GitLab instance to deliver functionality
-  that's part of the Cloud Connector set of features. The AI gateway is one example.
+  that's part of the Cloud Connector set of features. Our primary backend service is AI Gateway.
 - **CustomersDot**: The [GitLab Customers Portal](https://gitlab.com/gitlab-org/customers-gitlab-com),
   used by customers to manage their GitLab subscriptions.
 - **OIDC**: [OpenID Connect](https://auth0.com/docs/authenticate/protocols/openid-connect-protocol),
@@ -76,8 +76,7 @@ Technically, Cloud Connector consists of the following pieces:
    request, based on both signature validity and any claims the token may carry in its body.
 1. **Programming APIs to integrate with the above.** We aim to provide the necessary interfaces in
    Ruby to make it easier to implement communication between the GitLab Rails application
-   and a backend service. This is a moving target and we file issues into the
-   [Cloud Connector abstractions epic](https://gitlab.com/groups/gitlab-org/-/epics/12376) to improve this.
+   and a backend service.
 
 The following diagram outlines how these components interact:
 
@@ -247,7 +246,7 @@ sequenceDiagram
 
 Cloud Connector access data is structured JSON data that is stored in the instance's local database.
 On top of the IJWT, it contains additional information about the services made available
-such as whether the service is considered fully launched or in beta stage. This information is particularly
+such as whether the functionality is considered fully launched or in beta stage. This information is particularly
 useful for GitLab Self-Managed instances whose upgrade cadence we do not control, because it allows us to
 sync in data that are subject to change and control access to some GitLab features remotely.
 
