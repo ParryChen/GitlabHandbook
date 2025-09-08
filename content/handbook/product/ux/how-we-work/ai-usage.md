@@ -52,7 +52,7 @@ To get feedback on your work:
 
 - **General**: Add documents, images, and links for Claude to review. Use the [Google Drive integration](https://support.anthropic.com/en/articles/10166901-using-the-google-drive-integration).
 - **GitLab**: Ask [GitLab Duo Code Review](https://docs.gitlab.com/user/project/merge_requests/duo_in_merge_requests/#have-gitlab-duo-review-your-code) to review of your merge request.
-- **Designing**: Add Figma Design links for Claude to review. First, install the [Figma Dev Mode desktop extension in Claude Desktop](https://intercom.help/anthropic-6f71807d7c3e/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop#h_df27ba7397) and [enable the MCP server in Figma](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server).
+- **Designing**: Add images or Figma Design links for Claude to review. For Figma Design, first install the [Figma Dev Mode desktop extension in Claude Desktop](https://intercom.help/anthropic-6f71807d7c3e/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop#h_df27ba7397) and [enable the MCP server in Figma](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server).
 
 ### Planning research
 
