@@ -145,7 +145,8 @@ Writing good prompts is a skill (often called "prompt engineering").
 | Role definition | "You are a UX designer who specializes in developer tools with deep understanding of CI/CD workflows"<br>"Act as a DevSecOps engineer reviewing the merge request interface for security scanning results" |
 | Specific task with context | "Write 3 error messages for when a CI/CD pipeline fails because security problems were found during SAST scanning"<br>"Create 5 usability test tasks for developers setting up their first GitLab Runner" |
 | Complete background info | "Our users are software developers with 3–10 years experience who manage multiple repositories. They want clear feedback on build status and quick access to logs"<br>"This is for a DevSecOps platform. Users range from junior developers to senior SREs managing production deployments across multiple environments" |
-| Output format | "Give results as YAML configuration snippets with comments explaining each section"<br>"Format as a table with columns for: Pipeline Stage, Error Type, User Action Required, Documentation Link" |
+| Example | "Here's an example of a well-written error message from our current interface: “"<br>"Follow the style of these existing personas: …" |
+| Output format | "Use the attached research report template as a reference for structure"<br>"Format as a table with columns for: Pipeline Stage, Error Type, User Action Required, Documentation Link" |
 | Success criteria | "Each message should include the specific stage that failed, use standard Git terms, and give a clear command or action to fix it"<br>"Suggestions should follow GitLab's design system, be easy to scan for busy developers, and include relevant error codes" |
 
 ### Improvement
