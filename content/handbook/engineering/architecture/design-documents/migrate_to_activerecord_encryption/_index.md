@@ -6,7 +6,7 @@ title: Migrate to ActiveRecord::Encryption
 status: proposed
 creation-date: "2025-08-29"
 authors: [ "@boconnor" ]
-coaches: [ "@username" ]
+coaches: [ "@grzesiek" ]
 dris: [ "@product-manager", "@engineering-manager" ]
 owning-stage: "~devops::<stage>"
 participating-stages: []
