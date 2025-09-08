@@ -1,11 +1,12 @@
 ---
 title: "AI usage in UX"
-description: "How the UX department should use AI in their work. Learn when to use AI, best practices, what to avoid, and how to keep users at the center while using AI as a helper."
+description: "How to use AI for UX activities. Learn when to use AI, best practices, what to avoid, and how to keep users at the center while using AI as a helper."
 ---
 
-This page shows the UX department how to **use AI in their work**.
-It adds to our general AI guidance.
-If you want to know how to **work on AI experiences**, see [this list of resources](/handbook/product/ai/#design-and-ux-research-for-ai-features).
+This page shows how to **use AI for user experience (UX) activities**.
+It adds to our general AI guidance and is for anyone doing UX work at GitLab, regardless of their department.
+
+If you want to know how to **work on AI experiences**, see [these resources](/handbook/product/ai/#design-and-ux-research-for-ai-features).
 
 ## Getting started
 
@@ -14,7 +15,7 @@ First, read the general guidance in our internal handbook:
 - [AI usage requirements and FAQs](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#usage-requirements-and-faqs)
 - [General purpose AI tool usage requirements](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/)
 
-The information on this page adds to that general guidance with advice for the UX department.
+The information on this page adds to that general guidance with advice for anyone doing UX activities.
 
 ### About AI tools
 
@@ -222,7 +223,7 @@ See the [UX Department learning page](/handbook/product/ux/learning-and-developm
 
 ### Documentation and knowledge sharing
 
-We want to learn from both successes and failures in AI implementation across our team and GitLab.
+We want to learn from both successes and failures in AI usage for UX work at GitLab.
 
 Check and contribute to these resources:
 
@@ -233,5 +234,5 @@ Check and contribute to these resources:
 
 ### Tool evaluation and selection
 
-To help you successfully use AI in your work, we need ongoing assessment of new AI abilities against existing workflows.
+To help you successfully use AI for UX work, we need ongoing assessment of new AI abilities against existing workflows.
 If you have an idea or suggestion, create an issue in the [GitLab Design project](https://gitlab.com/gitlab-org/gitlab-design/issues/).
