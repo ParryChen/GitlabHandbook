@@ -76,6 +76,24 @@ We will apply a two-step estimating process:
 
 The intention of this phased process is to enable agile planning and reduce the burden of our engineers in frequent context-switching required to investigate and refine issues throughout each milestone. Additionally, this provides our team a quarterly look ahead in the group's direction.
 
+#### Implementation Template
+
+During the refinement process (Phase 2), issues must use the [GitLab Implementation issue template](https://gitlab.com/gitlab-org/gitlab/-/blob/master/.gitlab/issue_templates/Implementation.md) to ensure consistency and clarity. This template emphasizes:
+
+- **Why are we doing this work**: Clear articulation of the problem being solved, including both the "what" and "why"
+- **Non-functional requirements**: If required,  details around items such as documentation, feature flags, performance, testing, etc.
+- **Implementation Plan**: Detailed technical approach and implementation steps
+- **Verification Steps**: Step-by-step instructions for verifying the implementation
+
+When refining issues, engineers should:
+
+1. Use the Implementation template structure in the issue description
+2. Ensure all sections are completed with relevant information
+3. Provide enough detail that any engineer can understand the approach and start development immediately
+4. Include all necessary information in the issue description (not in comments) as the single source of truth.  Comments should be used for additional context as needed.
+
+This standardized approach improves clarity, reduces refinement time, and ensures all team members have consistent expectations for implementation issues.
+
 #### Issue weight system
 
 An issue weight is determined based on the complexity in the following criteria:
