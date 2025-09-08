@@ -236,7 +236,6 @@ Not all implementation details are fleshed out in this document at this time. Th
 * (Optionally using OpenBao) Create the configuration parameters necessary to designate which keys to use, for what purpose.
 * Building on the [existing `.migrate_to_encrypts` method](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/191926) and ancillary work, update the method to use KWKs and generate DEKs as necessary (see the above discussion on how many DEKs to generate).
 
-
 ### Migrate Columns
 
 The workflow [proposed by Rèmy to accomplish a re-encryption](https://gitlab.com/groups/gitlab-org/-/epics/15420#process), and [used for a PoC migration](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/189940) is (roughly):
