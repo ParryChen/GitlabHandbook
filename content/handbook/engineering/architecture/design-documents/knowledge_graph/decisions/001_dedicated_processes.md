@@ -53,7 +53,7 @@ Move away from FFI-based integration and adopt a dedicated process model where:
 ### Benefits
 
 - Fault Isolation: KG crashes don't affect the Go service
-- Independent Lifecycle: Ship, roll back, scale KG without touching Go service
+- Independent build lifecycle: Building a new version of KG won't requiring building and releasing a new `gitlab-zoekt` binary
 - Better Observability: Dedicated processes expose their own health, metrics, and logs
 - Conventional API semantics: HTTP/gRPC provides schema validation and versioning in a way that is common in the GitLab architecture which may make it easier to spot and resolve compatibility issues
 - Testability: Black-box testing directly against KG services
