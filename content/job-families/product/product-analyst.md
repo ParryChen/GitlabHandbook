@@ -267,15 +267,37 @@ data-driven culture
 
 - Senior Managers are expected to contribute in a Staff Product Analyst capacity, as outlined above
 
+#### Director, Product Data Insights
+
+The Director, Product Data Insights role extends the Senior Manager, Product data insights role expectations
+
+##### Job Grade
+
+Director, Product Data Insights is a [grade 10](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades)
+
+##### Expectations
+
+- Lead through managers and senior ICs building a high performing multi-team organization, and mature operating cadences at scale
+- Own the product analysis strategy: KPI frameworks, north star metrics, scorecards/reporting, and instrumentation standards that support Product performance indicators 
+- Establish and govern experimentation in collaboration with Product Leadership including hypothesis quality, test design, guardrails, and decision logs for cross-section initiatives 
+- Raise data literacy across Product and adjacent orgs through enablement, documentation, and contribution to the Product Data Insights and Data handbooks 
+- Partner with Product leadership on strategy by translating insights into portfolio bets, roadmap tradeoffs, and target outcomes, then track results against plan
+- Ensure quality and velocity: implement review standards for analysis and code, measure throughput, and remove bottlenecks for teams 
+- Build the platform for scale in partnership with the Analytics section, Data teams, and Engineering: evaluate tools, define use cases, and guide technology choices for Product Analytics. 
+- Hire, develop, and retain talent: succession plans, mentoring of managers, and clear growth paths from Analyst through Senior Manager. 
+- Contribute as a Staff/Principal individual contributor when needed on complex, cross section analyses or program kickoffs, similar to how Senior Manager contributes at Staff level
+
+
 ##### Requirements
 
 Senior Manager, Product Data Insights are expected to meet the [Staff Product Analyst requirements](#senior-pa-requirements),
 with the experience requirements adjusted to:
 
-- 4+ years of experience managing and developing a data analytics team
+- 8+ years of experience managing and developing a data analytics team
 - 2+ years of experience managing managers
 - 6+ years of experience being responsible for planning, solutioning, work allocation &
 prioritization, stakeholder management, and cross-functional collaboration as a data team lead
+
 
 ## Relevant links
 
