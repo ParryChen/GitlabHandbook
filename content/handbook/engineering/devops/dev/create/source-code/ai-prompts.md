@@ -33,7 +33,7 @@ Impact: This can lead to faster review times and decrease vulnerabilities shippe
 
 ### Prompt
 
-While on the Merge Request page, drop this promp in the Agentic Duo Chat:
+While on the Merge Request page, drop this prompt in the Agentic Duo Chat:
 
 ```markdown
 Can you detect any security concerns that are against OWASP's top 10 vulnerabilities in these MR changes? Provide examples.
