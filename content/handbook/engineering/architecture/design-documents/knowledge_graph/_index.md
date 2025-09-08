@@ -465,7 +465,11 @@ dedicated Knowledge Graph web service.
   knowledge graph for a repository. This layer handles permission checks, finds
   the primary node for the repository, and sends the request to the graph node
   via the Go proxy.
-- The Zoekt Webserver forwards query requests to the dedicated GKG web service running in the same pod
+- The Zoekt Webserver forwards query requests to the dedicated GKG web service
+  running in the same pod, or an alternative option we are considering is that we
+  add JWT authentication to GKG-webserver and Zoekt will not act as a proxy for
+  query requests (because for querying there is no other logic we use on Zoekt
+  side other than authentication)
 - The GKG web service maintains connection pools and handles all Kuzu database
   operations
 - Kuzu databases are opened in read-only mode for security reason (write mode is only
