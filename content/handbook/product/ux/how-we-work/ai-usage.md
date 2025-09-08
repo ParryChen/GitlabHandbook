@@ -29,7 +29,7 @@ Based on our [approved AI tools](https://internal.gitlab.com/handbook/company/ai
 - [FigJam](https://help.figma.com/hc/en-us/articles/16822138920343-Use-AI-tools-in-FigJam) (whiteboards and diagrams)
 - [Figma Design](https://help.figma.com/hc/en-us/articles/23870272542231-Use-AI-tools-in-Figma-Design) (content, images, design, and basic prototypes)
 - [Figma Make](https://help.figma.com/hc/en-us/articles/31304412302231-Explore-Figma-Make) (functional prototypes and web apps)
-- GitLab Duo (GitLab and software development)
+- [GitLab Duo](https://docs.gitlab.com/user/gitlab_duo/) (GitLab and software development)
 - Rally (interview transcriptions)
 
 Our [Tech Stack](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/tech_stack.yml) may have other tools with AI features you can use for UX work.
@@ -42,21 +42,50 @@ Success comes from using AI smartly while keeping human judgment and focusing on
 
 ## When to use AI
 
-### Research and analysis
+### Getting feedback
+
+Use AI also as a critic, and not just as a generator.
+It can help you get things done quickly, but it can also help improve your work faster.
+It can be a cost-effective way to get feedback before asking a colleague for an expert review.
+
+To get feedback on your work:
+
+- **General**: Add documents, images, and links for Claude to review. Use the [Google Drive integration](https://support.anthropic.com/en/articles/10166901-using-the-google-drive-integration).
+- **GitLab**: Ask [GitLab Duo Code Review](https://docs.gitlab.com/user/project/merge_requests/duo_in_merge_requests/#have-gitlab-duo-review-your-code) to review of your merge request.
+- **Designing**: Add Figma Design links for Claude to review. First, install the [Figma Dev Mode desktop extension in Claude Desktop](https://intercom.help/anthropic-6f71807d7c3e/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop#h_df27ba7397) and [enable the MCP server in Figma](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server).
+
+### Planning research
+
+**Tools**: Claude.
+
+- **Study plans**: Create research questions, survey questions, interview guides, and usability test tasks.
+- **Ideation support**: Generate content for participants to use during studies.
+- **Participant recruitment**: Draft recruitment emails and screeners.
+- **Role-playing - be careful**: Simulate participant responses or interactions to test study plans.
+  It can't predict or replace real human behavior, so always test with actual users or run a small pilot before launch.
+
+### Collecting data
 
 **Prompts**: See [UX Research Prompts](https://gitlab.com/gitlab-com/office-of-the-ceo/ai-at-gitlab/ai-at-gitlab-usecases/-/issues/64) (internal).
 
-**Tools**: Unless otherwise noted, we recommend Claude for most activities because other tools are more prone to incorrect results. Other tools include Dovetail, GitLab Duo, Rally.
+**Tools**: Claude, Dovetail, GitLab Duo, Rally.
 
-- **Study plans**: Create research questions, survey questions, interview guides, and usability test tasks.
-- **Transcription and summary**: Turn interviews into text (transcription) and find themes.
-  Dovetail and Rally automatically transcribe videos. Download the transcription to use in Claude.
+- **Transcriptions**: Turn video interviews into text (transcription) with [Dovetail](https://docs.dovetail.com/help/transcribe-and-translate) or [Rally](https://help.rallyuxr.com/en/articles/9213503-observer-rooms).
+   Download the transcription to analyze in Claude.
+- **Desk research**: Quickly summarize background info, related studies, and find references.
+  [Dovetail for past studies](https://docs.dovetail.com/help/search), [GitLab Duo Chat for GitLab info](https://docs.gitlab.com/user/gitlab_duo_chat/examples/), and [Claude for web search or research](https://support.anthropic.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research).
+
+### Analyzing data
+
+**Prompts**: See [UX Research Prompts](https://gitlab.com/gitlab-com/office-of-the-ceo/ai-at-gitlab/ai-at-gitlab-usecases/-/issues/64) (internal).
+
+**Tools**: Claude (others are more prone to incorrect results).
+
 - **Pattern finding**: Spot trends across different data and user sessions.
 - **Initial coding**: Create starting themes from research data.
-- **Desk research**: Quickly summarize background info, related studies, and find references.
-  Dovetail for past studies, GitLab Duo for GitLab info, and Claude for web sources.
-- **Report summaries**: Write executive summaries from research results.
-- **Persona content**: Turn research insights into compelling persona stories.
+- **Spreadsheet formulas**: Generate formulas for data analysis in tools like Google Sheets.
+- **Reporting**: Get help with storytelling, report outlines, and summaries from research results.
+- **Persona content**: Turn research insights into persona stories.
 - **Proto-personas**: Draft hypothetical personas.
   Clearly mark these as "based on assumptions" and plan to test them with real users later.
 
