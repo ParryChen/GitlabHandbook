@@ -73,20 +73,67 @@ Rework Cloud Connector's architecture to align with New Auth, with the following
 
 ### CloudCreds data structure
 
-Cloud Connector credentials (CloudCreds) is a JWS consisting of:
+Cloud Connector credentials (CloudCreds) are a [JWS](https://datatracker.ietf.org/doc/html/rfc7515) consisting of:
 
 - A private key in JWK encoding, which can be used by any STS instance around the world to mint Cloud Connector tokens
 - A short-lived (3 days) certificate for this key, signed with the GitLab-held root key
 - A set of cloud entitlements, describing what a customer may access in GitLab cloud infrastructure
 - A cryptographic signature, created using the GitLab-held root key
 
-CloudCreds is the primary vehicle by which we can delegate trust to self-managed customers who make
+CloudCreds are the primary vehicle by which we can delegate trust to self-managed customers who make
 requests into GitLab cloud infrastructure. In a nutshell, customer-local STS instances will be able
 to sign tokens for use with CC backends using their own private key, while Cloud Connector
 backends can validate these tokens by first validating the corresponding CloudCreds, then using the
 enclosed certificate (now proven valid) to validate the token itself.
 
-CloudCreds will be scoped (and linked) to Organizations.
+CloudCreds are emphemeral. While they originate from CDot and may be stored or cached in other systems,
+CDot itself does not store CloudCreds itself.
+Because their utility expires along with the embedded certificate (after which no more tokens can be validated
+with this certificate), new CloudCreds need to be requested from CDot regularly.
+
+CloudCreds will be scoped (and linked) to an Organization.
+
+Because CloudCreds are a JWS, they will consist of:
+
+- A JOSE header
+- A JWS Payload
+- A JWS Signature
+
+**Payload example:**
+
+```json
+{
+  "iss": "https://customers.gitlab.com",
+  "exp": 1300819380,
+  "pkey": {
+    "kty": "RSA",
+    "n": "skXBc8oG...",
+    "e": "AQAB",
+    "d": "SKMReqtTa...",
+    "p": "6DrXCjo...",
+    "q": "xIUPs3Qs...",
+    "dp": "tQepOj_KgTeW...",
+    "dq": "i-QcdSYx4f...",
+    "qi": "1_coWkify3c0...",
+    "kid": "(unique key ID)"
+  },
+  "x5c": [
+    "a54sdUGkhd..."
+  ],
+  "entitlements": {
+    ...
+  }
+}
+```
+
+- `iss`: The JWS issuer
+- `exp`: Expiration UNIX time
+- `pkey`: Private key encoded as JWK, which the customer will use to sign tokens
+- `x5c`: Base64-encoded X.509 DER certificate for `pkey`
+  - Signed with the GitLab-held private root key
+  - Expires at `exp`
+- `entitlements`: Cloud entitlements for this tenant or customer. Structure is TBD, but they might
+  be segmented by audience, i.e. which CC backend they are valid for
 
 ### Request and data flow
 
