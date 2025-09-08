@@ -618,29 +618,6 @@ GET    /api/v4/organizations/:id/available_templates
 
 ### Migration Strategy
 
-#### High-Level Migration Approach
-
-```mermaid
-flowchart LR
-    subgraph "Phase 1: Foundation"
-        A[Database Schema] --> B[Core Services]
-        B --> C[Basic API]
-    end
-    
-    subgraph "Phase 2: Migration"
-        D[Migration Tooling] --> E[Data Transformation]
-        E --> F[Validation & Testing]
-    end
-    
-    subgraph "Phase 3: Rollout"
-        G[Feature Flag] --> H[Gradual Rollout]
-        H --> I[Full Migration]
-    end
-    
-    Phase1 --> Phase2
-    Phase2 --> Phase3
-```
-
 #### Migration Components
 
 **One-Time Migration Service**
