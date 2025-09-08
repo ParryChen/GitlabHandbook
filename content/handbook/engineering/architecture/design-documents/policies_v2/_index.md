@@ -57,6 +57,7 @@ These challenges become particularly acute for enterprise customers managing hun
 Transform Security Policies from a repository-centric model to a database-first architecture that separates policy configuration from policy application while maintaining enforcement consistency.
 
 ```mermaid
+
 flowchart TB
     subgraph architecture["🏗️ High-Level Architecture"]
         
@@ -98,17 +99,14 @@ flowchart TB
     
     %% Styling
     classDef problem fill:#ffebee,stroke:#c62828,stroke-width:2px
-    classDef solution fill:#e8f5e8,stroke:#2e7d32,stroke-width:2px
     classDef users fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px
     classDef system fill:#fff3e0,stroke:#ef6c00,stroke-width:2px
     classDef integration fill:#f1f8e9,stroke:#558b2f,stroke-width:2px
     
     class problem,prob1,prob2,prob3,prob4,prob5 problem
-    class solution,sol1,sol2,sol3,sol4,sol5 solution
     class users,org_admin,policy_admin,group_owner users
     class system,ui,api,db,workers system
     class integration,enforcement,projects,optional_repo integration
-end
 ```
 
 ### Core Architecture Changes
