@@ -91,12 +91,13 @@ To get feedback on your work:
 
 ## Whiteboarding and diagramming
 
-**Tools**: FigJam.
+**Tools**: Claude, FigJam, GitLab Duo.
 
 - **Whiteboards**: Prepare boards for team exercises and meetings.
 - **Diagrams**: Create visual supports like diagrams, mind maps, flow charts, and timelines.
+  Claude and GitLab Duo can create [diagrams for GitLab Flavored Markdown](https://docs.gitlab.com/user/markdown/#diagrams-and-flowcharts).
 - **Stickies**: Quickly sift through and categorize stickies to create alignment and outline next steps.
-- **Images**: Generate and edit images to go beyond text and stickies.
+- **Images**: Generate and edit images to go beyond text and stickies with FigJam.
 
 ### Content and UX writing
 
@@ -127,6 +128,16 @@ We are currently testing and choosing tools for AI prototyping in [this confiden
 - **Basic prototypes**: Add interactions to quickly turn designs into basic prototypes with Figma Design.
 - **Functional prototypes**: Build functional prototypes that show ideas quickly.
   Figma Make can use Pajamas components, Claude uses generic UI components.
+
+### Product documentation
+
+**Tools**: Claude, GitLab Duo.
+
+- **Write and improve documentation**: Create drafts, turn lists into tables, and make content easier to scan.
+- **Technical tasks**: Fix broken pipelines, write scripts to analyze data, and create [Mermaid diagrams](https://docs.gitlab.com/user/markdown/#mermaid).
+- **Analysis and research**: Review documentation to find improvements, summarize long documents, and organize content by topic.
+
+For more information, see [how to use AI for GitLab documentation](https://docs.gitlab.com/development/documentation/ai_guide/).
 
 ## When not to use AI
 
