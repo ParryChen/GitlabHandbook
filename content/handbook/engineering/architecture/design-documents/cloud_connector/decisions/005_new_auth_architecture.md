@@ -27,7 +27,7 @@ in our multi-tenant env.
 
 Rework Cloud Connector's architecture to align with New Auth, with the following key changes:
 
-- Collapse the two existing tokens types (IJWTs, UJWTs) into a single user-scoped token
+- Collapse the two existing token types (IJWTs, UJWTs) into a single user-scoped token
 - Centralize token issuing logic that is currently spread across GitLab Rails (multi-tenant IJWTs), the [Customers Portal](https://customers.gitlab.com) (CDot, single-tenant IJWTs) and the AI Gateway (UJWTs) into the Secure Token Service (STS), i.e. into the GitLab
   Adaptive Trust Environment (GATE)
 - Centralize entitlement authority in CDot as the SSoT for both single- and multi-tenant use cases
@@ -129,7 +129,7 @@ for token validation in CC backends.
 
 #### Example
 
-**Private key example:***
+**Private key example:**
 
 ```json
 {
