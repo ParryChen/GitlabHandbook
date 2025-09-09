@@ -530,7 +530,7 @@ When your team commits to an interlock item; this means your team is willing to 
 4. **Cross-functional priority alignment**
 If you interlock with another team on their product and/or delivery - you are committed to driving your responsibilities forward and deprioritizing other work to meet GitLab business goals.
 5. **Plan Early**
-As we start a continuous planning process, it is critical to start working with teams as early as possible. Plan a sync call in the middle of interlock planning to create a placeholder for applicable stakeholders to ensure dedicated time for alignment.
+As we start a continuous planning process, it is critical to start working with teams as early as possible. It is suggested to pre-plan a sync call in the middle of interlock planning to create a placeholder for applicable stakeholders to ensure dedicated time for alignment.
 
 ### GitLab's Product Roadmap R&D Interlock Process
 
