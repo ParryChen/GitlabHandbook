@@ -102,7 +102,6 @@ The last commit to make it into the release will have a message similar to this:
 
 Merge Requests that have been included in the monthly release will receive [a label indicating inclusion](#labels-indicating-inclusion-in-upcoming-self-managed-release).
 
-
 ## Frequently Asked Questions
 
 ### Who are the release managers for release X?
