@@ -5,7 +5,7 @@ description: "Feature Readiness group within Developer Experience sub-department
 
 ## Mission
 
-To build and maintain a framework to ensure the readiness and consistent high quality of features being developed, maintained and delivered by GitLab. 
+To build and maintain a framework to ensure platform readiness and consistent high quality of features being developed, maintained and delivered to our customers. 
 
 ## Vision
 
@@ -32,9 +32,6 @@ Engineering Manager: Kassandra Svoboda
 | 2        | Sanad Liaquat (@sliaquat)    |
 | 3        | Sofia Vistas (@svistas)      |
 
-## OKRs
-
-Every quarter, the team commits to [Objectives and Key Results (OKRs)](/handbook/company/okrs/). The below shows current quarter OKRs and is updated regularly as the quarter progresses.
 
 ## Working with us
 
@@ -45,6 +42,34 @@ For individual questions please reach out to the team through our Slack channels
 | Channel | Purpose |
 | :---: | :--- |
 | [#g_feature_readiness](https://gitlab.slack.com/archives/C080HSGD162) | Channel to engage with the Feature Readiness Team |
+
+
+## Roadmap
+
+### Immediate (FY26-Q3 to FY26-Q4)
+
+Our immediate focus is on establishing automated discovery and tracking capabilities for [Feature Readiness Assessments (FRA)](https://gitlab.com/gitlab-org/architecture/readiness) process: 
+
+1. Feature Epic Discovery System: Ensure consistency in feature epic labeling to assist in identifying feature epics requiring readiness assessments
+2. Feature Readiness Catalog: Build comprehensive dashboard for tracking Feature Readiness status,  development stage and platform availability of features that go through the FRA process
+3. Framework Awareness & Adoption: Ensure new and existing work-in-progress features are properly onboarded into the FRA process
+
+### Next (FY26-Q4 to FY27-Q1)
+
+Next we will focus on reducing friction and improving user experience with Single Point of Entry System:
+ 
+1. Deploy intelligent assessment questionnaire to determine required checklists
+2. Automate MR creation based on assessment responses 
+3. Reduce manual decision-making overhead for engineering teams
+
+### Future (FY26-Q2 and beyond) 
+
+Then we continue to improve and enhance the FRA process with a guided system: 
+
+* Implement progressive disclosure to show only relevant checklist items
+* Add contextual help and examples within templates
+* Create decision trees and conditional logic for complex scenarios
+* Automate routine checklist validations where possible
 
 ## How we work
 
