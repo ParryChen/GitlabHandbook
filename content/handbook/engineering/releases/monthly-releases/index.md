@@ -83,7 +83,7 @@ GitLab team members can view the [internal Grafana dashboard "Release Informatio
 * Upcoming monthly release due date
 * Current status of the upcoming monthly release
 
-The due date for merge requests to be included in the upcoming monthly release is set to date when the stable branch will be created and the initial RC will be tagged. Past that point, no more features will be included in the release.
+The due date for merge requests to be included in the upcoming monthly release is set to the date when the stable branch will be created and the initial RC will be tagged. Past that point, no more features will be included in the release.
 
 The monthly release dashboard also contains a panel that describe the current status whether it is open and accepting deployed merge requests or if it's already closed and no new features can be added. 
 
