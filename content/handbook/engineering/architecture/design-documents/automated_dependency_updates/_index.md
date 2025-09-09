@@ -93,7 +93,8 @@ At a high level, the system will interact with the following components.
   [Continuous Vulnerability Scanning](https://docs.gitlab.com/user/application_security/continuous_vulnerability_scanning/)
   vulnerabilities. When a scan completes, it will forward vulnerable components
   for further analysis. Any vulnerable components that can be updated will be
-  queued to do so.
+  queued to do so, unless this results in a violation of the max open merge request
+  limit.
 - **UpdateDependencyService**: This new service will be responsible for creating
   a new pipeline that will **only** run the dependency update job. Apart from
   turning the capability on, no further user configuration will be required.
@@ -107,26 +108,10 @@ At a high level, the system will interact with the following components.
 - **RebaseMergeRequestService**: This service is responsible for rebasing any
   open dependency update merge requests in the case of a conflict.
 
-**Project based system**
-
 ```mermaid
 sequenceDiagram
-    IngestCvsSliceService->>UpdateDependencyService: triggers
+    IngestCvsSliceService->>UpdateDependencyService: triggers until max open merge requests limit is reached
     UpdateDependencyService->>Pipeline: creates pipeline with dependabot-core job
-    Pipeline->>dependabot-core: runs
-    dependabot-core->>Project: updates dependency files and commits update to new branch
-    dependabot-core->>Pipeline: completes
-    Pipeline->>CreateMergeRequestService: completes and triggers
-    CreateMergeRequestService->>Project: opens merge request
-```
-
-**Alternative fork-based system**
-
-```mermaid
-sequenceDiagram
-    IngestCvsSliceService->>UpdateDependencyService: triggers
-    UpdateDependencyService->>Project Fork: creates
-    UpdateDependencyService->>Pipeline: creates pipeline in fork with dependabot-core job
     Pipeline->>dependabot-core: runs
     dependabot-core->>Project: updates dependency files and commits update to new branch
     dependabot-core->>Pipeline: completes
@@ -185,13 +170,33 @@ to achieve this, both of which utilize containers.
 
 The clear choice between the two is to create and maintain multiple images. We
 have tried the monolithic image approach in other projects, and have found this
-approach to have too many drawbacks. For one, monolithic images tend to be
+approach to have too many drawbacks[^6]. For one, monolithic images tend to be
 enormous in size. This means that they take substantially longer to build,
 compress, and upload to the container registry. In addition to that, the blast
 area of bugs in monolithic images are much higher. Instead of causing a single
 damage to a single ecosystem, a monolithic image risks causing damage to all of
 the ecosystems it contains. For these reasons, we will be going with a
 multi-image approach, where each ecosystem will have its own container image.
+
+### Configuration
+
+Every team has its own workflow preferences, so some configuration
+will be needed to make automatic dependency updates work as efficiently as
+possible for each team. Of importance, customers should be able to configure the
+following.
+
+1. Merge request creation limits should be configurable to ensure that teams do
+   not get overwhelmed.
+1. Advisory severity thresholds should be changeable so that teams can
+   prioritize vulnerabilities, and reduce merge request review noise.
+1. Update strategies should be available, so that teams can choose the types of
+   updates to perform. Some teams may prefer updating to the latest breaking
+   changes, while others may prioritize minor and patch updates that favor
+   stability.
+
+### Merge request creation
+
+_WIP_
 
 ### Dependency management insights
 
@@ -287,3 +292,6 @@ some advantages.
 
 [^5]:
     For example, Python and PyEnv are required to run `dependabot-core/python`.
+[^6]:
+    The deprecated CodeClimate solution was partially removed because of the
+    [monolithic image](https://gitlab.com/groups/gitlab-org/-/epics/8790#note_2113977621).
