@@ -720,7 +720,12 @@ For quotes that contain the Professional Services SKU [consulting block](https:/
 
 ### Waived True-Ups: Policy and Approval Requirements
 
-**Summary: Waived True-Ups require executive approvals and may negatively impact Net ARR.**
+
+**For Waived True-Ups that are less than 10 seats**
+
+Sales can bypass the True-Up approval process and directly submit a ticket to the [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) using the `L&R internal requests option` option followed by `reset max seats for QSR`. When specifying that the number of seats to be waived is less than 10, the form field `What is the link to the chatter in SFDC where this was approved?` will be automatically removed, allowing the ticket to be submitted without prior approval.
+
+**For Waived True-Ups that are 10 or greater seats, executive approval is required**
 
 1. Waived True-Ups require written approvals per the [approval matrix](https://docs.google.com/document/d/1-CH-uH_zr0qaVaV1QbmVZ1rF669DsaUeq9w-q1QiKPE/edit?ts=5d6ea430#heading=h.dccvx02huo2y). Approvals should be sought in SFDC via the [quote approval automation](/handbook/sales/field-operations/order-processing/#standard-quote-approval).
 1. After approval is obtained, Sales should create the appropriate opportunity and quote. Typically, true up waivers are required after renewal, and thus require an Add-On opportunity with an amend subscription quote. The true up SKU must be added to the same subscription that incurred the overage. On the quote, Sales should apply the appropriate true up SKU and quantity approved to be waived, at a 100% discount. After saving the quote, Sales should request internal support to create a case for Deal Desk to override the quote approval requirement.
