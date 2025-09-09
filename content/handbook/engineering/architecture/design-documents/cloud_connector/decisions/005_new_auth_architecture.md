@@ -399,7 +399,30 @@ system.
 
 ## Alternatives
 
-- We have the option to do some or none of what is proposed here, because unlike PATs, Cloud Connector tokens
+### Do nothing
+
+We have the option to do some or none of what is proposed here, because unlike PATs, Cloud Connector tokens
   are not strictly needed before a request enters Rails, only once Rails makes upstream requests.
   This allows us to remain fully operational even if New Auth would otherwise be deployed in its entirety
   and dovetail into it over time.
+
+### Cloud STS mints access tokens for self-managed
+
+Instead of using trust delegation, we could "daisy-chain" STS instances such that for self-managed customers,
+the local L2 GATE STS forward its request to the GitLab-hosted cloud STS. All customer permissions, regardless
+of whether they are SM, Dedicated or gitlab.com customers, would need to be stored in the cloud IAM_TS DBs.
+
+Since it would add significant latency for a SM customer to put a cloud service on every request path, these
+token fetches from a cloud STS would need to be cached for some time (e.g. in Redis).
+
+Benefits:
+
+- Simpler architecture, less machinery needed
+- Tokens are always issued by a GitLab controlled service, so no need to pass around keys or other credentials
+
+Drawbacks:
+
+- Cloud STS must be publicly routed so that any GitLab instance around the world can dial it
+- Cloud STS needs to handle any customer traffic, not just that of gitlab.com
+- Puts cloud service onto customer-local auth path (latency and reliability could suffer)
+- Does not support any form of self-hosted or air-gapped setup by design
