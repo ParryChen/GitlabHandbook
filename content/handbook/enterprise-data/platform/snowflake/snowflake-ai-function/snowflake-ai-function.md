@@ -335,21 +335,183 @@ Choose models based on your accuracy vs. cost requirements:
 - Consider using larger, more accurate models
 - Add examples in your prompts
 
-## Access Control Strategy -- Red Button 
+# Access Control Strategy -- Red Button 
 
 ![Red Button - Emergency Access Control](image.png)
 
-### Immediately Revoke Public Access
+## Phase 1: Complete Cortex Lockdown
+
+In exceptional circumstances, you may need to completely disable Cortex functionality. Use the following commands responsibly, usually under guidance from the Data Platform Team or legal/compliance approval.
+
+### Step 1.1: Emergency Lockdown at Account Level
+
+Execute these commands as ACCOUNTADMIN to immediately block all Cortex functionality:
 
 ```sql
--- Run this NOW as ACCOUNTADMIN
+- Switch to ACCOUNTADMIN (required for account-level changes)
 USE ROLE ACCOUNTADMIN;
 
--- Revoke Cortex access from PUBLIC
-REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_USER FROM ROLE PUBLIC;
+-- Block all models at account level (emergency shutoff)
+ALTER ACCOUNT SET CORTEX_MODELS_ALLOWLIST = 'None';
 
--- Revoke Copilot access from PUBLIC  
-REVOKE DATABASE ROLE SNOWFLAKE.COPILOT_USER FROM ROLE PUBLIC;
+-- Verify the setting
+SHOW PARAMETERS LIKE 'CORTEX_MODELS_ALLOWLIST' IN ACCOUNT;
+```
+### Step 1.2: Revoke All Database Roles from PUBLIC
+Remove Cortex access from the PUBLIC role, which affects all users by default:  
+```sql
+-- Revoke primary Cortex database roles
+REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_USER FROM ROLE PUBLIC;
+REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER FROM ROLE PUBLIC;
+REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_AGENT_USER FROM ROLE PUBLIC;
+-- Revoke imported privileges on SNOWFLAKE database
+REVOKE IMPORTED PRIVILEGES ON DATABASE SNOWFLAKE FROM ROLE PUBLIC;
+
+-- Revoke schema-level access if previously granted
+REVOKE USAGE ON SCHEMA SNOWFLAKE.CORTEX FROM ROLE PUBLIC;
+REVOKE USAGE ON SCHEMA SNOWFLAKE.MODELS FROM ROLE PUBLIC;
+```
+### Step 1.3: Revoke Model Application Roles
+Remove access to specific LLM models through application roles:
+```sql
+-- Initialize model RBAC system (required before revoking application roles)
+CALL SNOWFLAKE.MODELS.CORTEX_BASE_MODELS_REFRESH();
+
+-- Revoke all model access from PUBLIC
+REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-ALL" FROM ROLE PUBLIC;
+
+-- Revoke specific model application roles that may have been granted
+REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-LLAMA3.1-70B" FROM ROLE PUBLIC;
+REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-CLAUDE-3-5-SONNET" FROM ROLE PUBLIC;
+REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-MISTRAL-LARGE2" FROM ROLE PUBLIC;
+REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-GEMMA-7B" FROM ROLE PUBLIC;
+```
+
+### Step 1.4: Audit and Revoke from Existing Roles
+Identify and clean up any existing Cortex permissions on custom roles:
+```sql
+-- Find all roles currently with Cortex access
+SHOW GRANTS OF DATABASE ROLE SNOWFLAKE.CORTEX_USER;
+
+-- Revoke from identified roles (replace 'role_name' with actual roles found)
+REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_USER FROM ROLE data_analyst;
+REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_USER FROM ROLE data_scientist;
+REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_USER FROM ROLE Engineer;
+
+-- Check for other Cortex-related roles
+SHOW GRANTS OF DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER;
+SHOW GRANTS OF DATABASE ROLE SNOWFLAKE.CORTEX_AGENT_USER;
+
+-- Revoke as needed
+REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER FROM ROLE analytic_engineer;
+
+```
+### Step 1.5: Verification of Complete Lockdown
+Verify that all Cortex access has been removed:
+```sql
+-- Check no roles have CORTEX_USER access
+SELECT 
+    name as database_role,
+    grantee_name as granted_to_role
+FROM SNOWFLAKE.ACCOUNT_USAGE.GRANTS_TO_ROLES
+WHERE granted_on = 'DATABASE_ROLE' 
+  AND name = 'SNOWFLAKE.CORTEX_USER'
+  AND deleted_on IS NULL;
+-- Should return no rows
+
+-- Verify account-level model blocking
+SHOW PARAMETERS LIKE 'CORTEX_MODELS_ALLOWLIST' IN ACCOUNT;
+-- Should show 'None'
+
+-- Test access with a non-admin role
+USE ROLE PUBLIC;
+SELECT SNOWFLAKE.CORTEX.COMPLETE('llama3.1-8b', 'test');
+-- Should fail with permission error
+
+-- Return to ACCOUNTADMIN for next phase
+USE ROLE ACCOUNTADMIN;
+```
+
+## Phase 2: Create Controlled Access Structure
+### Step 2.1: Design Role Hierarchy
+Create a structured approach with different levels of Cortex access:
+```sql
+-- Create cortex_analyst role
+CREATE ROLE IF NOT EXISTS cortex_analyst 
+    COMMENT = 'Full cortex access including cortex_user and cortext analyst';
+```
+
+### Step 2.2: Establish Role Hierarchy
+Set up inheritance between roles to simplify management:
+```sql
+-- Create role hierarchy (higher roles inherit from lower ones)
+GRANT ROLE cortex_analyst TO ROLE sysadmin;
+GRANT ROLE cortex_analyst TO ROLE analytic_engineer;
+```
+
+## Phase 3: Selective Cortex Access Grants
+
+### Step 3.1: Enable Controlled Model Access
+
+Configure the account to allow specific models for controlled access:
+
+```sql
+-- Enable specific models (replace with your organization's approved models)
+ALTER ACCOUNT SET CORTEX_MODELS_ALLOWLIST = 
+    'llama3.1-8b,llama3.1-70b,mistral-large2,gemma-7b,snowflake-arctic';
+
+-- Verify the change
+SHOW PARAMETERS LIKE 'CORTEX_MODELS_ALLOWLIST' IN ACCOUNT;
+```
+### Step 3.2: Grant Database Roles to Tier Roles
+Assign appropriate Cortex database roles to your tiered access roles:
+```sql
+-- Basic users: Core AI functions only
+GRANT DATABASE ROLE SNOWFLAKE.CORTEX_USER TO ROLE cortex_analyst;
+GRANT DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER TO ROLE cortex_analyst;
+```
+### Step 3.3: Configure Specific Model Access 
+```sql
+-- Initialize model RBAC system (required before granting application roles)
+CALL SNOWFLAKE.MODELS.CORTEX_BASE_MODELS_REFRESH();
+
+-- Grant specific model access to the role
+GRANT APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-LLAMA3.1-70B" TO ROLE cortex_analyst;
+GRANT APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-MISTRAL-7B" TO ROLE cortex_analyst;
+GRANT APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-MIXTRAL-8X7B" TO ROLE cortex_analyst;
+
+-- All available models if not given restrive model name
+GRANT APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-ALL" TO ROLE cortex_analyst;
+```
+
+### Step 3.4: Grant Additional Database and Schema Access
+Provide necessary database and schema privileges:
+```sql
+-- Grant imported privileges on SNOWFLAKE database
+GRANT IMPORTED PRIVILEGES ON DATABASE SNOWFLAKE TO ROLE cortex_analyst;
+
+-- Grant schema usage (inherited by higher roles)
+GRANT USAGE ON SCHEMA SNOWFLAKE.CORTEX TO ROLE cortex_analyst;
+GRANT USAGE ON SCHEMA SNOWFLAKE.MODELS TO ROLE cortex_analyst;
+```
+## Phase 4: User role Assignment 
+### Step 4.1: Assign Users to Appropriate Roles
+Grant the tiered roles to specific users based on their needs:
+```sql
+-- Business analysts - basic summarization and analysis
+GRANT ROLE cortex_analyst TO ROLE VPRAKASH;
+```
+
+### Step 4.3: Test Access Controls
+Verify that the access controls work as expected:
+```sql
+-- Test basic user access (should work with limited models)
+USE ROLE VPRAKASH;
+SELECT SNOWFLAKE.CORTEX.COMPLETE('llama3.1-8b', 'Hello, world!');
+-- Should succeed
+
+SELECT SNOWFLAKE.CORTEX.COMPLETE('deepseek-r1', 'Hello, world!');
+-- Should fail - model not allowed for this role
 ```
 
 ### Getting Help
