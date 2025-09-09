@@ -35,7 +35,7 @@ to send notifications and alerts based on conditions you define. Some example us
 
 - Notification when a new ticket is submitted by specific customers.
 - Alerts when a customer uses profanity in a ticket assigned to one of your direct reports.
-- Alert for tickets where the customer has responded and we have taken no action after 5 days ()
+- Alert for tickets where the customer has responded and we have taken no action after 5 days
 
 <details>
   <summary markdown="span">Stale NRT alert configuration</summary>
