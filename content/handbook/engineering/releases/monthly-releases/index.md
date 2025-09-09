@@ -167,7 +167,6 @@ For more detailed information:
 
 * Use the [available tooling](#how-can-i-determine-if-my-merge-request-will-make-it-into-the-monthly-release) to verify the status of a merge request with respect to the monthly release.
 * See [self-managed release timelines](#timelines).
-* Refer to [status of a merge request with respect to the monthly release](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/deploy/auto-deploy.md#status-of-a-merged-mr-with-respect-to-monthly-releases) documentation.
 
 ### How can I get a high severity bug fix released?
 
