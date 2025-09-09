@@ -372,8 +372,20 @@ can reach out to CDot or other GitLab-hosted online services.
 
 ## Iterations
 
-TODO
+Today we carry all customer entitlements in the IJWT rather than CloudCreds. However, since both are JOSE
+constructs, a natural progression path opens up:
+
+- Instead of creating CloudCreds, continue issuing IJWTs via CDot
+- Instead of storing CloudCreds in IAM_TS, store IJWTs
+- Instead of minting new user-scoped tokens in STS, load IJWT from IAM_TS instead
+- Inject IJWT into request path before request hits Rails
+
+This allows us to put all required architectural pieces into place without reworking the entire permissioning
+system.
 
 ## Alternatives
 
-TODO
+- We have the option to do some or none of what is proposed here, because unlike PATs, Cloud Connector tokens
+  are not strictly needed before a request enters Rails, only once Rails makes upstream requests.
+  This allows us to remain fully operational even if New Auth would otherwise be deployed in its entirety
+  and dovetail into it over time.
