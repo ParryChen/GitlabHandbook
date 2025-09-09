@@ -31,9 +31,9 @@ Rework Cloud Connector's architecture to align with New Auth, with the following
 - Centralize token issuing logic that is currently spread across GitLab Rails (multi-tenant IJWTs), the [Customers Portal](https://customers.gitlab.com) (CDot, single-tenant IJWTs) and the AI Gateway (UJWTs) into the Secure Token Service (STS), i.e. into the GitLab
   Adaptive Trust Environment (GATE)
 - Centralize entitlement authority in CDot as the SSoT for both single- and multi-tenant use cases
-- Replace entitlement and trust delegation through powerful IJWT access tokens with weaker, locally minted user tokens
-  and move trust delegation to a new cloud credentials ("CloudCreds") data structure distributed to customers
-- Synchronize CDot-issued CloudCreds to [IAM_TS RPC service](https://gitlab.com/gitlab-org/architecture/auth-architecture/design-doc/-/blob/main/proposals/003-iam-ts-service.md) and its underlying database, where it is accessible to GATE services
+- Replace entitlement and trust delegation through powerful IJWT access tokens by distributing two new credentials to customers:
+  - A private key customers can use to create user tokens for accessing CC backends in their local L2 GATE
+  - A cloud credentials ("CloudCreds") data structure that is used to validate these tokens in CC backends
 
 We think this aligns well with a number of [stated requirements](https://gitlab.com/gitlab-org/architecture/auth-architecture/design-doc/-/tree/main/requirements):
 
@@ -112,12 +112,20 @@ to sign tokens for use with CC backends using their own private key, while Cloud
 backends can validate these tokens by first validating the corresponding CloudCreds, then using the
 enclosed certificate (now proven valid) to validate the token itself.
 
-CloudCreds are emphemeral. While they originate from CDot and may be stored or cached in other systems,
-CDot itself does not store CloudCreds itself.
+#### Storage and life-cycle
+
+JWKs and CloudCreds are emphemeral. While they originate from CDot and may be stored or cached in other systems,
+CDot itself does not store them itself.
 Because their utility expires along with the embedded certificate (after which no more tokens can be validated
 with this certificate), new keys and CloudCreds need to be requested from CDot regularly.
 
+Keys and CloudCreds are sent to the L2 cell-local [IAM_TS RPC service](https://gitlab.com/gitlab-org/architecture/auth-architecture/design-doc/-/blob/main/proposals/003-iam-ts-service.md) and its underlying database, where they are accessible to other GATE services.
 Customer keys and CloudCreds will be scoped (and linked) to an Organization.
+
+Both data structure are not needed in GATE levels other than L2, because they only used by STS to create Cloud Connector tokens,
+which requires full access to detailed cloud entitlement storage. An exception could be if attestation delegation is used
+to [distribute CloudCreds](#jws-distribution), in which case they should replicate to L1 and L0 Spanner as they need to be highly available
+for token validation in CC backends.
 
 #### Example
 
