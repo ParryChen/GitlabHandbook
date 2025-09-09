@@ -70,7 +70,7 @@ We think this aligns well with a number of [stated requirements](https://gitlab.
 
 **New in this proposal:**
 
-- Cloud Credentials (CloudCreds): A set of credentials encoded as a JSON Web Signature (see [Cloud Creds data structure](#cloudcreds-data-structure)), used to establish trust between self-managed customers and GitLab cloud services
+- Cloud Credentials (CloudCreds): A collection of entitlement and validation data, encoded as a JSON Web Signature (see [Cloud Creds data structure](#cloudcreds-data-structure)). Used to establish trust between self-managed customers and GitLab cloud services.
 
 ### Design criteria
 
@@ -97,12 +97,14 @@ We think this aligns well with a number of [stated requirements](https://gitlab.
 
 ### CloudCreds data structure
 
-Cloud Connector credentials (CloudCreds) are a [JSON Web Signature (JWS)](https://datatracker.ietf.org/doc/html/rfc7515) consisting of:
+Instead of issuing IJWTs, which contain the set of all cloud entitlements a customer may have, we will instead issue two separate
+credentials to customers:
 
-- A private key in [JWK encoding](https://datatracker.ietf.org/doc/html/rfc7517), which can be used by any STS instance around the world to mint Cloud Connector tokens
-- A short-lived certificate for this key, signed with the GitLab-held root key
-- A set of cloud entitlements, describing what a customer may access in GitLab cloud infrastructure
-- A cryptographic signature, created using the GitLab-held root key
+- A private customer key in [JWK encoding](https://datatracker.ietf.org/doc/html/rfc7517), which can be used by any STS instance around the world to mint Cloud Connector tokens
+- CloudCreds, a [JSON Web Signature (JWS)](https://datatracker.ietf.org/doc/html/rfc7515) containing:
+  - A short-lived certificate for the private customer key, signed with the GitLab-held root key
+  - A set of cloud entitlements, describing what a customer may access in GitLab cloud infrastructure
+  - A cryptographic signature, created using the GitLab-held root key
 
 CloudCreds are the primary vehicle by which we can delegate trust to self-managed customers who make
 requests into GitLab cloud infrastructure. In a nutshell, customer-local STS instances will be able
@@ -113,13 +115,28 @@ enclosed certificate (now proven valid) to validate the token itself.
 CloudCreds are emphemeral. While they originate from CDot and may be stored or cached in other systems,
 CDot itself does not store CloudCreds itself.
 Because their utility expires along with the embedded certificate (after which no more tokens can be validated
-with this certificate), new CloudCreds need to be requested from CDot regularly.
+with this certificate), new keys and CloudCreds need to be requested from CDot regularly.
 
-CloudCreds will be scoped (and linked) to an Organization.
-
-Because CloudCreds include a private key, they must be stored and transmitted securly.
+Customer keys and CloudCreds will be scoped (and linked) to an Organization.
 
 #### Example
+
+**Private key example:***
+
+```json
+{
+  "kid": "(unique customer key ID)",
+  "kty": "RSA",
+  "n": "skXBc8oG...",
+  "e": "AQAB",
+  "d": "SKMReqtTa...",
+  "p": "6DrXCjo...",
+  "q": "xIUPs3Qs...",
+  "dp": "tQepOj_KgTeW...",
+  "dq": "i-QcdSYx4f...",
+  "qi": "1_coWkify3c0..."
+}
+```
 
 Because CloudCreds are a JWS, they consist of:
 
@@ -133,19 +150,8 @@ Because CloudCreds are a JWS, they consist of:
 {
   "iss": "https://customers.gitlab.com",
   "exp": 1300819380,
-  "pkey": {
-    "kty": "RSA",
-    "n": "skXBc8oG...",
-    "e": "AQAB",
-    "d": "SKMReqtTa...",
-    "p": "6DrXCjo...",
-    "q": "xIUPs3Qs...",
-    "dp": "tQepOj_KgTeW...",
-    "dq": "i-QcdSYx4f...",
-    "qi": "1_coWkify3c0...",
-    "kid": "(unique key ID)"
-  },
-  "x5c": [
+  "pkey_kid": "(unique customer key ID)",
+  "pkey_x5c": [
     "a54sdUGkhd..."
   ],
   "entitlements": {
@@ -156,8 +162,8 @@ Because CloudCreds are a JWS, they consist of:
 
 - `iss`: The JWS issuer
 - `exp`: Expiration UNIX time (e.g. `now + 3 days`)
-- `pkey`: Private key encoded as JWK, which the customer will use to sign tokens
-- `x5c`: Base64-encoded X.509 DER certificate for `pkey`
+- `pkey_kid`: Must match the `kid` value of the customer's private JWK
+- `pkey_x5c`: Base64-encoded X.509 DER certificate for the key identified by `pkey_kid`
   - Signed with the GitLab-held private root key
   - Expires at `exp`
 - `entitlements`: Cloud entitlements for this tenant or customer. Structure is TBD, but they might
@@ -188,10 +194,10 @@ This flow triggers when a customer buys a new subscription or refreshes their ac
 3. CDot:
    1. Loads the long-lived, GitLab-owned private root key
    2. Verifies customer license and subscriptions
-   3. _Creates new CloudCreds, includes them in response_
+   3. _Creates new JWK + CloudCreds, includes them in response_
 4. Rails/Sidekiq:
-   1. _Sends Update Notification with CloudCreds to IAM_TS Update API_
-   2. _IAM_TS stores CloudCreds in local `pg_iam` DB as blob_
+   1. _Sends Update Notification with JWK + CloudCreds to IAM-TS Update API_
+   2. _IAM-TS stores JWK + CloudCreds in local `pg_iam` DB as encrypted blob_
 
 ```mermaid
 sequenceDiagram
@@ -215,12 +221,12 @@ sequenceDiagram
     CDot->>CDotDB: 3b. Verify customer license<br/>and subscriptions
     CDotDB-->>CDot: License verification result
 
-    Note over CDot: 3c. Create new CloudCreds
-    CDot-->>Rails: Response with CloudCreds
+    Note over CDot: 3c. Create new JWK + CloudCreds
+    CDot-->>Rails: Response with JWK + CloudCreds
 
     %% Step 4: Rails sends to IAM_TS
-    Rails->>IAMTS: 4a. Update Notification<br/>with CloudCreds
-    IAMTS->>IAMDB: 4b. Store CloudCreds as blob
+    Rails->>IAMTS: 4a. Update Notification<br/>with JWK + CloudCreds
+    IAMTS->>IAMDB: 4b. Store JWK + CloudCreds as encrypted blob
     IAMDB-->>IAMTS: Storage confirmation
     IAMTS-->>Rails: Update confirmation
 ```
@@ -232,7 +238,7 @@ sequenceDiagram
    1. A URT representing the GitLab Rails session entitlements (not part of this proposal)
    2. _A JWT for use with the AI gateway specifically_
 3. STS/PDP:
-   1. _Fetches CloudCreds via IAM_TS Lookup API_
+   1. _Fetches JWK + CloudCreds via IAM-TS Lookup API_
    2. _Decodes customer JWK into RSA private key_
    3. _Decodes entitlements superset from JWS_
    4. _Creates new downscoped JWT for AIGW access, signed with customer JWK_
