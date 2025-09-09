@@ -95,8 +95,7 @@ In the runup to the [release date](/handbook/engineering/releases/), release man
 what commit will make it into the release. Such notifications
 are shared in Slack [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel and will look something like this (format is defined in the [release-tools monthly template](https://gitlab.com/gitlab-org/release-tools/-/blob/master/templates/monthly.md.erb)):
 
-> :mega:  This is the most recent commit running on GitLab.com and this is guaranteed to be released on the 18th.
-https://gitlab.com/gitlab-org/security/gitlab/-/commits/<SHA>.
+> :mega: The stable branch has been created and the release candidate is tagged. Barring any show-stopping issues, this is the final commit to be released on the 21st https://gitlab.com/gitlab-org/security/gitlab/-/commits/18-3-stable-ee
 
 The last commit to make it into the release will have a message similar to this:
 
