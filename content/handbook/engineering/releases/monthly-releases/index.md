@@ -92,7 +92,7 @@ The metrics used to display this information are updated automatically throughou
 #### Slack announcements on #releases channel
 
 In the runup to the [release date](/handbook/engineering/releases/), release managers will also start announcing
-what commit will at the very least make it into the release. Such notifications
+what commit will make it into the release. Such notifications
 are shared in Slack [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel and will look something like this (format is defined in the [release-tools monthly template](https://gitlab.com/gitlab-org/release-tools/-/blob/master/templates/monthly.md.erb)):
 
 > :mega:  This is the most recent commit running on GitLab.com and this is guaranteed to be released on the 18th.
