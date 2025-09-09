@@ -1,8 +1,11 @@
 ---
 title: "Cloud Connector architecture"
+owning-stage: "~devops::software supply chain security"
+toc_hide: true
 ---
 
-This page covers the general architecture of Cloud Connector in its most recent state. It is meant to be read as a supplemental resource to the main [developer documentation](https://gitlab.com/gitlab-org/gitlab/-/blob/master/doc/development/cloud_connector/_index.md).
+This page covers the general architecture of Cloud Connector in its most recent state.
+Past and future incremental changes are documented as [ADRs](_index.md#decisions).
 
 ## Terms
 

@@ -4,11 +4,12 @@ title: "Cloud Connector"
 
 ## Summary
 
-The ownership of Cloud Connector is split between SCSS: Authentication and Fulfillment teams.
+Originally, Cloud Connector was created and owned by a team of the same name, which has now split into new groups:
+
+- SSCS:Authentication [team](../../../../engineering/development/sec/software-supply-chain-security/authentication.md)
+- Fulfillment [team](../../../../engineering/development/fulfillment/_index.md)
+
 Please refer to the dedicated directories to track ADRs for each area:
 
-- [SCSS Authentication](authentication/_index.md)
-- [Fulfillment](fulfillment/_index.md)
-
-Originally, Cloud Connector was created and owned by the dedicated eponymous team.
-ADRs created during that period are preserved in the `/archived` [folder](archived/_index.md).
+- SCSS Authentication [directory](authentication/_index.md): covers Cloud Connector authentication: issuing and clearing the token, OIDC discovery.
+- Fulfillment [directory](fulfillment/_index.md): covers Unit Primitives catalog and how it is synced, related permission checks and interfaces.
