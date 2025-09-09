@@ -35,12 +35,12 @@ to send notifications and alerts based on conditions you define. Some example us
 
 - Notification when a new ticket is submitted by specific customers.
 - Alerts when a customer uses profanity in a ticket assigned to one of your direct reports.
-- Alert for tickets where the customer has responded and we have taken no action after 7 days ()
+- Alert for tickets where the customer has responded and we have taken no action after 5 days ()
 
 <details>
   <summary markdown="span">Stale NRT alert configuration</summary>
 
-A "stale NRT" alert can be configured for any tickets where the customer has responded, 7 days have passed and we have not responded to them.
+A "stale NRT" alert can be configured for any tickets where the customer has responded, 5 days have passed and we have not responded to them.
 
 NOTE: The following instructions assume you have already set up appropriate virtual teams of Support Engineers in SupportLogic.
 
@@ -53,7 +53,7 @@ To set up this alert:
 1. Leave the Trigger configuration set to `all` conditions
 1. Click on the Support Engineer Alert Condition on the right hand side panel and find your virtual team, or the virtual team you want to monitor. Click on that team and it will be added as condition 1
 1. Click the Last Ticket Activity Alert Condition on the right hand side panel and select Inbound
-1. Populate the `and was __ hours ago` section with 168 (this is 7 days)
+1. Populate the `and was __ hours ago` section with 120 (this is 5 days)
 1. Drag that condition into the box for the 2nd trigger condition
 1. In Notification Method - we only have the ability to alert using email, so select Send alerts to me via Email
 1. You can add additional recipients if desired
