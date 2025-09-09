@@ -18,14 +18,33 @@ We [found](https://gitlab.com/gitlab-org/gitlab/-/issues/545931) that Cloud Conn
   - Reduce token issuer systems from 3 to 1
   - Reduce architectural drift between single- and multi-tenant setups
 
+**NOTE:** The majority of this ADR is written with self-managed customers in mind, as Cloud Connector's primary purpose
+is to broker trust between systems in GitLab-external trust boundaries and GitLab's own trust boundary. We treat gitlab.com
+as a special case of this architecture, for which we may decide to add shortcuts to improve performance and therefore UX
+in our multi-tenant env.
+
 ## Decision
 
 Rework Cloud Connector's architecture to align with New Auth, with the following key changes:
 
-- Collapse the 2 existing tokens types (IJWTs, UJWTs) into a single user-scoped token
-- Centralize token issuing logic from GitLab Rails (multi-tenant IJWTs), CDot (single-tenant IJWTs) and cloud backends (UJWTs) into STS (Secure Token Service)
-- Centralize entitlement authority in CDot as the SSoT (for both single- and multi-tenant use cases)
-- Synchronize CDot-issued credentials to IAM_TS RPC service and its underlying database
+- Collapse the two existing tokens types (IJWTs, UJWTs) into a single user-scoped token
+- Centralize token issuing logic that is currently spread across GitLab Rails (multi-tenant IJWTs), the [Customers Portal](https://customers.gitlab.com) (CDot, single-tenant IJWTs) and the AI Gateway (UJWTs) into the Secure Token Service (STS), i.e. into the GitLab
+  Adaptive Trust Environment (GATE)
+- Centralize entitlement authority in CDot as the SSoT for both single- and multi-tenant use cases
+- Replace entitlement and trust delegation through powerful IJWT access tokens with weaker, locally minted user tokens
+  and move trust delegation to a new cloud credentials ("CloudCreds") data structure distributed to customers
+- Synchronize CDot-issued CloudCreds to [IAM_TS RPC service](https://gitlab.com/gitlab-org/architecture/auth-architecture/design-doc/-/blob/main/proposals/003-iam-ts-service.md) and its underlying database, where it is accessible to GATE services
+
+We think this aligns well with a number of [stated requirements](https://gitlab.com/gitlab-org/architecture/auth-architecture/design-doc/-/tree/main/requirements):
+
+| Requirements                                                                                                                                                                                                                  | Consequences                                                                                                                                                                                       |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **AR2-EV-5:** Reduce complexity associated with making all authentication and authorization decisions inside GitLab monolith. <br><br>**AR3-IS-2:** Allow making selected authorization decisions outside of GitLab monolith. | Move business logic and database queries for permission checks from Rails monolith to STS/PDP.<br><br>Rails instead maps the final permissions to the session context.                             |
+| **AR3-IS-3:** Support direct, pre-authenticated and pre-authorized, access to satellite services, without the need of going through GitLab monolith.<br><br>                                                                  | Migrate from UJWTs to a single generalized token that can be used both for proxied and Direct Access.                                                                                              |
+| **AR3-IS-1:** Pre-authenticate incoming requests outside of GitLab monolith.<br><br>**AR5-ZT-1:** Move GitLab runtime architecture to a ZeroTrust model.                                                                      | Multi-layered auth with down-scoping as request progresses upstream.<br><br>Progress from instance/namespace scope to per-user scope.                                                              |
+| **AR5-ZT-2:** Prevent lateral access via exfiltrated tokens.<br><br>**AR5-ZT-3:** Preauthenticate, preauthorize and sign a request before it reaches the deployment unit.                                                     | _Not part of this ADR. We could leverage DPoP instead to render leaked tokens unusable._                                                                                                           |
+| **AR5-ZT-5:** Restrict and eventually remove usage of wide tokens (PAT / user cookie equivalent) from internal processing.                                                                                                    | Remove IJWTs. Use only user-scoped tokens.                                                                                                                                                         |
+| **AR6-AS-1:** Application developers get “security by default”.                                                                                                                                                               | Remove necessity to call into Cloud Connector Ruby APIs at all the right places.<br><br>All permissions will be encoded into both session context as well as a token for making upstream requests. |
 
 ## Proposal
 
@@ -37,24 +56,25 @@ Rework Cloud Connector's architecture to align with New Auth, with the following
 - RSA PKey: GitLab-held private key (root key) used to sign credentials used for accessing GitLab cloud services
 - JWK: JSON Web Key, a JSON-based representation of these RSA keys
 - JWT: JSON Web Token, a JSON-based representation of an access or identity token
-- IJWT: Cloud Connector specific instance-scoped JWT (where instance means customer)
+- IJWT: Cloud Connector specific instance-scoped JWT (where instance means tenant/customer) for proxied backend access
 - UJWT: Cloud Connector specific user-scoped JWT (obtained from CC backend by narrowing down a given IJWT)
+- Direct Access: Ability for clients to directly access CC backend resources like AI gateway endpoints with a UJWT
 
 **Borrowed from New Auth proposal:**
 
 - URT: Uniform Request Token holding end-user entitlements
-- STS: Mints tokens before a request passes into Rails, where it expands into session context
+- STS: Secure Token Service, mints tokens before a request passes into Rails, where it expands into session context
 - PDP: Holds and executes logic as it relates to granting user entitlements encoded in a token
 - IAM_TS: Query and update IAM data, including Cloud Connector entitlements and customer keys
 
 **New in this proposal:**
 
-- Cloud Credentials (CloudCreds): A set of credentials encoded as a JWS (see [Cloud Creds data structure](#cloudcreds-data-structure))
+- Cloud Credentials (CloudCreds): A set of credentials encoded as a JSON Web Signature (see [Cloud Creds data structure](#cloudcreds-data-structure)), used to establish trust between self-managed customers and GitLab cloud services
 
 ### Design criteria
 
 - **Cloud entitlement front-loading.** All cloud entitlements should be readily accessible in the Rails user session, not just right before making requests upstream.
-  - Streamlines permission frameworks (Cloud Connector vs Declarative Policy)
+  - Streamlines permission access ([Unit Primitives](https://docs.gitlab.com/development/cloud_connector/configuration/) vs [Declarative Policy](https://docs.gitlab.com/development/policies/))
   - Simplifies business logic and improves developer ergonomics in Rails monolith
   - Reduces likelihood for security holes
 - **Only user-scoped access tokens.** A token entering a CC backend service will always be tied to an end-user, not an instance or namespace. There will be only one kind of Cloud Connector token.
@@ -66,17 +86,18 @@ Rework Cloud Connector's architecture to align with New Auth, with the following
 - **Minimize drift between single- and multi-tenant setups.** In all cases, entitlements are issued and signed by CDot, and tokens are always minted in the same service component (the STS).
   - Reduces maintenance overhead as a result of two separate Ruby implementations and key holders
   - Cloud backends only need to discover keys held by CDot
-- **Minimize need for company-wide managed secret keys.** Only CDot will hold a root key to verify CloudCreds.
+- **Reduce number of secret keys in online systems.** Only CDot will hold a root key to sign CloudCreds.
+  Optionally, the cloud STS holds the same key to streamline gitlab.com token verification.
   - Reduces maintenance overhead and security risks arising from holding more than one GitLab-managed key
 - **No new components or infrastructure.** Build purely on systems already proposed with New Auth.
   - Minimizes system complexity and maintenance
 
 ### CloudCreds data structure
 
-Cloud Connector credentials (CloudCreds) are a [JWS](https://datatracker.ietf.org/doc/html/rfc7515) consisting of:
+Cloud Connector credentials (CloudCreds) are a [JSON Web Signature (JWS)](https://datatracker.ietf.org/doc/html/rfc7515) consisting of:
 
-- A private key in JWK encoding, which can be used by any STS instance around the world to mint Cloud Connector tokens
-- A short-lived (3 days) certificate for this key, signed with the GitLab-held root key
+- A private key in [JWK encoding](https://datatracker.ietf.org/doc/html/rfc7517), which can be used by any STS instance around the world to mint Cloud Connector tokens
+- A short-lived certificate for this key, signed with the GitLab-held root key
 - A set of cloud entitlements, describing what a customer may access in GitLab cloud infrastructure
 - A cryptographic signature, created using the GitLab-held root key
 
@@ -93,11 +114,15 @@ with this certificate), new CloudCreds need to be requested from CDot regularly.
 
 CloudCreds will be scoped (and linked) to an Organization.
 
-Because CloudCreds are a JWS, they will consist of:
+Because CloudCreds include a private key, they must be stored and transmitted securly.
 
-- A JOSE header
-- A JWS Payload
-- A JWS Signature
+#### Example
+
+Because CloudCreds are a JWS, they consist of:
+
+- A JOSE header, describing how the JWS is cryptographically signed
+- A JWS Payload, holding data relevant to applications
+- A JWS Signature, which receivers must validate to assert tamper-free data
 
 **Payload example:**
 
@@ -127,7 +152,7 @@ Because CloudCreds are a JWS, they will consist of:
 ```
 
 - `iss`: The JWS issuer
-- `exp`: Expiration UNIX time
+- `exp`: Expiration UNIX time (e.g. `now + 3 days`)
 - `pkey`: Private key encoded as JWK, which the customer will use to sign tokens
 - `x5c`: Base64-encoded X.509 DER certificate for `pkey`
   - Signed with the GitLab-held private root key
@@ -139,8 +164,8 @@ Because CloudCreds are a JWS, they will consist of:
 
 At a high level, there are two data flows:
 
-1. An asynchronous (out-of-band) flow, to distribute Cloud Connector credentials.
-2. A synchronous (in-band) flow, to mint and validate Cloud Connector credentials.
+1. An asynchronous (out-of-band) flow, to distribute CloudCreds.
+2. A synchronous (in-band) flow, to mint and validate CloudCreds.
 
 We will use the AI gateway as a representative example for any CC backend.
 
@@ -153,46 +178,131 @@ Legend:
 
 This flow triggers when a customer buys a new subscription or refreshes their access credentials.
 
-1. Customer purchases subscription on `customers.gitlab.com` (CDot)
+1. Customer purchases subscription on `customers.gitlab.com` (CDot), stored in the local PG database
+2. Rails/Sidekiq:
+   1. Initiates access data sync from CDot on regular schedule
+   2. Makes `cloudConnectorAccess` GraphQL query to CDot over HTTPS with the license key attached
 2. CDot:
    1. Loads the long-lived, GitLab-owned private root key
-   2. _Creates new customer CloudCreds_
-   3. On multi-tenant GitLab: Performs callback to Rails with subscription data _including CloudCreds_
-   4. On single-tenant GitLab: GitLab instance syncs subscription data from CDot on regular schedule
-      _including CloudCreds_
-3. Rails:
-   1. _Sends Update Notification with credentials to IAM_TS Update API_
-   2. _IAM_TS stores credentials in local `pg_iam` DB_
+   2. Verifies customer license and subscriptions
+   3. _Creates new CloudCreds, includes them in response_
+3. Rails/Sidekiq:
+   1. _Sends Update Notification with CloudCreds to IAM_TS Update API_
+   2. _IAM_TS stores CloudCreds in local `pg_iam` DB as blob_
+
+```mermaid
+sequenceDiagram
+    participant Customer
+    participant CDot
+    participant CDotDB as PG (CDot)
+    participant Rails as Rails/Sidekiq
+    participant IAMTS as IAM_TS
+    participant IAMDB as pg_iam Database
+
+    %% Step 1: Customer purchases subscription
+    Customer->>CDot: 1. Purchase subscription
+    CDot->>CDotDB: Store subscription data
+
+    %% Step 2a & 2b: Sidekiq initiates sync and Rails queries CDot
+    Note over Rails: Regular schedule triggers<br/>Sidekiq job
+    Rails->>CDot: 2. cloudConnectorAccess GraphQL query<br/>(HTTPS + license key)
+
+    %% Step 3: CDot processing
+    Note over CDot: 3a. Load long-lived GitLab-owned<br/>private root key
+    CDot->>CDotDB: 3b. Verify customer license<br/>and subscriptions
+    CDotDB-->>CDot: License verification result
+
+    Note over CDot: 3c. Create new CloudCreds
+    CDot-->>Rails: Response with CloudCreds
+
+    %% Step 4: Rails sends to IAM_TS
+    Rails->>IAMTS: 4a. Update Notification<br/>with CloudCreds
+    IAMTS->>IAMDB: 4b. Store CloudCreds as blob
+    IAMDB-->>IAMTS: Storage confirmation
+    IAMTS-->>Rails: Update confirmation
+```
 
 #### In-band: End-user makes Duo request
 
 1. Client requests `/api/v4/code_suggestions/completions` with PAT
-2. _L7 Envoy performs pre-auth step with STS and swaps PAT for two tokens:_
+2. _Envoy performs pre-auth step with STS and swaps PAT for two tokens:_
    1. A URT representing the GitLab Rails session entitlements (not part of this proposal)
    2. _A JWT for use with the AI gateway specifically_
-3. STS:
+3. STS/PDP:
    1. _Fetches CloudCreds via IAM_TS Lookup API_
    2. _Decodes customer JWK into RSA private key_
    3. _Decodes entitlements superset from JWS_
    4. _Creates new downscoped JWT for AIGW access, signed with customer JWK_
 4. Envoy injects tokens into request, then forwards it to Rails
-5. Rails receives `/api/v4/code_suggestions/completions`
-6. Entitlements from tokens are decoded into GitLab session context
-   - _Cloud Connector JWT must also remain intact in the session_
-7. Duo business logic runs, acting on entitlements, collecting context etc.
-8. Business logic prepares request to AI gateway, attaches CC JWT
-9. AI gateway verifies and decodes access token
-   1. (async) Obtain public key for GitLab root key from CDot via OIDC key discovery
-   2. _Obtain the JWS for this customer (see [JWS distribution](#jws-distribution))_
-   3. _Validate signature of the JWS with key from step 1_
-   4. _Validate the JWT with the pub key held in the certificate embedded in the JWS_
-   5. Verify that entitlements granted in JWS are a superset of entitlements requested in the token
-10. AI gateway performs requested operation and returns response
+5. Rails:
+   1. Handles `/api/v4/code_suggestions/completions`
+   2. _Decodes entitlements from tokens into GitLab session context
+      (Cloud Connector JWT must also remain intact in the session)_
+   3. Duo business logic runs, acting on entitlements, collecting context etc.
+   4. Business logic prepares request to AI gateway, attaches CC JWT
+6. AI gateway:
+   1. (async) Obtains public key for GitLab root key from CDot via OIDC key discovery
+   2. _Obtains the JWS for this customer (see [JWS distribution](#jws-distribution))_
+   3. _Validates signature of the JWS with key from step 1_
+   4. _Validates the JWT with the pub key held in the certificate embedded in the JWS_
+   5. Verifies that entitlements granted in JWS are a superset of entitlements requested in the token
+   6. Performs requested operation and returns response
 
 A notable property of this approach is that a Cloud Connector JWT can be at most as powerful
 as the total entitlement set encoded in the CloudCreds JWS.
 
-TODO: flow chart
+```mermaid
+sequenceDiagram
+    participant Client
+    participant Envoy
+    participant STS as STS/PDP
+    participant IAMTS as IAM_TS
+    participant Rails
+    participant AIGW as AI Gateway
+    participant CDot
+
+    %% Step 1: Client request
+    Client->>Envoy: 1. GET /api/v4/code_suggestions/completions<br/>(with PAT)
+
+    %% Step 2: Envoy pre-auth with STS
+    Note over Envoy: 2. Pre-auth step with STS<br/>swaps PAT for tokens
+    Envoy->>STS: Token exchange request (PAT)
+
+    %% Step 3: STS/PDP processing
+    STS->>IAMTS: 3a. Fetch CloudCreds via Lookup API
+    IAMTS-->>STS: CloudCreds response
+
+    Note over STS: 3b. Decode customer JWK<br/>into RSA private key
+    Note over STS: 3c. Decode entitlements superset<br/>from JWS
+    Note over STS: 3d. Create downscoped JWT for AIGW<br/>signed with customer JWK
+
+    STS-->>Envoy: URT + JWT tokens
+
+    %% Step 4: Envoy forwards to Rails
+    Envoy->>Rails: 4. Forward request with injected tokens
+
+    %% Step 5: Rails processing
+    Note over Rails: 5a. Handle /api/v4/code_suggestions/<br/>completions endpoint
+    Note over Rails: 5b. Decode entitlements from tokens<br/>into GitLab session context<br/>(CC JWT remains intact)
+    Note over Rails: 5c. Duo business logic runs<br/>on entitlements, collect context
+    Rails->>AIGW: 5d. AI gateway request<br/>with CC JWT attached
+
+    %% Step 6: AI Gateway processing
+    par AI Gateway Validation
+        AIGW->>CDot: 6a. (async) Obtain public key<br/>via OIDC key discovery
+        CDot-->>AIGW: GitLab root public key
+    and
+        Note over AIGW: 6b. Obtain JWS for customer
+        Note over AIGW: 6c. Validate JWS signature<br/>with root key
+        Note over AIGW: 6d. Validate JWT with pub key<br/>from JWS certificate
+        Note over AIGW: 6e. Verify entitlements superset<br/>vs requested entitlements
+    end
+
+    Note over AIGW: 6f. Perform requested operation
+    AIGW-->>Rails: AI response
+    Rails-->>Envoy: API response
+    Envoy-->>Client: Final response
+```
 
 #### JWS distribution
 
