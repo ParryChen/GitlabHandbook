@@ -74,7 +74,7 @@ Don't add a h1 headline. It'll be added automatically from the title front matte
 For long pages, consider creating a table of contents.
 -->
 
-> [!note] Terminology note
+> **Terminology note**
 >
 > Encrypting specific values inside a database can be called "row encryption," "column encryption," "field encryption," "value encryption," or other terms which are _nearly_, if not perfectly, synonymous. This document will refer to this technology as "intra-database encryption."
 
