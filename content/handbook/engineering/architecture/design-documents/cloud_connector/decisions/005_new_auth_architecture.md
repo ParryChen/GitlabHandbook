@@ -366,10 +366,10 @@ We suggest the following changes be made to the above approach when deploying Ra
 - **Use single private key.** Because the STS and CDot run in the same trust boundary on gitlab.com,
   we do not strictly need to issue an additional JWK to sign access tokens.
   Instead, we can deploy the STS and CDot with the same root key, and sign both the JWS and JWTs with the same key.
-  This would allow us to omit the `pkey` and `x5c` elements from CloudCreds, allowing for a leaner
+  This would allow us to omit the `pkey_x5c` element from CloudCreds, allowing for a leaner
   data structure, which could improve performance if it were to be transmitted as nested attestation. Both CloudCreds and tokens
   can then be validated with the public key obtained from a CDot OIDC discovery request. We can signal which key was
-  used by including a `kid` parameter in the JWT and JWS structures.
+  used with the `pkey_kid` parameter in the JWS payload.
 
 ### Self-hosted and air-gapped environments
 
@@ -381,7 +381,7 @@ can reach out to CDot or other GitLab-hosted online services.
   The approach is overall TBD and be fleshed out in a future ADR.
 - **Custom private key.** Allow customers to configure their own private root key when deploying the STS.
   When minting tokens, this key is used to sign tokens, and its public key will be embedded in the token
-  as an `x5c` claim (see [self-contained JSON Web Tokens](https://curity.io/resources/learn/self-contained-jwts/)).
+  as an `pkey_x5c` claim (see [self-contained JSON Web Tokens](https://curity.io/resources/learn/self-contained-jwts/)).
   This is necessary because OIDC Discovery is only supported with CDot under this proposal.
 
 ## Iterations
