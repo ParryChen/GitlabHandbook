@@ -30,7 +30,7 @@ We rely on a combination of self and [AI triage](https://gitlab.com/gitlab-org/q
   - If ~"severity::1" or ~"severity::2": mention the PM/EM from the [group](#group-labels)
 - Assign a [group label](#group-labels).
   - If there is no suitable group label: assign a [stage ("devops") label](https://docs.gitlab.com/ee/development/labels/index.html#stage-labels).
-  - Assign a [`~"backlog::prospective label"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) if the issue is planned for resolution wihtin the next 18 months. Assign [`~"backlog::no-commitment"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) otherwise.
+- Assign a [`~"backlog::prospective label"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) if the issue is planned for resolution wihtin the next 18 months. Assign [`~"backlog::no-commitment"`](https://gitlab.com/groups/gitlab-org/-/epics/18639) otherwise.
 - Optionally tag relevant [domain experts](/handbook/company/structure/#expert).
 
 ## Complete Triage
