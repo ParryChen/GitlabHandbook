@@ -18,13 +18,14 @@ toc_hide: true
 
 ## Summary
 
-Automated dependency updates is a feature that will be responsible of keeping
-project dependencies up to date. Keeping project dependencies up to date is
-widely considered a good practice. Doing this ensures that the latest bug fixes,
+Automated dependency updates is a service responsible for keeping project
+dependencies up to date. Keeping project dependencies up to date is widely
+considered a good practice. Doing this ensures that the latest bug fixes,
 performance enhancements, and security patches are applied to project
 dependencies. The process of checking for and applying dependency updates is
-quite often simple, but time consuming. The Automated Dependency Updates feature
-aims to free up user time by automating this often manually done process.
+quite often simple, but time consuming. Automated dependency updates aims to
+automatically run this process, and integrate it with the GitLab Duo Agent
+Platform, so that users can enjoy a hassle-free dependency update experience.
 
 ## Motivation
 
@@ -44,28 +45,17 @@ updates found. They however suffer from some limitations:
 
 ### Goals
 
-- Automated MR creation for **non-breaking** language dependency updates [^4]
-- Zero config feature enablement
-- Allow for integration with GitLab Duo
+- Automated MR creation for language dependency updates [^4]
+- Zero config enablement
+- Integration with the GitLab Agent Duo Platform to help identify and address
+  previously manually fixed dependency update issues.
 
 ### Non-Goals
 
 - Custom dependency managers like the ones supported by Renovate
-- Automated MR creation for **breaking** dependency updates
 - Updating anything other than language dependencies
 
 ## Proposal
-
-<!--
-This is where we get down to the specifics of what the proposal actually is,
-but keep it simple!  This should have enough detail that reviewers can
-understand exactly what you're proposing, but should not include things like
-API designs or implementation. The "Design Details" section below is for the
-real nitty-gritty.
-
-You might want to consider including the pros and cons of the proposed solution so that they can be
-compared with the pros and cons of alternatives.
--->
 
 Dependency management is inherently a complex problem space. While it's possible
 to build a completely greenfield solution, it's a much more efficient option to
@@ -91,8 +81,7 @@ evaluating this library as an option.
 
 Despite some drawbacks, dependabot-core provides substantial benefits, and
 allows us to deliver a solution that works for a wide percentage of our users.
-Therefore, we'll be using dependabot-core in our automated dependency updates
-feature.
+Therefore, we'll be using dependabot-core to automate dependency updates.
 
 ## Design and implementation details
 
@@ -107,7 +96,7 @@ At a high level, the system will interact with the following components.
   queued to do so.
 - **UpdateDependencyService**: This new service will be responsible for creating
   a new pipeline that will **only** run the dependency update job. Apart from
-  turning the feature on, no further user configuration will be required.
+  turning the capability on, no further user configuration will be required.
 - **dependabot-core**: This software will run in a CI/CD job, and will resolve
   the latest version a dependency can update to. It will then commit the
   necessary changes in a branch.
@@ -164,6 +153,11 @@ separate account will be used to create the merge requests with the
 `DependencyManagement::CreateMergeRequestService` class. This class will only
 open new merge requests from the branches created by the dependabot-core job.
 It will not be able to do anything outside of these preconfigured tasks.
+
+This design makes it so that a compromised token only has read and write
+permissions to unprotected branches. Bundling the merge request creation with an
+API call from CI/CD job would mean that a compromised token does not have the
+overly permissive `api` scope attached to it.
 
 ### Module grouping
 
