@@ -58,6 +58,7 @@ We think this aligns well with a number of [stated requirements](https://gitlab.
 - JWT: JSON Web Token, a JSON-based representation of an access or identity token
 - IJWT: Cloud Connector specific instance-scoped JWT (where instance means tenant/customer) for proxied backend access
 - UJWT: Cloud Connector specific user-scoped JWT (obtained from CC backend by narrowing down a given IJWT)
+- OIDC Discovery: Standard to distribute public keys as JSON objects over web APIs
 - Direct Access: Ability for clients to directly access CC backend resources like AI gateway endpoints with a UJWT
 
 **Borrowed from New Auth proposal:**
@@ -90,6 +91,8 @@ We think this aligns well with a number of [stated requirements](https://gitlab.
   Optionally, the cloud STS holds the same key to streamline gitlab.com token verification.
   - Reduces maintenance overhead and security risks arising from holding more than one GitLab-managed key
 - **No new components or infrastructure.** Build purely on systems already proposed with New Auth.
+  - Minimizes system complexity and maintenance
+- **Direct Access is not a special case.** Grant direct access to any CC backend without additional keys or implementations.
   - Minimizes system complexity and maintenance
 
 ### CloudCreds data structure
@@ -182,11 +185,11 @@ This flow triggers when a customer buys a new subscription or refreshes their ac
 2. Rails/Sidekiq:
    1. Initiates access data sync from CDot on regular schedule
    2. Makes `cloudConnectorAccess` GraphQL query to CDot over HTTPS with the license key attached
-2. CDot:
+3. CDot:
    1. Loads the long-lived, GitLab-owned private root key
    2. Verifies customer license and subscriptions
    3. _Creates new CloudCreds, includes them in response_
-3. Rails/Sidekiq:
+4. Rails/Sidekiq:
    1. _Sends Update Notification with CloudCreds to IAM_TS Update API_
    2. _IAM_TS stores CloudCreds in local `pg_iam` DB as blob_
 
@@ -331,6 +334,41 @@ key used to validate token signatures.
   - Drawbacks:
     - Increased system complexity
     - Additional state management needed
+
+## Self-hosted and multi-tenant GitLab
+
+The approach above contains some complexity that is necessary for trust delegation when briding customer-hosted
+and GitLab-hosted services. With setups like [Duo Self-hosted](https://docs.gitlab.com/administration/gitlab_duo_self_hosted/)
+and on gitlab.com, where all systems are deployed to the same trust boundary, shortcuts can be taken to increase
+performance or reduce system complexity.
+
+We suggest the following changes be made to the above approach when deploying Rails and CC backends into the same trust boundary.
+
+### GitLab.com
+
+- **No Sidekiq syncs.** On gitlab.com, we do not use Sidekiq to reconcile tenant subscription data between Rails and CDot.
+  Instead, callbacks are made from CDot to the Rails APIs running on gitlab.com whenever subscription state changes.
+  We propose to use the same mechanism to transmit CloudCreds from CDot to Rails in self-hosted or multi-tenant envs.
+- **Use single private key.** Because the STS and CDot run in the same trust boundary on gitlab.com,
+  we do not strictly need to issue an additional JWK to sign access tokens.
+  Instead, we can deploy the STS and CDot with the same root key, and sign both the JWS and JWTs with the same key.
+  This would allow us to omit the `pkey` and `x5c` elements from CloudCreds, allowing for a leaner
+  data structure, which could improve performance if it were to be transmitted as nested attestation. Both CloudCreds and tokens
+  can then be validated with the public key obtained from a CDot OIDC discovery request. We can signal which key was
+  used by including a `kid` parameter in the JWT and JWS structures.
+
+### Self-hosted and air-gapped environments
+
+When self-hosting systems like the AI gateway, customers often run air-gapped setups. This means none of their systems
+can reach out to CDot or other GitLab-hosted online services.
+
+- **Fixed CloudCreds data structure.** Since CloudCreds cannot be synced from CDot in air-gapped envs,
+  we will need to provision them differently, e.g. through a one-time setup step when setting up the license.
+  The approach is overall TBD and be fleshed out in a future ADR.
+- **Custom private key.** Allow customers to configure their own private root key when deploying the STS.
+  When minting tokens, this key is used to sign tokens, and its public key will be embedded in the token
+  as an `x5c` claim (see [self-contained JSON Web Tokens](https://curity.io/resources/learn/self-contained-jwts/)).
+  This is necessary because OIDC Discovery is only supported with CDot under this proposal.
 
 ## Iterations
 
