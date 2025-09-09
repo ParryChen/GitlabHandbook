@@ -19,7 +19,7 @@ The alignment process outlines a joint approach across product-driven and
 engineering-driven initiatives while ensuring clear communication channels with
 various stakeholders.
 
-Note: During the remainder of FY26 (through January 2026), the team will participate in continuous planning. Our goal is to deliver a 4-quarter roadmap that is in alignment with industry-wide trends and maturing SaaS companies similar to GitLab.
+Note: During the remainder of FY26 (through January 2026), the team will participate in accelerated planning, planning one quarter every 2 months. Our goal is to deliver a 4-quarter roadmap that is in alignment with industry-wide trends and maturing SaaS companies similar to GitLab. Once we have achieved that at the end of January, we will go to regular planning cadence of planning 1 quarter every 3 months. 
 
 ## Resource Allocation Framework
 
@@ -544,7 +544,7 @@ As we start a continuous planning process, it is critical to start working with 
         <td><strong>1. Feature Alignment</strong></td>
         <td>
             <ol>
-                <li><strong>PM + EM:</strong> Create epic using the interlock template</li>
+                <li><strong>PM or EM:</strong> Create epic using the interlock template</li>
                 <li><strong>PM:</strong> Add initial epic description, customer impact, ARR estimates</li>
                 <li><strong>PM:</strong> Apply "Interlock status::Proposal in progress" label</li>
                 <li><strong>PM:</strong> Apply section, stage, group labels</li>
@@ -568,8 +568,8 @@ As we start a continuous planning process, it is critical to start working with 
                 <li><strong>EM:</strong> Add technical details, assessment, scoping, funding info, anticipated milestone & due diligence</li>
                 <li><strong>UX:</strong> Add design complexity assessment and resource needs</li>
                 <li><strong>PM + EM+ UX:</strong> Collaborate on epic (comments or sync meetings)</li>
-                <li><strong>PM + EM + UX:</strong> Confirm choices and update to "Interlock status::Ready for review"</li>
-                <li><strong>PM + EM:</strong> Add appropriate priority label (P1/P2/P3 or E1/E2/E3)</li>
+                <li><strong>PM,EM or UX:</strong> Confirm choices and update to "Interlock status::Ready for review with alignment across the PM, EM and UX"</li>
+                <li><strong>PM or EM:</strong> Add appropriate priority label (P1/P2/P3 or E1/E2/E3)</li>
                 <li><strong>PM:</strong> Mention GPM/Director to request review</li>
             </ol>
         </td>
@@ -587,8 +587,8 @@ As we start a continuous planning process, it is critical to start working with 
             <ol>
                 <li><strong>GPM + Eng Director + UX Director:</strong> Review details on epic</li>
                 <li><strong>GPM + Eng Director + UX Director:</strong> Ask questions using comments</li>
-                <li><strong>GPM + Eng Director:</strong> If approved, update to "Interlock status::GPM/Director approved"</li>
-                <li><strong>GPM + Director:</strong> If not approved, update to "Interlock status::Alternate proposed" and provide feedback</li>
+                <li><strong>GPM or Eng Director:</strong> If both aligned on approval, update to "Interlock status::GPM/Director approved"</li>
+                <li><strong>GPM or Director:</strong> If both aligned on no-approval, update to "Interlock status::Alternate proposed" and provide feedback</li>
                 <li><strong>PM + EM + UX:</strong> If alternate proposed, address feedback and restart process</li>
             </ol>
         </td>
@@ -622,12 +622,13 @@ As we start a continuous planning process, it is critical to start working with 
         <td>
             <ol>
                 <li><strong>VP:</strong> Review epic details and prioritize assignments</li>
-                <li><strong>VP:</strong> Review all epics under associated investment theme. Ensure there are less than 9 commitments. If there are more, re-prioritize against business needs and add interlock non-essential label to issue that are not as significant to business goals.</li>
-                <li><strong>VP:</strong> Ask questions using comments. Leave a comment explaining the justification if issue is labeled as non-essential.</li>
+                <li><strong>VP:</strong> Review all epics under associated investment theme. Ensure there are 8 commitments or less. If there are more, re-prioritize against business needs and add interlock non-essential label to issue that are not as significant to business goals.</li>
+                <li><strong>VP:</strong> Ask questions using comments.</li>
+                <li><strong>VP:</strong> Leave a comment explaining the justification if the issue is labeled with "Interlock status::Non-essential" label.</li>
                 <li><strong>VP:</strong> If approved, update to "Interlock status::VP approved"</li>
                 <li><strong>VP:</strong> If not approved, update to "Interlock status::Alternate proposed" and provide feedback</li>
                 <li><strong>PM + EM + UX:</strong> If alternate proposed, address feedback and restart process</li>
-                <li><strong>PM + EM + UX:</strong> If epic is labeled as non-essential, connect with leader on next steps of the deliverable and if there is necessary adjustments to capacity (i.e. redirect focus on another deliverable, or continue work)</li>
+                <li><strong>PM + EM + UX:</strong> If epic is labeled as non-essential ("Interlock status::Non-essential" label), connect with leader on next steps of the deliverable and if there is necessary adjustments to capacity (i.e. redirect focus on another deliverable, or continue work)</li>
             </ol>
         </td>
         <td>
@@ -663,7 +664,7 @@ As we start a continuous planning process, it is critical to start working with 
 For epics interlocked for the next two upcoming quarters, **PM + EM** will:
 
 - Review item and verify confidence in delivery
-  If there are major dependencies or risk, manage concerns to leaders for review and reschedule
+  If there are major dependencies or risks, manage and present concerns to the leaders for review and reschedule
 - Ensure appropriate delivery milestone is assigned
 - Ensure health status label is updated and accurate
 
