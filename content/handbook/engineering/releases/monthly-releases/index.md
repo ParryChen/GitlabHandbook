@@ -57,8 +57,8 @@ Multiple tools are available to help determine if the merge request will be incl
 #### Available tooling
 
 1. [Labels on merge requests](#labels-indicating-inclusion-in-upcoming-monthly-release)
-1. [Merge request widget](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/deploy/auto-deploy.md#status-of-a-merged-mr-or-a-commit)
-1. [ChatOps commands `/chatops run release check <mr_link> <release_version>`](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/deploy/auto-deploy.md#status-of-a-merged-mr-with-respect-to-monthly-releases)
+1. [Merge request widget](#merge-request-widget)
+1. [ChatOps commands](#chatops-commands)
 1. [Release dashboard](#monthly-release-information-dashboard)
 1. [Slack announcements on #releases channel](#slack-announcements-on-releases-channel)
 
@@ -72,6 +72,64 @@ for more information on release candidates. If a merge request is included in an
 A merge request will receive the `released::published` label (which replaces the `released::candidate` label)
 when included in a packaged release, such as `13.6.0` or `13.5.2`, and deployed to
 [`release.gitlab.net`](/handbook/engineering/infrastructure/environments/#release) for both automated and manual testing.
+
+### Merge request widget
+
+The merge request widget shows the environment and the time of deployment in every merge request.
+This provides information to understand where in the deployment process any merge request is:
+
+* `release` is for the final version that is going out for self-managed users. When an MR is deployed to `release`,
+  the `released::published` label is applied to the MR to indicate that it will be included
+  in the upcoming monthly release.
+* `pre` is for release candidates and versions that are used as a preparation for a final release for self-managed users.
+  When an MR is deployed to `pre`, the `released::candidate` label is applied to the MR
+  to indicate that it will be included in the upcoming monthly release.
+* `gstg-cny` is the [canary stage](https://about.gitlab.com/handbook/engineering/infrastructure/environments/canary-stage/) of the GitLab SaaS staging environment
+* `gprd-cny` is the [canary stage](https://about.gitlab.com/handbook/engineering/infrastructure/environments/canary-stage/) of the GitLab SaaS production environment
+* `gstg` is the staging environment for GitLab SaaS - [staging.gitlab.com](https://staging.gitlab.com/)
+* `gprd` is the production environment for GitLab SaaS - [GitLab.com](https://gitlab.com/)
+* `db/gstg` indicates post migrations included in the merge request have been executed in the staging environment.
+* `db/gprd` indicates post migrations included in the merge request have been executed in the production environment.
+* No environment in the widget means that the MR is not deployed to any environment yet
+
+### ChatOps commands
+
+GitLab team members can use ChatOps commands in the Slack `#releases` channel to check the status of merge requests.
+
+#### Check deployment status of an MR or a commit
+
+The MR URL can be provided to the command to see which environment it has been deployed to:
+
+```
+/chatops run auto_deploy status https://gitlab.com/gitlab-org/gitlab/-/merge_requests/121693
+```
+
+The commit SHA can also be used:
+
+```
+/chatops run auto_deploy status c11d293537748555a0b64a371f7d72629b3dfe9e
+```
+
+When an MR URL is provided, ChatOps will find the merge commit of the MR and any cherry-picked commits and check their deployment status. If a merge commit is used, ChatOps will check the deployment status of the given commit only.
+
+#### Check MR status with respect to monthly releases
+
+There is a ChatOps command that can be used to check the status of an MR with respect to monthly releases:
+
+```
+/chatops run release check <MR URL> <upcoming release version (optional)>
+```
+
+For example: `/chatops run release check https://gitlab.com/gitlab-org/gitlab/-/merge_requests/12345 14.4`.
+
+MRs from the `gitlab-org/gitlab`, `gitlab-org/security/gitlab`, `gitlab-org/omnibus-gitlab` and `gitlab-org/security/omnibus-gitlab` projects are supported by this command.
+
+Two scenarios where this command can be useful:
+
+1. **Check which version an MR was first released in**: `/chatops run release check <MR URL>` (when the version is omitted, it will only check if the MR has already been released)
+
+1. **Check the likelihood of an MR being included in the upcoming monthly release**: `/chatops run release check <MR URL> <upcoming release version>`
+
 
 ### Monthly release information dashboard
 
