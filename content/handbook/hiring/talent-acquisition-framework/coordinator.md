@@ -112,10 +112,10 @@ This process not only applies to executive requisitions, but any reqs or intervi
 At GitLab, we are committed to fostering an inclusive environment where everyone has the opportunity to contribute. The following steps outline the workflow for the team to process any accessibility and accommodation requests submitted by candidates.
 
 1. **Google Form Submission**
-- Candidate submits an accommodation request form from either:
-    - Candidate portal - Accommodation request form access is provided at phone screen stage through the portal and remains available throughout the interview process.
-    - Initial interview availability email.
 
+- Candidate submits an accommodation request form from either:
+  - Candidate portal - Accommodation request form access is provided at phone screen stage through the portal and remains available throughout the interview process.
+  - Initial interview availability email.
 2. **CES Notification & Initial Review** 
 CES will receive a notification as soon as the candidate submits the accommodation form. During initial review, CES will use the matrix below to determine if the accommodation is Level 1 or Level 2.
 
@@ -125,27 +125,33 @@ CES will receive a notification as soon as the candidate submits the accommodati
 | **Interview Accommodations** | ✓ Multi-day interviews<br>✓ Extended time for interviews | ✓ Resource allocation beyond standard offerings |
 | **Other** | Not applicable | ✓ Unique or complex accommodation needs<br>✓ Requests requiring policy interpretation<br>✓ Resource allocation beyond standard offerings |
 
-3. **Send candidate acknowledgement email** 
+1. **Send candidate acknowledgement email**
+
 - Within 24 hours and regardless of level, CES will send the candidate the 'Accommodation Request Acknowledgment Email' (select the template from GH based on the level of the request.)
 
-4. **Greenhouse Coordination Transfer**
+1. **Greenhouse Coordination Transfer**
+
 - In the Candidates GH profile, Set the "Application Coordinator" to the designated accommodation-handling CES. This will ensure Modernloop auto-routes all future scheduling tasks, maintaining consistent support and zero missed accommodations.
 
-5. **Tagging & Documentation**  
+1. **Tagging & Documentation**
+
 - CES will then add an accommodation tag in Greenhouse as well as an internal note in ModernLoop (ML) for tracking. Note will be kept generic to maintain candidate privacy.
 
-6. **Standard Accommodation Implementation**
-- For Level 1 accommodations, during scheduling, CES will include the accommodation next to “accommodation requested:” in the interviewer’s invite using TE snippets, 'zoomclose' for closed captioning and 'adtime' for extended time.
+1. **Standard Accommodation Implementation**
+
+- For Level 1 accommodations, during scheduling, CES will include the accommodation next to "accommodation requested:" in the interviewer's invite using TE snippets, 'zoomclose' for closed captioning and 'adtime' for extended time.
 - If the candidate has requested a multi-day interview, CES will schedule the interviews accordingly.
 - The SLA for overall accommodation implementation is 24 hours.
 
-7. **Non-Standard Request Escalation**  
+1. **Non-Standard Request Escalation**
+
 - For Level 2 requests, CES will escalate the request in a dedicated private Slack channel.
 - The team will create an implementation strategy, secures approvals for policy exceptions, documents the decision rationale, and informs the candidate of the final plan via email.
-- If the accommodation can be supported, CES will update the ML interviewer invite as well to reflect the accommodation request and how it will be implemented. 
+- If the accommodation can be supported, CES will update the ML interviewer invite as well to reflect the accommodation request and how it will be implemented.
 - The SLA for overall accommodation implementation is 48 hours, including consultation with TMR/Legal and candidate notification.
 
-8. **Interviewer Communication & Confirmation**
+1. **Interviewer Communication & Confirmation**
+
 - After scheduling, CES will DM interviewers about the accommodation (both Level 1 & 2 if supported) and ensure they have the necessary support to conduct a successful interview.
 
 Note: CES will maintain internal tracking of all interviewer communications and confirmations for accountability and follow-up purposes. The tracking sheet is linked in the CES team repo for reference.
