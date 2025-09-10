@@ -150,11 +150,11 @@ The metrics used to display this information are updated automatically throughou
 In the runup to the [release date](/handbook/engineering/releases/), release managers will announce the final commit to make it
 into the release. Such notifications are shared in Slack [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel and will look something like this (format is defined in the [release-tools monthly template](https://gitlab.com/gitlab-org/release-tools/-/blob/master/templates/monthly.md.erb)):
 
-> :mega: The stable branch has been created and the release candidate is tagged. Barring any show-stopping issues, this is the final commit to be released on the 21st https://gitlab.com/gitlab-org/security/gitlab/-/commits/18-3-stable-ee
+> :mega: The stable branch has been created and the release candidate is tagged. Barring any show-stopping issues, this is the final commit to be released on the 21st. https://gitlab.com/gitlab-org/security/gitlab/-/commits/18-3-stable-ee
 
 The last commit to make it into the release will have a message similar to this:
 
-> :mega: The final release candidate has been tagged. Past this point, no new code can be added to the release that was not included in the final RC.
+> :mega: The final release candidate has been tagged. Past this point, no new code can be added to the release that was not included in the final RC. https://gitlab.com/gitlab-org/security/gitlab/-/commits/18-3-stable-ee
 
 Merge Requests that have been included in the monthly release will receive [a label indicating inclusion](#labels-indicating-inclusion-in-upcoming-monthly-release).
 
