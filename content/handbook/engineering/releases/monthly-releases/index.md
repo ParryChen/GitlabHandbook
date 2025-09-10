@@ -50,11 +50,11 @@ ready for a specific version, merge the feature early in the development cycle.
 Merges closer to the release date are absolutely not guaranteed to be included
 in that specific `monthly release`.
 
-# How can I determine if my merge request will make it into the monthly release?
+## How can I determine if my merge request will make it into the monthly release?
 
 Multiple tools are available to help determine if the merge request will be included in the upcoming monthly release. This section consolidates all available tooling for easy reference.
 
-#### Available tooling
+### Available tooling
 
 1. [Labels on merge requests](#labels-indicating-inclusion-in-upcoming-monthly-release)
 1. [Merge request widget](#merge-request-widget)
@@ -100,13 +100,13 @@ GitLab team members can use ChatOps commands in the Slack `#releases` channel to
 
 The MR URL can be provided to the command to see which environment it has been deployed to:
 
-```
+```bash
 /chatops run auto_deploy status https://gitlab.com/gitlab-org/gitlab/-/merge_requests/121693
 ```
 
 The commit SHA can also be used:
 
-```
+```bash
 /chatops run auto_deploy status c11d293537748555a0b64a371f7d72629b3dfe9e
 ```
 
@@ -116,7 +116,7 @@ When an MR URL is provided, ChatOps will find the merge commit of the MR and any
 
 There is a ChatOps command that can be used to check the status of an MR with respect to monthly releases:
 
-```
+```bash
 /chatops run release check <MR URL> <upcoming release version (optional)>
 ```
 
@@ -129,7 +129,6 @@ Two scenarios where this command can be useful:
 1. **Check which version an MR was first released in**: `/chatops run release check <MR URL>` (when the version is omitted, it will only check if the MR has already been released)
 
 1. **Check the likelihood of an MR being included in the upcoming monthly release**: `/chatops run release check <MR URL> <upcoming release version>`
-
 
 ### Monthly release information dashboard
 
