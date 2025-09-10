@@ -116,7 +116,9 @@ At GitLab, we are committed to fostering an inclusive environment where everyone
 - Candidate submits an accommodation request form from either:
   - Candidate portal - Accommodation request form access is provided at phone screen stage through the portal and remains available throughout the interview process.
   - Initial interview availability email.
-2. **CES Notification & Initial Review** 
+
+1. **CES Notification & Initial Review**
+
 CES will receive a notification as soon as the candidate submits the accommodation form. During initial review, CES will use the matrix below to determine if the accommodation is Level 1 or Level 2.
 
 | Category | Level 1 - Standard<br>(CES handles directly - acknowledgment within 24 hours) | Level 2 - Complex<br>(TMR + Legal - acknowledgment within 24 hours - Follow up with decision within 24-48 hours) |
