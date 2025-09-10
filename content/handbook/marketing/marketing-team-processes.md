@@ -233,9 +233,9 @@ Marketing Managers track costs associated with campaigns - such as events, conte
 
 ### Allocadia IDs
 
-**[Allocadia Handbook Page](/handbook/marketing/strategy-performance/allocadia/)**
+**[Allocadia Handbook Page](/handbook/marketing/marketing-analytics/allocadia/)**
 
-Marketing tracks campaign costs utilizing [Allocadia line items](/handbook/marketing/strategy-performance/allocadia/#line-item). Once you have created your line item in Allocadia, follow [these instructions](/handbook/marketing/#how-to-create-and-manage-allocadia-idscampaign-tags).
+Marketing tracks campaign costs utilizing [Allocadia line items](/handbook/marketing/marketing-analytics/allocadia/#line-item). Once you have created your line item in Allocadia, follow [these instructions](/handbook/marketing/#how-to-create-and-manage-allocadia-idscampaign-tags).
 
 ### Campaign Tags
 
@@ -258,8 +258,8 @@ Once you have created your Campaign Tag, follow [these instructions](/handbook/m
 1. Marketing Managers and Field Marketing Coordinators request the creation of an Allocadia ID or Campaign Tag in [this tracker](https://docs.google.com/spreadsheets/d/1wBqvCvmou4afnb0p8lBXVvFmsl-j0IehS7GdfJybGzg/edit?usp=sharing). They will add all requested details outlined in the tracker.
    * The GL accounting team will create the IDs/tags at the end of each day.
    * The ID/tag is created in NetSuite and syncs with Navan and Coupa.
-1. The Allocadia ID/Campaign Tag must be noted in the Coupa requisition and in the main tactic issue (for Field Marketing, this information lives under the Event Details section in the main issue). Additional details on the Allocadia > Coupa integration can be found [here](/handbook/marketing/strategy-performance/allocadia/#coupa).
-1. Information on utilizing Allocadia IDs for SFDC campaign creation can be found [here](/handbook/marketing/strategy-performance/allocadia/#salesforcecom-sfdc).
+1. The Allocadia ID/Campaign Tag must be noted in the Coupa requisition and in the main tactic issue (for Field Marketing, this information lives under the Event Details section in the main issue). Additional details on the Allocadia > Coupa integration can be found [here](/handbook/marketing/marketing-analytics/allocadia/#coupa).
+1. Information on utilizing Allocadia IDs for SFDC campaign creation can be found [here](/handbook/marketing/marketing-analytics/allocadia/#salesforcecom-sfdc).
    * For the MCM team, additional details can be found in the campaign epic.
 
 ### Postponement of Tactics

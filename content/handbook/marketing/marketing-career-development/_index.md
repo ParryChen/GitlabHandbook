@@ -79,7 +79,7 @@ Know how to read and interpret the marketing analytics GitLab's marketing team u
 ### Systems
 
 - [Allocadia training](https://drive.google.com/file/d/1zjl1VATgCZEd4EojWcpcC_9D2kljz92S/view)
-- [Allocadia handbook page](/handbook/marketing/strategy-performance/allocadia/)
+- [Allocadia handbook page](/handbook/marketing/marketing-analytics/allocadia/)
 - [Marketo](/handbook/marketing/marketing-operations/marketo/)
 - [PathFactory](/handbook/marketing/marketing-operations/pathfactory/)
 - [Sigstr](/handbook/marketing/marketing-operations/terminus-email-experiences/)

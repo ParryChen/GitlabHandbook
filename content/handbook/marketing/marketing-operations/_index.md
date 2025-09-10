@@ -355,7 +355,7 @@ Below are tools in the Marketing Technology stack, organized by tier.
 
 #### Operational Technology - Tier 2
 
-- [Allocadia](/handbook/marketing/strategy-performance/allocadia/)
+- [Allocadia](/handbook/marketing/marketing-analytics/allocadia/)
 - [Hightouch](/handbook/marketing/marketing-operations/hightouch/)
 - [LinkedIn Sales Navigator](/handbook/sales/training/social-selling/)
 - [OneTrust](/handbook/marketing/digital-experience/onetrust/) (DEX)

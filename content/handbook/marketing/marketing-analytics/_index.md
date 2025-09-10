@@ -19,7 +19,7 @@ Each functional marketing team has a designated point of contact within Marketin
 |-----------------|----------|--------------------------------|
 | [David Egan](https://gitlab.com/degan) | Staff Data Analyst (team lead) | Demand Generation Campaigns, Partner, Digital Strategy, Lifecycle Marketing, Field Marketing*, Global Channel Marketing* |
 | [Djordje Micovic](https://gitlab.com/dmicovic) | Staff Data Analyst (team lead) | Account Based Marketing, Field Marketing*, Global Channel Marketing* |
-| [Robert Kohnke](https://gitlab.com/rkohnke) | Senior Analytics Engineer | [Marketing Analytics Engineering](/handbook/marketing/strategy-performance/marketing-analytics-engineering/), Developer Relations |
+| [Robert Kohnke](https://gitlab.com/rkohnke) | Senior Analytics Engineer | [Marketing Analytics Engineering](/handbook/marketing/marketing-analytics/marketing-analytics-engineering/), Developer Relations |
 | [Jerome Ahye](https://gitlab.com/jahye1) | Data Scientist | Marketing Data Science |
 | [Dennis Charukulvanich](https://gitlab.com/dennischarukulvanich) | Senior Data Analyst | Digital Experience, Brand*, SEO |
 | [Ankit Kanwar](https://gitlab.com/akanwar) | Senior Data Analyst | Brand*, Digital Experience*, Sales Development |
@@ -31,7 +31,7 @@ Each functional marketing team has a designated point of contact within Marketin
 
 [Create an issue in our Marketing Analytics project](https://gitlab.com/gitlab-com/marketing/marketing-strategy-performance/-/issues/new). Select an appropriate issue template or use the default template.
 
-For urgent or small questions, reach us via the [#mktg-analytics](https://gitlab.slack.com/archives/C01HTAYQBM5) channel. We [avoid direct messages](https://handbook.gitlab.com/handbook/communication/#avoid-direct-messages) to prevent workflow bottlenecks and maintain transparency in documenting insights.
+For urgent or small questions, reach us via the [#mktg-analytics](https://gitlab.slack.com/archives/C01HTAYQBM5) channel. We [avoid direct messages](/handbook/communication/#avoid-direct-messages) to prevent workflow bottlenecks and maintain transparency in documenting insights.
 
 ### Issue Templates
 
@@ -50,9 +50,9 @@ Assign issues based on the "Team Members & Stakeholder Alignment" table. Unassig
 
 ## Our Work
 
-We publish self-service dashboards to help teams understand key marketing KPIs. Our [dashboard page](/handbook/marketing/strategy-performance/dashboards/) lists our supported dashboards and the framework for publishing a new one.
+We publish self-service dashboards to help teams understand key marketing KPIs. Our [dashboard page](/handbook/marketing/marketing-analytics/dashboards/) lists our supported dashboards and the framework for publishing a new one.
 
-Our Dashboards are based on the metrics defined in our [Marketing Metrics](/handbook/marketing/strategy-performance/marketing-metrics/) page.
+Our Dashboards are based on the metrics defined in our [Marketing Metrics](/handbook/marketing/marketing-analytics/marketing-metrics/) page.
 
 ### What We Support
 
@@ -94,11 +94,11 @@ The Marketing Analytics team works in one month milestones at the /gitlab-dot-co
 ## We are the Business Owners Of the Following Applications
 
 - [Bizible](/handbook/marketing/marketing-operations/bizible/)
-- [Allocadia](/handbook/marketing/strategy-performance/allocadia/)
-- [Google Analytics](/handbook/marketing/strategy-performance/google-analytics-4/)
+- [Allocadia](/handbook/marketing/marketing-analytics/allocadia/)
+- [Google Analytics](/handbook/marketing/marketing-analytics/google-analytics-4/)
 - Hightouch
 
-To request access [please follow the access request process](/handbook/marketing/strategy-performance/) as outlined in the business operations handbook. If you are working with a contractor or consultant that requires access to one of these tools, [please follow the professional services access request process](/handbook/finance/procurement/) as outlined in the procurement handbook.
+To request access [please follow the access request process](/handbook/security/corporate/end-user-services/access-requests/) as outlined in the business operations handbook. If you are working with a contractor or consultant that requires access to one of these tools, [please follow the professional services access request process](/handbook/finance/procurement/) as outlined in the procurement handbook.
 
 ## Operational Timeline of Changes
 
@@ -106,6 +106,6 @@ Periodically Marketing Analytics becomes aware of significant changes that affec
 
 ## Important Resources
 
-- [Marketing Metrics](/handbook/marketing/strategy-performance/marketing-metrics/)
-- [Dashboards Page](/handbook/marketing/strategy-performance/dashboards/)
-- [Marketing Analytics Data Overview and General Information](/handbook/marketing/strategy-performance/marketing-analytics-data/)
+- [Marketing Metrics](/handbook/marketing/marketing-analytics/marketing-metrics/)
+- [Dashboards Page](/handbook/marketing/marketing-analytics/dashboards/)
+- [Marketing Analytics Data Overview and General Information](/handbook/marketing/marketing-analytics/marketing-analytics-data/)

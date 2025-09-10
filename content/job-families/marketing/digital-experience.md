@@ -22,8 +22,8 @@ The Digital Experience Analyst  (Intermediate) is a [grade 6](/handbook/total-re
 - Deliver data-driven recommendations around how to increase traffic, conversion, and user experience on `about.gitlab.com`
 - Ensure successful measurement and reporting aligned with online media, marketing landing pages, and other initiatives. Share insights on how these initiatives are performing.
 - Collaborate with key stakeholders in Marketing (e.g. Demand Gen, Content) as well as other functions (e.g. Sales, Product) to capture data needed to drive business decisions
-- Contribute to A/B testing strategy using platforms such as LaunchDarkly, Google Optimize
-- Partner closely with the [Marketing Strategy and Performance Team](/handbook/marketing/strategy-performance/) and other data teams at GitLab to follow and contribute to internal standards
+- Contribute to A/B testing strategy using platforms such as Optimizely
+- Partner closely with the [Marketing Analytics Team](/handbook/marketing/marketing-analytics/) and other data teams at GitLab to follow and contribute to internal standards
 - Member of the [Digital Experience Team](/handbook/marketing/digital-experience/)
 
 #### Digital Experience Analyst Requirements
