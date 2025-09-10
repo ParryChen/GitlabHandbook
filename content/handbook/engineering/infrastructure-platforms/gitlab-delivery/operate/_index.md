@@ -19,15 +19,15 @@ We develop and maintain deployment tools that support multiple deployment patter
 
 ### Single Node Deployments
 
-- Tooling: Co-ownership of Omnibus deployment mechanics with the Build team
+- Tooling: Co-ownership of Omnibus deployment mechanics with the [Build](../build/_index.md) team
 - Focus: Simple installation automation, upgrade processes, operational guidance
 - Support: Documentation and troubleshooting for single-node configurations
 
 ### Multi-Node and Cloud Native Deployments
 
-- Tooling: Omnibus, GitLab Charts, GitLab Operator. GitLab Environment Toolkit (GET), Reference Architectures
+- Tooling: Omnibus, GitLab Charts, GitLab Operator, GitLab Environment Toolkit (GET), Reference Architectures
 - Focus: Infrastructure automation, orchestration at scale, zero-downtime operations
-- Support: Sizing guidance, architectural reviews, operational runbooks
+- Support: Sizing guidance, architectural reviews, and operational runbooks.
 
 ## Team members
 
@@ -43,7 +43,7 @@ Product Manager: [Martin Brümmer](https://claude.ai/handbook/company/team/#mbru
 
 - **Omnibus Integration:** Co-development of deployment mechanics with the Build team
 - **GitLab Charts (Helm):** Primary Kubernetes deployment method with comprehensive configuration options
-- **GitLab Operator:** Limited availability Kubernetes operator (being replaced with new version)
+- **GitLab Operator:** Kubernetes operator for deploying GitLab on OpenShift and vanilla Kubernetes (with a new version in development)
 - **GitLab Environment Toolkit (GET):** Infrastructure provisioning and configuration automation
 - **Reference Architectures:** Deployment patterns, sizing guidance, and architectural specifications
 
@@ -81,7 +81,7 @@ The primary method for deploying GitLab on Kubernetes, providing:
 Currently in limited availability with plans for replacement:
 
 - Kubernetes-native lifecycle management (limited scope)
-- Being replaced with new operator version
+- Being replaced with [new operator version](https://gitlab.com/gitlab-org/cloud-native/operator)
 - Current focus on GitLab Charts for production Kubernetes deployments
 
 ### GitLab Environment Toolkit (GET)
@@ -117,9 +117,9 @@ Scaled deployment patterns that provide:
 
 ### Support Requests for Help
 
-GitLab provides a unified process to open a request for help (RFP) to support customers. This process is in place to ensure we have a single source of truth for those, so that we better collaborate cross-functionally as, many times, the requests actually require expertize of multiple areas of the product, or is not initially clear which area is more suitable to support the customer. When sharing the information with multiple relevant groups, within the same support request process, we’re able to get to a solution much more efficiently.
+GitLab provides a unified process to open a request for help (RFH) to support customers. This process is in place to ensure we have a single source of truth for those, so that we better collaborate cross-functionally as, many times, the requests actually require expertize of multiple areas of the product, or is not initially clear which area is more suitable to support the customer. When sharing the information with multiple relevant groups, within the same support request process, we’re able to get to a solution much more efficiently.
 
-To open an RFP, refer to the procedures of our [how to get help](/handbook/support/workflows/how-to-get-help.md) handbook page.
+To open an RFH, refer to the procedures of our [how to get help](/handbook/support/workflows/how-to-get-help.md) handbook page.
 
 This process allows us to track time involved and ensure that the right parties are involved at the correct time.
 
