@@ -5,33 +5,62 @@ description: "Feature Readiness group within Developer Experience sub-department
 
 ## Mission
 
-To build and maintain a framework to ensure platform readiness and consistent high quality of features being developed, maintained and delivered to our customers. 
+Accelerate GitLab's engineering velocity while elevating quality standards by connecting feature readiness processes, tools, and insights into the cohesive DevEx development ecosystem. We eliminate toolchain overhead through automated, AI assisted assessments and well-designed, discoverable tools that are directly integrated with the development process, enabling teams to take complete ownership of delivering production-ready features for our customers.
 
 ## Vision
 
-To enable GitLab's development teams to follow the same readiness criteria for each feature developed and the ability to ensure the consistent high quality of each feature throughout each stage of the SDLC.
+Establish feature readiness as a foundational component of GitLab's DevEx platform that provides a single, easily discoverable entry point to platform readiness requirements. Through this platform, every engineer will confidently ship high-quality features with rapid feedback on production readiness, feature quality, and compliance—strengthening cross-department alignment and standardizing development practices to enable more consistent and efficient feature delivery across all GitLab platform offerings.
 
-- Optimized and efficient feedback loops
-  - Automate feature readiness policies with actionable feedback
-  - The use of data to ensure critical user journeys meet quality scorecard expectations and feature readiness criteria
-- Reduced cognitive load
-  - Simplify operation of test tools and frameworks used for e2e testing
-- Improved flow state
-  - Define feature readiness policies that can be adopted to use by all development teams
-  - Enable self-servicing capabilities of testing tools and test failure triage 
+## What We Do
 
-Engineers in this team support Feature Readiness projects.
+### Quality Insights
+
+We develop and maintain an analytics dashboard that provides continuous visibility into feature quality health through measurable criteria across multiple categories including Test Health, Security, Performance, Infrastructure, and User Impact.
+Our Quality Insights app serves as both a measurement tool and a quality benchmark, helping teams make data-driven decisions to improve feature quality.
+
+## Framework for Platform Readiness Enablement Process (PREP)
+
+We provide automated, AI assisted assessment capabilities that evaluate features against requirements in multiple categories across all development stages,
+integrated directly into the development workflow. Our systems ensure every feature meets platform expectations across the SDLC, reducing manual overhead while maintaining comprehensive quality checks.
+
+## Roadmap
+
+### Immediate (FY26-Q3)
+
+Our immediate focus is on establishing automated discovery capabilities for [Platform Readiness Enablement Process (PREP)](https://gitlab.com/gitlab-org/architecture/readiness) process:
+
+1. **Feature Epic Discovery System**: Ensure consistency in feature epic labeling to assist in identifying feature epics requiring readiness assessments
+2. **Framework Awareness & Adoption**: Ensure new and existing work-in-progress features are properly onboarded into the FRA process
+
+### Next (FY26-Q4 to FY27-Q1)
+
+Next we will focus on implementing the and Single Point of Entry System with initial automation along with a tracking system for the assessments:
+
+1. **Feature Readiness Catalog**: Build comprehensive dashboard for tracking Feature Readiness status, development stage and platform availability of features that go through the FRA process
+2. **Intelligent Assessment Questionnaire**: Deploy smart questionnaire to determine required checklists based on feature characteristics
+3. **Automated MR Creation**: Automatically generate assessment MRs based on single point of entry responses
+4. **AI Agent Foundation**: Establish the foundational AI system with comprehensive knowledge of all assessment questions and domains
+5. **Evidence Collection Framework**: Implement structured evidence gathering (issues, documentation, code references) to support AI-assisted assessments
+
+### Future (FY27-Q2 and beyond)
+
+Advanced AI-assisted assessment system and continuous improvements:
+
+* **Intelligent Evidence Analysis**: AI agent studies collected evidence and automatically answers high-confidence assessment questions
+* **Adaptive Question Filtering**: AI removes irrelevant questions based on feature context and evidence analysis
+* **Smart Question Prioritization**: AI flags uncertain areas and prioritizes remaining questions for DRI review
+* **Progressive Disclosure**: Show only relevant checklist items based on AI analysis and user context
 
 ## Team members
 
-Engineering Manager: Kassandra Svoboda
+Engineering Manager: Paul Phillips (@pjphillips)
 
-| S.No     |                    |
-|------    |-------------------------|
-| 1        | Richard Chong (@richard.chong)   |
-| 2        | Sanad Liaquat (@sliaquat)    |
-| 3        | Sofia Vistas (@svistas)      |
-
+| S.No |                    |
+|------|-------------------------|
+| 1    | Richard Chong (@richard.chong)   |
+| 2    | Sanad Liaquat (@sliaquat)    |
+| 3    | Sofia Vistas (@svistas)      |
+| 4    | Alberto Bignotti (@abignotti)      |
 
 ## Working with us
 
@@ -42,34 +71,6 @@ For individual questions please reach out to the team through our Slack channels
 | Channel | Purpose |
 | :---: | :--- |
 | [#g_feature_readiness](https://gitlab.slack.com/archives/C080HSGD162) | Channel to engage with the Feature Readiness Team |
-
-
-## Roadmap
-
-### Immediate (FY26-Q3 to FY26-Q4)
-
-Our immediate focus is on establishing automated discovery and tracking capabilities for [Feature Readiness Assessments (FRA)](https://gitlab.com/gitlab-org/architecture/readiness) process: 
-
-1. Feature Epic Discovery System: Ensure consistency in feature epic labeling to assist in identifying feature epics requiring readiness assessments
-2. Feature Readiness Catalog: Build comprehensive dashboard for tracking Feature Readiness status,  development stage and platform availability of features that go through the FRA process
-3. Framework Awareness & Adoption: Ensure new and existing work-in-progress features are properly onboarded into the FRA process
-
-### Next (FY26-Q4 to FY27-Q1)
-
-Next we will focus on reducing friction and improving user experience with Single Point of Entry System:
- 
-1. Deploy intelligent assessment questionnaire to determine required checklists
-2. Automate MR creation based on assessment responses 
-3. Reduce manual decision-making overhead for engineering teams
-
-### Future (FY26-Q2 and beyond) 
-
-Then we continue to improve and enhance the FRA process with a guided system: 
-
-* Implement progressive disclosure to show only relevant checklist items
-* Add contextual help and examples within templates
-* Create decision trees and conditional logic for complex scenarios
-* Automate routine checklist validations where possible
 
 ## How we work
 
@@ -84,13 +85,9 @@ The team does have a set of regular synchronous calls:
 
 ### Project Management
 
-The majority of our [project management process is described at the Platforms level](/handbook/engineering/infrastructure/platforms/project-management/) and is shared between all Infrastructure Platform teams. Please read this first.
+The majority of our [project management process is described at the Platforms level](/handbook/engineering/infrastructure/platforms/project-management/) and is shared between all Infrastructure Platform teams.
 
-Project management links
-
-- [Team board for Developer Experience: Performance Enablement](https://gitlab.com/groups/gitlab-org/-/boards/8955771?label_name[]=team%3A%3Aperformance%20enablement)
-- Team [project status epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/102)
-- Team [roadmap epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/134)
+For more information on current projects, refer to [parent epic](https://gitlab.com/groups/gitlab-org/quality/-/epics/102).
 
 #### Status Updates
 
