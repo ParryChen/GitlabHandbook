@@ -27,10 +27,12 @@ integrated directly into the development workflow. Our systems ensure every feat
 
 ### Immediate (FY26-Q3)
 
-Our immediate focus is on establishing automated discovery capabilities for [Platform Readiness Enablement Process (PREP)](https://gitlab.com/gitlab-org/architecture/readiness) process:
+For the PREP process, our immediate focus is on establishing automated discovery capabilities for [Platform Readiness Enablement Process (PREP)](https://gitlab.com/gitlab-org/architecture/readiness) process:
 
 1. **Feature Epic Discovery System**: Ensure consistency in feature epic labeling to assist in identifying feature epics requiring readiness assessments
 2. **Framework Awareness & Adoption**: Ensure new and existing work-in-progress features are properly onboarded into the FRA process
+
+For the Quality Insights app, we plan on implementing analytics for Quarantine tests and test Coverage for the Test Health vertical.
 
 ### Next (FY26-Q4 to FY27-Q1)
 
