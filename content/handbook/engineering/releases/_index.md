@@ -23,6 +23,7 @@ GitLab has three different release types:
 ### Monthly release
 
 * [When do I need to have my MR merged in order for it to be included into the monthly release](/handbook/engineering/releases/monthly-releases#when-do-i-need-to-have-my-mr-merged-in-order-for-it-to-be-included-into-the-monthly-release)
+* [How can I determine if my merge request will make it into the monthly release](/handbook/engineering/releases/monthly-releases#how-can-i-determine-if-my-merg-request-will-make-it-into-the-monthly-release)
 
 ### Patch release
 
