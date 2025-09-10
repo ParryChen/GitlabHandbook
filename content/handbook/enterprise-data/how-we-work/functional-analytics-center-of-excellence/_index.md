@@ -18,11 +18,10 @@ The [central data team](/handbook/enterprise-data/) serves as the hub for all of
 | **Team Name**                                                                                                       | **Lead(s)**                 |
 |:--------------------------------------------------------------------------------------------------------------------|:----------------------------|
 | [Product Data Insights](/handbook/product/groups/product-analysis/)                                                 | Carolyn Braza               |
-| [Marketing Analytics](/handbook/marketing/strategy-performance/)                                                    | Jerome Ahye                 |
+| [Marketing Analytics](/handbook/marketing/marketing-analytics/)                                                    | Jerome Ahye                 |
 | [HVS-FO](/handbook/sales/high-velocity-sales-fo-team/hvs_fo_data_ops/)                                                        | Max Fleisher                |
 | [Sales Analytics](/handbook/sales/field-operations/sales-strategy/)                                                 | Melia Vilain & Noel Figuera |
 | Customer Success Analytics                                                                                          | Michael Arntz               |
-| Digital Experience                                                                                                  | Dennis Charukulvanich       |
 | [People Analytics](/handbook/people-group/people-ops-tech-analytics/people-analytics/)                              | Adrian Perez                |
 | [Central Data Team](/handbook/enterprise-data/)                                                                     | Israel Weeks & Jong Lee     |
 
