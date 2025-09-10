@@ -127,12 +127,14 @@ sequenceDiagram
     participant CloudSpanner as Cloud Spanner
 
     User->>Rails: Save Multiple Models (User + Email + Route)
-    Note over Rails: Step 1: Pre-flight Claims Acquisition
+    Note over Rails: Step 1: Local Database Transaction
+    Rails->>RailsDB: BEGIN Transaction
+
+    Note over Rails: Step 2: Pre-flight Claims Acquisition
     Rails->>Rails: Validate all models
     Rails->>Rails: Collect claims from all models
     Rails->>Rails: Generate batch BeingUpdateRequest
     
-    Note over Rails: BEFORE Rails DB Transaction
     Rails->>TopologyService: BeginUpdate(batched creates, destroys)
     
     TopologyService->>CloudSpanner: BEGIN
@@ -145,8 +147,6 @@ sequenceDiagram
     
     TopologyService-->>Rails: BeginUpdateResponse(lease_payload)
     
-    Note over Rails: Step 2: Local Database Transaction
-    Rails->>RailsDB: BEGIN Transaction
     Rails->>RailsDB: Save user changes
     Rails->>RailsDB: Save email changes
     Rails->>RailsDB: Save route changes
