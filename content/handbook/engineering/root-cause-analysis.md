@@ -38,6 +38,10 @@ Root cause analysis findings are useful beyond those participating in the projec
 - [#development Slack channel](https://gitlab.slack.com/messages/C02PF508L)
 - Your team's monthly (or more regular) retrospective(s)
 
+### Expected turnaround time
+
+The RCA should be available to share with customers seven days after the incident is resolved. This applies only to incidents where an [incident review](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/incident-review/) is completed.
+
 ## Notes
 
 The following links expand upon RCAs, what they are, how to perform them, and their value:
