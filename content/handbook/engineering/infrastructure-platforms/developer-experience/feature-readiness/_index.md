@@ -5,7 +5,7 @@ description: "Feature Readiness group within Developer Experience sub-department
 
 ## Mission
 
-Accelerate GitLab's engineering velocity while elevating quality standards by connecting feature readiness processes, tools, and insights into the cohesive DevEx development ecosystem. We eliminate toolchain overhead through automated, AI assisted assessments and well-designed, discoverable tools that are directly integrated with the development process, enabling teams to take complete ownership of delivering production-ready features for our customers.
+The Feature Readiness team empowers GitLab's development teams to deliver high-quality, production-ready features through comprehensive assessment frameworks and actionable quality insights. We provide the tools, processes, and visibility needed to ensure features meet GitLab's platform readiness standards before reaching our customers.
 
 ## Vision
 
