@@ -415,14 +415,27 @@ of whether they are SM, Dedicated or gitlab.com customers, would need to be stor
 Since it would add significant latency for a SM customer to put a cloud service on every request path, these
 token fetches from a cloud STS would need to be cached for some time (e.g. in Redis).
 
+Rough request flow:
+
+- Customer GitLab instance receives request
+- Customer STS looks up CC token in a cache (e.g. Redis)
+- If no token found: forward request to cloud STS
+- Cloud STS contacts cloud IAM DB to find entitlements
+- Cloud STS mints and returns token
+- Customer STS caches and returns token
+
 Benefits:
 
 - Simpler architecture, less machinery needed
-- Tokens are always issued by a GitLab controlled service, so no need to pass around keys or other credentials
+- No syncs with CDot needed; cloud STS always mints tokens
+- No need to pass around keys or other credentials
+- Keeps token size lean
 
 Drawbacks:
 
 - Cloud STS must be publicly routed so that any GitLab instance around the world can dial it
 - Cloud STS needs to handle any customer traffic, not just that of gitlab.com
-- Puts cloud service onto customer-local auth path (latency and reliability could suffer)
-- Does not support any form of self-hosted or air-gapped setup by design
+- Puts cloud service onto customer-local auth path (latency and reliability could suffer),
+  but could be mitigated through caching and pre-fetching
+
+For self-hosted/air-gapped setups, no forwarding would happen. Tokens are minted by the local STS.
