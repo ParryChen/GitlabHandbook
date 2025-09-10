@@ -7,7 +7,6 @@ This page is a dedicated resource for all information on how we manage our lead 
 
 ## FY26 Sales Lead Flowchart
 
-
 <figure class="video_container">
 <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQtU0ceaIrrE3u8N7L-FZ8PdWTQ4Tkdp5QsKCGX-F5u3NafGW1D4BLzzJXwUQBnaWSTYR2qp7w2wRux/pubembed" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 </figure>
