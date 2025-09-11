@@ -113,7 +113,7 @@ Scaled deployment patterns that provide:
 - **#g_operate** - Primary team channel for discussions and requests
 - **#gitlab_environment_toolkit** - GET-specific discussions and questions  
 - **#reference-architectures** - Reference Architecture discussions and requests
-- Team handle: `@TBC`
+- Team handle: `@gitlab-org/software-delivery/operate`
 
 ### Support Requests for Help
 
