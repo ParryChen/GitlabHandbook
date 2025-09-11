@@ -13,7 +13,7 @@ toc_hide: true
 
 ## Summary
 
-This ADR documents the decision to implement a comprehensive backup strategy for the Cloud Spanner instance supporting the Topology Service, using **multi-region configuration**, **36-hour Point-in-Time Recovery (PITR)**, and **daily full backups with 90-day retention** to achieve robust disaster recovery capabilities while maintaining acceptable performance.
+This ADR documents the decision to implement a comprehensive backup strategy for the Cloud Spanner instance supporting the Topology Service, using **multi-region configuration**, **36-hour Point-in-Time Recovery (PITR)**, and **daily incremental backups with 90-day retention** to achieve robust disaster recovery capabilities while maintaining acceptable performance.
 
 ## Context
 
@@ -90,10 +90,10 @@ Based on testing and analysis documented in [Issue](https://gitlab.com/gitlab-co
 
 | Failure Scenario | Description | Multi-Region Config | Full Backup | PITR | Best Solution |
 |-----------------|-------------|-------------------|-------------|------|---------------|
-| **Logical Corruption (<7 days)** | Application bug corrupts data within PITR window | ❌ Unprotected | ✅ Protected | ✅ **Protected** | **PITR** - Restore to exact moment before corruption |
+| **Logical Corruption (<1.5 days)** | Application bug corrupts data within PITR window | ❌ Unprotected | ✅ Protected | ✅ **Protected** | **PITR** - Restore to exact moment before corruption |
 | **Failed Migration** | Schema migration fails and corrupts data | ❌ Unprotected | ✅ **Protected** | ✅ **Protected** | **PITR** - Immediate rollback capability |
 | **Accidental Table Drop** | Production table dropped by mistake | ❌ Unprotected | ✅ Protected | ⚠️ Partially Protected | **Full Backup** - Recreate table with original data |
-| **Logical Corruption (>7 days)** | Data corruption discovered after PITR expires | ❌ Unprotected | ✅ **Protected** | ❌ Unprotected | **Full Backup** - Longer retention period |
+| **Logical Corruption (>1.5 days)** | Data corruption discovered after PITR expires | ❌ Unprotected | ✅ **Protected** | ❌ Unprotected | **Full Backup** - Longer retention period |
 | **Accidental Database Deletion** | Admin accidentally deletes entire database | ❌ Unprotected | ✅ **Protected** | ❌ Unprotected | **Full Backup** - Deletion protection in place |
 | **Regional Failure** | Entire region becomes unavailable | ✅ **Protected** | ❌ Unprotected | ❌ Unprotected | **Multi-Region Config** - Automatic failover |
 | **Multi-Region Disaster** | Natural disaster affects multiple regions | ✅ **Protected** | ❌ Unprotected | ❌ Unprotected | **Multi-Region Config** - Geographic redundancy |
@@ -146,7 +146,7 @@ Conservative estimates assume **75.96 GB** database size (2x current projections
 We will implement the following backup strategy for the Cloud Spanner Topology Service:
 
 1. **Configure production as multi-region** as per the [existing ADR](015_spanner_multiregional.md) covers for regional failures without intervention and multi regional failures in combination with backups
-2. **Enable Point-in-Time Recovery for 36 hours** to provide immediate recovery capabilities for recent issues and protection from most identified failure scenarios that aren't covered by being multi region
+2. **Enable Point-in-Time Recovery for 36 hours** to provide immediate recovery capabilities for recent issues and protection from most identified failure scenarios that aren't covered by being multi region. Longer retention period provide minimal benefit with increased risk around performance impact. Data corruption is likely to cause issues that will be discovered immediately and the 36 hour window provides buffer for discovery and response window
 3. **Implement daily incremental backups with 90-day retention** matches our current backup policies, doesn't incur significant cost and protects from possible threat of un-noticed data corruption over a long period
 
 ### Rationale
