@@ -146,7 +146,7 @@ In these cases, often the variable/input of the command is the main source of th
 
 Often, common errors will be present in our documentation with solutions to the problems. To find this error:
 
-1. Try searching for the error in the [documentation](http://docs.gitlab.com/). The first result you get is an article titled: **Using SSH keys with GitLab CI/CD**.
+1. Try searching for the error in the [documentation](https://docs.gitlab.com/). The first result you get is an article titled: **Using SSH keys with GitLab CI/CD**.
 
 1. If you scroll to the Troubleshooting section of this page, you will see a section on the exact error we are facing.
 
