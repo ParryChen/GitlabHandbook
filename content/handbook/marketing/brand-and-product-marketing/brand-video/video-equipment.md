@@ -80,7 +80,7 @@ Accessories
 - Arm Mic Stand – [RODE PSA1+ Arm](https://a.co/d/bdY7EA6)
 - Desk Mic Stand - [Elgato Wave Desk Stand](https://www.amazon.com/dp/B0DGQLRP4C?ref=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4&ref_=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4&social_share=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4)
 
-### Lighting 
+### Lighting
 
 Lighting plays an important role in making webinar and streaming content look polished and professional. We prefer using LED panel lights positioned slightly offset rather than ring lights, as ring lights can shine directly into the viewer's face and create an unnatural glare in the eyes. Using LED panels at an angle helps create a more natural, flattering look without harsh reflections. You can learn more about [color temperature](https://giggster.com/guide/color-temperature-chart/) to help with lighting adjustment.
 
