@@ -12,7 +12,7 @@ notes when another colleague begins their support rotation:
 
 ### Prompt text
 
-```
+```text
 Please concisely summarize the current status of this issue, in order to hand it
 over to the next backend engineer on customer support rotation duty for the
 Groups & Projects team.
@@ -75,8 +75,8 @@ only 2 days remaining until code cutoff.
   admin_projects_vue feature flag migration work. (*Confidence: 95%*)
 - @smaglangit (*Confidence: 90%*): Ensure the fix is included in the 18.4
   milestone given the tight timeline (code cutoff in 2 days). (*Confidence: 85%*)
-</details>
 
+</details>
 
 ## Request For Support Issue Triage
 
@@ -85,7 +85,7 @@ starter questions to ask a customer before further development can happen:
 
 ### Prompt text
 
-```
+```text
 Investigate this issue, read the feature docs, suggest possible root causes and
 questions to ask the customer.
 
@@ -94,7 +94,6 @@ Identify if any other issues in the `request-for-help` project could be related.
 
 <details>
 <summary>Example output</summary>
-
 
 </details>
 
@@ -106,7 +105,7 @@ weekly status update message which is readable and easy to dig into for links.
 
 ### Prompt text
 
-```
+```text
 Generate a status update for this Epic using the following format.
 The "Achievements" section should highlight any issues closed within the last 7
 days since the last status update, with a short (1-2 sentence) summary of what
@@ -155,15 +154,15 @@ The team continues working on the final cleanup tasks to complete the Organizati
 backend essentials. All remaining issues are actively being developed and are
 targeted for the 18.4 milestone.
 
-### :tada: **Achievements**:
+### :tada: **Achievements**
 
 - No issues were completed since the last status update on 2025-09-08
 
-### :issue-blocked: **Blockers**:
+### :issue-blocked: **Blockers**
 
 - N/A
 
-### :arrow_forward: **Next**:
+### :arrow_forward: **Next**
 
 - [https://gitlab.com/gitlab-org/gitlab/-/issues/546559](https://gitlab.com/gitlab-org/gitlab/-/issues/546559): Final MR that finalizes the cleanup for changing a column default (assigned to @timmccarthy, workflow: in dev)
 - [https://gitlab.com/gitlab-org/gitlab/-/issues/553159](https://gitlab.com/gitlab-org/gitlab/-/issues/553159): Removing all references to our database schema (drop columns, indices etc) (assigned to @timmccarthy, workflow: in dev)
