@@ -249,7 +249,18 @@ For iterations on features behind feature flags, even when the changes won't be 
 
 #### Issue progress updates
 
-When an engineer is actively working (workflow of ~workflow::"In dev" or further right on current milestone) on an issue they will periodically leave status updates as top-level comments in the issue. The status comment should include the updated health status, any blockers, notes on what was done, if review has started, and anything else the engineer feels is beneficial. If there are multiple people working on it also include whether this is a front end or back end update. An update for each of MR associated with the issue should be included in the update comment. Engineers should also update the [health status](https://docs.gitlab.com/ee/user/project/issues/#health-status) of the issue at this time.
+When an engineer is actively working on an issue (workflow of ~workflow::"In dev" or further right on the current milestone) or has significant details to share on an assigned issue, they will leave status updates as top-level comments in the issue to provide an end-of-week summary.
+
+The status comment should include:
+
+- Updated health status
+- Any blockers
+- Notes on what was accomplished
+- Whether review has started
+- Any other information the engineer feels is beneficial
+- cc the EM on the update provided
+
+If multiple people are working on the issue, also include whether this is a frontend or backend update. An update for each MR associated with the issue should be included in the update comment. Engineers should also update the [health status](https://docs.gitlab.com/ee/user/project/issues/#health-status) of the issue at this time.
 
 This update need not adhere to a particular format. Some ideas for formats:
 
