@@ -30,7 +30,7 @@ For each epic of which you are the DRI add the epic URL to the prompt and run.
 {{% details summary="Epic summary prompt, click me to expand"%}}
 
 ````markdown
-Fill in this epic summary markdown template for this epic - https://gitlab.com/groups/gitlab-org/growth/-/epics/119
+Fill in epic summary markdown template for this epic and create a top-level comment with an update. 
 
 For the SUMMARY section Provide a descriptive update of what happened since the last update summary of this epic. Evaluate next steps from previous update to ensure they were achieved, or note why they weren't.
 
