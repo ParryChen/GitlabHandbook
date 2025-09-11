@@ -64,14 +64,11 @@ Multiple tools are available to help determine if the merge request will be incl
 
 ### Labels indicating inclusion in upcoming monthly release
 
-As a merge request is included in the release candidates (RC), it will receive the
-`released::candidate` label when the release candidate it is included in is deployed to
-[`pre.gitlab.com`](/handbook/engineering/infrastructure/environments/#pre). See ["What is a release candidate and when are they created?"](#what-is-a-release-candidate-and-when-are-they-created)
-for more information on release candidates. If a merge request is included in an RC, it will be part of the monthly release.
+Merge requests included in a release candidate (RC) will be part of the monthly release. See ["What is a release candidate and when are they created?"](#what-is-a-release-candidate-and-when-are-they-created) for more information on release candidates. Merge requests will receive the `released::candidate` label to indicate their inclusion into the RC.
 
 A merge request will receive the `released::published` label (which replaces the `released::candidate` label)
-when included in a packaged release, such as `13.6.0` or `13.5.2`, and deployed to
-[`release.gitlab.net`](/handbook/engineering/infrastructure/environments/#release) for both automated and manual testing.
+when included in the final release release, such as `13.6.0` or `13.5.2`, and deployed to
+[`release.gitlab.net`](/handbook/engineering/infrastructure/environments/#release).
 
 ### Merge request widget
 
@@ -82,35 +79,22 @@ This provides information to understand where in the deployment process any merg
   the `released::published` label is applied to the MR to indicate that it will be included
   in the upcoming monthly release.
 * `pre` is for release candidates and versions that are used as a preparation for a final release for self-managed users.
-  When an MR is deployed to `pre`, the `released::candidate` label is applied to the MR
-  to indicate that it will be included in the upcoming monthly release.
+  When an MR is deployed to `pre`, the `released::candidate` label is applied to the MR to indicate that it will be included in the upcoming monthly release.
+
+The merge request widget can also be used to reference where in the deployment process any merge request is:
+
 * `gstg-cny` is the [canary stage](https://about.gitlab.com/handbook/engineering/infrastructure/environments/canary-stage/) of the GitLab SaaS staging environment
 * `gprd-cny` is the [canary stage](https://about.gitlab.com/handbook/engineering/infrastructure/environments/canary-stage/) of the GitLab SaaS production environment
 * `gstg` is the staging environment for GitLab SaaS - [staging.gitlab.com](https://staging.gitlab.com/)
 * `gprd` is the production environment for GitLab SaaS - [GitLab.com](https://gitlab.com/)
 * `db/gstg` indicates post migrations included in the merge request have been executed in the staging environment.
 * `db/gprd` indicates post migrations included in the merge request have been executed in the production environment.
-* No environment in the widget means that the MR is not deployed to any environment yet
+
+No environment in the widget means that the MR is not deployed to any environment yet
 
 ### ChatOps commands
 
 GitLab team members can use ChatOps commands in the Slack `#releases` channel to check the status of merge requests.
-
-#### Check deployment status of an MR or a commit
-
-The MR URL can be provided to the command to see which environment it has been deployed to:
-
-```bash
-/chatops run auto_deploy status https://gitlab.com/gitlab-org/gitlab/-/merge_requests/121693
-```
-
-The commit SHA can also be used:
-
-```bash
-/chatops run auto_deploy status c11d293537748555a0b64a371f7d72629b3dfe9e
-```
-
-When an MR URL is provided, ChatOps will find the merge commit of the MR and any cherry-picked commits and check their deployment status. If a merge commit is used, ChatOps will check the deployment status of the given commit only.
 
 #### Check MR status with respect to monthly releases
 
@@ -166,11 +150,9 @@ You can find this out by taking a look at the [GitLab Release Managers](https://
 
 ### What is a release candidate and when are they created?
 
-A release candidate (RC) is a GitLab package that includes the changes that will make it into the final monthly release, except for the rare case where a change may need to be reverted. RCs are only created for the monthly release, not patch releases. The amount of RCs created per month will vary per release.
+A release candidate (RC) is a GitLab package that includes the changes that will make it into the final monthly release, except for the rare case where a change may need to be reverted. RCs are only created for the monthly release, not patch releases. Usually, two RCs are created per release, additional RCs can be created based on the state of Gitlab.com.
 
-There is no fixed point in time where a release manager creates a release candidate. Instead, this is based entirely on how the release process has been going, what the state is of GitLab.com, etc.
-
-Release candidates are created whenever possible, and as such there are no guarantees on creation timing. This will depend on factors such as:
+Release candidates are created in the run-up to the final release, two days before the release day. If necessary, release candidates can be created earlier if required. This will depend on factors such as:
 
 * Any incidents on GitLab.com that are or have been going on in the run-up to
   the release.
