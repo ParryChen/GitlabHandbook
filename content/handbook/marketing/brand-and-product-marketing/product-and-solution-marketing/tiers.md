@@ -81,7 +81,7 @@ See the [Tier Messaging](#tier-messaging) section for how to talk about GitLab, 
 
 ### How we used the terms CE and EE
 
-Community Edition (CE) and Enterprise Edition (EE) refer to software distributions of GitLab. We used to encourage customers to use the EE distribution since it provided the least painful upgrade path if/when users discovered they needed commercial features. If you aren't talking specifically about the distribution packages, then don't use these terms, [you are probably using them incorrectly](/handbook/communication/top-misused-terms/#enterprise-edition-to-reference-a-specific-code-or-paid-users).
+Community Edition (CE) and Enterprise Edition (EE) refer to software distributions of GitLab. We used to encourage customers to use the EE distribution since it provided the least painful upgrade path if/when users discovered they needed commercial features. If you aren't talking specifically about the distribution packages, then don't use these terms, [you are probably using them incorrectly](/handbook/communication/top-misused-terms/#enterprise_edition).
 
 ### Don't use CE/EE to refer to non-paid/paid **users**
 
