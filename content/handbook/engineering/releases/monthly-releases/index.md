@@ -14,7 +14,7 @@ The monthly release timelines are concentrated around the [release date](/handbo
 
 Overview of the steps involved on the monthly release process:
 
-![Monthly release overview](/images/engineering/releases/self_managed_release_overview.png)
+![Monthly release overview](/images/engineering/releases/monthly-releases/monthly-release-overview.jpg)
 
 * [Diagram source](https://docs.google.com/presentation/d/1YRjA1dYCXNXp06VltDYlik1MdFyzUvaeXKk69mMPcA4/edit#slide=id.g2951f7d5d31_1_0)
 
