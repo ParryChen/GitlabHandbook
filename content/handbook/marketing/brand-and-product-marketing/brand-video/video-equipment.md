@@ -75,7 +75,7 @@ USB & XLR-compatible microphone options
 - [RØDE PodMic USB With XLR and USB](https://rode.com/en-us/microphones/usb/podmic-usb?variant_sku=PODMICUSBW) – A rugged dynamic mic built for broadcast-quality audio with both XLR and USB output, offering flexibility for beginner and pro podcasters alike.
 - [Shure MV](https://www.shure.com/en-US/products/microphones/mv7?variant=MV7%252B-W&utm_source=google&utm_medium=cpc&utm_campaign=64-ao-cc-us-en-sl-jul24-conv-mco-brand&utm_term=mv7-prosp&utm_content=&vdr=sl&sfid=ao-cc&gad_source=1&gclid=Cj0KCQjw782_BhDjARIsABTv_JBkBdTu-_1x9gGrfjDyLdC9Ed29qwdXtJbM9eHghCL5Dd9L-cLkeDoaAgxTEALw_wcB) – A hybrid USB/XLR mic with rich, podcast-quality audio.
 
-Accessories 
+Accessories
 
 - Arm Mic Stand – [RODE PSA1+ Arm](https://a.co/d/bdY7EA6)
 - Desk Mic Stand - [Elgato Wave Desk Stand](https://www.amazon.com/dp/B0DGQLRP4C?ref=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4&ref_=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4&social_share=cm_sw_r_cp_ud_dp_ZDZKDHZ2PY6SS34DQHC4)
