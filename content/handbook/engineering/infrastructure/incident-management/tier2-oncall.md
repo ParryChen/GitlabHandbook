@@ -28,6 +28,8 @@ To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 On
   - Onboarding material to help team members join this rotation
   - Documentation and runbooks
 - Rotation owners must be in the escalation path for their rotations
+- Start arranging holiday on-call coverage in October
+- Publish the final holday plan before Thanksgiving
 
 ## Expectations for rotation members
 
@@ -75,3 +77,33 @@ Tier-1 must:
   - When multiple lower-severity incidents combined create a potentially broader impact
 
 - If Tier-1 needs help determining whether errors or unusual behavior in a service will affect customers, they may consult with Tier-2 SMEs
+
+## How does coverage work during holiday seasons?
+
+Holiday coverage for Tier 2 rotations requires advance planning to ensure continuous support during periods when team members may be taking time off. Each rotation owner is responsible for coordinating holiday coverage within their team.
+
+### Planning Timeline
+
+- Holiday coverage planning must begin in **October**
+- Final holiday coverage plans must be published **before Thanksgiving**
+
+### Coverage Options
+
+Teams can handle holiday coverage through several approaches:
+
+- **Extended shifts**: Team members volunteer for longer coverage periods
+- **Backup assignments**: Secondary team members provide coverage for primary on-call engineers
+- **Cross-team support**: Coordination with related teams that have overlapping expertise
+- **Reduced scope**: For teams without 24/7 coverage, clearly communicate any limitations during holiday periods
+
+### Communication Requirements
+
+- Rotation owners must communicate holiday plans to the Networking and Incident Management (NIM) team
+- Any changes to normal escalation procedures during holidays must be documented
+- Holiday coverage information should be shared in the relevant team channels and with stakeholders
+
+### Escalation During Holidays
+
+If Tier 2 coverage is unavailable during holiday periods, incidents will escalate according to standard procedures to the Engineer on Call (EOC) and Incident Manager on Call (IMOC) rotations, which maintain continuous coverage.
+
+Teams should prioritize volunteer-based holiday coverage and avoid mandating coverage that conflicts with approved time off policies.
