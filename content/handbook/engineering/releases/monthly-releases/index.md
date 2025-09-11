@@ -96,7 +96,7 @@ No environment in the widget means that the MR is not deployed to any environmen
 
 GitLab team members can use ChatOps commands in the Slack `#releases` channel to check the status of merge requests.
 
-#### Check MR status with respect to monthly releases
+#### Check the MR status with respect to monthly releases
 
 There is a ChatOps command that can be used to check the status of an MR with respect to monthly releases:
 
@@ -159,7 +159,7 @@ Release candidates are created in the run-up to the final release, two days befo
 * Any (critical) [patch releases](/handbook/engineering/releases/patch-releases) that require the attention of release
   managers.
 * Any issues with our auto-deployment pipelines.
-* Other release related work that may delay or prevent the creation of a release
+* Other release-related work that may delay or prevent the creation of a release
   candidate until said work is dealt with.
 
 In other words, if you want to know when a release candidate is created your
@@ -176,23 +176,24 @@ manual testing.
 It is up to a release manager to decide when to create a release candidate,
 taking into account the state of deployments and GitLab.com.
 
-Please do not message a release manager in private about release related
+Please do not message a release manager in private about release-related
 questions or requests. Instead, post your request/question in the [#releases](https://gitlab.slack.com/archives/C0XM5UU6B)
 channel.
 
-### When do I need to have my MR merged in order for it to be included into the monthly release?
+### When do I need to have my MR merged in order for it to be included in the monthly release?
 
 The earlier in the monthly cycle your MR is merged, the higher the chances are for it to be included in that month's release.
 
 There is no guaranteed "cut-off", "freeze" or any other date defined under which the MR will be included.
 
 Availability, security and performance of GitLab.com is a pre-requisite for any monthly release.
-When GitLab.com was not experiencing any issues, MR's merged as late as 2 days before the [release date](https://about.gitlab.com/releases/) were included in the release.
-On the opposite side, when GitLab.com stability was lower, MR's merged as early as one week before the [release date](https://about.gitlab.com/releases/) of the month were not included.
+When GitLab.com was not experiencing any issues, MRs merged as late as 2 days before the [release date](https://about.gitlab.com/releases/) were included in the release.
+
+On the opposite side, when GitLab.com stability was lower, MRs merged as early as one week before the [release date](https://about.gitlab.com/releases/) of the month were not included.
 
 In other words:
 
-**The quality and stability of what is delivered by everyone defines the final list of MRs that will be included in the monthly release.**
+**The quality and stability of what is delivered by everyone define the final list of MRs that will be included in the monthly release.**
 
 For more detailed information:
 
@@ -206,7 +207,7 @@ Any high severity issue should start with an issue labeled with the appropriate 
 Depending on the bug details, follow one of the following processes:
 
 * For [high severity security bugs](/handbook/engineering/releases/patch-releases/#patch-release-types)
-* For [high severity bugs affecting self-managed users](/handbook/engineering/releases/patch-releases/#patch-release-types). If the bug has been found close to the [release date](/handbook/engineering/releases/) of the month please also alert the Release Managers in [#releases](https://gitlab.slack.com/archives/C0XM5UU6B).
+* For [high severity bugs affecting self-managed users](/handbook/engineering/releases/patch-releases/#patch-release-types). If the bug has been found close to the [release date](/handbook/engineering/releases/) of the month, please also alert the Release Managers in [#releases](https://gitlab.slack.com/archives/C0XM5UU6B).
 * For [high severity bugs affecting GitLab.com](/handbook/engineering/deployments-and-releases/deployments/#gitlabcom-pick-label)
 * For [high severity bugs affecting security merge requests](https://gitlab.com/gitlab-org/release/docs/-/blob/master/general/security/bugs_introduced_by_security_merge_request.md)
 * For [high severity bugs affecting Dedicated](/handbook/engineering/releases/internal-releases/) 
