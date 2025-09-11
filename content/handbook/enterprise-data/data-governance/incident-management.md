@@ -14,3 +14,5 @@ description: "Incident Management covers incident definitions, creation, resolut
 ## Core Processes
 
 ### Incident Definition, Severity and Creation
+
+According to [Incident Management](https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/) from Engineering: Incidents are anomalous conditions that result in—or may lead to—service degradation or outages, requiring immediate human intervention to prevent disruptions or restore operational status.
