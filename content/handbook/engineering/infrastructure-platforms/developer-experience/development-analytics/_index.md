@@ -124,7 +124,7 @@ Over the years, we've built custom tooling for missing GitLab features (triage-o
 
 | Tool | Purpose | Repository | Status | Product Potential |
 |------|---------|------------|--------|-------------------|
-| **Data Pipelines** | Custom data processing pipelines feeding Snowflake dashboards and analytics | Multiple repos | Active | Medium - Could be integrated directly in product |
+| **Data Pipelines** | Custom data processing pipelines feeding Snowflake dashboards and analytics | [test_tooling project](https://gitlab.com/gitlab-org/ruby/gems/gitlab_quality-test_tooling), various GCS buckets, [internal events](https://docs.gitlab.com/development/internal_analytics/internal_event_instrumentation/), [Snowflake SQL queries](https://gitlab.com/gitlab-org/quality/analytics/snowflake-dashboard-sql), [alerting](https://gitlab.com/gitlab-org/quality/analytics/ci-alerts) | Active | Medium - Could be integrated directly in product |
 
 ## Dashboards
 
