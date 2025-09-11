@@ -1083,7 +1083,7 @@ Just as our partners register opportunities with GitLab, Ecosystem Sales Manager
 
 #### Amazon Web Services
 
-AWS registrations can be received submitted and managed directly through your SFDC opportunity using the Tackle Cosell integration. Instructions can be found in the [Tackle Co-Sell | How To Guide](https://docs.google.com/document/d/1LFU0jQHbC0nPxxycYI7MGLvwirsj7o-weGQVXruS9T4/edit?tab=t.0) .
+AWS registrations can be received, submitted, and managed directly through your SFDC opportunity using the Tackle Cosell integration. Instructions can be found in the [Tackle Co-Sell | How To Guide](https://docs.google.com/document/d/1LFU0jQHbC0nPxxycYI7MGLvwirsj7o-weGQVXruS9T4/edit?tab=t.0) .
 
 #### Google Cloud
 
