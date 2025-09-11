@@ -343,7 +343,10 @@ We use [geekbot](https://geekbot.com/) integrated with Slack for our async stand
 2. What are you currently working on?
 3. Anything blocking your progress?
 
-On Friday's, a brief update should be provided for any issues assigned to the current milestone in the form of an Issue comment according to the oulined [issue progress updates](#issue-progress-updates) section.
+On a weekly basis, team members share a brief update for any issues assigned to the current milestone.
+Updates are shared in issues in the form of comments following the [issue progress updates](#issue-progress-updates) guidelines.
+They should be posted on Friday (or on the last working day of the week) so that the engineering manager
+can publish a weekly update for the group on the following Monday.
 
 #### Async Monthly Retrospectives
 
