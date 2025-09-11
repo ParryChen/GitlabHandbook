@@ -187,6 +187,6 @@
 /handbook/company/culture/inclusion/ceo-dib-statement/ /handbook/company/culture/inclusion/ 301
 
 # Cloud Connector ownership split - remove 2025-12-15
-/handbook/engineering/architecture/design-documents/cloud_connector/decisions/001_lb_entry_point.md /handbook/engineering/architecture/design-documents/cloud_connector/authentication/decisions/auth_001_lb_entry_point.md 301
-/handbook/engineering/architecture/design-documents/cloud_connector/decisions/002_remove_oidc_key_discovery.md /handbook/engineering/architecture/design-documents/cloud_connector/authentication/_index.md 301
-/handbook/engineering/architecture/design-documents/cloud_connector/decisions/003_unit_primitives.md /handbook/engineering/architecture/design-documents/cloud_connector/fulfillment/decisions/prov_001_unit_primitives.md 301
+/handbook/engineering/architecture/design-documents/cloud_connector/decisions/001_lb_entry_point/ /handbook/engineering/architecture/design-documents/cloud_connector/authentication/decisions/auth_001_lb_entry_point/ 301
+/handbook/engineering/architecture/design-documents/cloud_connector/decisions/002_remove_oidc_key_discovery/ /handbook/engineering/architecture/design-documents/cloud_connector/authentication/ 301
+/handbook/engineering/architecture/design-documents/cloud_connector/decisions/003_unit_primitives/ /handbook/engineering/architecture/design-documents/cloud_connector/fulfillment/decisions/prov_001_unit_primitives/ 301
