@@ -73,13 +73,13 @@ when included in the final release release, such as `13.6.0` or `13.5.2`, and de
 ### Merge request widget
 
 The merge request widget shows the environment and the time of deployment in every merge request.
-This provides information to understand where in the deployment process any merge request is:
+This provides information to understand where in the release process any merge request is:
 
 * `release` is for the final version that is going out for self-managed users. When an MR is deployed to `release`,
   the `released::published` label is applied to the MR to indicate that it will be included
   in the upcoming monthly release.
 * `pre` is for release candidates and versions that are used as a preparation for a final release for self-managed users.
-  When an MR is deployed to `pre`, the `released::candidate` label is applied to the MR to indicate that it will be included in the upcoming monthly release.
+  When an MR is included in a release candidate, the `released::candidate` label is applied to the MR to indicate that it will be included in the upcoming monthly release.
 
 The merge request widget can also be used to reference where in the deployment process any merge request is:
 
@@ -136,10 +136,6 @@ into the release. Such notifications are shared in Slack [#releases](https://git
 
 > :mega: The stable branch has been created and the release candidate is tagged. Barring any show-stopping issues, this is the final commit to be released on the 21st. https://gitlab.com/gitlab-org/security/gitlab/-/commits/18-3-stable-ee
 
-The last commit to make it into the release will have a message similar to this:
-
-> :mega: The final release candidate has been tagged. Past this point, no new code can be added to the release that was not included in the final RC. https://gitlab.com/gitlab-org/security/gitlab/-/commits/18-3-stable-ee
-
 Merge Requests that have been included in the monthly release will receive [a label indicating inclusion](#labels-indicating-inclusion-in-upcoming-monthly-release).
 
 ## Frequently Asked Questions
@@ -150,7 +146,7 @@ You can find this out by taking a look at the [GitLab Release Managers](https://
 
 ### What is a release candidate and when are they created?
 
-A release candidate (RC) is a GitLab package that includes the changes that will make it into the final monthly release, except for the rare case where a change may need to be reverted. RCs are only created for the monthly release, not patch releases. Usually, two RCs are created per release, additional RCs can be created based on the state of Gitlab.com.
+A release candidate (RC) is a GitLab package that includes the changes that will make it into the final monthly release, except for the rare case where a change may need to be reverted. RCs are only created for the monthly release, not patch releases. Usually, one RC is created per release, additional RCs can be created based on the state of Gitlab.com.
 
 Release candidates are created in the run-up to the final release, two days before the release day. If necessary, release candidates can be created earlier if required. This will depend on factors such as:
 
