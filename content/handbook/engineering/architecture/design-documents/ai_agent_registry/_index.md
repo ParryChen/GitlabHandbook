@@ -14,9 +14,9 @@ toc_hide: true
 
 ## Summary
 
-This blueprint presents the implementation of a Flow Registry as part of the AI Gateway to centrally manage GitLab's growing collection of internal Duo Agent Platform flows.
+This blueprint presents the implementation of a Flow Registry as part of the AI Gateway to centrally manage GitLab's growing collection of Duo Agent Platform flows.
 As GitLab continues transforming AI features to be agentic and building new agent capabilities, there is a need for a standardized approach to building, managing, and orchestrating these agent setups.
-The proposed Flow Registry will serve as a single entry point for internal agentic AI development and orchestration across the GitLab platform.
+The proposed Flow Registry will serve as a single entry point for agentic AI development and orchestration across the GitLab platform.
 
 ## Preamble
 
@@ -25,8 +25,8 @@ These concepts explain general details, while specific implementation details ca
 
 ### Large Language Models
 
-Large Language Models (LLMs) are powerful text processing systems capable of understanding, reasoning, and generating human-like responses across diverse domains.
-These AI systems are trained on vast amounts of text data from books, articles, and web content, allowing them to learn patterns in language and develop a broad understanding of human knowledge.
+Large Language Models (LLMs) are AI systems that process and generate code and text by identifying patterns in vast amounts of training data, enabling them to produce coherent, contextually relevant responses across diverse topics and tasks
+LLMs  are trained on vast amounts of text data from books, articles, and web content, source code repositories etc, allowing to learn patterns in language and develop a broad understanding of human knowledge.
 LLMs work by processing input text and predicting the most appropriate next words or phrases, enabling them to engage in conversations, answer questions, write content,
 and assist with various language-related tasks.
 
@@ -41,7 +41,7 @@ Prompting techniques range from simple questions to complex multi-step instructi
 ### Agents
 
 LLMs are great at text generation but cannot directly interact with the real world.
-To solve this limitation, we connect external tools (such as web search, APIs, or database queries) to the LLM by implementing advanced prompting.
+To solve this limitation, we connect external tools (such as web search, APIs, or database queries) to the LLM and implement advanced prompts leveraging tool use.
 The LLM decides which tools to use based on the user's input, and then the system executes the selected tools to provide the user with actual real-world data.
 For example, if the user asks "What's the current weather in New York?", the LLM would choose to use a web search tool.
 An agent is this combination of an LLM with external tools that enables it to take actions and achieve specific goals in the real world.
@@ -107,7 +107,7 @@ Based on the goal and motivation, we define the following objectives:
 ## Implementation details
 
 At GitLab, we use LangGraph, a framework built on top of LangChain that enables the creation of complex, stateful, and multi-agent setups using directed graphs.
-Every graph consists of nodes that contain specific logic (such as LLM calls, tool executions, or Python code) and edges that control the flow between these nodes.
+Every graph consists of nodes that contain specific logic (such as LLM calls, tool executions, or Python code) and edges that orchestrate the nodes governing the order of operations.
 This allows us to create complex agent behaviors by connecting different components together.
 To share data between all parts of the graph, LangGraph provides a shared state object that nodes can read from and update.
 
@@ -132,11 +132,11 @@ that served as the basis for several demo recordings:
 
 #### 1\. Components
 
-Components are the basic atomic units of operations to compose agent setups; they represent a certain responsibility.
+Components are the basic atomic units of operations to compose agentic flows; they represent an entity with a certain role in a process.
 For example, a component can be responsible for reviewing a merge request, or a component can be responsible for writing a new unit test to improve test coverage for a project.
 One can perceive components as individuals within an organization, to whom various tasks in a business process can be delegated. Those tasks can vary in complexity and
 be as simple as a one-off interaction (for example, sending an email), to more elaborate tasks like reviewing a merge request. What creates an important distinction is the fact that
-components must have **a single role** in the agent setup.
+components must have **a single role** in a flow.
 For example, when a feature is being developed, an engineer creates the feature implementation,
 but a technical writer is responsible for providing user-facing documentation.
 Each of those personas is an expert in their field, which ensures quality of their outputs.
@@ -224,7 +224,7 @@ subsequent components within a graph will have their inputs present.
 
 Some [components](#proposed-components) may serve as customizable blueprints flexible enough
 to be reused in different roles. To specify a generic component into a
-distinct role, one assigns them a [prompt](#4-prompts), and then defines the component permissions with an
+distinct role, one assigns them a [prompt](#4-prompts), and then defines the component abilities with an
 assigned set of [tools](#5-tools), that restrict actions available to an individual in the role in the modeled process.
 
 The diagram below pictures role specification:
@@ -333,9 +333,9 @@ All prompts have to be placed into the prompt registry defined in the AI Gateway
 #### 5\. Tools
 
 Tools represent actions in the external environment that a component can take in the course of its execution.
-By way of analogy, tools can be imagined as permissions assigned to a role in an organization.
+By way of analogy, tools can be imagined as skills possessed by an individual, then for such an individual to play an appointed role in an organization, it is required to possess correct set of skills, to match their role description.
 For example, a CFO can issue financial statements on behalf of a whole organization,
-while a database admin has direct access to a database server. In the same fashion, tools should be
+while a database admin can restart a database server. In the same fashion, tools should be
 assigned to components based on their role in a Flow setup.
 
 ##### Implementation
