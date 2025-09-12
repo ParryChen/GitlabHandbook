@@ -14,13 +14,11 @@ View the [program application page](https://about.gitlab.com/solutions/startups/
 
 ## How to reach us
 
-* DRI's: 
-
+* DRI's:
 * [@akarsten1](https://gitlab.com/akarsten1)
 * [@mhanks](https://gitlab.com/mhanks)
+* Slack channel: `#startups-program`
 
-* Slack channel: `#startups-program-questions`
-* Email: `startups@gitlab.com`
 
 ## How we manage the program
 
@@ -72,7 +70,8 @@ During **Year Two**, you'll receive:
 ### How to Quote
 
 Please find the most accurate up to date instructions for quotation via the Link Below. 
-- [Startups Promotional Offer Process](https://docs.google.com/document/d/1K7WuBPstzAKShxcfTnAc-rEn99brdwePEN-gqDDFYHo/edit?tab=t.0)
+
+* [Startups Promotional Offer Process](https://docs.google.com/document/d/1K7WuBPstzAKShxcfTnAc-rEn99brdwePEN-gqDDFYHo/edit?tab=t.0)
 
 When creating a quote at either 50% (Seed Y2, Early Y1 ) or 25% discount (Early Y2), please follow the below steps;
 
