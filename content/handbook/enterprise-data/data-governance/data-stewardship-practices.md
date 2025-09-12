@@ -200,4 +200,6 @@ As the data governance team works towards defining and establishing data steward
 
 ## Conclusion
 
-Data stewardship practices are essential for organizations seeking to maximize the value of their data assets while managing associated risks. The role of data stewards continues to evolve with technological advances, but their fundamental mission remains constant: ensuring that data serves the organization's strategic objectives while maintaining the highest standards of quality, security, and compliance.
+Data stewardship practices are essential for organizations seeking to maximize the value of their data assets while managing associated risks. The role of data stewards continues to
+evolve with technological advances, but their fundamental mission remains constant: ensuring that data serves the organization's strategic objectives while maintaining the highest
+standards of quality, security, and compliance.
