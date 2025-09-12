@@ -25,7 +25,6 @@ Ensure highly effective testing across all teams by providing test frameworks an
 * Incident and bug analysis for GitLab.com and Dedicated - identifying test gaps and working with development teams to improve testing
 * Effective quarantine process to quickly identify and isolate flaky tests for stage groups to fix or remove
 
-
 ## Team members
 
 {{< team-by-manager-slug "ndenisenko" >}}
