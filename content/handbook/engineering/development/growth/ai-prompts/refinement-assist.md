@@ -158,5 +158,5 @@ This process should evolve based on team feedback and results. Regular review se
 
 ---
 
-**Last Updated**: 12/09/2025
+**Last Updated**: 2025-09-12
 **Process Owner**: [Roy Liu]
