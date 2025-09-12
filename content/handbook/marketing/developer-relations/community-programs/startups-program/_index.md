@@ -15,8 +15,10 @@ View the [program application page](https://about.gitlab.com/solutions/startups/
 ## How to reach us
 
 * DRI's: 
-- [@akarsten1](https://gitlab.com/akarsten1)
-- [@mhanks](https://gitlab.com/mhanks)
+
+* [@akarsten1](https://gitlab.com/akarsten1)
+* [@mhanks](https://gitlab.com/mhanks)
+
 * Slack channel: `#startups-program-questions`
 * Email: `startups@gitlab.com`
 
