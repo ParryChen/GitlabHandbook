@@ -111,11 +111,13 @@ GitLab has 3 tiers: Free, Premium, and Ultimate. Distribution doesn't imply whic
 
 ✅ Correct: "Let's move this feature from Ultimate to Free."
 
->**Note:** Talking about "open sourcing a feature" is highly preferred to saying we want to "move a feature to Free." Open source calls attention to the fact that not only is the feature available for $0 now, it's also available for open community contribution in our MIT licensed codebase. "Free" only calls attention to the $0 price without highlighting our open source community.
+{{% alert title="Note" color="primary" %}}
+Talking about "open sourcing a feature" is highly preferred to saying we want to "move a feature to Free." Open source calls attention to the fact that not only is the feature available for $0 now, it's also available for open community contribution in our MIT licensed codebase. "Free" only calls attention to the $0 price without highlighting our open source community.
+{{% /alert %}}
 
 ## GitLab trials
 
-We offer a [free trial for self-managed GitLab](https://about.gitlab.com/free-trial/?hosted=saas) as well as a [free trial for GitLab.com Ultimate](https://about.gitlab.com/free-trial/?hosted=self-managed).
+We offer a [free trial for self-managed GitLab](https://about.gitlab.com/free-trial/?hosted=self-managed) as well as a [free trial for GitLab.com Ultimate](https://about.gitlab.com/free-trial/?hosted=saas).
 
 ### Why offer a free trial when we already have free tiers?
 
