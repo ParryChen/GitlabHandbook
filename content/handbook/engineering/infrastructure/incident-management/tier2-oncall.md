@@ -28,8 +28,8 @@ To initiate onboarding of a new Tier 2 team, follow the guidelines in [Tier 2 On
   - Onboarding material to help team members join this rotation
   - Documentation and runbooks
 - Rotation owners must be in the escalation path for their rotations
-- Start arranging holiday on-call coverage in October
-- Publish the final holday plan before Thanksgiving
+- Start arranging [holiday on-call coverage](#how-does-coverage-work-during-holiday-seasons) in October
+- Publish the final holiday plan before the 4th Thursday in November (US Thanksgiving holiday)
 
 ## Expectations for rotation members
 
@@ -85,7 +85,7 @@ Holiday coverage for Tier 2 rotations requires advance planning to ensure contin
 ### Planning Timeline
 
 - Holiday coverage planning must begin in **October**
-- Final holiday coverage plans must be published **before Thanksgiving**
+- Final holiday coverage plans must be published **before the 4th Thursday in November** (US Thanksgiving holiday)
 
 ### Coverage Options
 
@@ -98,7 +98,7 @@ Teams can handle holiday coverage through several approaches:
 
 ### Communication Requirements
 
-- Rotation owners must communicate holiday plans to the Networking and Incident Management (NIM) team
+- Rotation owners must communicate holiday plans to the [Networking and Incident Management](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) (NIM) team
 - Any changes to normal escalation procedures during holidays must be documented
 - Holiday coverage information should be shared in the relevant team channels and with stakeholders
 
