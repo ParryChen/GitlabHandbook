@@ -7,6 +7,8 @@ description: "We own and maintain code editor extensions for JetBrains, Visual S
 
 We bring GitLab’s core features and AI capabilities directly into developer workflows, unlocking productivity by making GitLab accessible in the tools developers use every day.
 
+**Note:** Along with the [Core Editor Extension](/handbook/engineering/ai/core-editor-extensions/) team, we are responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group)]
+
 ---
 
 ## 👨‍💻 Team Members
@@ -23,11 +25,24 @@ Below are our [stable counterparts](/handbook/leadership/#stable-counterparts)
 
 ---
 
-## Where to find us
+## 💬 Where to find us
 
 ### Slack
 
+- Team:
+  - [#g_editor-extensions](https://gitlab.slack.com/archives/C058YCHP17C) -
+  - [#g_editor-extensions_social](https://gitlab.slack.com/archives/C062W19B8NR)
+  - [#g_editor-extensions-standup](https://gitlab.slack.com/archives/C058YCWPKMG)
+- Projects
+  - Language Server: [#f_language_server](https://gitlab.slack.com/archives/C05B1PFHRPU)
+  - JetBrains extension: [#f_jetbrains_plugin](https://gitlab.slack.com/archives/C02UY9XKABH)
+  - Visual Studio extension: [#f_visual_studio_extension](https://gitlab.slack.com/archives/C0581SE363C)
+  - Eclipse extension: [##f_eclipse_plugin](https://gitlab.enterprise.slack.com/archives/C07MKHCFGHG)
+  - Neovim extension: [#f_neovim_plugin](https://gitlab.slack.com/archives/C05BF7L6PEX)
+
 ### Shared Calendar
+
+Editor Extensions Shared Calendar (Calendar ID: c_673d889354d021f7fa9f20a003b5867185a9bf12989b5eaacbc8b537cc9ef27c@group.calendar.google.com)
 
 ---
 
@@ -96,8 +111,8 @@ We use the issue `Status` field to indicate state, following the [Product Develo
 
 ### Issues Boards
 
-- [By assignee]()
-- [By Status]()
+- [By assignee](https://gitlab.com/groups/gitlab-org/-/boards/9154815?label_name[]=group%3A%3Aeditor%20extensions)
+- [By Status](https://gitlab.com/groups/gitlab-org/-/boards/9651444?label_name%5B%5D=group%3A%3Aeditor%20extensions)
 
 ### Tickets' refinement
 
@@ -130,7 +145,6 @@ To contribute or push a ticket forward:
 
 ---
 
-
 #### How to Participate (for non-team members)
 
 If you want to bring an issue to the attention of the team, please create an issue, if no issue exist yet, then reach out on [#g_editor-extensions](https://gitlab.enterprise.slack.com/archives/C058YCHP17C)
@@ -151,12 +165,12 @@ If you want to bring an issue to the attention of the team, please create an iss
 
 ### Planning
 
-Some desc.
+Following the ticket refinement and getting our priorities in order, below is our planning process
 
 {{% details summary="Expand for more details"%}}
 
-
 #### Milestone Planning Issues
+
 We use [Milestone Planning Issues](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/?sort=created_date&state=all&label_name%5B%5D=Planning%20Issue)
 to define our goals for the current/upcoming milestone.
 The PM and EM are responsible for aligning on the goals.
@@ -181,6 +195,13 @@ We use three weights to give a rough estimate of the issue's complexity. The wei
 
 #### Flexibility & assigning deliverables
 
+While the monthly milestone issue shape our product priority every month including both [Deliverable](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Deliverable) & [Stretch](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Stretch) requirements, due to the very dynamic environment of AI engineering, the quickly changing requirements, and the focus on quality and resolving user issues ASAP, we need to plan on shorter periods to be able to adopt as needed and re-focus our attention quickly.
+
+For those reasons we assign [Deliverable](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Deliverable) to the issues we prioritize and expect to ship every 2 weeks:
+
+- At the start of the milestone, following the [ticket refinement process](#tickets-refinement) then creating the [milestone planning issue](#milestone-planning-issues)
+- Mid-milestone following the second [ticket refinement process](#tickets-refinement)
+
 {{% /details %}}
 
 ### Team sync meetings
@@ -189,7 +210,7 @@ We have a sync meeting once per week. This is collaborative meeting between this
 
 - Recordings are uploaded to the [Editor Extensions Category](https://www.youtube.com/playlist?list=PL05JrBw4t0KoC0pFfuNOAQjKxe4_ypFKc) playlist on GitLab Unfiltered.
 - The timing of the call alternate every week between APAC/AMER & EMEA/AMER so everyone in both team in different timezones can join sync conveniently at least every other call, and everyone can contribute async as well every week
-- [Sync Meeting Agenda](https://docs.google.com/document/d/1UJg-Prf5qGjiGImvaYl5HNjMcJddoeE4u33Ri6SxQ6g), agenda is open, everyone in the team is invited to bring relevant topics to align on
+- [Weekly Sync Meeting Agenda](https://docs.google.com/document/d/1UJg-Prf5qGjiGImvaYl5HNjMcJddoeE4u33Ri6SxQ6g), agenda is open, everyone in the team is invited to bring relevant topics to align on
 
 ### Weekly async updates
 
@@ -209,8 +230,16 @@ Team members post weekly async updates on the in progress issues using the [Dev 
 
 ---
 
-## Dashboards and Monitoring
-
----
-
 ## Useful Links
+
+- **Planning**
+  - [Issues Board By Assignee](https://gitlab.com/groups/gitlab-org/-/boards/9154815?label_name[]=group%3A%3Aeditor%20extensions)
+  - [Issues Board By Assignee](https://gitlab.com/groups/gitlab-org/-/boards/9651444?label_name%5B%5D=group%3A%3Aeditor%20extensions)
+  - [Milestones Planning Issues](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/?sort=created_date&state=all&label_name%5B%5D=Planning%20Issue)
+- **Dashboard & Monitoring**
+  - [Tableau code suggestions IDE metrics](https://10az.online.tableau.com/#/site/gitlab/views/PDCodeSuggestions/IDEMetrics)
+  - [Agent Platform Session Error Rates](https://session-error-rates-dashboard-87d159.gitlab.io/)
+- **Miscellaneous**
+  - [Weekly Sync Meeting Agenda](https://docs.google.com/document/d/1UJg-Prf5qGjiGImvaYl5HNjMcJddoeE4u33Ri6SxQ6g)
+  - [Category Direction - Editor Extensions](https://about.gitlab.com/direction/create/editor_extensions/)
+  - [Team's Youtube Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KoC0pFfuNOAQjKxe4_ypFKc) on GitLab Unfiltered Channel
