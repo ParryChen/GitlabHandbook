@@ -75,11 +75,8 @@ when included in the final release, such as `13.6.0` or `13.5.2`, and deployed t
 The merge request widget shows the environment and the time of deployment in every merge request.
 This provides information to understand where in the release process any merge request is:
 
-* `release` is for the final version that is going out for self-managed users. When an MR is deployed to `release`,
-  the `released::published` label is applied to the MR to indicate that it will be included
-  in the upcoming monthly release.
-* `pre` is for release candidates and versions that are used as a preparation for a final release for self-managed users.
-  When an MR is included in a release candidate, the `released::candidate` label is applied to the MR to indicate that it will be included in the upcoming monthly release.
+* `release` is for the final version that is going out for self-managed users. When an MR is deployed to [`release.gitlab.net`](/handbook/engineering/infrastructure/environments/#release) instance, the `released::published` label is applied to the MR to indicate that it will be included in the upcoming monthly release.
+* `pre` is for release candidates and versions that are used as a preparation for a final release for self-managed users. When an MR is included in a release candidate, the `released::candidate` label is applied to the MR to indicate that it will be included in the upcoming monthly release.
 
 The merge request widget can also be used to reference where in the deployment process any merge request is:
 
