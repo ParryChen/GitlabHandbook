@@ -27,7 +27,7 @@ The end-to-end process consists on the following stages:
     the current commit running on GitLab.com. In case of incidents on GitLab.com, a different commit might be choosen, this means that the availability and
     stability of GitLab.com deployments will determine the cutoff date for inclusion in the release. This commit is announced in multiple Slack engineering channels, including
     [#releases](https://gitlab.slack.com/archives/C0XM5UU6B), [#development](https://gitlab.slack.com/archives/C02PF508L), [#backend](https://gitlab.slack.com/archives/C8HG8D9MY), and [#frontend](https://gitlab.slack.com/archives/C0GQHHPGW).
-1. **Release candidate** - A test release candidate (RC) is created, along with a stable branch for the targeted [semver](https://semver.org) version. The release candidate package is built,
+1. **Release candidate** - A test [release candidate (RC)](#what-is-a-release-candidate-and-when-are-they-created) is created, along with a stable branch for the targeted [semver](https://semver.org) version. The release candidate package is built,
     tested and deployed to the [pre environment](/handbook/engineering/infrastructure/environments/#pre). A successful outcome indicates this package can be used as the final version. At this point [release managers](https://about.gitlab.com/community/release-managers/) will
     announce the final commit to be included in the release.
 1. **Tag** - Release managers tag the final version of the release based on the release candidate. The release is built and deployed to the [Release environment](/handbook/engineering/infrastructure/environments/#release).
@@ -67,7 +67,7 @@ Multiple tools are available to help determine if the merge request will be incl
 Merge requests included in a release candidate (RC) will be part of the monthly release. See ["What is a release candidate and when are they created?"](#what-is-a-release-candidate-and-when-are-they-created) for more information on release candidates. Merge requests will receive the `released::candidate` label to indicate their inclusion into the RC.
 
 A merge request will receive the `released::published` label (which replaces the `released::candidate` label)
-when included in the final release release, such as `13.6.0` or `13.5.2`, and deployed to
+when included in the final release, such as `13.6.0` or `13.5.2`, and deployed to
 [`release.gitlab.net`](/handbook/engineering/infrastructure/environments/#release).
 
 ### Merge request widget
@@ -125,7 +125,7 @@ GitLab team members can view the [internal Grafana dashboard "Release Informatio
 
 The due date for merge requests to be included in the upcoming monthly release is set to the date when the initial release candidate and the stable branches are created. Past that point, no more features will be included in the monthly release.
 
-The monthly release dashboard also contains a panel that describe the current status whether it is open and accepting deployed merge requests or if it's already closed and no new features can be added. 
+The monthly release dashboard also contains a panel that describes the current status whether it is open and accepting deployed merge requests or if it's already closed and no new features can be added. 
 
 The metrics used to display this information are updated automatically throughout the [monthly releases process](#monthly-release-process).
 
