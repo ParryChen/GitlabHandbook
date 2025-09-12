@@ -40,7 +40,7 @@ Root cause analysis findings are useful beyond those participating in the projec
 
 ### Expected turnaround time
 
-The RCA should be available to share with customers seven days after the incident is resolved. This applies only to incidents where an [incident review](/handbook/engineering/infrastructure-platforms/incident-review/) is completed.
+The public RCA should be available seven business days after the incident is resolved. This applies only to Severity 1 incidents.
 
 ## Notes
 
