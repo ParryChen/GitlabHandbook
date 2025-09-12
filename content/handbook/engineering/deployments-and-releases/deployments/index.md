@@ -127,6 +127,17 @@ Anyone can **halt or block a deployment to Production** by:
 
 3. Alert the Release Managers in the [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel.
 
+#### Migration Execution During Deployment Blocks
+
+When the `blocks deployments` label is active:
+
+- **Canary deployments continue**: Deployments to staging-canary (gstg-cny) and production-canary (gprd-cny) are not blocked
+- **Migrations continue in canary stages**: Database migrations execute as part of canary deployments to maintain code-migration compatibility validation
+- **Main environment promotions are blocked**: Promotions to staging (gstg) and production (gprd) are prevented
+- **Post-deploy migrations are blocked**: Manual post-deploy migration pipelines will not execute
+
+This design ensures continuous validation of code changes and migrations while creating deploy pressure only for main environment promotions.
+
 In addition, automated deployments to **any production environment** (including [canary]), are
 halted during the change lock period. Currently, the change lock period is between every **Friday 23:00 UTC and Monday 06:00 UTC** as well as during any [scheduled Production Change periods](/handbook/engineering/infrastructure-platforms/change-management/#production-change-lock-pcl).
 
