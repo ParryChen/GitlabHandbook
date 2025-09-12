@@ -130,7 +130,6 @@ sequenceDiagram
     Note over Rails: Step 1: Local Database Transaction
     Rails->>RailsDB: BEGIN Transaction
 
-    Note over Rails: Step 2: Pre-flight Claims Acquisition
     Rails->>Rails: Validate all models
     Rails->>Rails: Collect claims from all models
     Rails->>Rails: Generate batch BeingUpdateRequest
@@ -153,7 +152,7 @@ sequenceDiagram
     Rails->>RailsDB: Insert lease in leases_outstanding
     Rails->>RailsDB: COMMIT Transaction
     
-    Note over Rails: Step 3: Lease Commitment
+    Note over Rails: Step 2: Lease Commitment
     Rails->>TopologyService: CommitUpdate(lease_id)
     
     TopologyService->>CloudSpanner: BEGIN Transaction
