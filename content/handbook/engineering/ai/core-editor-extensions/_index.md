@@ -65,7 +65,7 @@ When the discussion is finished, we stop the recording and stay on the call for 
 
 Editor extensions systems host features and modules owned by different groups.
 
-The [Ownership and Boundaries](/handbook/engineering/ai/editor-extensions/ownership/) page provides clarity and a clear expectation between all parties who author/maintain features in our systems.
+The [Ownership and Boundaries](/handbook/engineering/ai/core-editor-extensions/ownership/) page provides clarity and a clear expectation between all parties who author/maintain features in our systems.
 
 ## Group processes
 

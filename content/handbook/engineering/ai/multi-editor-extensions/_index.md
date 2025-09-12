@@ -9,7 +9,7 @@ We bring GitLab’s core features and AI capabilities directly into developer wo
 
 ---
 
-## 🚀 Team Members
+## 👨‍💻 Team Members
 
 {{< team-by-manager-slug "aelhusseiny" >}}
 
@@ -23,7 +23,15 @@ Below are our [stable counterparts](/handbook/leadership/#stable-counterparts)
 
 ---
 
-## 👨‍💻 Scope
+## Where to find us
+
+### Slack
+
+### Shared Calendar
+
+---
+
+## 💻 Scope
 
 ### Our team owns the following products
 
@@ -48,7 +56,7 @@ Below are our [stable counterparts](/handbook/leadership/#stable-counterparts)
    3. [Backlog](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3ANeovim)
    4. Slack Channel: [#f_neovim_plugin](https://gitlab.enterprise.slack.com/archives/C05BF7L6PEX)
 
-### As well as co-own with the [Core Editor Extensions](/handbook/engineering/ai/core-editor-extensions/) team
+### As well as co-own with the Core Editor Extensions team
 
 1. **GitLab Language Server**
    1. [Repo](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp)
@@ -63,7 +71,9 @@ Something about how we take this as an iterative approach
 
 ### Issues' state
 
-We use the issue `Status` field to indicate state, following the [Product Development Flow](https://handbook.gitlab.com/handbook/product-development/how-we-work/product-development-flow/)
+We use the issue `Status` field to indicate state, following the [Product Development Flow](/product-development/how-we-work/product-development-flow/)
+
+{{% details summary="Expand for more details"%}}
 . To keep things simple, we focus on the main states below and optionally use others when appropriate.
 
 - **New →** Not yet prioritized or refined.
@@ -82,6 +92,8 @@ We use the issue `Status` field to indicate state, following the [Product Develo
 
 **Note:** We chose `Planning breakdown` & `Ready for development` as these statues exist on both Issues and Tasks, letting us build one unified set of boards and embedded tables with a single status filter easily.
 
+{{% /details %}}
+
 ### Issues Boards
 
 - [By assignee]()
@@ -91,13 +103,15 @@ We use the issue `Status` field to indicate state, following the [Product Develo
 
 Every two weeks we run a refinement checkpoint to keep the top of the backlog current and focused. The goals are to re-prioritize and adopt to the changing requirements, and customer issues support needed so the next tickets to pick up are always clear,, and give everyone a chance to surface and champion issues (new/urgent bugs, tech improvements or debt). This cadence provides consistent oversight to confirm priorities, capture new work, and prevent items from slipping through.
 
-{{% details summary="This is the summary text, click me to expand"%}}
+{{% details summary="Expand for more details"%}}
 
 #### [Rolling Backlog Issue](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/248)
 
 This updated ticket is the output of this refinement process, it serves as a visible, prioritized, and team-reviewed top-of-backlog list for every scope we own.
 
 **Note:** We also take into account most thumbed up tickets to make sure we also capture community feedback.
+
+---
 
 #### How to Participate (for team members)
 
@@ -114,9 +128,14 @@ To contribute or push a ticket forward:
   - tag EM + PM in your comment
   - For example, comment why this issue is not longer needed, should not be priotize now, is blocked by other work, is urgent or time-sensitive, is missing info, etc..
 
+---
+
+
 #### How to Participate (for non-team members)
 
 If you want to bring an issue to the attention of the team, please create an issue, if no issue exist yet, then reach out on [#g_editor-extensions](https://gitlab.enterprise.slack.com/archives/C058YCHP17C)
+
+---
 
 #### Flow
 
@@ -132,13 +151,61 @@ If you want to bring an issue to the attention of the team, please create an iss
 
 ### Planning
 
+Some desc.
+
+{{% details summary="Expand for more details"%}}
+
+
+#### Milestone Planning Issues
+We use [Milestone Planning Issues](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/?sort=created_date&state=all&label_name%5B%5D=Planning%20Issue)
+to define our goals for the current/upcoming milestone.
+The PM and EM are responsible for aligning on the goals.
+The planning issues are [created automatically](https://gitlab.com/gitlab-org/editor-extensions/meta/-/tree/main#issue-creation-process) every month.
+
+---
+
+#### Estimates
+
+We use three weights to give a rough estimate of the issue's complexity. The weight is made out of two parts:
+
+- `1` - day or two of effort
+- `2` - week of effort
+- `3` - week and a half of effort
+
+**Notes:**
+
+1. Everything with a base weight above `3` should be a spike that will result in one or more issues with estimated weight.
+2. These are estimates for someone familiar with the codebase/system, you can add extra weight `1` or `2` to the base weight if you are new to the team/codebase/system.
+
+---
+
+#### Flexibility & assigning deliverables
+
+{{% /details %}}
+
 ### Team sync meetings
+
+We have a sync meeting once per week. This is collaborative meeting between this team and the [Core Editor Extension](/handbook/engineering/ai/core-editor-extensions/) team
+
+- Recordings are uploaded to the [Editor Extensions Category](https://www.youtube.com/playlist?list=PL05JrBw4t0KoC0pFfuNOAQjKxe4_ypFKc) playlist on GitLab Unfiltered.
+- The timing of the call alternate every week between APAC/AMER & EMEA/AMER so everyone in both team in different timezones can join sync conveniently at least every other call, and everyone can contribute async as well every week
+- [Sync Meeting Agenda](https://docs.google.com/document/d/1UJg-Prf5qGjiGImvaYl5HNjMcJddoeE4u33Ri6SxQ6g), agenda is open, everyone in the team is invited to bring relevant topics to align on
 
 ### Weekly async updates
 
-### Issues labels & statuses
+Team members post weekly async updates on the in progress issues using the [Dev Checkin (editor-extensions)](https://gitlab.com/groups/gitlab-org/editor-extensions/-/comment_templates) comment template
 
-### Retro?
+### Issues' labels
+
+| Label | Description |
+|---|---|
+| [`Editor Extensions::JetBrains`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3AJetBrains) | JetBrains IDE plugin features, and maintenance. |
+| [`Editor Extensions::Visual Studio`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3AVisual%20Studio) | Visual Studio IDE plugin features, and maintenance. |
+| [`Editor Extensions::Neovim`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3ANeovim) | Neovim IDE plugin features, and maintenance. |
+| [`Editor Extensions::Eclipse`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3AEclipse) | Eclipse  IDE plugin features, and maintenance. |
+| [`Editor Extensions::Language Server`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3ALanguage%20Server) | Shared LSP features, maintenance, and IDE-parity efforts. |
+| [`Editor Extensions::All`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3AAll) | Cross-cutting items impacting multiple editor extensions. |
+| [`Deliverable`](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Deliverable) | Committed items for the milestone / must-ship work. |
 
 ---
 
