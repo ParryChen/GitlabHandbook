@@ -119,7 +119,7 @@ During a [stealth operation](#stealth-operations), the Red Team may:
 
 - Begin an operation assuming a breach has occurred, meaning the team will have some level of access to resources that are not exposed publicly.
 - Attempt to gain access to team member accounts on any GitLab-managed platform (GitLab.com, Google, Slack, Zoom, etc).
-- Attempt to gain access to company-issued laptops using techniques like [drive-by attacks](https://attack.mitre.org/techniques/T1189/), [spearphishing with attachments](https://attack.mitre.org/techniques/T1566/001/), and [supply chain compromises](https://attack.mitre.org/techniques/T1195/).
+- Attempt to gain access to company-issued laptops using techniques like [drive-by attacks](https://attack.mitre.org/techniques/T1189/), [spearphishing with attachments](https://attack.mitre.org/techniques/T1566/001/), and [supply chain compromises](https://attack.mitre.org/techniques/T1195/). Specific [exclusions to this technique](https://internal.gitlab.com/handbook/security/security_operations/red_team/private_roe/#laptop-exclusions) are listed in the internal handbook.
 - Search for credential data on any compromised system. This includes environment variables, configuration files, shell history, etc.
 - Authenticate as any team member using credential data discovered on any GitLab-managed resource (passwords, access tokens, SSH keys, etc).
 - Attempt to gain access to any resource in GitLab's cloud environments, and use those resources to escalate privileges and move laterally in the cloud.
