@@ -9,7 +9,7 @@ GitLab is committed to supporting the startup community, and we are excited to a
 Our goal has always been to help businesses of all sizes streamline their development processes and improve collaboration, and we recognize the unique challenges that startups face.
 The GitLab for Startups program is meant to help qualifying startups access to GitLab's most advanced features.
 
-GitLab's startups program is part of the [High Velocity Sales Team](https://handbook.gitlab.com/handbook/sales/high-velocity-sales-fo-team/).
+GitLab's startups program is part of the [High Velocity Sales Team](/handbook/sales/high-velocity-sales-fo-team/).
 View the [program application page](https://about.gitlab.com/solutions/startups/join/) for additional details.
 
 ## How to reach us
