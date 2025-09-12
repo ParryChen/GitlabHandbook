@@ -281,9 +281,17 @@ To facilitatie offline transfer exports from the source instance without a desti
 
 ## Iterations
 
-1. Define and document metadata and export file structures.
-1. Build components necessary to export groups and projects to object storage with API support to begin offline exports on the source.
-1. Convert data that is currently downloaded from source to destination via API calls to file exports so they will be supported by offline transfer
-1. Begin work to update import side according to file discovery and metadata definitions. Anything discovered during this process can also refine the file structure definitions as needed, but should not be how files structures are defined to avoid confusion and inconsistencies. Engineers can to begin dogfooding offline imports with this iteration for continuous improvement. Customers on self-managed instances will technically be able to perform offline imports immediately if they are willing to manually build the import data files.
-1. Build a UI in GitLab to export groups offline for a better user experience.
-1. Allow upload to other object storage providers other than AWS. This can be done as soon as the first iteration on offline imports is complete.
+**First release steps:**
+
+- Define and document metadata and export file structures.
+- Build components necessary to export groups and projects to object storage with API support to begin offline exports on the source.
+- Convert data that is currently downloaded from source to destination via API calls to file exports so they will be supported by offline transfer
+- Begin work to update import side according to file discovery and metadata definitions. Anything discovered during this process can also refine the file structure definitions as needed, but should not be how files structures are defined to avoid confusion and inconsistencies. Engineers can to begin dogfooding offline imports with this iteration for continuous improvement. Customers on self-managed instances will technically be able to perform offline imports immediately if they are willing to manually build the import data files.
+
+Post first-release iterations:
+
+- Build a UI in GitLab to export groups offline for a better user experience.
+- Implement flexibility in export upload locations. In theory, it doesn't matter where we fetch export files from, as long as it's accessible to the destination instance and connection to the storage location is secure. Possible support could include:
+  - Object storage providers other than AWS S3
+  - Network storage (self-manged only)
+  - Local disk storage (self-manged only)
