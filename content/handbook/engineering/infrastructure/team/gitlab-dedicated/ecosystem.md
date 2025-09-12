@@ -2,6 +2,12 @@
 title: Environment Automation Ecosystem Team
 ---
 
+## Summary
+
+Environment Automation Ecosystem is a team within the [Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/). Our mission is to maintain ecosystem SLA at the same level as customer SLA by applying identical standards and automation to GitLab Dedicated and all external dependencies.
+
+We follow the same processes as listed on the [Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/), unless a difference exists which is explicitly noted on this page.
+
 ## Team Mission
 
 Maintain ecosystem SLA at the same level as customer SLA by applying identical standards and automation to GitLab Dedicated and all external dependencies. We measure success through end-to-end customer journey performance, including integrations like AI tools, Hosted Runners, and external products like ClickHouse.
