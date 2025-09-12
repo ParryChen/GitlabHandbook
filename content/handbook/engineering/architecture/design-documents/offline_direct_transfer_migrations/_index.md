@@ -47,7 +47,7 @@ Once these topics have been addressed in the proposal, if accepted, the issues r
 
 In the past, we've had confusion over terms used within our importers. Here's a glossary of terms to help clear up what some terms mean:
 
-- **Air-gapped network**: A network isolated from the public internet. See [offline GitLab docs](https://docs.gitlab.com/topics/offline/) for more information. For the purposes of offline transfers, we should assume that both the source and destination instances are 100% air-gapped and no conenction between the source and destination instances can be established. However, customers don't need to be on an air-gapped network to use this feature.
+- **Air-gapped network**: A network isolated from the public internet. See [offline GitLab docs](https://docs.gitlab.com/topics/offline/) for more information. For the purposes of offline transfers, we should assume that both the source and destination instances are 100% air-gapped and no connection between the source and destination instances can be established. However, customers don't need to be on an air-gapped network to use this feature.
 - **Destination:** The destination instance where Group or Project data is imported into.
 - **Entity:** A group or project. An entity has many relations, such as milestones, labels, issues, merge requests, etc.
 - **Entity prefix**: A replacement string for an entity path to avoid extremely long file keys in object storage.
@@ -94,7 +94,7 @@ With an offline transfer, the export and import sides of direct transfer will be
 
 1. The user on the source instance calls an offline transfer export API endpoint to export groups and projects to an object storage location.
 1. Groups an projects begin exporting to the provided object storage location. The user can check on the status of the export using another API endpoint.
-1. The user is notified via email that the export has completed.
+1. The user is notified by email that the export has completed.
 1. If the object storage location is not accessible by the destination instance, the user moves the export files over to another object storage location accessible to the destination. This step cannot be automated by offline transfer and may require manual data transfer by the user in accordance with their organization's data security policies.
 1. On the destination, the user begins an offline transfer import via an API endpoint by providing the accessible object storage configuration and credentials. They also provide a list of paths to entities on the source and a destination name and namespace, exactly the same as starting a direct transfer via the API. All entity relation files for the entities passed in the API params must exist in the provided object storage bucket and their full source paths must be mapped in the metadata file before the import begins. Not all entities in the bucket need to be imported, however. Users using disk storage will need an alternative method of making the export data available locally to each Sidekiq node (likely network storage) which is still to be determined and signal in the API call to refer to local disk for exported files.
 1. The bulk import will begin to process using the object storage bucket in place of a connection to the source instance. The the remaining user flow will be the same as an online direct transfer migration.
@@ -182,7 +182,7 @@ The earliest GitLab version where offline transfer imports are supported.
 
 The earliest GitLab version where offline transfer exports are supported. Compatibility with earlier versions may be accomplished through the use of an export tool, such as [Congregate](https://gitlab-org.gitlab.io/professional-services-automation/tools/migration/congregate/project_readme/) or an external script, but will not be officially supported by the Import team.
 
-While out of scope of this architecture, it's possible that Congregate can be updated to act as an export orchestrator for earlier versions of GitLab replacing the role of API calls from the destination instance. A potential flow using Congregate or other export tool to orchestrate offline exports would look sometihng like this:
+While out of scope of this architecture, it's possible that Congregate can be updated to act as an export orchestrator for earlier versions of GitLab replacing the role of API calls from the destination instance. A potential flow using Congregate or other export tool to orchestrate offline exports would look something like this:
 
 ```mermaid
 sequenceDiagram
@@ -322,7 +322,7 @@ In direct transfer, the destination instance periodically queries the status of 
 
 #### GitLab Export Architecture
 
-To facilitatie offline transfer exports from the source instance without a destination instance driving the export, we will need to introduce new models to track export progress on the source.
+To facilitate offline transfer exports from the source instance without a destination instance driving the export, we will need to introduce new models to track export progress on the source.
 
 ## Iterations
 
@@ -330,7 +330,7 @@ To facilitatie offline transfer exports from the source instance without a desti
 
 - Define and document metadata and export file structures.
 - Build components necessary to export groups and projects to object storage with API support to begin offline exports on the source.
-- Convert data that is currently downloaded from source to destination via API calls to file exports so they will be supported by offline transfer
+- Convert data that is currently imported into the destination using API calls directly to the source instance into file exports so they will be supported by offline transfer.
 - Begin work to update import side according to file discovery and metadata definitions. Anything discovered during this process can also refine the file structure definitions as needed, but should not be how files structures are defined to avoid confusion and inconsistencies. Engineers can to begin dogfooding offline imports with this iteration for continuous improvement. Customers on self-managed instances will technically be able to perform offline imports immediately if they are willing to manually build the import data files.
 
 Post first-release iterations:
