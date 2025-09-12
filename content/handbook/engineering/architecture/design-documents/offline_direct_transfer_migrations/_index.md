@@ -83,7 +83,7 @@ This feature should enable customers with the following restrictions to do conve
 
 ### Nice-to-haves
 
-- Workarounds for older instances: Older versions of GitLab may be able to use this feature, but they may have to do more manual tasks. As with all changes to direct transfer, older versions should be considered.
+- Workarounds for older instances: Older versions of GitLab will not be supported, but workarounds may be possible. See [Compatible GitLab versions](#compatible-gitlab-versions) for more details. As with all changes to direct transfer, older versions should be considered when possible.
 - Supporting an importer platform: This is not a requirement, but something that has been floated as an idea. Now that the importing side of direct transfer needs to support previously exported data, this is an opportunity to allow imports from any source, as long as the exported data fits a particular data schema. It would be ideal to open up this opportunity based on this proposal, but not a requirement the complexity is significantly increased compared to a simpler option.
 
 ## Proposal
@@ -174,13 +174,58 @@ sequenceDiagram
 
 ### Compatible GitLab versions
 
-**Minimum source version**
-
-The earliest GitLab version where offline transfer exports are supported. Compatibility with earlier versions may be accomplished through the use of an export tool, such as Congregate or an external script, but will not be officially supported by the Import team.
-
 **Minimum destination version**
 
 The earliest GitLab version where offline transfer imports are supported.
+
+**Minimum source version**
+
+The earliest GitLab version where offline transfer exports are supported. Compatibility with earlier versions may be accomplished through the use of an export tool, such as [Congregate](https://gitlab-org.gitlab.io/professional-services-automation/tools/migration/congregate/project_readme/) or an external script, but will not be officially supported by the Import team.
+
+While out of scope of this architecture, it's possible that Congregate can be updated to act as an export orchestrator for earlier versions of GitLab replacing the role of API calls from the destination instance. A potential flow using Congregate or other export tool to orchestrate offline exports would look sometihng like this:
+
+```mermaid
+sequenceDiagram
+    box Source Network
+      participant Source
+      participant ExportTool
+    end
+    actor Owner
+    box Destination Network
+      participant ObjectStorage
+      participant Destination
+    end
+    Note right of ObjectStorage: This is external an object storage location<br>not object storage provisioned<br>within the GitLab configuration
+    Owner->>ExportTool: Begin exporting list of relations to disk
+    ExportTool->>Source: Get source instance details for validation
+    Source-->>ExportTool: Source version, relation structure, etc.
+    ExportTool->>ExportTool: Write metadata file
+    loop For each exported Entity
+        ExportTool-)Source: Begin exporting entity relations (async)
+        loop For each Entity Relation
+          ExportTool->>Source: Get the status of relation export
+          Source-->>ExportTool: Relation export status, loop if not ready
+          ExportTool->>Source: Download relation export
+          Source-->>ExportTool: Relation export data
+          ExportTool->>ExportTool: Write relation data to .ndjson file to disk/object storage
+        end
+    end
+    ExportTool->>Owner: Notify export complete
+
+    Owner->>ObjectStorage: Upload exported files
+
+    Owner->>Destination: Begin an import from ObjectStorage
+    Destination->>ObjectStorage: Get source instance metadata
+    ObjectStorage-->>Destination: Source metadata file
+    Destination-->Destination: Begin import (async)
+    Destination-->>Owner: Started
+    loop For each Entity relation (no more status checks)
+        GDestination->>ObjectStorage: Fetch relation export file
+        ObjectStorage-->>Destination: Relation export data
+        Destination->>Destination: Extract, transform, and load relation data
+    end
+    Destination-->Owner: Notify import has finished
+```
 
 ## Design and implementation details
 
