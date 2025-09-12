@@ -57,17 +57,7 @@ graph LR
     A --> E[E2E Pipeline triage. Shared responsibility among all DevX sub-department]
 ```
 
-## Roadmap
-
-## How we work
-
-### Work related rituals
-
-### Work management
-
-#### Planning
-
-#### Working with us through request for help
+### Working with us through request for help
 
 The Test Governance group aims to better enable teams to apply the principle that [quality is everyone's responsibility](/handbook/engineering/development/principles/#quality).
 Please request all support via the RFH process below. This will allow us to prioritize requests against our planned project roadmap.
@@ -83,3 +73,11 @@ For more detailed guidance on E2E test coverage, consider these approaches:
 * Engage with key DRIs to define [persona](/handbook/product/personas) use cases that illustrate how different customers will use new features
 * Evaluate which parts of use cases can be covered by lower-level tests versus E2E tests, keeping the entire [testing pyramid](https://docs.gitlab.com/ee/development/testing_guide/testing_levels.html) in mind
 * Refer to our documentation on [Testing Best Practices](https://docs.gitlab.com/development/testing_guide/end_to_end/best_practices) before submitting your request
+
+<!--
+## Roadmap
+## How we work
+### Work related rituals
+### Work management
+#### Planning
+-->
