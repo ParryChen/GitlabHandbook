@@ -115,6 +115,8 @@ Example of the Staging environment rollback pipeline:
 
 ### Deployment blockers
 
+> **Warning:** When the `blocks deployments` flag is active, some migrations will still continue to run in canary environments. See [What does the `blocks deployments` flag do?](#what-does-the-blocks-deployments-flag-do) for details.
+
 #### Blocking deployments with an incident
 
 Anyone can **halt or block a deployment to Production** by:
