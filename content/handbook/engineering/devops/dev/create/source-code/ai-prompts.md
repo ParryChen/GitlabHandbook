@@ -61,7 +61,7 @@ Use this information to compose a prompt such as:
 From the reviewers comment LINK_TO_COMMENT, I understand the following YOUR_INTERPRETATION. Does this make sense? Am I missing something?
 ```
 
-<!-- Use the template below, copy and past to add your own:
+<!-- Use the template below, copy and paste to add your own:
 
 ## PROMPT_TITLE
 
