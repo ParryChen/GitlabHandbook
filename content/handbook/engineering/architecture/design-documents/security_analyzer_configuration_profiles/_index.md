@@ -41,7 +41,6 @@ There’s also a growing need to standardize configuration and store user-define
 
 Provide GitLab users with a way to:
 
-- Securely store default analyzer configurations within GitLab
 - Securely store user-defined analyzer configurations within GitLab
 - Manage multiple configuration profiles
 - Inject configuration profiles into all possible scan contexts
@@ -52,7 +51,52 @@ Provide GitLab users with a way to:
 
 #### Use cases
 
-### Sequence for CI-based scan
+### Sequence for configuration of profiles
+
+```mermaid
+sequenceDiagram
+    participant ProfilesUI
+    participant Rails
+    participant DB
+    participant SEP
+
+    ProfilesUI->>+Rails: Create SD profile
+    Rails->>DB: insert
+    Rails-->>-ProfilesUI: OK
+
+    ProfilesUI->>+Rails: Enable SPP for profile
+
+    note over Rails: Create execution hook for SPP
+    Rails->>Rails: Toggle SPP project setting
+    Rails->>DB: update <br>project_security_settings.secret_push_protection_enabled <br>(enable setting)
+
+    ProfilesUI->>+Rails: Disable gitlab_personal_access_token rule for SPP
+    Rails->>DB: insert security_scan_profile_rules
+    %% TODO: this doesn't work well and should possible be inverted:
+    %%   we should persist enablements, but the default should be "all enabled" and we dont
+    %%   want too many unnecessary records. Perhaps we need squash the two tables together
+    %%   (rules have many context columns or array) or use an enabled/disabled column contexts
+    Rails->>DB: insert security_scan_profile_rule_contexts<br>(associate rule to SPP context)
+
+    Rails-->>-ProfilesUI: Enabled!
+
+    ProfilesUI->>+Rails: Enable Pipeline SD for profile
+
+    note over Rails: Create execution hook for PSD
+    Rails->>SEP: create/update Security Policy Project w/ SEP
+
+    ProfilesUI->>+Rails: Disable gitlab_personal_access_token rule for PSD
+    Rails->>DB: insert security_scan_profile_rules
+    Rails->>DB: insert security_scan_profile_rule_contexts<br>(associate rule to PSD context)
+
+    Rails-->>-ProfilesUI: Enabled!
+
+    ProfilesUI->>+Rails: Add path exclusion
+    Rails->>DB: insert project_security_exclusions
+    Rails-->>-ProfilesUI: OK
+```
+
+### Sequence for CI-based scans utilizing custom configuration parameters
 
 ```mermaid
 sequenceDiagram
@@ -67,8 +111,8 @@ sequenceDiagram
 
 ### Non-Goals
 
-Configuration Profiles are focused entirely on the way in which an analyzer executes its scan. The context by which
-a scan is ran (i.e. within CI, upon registry push, upon git push, etc..) is out of scope from the initial design.
+- Configuration Profiles are focused on the way in which an analyzer executes its scan. The configuration and triage of the resulting scan is out of scope of initial design
+- Configuration profiles are not enforced for third-party scans, but are made available if a compliant scan wishes to consume them
 
 ## Terminology
 
@@ -165,20 +209,37 @@ classDiagram
         ...
     }
 
-    class security_scan_configuration_profile_projects {
+    class security_scan_profile_projects {
         project_id: bigint
         profile_id: bigint
     }
 
-    class security_scan_configuration_profiles {
+    class security_scan_profiles {
         id: bigint,
+        namespace_id: bigint,
+        traversal_ids: array,
         ...
     }
 
-    note for security_configuration_profile_exclusions "migration from project_security_exclusions"
-    class security_configuration_profile_exclusions {
+    class security_scan_profile_rule_contexts {
+        id: bigint,
+        context_type: enum, secret_push|secret_pipeline|...
+        ...
+    }
+
+    note for security_scan_profile_exclusions "migration from project_security_exclusions"
+    class security_scan_profile_exclusions {
         id: bigint
         profile_id: bigint
+    }
+
+    %% These are rule exclusions/modifications
+    note for security_scan_profile_rules "migration from project_security_exclusions"
+    class security_scan_profile_rules {
+        id: bigint
+        profile_id: bigint
+        %% replaceable with an enum once synchronization infrastructure is in place
+        identifier: text
     }
 
     class security_scans {
@@ -195,9 +256,11 @@ classDiagram
     projects <-- namespaces : has_many
     projects --> security_scans : has_many
 
-    security_scan_configuration_profiles --> security_scans : has_many
-    security_scan_configuration_profiles --> security_configuration_profile_exclusions : has_many
-    security_scan_configuration_profile_projects <-- projects : has_many
-    security_scan_configuration_profile_projects <-- security_scan_configuration_profiles : has_many
-    namespaces --> security_scan_configuration_profiles : has_many
+    security_scan_profiles --> security_scans : has_many
+    security_scan_profiles --> security_scan_profile_rules : has_many
+    security_scan_profile_rules --> security_scan_profile_rule_contexts : has_many
+    security_scan_profiles --> security_scan_profile_exclusions : has_many
+    security_scan_profile_projects <-- projects : has_many
+    security_scan_profile_projects <-- security_scan_profiles : has_many
+    namespaces --> security_scan_profiles : has_many
 ```
