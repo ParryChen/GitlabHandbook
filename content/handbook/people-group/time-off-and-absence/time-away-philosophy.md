@@ -41,7 +41,7 @@ We believe that how you spend your time away matters too:
 
 - **Health and wellbeing** come first – We encourage taking time off for both physical and mental health needs proactively rather than waiting until you're depleted. Taking care of your health is a legitimate and important reason for time away.
 - **Public holidays** – we encourage all team members to use their public holiday balance, and as a company that values [Diversity, Inclusion & Belonging](/handbook/values/#diversity-inclusion--belonging-competency), team members have the flexibility to elect different dates and celebrate what’s important to them.
-- **Extended breaks** are encouraged – we recommend taking at least two consecutive weeks of time off and at minimum 25 days total throughout the year to truly disconnect and re-energize.
+- **Extended breaks** are encouraged – we recommend taking time off throughout the year in order to rest and recharge while also ensuring that you have communicated with your manager and have a plan for coverage while you are taking a break.
 - **Community involvement** is valued – whether [volunteering](/handbook/people-group/givelab-volunteer-initiatives/), voting, or supporting causes aligned with GitLab's values.
 
 ### Transitioning Back Mindfully
