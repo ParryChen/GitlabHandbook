@@ -28,18 +28,18 @@ As documented in the [Topology Service design](../topology_service.md), this ser
 
 ### Technical Constraints
 
-- Extending point in time recovery has performance implications
-- Maximum window for point in time recovery is 7 days
-- Highest cadence for full backups is 24 hours and 4 hours for incremental
+- [Extending point in time recovery has performance implications](https://cloud.google.com/spanner/docs/pitr#performance)
+- [Maximum window for point in time recovery is 7 days](https://cloud.google.com/spanner/docs/pitr)
+- [Highest cadence for full backups is 24 hours and 4 hours for incremental](https://cloud.google.com/spanner/docs/backup#backup-schedules)
 - [Spanner permits up to 13 incremental backups per chain of backups](https://cloud.google.com/spanner/docs/backup#incremental-backups)
-- Full and incremental backups do not include point-in-time recovery capabilities
+- [Full and incremental backups do not include point-in-time recovery capabilities](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/301#note_2679808248)
 
 ## Problem Statement
 
 We need to determine the optimal backup strategy for our Topology Service Spanner instance that:
 
 - Provides comprehensive protection against various failure scenarios
-- Maintains compliance with GitLab's disaster recovery requirements
+- Maintains compliance with GitLab's disaster recovery requirements. [GitLab.com current state](../../../../gitlab-com/policies/backup/), [Gitlab.com targets](../../disaster_recovery/), [Cells targets](../infrastructure/disaster_recovery/)
 - Minimizes performance impact on production workloads
 - Balances backup persistence with operational flexibility
 
@@ -51,7 +51,7 @@ Load testing was conducted in [Issue #474](https://gitlab.com/gitlab-com/gl-infr
 
 **Test Infrastructure:**
 
-- Instance Configuration: custom-nam3-topology-service-prod-v1 (multi-region)
+- Instance Configuration: [custom-nam3-topology-service-prod-v1(https://ops.gitlab.net/gitlab-com/gl-infra/cells/topology-service-deployer/-/blob/c8a319da14665d0c293c69ffa3aee207e76ae557/terraform/prod/instance_config.tf#L3)] (multi-region)
 - Database Size: ~152 million rows preloaded
 - Background Load: 50 inserts/second sustained
 - Test Tool: [quickperf](https://github.com/googleapis/java-spanner-jdbc/tree/main/samples/quickperf)
