@@ -48,7 +48,7 @@ Once these topics have been addressed in the proposal, if accepted, the issues r
 In the past, we've had confusion over terms used within our importers. Here's a glossary of terms to help clear up what some terms mean:
 
 - **Air-gapped network**: A network isolated from the public internet. See [offline GitLab docs](https://docs.gitlab.com/topics/offline/) for more information. For the purposes of offline transfers, we should assume that both the source and destination instances are 100% air-gapped and no connection between the source and destination instances can be established. However, customers don't need to be on an air-gapped network to use this feature.
-- **Destination:** The destination instance where Group or Project data is imported into.
+- **Destination:** The instance where group or project data is imported.
 - **Entity:** A group or project. An entity has many relations, such as milestones, labels, issues, merge requests, etc.
 - **Entity prefix**: A replacement string for an entity path to avoid extremely long file keys in object storage.
 - **Offline transfer**: The name of the proposed feature. It is a migration between GitLab instances where the destination instance is unable to make HTTP requests to the source to perform a regular direct transfer.
@@ -93,13 +93,13 @@ With an offline transfer, the export and import sides of direct transfer will be
 ### Proposed User Flow
 
 1. The user on the source instance calls an offline transfer export API endpoint to export groups and projects to an object storage location.
-1. Groups an projects begin exporting to the provided object storage location. The user can check on the status of the export using another API endpoint.
+1. Groups and projects begin exporting to the provided object storage location. The user can check on the status of the export using another API endpoint.
 1. The user is notified by email that the export has completed.
 1. If the object storage location is not accessible by the destination instance, the user moves the export files over to another object storage location accessible to the destination. This step cannot be automated by offline transfer and may require manual data transfer by the user in accordance with their organization's data security policies.
-1. On the destination, the user begins an offline transfer import via an API endpoint by providing the accessible object storage configuration and credentials. They also provide a list of paths to entities on the source and a destination name and namespace, exactly the same as starting a direct transfer via the API. All entity relation files for the entities passed in the API params must exist in the provided object storage bucket and their full source paths must be mapped in the metadata file before the import begins. Not all entities in the bucket need to be imported, however. Users using disk storage will need an alternative method of making the export data available locally to each Sidekiq node (likely network storage) which is still to be determined and signal in the API call to refer to local disk for exported files.
+1. On the destination, the user begins an offline transfer import via an API endpoint by providing the accessible object storage configuration and credentials. They also provide a list of paths to entities on the source and a destination name and namespace, exactly the same as starting a direct transfer via the API. All entity relation files for the entities passed in the API parameters must exist in the provided object storage bucket, and their full source paths must be mapped in the metadata file before the import begins. However, not all entities in the bucket need to be imported. Users using disk storage will need an alternative method of making the export data available locally to each Sidekiq node (likely network storage), which is still to be determined in the API call to refer to local disk for exported files.
 1. The bulk import will begin to process using the object storage bucket in place of a connection to the source instance. The the remaining user flow will be the same as an online direct transfer migration.
 
-**Note:** Details for how customers who cannot use external object storage providers has not been fully defined yet. Further design and limitations for those users will need to be detailed further. For the first iteration, the focus will be on implementing import into and out of and AWS S3 compatible object storage bucket.
+**Note:** Details for how customers who cannot use external object storage providers have not been fully defined yet. Further design and limitations for those users will need to be detailed further. For the first iteration, the focus will be on implementing import into and out of an AWS S3-compatible object storage bucket.
 
 #### Current direct transfer process
 
@@ -131,7 +131,7 @@ sequenceDiagram
 
 #### Proposed offline transfer process
 
-This is similarly simplified, but it demonstrates how the export and import processes are now split and no requests to either instance need to be made. If the source and destination both have access to the same object storage, the user does not need to manually move export data to another object storage location. Offline transfer is not currently intended to parallelize the export and import process even when exporting and importing from the same location, however.
+This is similarly simplified, but it demonstrates how the export and import processes are now split and no requests to either instance need to be made. If both the source and destination have access to the same object storage, the user does not need to manually move export data to another object storage location. However, offline transfer is not currently intended to parallelize the export and import process even when exporting and importing from the same location.
 
 ```mermaid
 sequenceDiagram
@@ -144,14 +144,14 @@ sequenceDiagram
       participant ObjectStorageDestination
       participant Destination
     end
-    Note right of ObjectStorageSource: This is external an object storage location<br>and does not need to be provisioned<br>within the GitLab configuration
-    Note right of ObjectStorageDestination: This is external an object storage location<br>and does not need to be provisioned<br>within the GitLab configuration
+    Note right of ObjectStorageSource: This is an external object storage location<br>and does not need to be provisioned<br>within the GitLab configuration
+    Note right of ObjectStorageDestination: This is an external object storage location<br>and does not need to be provisioned<br>within the GitLab configuration
 
     Owner->>Source: Begin offline transfer export
     Source->>ObjectStorageSource: Validate access to object storage
     Source->>Source: Begin offline transfer export (async)
     Source-->>Owner: Notify offline transfer export began
-    loop For each exported Entity Relation
+    loop For each exported entity relation
         Source->>ObjectStorageSource: Write relation data to .ndjson file
     end
     Source-->>Owner: Notify export complete
@@ -164,7 +164,7 @@ sequenceDiagram
     ObjectStorageDestination-->>Destination: Source metadata file
     Destination-->Destination: Begin import (async)
     Destination-->>Owner: Started
-    loop For each Entity relation (no more status checks)
+    loop For each entity relation (no more status checks)
         Destination->>ObjectStorageDestination: Fetch relation export file
         ObjectStorageDestination-->>Destination: Relation export data
         Destination->>Destination: Extract, transform, and load relation data
@@ -182,7 +182,7 @@ The earliest GitLab version where offline transfer imports are supported.
 
 The earliest GitLab version where offline transfer exports are supported. Compatibility with earlier versions may be accomplished through the use of an export tool, such as [Congregate](https://gitlab-org.gitlab.io/professional-services-automation/tools/migration/congregate/project_readme/) or an external script, but will not be officially supported by the Import team.
 
-While out of scope of this architecture, it's possible that Congregate can be updated to act as an export orchestrator for earlier versions of GitLab replacing the role of API calls from the destination instance. A potential flow using Congregate or other export tool to orchestrate offline exports would look something like this:
+While out of scope of this architecture, it's possible that Congregate can be updated to act as an export orchestrator for earlier versions of GitLab, replacing the role of API calls from the destination instance. A potential flow using Congregate or other export tool to orchestrate offline exports would look something like this:
 
 ```mermaid
 sequenceDiagram
@@ -195,14 +195,14 @@ sequenceDiagram
       participant ObjectStorage
       participant Destination
     end
-    Note right of ObjectStorage: This is external an object storage location<br>not object storage provisioned<br>within the GitLab configuration
+    Note right of ObjectStorage: This is an external object storage location<br>not object storage provisioned<br>within the GitLab configuration
     Owner->>ExportTool: Begin exporting list of relations to disk
     ExportTool->>Source: Get source instance details for validation
     Source-->>ExportTool: Source version, relation structure, etc.
     ExportTool->>ExportTool: Write metadata file
-    loop For each exported Entity
+    loop For each exported entity
         ExportTool-)Source: Begin exporting entity relations (async)
-        loop For each Entity Relation
+        loop For each entity relation
           ExportTool->>Source: Get the status of relation export
           Source-->>ExportTool: Relation export status, loop if not ready
           ExportTool->>Source: Download relation export
@@ -219,7 +219,7 @@ sequenceDiagram
     ObjectStorage-->>Destination: Source metadata file
     Destination-->Destination: Begin import (async)
     Destination-->>Owner: Started
-    loop For each Entity relation (no more status checks)
+    loop For each entity relation (no more status checks)
         GDestination->>ObjectStorage: Fetch relation export file
         ObjectStorage-->>Destination: Relation export data
         Destination->>Destination: Extract, transform, and load relation data
@@ -333,10 +333,10 @@ To facilitate offline transfer exports from the source instance without a destin
 - Convert data that is currently imported into the destination using API calls directly to the source instance into file exports so they will be supported by offline transfer.
 - Begin work to update import side according to file discovery and metadata definitions. Anything discovered during this process can also refine the file structure definitions as needed, but should not be how files structures are defined to avoid confusion and inconsistencies. Engineers can to begin dogfooding offline imports with this iteration for continuous improvement. Customers on self-managed instances will technically be able to perform offline imports immediately if they are willing to manually build the import data files.
 
-Post first-release iterations:
+**After first release iterations:**
 
 - Build a UI in GitLab to export groups offline for a better user experience.
 - Implement flexibility in export upload locations. In theory, it doesn't matter where we fetch export files from, as long as it's accessible to the destination instance and connection to the storage location is secure. Possible support could include:
   - Object storage providers other than AWS S3
-  - Network storage (self-manged only)
-  - Local disk storage (self-manged only)
+  - Network storage (Self-Managed only)
+  - Local disk storage (Self-Managed only)
