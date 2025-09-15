@@ -34,6 +34,32 @@ Training to get started will be made available soon.
 to send notifications and alerts based on conditions you define. Some example use cases are:
 
 - Notification when a new ticket is submitted by specific customers.
+
+<details>
+  <summary markdown="span">New ticket submitted alert configuration</summary>
+
+The new ticket alert can be configured to notify you of new tickets submitted by specific customers. 
+
+NOTE: The following instructions assume you have already set up appropriate virtual teams of Support Engineers in SupportLogic.
+
+To set up this alert:
+
+1. Go to My Alerts in SupportLogic
+1. Click on + New Alert
+1. Select Standard Alert and press Create
+1. Give the Alert a name by clicking on the pencil beside the default `Alert x` name. Choose an identifiable name using the name of the customer or your name as the alert will appear on the SHARED list if you add additional recipients
+1. Leave the Trigger configuration set to `all` conditions
+1. Click on the **Ticket Events** Alert Condition and drag the `Created` condition into the box for the 1st trigger condition
+1. Click on the **Customer** Alert Condition on the right hand side panel and find the customer you want to monitor using their full Zendesk organization name. Click on that customer and it will be added as the second condition. You can select multiple customers for the same alert
+1. In Notification Method, you can alert using email and/or Slack by selecting them under **Send alerts to me**
+1. In Notification Method, you can alert other recipients via email and/or Slack by selecting them under **Notify the following recipients**
+
+The following image shows the configuration.
+
+![New ticket submitted alert configuration](/images/support/supportlogic-new-ticket-alert.png)
+
+</details>
+
 - Alerts when a customer uses profanity in a ticket assigned to one of your direct reports.
 - Alert for tickets where the customer has responded and we have taken no action after 5 days
 
