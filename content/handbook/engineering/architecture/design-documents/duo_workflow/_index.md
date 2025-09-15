@@ -70,7 +70,7 @@ Duo Workflow is built upon many different core components:
 1. The [protocol buffers](https://gitlab.com/gitlab-org/modelops/applied-ml/code-suggestions/ai-assist/-/blob/main/contract/contract.proto)
    which form the contract between `Executor <-> Workflow Service` and `GitLab Rails <-> Workflow Service`
 1. The [`gitlab-lsp` executor code](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp/-/blob/main/packages/lib_workflow_executor/src/executors/node/node_executor.ts)
-   It is only responsible for opening a gRPC connection to the Workflow service and executing the actions it is told to do.
+   It is only responsible for opening a gRPC connection to the Workflow service or a WebSocket connection to GitLab Rails and executing the actions it is told to do.
 
 #### Key constraints
 
