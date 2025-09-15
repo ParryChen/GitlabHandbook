@@ -24,7 +24,7 @@ For data systems, service degradation or outages manifest as:
 * Data freshness violations (stale/outdated data)
 * Unauthorized data exposure or leakage
 
-The following events typically qualify as incidents:
+Based on the above, the following events typically qualify as incidents:
 
 * Pipeline failures: DBT model failures causing downstream impacts, ETL job failures
 * Data quality issues: DBT test failures, data validation errors, freshness threshold breaches
@@ -32,4 +32,4 @@ The following events typically qualify as incidents:
 * Source system failures: External data feeds stopped or corrupted
 * Access issues: Users unable to reach essential data or systems
 
-Not all technical failures constitute incidents. The key criteria is whether there is immediate impact on business operations or data consumers.
+Not all technical failures constitute incidents. The key criteria is whether there is immediate impact on business operations or data consumers and immediate action is needed to resolve the incident.
