@@ -143,7 +143,7 @@ The "Cohort Data on" dropdown changes how the entire dashboard calculates and di
 ### MQL Selector
 
 The `MQL Type` selector on the Dashboard changes what MQL metric is shown.
-The default state, Worked MQLs, shows Linear MQLs that have been worked by Sales Dev. This default is set to match our Sales Dev Reporting, Marketing also set's MQL targets against FO Worked MQLs.
+The default state, Worked MQLs, shows Linear MQLs that have been worked by Sales Dev. This default is set to match our Sales Dev Reporting and how Marketing sets MQL targets.
 
 **The Options Are:**
 
