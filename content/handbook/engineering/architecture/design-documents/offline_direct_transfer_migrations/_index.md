@@ -318,7 +318,7 @@ File keys in object storage follow the format `#{export_tag}/#{entity_prefix}/#{
 
 #### Current export limitations
 
-In direct transfer, the destination instance periodically queries the status of exporting relations. There's no export-side process to determine when relation exports are done and ready to export. New models will need to be made within GitLab so that export progress can be tracked, the user can be notified when the export is complete, and export errors can be better tracked.
+In direct transfer, the destination instance periodically queries the status of exporting relations. There's no export-side process to determine when relation exports are done and ready to be transferred to an object storage location accessible to the destination instance. New models will need to be made within GitLab so that export progress can be tracked, the user can be notified when the export is complete, and export errors can be better tracked.
 
 #### GitLab Export Architecture
 
@@ -331,7 +331,7 @@ To facilitate offline transfer exports from the source instance without a destin
 - Define and document metadata and export file structures.
 - Build components necessary to export groups and projects to object storage with API support to begin offline exports on the source.
 - Convert data that is currently imported into the destination using API calls directly to the source instance into file exports so they will be supported by offline transfer.
-- Begin work to update import side according to file discovery and metadata definitions. Anything discovered during this process can also refine the file structure definitions as needed, but should not be how files structures are defined to avoid confusion and inconsistencies. Engineers can to begin dogfooding offline imports with this iteration for continuous improvement. Customers on self-managed instances will technically be able to perform offline imports immediately if they are willing to manually build the import data files.
+- Begin work to update import side according to file discovery and metadata definitions. Offline transfer imports can be developed in parallel with offline transfer exports, but caution must be taken to ensure consistency across relations.
 
 **After first release iterations:**
 
