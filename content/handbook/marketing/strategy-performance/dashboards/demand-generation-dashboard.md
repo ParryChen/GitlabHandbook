@@ -140,7 +140,6 @@ The "Cohort Data on" dropdown changes how the entire dashboard calculates and di
 - Use **MGP** for pipeline attribution and ROI analysis
 - Use **MQL** for MQL generation campaign analysis
 
-
 ### MQL Selector
 
 The `MQL Type` selector on the Dashboard changes what MQL metric is shown.
@@ -148,9 +147,9 @@ The default state, Worked MQLs, shows Linear MQLs that have been worked by Sales
 
 **The Options Are:**
 
--Worked MQLs - The default, shows Linear MQLs that have been worked by Sales Dev.
--All MQLs - Shows Linear MQLs, regardless of whether they have been worked by Sales Dev.
--Member MQLs - Shows all MQLs regardless of when their MQL date occurred, as long as they have touchpoints within the selected date range. This is a legacy calculation method from the previous dashboard.
+- Worked MQLs - The default, shows Linear MQLs that have been worked by Sales Dev.
+- All MQLs - Shows Linear MQLs, regardless of whether they have been worked by Sales Dev.
+- Member MQLs - Shows all MQLs regardless of when their MQL date occurred, as long as they have touchpoints within the selected date range. This is a legacy calculation method from the previous dashboard.
 
 **Key differences:**
 
