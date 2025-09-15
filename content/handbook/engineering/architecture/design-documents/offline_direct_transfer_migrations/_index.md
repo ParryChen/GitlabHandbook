@@ -331,7 +331,7 @@ To facilitate offline transfer exports from the source instance without a destin
 - Define and document metadata and export file structures.
 - Build components necessary to export groups and projects to object storage with API support to begin offline exports on the source.
 - Convert data that is currently imported into the destination using API calls directly to the source instance into file exports so they will be supported by offline transfer.
-- Begin work to update import side according to file discovery and metadata definitions. Offline transfer imports can be developed in parallel with offline transfer exports, but caution must be taken to ensure consistency across relations.
+- Begin work to update the import side according to file discovery and metadata definitions. Offline transfer imports can be developed in parallel with offline transfer exports, but caution must be taken to ensure consistency across relations.
 
 **After first release iterations:**
 
