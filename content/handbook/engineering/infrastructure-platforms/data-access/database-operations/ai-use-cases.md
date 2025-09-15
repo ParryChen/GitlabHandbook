@@ -1,6 +1,6 @@
 ---
 title: DBO AI Use Cases
-summary: This page outlines the possible DBO AI Use Cases, designed to offset repetitive tasks, improve response consistency, and provide predictive insights; letting DBREs focus on architecture, strategy, and reliability, and ultimately business value.  Some cases will require agentic agents to work.
+summary: This page outlines the possible DBO AI Use Cases, designed to offset repetitive tasks, improve response consistency, and provide predictive insights; letting DBREs focus on architecture, strategy, and reliability, and ultimately business value.  Some cases will require agentic agents to work.  This list is a work-in-progress.
 ---
 
 ## Prospective Use Cases
