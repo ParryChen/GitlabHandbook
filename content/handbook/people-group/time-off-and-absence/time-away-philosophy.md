@@ -130,8 +130,8 @@ Please see the [On-Call](/handbook/engineering/on-call/) page for information on
 
 ### Summary of Best Practices: Results-Focused Approach
 
-- Share PTO plans 2-3 weeks in advance when possible
-- For global remote teams, coordinate with others to ensure adequate coverage during busy periods
+- Share PTO plans 2-3 weeks in advance or more when possible
+- For global remote teams, coordinate with others to ensure adequate coverage during busy periods and ensure that your team is able to cover your workload while you are away by providing documentation and transition plans in advance
 - Give team members advance notice at least twice as many days as your planned time off
 - Remember that at GitLab, we measure results, not hours—taking time to recharge is essential to doing your best work
 
