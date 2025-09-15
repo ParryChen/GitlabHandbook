@@ -23,7 +23,7 @@ GitLab.com's Disaster Recovery is divided into the following:
 
 ### Validation and Testing of Restore Procedures
 
-Mock disaster recovery (DR) events are conducted quarterly to simulate incidents affecting one or more services.
+Mock disaster recovery (DR) events, called Game Days, are conducted quarterly to simulate incidents affecting one or more services.
 These exercises validate DR processes and readiness for real incidents.
 
 During these [Game Days](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/disaster-recovery/gameday.md), RTO and RPO targets are validated by [recording measurements for each procedure](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/disaster-recovery/recovery-measurements.md).
@@ -31,7 +31,7 @@ During these [Game Days](https://gitlab.com/gitlab-com/runbooks/-/blob/master/do
 ### Regional Recovery
 
 All [GitLab.com backups](/handbook/engineering/gitlab-com/policies/backup/) are stored in multi-region object storage so that in the unlikely case of a regional disaster, we have the capability to recover customer data.
-Recovery from regional backups is validated through our automated recovery and data validation listed below; however, there is no disaster simulation testing done at this time to accurately measure a recovery time objective.
+Recovery from regional backups is validated through our automated recovery and data validation listed below.
 
 ### Automated restore testing and data integrity test of backups
 
