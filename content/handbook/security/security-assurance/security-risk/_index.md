@@ -2,10 +2,9 @@
 title: "Security Risk Team"
 description: "Security Risk Team Charter"
 ---
-
 ## Mission Statement
 
-To drive security risk treatment at GitLab by empowering teams to make informed and intelligent [decisions](/handbook/leadership/making-decisions/#making-decisions) through proactive identification, monitoring, prioritization, and reporting of security risks.
+To drive security and technology risk treatment at GitLab by empowering teams to make informed and intelligent [decisions](/handbook/leadership/making-decisions/#making-decisions) through proactive identification, monitoring, prioritization, and reporting of security and technology risks.
 
 ## Value Proposition
 
@@ -13,12 +12,12 @@ We perform thorough, collaborative, and efficient risk assessments as well as dr
 
 ## Core Competencies
 
-### Security Operational Risk Management (StORM) Program{#storm}
+### Security and Technology Operational Risk Management (STORM) Program{#storm}
 
-The Security Risk team manages an integrated [Operational Risk Management](/handbook/security/security-assurance/security-risk/storm-program/) program focused on the identification, assessment, continuous monitoring, and reporting of Security Risks across the organization. Risk Reduction is 1 of 5 of the Security Department's operating principles ([Security Vision and Mission](/handbook/security/#i-classfas-fa-rocket-idbiz-tech-iconsi-security-vision-and-mission)). As such, the Security Risk Team takes a leading role in providing the information required by leadership to establish our Strategic Roadmap and our support GitLab's [key initiatives](https://university.gitlab.com/learn/course/draft-fy26-company-memo/main/fy26-company-memo?client=internal-team-members&page=6) (internal only). Visit the [StORM Program & Procedures](/handbook/security/security-assurance/security-risk/storm-program/) handbook page for additional details including templates and how we integrate with other risk programs at GitLab.
+The Security Risk team manages an integrated [Operational Risk Management](/handbook/security/security-assurance/security-risk/storm-program/) program focused on the identification, assessment, continuous monitoring, and reporting of Security and Technology Risks across the organization. Risk Reduction is 1 of 5 of the Security Department's operating principles ([Security Vision and Mission](/handbook/security/#i-classfas-fa-rocket-idbiz-tech-iconsi-security-vision-and-mission)). As such, the Security Risk Team takes a leading role in providing the information required by leadership to establish our Strategic Roadmap and our support GitLab's [key initiatives](https://university.gitlab.com/learn/course/draft-fy26-company-memo/main/fy26-company-memo?client=internal-team-members&page=6) (internal only). Visit the [STORM Program & Procedures](/handbook/security/security-assurance/security-risk/storm-program/) handbook page for additional details including templates and how we integrate with other risk programs at GitLab.
 
 {{% panel header="**Need to communicate a potential risk to the team?**" header-bg="warning" %}}
-Please refer to the [communication section of the StORM Program & Procedures](/handbook/security/security-assurance/security-risk/storm-program/#communication-of-risks-to-the-security-risk-team) page for information on the various ways that team members can use to escalate potential risks to the Security Risk Team.
+Please refer to the [communication section of the STORM Program & Procedures](/handbook/security/security-assurance/security-risk/storm-program/#communication-of-risks-to-the-security-risk-team) page for information on the various ways that team members can use to escalate potential risks to the Security Risk Team.
 {{% /panel %}}
 
 ### Security Third Party Risk Management (TPRM) Program{#tprm}
@@ -47,23 +46,23 @@ Establishing a complete and accurate inventory of assets is key to the success o
 |[Ongoing Risk Treatment](storm-program#storm-procedures)     |Kyle Smith|
 |[Ongoing TPRM Assessments](/handbook/security/security-assurance/security-risk/third-party-risk-management/)     |Ryan Lawson|
 |[Periodic SOX CUEC Facilitation](/handbook/security/security-assurance/security-risk/sox_cuec_mapping_procedure/)     |Eric Geving|
-|[Periodic TPRM Assessments](/handbook/security/security-assurance/security-risk/third-party-risk-management/)     |Eric Geving|
+|[Periodic TPRM Assessments](/handbook/security/security-assurance/security-risk/third-party-risk-management/#annual-high-risk-vendor-assessments)     |Eric Geving|
 |TPRM Data Quality and Emerging Requirements Management | Eric Geving |
-|[StORM Metrics and Reporting](/handbook/security/security-assurance/security-risk/storm-program/#risk-tracking-and-reporting)     |Kyle Smith|
+|[STORM Metrics and Reporting](/handbook/security/security-assurance/security-risk/storm-program/#risk-tracking-and-reporting)  |Kyle Smith|
 |TPRM Metrics and Reporting     |Ryan Lawson|
 |TPRM Application Integrations  |Ryan Lawson|
 
 ### Engagement Models
 
 1. [Request a TPRM Review](/handbook/security/security-assurance/security-risk/third-party-risk-management/#independent-assessments)
-1. [Report Security Operational Risk](/handbook/security/security-assurance/security-risk/storm-program/#communication-of-risks-to-the-security-risk-team)
+1. [Report Security or Technology Risk](/handbook/security/security-assurance/security-risk/storm-program/#communication-of-risks-to-the-security-risk-team)
 1. In GitLab, tag the team across GitLab using `@gitlab-com/gl-security/security-assurance/security-risk-team`
 
 ### Communication Channels{#contact}
 
 1. <i class="fas fa-envelope fa-fw" style="color:rgb(219,59,33)" aria-hidden="true"></i> Email: `securityrisk@gitlab.com`
-1. <i class="fab fa-slack fa-fw" style="color:rgb(219,59,33)" aria-hidden="true"></i> Slack: [#sec-assurance channel](https://gitlab.slack.com/archives/C0129P7DW75) (includes the broader Security Assurance Team) - Mention `@security-risk`
-1. <i class="fab fa-gitlab fa-fw" style="color:rgb(219,59,33)" aria-hidden="true"></i> GitLab: Tag the team across GitLab using `@gitlab-com/gl-security/security-assurance/security-risk-team` - Mention `@security-risk`
+1. <i class="fab fa-slack fa-fw" style="color:rgb(219,59,33)" aria-hidden="true"></i> Slack: [#security_help channel](https://gitlab.enterprise.slack.com/archives/C094L6F5D2A) - Mention `@security-risk`
+1. <i class="fab fa-gitlab fa-fw" style="color:rgb(219,59,33)" aria-hidden="true"></i> GitLab: Tag the team across GitLab using `@gitlab-com/gl-security/security-assurance/security-risk-team`
 
 #### Team Members{#team-members}
 
@@ -95,10 +94,10 @@ Establishing a complete and accurate inventory of assets is key to the success o
 
 This charter will be reviewed and updated quarterly to ensure alignment with:
 
-1. GitLab Strategy
+1. [GitLab Strategy](https://about.gitlab.com/direction/)
 1. [Security Division Mission and Vision](/handbook/security/#i-classfas-fa-rocket-idbiz-tech-iconsi-security-vision-and-mission)
 1. [Security's Multi-year Strategy](https://internal.gitlab.com/handbook/security/information_security_goals_and_priorities/) (internal only)
 1. [Security Assurance Mission and Vision](/handbook/security/security-assurance/#i-classfas-fa-rocket-idbiz-tech-iconsi-security-assurance-mission-and-vision)
 1. [Security Assurance Multi-year Strategy](https://internal.gitlab.com/handbook/security/security-assurance/security_assurance_strategy/) (internal only)
 
-Next scheduled review: 2025-09-15
+Next scheduled review: 2025-12-15
