@@ -143,13 +143,13 @@ The "Cohort Data on" dropdown changes how the entire dashboard calculates and di
 ### MQL Selector
 
 The `MQL Type` selector on the Dashboard changes what MQL metric is shown.
-The default state, Worked MQLs, shows Linear MQLs that have been worked by Sales Dev. Our Sales Dev Reporting only shows worked MQLs and we set MQL targets against FO Worked MQLs.
+The default state, Worked MQLs, shows Linear MQLs that have been worked by Sales Dev. This default is set to match our Sales Dev Reporting, Marketing also set's MQL targets against FO Worked MQLs.
 
 **The Options Are:**
 
 - Worked MQLs - The default, shows Linear MQLs that have been worked by Sales Dev.
 - All MQLs - Shows Linear MQLs, regardless of whether they have been worked by Sales Dev.
-- Member MQLs - Shows all MQLs regardless of when their MQL date occurred, as long as they have touchpoints within the selected date range. This is a legacy calculation method from the previous dashboard.
+- Member MQLs - Shows all MQLs regardless of when their MQL date occurred, only restricts to the cohort (e.g. Touchpoints) date range. This is a legacy calculation method from the previous dashboard.
 
 **Key differences:**
 
