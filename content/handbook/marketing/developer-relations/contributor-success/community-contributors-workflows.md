@@ -16,7 +16,10 @@ A GitLab contributor room is available on [Discord](https://discord.gg/gitlab) f
 To make it clear and easy for everyone to contribute, a [triage-ops processor](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/issue_summary.rb)
 adds contributor links to issues to enable customers/community members to label, close and assign themselves.
 
-GitLab team members can suppress these links by adding the `suppress-contributor-links` label.
+New contributors can start onboarding via the [Contributor platform](https://contributors.gitlab.com/)
+to learn how to get started.
+
+GitLab team members can suppress the contributor links by adding the `suppress-contributor-links` label.
 
 ### Labeling issues for community contributors
 
