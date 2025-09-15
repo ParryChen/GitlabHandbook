@@ -11,9 +11,11 @@ description: "Incident Management covers incident definitions, creation, resolut
 * Stakeholder Communication and Trust - Clear incident management standards ensure that affected stakeholders receive timely, accurate updates about data availability issues. This transparency builds trust with business users who depend on data for their operations and helps manage expectations during outages. Consistent communication also demonstrates the Data team's professionalism and commitment to service reliability.
 * Compliance and Risk Management - For a data team handling sensitive business information, having documented incident response procedures helps meet compliance requirements and reduces organizational risk. Standardized processes ensure that security considerations are consistently addressed during incidents and that appropriate stakeholders are notified when data integrity or confidentiality may be compromised.
 
-## Incident Definition, Severity and Creation
+## I. Incident Definition, Severity and Creation
 
-### For Data Team
+### 1. Incident Definition
+
+#### For Data Team
 
 According to [Incident Management](https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/) from Engineering: Incidents are anomalous conditions that result in—or may lead to—service degradation or outages, requiring immediate human intervention to prevent disruptions or restore operational status.
 
@@ -33,3 +35,38 @@ Based on the above, the following events typically qualify as incidents:
 * Access issues: Users unable to reach essential data or systems
 
 Not all technical failures constitute incidents. The key criteria is whether there is immediate impact on business operations or data consumers and immediate action is needed to resolve the incident.
+
+#### For Analytics Instrumentation Team
+
+An incident is any deviation from standard processes that significantly disrupts metric reporting and requires immediate action to resolve. The following situations warrant incident creation:
+
+* Monte Carlo Alerts: Any SEV-1 alert posted to #g_analytics_instrumentation_alerts that is not already associated with an existing incident
+* Event Collection Disruptions: Any interruption to data collection on the main Snowplow event collection infrastructure
+* Data Loss or Delays: Any suspected loss or delay of analytics data that affects metrics with a `performance_indicator_type` and originates within the Analytics Instrumentation domain.
+* Schema compatibility issues: Upstream schema changes that break downstream processes and datasets
+* Instrumentation logic failures: Errors in data capture logic resulting in data loss, such as: data not updating within expected timeframes, sudden drops in record counts, unexpected duplicate records
+
+### 2. Incident Severity
+
+#### For Data Team
+
+Below is a comprehensive severity decision matrix for our data team, based on [Data Source Tier](https://handbook.gitlab.com/handbook/enterprise-data/platform/#data-sources), business impact and if downstream jobs are impacted.
+
+| Severity Level | Data Source Tier | Business Impact | Downstream Jobs Impacted |
+| :-- | :-- | :-- | :-- |
+| Sev1 | Tier 1 | any | any |
+| Sev2 | Tier 2 | department operations blocked | any |
+| Sev2 | Tier 2 | Individual workflows affected | yes |
+| Sev3 | Tier 2 | Individual workflows affected | no |
+| Sev3 | Tier 3 | department operations blocked | any |
+| Sev3 | Tier 3 | Individual workflows affected | yes |
+| Sev4 | Tier 3 | Individual workflows affected | no |
+
+#### For Analytics Instrumentation Team
+
+We decide on the severity level from business impact, availability and security perspectives.
+
+* Sev1: Customer-facing teams blocked, critical decisions can't be made, or data breach/exposure, or impending loss of data for many metrics or moderate to severe loss in business critical metrics that have a performance_indicator_type value.
+* Sev2: Significant workflow disruption with workarounds, or potential security vulnerability/compliance issues
+* Sev3: Inconvenience but work continues, or internal-only data inappropriately accessed
+* Sev4: Nice-to-have missing with no real impact.
