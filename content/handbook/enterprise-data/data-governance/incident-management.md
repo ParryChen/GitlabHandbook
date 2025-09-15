@@ -70,3 +70,47 @@ We decide on the severity level from business impact, availability and security 
 * Sev2: Significant workflow disruption with workarounds, or potential security vulnerability/compliance issues
 * Sev3: Inconvenience but work continues, or internal-only data inappropriately accessed
 * Sev4: Nice-to-have missing with no real impact.
+
+### 3. Incident Creation
+
+#### For Data Team
+
+Based on the specific types of scenarios, you should follow the guidance below:
+
+Scenario 1:
+
+* dbt model/test failures
+* Snowflake failures
+* permission related failures
+
+When the above failures happen, create an [Incident](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=incident&issue%5Bissue_type%5D=incident) using the “Incident Report” template directly in the Data Team Project. You should detail the relevant information with appropriate timestamps, tag and assign people on the Data Team and any other teams that need to be informed
+
+Scenario 2:
+
+For pipeline failure or airflow DAG failures from the [Data-Server Rebuild Ansible project](https://gitlab.com/gitlab-com/gl-infra/data-server-rebuild-ansible) (where two gitlab.com databases, i.e. Main*, Secure* and CI* database pipeline, gets destroyed and recreated from the latest GCP snapshots at 01:00 AM and 13:00 UTC. It takes approx 40 minutes to get the system recreated, sometimes even less.), after re-trigger the failed pipeline and rebuild the database:
+
+* If the database does come up and there is no SLO breach, log all your steps in an Issue and close accordingly.
+* If the database does not come back up, then create an incident following this [runbook instructions](https://gitlab.com/gitlab-data/runbooks/-/blob/main/Gitlab_dotcom/Gitlab_DB_recreation_failure.md?ref_type=heads#step-3)
+
+All Data Team Incidents can be reviewed in [Incident Overview page](https://gitlab.com/gitlab-data/analytics/-/incidents) within the main project.
+
+Tooling:
+
+Depending on the types of incidents:
+
+* If it's Postgres pipeline incident, then use [incident.io](https://incident.io/) to log and track incidents. As DP team will collaborate with SREs on-call who also use this platform as well. However, there should always be a corresponding Incident within GitLab in our Analytics project, created by Data Engineers.
+* For other for all other types of incidents, create a brand new incident on GitLab here with incidents label.
+* Note: there is NO function of converting an issue to an incident, hence you have to create an incident from scratch.
+
+#### For Analytics Instrumentation Team
+
+* Create an issue and fill all necessary information using the Analytics Instrumentation Incident Template.
+* Add appropriate label using the below guideline
+  * `~"Analytics Instrumentation::Incident-High Severity"` for impending loss of data for many metrics or moderate to severe loss in business critical metrics that have a performance_indicator_type value.
+  * `~"Analytics Instrumentation::Incident-Medium Severity"` for data delay.
+  * Add an appropriate bug severity as per the definition
+  * For cases when there is minimal impact on data and manual steps or correction is needed, please raise a bug rather than an incident.
+* Assign the issue to Analytics Instrumentation Group PM and EM.
+* Post in the #g_analyze_analytics_instrumentation slack channel and tag Analytics Instrumentation Group PM and EM.
+* Notify these slack channels #analytics-section, #data-rd-analytics, #data with link to the issue.
+* Depending on your own experience either take on the role of resolution DRI, or actively tag EM and engineers in slack to find DRI for incident.
