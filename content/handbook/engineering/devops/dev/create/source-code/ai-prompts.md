@@ -43,7 +43,7 @@ Can you detect any security concerns that are against OWASP's top 10 vulnerabili
 
 ### Use Case / Impact
 
-Sometimes you might get an MR feedback that you don't immediately and fully understand. This prompt can help decode and
+Sometimes you might get feedback that you don't immediately and fully understand. This prompt can help decode and
 deconstruct that feedback to make it easier to understand and react to.
 
 Impact: This can decrease review time by speeding up the discussion between author (you) and reviewer.
