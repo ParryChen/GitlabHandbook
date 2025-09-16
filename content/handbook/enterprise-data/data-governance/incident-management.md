@@ -15,21 +15,21 @@ description: "Incident Management covers incident definitions, creation, resolut
 
 Faster Problem Resolution
 
-* Reduced downtime for critical data pipelines, ETL/ELT processes, and analytics dashboards
-* Clear escalation paths when data quality issues, pipeline failures, or performance degradation occur
-* Documented troubleshooting procedures for common issues like failed data loads, schema changes, or API rate limits
+* **Reduced downtime** for critical data pipelines, ETL/ELT processes, and analytics dashboards
+* **Clear escalation paths** when data quality issues, pipeline failures, or performance degradation occur
+* **Documented troubleshooting procedures** for common issues like failed data loads, schema changes, or API rate limits
 
 Better Data Quality & Reliability
 
-* Proactive monitoring catches data anomalies, missing data, or drift before downstream users are affected
-* Root cause analysis helps identify systemic issues in data infrastructure (e.g., recurring transformation failures, source system instabilities)
-* Service level objectives (SLOs) for data freshness, completeness, and accuracy become measurable and enforceable
+* **Proactive monitoring** catches data anomalies, missing data, or drift before downstream users are affected
+* **Root cause analysis** helps identify systemic issues in data infrastructure (e.g., recurring transformation failures, source system instabilities)
+* **Service level objectives (SLOs)** for data freshness, completeness, and accuracy become measurable and enforceable
 
 Improved Collaboration
 
-* Clear ownership of data assets and pipelines - knowing exactly who to contact when specific data sources or models break
-* Cross-functional coordination between data teams and stakeholders during outages (e.g., notifying analysts when marts are unavailable)
-* Shared knowledge base of past incidents helps new team members understand common failure patterns
+* **Clear ownership** of data assets and pipelines - knowing exactly who to contact when specific data sources or models break
+* **Cross-functional** coordination between data teams and stakeholders during outages (e.g., notifying analysts when marts are unavailable)
+* **Shared knowledge base** of past incidents helps new team members understand common failure patterns
 
 
 ## I. Incident Definition, Severity and Creation
