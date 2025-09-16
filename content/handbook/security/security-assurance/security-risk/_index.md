@@ -50,7 +50,7 @@ Establishing a complete and accurate inventory of assets is key to the success o
 |TPRM Data Quality and Emerging Requirements Management | Eric Geving |
 |[STORM Metrics and Reporting](/handbook/security/security-assurance/security-risk/storm-program/#risk-tracking-and-reporting)  |Kyle Smith|
 |TPRM Metrics and Reporting     |Ryan Lawson|
-|TPRM Application Integrations  |Ryan Lawson|
+|[TPRM Application Integrations](https://handbook.gitlab.com/handbook/security/security-assurance/security-risk/third-party-risk-management/#third-party-application-integrations)  |Ryan Lawson|
 
 ### Engagement Models
 
