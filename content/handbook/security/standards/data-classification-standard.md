@@ -102,10 +102,12 @@ Examples include:
 
 - Customer Data (see definition above in the [Data Classification Definitions section](/handbook/security/standards/data-classification-standard/#data-classification-definitions))
 
-Red Data may not be transmitted from an approved Red data source to any other systems or solutions without first obtaining approval from the Privacy and Security teams.  Any Vendors that process Red Data must first undergo a factual and legal analysis that justifies their processing in accordance with our Customer agreements, as well as global privacy and data security laws. For any questions or concerns related to the transmission of Red data between systems, please reach out to # security_help within the #Sec-Assurance channel.
+Red Data may not be transmitted from an approved Red data source to any other systems or solutions without first obtaining approval from the Privacy and Security teams.  Any Vendors that process Red Data must first undergo a factual and legal analysis that justifies their processing in accordance with our Customer agreements, as well as global privacy and data security laws. For any questions or concerns related to the transmission of Red data between systems, please reach out to # security_help.
 
+<!-- markdownlint-disable MD022 -->
 #### ORANGE
 {style="color: #fd7e14" #orange}
+<!-- markdownlint-enable MD022 -->
 
 Data subject to laws and regulation that should not be made generally available. Unauthorized access or disclosure could cause significant or financial material loss, risk of harm to GitLab if exposed to unauthorized parties, break contractual obligations, and/or adversely impact GitLab, its partners, employees, contractors, and customers.
 
@@ -119,6 +121,7 @@ Examples include:
 
 #### YELLOW
 {style="color: #ffc107" #yellow}
+<!-- markdownlint-enable MD022 -->
 
 Data and information that should not be made publicly available that is created and used in the normal course of business. Unauthorized access or disclosure could cause minimal risk or harm and/or adversely impact GitLab, its partners, employees, contractors, and customers.
 
