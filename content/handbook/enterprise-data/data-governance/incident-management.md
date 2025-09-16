@@ -83,7 +83,7 @@ Scenario 1:
 * Snowflake failures
 * permission related failures
 
-When the above failures happen, create an [Incident](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=incident&issue%5Bissue_type%5D=incident) using the “Incident Report” template directly in the Data Team Project. You should detail the relevant information with appropriate timestamps, add `Sev` label, tag and assign people on the Data Team and any other teams that need to be informed
+When the above failures happen, create an [Incident](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=incident&issue%5Bissue_type%5D=incident) using the “Incident Report” template directly in the Data Team Project. You should detail the relevant information with appropriate timestamps, add `incident` and appropriate `Sev` label, tag and assign people on the Data Team and any other teams that need to be informed
 
 Scenario 2:
 
@@ -106,6 +106,7 @@ Depending on the types of incidents:
 
 * Create an incident and fill all necessary information using the [Analytics Instrumentation Incident Template](https://gitlab.com/gitlab-org/gitlab/-/issues/new?issuable_template=Analytics%20Instrumentation%20Incident).
 * Add appropriate `Sev` label 
+* Add `incident` label
 * Assign the Incident to [Analytics Instrumentation Group PM and EM](https://handbook.gitlab.com/handbook/engineering/data-engineering/analytics/analytics-instrumentation/#team-members).
 * Post in the #g_analyze_analytics_instrumentation slack channel and tag Analytics Instrumentation Group PM and EM.
 * Notify these slack channels #analytics-section, #data-rd-analytics, #data with link to the incident.
