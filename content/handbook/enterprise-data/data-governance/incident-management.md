@@ -61,11 +61,11 @@ Not all technical failures constitute incidents. The key criteria is whether the
 
 An incident is any deviation from standard processes that significantly disrupts metric reporting and requires immediate action to resolve. The following situations warrant incident creation:
 
-* Monte Carlo Alerts: Any SEV-1 alert posted to #g_analytics_instrumentation_alerts that is not already associated with an existing incident
-* Event Collection Disruptions: Any interruption to data collection on the main Snowplow event collection infrastructure
-* Data Loss or Delays: Any suspected loss or delay of analytics data that affects metrics with a `performance_indicator_type` and originates within the Analytics Instrumentation domain.
-* Schema compatibility issues: Upstream schema changes that break downstream processes and datasets
-* Instrumentation logic failures: Errors in data capture logic resulting in data loss, such as: data not updating within expected timeframes, sudden drops in record counts, unexpected duplicate records
+* **Monte Carlo Alerts**: Any SEV-1 alert posted to #g_analytics_instrumentation_alerts that is not already associated with an existing incident
+* **Event Collection Disruptions**: Any interruption to data collection on the main Snowplow event collection infrastructure
+* **Data Loss or Delays**: Any suspected loss or delay of analytics data that affects metrics with a `performance_indicator_type` and originates within the Analytics Instrumentation domain.
+* **Schema compatibility issues**: Upstream schema changes that break downstream processes and datasets
+* **Instrumentation logic failures**: Errors in data capture logic resulting in data loss, such as: data not updating within expected timeframes, sudden drops in record counts, unexpected duplicate records
 
 ### 2. Incident Severity
 
