@@ -31,14 +31,13 @@ Improved Collaboration
 * **Cross-functional** coordination between data teams and stakeholders during outages (e.g., notifying analysts when marts are unavailable)
 * **Shared knowledge base** of past incidents helps new team members understand common failure patterns
 
-
 ## I. Incident Definition, Severity and Creation
 
 ### 1. Incident Definition
 
 #### For Data Team
 
-According to [Incident Management](https://handbook.gitlab.com/handbook/engineering/infrastructure/incident-management/) from Engineering: Incidents are anomalous conditions that result in—or may lead to—service degradation or outages, requiring immediate human intervention to prevent disruptions or restore operational status.
+According to [Incident Management](/handbook/engineering/infrastructure/incident-management/) from Engineering: Incidents are anomalous conditions that result in—or may lead to—service degradation or outages, requiring immediate human intervention to prevent disruptions or restore operational status.
 
 For data systems, service degradation or outages manifest as:
 
@@ -71,7 +70,7 @@ An incident is any deviation from standard processes that significantly disrupts
 
 #### For Data Team
 
-Below is a comprehensive severity decision matrix for our data team, based on [Data Source Tier](https://handbook.gitlab.com/handbook/enterprise-data/platform/#data-sources), business impact and if downstream jobs are impacted.
+Below is a comprehensive severity decision matrix for our data team, based on [Data Source Tier](/handbook/enterprise-data/platform/#data-sources), business impact and if downstream jobs are impacted.
 
 | Severity Level | Data Source Tier | Business Impact | Downstream Jobs Impacted |
 | :-- | :-- | :-- | :-- |
@@ -128,7 +127,7 @@ Depending on the types of incidents:
 * Create an incident and fill all necessary information using the [Analytics Instrumentation Incident Template](https://gitlab.com/gitlab-org/gitlab/-/issues/new?issuable_template=Analytics%20Instrumentation%20Incident).
 * Add appropriate `Sev` label 
 * Add `incident` label
-* Assign the Incident to [Analytics Instrumentation Group PM and EM](https://handbook.gitlab.com/handbook/engineering/data-engineering/analytics/analytics-instrumentation/#team-members).
+* Assign the Incident to [Analytics Instrumentation Group PM and EM](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/#team-members).
 * Post in the #g_analyze_analytics_instrumentation slack channel and tag Analytics Instrumentation Group PM and EM.
 * Notify these slack channels #analytics-section, #data-rd-analytics, #data with link to the incident.
 * Depending on your own experience either take on the role of resolution DRI, or actively tag EM and engineers in slack to find DRI for incident.
