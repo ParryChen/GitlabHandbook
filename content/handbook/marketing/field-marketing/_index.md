@@ -40,11 +40,9 @@ A Field Marketer should have no more than 3 Tier 2 cities - cities you want to b
 
 FMMs should work with Large & MM sales teams to determine these cities.
 
-# Campaigns & Events Types
+# Campaigns, Tactics & Events Types
 
-## Owned Events
-
-### GitLab Connect
+## GitLab Connect
 
 [GitLab Connect](https://www.youtube.com/watch?v=aKwpNKoI4uU) is a full or half day event with both customers and prospects in attendance sharing stories & lessons learned about GitLab. SAE's will be responsible for asking customers to speak and Marketing, through a combination of SDR outreach, database and ad geotargeting will drive attendance to the event. If you would like to propose a GitLab Connect in your city, please follow [these instructions](/handbook/marketing/events/#suggesting-an-event) for requesting an event. Interested in seeing a GitLab Connect in action? [Check it out.](https://www.youtube.com/watch?v=aKwpNKoI4uU)
 
@@ -67,14 +65,18 @@ Below are best practices when running a roundtable:
 - Pre-analysis of delegates - check to see if their organization is currently a user of GitLab, whether they're CE or EE customers. This could be a great way to start or dig into deeper conversations with the delegate.
 - Ensure you have familiarised yourself with the [White Glove Event Follow Up process](/handbook/marketing/sales-development/#white-glove-event-follow-up-sequences) for this type of event.
 
-## 3rd Party Events
+## Third Party Events
 
 We will sponsor regional 3rd party events in an effort to build the GitLab brand and also to gather leads. Different types of 3rd party events include, but are not limited to:
 
-- Agile Events
+- AWS Summits
+- Gartner conferences
 - City run technology meetings
 - Customer/prospect run DevOps events on invite
-- Executive relationship building events via companies like Apex Assembly & Argyle Executive Forum
+
+## Sweepstakes
+
+Please follow the legal team's process [here](/handbook/legal/process-for-a-conference-sweepstakes/) for contests and sweepstakes requests.
 
 ## Executive Meetings
 
@@ -463,6 +465,12 @@ Once the report is downloaded (or the event/tactic has ended and all swag has be
 Please remember to delete all customer PII within 90 days of an event (inlcuding lead list spreadsheets).
 
 # Field Marketing Swag
+
+## Customer Speaker Gifts
+
+If you require information about paying for Speaker travel and hotel stay, please refer to [this section](/handbook/marketing/events/#paying-for-speaker-travel) in the GitLab Event Information page.
+
+Please note that there is a limit of $75 USD annually per person on customer speaker gifts.
 
 ## Brand Details for Swag and Event Assets
 
@@ -906,11 +914,11 @@ For more information regarding Partner Marketing, channel, alliance, and hypersc
 
 # AMER Public Sector
 
-### Requesting support for a Public Sector event
+## Requesting support for a Public Sector event
 
 Requests will be reviewed by the Staff Public Sector Field Marketing Manager. Even if the event is free or low-cost, all requests must be approved by the manager prior to any commitment to ensure the event or tactic aligns to the marketing strategy within the SLA required below, and the team has the resources to support the event.
 
-#### Requirements
+### Requirements
 
 - 60 days notice, prior to the start of the event
 - Support needed from Field Marketing (landing page, swag, invites, etc.)
@@ -919,73 +927,73 @@ Requests will be reviewed by the Staff Public Sector Field Marketing Manager. Ev
   - If yes - Please provide ROI details from previous SFDC campaign
   - If no - Please provide valid justification for adding this event to the Field Marketing plan
 
-### Charitable Donations for Event Attendance
+## Charitable Donations for Event Attendance
 
 As incentive for attending an event, GitLab can promote and process a monetary donation per participant to a charitable organization. For example: GitLab promotes a $25 donation per attendee for attending an event, 100 attendees participate in the event and GitLab donates $2,500 to the selected charity. **Please Note**: Donations are not to be made in a participant's name or reference a participant's organization.
 
 All GitLab donations to charitable organizations must follow the [Philanthropy Approval Process](/handbook/legal/esg/#philanthropic-requests).
 
-### PubSec FMM Calendar share
+## PubSec FMM Calendar share
 
 In alignment with the PubSec team's [process to lock down shared data](https://gitlab.com/gitlab-com/customer-success/okrs/-/issues/150) that is accessible to teams outside of our US PubSec team - (will link to handbook page once its been created!) the Public Sector Field Marketing Managers, by default, will mark their calendar details as private. Google calendar [has a feature](https://support.google.com/calendar/answer/37082?hl=en#zippy=%2Cunderstand-permission-settings-for-shared-calendars%2Cstop-sharing-your-calendar-publicly-with-your-organization-or-with-specific-people) that allows you to share your calendar with individuals once its been marketed as private and at a minimum, the FMM team member should share their calendar with both their direct manager as well as their aligned Field Marketing Specialist, pending those people are US Citizens.
 
-### GitLab Government User Group Program
+## GitLab Government User Group Program
 
-#### Purpose
+### Purpose
 
 To build a community of GitLab users within Government and Education where peers can share best practices, connect with GitLab Team members and collaborate on how to best serve the public sector.
 
-#### Mission Statement
+### Mission Statement
 
 To provide opportunities for discussion, education and community building for individuals who serve the Public Sector through Meetups (both virtual and in person), training and team building
 
-#### User Group Values
+### User Group Values
 
  Transformation, Collaboration, Education, Iteration, Inclusion
 
-#### Four Pillars of our User Group
+### Four Pillars of our User Group
 
 1. Member Development: Helping our members grow both through both technical and professional education
 1. Outreach: Engaging with the greater Public Sector community
 1. Awareness & Education: Helping to drive conversations on how DevOps can benefit the communities we serve
 1. Contributing: Continue to support the growth and transformation of DevOps within the technical community
 
-#### Code of Conduct
+### Code of Conduct
 
 To ensure a positive experience we will adhere to the GitLab code of conduct [found here](https://about.gitlab.com/community/contribute/code-of-conduct/)
 
-#### Boilerplate Verbiage
+### Boilerplate Verbiage
 
 Join us as we build a community of GitLab users within Government and Education where peers can share best practices, connect with public sector GitLab Team members and collaborate on how to best serve the public sector.
 
 We are committed to providing opportunities for discussion, education and community building for individuals who serve the public sector. We look forward to connecting through both virtual and in person events, training and team building!
 
-#### Branches
+### Branches
 
 - Caffeine and Collaboration #caffeineandcollaboration
 - User Group Workshops #usergroupworkshop
 - Iterate! Start something new!
 
-#### Recommended Formats for Event
+### Recommended Formats for Event
 
 - Roughly 1.5 hours in length
 - Series of 2-3 speakers (one GitLab and 1-2 customers)
 - AMA or Panel
 
-#### Sample Agenda/Example Slide Deck
+### Sample Agenda/Example Slide Deck
 
 [Sample Agenda/Example Slide Deck](https://docs.google.com/presentation/d/1hwU1nt8wb8ADtj9JFq-zTg1bbZNf3L5H/edit?usp=sharing&ouid=114806938780598580840&rtpof=true&sd=true)
 
-#### GitLab Forum
+### GitLab Forum
 
 - Encourage members, registrants and attendees to get involved and open up discussions on the [GitLab Forum page](https://forum.gitlab.com/c/gitlab-government-user-group/44) for the GitLab Government User Group.
 
-#### Imagery
+### Imagery
 
 - Branding should remain consistent across the entire User Group program leveraging marketing approved Tanuki graphics.
   - Press kit for Tanuki designs can be found [here](https://about.gitlab.com/press/press-kit/)
 
-#### Hashtags and Social Media Promotion
+### Hashtags and Social Media Promotion
 
 - The following hashtags should be used when promoting on social platforms:
   - #gitlabgovernmentusergroup
@@ -998,7 +1006,7 @@ We are committed to providing opportunities for discussion, education and commun
 - Event should be promoted via Bambu. Reach out to @KiraAubrey to get a post created, approved and ready for team sharing.
 - Encourage relevant people from the sales, marketing and technical teams to promote via their social pages.
 
-#### When Engaging a Partner
+### When Engaging a Partner
 
 **Consider the following items**:
 
@@ -1007,7 +1015,7 @@ We are committed to providing opportunities for discussion, education and commun
 - Ensure that the partner is aware this is NOT a marketable event.
 - Ensure branding is in alignment with GitLab Government User Group branding.
 
-#### Backend Processes
+### Backend Processes
 
 **Getting Started with Meetup.com**
 
@@ -1019,7 +1027,7 @@ We are committed to providing opportunities for discussion, education and commun
    - **Please Note**: Meetup.com will be leveraged for announcements and save the date messaging. Actual registration will take place on external registration sites via GitLab or the involved partner.
    - **Best Practice**: Create a Save the Date event for your upcoming event on meetup.com!
 
-#### Best Practices - Sample Timeline for a User Group Run Through Carahsoft
+### Best Practices - Sample Timeline for a User Group Run Through Carahsoft
 
 - GitLab Team Member nominates a Speaker and Proposed Topic/ Speaker submission form is received
 - Intro call with GitLab and Speaker
@@ -1090,7 +1098,7 @@ We are committed to providing opportunities for discussion, education and commun
   - **Follow Up**
     - Carahsoft to send thank you email with resources and prompt to join the next event
 
-**User Group Event Checklist**
+### User Group Event Checklist
 
 ```text
         - Invite Copy
@@ -1109,13 +1117,9 @@ We are committed to providing opportunities for discussion, education and commun
         - Invite for next event (or meetup.com save the date link)
 ```
 
-## GitLab Company Information (Including Tax ID)
+# AMER Field Marketing iPad Purchasing and Setup Instructions
 
-[Useful Company Information](https://gitlab.com/gitlab-com/Finance-Division/finance/-/wikis/company-information)
-
-## AMER Field Marketing iPad Purchasing and Setup Instructions
-
-### Purchasing Details
+## Purchasing Details
 
 [iPad Pro 12.9 inch/256GB/wifi](https://www.apple.com/shop/buy-ipad/ipad-pro)
 [iPad Pro 12.9 inch Smart Keyboard Folio](https://www.apple.com/in/shop/product/MXNL2HN/A/smart-keyboard-folio-for-ipad-pro-129-6th-generation-us-english)
@@ -1124,21 +1128,21 @@ We are committed to providing opportunities for discussion, education and commun
 - Do not purchase AppleCare
 - iPads can only be purchased by the regional Field Marketing Manager
 
-### iPad Tracking
+## iPad Tracking
 
-#### AMER
+### AMER
 
 In the AMER region, we utilize [this issue](https://gitlab.com/gitlab-com/marketing/field-marketing/issues/1031) to track the team's iPads.
 
-#### EMEA
+### EMEA
 
 In the EMEA region, [Ten&One](/handbook/marketing/field-marketing/#emea-field-marketing-swag) is utilized for the team's iPad tracking.
 
-#### APAC
+### APAC
 
 TBD
 
-### Setting Up Logins
+## Setting Up Logins
 
 **iPad Password**
 
@@ -1152,85 +1156,7 @@ TBD
 
 - Follow the instructions [HERE](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/demo/conference-booth-setup/#ipads) to set up Google Drive and Slides
 
-## Working with Field Marketing
-
-### Requests to Field Marketing leadership team
-
-If you are a Field Marketing Manager and you would like to make a request in order to achieve better business results aligned to our values, please submit an issue using the [Field Marketing Leadership request issue template](https://gitlab.com/gitlab-com/marketing/field-marketing/-/issues/new?issuable_template=leadership_request).
-
-FM leadership team will review all requests on a bi-weekly basis, and will prioritize as necessary or will share with you relevant issues if the request is already being worked on.
-
-**Why we use this template:**
-Funneling similar requests from a global team and addressing shared pain points in a single issue with a [DRI](/handbook/people-group/directly-responsible-individuals/) will help to reduce noise and churn for other teams we collaborate with and ideally helps to improve a process that works for the WW Field organisation.
-
-This issue should not be used as a shortcut to get questions answered but for request where FM leadership can help to improve a process which does contribute to our success as a team.
-
-## How Field Marketing Tracks Campaign Expenses
-
-For information on how Field Marketing tracks campaign expenses, please visit the Marketing handbook page section [here](/handbook/marketing/marketing-team-processes/#how-marketing-tracks-campaign-expenses).
-
-## Field Marketing Labels in GitLab
-
-The Field Marketing team works from issues and issue boards. If you need our assistance with any project, please open an issue and use the `Field Marketing` label anywhere within the GitLab repo.
-
-### General Field Marketing Labels
-
-- `Field Marketing`: Issue initially created, used in templates, the starting point for any issue that involves Field Marketing
-- `FY25-Q1` `FY25-Q2` `FY25-Q3` `FY25-Q4`: What event or activity is set to take place or be due in this quarter in the specific year
-- `mktg-status::plan`: work that is proposed, in an exploratory state
-- `mktg-status::wip`: work in progress that has been accepted and assigned to a DRI
-- `Events`: Issues related to events - this label is held at the gitlab.com level
-- `Content Syndication`: Issue related to content syndication
-- `DevOpsDays`: Issue related to DevOps Days
-- `Direct Mail`: Issue related to Direct Mail
-- `Executive Roundtable`: Issue related to Executive Roundtables
-- `GitLab Connect`: Issue related to GitLab Connects
-- `Hybrid Conference`: Issue related to Hybrid Conferences
-- `In-Person Conference`: Issue related to In-Person Conferences
-- `Meeting Setting`: Issue related to Meeting Setting
-- `Owned Event`: Issue related to Owned Events
-- `Webcast - Sponsored`: Issue related to Sponsored Webcasts
-- `Survey`: Issue related to Surveys
-- `Vendor Arranged Meetings`: Issue related to Vendor Arranged Meetings
-- `Virtual Conference`: Issue related to Virtual Conferences
-- `Webcast - GitLab Hosted`: Issue related to GitLab-Hosted Webcasts
-- `FM Workshop`: Issue related to Field Marketing-run workshops
-
-### Regional Field Marketing Labels
-
-- `APAC`: Issues that are related to the APAC sales team
-- `EMEA`: Issues that are related to the EMEA sales team
-- `FM AMER ALL`: Issues that are related to the AMER ALL Allocadia plan
-- `Central Europe`: Issues that are related to the EMEA Central Europe (DACH) sales team
-- `Europe CEE`: Issues that are related to the EMEA Central Eastern Europe sales team
-- `Southern Europe`: Issues that are related to the EMEA Southern Europe (France, Italy, Spain, Portugal, Greece, Cyprus) sales team
-- `Northern Europe`: Issues that are related to the EMEA Northern Europe (Nordics & Benelux) sales team
-- `UK/I`: Issues that are related to the EMEA UK & Ireland sales team
-- `Russia`: Issues that are related to the EMEA Russia & Ukraine sales team
-- `MEA`: Issues that are related to the EMEA MEA (Middle East & Africa) sales team
-- `East - NE & NYC Metro`: Issues that are related to the US East - NE sales team and East - NYC sales team
-- `East - SE & Mid Atlantic`: Issues that are related to the East - SE sales team and East - Mid-Atlantic sales team
-- `EAST - South Central`: Issues that are related to the EAST - South Central sales team
-- `WEST - SW & Bay Area`: Issues that are related to the West - SW sales team and West Bay Area sales team
-- `WEST - NW & North Central`: Issues that are related to the West - NW sales team and Central - North Central sales team
-- `LATAM`: Issues that are related to the LATAM sales team
-- `Public Sector US`: Any issues related to US Public Sector
-- `AMER PubSec - FED`: AMER FED tactics
-- `AMER PubSec - SLED/CIV`: AMER SLED tactics
-- `AMER - DOD`: AMER DOD tactics
-- `AMER - CIV`: AMER Civilian tactics
-- `AMER - SLED`: AMER SLED tactics
-- `AMER - NSP`: AMER National Security tactics
-- `FMS AMER`: FMS AMER general requests
-- `FMS AMER - Swag`: FMS AMER swag requests
-- `FMS AMER - Contracts`: FMS AMER contract requests
-- `FMC EMEA`: Apply this label for the attention of the Field Marketing Coordinator-EMEA
-- `FMC EMEA - Event Tracking`: Event/deadline tracking related to FMC EMEA
-- `SDR-GO Live`: Label FMMs add to the SDR Request issue that notifies the SDR team that the issue has been completed and is ready to be worked by the SDRs. [SDR-GO Live Summary board.](https://gitlab.com/groups/gitlab-com/marketing/-/boards/2124068?&label_name[]=SDR-GO%20Live)
-
-For more information on how Field Marketing utilizes GitLab for agile project management, please visit [Marketing Project Management Guidelines](/handbook/marketing/project-management-guidelines/).
-
-## The Field Marketing Budget
+# The Field Marketing Budget
 
 Field Marketing manages its budget in [Allocadia](/handbook/marketing/strategy-performance/allocadia/). Specific instructions on how we manage our expenses:
 
@@ -1261,23 +1187,25 @@ Field Marketing manages its budget in [Allocadia](/handbook/marketing/strategy-p
 1. As it relates to procurement issues being approved, it is essential that the contract details are submitted with the procurement issue, that way the approver is clear about what they are signing off on.
     - We aim for an MQL to not cost us more than $500, should a contract be submitted that is over the $500 goal, there needs to be a documented reason + path to success shown in the procurement issue. It is the responsibility of the FMM Country Manager to ensure this documentation is listed in the procurement issue before the issue is sent on to further leadership to review/approve. For C-level and other campaign where we target decision makers, the customer journey needs to be documented and we acknowledge that the MQL might be higher.
 
-## Customer Speaker Gifts
+# Field Marketing and the Procurement Process
 
-If you require information about paying for Speaker travel and hotel stay, please refer to [this section](/handbook/marketing/events/#paying-for-speaker-travel) in the GitLab Event Information page.
+## Request for a New Regional Marketing Tool/Platform/Software Product
 
-Please note that there is a limit of $75 USD annually per person on customer speaker gifts.
+If you are looking into a new tool, platform, or software product for your team, please immediately reach out to the [Marketing Operations team](/handbook/marketing/marketing-operations/#how-to-communicate-with-us) before moving forward with any sourcing, testing, demoing, contracting, etc. A Marketing Ops evaluation is required for all new Marketing vendors and Marketing Operations will be the team responsible for sourcing and comparing products, as well as handling the procurement process.
 
-## Field Marketing and the Procurement Process
+## GitLab Company Information (Including Tax ID)
 
-### Field Marketing Contract Requests
+[Useful Company Information](https://gitlab.com/gitlab-com/Finance-Division/finance/-/wikis/company-information)
+
+## Field Marketing Contract Requests
 
 In Field Marketing, the FMCs manage all [Zip requisitions](/handbook/business-technology/enterprise-applications/guides/zip-guide) for their regions. For contracts or invoices ready to submit for approval, the FMM will utilize the Contract Request task in the Asana project and follow the instructions to provide important details required.
 
-#### SLAs
+### SLAs
 
 The SLA for your FMC to submit your request to Zip/Coupa is **3 business days** from when they are assigned the contract request task. Please keep in mind it generally takes a week+ to obtain all approvals and/or signatures during the procurement process (longer for more complicated contracts that may require redlines from legal), so please plan accordingly.
 
-#### Document Review
+### Document Review
 
 Please make sure you have reviewed your document carefully and have pre-filled the contract details required in the agreement *before* completing your contract request task in Asana. Below are some items to keep in mind when both the FMMs and FMCs are reviewing contracts...
 
@@ -1288,47 +1216,47 @@ Please make sure you have reviewed your document carefully and have pre-filled t
 - Clear vendor goals and if the vendor fails to deliver against T&Cs/goals, a detailed make-good clause
 - If a room block is involved, accurate attrition requirements have been included
 
-#### Month Close
+### Month Close
 
 Please Note: AP typically closes out the month by the third business day **before** the last day of the month (Day -3). Once AP closes the month, any charges under $5k (under $50k for swag/shipping) occurring via a credit card or invoice approvals will be reconciled the following month. The month close date will be announced each month in the `#allocadia_mktg-budget-holders` Slack channel and will also be added to the [Marketing Finance Dates Calendar](https://calendar.google.com/calendar/embed?src=c_j581mpq4tcn6bjojs1bqnl4eg0%40group.calendar.google.com&ctz=America%2FDenver).
 
-#### Prepaid Policy
+### Prepaid Policy
 
 Please make sure you have reviewed our company's [prepaid policy](/handbook/finance/accounting/#prepaid-expense-policy) and have forecasted your cost(s) correctly in Allocadia.
 
-#### Signature Authority
+### Signature Authority
 
 GitLab team members DO NOT have signature authority. This means that FMMs are not allowed to sign any legal documents pertaining to quotes, orders, contracts, BEOs, etc. If you have a document that requires a signature, please submit it in a contract request to your FMC to process through procurement.
 
-#### Coupa Card Versus Navan Card
+### Coupa Card Versus Navan Card
 
 This template is to be utilized for all contracts/orders/invoices that either require a signature/acceptance of terms and conditions and/or are over $5,000 in cost. If your order does not require a contract/signature and is under $5,000, you may utilize your [Navan credit card](/handbook/finance/accounts-payable/corp-credit-cards/) for payment.
 
-#### Coupa Card Limits
+### Coupa Card Limits
 
 Please be aware that your Coupa card limit is directly associated to the approved PO amount. We have a 10% overage on the card and if you try to charge more than 10% over the PO amount, the card will decline. If you require additional funds be added to the card limit, you will need to request your FMC submit a [PO Change Request](/handbook/business-technology/enterprise-applications/guides/zip-guide/#how-to-do-a-request-change) to increase the PO total and the card limit.
 
-#### Coupa Card Max (Onboarding New Vendors)
+### Coupa Card Max (Onboarding New Vendors)
 
 Please also note, we can only use Coupa cards for POs up to $25,000. Anything over $25,000 requires ACH payment and onboarding the vendor through Zip/Coupa. If you know you have an upcoming contract/payment over $25,000, please contact your FMC in advance so they can check to see if the vendor is currently in Zip/Coupa and if not, they can request the vendor be onboarded in advance by submitting a [Zip request](/handbook/business-technology/enterprise-applications/guides/zip-guide/#how-to-request-a-new-vendor). No contract is required to submit this request and an estimated cost can be provided. Please note in the title of the submission that the request is for new vendor onboarding only. For any questions, please reach out to your FMC.
 
-#### Various Charges on Coupa Card
+### Various Charges on Coupa Card
 
 If you are submitting various charges for approval on a Coupa virtual card, please make sure you either provide the PDF contract/order/quote or, if ordering through an online portal, please include a screenshot of the items you need to order. Each separate order requires a supporting PDF or screenshot that shows the vendor name, items being ordered, and total cost. These requests will be reviewed during the procurement process and if approved, the Coupa card issued will cover all costs submitted. Only one Allocadia line item is required per Coupa card approved. For example, if you submit a contract request for booth, AV, and IT charges for a show that equal $3,000, you only need one Allocadia line item ID for all three charges and your plan/forecast number would equal $3,000.
 
 PLEASE NOTE: These charges follow the [prepaid policy](/handbook/finance/accounting/#prepaid-expense-policy) and you will always reference the total cost of the charges/PO amount for determining the prepaid threshold. For example, if you submit a $3,000 AV order and a $3,000 booth items order together on one PO, the total PO amount is $6,000. Even though each charge is under the $5k prepaid threshold, the total amount of the PO is $6,000, so you would forecast the charges under the month the event occurs.
 
-#### Multi-Event Contracts
+### Multi-Event Contracts
 
 We often receive a discount for multiple events and the vendor includes all events under one contract. When this occurs, the FMM will need to create an Allocadia sub-issue and line item for each event and provide all of the Allocadia IDs in the contract request for the FMC. The FMC will submit the contract in ZIP and add separate lines for each event with that specific event's information and Allocadia ID.
 
 PLEASE NOTE: These charges follow the [prepaid policy](/handbook/finance/accounting/#prepaid-expense-policy) and you will always reference the total cost of the charges/PO amount for determining the prepaid threshold. For example, if you submit a contract for 3 events and each event costs $3,000, the total PO amount is $9,000. Even though each event is under the $5k prepaid threshold, the total amount of the PO is $9,000, so you would forecast each event charge under the month the event occurs.
 
-#### F&B/AV/Additional Event Charges
+### F&B/AV/Additional Event Charges
 
 Since we often don't have the exact headcount for an event in advance, additional costs (such as AV, F&B, etc.) can be estimated for initial procurement approval. If your additional costs are included in the initial venue contract, please ask the venue to provide pricing for your estimated headcount in the contract (especially for F&B costs, so that you are not only submitting your F&B minimum). This will give us a baseline cost estimate for approval and your FMC will adjust the PO amount as needed, based on final cost (a PO change request will be issued for charges above 10% over the original PO amount). If your additional costs (catering, AV, etc.) are being provided by different vendors from the venue, please make sure you have separate Allocadia line items for those charges and also submit separate contract requests (if a contract is required by the vendors). If the vendor does not require a contract and charges are under $5,000, you can pay with your Navan card.
 
-## Sourcing New Field Marketing Vendors
+# Sourcing New Field Marketing Vendors
 
 Field marketers are always looking for new ways to support the sales teams within their regions and to provide unique, alternative ways to draw potential prospects closer to our company and show value to our current customers in order to expand within those accounts. Field marketers have a vast tool kit of marketing initiatives for precisely that. However, sometimes a gap is identified and field marketers will look to external third party vendors to help fill that gap when it comes to achieving their goals to their marketing metrics.
 
@@ -1363,33 +1291,6 @@ New vendors are popping up frequently and in the spirit of iteration and testing
 - In situations where an organizer is hosting an inaugural event, Team Members can ask for other partners / sponsors who are participating, and receive direct confirmation from the event space host (e.g, hotel).
 - In situations with first events, the field marketing team can engage the GitLab Legal Team for additional review.
 - [Video walk through](https://youtu.be/Ao-HUl15c1A) with our legal team outlining this process can be found on GitLab Unfiltered.
-
-## Software Vendor/Product Approval Process
-
-1. FMM and FMC to review the [Procurement Handbook Page](/handbook/finance/procurement/) so you are familiar with the procurement process and lead times. Please be aware of the SLAs listed in the [Procurement Process](/handbook/finance/procurement/#the-procurement-process) for processing all reviews, approvals and contract negotiations. Note the [bid process](/handbook/finance/procurement/#how-to-start-the-procurement-process) based on thresholds as well.
-1. FMM to open a Field Marketing issue and detail out the justification for the potential new vendor/product. Include any presentations, slides and demos that have been provided to help explain the product. Tag your regional manager in the issue to review and discuss. Approval must be received to move forward. Make sure to attach all of the following issues to your main Field Marketing Issue for easy access.
-1. FMM to open a [Contract Request](https://gitlab.com/gitlab-com/marketing/field-marketing/-/issues/new?issuable_template=Contract_Request) issue and assign to the regional FMC.
-    - SLA for FMC to complete the Contract Request issue is 3 business days from the date all needed info is filled out by the FMM in the Contract Request issue. FMM to leave a note if turnaround is urgent (FMCs have been averaging 1-2 business days currently).
-1. FMC to process an NDA with the vendor, specified in the procurement handbook [here](/handbook/finance/procurement/#documentation). Remember to attach your executed NDA when opening your Zip requisition in the steps below.
-1. If you're requesting a new software tool, FMM to open a [Marketing Ops Tools Eval issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=tools_eval). Marketing Ops will help evaluate the product and will assist in the procurement process. They will also help you determine if an integration is required with any products in our current tech stack and if so, which team will be the DRI for the integration.
-1. FMC to follow [these instructions](/handbook/business-technology/enterprise-applications/guides/zip-guide/) for opening a Zip requisition. Please note that you can submit the Zip requisition even before a contract has been provided. This template details the following approvals:
-    - NDA requirement
-    - Privacy review (if applicable)
-    - Security review
-    - Tech stack request (for new software purchases)
-1. If you're requesting a new tool, and if the new product requires integration with any of our existing products (SFDC, Marketo, Outreach, etc.) FMC to open an integration request issue with the appropriate team (see step above where the Marketing Ops team will help determine). Integration will not begin until all approvals are final and the contract has been fully executed, but opening the integration issue early will give the appropriate team advance notice for planning.
-
-## Field Marketing and Legal
-
-### Legal Approvals
-
-Field Marketing executes contracts with outside vendors to support the work we do. We do so by following the company [procure to pay process](/handbook/finance/procurement/). All legal approvals will flow this process.
-
-It should be a rare occasion (and not a result of poor planning), that a contract would need to be urgently (less than 5 business days) turned around. Only after all FMM approvals have happened, should the FMC ping legal on slack asking them to please approve an urgent ask.
-
-### Sweepstakes
-
-Field Marketing follows the legal team's process [here](/handbook/legal/marketing-collaboration/#promotional-games) for contests and sweepstakes.
 
 ## Field Marketing Communications
 
