@@ -60,7 +60,7 @@ Examples include:
 
 - Customer Data (see definition above in the [Data Classification Definitions section](/handbook/security/standards/data-classification-standard/#data-classification-definitions))
 
-Red Data may not be transmitted from an approved Red data source to any other systems or solutions without first obtaining approval from the Privacy and Security teams.  Any Vendors that process Red Data must first undergo a factual and legal analysis that justifies their processing in accordance with our Customer agreements, as well as global privacy and data security laws. For any questions or concerns related to the transmission of Red data between systems, please reach out to @Security-Risk within the #Sec-Assurance channel.
+Red Data may not be transmitted from an approved Red data source to any other systems or solutions without first obtaining approval from the Privacy and Security teams.  Any Vendors that process Red Data must first undergo a factual and legal analysis that justifies their processing in accordance with our Customer agreements, as well as global privacy and data security laws. For any questions or concerns related to the transmission of Red data between systems, please reach out to # security_help within the #Sec-Assurance channel.
 
 #### REGULATED
 {style="color: #8B0000" #regulated}
@@ -99,15 +99,7 @@ Data requiring FedRAMP Moderate or High security controls for federal cloud serv
 - Data requiring compliance with FedRAMP security control baselines
 - Information systems processing federal data under FedRAMP authorizations
 
-##### REGULATED-[OTHER]
-Additional regulatory frameworks as identified, including but not limited to:
-
-- HIPAA-protected health information
-- Financial services data subject to SOX, PCI-DSS, or similar regulations
-- Export-controlled technical data (ITAR, EAR)
-- Industry-specific regulatory requirements
-
-Regulated Data may not be transmitted from an approved Regulated data source to any other systems or solutions without first obtaining approval from the Privacy, Security, and Compliance teams. Any vendors that process Regulated Data must first undergo a comprehensive factual and legal analysis that justifies their processing in accordance with applicable regulatory frameworks, customer agreements, and global privacy and data security laws. For any questions or concerns related to the transmission of Regulated data between systems, please reach out to @Security-Risk within the #Sec-Assurance channel.
+Regulated Data may not be transmitted from an approved Regulated data source to any other systems or solutions without first obtaining approval from the Privacy, Security, and Compliance teams. Any vendors that process Regulated Data must first undergo a comprehensive factual and legal analysis that justifies their processing in accordance with applicable regulatory frameworks, customer agreements, and global privacy and data security laws. For any questions or concerns related to the transmission of Regulated data between systems, please reach out to `# security_help` or `# legal` channel.
 
 #### ORANGE
 {style="color: #fd7e14" #orange}
