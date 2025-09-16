@@ -1192,7 +1192,7 @@ Field Marketing manages its budget in [Allocadia](/handbook/marketing/strategy-p
 
 ### Request for a New Regional Marketing Tool/Platform/Software Product
 
-If you are looking into a new tool, platform, or software product for your team, please immediately reach out to the [Marketing Operations team](/handbook/marketing/marketing-operations/#how-to-communicate-with-us) before moving forward with any sourcing, testing, demoing, contracting, etc. A Marketing Ops evaluation is required for all new Marketing vendors and Marketing Operations will be the team responsible for sourcing and comparing products, as well as handling the procurement process.
+If you are looking into a new tool, platform, or software product for your team, please immediately reach out to the Marketing Operations team before moving forward with any sourcing, testing, demoing, contracting, etc. A Marketing Ops evaluation is required for all new Marketing vendors and Marketing Operations will be the team responsible for sourcing and comparing products, as well as handling the procurement process.
 
 ### GitLab Company Information (Including Tax ID)
 
