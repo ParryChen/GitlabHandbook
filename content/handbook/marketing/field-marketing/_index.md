@@ -186,7 +186,7 @@ Should you come across an account you believe should be owned (or perhaps NOT ow
 1. Within the account in SFDC, please chatter @sales-support and provide reason why this account should be updated
 1. If more than 10 accounts need updated or if a FMM changes regions, then please open a [sales ops issue](https://gitlab.com/gitlab-com/sales-team/field-operations/sales-operations/-/issues/new?issuable_template=General%20Request) requesting the update be made.
 
-Complete details on how GitLab Sales handles rules of Account Engagement can be [found here](/handbook/sales/field-operations/gtm-resources/rules-of-engagement/).
+Complete details on how GitLab Sales handles rules of Account Engagement can be [found here](https://internal.gitlab.com/handbook/sales/go-to-market/rules-of-engagement/).
 
 ### PathFactory
 
