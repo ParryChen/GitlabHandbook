@@ -3,8 +3,6 @@ title: "Regional Marketing"
 description: "The role of Regional Marketing at GitLab is to work closely with sales to support marketing messages & pipeline building at a regional level through in-person and virtual interactions."
 ---
 
-# Regional Marketing
-
 ## Field Marketing Mission
 
 The mission of Field Marketing at GitLab is to strategically support the Large, Mid-Market & Public Sector go-to-market teams at **a regional level** through in-person and virtual interactions (quality vs. quantity) as well as serving as the voice of the regional go-to-market teams to the wider marketing team, and being the voice of marketing into the go-to-market teams we support, in order to create, accelerate, and expand the sales pipeline with our direct sellers and partner ecosystem. In alignment with the marketing mission of being New First Order focused, Field Marketing also supports the expand motion with customers.
@@ -20,7 +18,7 @@ We want to be the most innovative and pipeline centric team within the marketing
   - New growth opportunities
 - Demand
   - Unique inquiries
-  - Influence of [sales accepted opportunities](/handbook/marketing/sales-development/#common-sales-development-org-terms-and-definitions)
+  - Influence of sales accepted opportunities
   - Influence of sales pipeline
   - Both direct and channel driven
 - Market Intelligence
@@ -892,6 +890,7 @@ It is our goal to have [planning](https://drive.google.com/drive/folders/1xtePKO
 ## Regional Marketing and Partner Marketing
 
 For more information regarding Partner Marketing, channel, alliance, and hyperscaler details, as well as MDF processes, please head to the below pages.
+
 - [Global Channel Marketing](/handbook/marketing/channel-marketing/)
 - [Global Channel Marketing - MDF Operations Process](/handbook/marketing/channel-marketing/mdf-operations-process/)
 - [Hyperscaler Campaign](/handbook/marketing/channel-marketing/hyperscalers/)
@@ -1258,7 +1257,7 @@ PLEASE NOTE: These charges follow the [prepaid policy](/handbook/finance/account
 
 Since we often don't have the exact headcount for an event in advance, additional costs (such as AV, F&B, etc.) can be estimated for initial procurement approval. If your additional costs are included in the initial venue contract, please ask the venue to provide pricing for your estimated headcount in the contract (especially for F&B costs, so that you are not only submitting your F&B minimum). This will give us a baseline cost estimate for approval and your FMC will adjust the PO amount as needed, based on final cost (a PO change request will be issued for charges above 10% over the original PO amount). If your additional costs (catering, AV, etc.) are being provided by different vendors from the venue, please make sure you have separate Allocadia line items for those charges and also submit separate contract requests (if a contract is required by the vendors). If the vendor does not require a contract and charges are under $5,000, you can pay with your Navan card.
 
-## Sourcing New Field Marketing Vendors
+### Sourcing New Field Marketing Vendors
 
 Field marketers are always looking for new ways to support the sales teams within their regions and to provide unique, alternative ways to draw potential prospects closer to our company and show value to our current customers in order to expand within those accounts. Field marketers have a vast tool kit of marketing initiatives for precisely that. However, sometimes a gap is identified and field marketers will look to external third party vendors to help fill that gap when it comes to achieving their goals to their marketing metrics.
 
