@@ -16,7 +16,10 @@ A GitLab contributor room is available on [Discord](https://discord.gg/gitlab) f
 To make it clear and easy for everyone to contribute, a [triage-ops processor](https://gitlab.com/gitlab-org/quality/triage-ops/-/blob/master/triage/processor/issue_summary.rb)
 adds contributor links to issues to enable customers/community members to label, close and assign themselves.
 
-GitLab team members can suppress these links by adding the `suppress-contributor-links` label.
+Not a GitLab Team member, new here or looking to get started with contributing features, bug fixes, translations or more to GitLab?
+Start your onboarding via the [Contributor platform](https://contributors.gitlab.com/).
+
+GitLab team members can suppress the contributor links by adding the `suppress-contributor-links` label.
 
 ### Labeling issues for community contributors
 
@@ -406,6 +409,10 @@ To highlight high-value contribution directions, the contributor success team mi
 Bonuses can be granted after the contribution too.
 
 A bonus in this context is not a monetary grant. These bonus points can only be used to make purchases in the [contributor store](https://gitlab-contributor.brilliantmade.com/).
+
+Once an issue with a community bonus label is closed, it appears on [a triage report](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/960).
+The Contributor Success team will award the points using the [Contributor platform](https://contributors.gitlab.com),
+and add the `community-bonus-awarded` label.
 
 ### For contributors who don't own a credit card
 
