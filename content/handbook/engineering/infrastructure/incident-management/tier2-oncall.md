@@ -98,7 +98,7 @@ Teams can handle holiday coverage through several approaches:
 
 ### Communication Requirements
 
-- Rotation owners must communicate holiday plans to the [Networking and Incident Management](https://handbook.gitlab.com/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) (NIM) team
+- Rotation owners must communicate holiday plans to the [Networking and Incident Management](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) (NIM) team
 - Any changes to normal escalation procedures during holidays must be documented
 - Holiday coverage information should be shared in the relevant team channels and with stakeholders
 
