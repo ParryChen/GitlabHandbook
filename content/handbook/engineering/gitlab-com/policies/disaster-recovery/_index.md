@@ -39,11 +39,14 @@ GitLab employs automated mechanisms to ensure data integrity of backups.
 
 #### PostgreSQL
 
-For all production databases, a restore is performed daily in a CI pipeline using the [PostgreSQL Database Restore Validation](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-gprd) project, which performs a PITR restore into a new instance and verifies the data by running queries on the restored database.
+For the GitLab.com application databases a restore is performed daily in [CI pipelines](https://ops.gitlab.net/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-gprd/-/pipelines) (internal) using the [PostgreSQL Database Restore Validation](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-gprd) project.
+This performs a PITR restore into a new instance and verifies the data by running queries on the restored database.
+The same process is used for CustomersDOT database in [scheduled pipeline runs](https://ops.gitlab.net/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-prdsub/-/pipelines) (internal) in the [postgres-prdsub](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-prdsub) project.
 
 #### Gitaly Disk Snapshots
 
-[Gitaly snapshot verification](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/gitaly-snapshot-verification) takes a random disk snapshot from one of the Gitaly snapshots that are taken every hour, restores it into a new disk and verifies the data by checking for recent commits after restore.
+For Git repositories a restore is performed hourly for a randomly selected Gitaly disk which is run in [CI pipelines](https://ops.gitlab.net/gitlab-com/gl-infra/data-access/durability/gitlab-restore/gitaly-snapshot-verification/-/pipelines) (internal) using the [Gitaly snapshot verification](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/gitaly-snapshot-verification) project.
+This takes a random Gitaly snapshot, restores it into a new disk and verifies the data by checking for recent commits after restore.
 
 #### Object Storage
 
@@ -62,8 +65,10 @@ Exceptions to this policy will be managed in accordance with the [Information Se
 ## References
 
 - [Backups](/handbook/engineering/gitlab-com/policies/backup/)
-- [Postgresql Database Restore Validation](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-gprd)
-- [Gitaly snapshot verification](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/gitaly-snapshot-verification)
+- [Postgresql Database Restore Validation Project](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-gprd)
+- [Postgresql Database Restore Validation Pipeline Runs](https://ops.gitlab.net/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-gprd/-/pipelines)
+- [Gitaly snapshot verification Project](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/gitaly-snapshot-verification)
+- [Gitaly snapshot verification Project Pipeline Runs](https://ops.gitlab.net/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-prdsub/-/pipelines)
 - [Records Retention & Disposal](/handbook/security/standards/records-retention-deletion/)
 - [Disaster Recovery runbooks](https://runbooks.gitlab.com/disaster-recovery/recovery/)
 - [GameDays](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/disaster-recovery/gameday.md)
