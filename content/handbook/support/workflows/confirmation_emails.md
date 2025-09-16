@@ -170,7 +170,7 @@ Mailgun does not allow us to check for multiple suppressions on the same domain 
 1. Click on `Logs`.
 1. Ensure that `mg.gitlab.com` is set as the domain above the activity graph.
 1. In the search bar enter the customer's domain using `*` as a wildcard for the username.
-1. Add a filter for `Event is Permanent Fail`.
+1. Add a filters to help narrow down the search.
 1. Scan the results, any email address listed with a `Delivery Status Message` of  `Not delivering to previously bounced address` has been suppressed at one point in time.
 1. Navigate to the `Suppressions` tab and enter in an email address from your previous search to confirm whether or not it's currently suppressed.
 
