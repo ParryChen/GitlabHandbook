@@ -52,8 +52,10 @@ Regardless of whether customer uploaded/created/generated data exists within pri
 
 Examples of each data type: [See Data Classification Index](https://internal.gitlab.com/handbook/security/data_classification/) (internal only)
 
+<!-- markdownlint-disable MD022 -->
 #### REGULATED
 {style="color: #8B0000" #regulated}
+<!-- markdownlint-enable MD022 -->
 
 Data subject to specific regulatory frameworks requiring enhanced security controls and compliance measures. Access to this data requires explicit approval and must comply with applicable regulatory requirements. Exposure of this data to unauthorized parties could cause significant loss to GitLab and/or its customers, trigger regulatory violations, and potentially result in loss of certifications, authorizations, or legal penalties.
 
@@ -119,6 +121,7 @@ Examples include:
 - Open security incidents, vulnerabilities and risks
 - Business-sensitive information not subject to specific regulatory frameworks
 
+<!-- markdownlint-disable MD022 -->
 #### YELLOW
 {style="color: #ffc107" #yellow}
 <!-- markdownlint-enable MD022 -->
