@@ -52,16 +52,6 @@ Regardless of whether customer uploaded/created/generated data exists within pri
 
 Examples of each data type: [See Data Classification Index](https://internal.gitlab.com/handbook/security/data_classification/) (internal only)
 
-#### RED{.text-danger #red}
-
-Restricted and must remain confidential. This is GitLab's most sensitive data and access to it should be considered privileged and must be explicitly approved. Exposure of this data to unauthorized parties could cause extreme loss to GitLab and/or its customers. In the gravest scenario, exposure of this data could trigger or cause a business extinction event.
-
-Examples include:
-
-- Customer Data (see definition above in the [Data Classification Definitions section](/handbook/security/standards/data-classification-standard/#data-classification-definitions))
-
-Red Data may not be transmitted from an approved Red data source to any other systems or solutions without first obtaining approval from the Privacy and Security teams.  Any Vendors that process Red Data must first undergo a factual and legal analysis that justifies their processing in accordance with our Customer agreements, as well as global privacy and data security laws. For any questions or concerns related to the transmission of Red data between systems, please reach out to # security_help within the #Sec-Assurance channel.
-
 #### REGULATED
 {style="color: #8B0000" #regulated}
 
@@ -70,6 +60,7 @@ Data subject to specific regulatory frameworks requiring enhanced security contr
 Regulated Data is organized into subcategories based on the applicable regulatory framework:
 
 ##### REGULATED-PII
+
 Personal Data subject to privacy regulations (GDPR, CCPA, PIPEDA, etc.)
 
 - Any vendor who is in possession of any form of Personal Data must have appropriate contractual terms that address GitLab data protection requirements (e.g. a Data Processing Agreement).
@@ -86,20 +77,32 @@ Please be aware of how combining data elements could lead to impacting a Team Me
 {{% /alert %}}
 
 ##### REGULATED-CUI
+
 Controlled Unclassified Information as defined by NIST SP 800-171 and other U.S. government regulations
 
-- Data marked or identified as CUI by customers or partners
+- Data marked or identified as CUI by customers or partners and intended for NIST SP 800-171-compliant environments
 - Information requiring safeguarding under various U.S. laws, regulations, or government policies
 - Must comply with NIST SP 800-171 security controls and requirements
 
 ##### REGULATED-FEDRAMP
+
 Data requiring FedRAMP Moderate or High security controls for federal cloud services
 
-- Customer data explicitly designated for FedRAMP environments
+- Customer data explicitly designated for FedRAMP-authorized environments (e.g. GitLab Dedicated for Government in AWS GovCloud)
 - Data requiring compliance with FedRAMP security control baselines
 - Information systems processing federal data under FedRAMP authorizations
 
-Regulated Data may not be transmitted from an approved Regulated data source to any other systems or solutions without first obtaining approval from the Privacy, Security, and Compliance teams. Any vendors that process Regulated Data must first undergo a comprehensive factual and legal analysis that justifies their processing in accordance with applicable regulatory frameworks, customer agreements, and global privacy and data security laws. For any questions or concerns related to the transmission of Regulated data between systems, please reach out to `# security_help` or `# legal` channel.
+Regulated Data may not be transmitted from an approved Regulated data source to any other systems or solutions without first obtaining approval from the Privacy, Security, and Compliance teams. Any vendors that process Regulated Data must first undergo a comprehensive factual and legal analysis that justifies their processing in accordance with applicable regulatory frameworks, customer agreements, and global privacy and data security laws. For any questions or concerns related to the transmission of Regulated data between systems, please reach out to `# security_help` or `# legal` channel. 
+
+#### RED{.text-danger #red}
+
+Restricted and must remain confidential. This is GitLab's most sensitive data and access to it should be considered privileged and must be explicitly approved. Exposure of this data to unauthorized parties could cause extreme loss to GitLab and/or its customers. In the gravest scenario, exposure of this data could trigger or cause a business extinction event.
+
+Examples include:
+
+- Customer Data (see definition above in the [Data Classification Definitions section](/handbook/security/standards/data-classification-standard/#data-classification-definitions))
+
+Red Data may not be transmitted from an approved Red data source to any other systems or solutions without first obtaining approval from the Privacy and Security teams.  Any Vendors that process Red Data must first undergo a factual and legal analysis that justifies their processing in accordance with our Customer agreements, as well as global privacy and data security laws. For any questions or concerns related to the transmission of Red data between systems, please reach out to # security_help within the #Sec-Assurance channel.
 
 #### ORANGE
 {style="color: #fd7e14" #orange}
