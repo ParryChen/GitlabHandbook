@@ -301,7 +301,7 @@ This lack of openness can also create ethical concerns about hidden AI involveme
 **Best practices**:
 
 - Note which parts of deliverables used AI help.
-- Include AI disclosure in research reports and user-facing decisions.
+- [Disclose AI involvement in published content](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/#attribution-of-published-content), like research reports and user-facing decisions.
   Examples:
   - "Analysis for these interviews was done using Dovetail AI, checked by @username"
   - "UI text variations created by Claude, reviewed and edited by @username"
