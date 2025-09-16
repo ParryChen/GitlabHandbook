@@ -1,17 +1,19 @@
 ---
-title: "Field Marketing"
-description: "The role of Field Marketing at GitLab is to work closely with sales to support marketing messages & pipeline building at a regional level through in-person and virtual interactions."
+title: "Regional Marketing"
+description: "The role of Regional Marketing at GitLab is to work closely with sales to support marketing messages & pipeline building at a regional level through in-person and virtual interactions."
 ---
 
-# Field Marketing Mission
+# Regional Marketing
+
+## Field Marketing Mission
 
 The mission of Field Marketing at GitLab is to strategically support the Large, Mid-Market & Public Sector go-to-market teams at **a regional level** through in-person and virtual interactions (quality vs. quantity) as well as serving as the voice of the regional go-to-market teams to the wider marketing team, and being the voice of marketing into the go-to-market teams we support, in order to create, accelerate, and expand the sales pipeline with our direct sellers and partner ecosystem. In alignment with the marketing mission of being New First Order focused, Field Marketing also supports the expand motion with customers.
 
-# Field Marketing Vision
+## Field Marketing Vision
 
 We want to be the most innovative and pipeline centric team within the marketing organization that uses data to make informed decisions while also continuing to invest in ourselves to promote career growth and opportunities.
 
-# Field Marketing Goals
+## Field Marketing Goals
 
 - Sales Acceleration
   - Engaging with existing customers
@@ -24,33 +26,33 @@ We want to be the most innovative and pipeline centric team within the marketing
 - Market Intelligence
   - Test out new messaging or positioning
 
-# Countries of Focus
+## Countries of Focus
 
 In alignment with the FY25 Marketing strategy, Field Marketing focuses on specific countries. Details can be found here in our [internal handbook](https://internal.gitlab.com/handbook/marketing/fy25-strategy/#target-markets-and-segments).
 
-# Cities of Focus
+## Cities of Focus
 
-## Tier 1 Cities
+### Tier 1 Cities
 
 A Field Marketer should have no more than 5 cities - cities with the largest LAM - that you want to build a ground swell in and be physically present at least 2 per quarter.
 
-## Tier 2 Cities
+### Tier 2 Cities
 
 A Field Marketer should have no more than 3 Tier 2 cities - cities you want to be physically present in at least 1/quarter.
 
 FMMs should work with Large & MM sales teams to determine these cities.
 
-# Campaigns, Tactics & Events Types
+## Campaigns, Tactics & Events Types
 
-## GitLab Connect
+### GitLab Connect
 
 [GitLab Connect](https://www.youtube.com/watch?v=aKwpNKoI4uU) is a full or half day event with both customers and prospects in attendance sharing stories & lessons learned about GitLab. SAE's will be responsible for asking customers to speak and Marketing, through a combination of SDR outreach, database and ad geotargeting will drive attendance to the event. If you would like to propose a GitLab Connect in your city, please follow [these instructions](/handbook/marketing/events/#suggesting-an-event) for requesting an event. Interested in seeing a GitLab Connect in action? [Check it out.](https://www.youtube.com/watch?v=aKwpNKoI4uU)
 
-## Field Marketing Owned Virtual Events
+### Field Marketing Owned Virtual Events
 
 For more information regarding the various owned virtual events the team runs, please visit the [**Field Marketing Owned Virtual Events**](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/) page.
 
-## Executive Roundtables
+### Executive Roundtables
 
 Executive Roundtables can be run virtually or in-person, and be organized through a 3rd party vendor or GitLab. These events differ from webcasts/events mainly due to the size of the audience and the interactivity level. A roundtable is run as an open discussion between the host (usually 3rd party vendor), GitLab presenter and the audience. The host would open with an introduction of themselves and the topic for the session, then introduce the GitLab presenter and have them give an overview of GitLab followed by the host asking questions directly to specific people in the audience for them to openly answer and discuss. The advantage of a roundtable is that you can document the meeting more closely and understand more about an organization's pains and problems.
 
@@ -65,7 +67,7 @@ Below are best practices when running a roundtable:
 - Pre-analysis of delegates - check to see if their organization is currently a user of GitLab, whether they're CE or EE customers. This could be a great way to start or dig into deeper conversations with the delegate.
 - Ensure you have familiarised yourself with the [White Glove Event Follow Up process](/handbook/marketing/sales-development/#white-glove-event-follow-up-sequences) for this type of event.
 
-## Third Party Events
+### Third Party Events
 
 We will sponsor regional 3rd party events in an effort to build the GitLab brand and also to gather leads. Different types of 3rd party events include, but are not limited to:
 
@@ -74,41 +76,41 @@ We will sponsor regional 3rd party events in an effort to build the GitLab brand
 - City run technology meetings
 - Customer/prospect run DevOps events on invite
 
-## Sweepstakes
+### Sweepstakes
 
 Please follow the legal team's process [here](/handbook/legal/process-for-a-conference-sweepstakes/) for contests and sweepstakes requests.
 
-## Executive Meetings
+### Executive Meetings
 
-### SLA for Executive Meetings
+#### SLA for Executive Meetings
 
 The SLA for executive meetings is at least 120 in advance of the conference start date. This allows time to confirm executive support, set up the scheduling process, and give Sales enough time to schedule meetings before the event.
 
-### Executive meetings at conferences run by Corporate Events
+#### Executive meetings at conferences run by Corporate Events
 
 This occurs when the Corporate Events team sponsors a large conference and requests that Regional Marketing manage scheduling the executive meetings during the event (in a separate meeting room). The Marketing Operations team will set up the main conference Marketo program and SFDC campaign for the Corporate Events team. The FMC will set up the executive meetings Marketo program and SFDC campaign. The FMC will then nest the Marketo program in the folder that was created by Marketing Ops, and add the SFDC campaign as a child campaign to the parent campaign created by Marketing Ops. Executive meetings do not have their own campaign type and they are categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the FMC will make sure the conference campaign type is indicated in Allocadia and the FMM will utilize the conference progression statuses for the lead list. The overall conference is owned by the Corporate Events team, but Regional Marketing owns the executive meetings.
 
-#### Setup
+##### Setup
 
 Once the program tracking task is completed in Asana for the main conference by the Marketing Ops team, that will trigger a task to be assigned to the AMER Regional Marketing Director to begin the executive meeting planning process utilizing [this Executive Meetings Asana template](https://app.asana.com/0/project-templates/1210812724499350/list). 
 
-### Executive meetings at conferences run by Regional Marketing
+#### Executive meetings at conferences run by Regional Marketing
 
 This occurs when the Regional Marketing team sponsors a large conference and obtains a separate meeting room to run executive meetings. The FMC will set up the Marketo program and SFDC campaign for both the conference and the executive meetings.  Executive meetings does not have its own campaign type and is categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the conference progression statuses should be utilized. Both the conference and executive meetings will be owned by Regional Marketing.
 
-#### Setup 
+##### Setup 
 
 The Regional Marketing Manager will follow the general [Plan to WIP process](/handbook/marketing/field-marketing/#process-for-moving-events-from-plan-to-wip) for the main conference. The [Regional Marketing Asana Events template](https://app.asana.com/0/project-templates/1208622308556886/list) that is utilized during that process, includes a section for creating the [Regional Marketing Executive Meetings template](https://app.asana.com/0/project-templates/1210812724499350/list). That template will be utilized for planning the executive meetings.
 
-### JiffleNow
+#### JiffleNow
 
 The Regional Marketing team sometimes utilizes a meeting scheduling tool called [JiffleNow](/handbook/marketing/marketing-operations/jifflenow/). The parameters that must be met to utilize this tool for executive meeting scheduling are listed [here](/handbook/marketing/marketing-operations/jifflenow/#when-to-use-jifflenow). The [Regional Marketing Executive Meetings template](https://app.asana.com/0/project-templates/1210812724499350/list) provides two options - one section for meetings planned *with* JiffleNow and one section for meetings planned *without* JiffleNow.
 
-# Regional Marketing Campaign Types and Progression Status
+## Regional Marketing Campaign Types and Progression Status
 
 Regional Marketing utilizes many of [these campaign types](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status) and follows the specific progression statuses listed for each campaign. The various success statuses for each campaign type are utilized during the lead list upload process.
 
-# What's currently scheduled in my region?
+## What's currently scheduled in my region?
 
 | Region | FM DRI | GitLab User ID | Slack Channel |
 | ------ | ------ | -------------- | ------------- |
@@ -129,21 +131,21 @@ Regional Marketing utilizes many of [these campaign types](/handbook/marketing/m
 
 To find out what upcoming events GitLab will be involved in please visit the [Asana Marketing Calendar](/handbook/marketing/field-marketing/#asana-marketing-calendar).
 
-## Suggesting an Event or Tactic
+### Suggesting an Event or Tactic
 
 If you are interested in requesting Field Marketing's support for a particular in-person or virtual event or tactic, please follow the process listed on our [Events Page](/handbook/marketing/events/#suggesting-an-event).
 
-# Confidentiality in GitLab Issues and Epics
+## Confidentiality in GitLab Issues and Epics
 
 When working in GitLab issues and epics, please remember that due to GitLab's value of [Transparency](/handbook/values/#transparency), many of our issues and epics are, by default, public. The best practice is to avoid including any PII or login details in issues and epics directly. If posting details of this nature is a necessity, please remember to always make your [issue](https://docs.gitlab.com/ee/user/project/issues/confidential_issues.html#make-an-issue-confidential) or [epic](https://docs.gitlab.com/ee/user/group/epics/manage_epics.html#make-an-epic-confidential) `Confidential` when doing so. Please also be diligent in your issues and epics regarding comments made by other team members as well. If you notice another team member has posted details that should not remain public, immediately make the [issue](https://docs.gitlab.com/ee/user/project/issues/confidential_issues.html#make-an-issue-confidential) or [epic](https://docs.gitlab.com/ee/user/group/epics/manage_epics.html#make-an-epic-confidential) `Confidential`. Other options to allow our issues to remain public, are including PII in a spreadsheet or document posted in the issue or epic that are only accessible by certain people. If logins need to be shared, please utilize the Marketing Vault in [1Password](/handbook/security/corporate/systems/1password/).
 
 For more information regarding confidentiality levels and compliancy, please visit [this handbook page](/handbook/communication/confidentiality-levels/).
 
-# Global Field Marketing Vendor Feedback
+## Global Field Marketing Vendor Feedback
 
 [This feedback epic](https://gitlab.com/groups/gitlab-com/marketing/-/epics/4736)/spreadsheet is only open to GitLab team members. FMMs and managers to keep details in this spreadsheet regarding both positive and negative experiences with various event vendors for team reference.
 
-# How Regional Marketing utilizes Claude 
+## How Regional Marketing utilizes Claude 
 
 [Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. Below are just a few ways in which Field Marketing integrates Claude into our day-to-day business processes. 
 
@@ -162,7 +164,7 @@ For more information regarding confidentiality levels and compliancy, please vis
   - Give discussion points on data residency, AI regulations, and implementation
 - Using Claude to help create short fun quiz questions to be used at events. A quiz can be a great way to increase engagement, enhance learning, foster interaction, and create memorable experiences that extend well beyond the event itself. An example here of the prompt and quiz questions [here](https://docs.google.com/document/d/1oWGsV-6nIEJ4psJ3a7v62qu4ywbkHvu-gwvbfbbLcfg/edit?tab=t.8n5nqsxu4dh30)
 
-# Event Lead Collection Should-Knows
+## Event Lead Collection Should-Knows
 
 Not every field event or lead are the same. There will be times when meeting/scanning leads and notetaking for the interaction will require a tweaked processing procedure. A few examples are below:
 
@@ -173,7 +175,7 @@ Not every field event or lead are the same. There will be times when meeting/sca
 
  Recording `high priority` status for either of these types is simple and included in the spreadsheet used for [self-service list uploads](/handbook/marketing/marketing-operations/automated-list-import/#data-cleaning-instructions) under the `High Priority Reasons?` column - as a dropdown option. The reason feeds into Marketo's `High Priority Reason temp` field, which [then processes](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/SC56504A1ZN19) the lead for early lead routing.
 
-## Post event lead flow for each campaign
+### Post event lead flow for each campaign
 
 After Field Marketing has executed a campaign, the Field Marketing Manager is responsible for ensuring that the campaign has been fully operational to include the following:
 
@@ -185,11 +187,11 @@ After Field Marketing has executed a campaign, the Field Marketing Manager is re
 - Did a lead/contact hit our MQL threshold and have the SDRs followed up with this record and moved them beyond the [MQL stage](/handbook/marketing/marketing-operations/)?
 - Update all the relevant tabs in the field marketing campaign event planning sheet.
 
-## Adding SFDC Campaigns to Leads for Attribution
+### Adding SFDC Campaigns to Leads for Attribution
 
 For instructions on how to add a SFDC campaign to a lead for attribution, please watch this two minute [instructional video](https://youtu.be/IYzkR3h4Ajo) (you must be signed into GitLab Unfiltered to view).
 
-## SFDC and Sales Alignment
+### SFDC and Sales Alignment
 
 To help with reporting within SFDC, each Field Marketing Manager is assigned the accounts based on SAE/AE assignment. Field Marketing has decided to align with the SAE/AE vs. 100% geo focused in an effort to foster collaboration.
 
@@ -202,39 +204,39 @@ Should you come across an account you believe should be owned (or perhaps NOT ow
 
 Complete details on how GitLab Sales handles rules of Account Engagement can be [found here](https://internal.gitlab.com/handbook/sales/go-to-market/rules-of-engagement/).
 
-# PathFactory
+## PathFactory
 
 Via our Marketing Operations team, Field Marketers can request Author Role access to PathFactory to upload and curate assets into tracks that are then disseminated for use in Marketo, about.gitlab.com, and other campaign-related channels. Field Marketing currently has Reporter level access. To view the difference in user roles, head over to the [PathFactory page](/handbook/marketing/marketing-operations/pathfactory/#access).
 
-## The Benefits of having Author Role Access
+### The Benefits of having Author Role Access
 
 1. Efficiency gains: It takes more time to create a request issue for the Campaigns Team and wait for the request to be processed than it takes to upload an asset or create the track yourself.
 1. Ownership: Having author role access to PathFactory will allow Field Marketing to have control on asset uploads and content tracks to ultimately personalise the PathFactory experience according to region, country and target accounts.
 1. Optimisation: Viewing each asset/track's performance can help Field Marketing refine and optimize the content with monthly or quarterly refreshes.
 
-## Getting Started
+### Getting Started
 
 Visit the [user role](/handbook/marketing/marketing-operations/pathfactory/#user-roles) section of the PathFactory page to learn more about the author role.
 
-## Required Training
+### Required Training
 
 Please review the [Pathfactory Training](/handbook/marketing/marketing-operations/pathfactory/#training) videos (specifically the author role training) before submitting an AR to request author role access.
 
 This section will continue to be fleshed out as we rollout to the global Field Marketing team.
 
-# Asana
+## Asana
 
 The global Field Marketing team is working with the Marketing Operations team to implement [Asana](https://asana.com/) as our new project management tool.
 
-## Asana Handbook Page
+### Asana Handbook Page
 
 - [Asana](/handbook/marketing/marketing-operations/asana/)
 
-## Asana Marketing Calendar
+### Asana Marketing Calendar
 
 Please visit the internal handbook page [here](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/asana/#fy26-marketing-calendar) for links to our Asana Marketing Calendar that highlights upcoming events and details. 
 
-## Asana tips and best practices
+### Asana tips and best practices
 
 1. If you do not need a task, please delete all subtasks and then the task itself. This will remove the task from the view of everyone involved and is less confusing. Changing the task status can be overwritten by the rules we have set in place, so it’s better to delete if you aren’t using it. Examples of tasks that should be deleted if you are not using them: Build Landing Page, Email tasks, Build Target List.
 1. Do not make any changes to or delete the “Host Live Event” task (or the task that just has the name of the event on it). This is used for the SSOT Marketing Calendar. It will auto-populate, no action required on your part.
@@ -243,11 +245,11 @@ Please visit the internal handbook page [here](https://internal.gitlab.com/handb
 1. If you copy new Email tasks from the template, please be sure to change the subtasks from “(template)” to the email number (as well as the main task). This will help avoid confusion in notifications and on My Tasks.
 1. We have added boards for MOps and Lifecycle to track their tasks. Relevant subtasks for these teams will be automatically added to the respective projects upon project creation. **If you create a new task** (or subtask, in the case of emails, landing pages, etc) after the project is created, please be sure to add the MOps subtasks to: `OP - Marketing Operations Support` and the Lifecycle subtasks to: `Lifecycle Marketing - Email Approvals`.
 
-# Process for moving events from Plan to WIP
+## Process for moving events from Plan to WIP
 
 The following is the process for when a Field Marketing event moves from the draft/plan phase to becoming finalized and actively managed in Asana (WIP).
 
-## SLAs
+### SLAs
 
 Please plan your timelines accordingly based on the below SLAs. Keep in mind these SLAs must also include additional time for any Friends & Family Days or holidays.
 
@@ -255,11 +257,11 @@ Please plan your timelines accordingly based on the below SLAs. Keep in mind the
 - **Plan to WIP** - 3 business days for the FMC to complete, once the FMM completes the `FMC Checklist` and `Ecosystem Involvement` tasks in the Asana project
 - **Marketing Operations Requests** - [5 business days](/handbook/marketing/marketing-operations/campaign-operations/#slas)
 
-## Moving from Plan to WIP
+### Moving from Plan to WIP
 
 *Please note that this is an interim process while the Regional Marketing team begins utilizing [Asana](/handbook/marketing/marketing-operations/asana/). Automations are still being implemented, so there will be many iterations to the below instructions as all global teams move to Asana.*
 
-### Step-by-Step
+#### Step-by-Step
 
 - FMM pings the FMC in the main Field Marketing issue and requests the FMC create the Asana project
   - **NOTE:** The FMM will not fill out any additional information in the GitLab issue. All work will be managed in the [Asana](/handbook/marketing/marketing-operations/asana/) project.
@@ -274,20 +276,20 @@ Please plan your timelines accordingly based on the below SLAs. Keep in mind the
 - FMC reviews the list of tasks and adjusts any past due tasks accordingly. If new dates are not available yet, please remove both the due date and task owner until they are available to add back in. If this step is not taken, other team members will receive notifications about tasks being past due, which will lead to confusion. Please keep your projects as updated and current as possible!
 - FMC then pings the FMM in the GitLab issue that the event has been moved to Asana and is ready for the FMM to work through their tasks in Asana
 
-### Important Notes for FMMs
+#### Important Notes for FMMs
 
 - The FMM must fill in and `complete` the `FMC Checklist` task before the FMC will be notified to move the project to WIP.
 - Please always hit the `complete` button for each task, once the task is finished. We have many dependencies built into our Asana template and if you do not `complete` a task, the next steps will not be triggered for other team members.
 - Please add any appropriate sub-region or country tags to your project. NOTE: The main region categories (AMER, APAC, EMEA, PubSec) will be automatically associated. Many tags are already created in Asana, please utilize these tags and do not edit any existing tags.
   - If you need a new tag created, please request your tag in this [Tag Request Form](https://form.asana.com/?k=iROsm3N8LW4Wb8HY0PFxeQ&d=306855239930259).
 
-### Closing out Asana Projects 
+#### Closing out Asana Projects 
 
 - Once the event is over, the FMM will confirm the lead list has been processed and any remaining tasks for the event have been completed. **NOTE:** You must complete or delete all open tasks in a project or they will still show up in your assigned tasks (see how to bulk complete tasks [here](https://forum.asana.com/t/closing-tasks-for-a-project-set-for-a-completed-status/282266)). The FMM will then go to the top of the page and click `Set status` and select `Complete`. 
 
-# Rescheduling or Canceling Events
+## Rescheduling or Canceling Events
 
-## Rescheduling or Canceling a Webcast or Virtual Workshop
+### Rescheduling or Canceling a Webcast or Virtual Workshop
 
 Please note that the process for rescheduling or canceling a webcast or virtual workshop involves additional steps. For details regarding these instructions, please see below.
 
@@ -295,9 +297,9 @@ Please see process [here](/handbook/marketing/field-marketing/field-marketing-ow
 
 For all other event types (including in-person workshops), please see instructions below.
 
-## Rescheduling Events
+### Rescheduling Events
 
-### FMM Tasks
+#### FMM Tasks
 
 - FMM to ping the FMC and staff/DRIs in the main Field Marketing issue to communicate the updated date(s).
 - FMM to obtain an addendum/updated contract from the venue with the new date(s) (if applicable). The FMM will then re-open the original contract request and ping the FMC with new date(s) and addendum/updated contract.
@@ -305,7 +307,7 @@ For all other event types (including in-person workshops), please see instructio
 - If utilizing their personal Zoom for the event, FMM to make the date change in the Zoom account where the event was set up. Make sure to check the `Notify registrants about changes to this meeting` checkbox so registrants gets the date change email notification with their unique join link from Zoom.
 - If there are registrations for the event, please either notify the registrants of the date change directly, or ask your FMC to create a date change email issue and provide copy in the copy doc. Note that this email must follow the [MOps SLA](/handbook/marketing/marketing-operations/campaign-operations/#slas).
 
-### FMC Tasks
+#### FMC Tasks
 
 - FMC to update the new date(s) in the Allocadia sub-category and adjust the forecasted amount (if over the prepaid $5k threshold and if the new date falls in a new month).
 - The FMC will update the date(s) in the appropriate Google calendar for the event invite.
@@ -317,16 +319,16 @@ For all other event types (including in-person workshops), please see instructio
 - Marketo: FMC to change the ISO date in the Marketo program to the new date and update the `event date` and `UTM tokens`. Also update [asset expiration](/handbook/marketing/marketing-operations/campaigns-and-programs/#step-5-setting-landing-page--smart-campaign-expiration-asset-expiration).
 - If the FMM has submitted an addendum/updated contract, FMC to submit a [PO change request via Zip](/handbook/business-technology/enterprise-applications/guides/zip-guide/#how-to-do-a-request-change).
 
-## Canceling Events
+### Canceling Events
 
-### FMM Tasks
+#### FMM Tasks
 
 - FMM to ping the FMC and staff/DRIs in the main Field Marketing issue to communicate the cancellation and close out the issue.
 - FMM to update the cancellation status with any additional vendors (such as Boundless, PizzaTime, etc.).
 - If utilizing their personal Zoom for the event, FMM to delete the event from the Zoom account where the event was set up. Make sure to check the `Send meeting cancellation email to registrants` checkbox so registrants gets the cancellation email notification from Zoom. You will also be able to edit the cancellation message in the body of the email.
 - If there are registrations for the event, please either notify the registrants of the cancellation directly, or ask your FMC to create a cancellation email issue and provide copy in the copy doc. Note that this email must follow the [MOps SLA](/handbook/marketing/marketing-operations/campaign-operations/#slas).
 
-### FMC Tasks
+#### FMC Tasks
 
 - FMC to update Allocadia showing the event as canceled by going to the event sub-category panel and selecting `Yes` to the `Campaign Canceled?` dropdown. FMC to also add in `CANCELED` to the event sub-category title and to the `Official Event/Campaign Name` field so the title in the main issue stays updated.
 - FMC to remove any planned/forecasted costs in Allocadia accordingly.
@@ -340,13 +342,13 @@ For all other event types (including in-person workshops), please see instructio
 - Marketo: Add `[CANCELED]` to the program name. Go to the `Salesforce campaign sync` field and click on the linked campaign, select `None` from the dropdown and click `Save.` This removes the SFDC and Marketo sync for the program. Deactivate any [activated smart campaigns](/handbook/marketing/marketing-operations/campaigns-and-programs/#step-4-activate-marketo-smart-campaigns).
 - FMC to ping MOps with the Marketo program link in the `#mktgops` Slack channel and request the program be deleted (FM does not have access in Marketo to delete programs). Please Note: Once the Marketo program is deleted, the Marketo LP will also be deleted and not accessible by anyone with the registration link.
 
-## Process to Close Marketo Landing Pages and Landing Page Forms
+### Process to Close Marketo Landing Pages and Landing Page Forms
 
-### Marketo Asset Expiration
+#### Marketo Asset Expiration
 
 Please follow the instructions found on the [campaigns and programs](/handbook/marketing/marketing-operations/campaigns-and-programs/#asset-expiration-use-cases) handbook page to set expirations on program assets during program set up.
 
-### Options for Closing LPs and LP Forms
+#### Options for Closing LPs and LP Forms
 
 There are two options for closing Marketo landing pages:
 
@@ -357,38 +359,38 @@ The FMC will track all open Marketo LPs and will be responsible for requesting t
 
 To close the LP registration form, the FMC will re-open the Marketo LP issue and request Marketing Ops follow one of the below processes (depending on campaign type, as Marketo program templates vary across different tactics). In the LP issue, the FMC will request Marketing Ops remove the registration form and will provide Marketing Ops specific verbiage for the top of the LP page. Please see standard verbiage options below. If the event is a workshop that was listed on the demo/workshop page, the FMC will also request Marketing Ops remove the listing. The FMC will update the due date of the issue.
 
-### If an event has reached capacity
+#### If an event has reached capacity
 
 - The FMC will follow the above instructions to close the LP registration form and update the verbiage to specify the event has reached capacity.
 - If there are remaining invite issues open once registration is closed, the FMC will note this in the issue(s) and close them. If an invite is already scheduled to be sent, the FMC will ask Marketing Ops to unschedule the send before closing the issue. The FMC will update the due date of the issue.
 - If a LinkedIn campaign was run, the FMC will request the ABM team close the LinkedIn registration form in their ABM issue.
 - There is no need to remove the event listing from the [Events Page](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents) if an event has reached capacity. Having a sold out event listed could create more excitement over the event and encourage future attendees to register for events sooner.
 
-### Standard verbiage for closing a Marketo LP after the event has occurred
+#### Standard verbiage for closing a Marketo LP after the event has occurred
 
 *The below verbiage can be utilized/sent to Marketing Ops when closing a Marketo LP form after an event has occurred.*
 
 Thank you for your interest in this [insert event type]. This event has concluded and registration is now closed, but GitLab has a number of hands-on events and educational programs scheduled at any given time. Please visit our [events page](https://about.gitlab.com/events/) for more information on upcoming events and dates.
 
-### Standard verbiage for closing a Marketo LP if an event is at capacity
+#### Standard verbiage for closing a Marketo LP if an event is at capacity
 
 *The below verbiage can be utilized/sent to Marketing Ops when closing a Marketo LP form if an event is at capacity.*
 
 Thank you for your interest in this [insert event type]. The event has reached capacity and registration is now closed, but GitLab has a number of hands-on events and educational programs scheduled at any given time. Please visit our [events page](https://about.gitlab.com/events/) for more information on upcoming events and dates.
 
-### Closing a Marketo LP Form
+#### Closing a Marketo LP Form
 
 These instructions explain how to close a Marketo LP form and how to update the LPs verbiage at the top of the page. The page and the information on it will still be visible to visitors, but there will no longer be a form to fill out for registration.
 
-### Closing a Webcast Marketo LP Form
+#### Closing a Webcast Marketo LP Form
 
 See instructions [here](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#closing-a-webcast-landing-page).
 
-### Closing a Workshop Marketo LP Form
+#### Closing a Workshop Marketo LP Form
 
 See instructions [here](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#instructions-for-closing-registration-for-a-workshop).
 
-### Closing a Marketo LP
+#### Closing a Marketo LP
 
 These instructions are standard across all campaign types and will close down the entire LP and re-routes visitors to our about.gitlab.com page. If you have set up [asset expiration](/handbook/marketing/marketing-operations/campaigns-and-programs/#asset-expiration-use-cases) previously, this step will occur automatically.
 
@@ -402,7 +404,7 @@ These instructions are standard across all campaign types and will close down th
 - Go to your landing page URL and make sure the landing page is no longer active (the site that should pop up is `about.gitlab.com`)
 - Go to the `01a or 01b Registration Flow and deactivate the smart campaign`
 
-### Adding a Registrant after Marketo LP Reg Form is Closed
+#### Adding a Registrant after Marketo LP Reg Form is Closed
 
 If you have closed a Marketo LP registration form because your event has reached capacity but need to add in an important registrant after the fact, please follow the below instructions.
 
@@ -424,7 +426,7 @@ Important context: The landing page and form themselves have no bearing on wheth
 
 You can use these steps to add anyone to a Marketo program.
 
-# Registration Problems on a GitLab Landing Page
+## Registration Problems on a GitLab Landing Page
 
 If a registrant is having issues registering for an event on a GitLab landing page, please have them first try the below fixes. If these still do not work, open a [bug issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/blob/master/.gitlab/issue_templates/bug_request.md?_gl=1%2a1652726%2a_ga%2aMTg4MDU0MzY5Ni4xNjAxMTI2MTEw%2a_ga_ENFH3X7M5Y%2aMTY2NzU3MzczMi4xNTAuMS4xNjY3NTc3MDQyLjAuMC4w) with Marketing Ops to help determine if there is a problem with the landing page.
 
@@ -432,63 +434,63 @@ If a registrant is having issues registering for an event on a GitLab landing pa
 - If they have not already, have them try registering utilizing Chrome.
 - Have them try registering using Incognito Mode.
 
-# Adding and Removing Workshop Postings on the Regional Workshop Demo Pages
+## Adding and Removing Workshop Postings on the Regional Workshop Demo Pages
 
 We market our workshops on both the [GitLab events page](https://about.gitlab.com/events/) and via the below EMEA regional workshop/demo page (the AMER and APAC demo pages have been deprecated). The GitLab events page listings require an MR to add new events (see instructions [here](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents)) and events will automatically drop off the page once the event date passes. But the regional workshop/demo pages require manual adjustment. When an EMEA workshop LP is created by Marketing Ops, they will add to the EMEA workshop/demo page once the LP is approved. When the workshop is completed and the FMC requests that Marketing Ops closes the LP, Marketing Ops will also remove the listing from the regional workshop/demo page.
 
 - [EMEA Workshop/Demo Page](https://page.gitlab.com/technical-demo-series-emea.html)
 
-## Regional Workshop Demo Pages - Instructions for Marketing Ops
+### Regional Workshop Demo Pages - Instructions for Marketing Ops
 
 Marketing Ops will add EMEA workshops only to the [EMEA Tech Demos and Workshop page](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/landingpage/16146).
 
 For more information regarding the regional workshop/demo pages, please visit [this handbook page](/handbook/marketing/virtual-events/webcasts/#technical-demo-landing-pages).
 
-# Tactics that Involve Customer PII
+## Tactics that Involve Customer PII
 
 There are times that Field Marketing will run campaigns that involve building a landing page in Marketo in order to collect addresses for shipping swag. Examples of these instances are a 5k run, GitLab-hosted tasting event, direct mail campaigns, etc. When collecting addresses, please follow the below instructions for ensuring PII compliancy.
 
-## Landing Page Verbiage
+### Landing Page Verbiage
 
 When collecting addresses on our Marketo landing pages, make sure to always include the following verbiage on the page - `By giving us your address, you are giving us permission to mail items to your home or office. We will not use this data for any other purposes.`
 
-## Pulling Addresses for Swag Sends
+### Pulling Addresses for Swag Sends
 
 Please note that due to PII compliancy, addresses collected in Marketo landing pages are not synced to SFDC. As a result, Marketing Ops support is required to pull the address list from Marketo (Field Marketing does not have this level of access in Marketo).
 
-## Removing PII from Marketo
+### Removing PII from Marketo
 
 Once the report is downloaded (or the event/tactic has ended and all swag has been sent), Marketing Ops will then also delete the PII information directly in Marketo. To request this support, please review [this page](/handbook/marketing/marketing-operations/marketo/#list-exports) and open an [export request issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=export_request) to specify when a list pull and PII deletion is needed. Also remember to delete PII from any order spreadsheets once swag has shipped.
 
-## PII Compliancy Timeline
+### PII Compliancy Timeline
 
 Please remember to delete all customer PII within 90 days of an event (inlcuding lead list spreadsheets).
 
-# Field Marketing Swag
+## Field Marketing Swag
 
-## Customer Speaker Gifts
+### Customer Speaker Gifts
 
 If you require information about paying for Speaker travel and hotel stay, please refer to [this section](/handbook/marketing/events/#paying-for-speaker-travel) in the GitLab Event Information page.
 
 Please note that there is a limit of $75 USD annually per person on customer speaker gifts.
 
-## Brand Details for Swag and Event Assets
+### Brand Details for Swag and Event Assets
 
 For information regarding Brand support, please visit the [Brand Design Handbook Page](/handbook/marketing/brand-and-product-marketing/design/). Templates for requesting design/brand support are located [here](/handbook/marketing/brand-and-product-marketing/design/#brand-design-and-video-issue-templates). You can also watch [this video](https://www.youtube.com/watch?v=bBzasucNkh0) (must be logged into GitLab Unfiltered) regarding Brand templates and repos for previous and current brand designs.
 
-## AMER Field Marketing Swag
+### AMER Field Marketing Swag
 
 The AMER Field Marketing team utilizes GitLab's swag and fulfillment vendor [Brilliant](https://www.brilliantmade.com/) for all of our swag and event asset requirements. Brilliant is available to produce, ship, and store swag and event assets.
 
-### Brilliant Store Portal
+#### Brilliant Store Portal
 
 Field Marketers are responsible for accessing the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) utilizing their individual logins to order all swag and assets for their events.
 
-#### Brilliant Store Portal Training
+##### Brilliant Store Portal Training
 
 [**Watch Training Video Here**](https://youtu.be/YRqPeom_H-Q)  *(Note: You must be logged in to GitLab Unfiltered to view)*
 
-### Brilliant Support
+#### Brilliant Support
 
 For Brilliant support, please see email addresses below. For any questions or concerns, please reach out to `@krogel`.
 
@@ -496,7 +498,7 @@ For Brilliant support, please see email addresses below. For any questions or co
 - `support@brilliantmade.com` for order/shipping support in North America
 - `international.support@brilliantmade.com` for order/shipping support in EMEA, UK and APJ
 
-### Specialty Swag Orders, Invoicing, and Brand Approval
+#### Specialty Swag Orders, Invoicing, and Brand Approval
 
 - If you would like to order specialty swag for a specific event, please reach out to `gitlab@brilliantmade.com` and provide the following details:
   - Item you are looking to source
@@ -506,7 +508,7 @@ For Brilliant support, please see email addresses below. For any questions or co
   - Where swag will be shipped (if swag is to be stored in the warehouse, please include `@krogel` on correspondence)
 - PLEASE NOTE: Every new swag order requires a PO number before Brilliant will submit the order to production. Please make sure to build this approval time into your overall timeline!
 
-#### Approval Process through the Brilliant Store Portal
+##### Approval Process through the Brilliant Store Portal
 
 - Brilliant will send the FMM an order estimate through the [Brilliant store portal](/handbook/marketing/field-marketing/#brilliant-store-portal) (FMM will receive an email notification). FMM to go to the order estimate and save the order to PDF and submit a [contract request](/handbook/marketing/field-marketing/#field-marketing-contract-requests) to the FMC.
 - FMC to route the order through the procurement process.
@@ -517,7 +519,7 @@ For Brilliant support, please see email addresses below. For any questions or co
   - If the swag item chosen requires a full design, please follow the instructions to submit a design request [here](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/#swag-program-owners).
 - Once the order has been shipped, Brilliant will submit the invoice through Coupa directly.
 
-### Store Portal Orders and Shipping Charges
+#### Store Portal Orders and Shipping Charges
 
 - Please see the homepage of the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) for specific ordering instructions and helpful details.
 - General swag items in the store have previously been ordered and paid for in bulk. You are not required to pay for these swag items from your individual budgets. The cost of the swag items are shown to help indicate the level of swag and how much should be utilized.
@@ -526,42 +528,42 @@ For Brilliant support, please see email addresses below. For any questions or co
 - Item quantities are listed in the portal. Please select from the current items in stock for your event. If you need a larger quantity of an item over what is available, you intend to utilize the remaining stock for an item, or you are ordering over 500 pieces of an item, please reach out to `@krogel` for reordering.
 - Please be aware that ordering newly designed swag or placing reorders for existing items requires adequate lead time. Time frames vary greatly based on the items selected, design approval, and availability. General Lead Times: 6-8 weeks to produce a new item and 2-3 weeks to reorder current designs
 
-### New swag ideas for bulk orders
+#### New swag ideas for bulk orders
 
 If you would like to source a new swag item for the team's inventory, please reach out to `@krogel` directly. All new swag items must be approved by the Brand team for brand consistency.
 
-### Field Marketing Event Assets
+#### Field Marketing Event Assets
 
 Event assets utilized for shows (including backwalls, tablecloths, popup banners, event kits, etc.) are stocked at the Brilliant warehouse and can be ordered for events using the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in). It is also recommended that each Field Marketer keep a separate GitLab tablecloth, popup banner and table runner with them at home for easy access and to be utilized for events.
 
-### Returning Field Marketing Event Assets and Swag
+#### Returning Field Marketing Event Assets and Swag
 
 It is the FMM's responsibility to not only ship assets to events, but to also ensure the onsite event DRI ships the items back within **3 days** of the end of the event. Every order placed through the Brilliant portal will include return labels (one return label per box) in a red envelope adhered to the inside flap of the box. The FMM is to make sure the onsite event DRI is aware of the location of the return shipping labels and of their responsibility to ship the items back.
 
 **PLEASE NOTE:** Trash and items not stored in the Brilliant warehouse should not be put in the return shipping boxes (this includes stickers, please see [below](/handbook/marketing/field-marketing/#stickers) for more sticker information). All event assets are to be folded neatly and packed up cleanly and securely in their original boxes. All tool kit items should be returned to the tool kits for future event use. Please do not send small numbers of swag back to the warehouse if the items were bundled, only send full bundles back to the warehouse for restock. Example: If pens come in bundles of ten, please do not send back 2 pens as these cannot be re-bundled. Feel free to keep small quantities of extra swag to give out to customers, if appropriate. Also, only open swag bundles as they are needed so items can be returned if not used. If you have any questions, please contact `@krogel`.
 
-### Warehouse Address
+#### Warehouse Address
 
 Brilliant Team, c/o Gitlab  
 1605 S Waukegan Rd  
 Waukegan, IL 60085  
 415-980-4600  
 
-### Stickers
+#### Stickers
 
 For sticker orders, please reach out to `@krogel` for details. If all stickers are not utilized at an event, please keep the stickers with you for future events.
 
-### Print Collateral
+#### Print Collateral
 
 In order to stay environmentally-friendly, we generally do not provide large quantities of print collateral at events. However, if you do need printouts or gift bag stuffers for events, we utilize [Vistaprint](https://www.vistaprint.com/). Please log in using the Marketing 1pass. Another option in lieu of hundreds of printed handouts is to have a handful of printed and laminated pieces of collateral to utilize for visual reference while speaking with customers at an event. Additionally, you can create a [QR Code](/handbook/marketing/events/#qr-codes-for-events-field-marketing-and-corporate-events) to display at your event with that same piece of content for customers to download to their own devices.
 
-### Ordering Items from the GitLab Swag Shop
+#### Ordering Items from the GitLab Swag Shop
 
 If you would like to order an item(s) from the [GitLab Swag Shop](https://shop.gitlab.com/) for an event, Please reach out to Betsy Bula and let her know the item(s) you are interested in and the quantity and she will make sure she has enough in stock to spare. Then, please fill out [this Google form](https://docs.google.com/forms/d/e/1FAIpQLSfCeJSeJaafhh4Xxv2fC3mUSMEIWtQSOqy7S9ErwdX0iECk-Q/viewform) for the total $ amount of the item(s) and the Brilliant team will grant you a store credit for the shop. You can use that store credit to pay for the items, and GitLab FP&A will "charge" your budget/Allocadia ID on the back end at the end of the month.
 
 **Note:** Order Code = Allocadia line item ID
 
-## EMEA Field Marketing Swag
+### EMEA Field Marketing Swag
 
 The EMEA Field Marketing team utilises Brilliant to source, fulfill, ship and store (European and UK warehouses) swag branded swag items.  We also utilise vendor [Ten&One](https://tenandone.com/) who can source swag items and who also currently store all EMEA event material. The FMC is responsible for ensuring adequate stock levels and coordinating field event swag logistics. Additional event assets utilized for shows (including backwalls, tablecloths, popup banners, etc.) are stocked at the Ten&One warehouse and can be shipped
 
@@ -591,44 +593,44 @@ Delivery options and timelines are provided during the ordering process. Any new
   - Swag items required and Quantities
 - **Return Event Material from event locations to warehouse**: FMC will coordinate with Ten&One the return of all banners, table cloths, back walls, counter top, iPads (not SWAG) back to Ten&One Address: Agentur, Meyerbeerstraße 12, 81247 München, Germany, Phone: +49 89 2554190
 
-## Swag for Non-Field Marketing Teams
+### Swag for Non-Field Marketing Teams
 
 If you are looking to order swag or event assets for a non-Field Marketing event or would like to order swag for a customer, please see [details here](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/).
 
-# AMER Field Marketing Badge and Event Check-In Process
+## AMER Field Marketing Badge and Event Check-In Process
 
 For details regarding this process, please visit our Events Page [here](/handbook/marketing/events/#amer-field-marketing-badge-and-event-check-in-process).
 
-# Field Marketing Fedex Account
+## Field Marketing Fedex Account
 
 The Field Marketing team utilizes the Field Marketing Fedex Account for shipping (details located in the Marketing 1pass). Please always include a reference when using the account (Allocadia ID, name of event, etc.) so charges can be tracked appropriately. For any questions regarding the Field Marketing Fedex account, please contact `@krogel`.
 
-# Field Marketing Food and Beverage Vendors for Virtual Events
+## Field Marketing Food and Beverage Vendors for Virtual Events
 
-## AMER Field Marketing Virtual Food and Beverage Vendors
+### AMER Field Marketing Virtual Food and Beverage Vendors
 
 The AMER Field Marketing team utilizes [Grubhub](https://www.grubhub.com/) and [Pizzatime](https://pizzatime.xyz/) for all virtual events with a food and beverage component. Both vendors offer a wide range of food and beverage options to fit the needs of your virtual event best.
 
-### Grubhub
+#### Grubhub
 
-#### When to use Grubhub
+##### When to use Grubhub
 
 [Grubhub](https://www.grubhub.com/) will be utilized for smaller, owned, and partner events that will host executive-level registrants. Cost per person to be between $35-$50.
 
 It is important to note that Grubhub will be utilized for *post-event meal credit distribution*. The FMM is responsible for taking account of registrants who attend in the first 30 minutes of the event. The FMM will utilize the list of attended registrants to upload to Grubhub prior to the conclusion of the event.
 
-#### Order Link Sharing
+##### Order Link Sharing
 
 It is important to note that there is a limit on link sharing when utilizing the Grubhub platform. When registrant information is uploaded to the platform for event preparation, said registrants will receive a **unique, non-sharable link** to place their order.
 
-#### Details Regarding Grubhub Financials and Budgeting
+##### Details Regarding Grubhub Financials and Budgeting
 
 - It is important to note that Grubhub invoices on a monthly cycle and this invoice will be paid via the FY24 Grubhub Blanket PO. `@nataliepicci` and `@krogel` are the DRIs for the Grubhub monthly invoice.
 - Once the invoice is received, the FMC is to ensure the invoice includes the Grubhub Blanket PO number and the final order amount. The FMC is to send this invoice to AP for processing and the amount is to be added to the forecast line item in the AMER ALL plan in Allocadia.
   - *To confirm which month the spend will hit, please refer to our [Prepaid Policy](/handbook/finance/accounting/#prepaid-expense-policy).*
 - The FMM is required to transfer the invoiced Grubhub spend from their regional plan to the AMER ALL plan in Allocadia as soon as the event has concluded.
 
-#### Grubhub Portal
+##### Grubhub Portal
 
 <details markdown=1>
 
@@ -648,13 +650,13 @@ The Admin Portal is where you manage all aspects of your Corporate Account from 
 
 </details>
 
-#### Grubhub Training
+##### Grubhub Training
 
 ***Watch*** - [Admin: How to navigate the Admin Portal and create Meal Credits](https://youtu.be/F0Pt4h9Z4P0)
 
 ***Watch*** - [Overview of the Grubhub Ordering Process](https://youtu.be/HrsleE6YMfQ) - (Note: You must be logged in to GitLab Unfiltered to view)
 
-#### Grubhub General and Corporate Support
+##### Grubhub General and Corporate Support
 
 <details markdown=1>
 
@@ -677,7 +679,7 @@ The Admin Portal is where you manage all aspects of your Corporate Account from 
 
 </details>
 
-#### Overview of the Grubhub Ordering Process
+##### Overview of the Grubhub Ordering Process
 
 *More detailed instructions are listed below.*
 
@@ -687,7 +689,7 @@ The Admin Portal is where you manage all aspects of your Corporate Account from 
 4. FMM to take account of the attended registrants in the first 30 minutes and bulk upload the *attended* registrant information and assign it to the created Group prior to the conclusion of the event.
 5. FMC to bulk remove registrant information once the event has concluded and the invoice has been received (all invoices are sent to FMCs on a monthly cadence).
 
-#### Creating Group Accounts
+##### Creating Group Accounts
 
 <details markdown=1>
 
@@ -712,7 +714,7 @@ Before you [create a Meal Credit](https://corporate.grubhub.com/resource/meal-cr
 
 </details>
 
-#### Corporate Account and Manual Employee Edits FAQ
+##### Corporate Account and Manual Employee Edits FAQ
 
 <details markdown=1>
 
@@ -752,7 +754,7 @@ You are able to upload new employees to your corporate account manually. We reco
 
 </details>
 
-#### Creating Meal Credits
+##### Creating Meal Credits
 
 <details markdown=1>
 
@@ -780,7 +782,7 @@ Before you create a Meal Credit, make sure that you have [created a Group to ass
 
 </details>
 
-#### Meal Credits FAQ
+##### Meal Credits FAQ
 
 <details markdown=1>
 
@@ -807,19 +809,19 @@ There could be a few reasons. Check to make sure all the below items are address
 
 </details>
 
-### Pizzatime
+#### Pizzatime
 
-#### When to use Pizzatime
+##### When to use Pizzatime
 
 [Pizzatime](https://pizzatime.xyz/) will be utilized for larger, virtual-owned events that will host mid to executive-level registrants. Cost per person to be between $20-$40.
 
 It is important to note that Pizzatime will be utilized for *pre-event meal credit distribution*.
 
-#### Order Link Sharing
+##### Order Link Sharing
 
 It is important to note that there is no limit on link sharing when utilizing the Pizzatime platform. Meaning, once registrants receive the link to place their order, **they can share it with non-registrants** who can then redeem it for a meal.
 
-#### Limiting Meal Redemptions
+##### Limiting Meal Redemptions
 
  If attempting to limit the number of meal redemptions for an event, the below steps are recommended:
 
@@ -829,7 +831,7 @@ It is important to note that there is no limit on link sharing when utilizing th
   - Note: When a registrant is moved from `Waitlisted` to `Registered`, they will receive the `Confirmation Email`.
 - Once the established redemption limit is reached, re-open the Marketo LP issue and request Marketing Ops remove the Pizzatime order link from the `Confirmation Email` copy.
 
-#### Details Regarding Pizzatime Financials and Budgeting
+##### Details Regarding Pizzatime Financials and Budgeting
 
 - It is important to note that in order to place an order with Pizzatime, you will be required to request a [Coupa Virtual Card](/handbook/business-technology/enterprise-applications/guides/coupa-virtual-cards/) for payment.
 - Please submit a [Contract Request](/handbook/marketing/field-marketing/#field-marketing-contract-requests) for the Coupa Virtual Card to your FMC with all the required details pertaining to your event.
@@ -837,11 +839,11 @@ It is important to note that there is no limit on link sharing when utilizing th
 - **Note**: The order confirmation page on Pizzatime will serve as your SOW. The steps below detail how to get to the confirmation page.
 - *To confirm which month the spend will hit, please refer to our [Prepaid Policy](/handbook/finance/accounting/#prepaid-expense-policy).*
 
-#### Pizzatime Training
+##### Pizzatime Training
 
 [Watch Training Video Here](https://youtu.be/Jc3QU2HeFZU) - *(Note: You must be logged in to GitLab Unfiltered to view)*
 
-#### Pizzatime Support
+##### Pizzatime Support
 
 <details markdown=1>
 
@@ -852,12 +854,12 @@ It is important to note that there is no limit on link sharing when utilizing th
 
 </details>
 
-#### Details Regarding Pizzatime Ordering
+##### Details Regarding Pizzatime Ordering
 
 - Steps to place your Pizzatime order can be found in the *Steps to Placing your Pizzatime Order* section below.
 - Once you place your Pizzatime order, Pizzatime will provide a unique ordering link for your event. You will then share this link with your registrants in the registration confirmation email and/or the reminder email (please remember to add it to your copy doc), to allow them to place their orders.
 
-#### Steps to Placing Your Pizztime Order
+##### Steps to Placing Your Pizztime Order
 
 1. Proceed to [book your Pizzatime order](https://app.pizzatime.xyz/book/date).
 1. Follow all of the prompts, selecting food & drink options relative to your event.
@@ -866,7 +868,7 @@ It is important to note that there is no limit on link sharing when utilizing th
 1. Once you have the Coupa virtual card information from your FMC, proceed to book/pay for your Pizzatime order via the Pizzatime website.
 1. Provide the payment receipt to your FMC for reference.
 
-# Corporate Memberships Owned by GitLab Field Marketing
+## Corporate Memberships Owned by GitLab Field Marketing
 
 - [AFCEA](https://www.afcea.org/) - Membership is handled by the Public Sector Field Marketing Manager. Account information is stored in the marketing 1Pass vault. Please ping Kira Aubrey for assistance.
 - [ACT-IAC](https://www.actiac.org) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details if you'd like to join.
@@ -878,7 +880,7 @@ It is important to note that there is no limit on link sharing when utilizing th
 - [USGIF](https://usgif.org/) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details.
 - [NASTD](https://www.nastd.org/home) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details.
 
-## Field Marketing planning
+### Field Marketing planning
 
 It is our goal to have [planning](https://drive.google.com/drive/folders/1xtePKOl4RSINaPPr3InQNisYTQyOJ5JE) for each qtr completed four (4) weeks before the next quarter starts. At this time, we have the following time line set for regional plans:
 
@@ -887,14 +889,14 @@ It is our goal to have [planning](https://drive.google.com/drive/folders/1xtePKO
 - Q3 plan is due July 3
 - Q4 plan is due Oct 2
 
-# Regional Marketing and Partner Marketing
+## Regional Marketing and Partner Marketing
 
 For more information regarding Partner Marketing, channel, alliance, and hyperscaler details, as well as MDF processes, please head to the below pages.
 - [Global Channel Marketing](/handbook/marketing/channel-marketing/)
 - [Global Channel Marketing - MDF Operations Process](/handbook/marketing/channel-marketing/mdf-operations-process/)
 - [Hyperscaler Campaign](/handbook/marketing/channel-marketing/hyperscalers/)
 
-## FMM/ESM Alignment
+### FMM/ESM Alignment
 
 | Region | FMM | ESM |
 | ------ | ------ | -------------- |
@@ -912,13 +914,13 @@ For more information regarding Partner Marketing, channel, alliance, and hypersc
 | EMEA DACH | Sarina Kraft | Michi Tluste (Germany)/Christian Heitzler (ALPS) |
 | EMEA Telco | Sergei Rogalin | Country Specific |
 
-# AMER Public Sector
+## AMER Public Sector
 
-## Requesting support for a Public Sector event
+### Requesting support for a Public Sector event
 
 Requests will be reviewed by the Staff Public Sector Field Marketing Manager. Even if the event is free or low-cost, all requests must be approved by the manager prior to any commitment to ensure the event or tactic aligns to the marketing strategy within the SLA required below, and the team has the resources to support the event.
 
-### Requirements
+#### Requirements
 
 - 60 days notice, prior to the start of the event
 - Support needed from Field Marketing (landing page, swag, invites, etc.)
@@ -927,73 +929,73 @@ Requests will be reviewed by the Staff Public Sector Field Marketing Manager. Ev
   - If yes - Please provide ROI details from previous SFDC campaign
   - If no - Please provide valid justification for adding this event to the Field Marketing plan
 
-## Charitable Donations for Event Attendance
+### Charitable Donations for Event Attendance
 
 As incentive for attending an event, GitLab can promote and process a monetary donation per participant to a charitable organization. For example: GitLab promotes a $25 donation per attendee for attending an event, 100 attendees participate in the event and GitLab donates $2,500 to the selected charity. **Please Note**: Donations are not to be made in a participant's name or reference a participant's organization.
 
 All GitLab donations to charitable organizations must follow the [Philanthropy Approval Process](/handbook/legal/esg/#philanthropic-requests).
 
-## PubSec FMM Calendar share
+### PubSec FMM Calendar share
 
 In alignment with the PubSec team's [process to lock down shared data](https://gitlab.com/gitlab-com/customer-success/okrs/-/issues/150) that is accessible to teams outside of our US PubSec team - (will link to handbook page once its been created!) the Public Sector Field Marketing Managers, by default, will mark their calendar details as private. Google calendar [has a feature](https://support.google.com/calendar/answer/37082?hl=en#zippy=%2Cunderstand-permission-settings-for-shared-calendars%2Cstop-sharing-your-calendar-publicly-with-your-organization-or-with-specific-people) that allows you to share your calendar with individuals once its been marketed as private and at a minimum, the FMM team member should share their calendar with both their direct manager as well as their aligned Field Marketing Specialist, pending those people are US Citizens.
 
-## GitLab Government User Group Program
+### GitLab Government User Group Program
 
-### Purpose
+#### Purpose
 
 To build a community of GitLab users within Government and Education where peers can share best practices, connect with GitLab Team members and collaborate on how to best serve the public sector.
 
-### Mission Statement
+#### Mission Statement
 
 To provide opportunities for discussion, education and community building for individuals who serve the Public Sector through Meetups (both virtual and in person), training and team building
 
-### User Group Values
+#### User Group Values
 
  Transformation, Collaboration, Education, Iteration, Inclusion
 
-### Four Pillars of our User Group
+#### Four Pillars of our User Group
 
 1. Member Development: Helping our members grow both through both technical and professional education
 1. Outreach: Engaging with the greater Public Sector community
 1. Awareness & Education: Helping to drive conversations on how DevOps can benefit the communities we serve
 1. Contributing: Continue to support the growth and transformation of DevOps within the technical community
 
-### Code of Conduct
+#### Code of Conduct
 
 To ensure a positive experience we will adhere to the GitLab code of conduct [found here](https://about.gitlab.com/community/contribute/code-of-conduct/)
 
-### Boilerplate Verbiage
+#### Boilerplate Verbiage
 
 Join us as we build a community of GitLab users within Government and Education where peers can share best practices, connect with public sector GitLab Team members and collaborate on how to best serve the public sector.
 
 We are committed to providing opportunities for discussion, education and community building for individuals who serve the public sector. We look forward to connecting through both virtual and in person events, training and team building!
 
-### Branches
+#### Branches
 
 - Caffeine and Collaboration #caffeineandcollaboration
 - User Group Workshops #usergroupworkshop
 - Iterate! Start something new!
 
-### Recommended Formats for Event
+#### Recommended Formats for Event
 
 - Roughly 1.5 hours in length
 - Series of 2-3 speakers (one GitLab and 1-2 customers)
 - AMA or Panel
 
-### Sample Agenda/Example Slide Deck
+#### Sample Agenda/Example Slide Deck
 
 [Sample Agenda/Example Slide Deck](https://docs.google.com/presentation/d/1hwU1nt8wb8ADtj9JFq-zTg1bbZNf3L5H/edit?usp=sharing&ouid=114806938780598580840&rtpof=true&sd=true)
 
-### GitLab Forum
+#### GitLab Forum
 
 - Encourage members, registrants and attendees to get involved and open up discussions on the [GitLab Forum page](https://forum.gitlab.com/c/gitlab-government-user-group/44) for the GitLab Government User Group.
 
-### Imagery
+#### Imagery
 
 - Branding should remain consistent across the entire User Group program leveraging marketing approved Tanuki graphics.
   - Press kit for Tanuki designs can be found [here](https://about.gitlab.com/press/press-kit/)
 
-### Hashtags and Social Media Promotion
+#### Hashtags and Social Media Promotion
 
 - The following hashtags should be used when promoting on social platforms:
   - #gitlabgovernmentusergroup
@@ -1006,7 +1008,7 @@ We are committed to providing opportunities for discussion, education and commun
 - Event should be promoted via Bambu. Reach out to @KiraAubrey to get a post created, approved and ready for team sharing.
 - Encourage relevant people from the sales, marketing and technical teams to promote via their social pages.
 
-### When Engaging a Partner
+#### When Engaging a Partner
 
 **Consider the following items**:
 
@@ -1015,7 +1017,7 @@ We are committed to providing opportunities for discussion, education and commun
 - Ensure that the partner is aware this is NOT a marketable event.
 - Ensure branding is in alignment with GitLab Government User Group branding.
 
-### Backend Processes
+#### Backend Processes
 
 **Getting Started with Meetup.com**
 
@@ -1027,7 +1029,7 @@ We are committed to providing opportunities for discussion, education and commun
    - **Please Note**: Meetup.com will be leveraged for announcements and save the date messaging. Actual registration will take place on external registration sites via GitLab or the involved partner.
    - **Best Practice**: Create a Save the Date event for your upcoming event on meetup.com!
 
-### Best Practices - Sample Timeline for a User Group Run Through Carahsoft
+#### Best Practices - Sample Timeline for a User Group Run Through Carahsoft
 
 - GitLab Team Member nominates a Speaker and Proposed Topic/ Speaker submission form is received
 - Intro call with GitLab and Speaker
@@ -1098,7 +1100,7 @@ We are committed to providing opportunities for discussion, education and commun
   - **Follow Up**
     - Carahsoft to send thank you email with resources and prompt to join the next event
 
-### User Group Event Checklist
+#### User Group Event Checklist
 
 ```text
         - Invite Copy
@@ -1117,9 +1119,9 @@ We are committed to providing opportunities for discussion, education and commun
         - Invite for next event (or meetup.com save the date link)
 ```
 
-# AMER Field Marketing iPad Purchasing and Setup Instructions
+## AMER Field Marketing iPad Purchasing and Setup Instructions
 
-## Purchasing Details
+### Purchasing Details
 
 [iPad Pro 12.9 inch/256GB/wifi](https://www.apple.com/shop/buy-ipad/ipad-pro)
 [iPad Pro 12.9 inch Smart Keyboard Folio](https://www.apple.com/in/shop/product/MXNL2HN/A/smart-keyboard-folio-for-ipad-pro-129-6th-generation-us-english)
@@ -1128,21 +1130,21 @@ We are committed to providing opportunities for discussion, education and commun
 - Do not purchase AppleCare
 - iPads can only be purchased by the regional Field Marketing Manager
 
-## iPad Tracking
+### iPad Tracking
 
-### AMER
+#### AMER
 
 In the AMER region, we utilize [this issue](https://gitlab.com/gitlab-com/marketing/field-marketing/issues/1031) to track the team's iPads.
 
-### EMEA
+#### EMEA
 
 In the EMEA region, [Ten&One](/handbook/marketing/field-marketing/#emea-field-marketing-swag) is utilized for the team's iPad tracking.
 
-### APAC
+#### APAC
 
 TBD
 
-## Setting Up Logins
+### Setting Up Logins
 
 **iPad Password**
 
@@ -1156,7 +1158,7 @@ TBD
 
 - Follow the instructions [HERE](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/demo/conference-booth-setup/#ipads) to set up Google Drive and Slides
 
-# The Field Marketing Budget
+## The Field Marketing Budget
 
 Field Marketing manages its budget in [Allocadia](/handbook/marketing/strategy-performance/allocadia/). Specific instructions on how we manage our expenses:
 
@@ -1187,25 +1189,25 @@ Field Marketing manages its budget in [Allocadia](/handbook/marketing/strategy-p
 1. As it relates to procurement issues being approved, it is essential that the contract details are submitted with the procurement issue, that way the approver is clear about what they are signing off on.
     - We aim for an MQL to not cost us more than $500, should a contract be submitted that is over the $500 goal, there needs to be a documented reason + path to success shown in the procurement issue. It is the responsibility of the FMM Country Manager to ensure this documentation is listed in the procurement issue before the issue is sent on to further leadership to review/approve. For C-level and other campaign where we target decision makers, the customer journey needs to be documented and we acknowledge that the MQL might be higher.
 
-# Field Marketing and the Procurement Process
+## Field Marketing and the Procurement Process
 
-## Request for a New Regional Marketing Tool/Platform/Software Product
+### Request for a New Regional Marketing Tool/Platform/Software Product
 
 If you are looking into a new tool, platform, or software product for your team, please immediately reach out to the [Marketing Operations team](/handbook/marketing/marketing-operations/#how-to-communicate-with-us) before moving forward with any sourcing, testing, demoing, contracting, etc. A Marketing Ops evaluation is required for all new Marketing vendors and Marketing Operations will be the team responsible for sourcing and comparing products, as well as handling the procurement process.
 
-## GitLab Company Information (Including Tax ID)
+### GitLab Company Information (Including Tax ID)
 
 [Useful Company Information](https://gitlab.com/gitlab-com/Finance-Division/finance/-/wikis/company-information)
 
-## Field Marketing Contract Requests
+### Field Marketing Contract Requests
 
 In Field Marketing, the FMCs manage all [Zip requisitions](/handbook/business-technology/enterprise-applications/guides/zip-guide) for their regions. For contracts or invoices ready to submit for approval, the FMM will utilize the Contract Request task in the Asana project and follow the instructions to provide important details required.
 
-### SLAs
+#### SLAs
 
 The SLA for your FMC to submit your request to Zip/Coupa is **3 business days** from when they are assigned the contract request task. Please keep in mind it generally takes a week+ to obtain all approvals and/or signatures during the procurement process (longer for more complicated contracts that may require redlines from legal), so please plan accordingly.
 
-### Document Review
+#### Document Review
 
 Please make sure you have reviewed your document carefully and have pre-filled the contract details required in the agreement *before* completing your contract request task in Asana. Below are some items to keep in mind when both the FMMs and FMCs are reviewing contracts...
 
@@ -1216,47 +1218,47 @@ Please make sure you have reviewed your document carefully and have pre-filled t
 - Clear vendor goals and if the vendor fails to deliver against T&Cs/goals, a detailed make-good clause
 - If a room block is involved, accurate attrition requirements have been included
 
-### Month Close
+#### Month Close
 
 Please Note: AP typically closes out the month by the third business day **before** the last day of the month (Day -3). Once AP closes the month, any charges under $5k (under $50k for swag/shipping) occurring via a credit card or invoice approvals will be reconciled the following month. The month close date will be announced each month in the `#allocadia_mktg-budget-holders` Slack channel and will also be added to the [Marketing Finance Dates Calendar](https://calendar.google.com/calendar/embed?src=c_j581mpq4tcn6bjojs1bqnl4eg0%40group.calendar.google.com&ctz=America%2FDenver).
 
-### Prepaid Policy
+#### Prepaid Policy
 
 Please make sure you have reviewed our company's [prepaid policy](/handbook/finance/accounting/#prepaid-expense-policy) and have forecasted your cost(s) correctly in Allocadia.
 
-### Signature Authority
+#### Signature Authority
 
 GitLab team members DO NOT have signature authority. This means that FMMs are not allowed to sign any legal documents pertaining to quotes, orders, contracts, BEOs, etc. If you have a document that requires a signature, please submit it in a contract request to your FMC to process through procurement.
 
-### Coupa Card Versus Navan Card
+#### Coupa Card Versus Navan Card
 
 This template is to be utilized for all contracts/orders/invoices that either require a signature/acceptance of terms and conditions and/or are over $5,000 in cost. If your order does not require a contract/signature and is under $5,000, you may utilize your [Navan credit card](/handbook/finance/accounts-payable/corp-credit-cards/) for payment.
 
-### Coupa Card Limits
+#### Coupa Card Limits
 
 Please be aware that your Coupa card limit is directly associated to the approved PO amount. We have a 10% overage on the card and if you try to charge more than 10% over the PO amount, the card will decline. If you require additional funds be added to the card limit, you will need to request your FMC submit a [PO Change Request](/handbook/business-technology/enterprise-applications/guides/zip-guide/#how-to-do-a-request-change) to increase the PO total and the card limit.
 
-### Coupa Card Max (Onboarding New Vendors)
+#### Coupa Card Max (Onboarding New Vendors)
 
 Please also note, we can only use Coupa cards for POs up to $25,000. Anything over $25,000 requires ACH payment and onboarding the vendor through Zip/Coupa. If you know you have an upcoming contract/payment over $25,000, please contact your FMC in advance so they can check to see if the vendor is currently in Zip/Coupa and if not, they can request the vendor be onboarded in advance by submitting a [Zip request](/handbook/business-technology/enterprise-applications/guides/zip-guide/#how-to-request-a-new-vendor). No contract is required to submit this request and an estimated cost can be provided. Please note in the title of the submission that the request is for new vendor onboarding only. For any questions, please reach out to your FMC.
 
-### Various Charges on Coupa Card
+#### Various Charges on Coupa Card
 
 If you are submitting various charges for approval on a Coupa virtual card, please make sure you either provide the PDF contract/order/quote or, if ordering through an online portal, please include a screenshot of the items you need to order. Each separate order requires a supporting PDF or screenshot that shows the vendor name, items being ordered, and total cost. These requests will be reviewed during the procurement process and if approved, the Coupa card issued will cover all costs submitted. Only one Allocadia line item is required per Coupa card approved. For example, if you submit a contract request for booth, AV, and IT charges for a show that equal $3,000, you only need one Allocadia line item ID for all three charges and your plan/forecast number would equal $3,000.
 
 PLEASE NOTE: These charges follow the [prepaid policy](/handbook/finance/accounting/#prepaid-expense-policy) and you will always reference the total cost of the charges/PO amount for determining the prepaid threshold. For example, if you submit a $3,000 AV order and a $3,000 booth items order together on one PO, the total PO amount is $6,000. Even though each charge is under the $5k prepaid threshold, the total amount of the PO is $6,000, so you would forecast the charges under the month the event occurs.
 
-### Multi-Event Contracts
+#### Multi-Event Contracts
 
 We often receive a discount for multiple events and the vendor includes all events under one contract. When this occurs, the FMM will need to create an Allocadia sub-issue and line item for each event and provide all of the Allocadia IDs in the contract request for the FMC. The FMC will submit the contract in ZIP and add separate lines for each event with that specific event's information and Allocadia ID.
 
 PLEASE NOTE: These charges follow the [prepaid policy](/handbook/finance/accounting/#prepaid-expense-policy) and you will always reference the total cost of the charges/PO amount for determining the prepaid threshold. For example, if you submit a contract for 3 events and each event costs $3,000, the total PO amount is $9,000. Even though each event is under the $5k prepaid threshold, the total amount of the PO is $9,000, so you would forecast each event charge under the month the event occurs.
 
-### F&B/AV/Additional Event Charges
+#### F&B/AV/Additional Event Charges
 
 Since we often don't have the exact headcount for an event in advance, additional costs (such as AV, F&B, etc.) can be estimated for initial procurement approval. If your additional costs are included in the initial venue contract, please ask the venue to provide pricing for your estimated headcount in the contract (especially for F&B costs, so that you are not only submitting your F&B minimum). This will give us a baseline cost estimate for approval and your FMC will adjust the PO amount as needed, based on final cost (a PO change request will be issued for charges above 10% over the original PO amount). If your additional costs (catering, AV, etc.) are being provided by different vendors from the venue, please make sure you have separate Allocadia line items for those charges and also submit separate contract requests (if a contract is required by the vendors). If the vendor does not require a contract and charges are under $5,000, you can pay with your Navan card.
 
-# Sourcing New Field Marketing Vendors
+## Sourcing New Field Marketing Vendors
 
 Field marketers are always looking for new ways to support the sales teams within their regions and to provide unique, alternative ways to draw potential prospects closer to our company and show value to our current customers in order to expand within those accounts. Field marketers have a vast tool kit of marketing initiatives for precisely that. However, sometimes a gap is identified and field marketers will look to external third party vendors to help fill that gap when it comes to achieving their goals to their marketing metrics.
 
@@ -1280,7 +1282,7 @@ When souring and selecting a new third-party vendor, there are a few things that
 
 Once you feel confident that you have chosen the right 3rd party vendor, now is the time to begin the following review process.
 
-### Working with Brand New Vendors
+#### Working with Brand New Vendors
 
 New vendors are popping up frequently and in the spirit of iteration and testing, the Field Marketing team at time may want to engage with a vendor that is brand new to the space (remember, at one point in time way back in 2011, GitLab the company was brand new too!). You should work with your leader to assess these opportunities. To ensure we are protecting our own company, you should follow these steps when working with a brand new vendor:
 
@@ -1292,12 +1294,12 @@ New vendors are popping up frequently and in the spirit of iteration and testing
 - In situations with first events, the field marketing team can engage the GitLab Legal Team for additional review.
 - [Video walk through](https://youtu.be/Ao-HUl15c1A) with our legal team outlining this process can be found on GitLab Unfiltered.
 
-# Regional Marketing Public Slack Rooms
+## Regional Marketing Public Slack Rooms
 
 - `#regional-partner-marketing`
 - `#marketing`
 
-# Out of Office Process
+## Out of Office Process
 
 We follow the processes documented in the [Communicating your time off section](/handbook/people-group/paid-time-off/#communicating-your-time-off) of our handbook page. Please follow the below instructions.
 
