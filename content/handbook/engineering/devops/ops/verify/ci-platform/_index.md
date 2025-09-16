@@ -92,6 +92,7 @@ Follow these steps:
 
 1. Review description for accuracy and verify if proposal/solution is ready for development
    1. If issue it's not ready, schedule time during the milestone to clarify the requirements
+   1. If necessary, break down the issue into smaller sub issues or open a Spike issue to investigate the problem further
 1. Assign [appropriate weight](#issue-weighting-guidelines)
 1. Set status to `Ready for development`
 
