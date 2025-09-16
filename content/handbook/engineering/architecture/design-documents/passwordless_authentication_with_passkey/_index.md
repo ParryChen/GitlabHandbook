@@ -48,7 +48,7 @@ toc_hide: true
 
 This document proposes implementing [FIDO2/WebAuthn](https://fidoalliance.org/fido2/) compliant [passkey](https://developers.google.com/identity/passkeys) support to enable [passwordless authentication](https://auth0.com/docs/authenticate/passwordless) and be a [two-factor authentication](https://docs.gitlab.com/user/profile/account/two_factor_authentication/) alternative in GitLab. Passkeys provide a more secure and user-friendly replacement to username & passwords, by leveraging [cryptographic keys](https://en.wikipedia.org/wiki/Public-key_cryptography) stored on user [authenticators](https://www.w3.org/TR/webauthn-2/#authenticator).
 
-The implementation extends our existing WebAuthn infrastructure, maintaining full backward compatibility with current 2FA implementations while enabling users to authenticate without passwords using [platform](https://www.w3.org/TR/webauthn-2/#platform-authenticators) (Touch ID, Windows Hello), [roaming authenticators](https://www.w3.org/TR/webauthn-2/#roaming-authenticators) (YubiKeys, phones), or [virtual](https://developers.google.com/identity/passkeys/supported-environments#virtual-authenticators) (password managers).
+The implementation extends our existing WebAuthn infrastructure, maintaining full backward compatibility with current 2FA implementations while enabling users to authenticate without passwords using [platform](https://www.w3.org/TR/webauthn-2/#platform-authenticators) (Touch ID, Windows Hello), [roaming](https://www.w3.org/TR/webauthn-2/#roaming-authenticators) (YubiKeys, phones), or [virtual](https://developers.google.com/identity/passkeys/supported-environments#virtual-authenticators) authenticators (password managers).
 
 
 ## Motivation
@@ -123,7 +123,7 @@ All phased work will be managed and tracked via this [epic](https://gitlab.com/g
 1. Single Table Approach
 
 - Reuse webauthn_registrations table to avoid data duplication
-- Add an `passkey_eligible` column to store a boolean for passkey eligibility based on backup eligibity and state flags after webauthn registration
+- Add an `passkey_eligible` column to store a boolean for passkey eligibility
 - Add an `:authentication_mode` column to store an enumerable attribute to differenciate between passkeys (passwordless) and all other webauthn credentials (second-factor)
 
 3. Backward Compatibility
@@ -263,7 +263,7 @@ sequenceDiagram
     GitLab->>GitLab: Verify credential<br/>Check credProps.rk = true
     
     alt Valid Passkey
-        GitLab->>Database: Store credential<br/>authentication_mode: passwordless/second-factor <br/>passkey_eligible: boolean (check BE/BS flags) <br/>count: credential.sign_count (default 0)
+        GitLab->>Database: Store credential<br/>authentication_mode: passwordless/second-factor <br/>passkey_eligible: boolean <br/>count: credential.sign_count (default 0)
         GitLab-->>Browser: Success + refresh UI
     else Invalid Passkey
         GitLab-->>Browser: WebAuthn Error
@@ -309,7 +309,7 @@ sequenceDiagram
     GitLab->>GitLab: Verify assertion
     
     alt Valid Assertion
-        GitLab->>Database: Update credential<br/>last_used_at: Time.now <br/>passkey_eligible: boolean (re-check BE/BS flags) <br/>count: 0 or greater than previous to not fail
+        GitLab->>Database: Update credential<br/>last_used_at: Time.now <br/>passkey_eligible: boolean <br/>count: 0 or greater than previous to not fail
         GitLab-->>Browser: Success + refresh UI
     else Invalid Passkey
         GitLab-->>Browser: WebAuthn Error
