@@ -19,33 +19,34 @@ toc_hide: true
 - [Summary](#summary)
 - [Motivation](#motivation)
   - [Goals](#goals)
+    - [Phase 1](#phase-1)
+    - [Phase 2](#phase-2)
   - [Non-Goals](#non-goals)
 - [Proposal](#proposal)
-- [Design and implementation details](#design-and-implementation-details)
-  - [UX Flow](#ux-flow)
-  - [Sequence Diagrams](#sequence-diagrams)
-    - [Registration Flow](#registration-flow)
-    - [Sign-in Flow](#sign-in-flow)
-  - [Architecture Diagram](#architecture-diagram)
-  - [Upgrading Eligible Devices To Passkeys](#upgrading-eligible-devices-to-passkeys)
+  - [Technical Foundation](#technical-foundation)
+  - [Implementation Details](#implementation-details)
+- [Design and Implementation Details](#design-and-implementation-details)
   - [Key Design Decisions](#key-design-decisions)
+  - [UX Designs](#ux-designs)
+  - [Architectural Diagram](#architectural-diagram)
+  - [Sequence Diagrams](#sequence-diagrams)
+    - [Add Passkey Flow](#add-passkey-flow)
+    - [Passwordless Authentication Flow](#passwordless-authentication-flow)
+  - [Development](#development)
+    - [Database](#database)
+    - [Passkey Heroes](#passkey-heroes)
+    - [Upgrading Eligible Devices To Passkeys](#upgrading-eligible-webauthn-devices-to-passkeys)
   - [Instrumentation](#instrumentation)
   - [Audit Events](#audit-events)
   - [Documentation](#documentation)
-- [Database Model](#database-model)
-  - [WebAuthn](#webauthn)
-  - [Passkey Pop-Up](#passkey-pop-up)
 - [Application Security](#application-security)
-  - [Threat Model](#threat-model)
-  - [Trust & Boundaries Diagram](#trust--boundaries-diagram)
-  - [Possible Solutions](#possible-solutions)
 - [Alternative Solutions](#alternative-solutions)
   - [Multi-table Implementation](#multi-table-implementation)
   - [Domain Binding](#domain-binding)
 
 ## Summary
 
-This document proposes implementing [FIDO2](https://fidoalliance.org/fido2/) compliant [passkey](https://developers.google.com/identity/passkeys) support to enable [passwordless authentication](https://auth0.com/docs/authenticate/passwordless) and be a [two-factor authentication](https://docs.gitlab.com/user/profile/account/two_factor_authentication/) alternative in GitLab. Passkeys provide a more secure and user-friendly replacement to username & passwords, by leveraging [cryptographic keys](https://en.wikipedia.org/wiki/Public-key_cryptography) stored on user [authenticators](https://www.w3.org/TR/webauthn-2/#authenticator).
+This document proposes implementing [FIDO2/WebAuthn](https://fidoalliance.org/fido2/) compliant [passkey](https://developers.google.com/identity/passkeys) support to enable [passwordless authentication](https://auth0.com/docs/authenticate/passwordless) and be a [two-factor authentication](https://docs.gitlab.com/user/profile/account/two_factor_authentication/) alternative in GitLab. Passkeys provide a more secure and user-friendly replacement to username & passwords, by leveraging [cryptographic keys](https://en.wikipedia.org/wiki/Public-key_cryptography) stored on user [authenticators](https://www.w3.org/TR/webauthn-2/#authenticator).
 
 The implementation extends our existing WebAuthn infrastructure, maintaining full backward compatibility with current 2FA implementations while enabling users to authenticate without passwords using [platform](https://www.w3.org/TR/webauthn-2/#platform-authenticators) (Touch ID, Windows Hello), [roaming authenticators](https://www.w3.org/TR/webauthn-2/#roaming-authenticators) (YubiKeys, phones), or [virtual](https://developers.google.com/identity/passkeys/supported-environments#virtual-authenticators) (password managers).
 
@@ -75,6 +76,8 @@ The authentication landscape is evolving from traditional passwords toward more 
 - Implement audit events
 - Support multiple feature flags for each sub-feature (i.e. add & upgrade passkey heroes, upgrade webauthn device to passkey)
 
+NB: This ADR will focus on Phase 2 goals
+
 ### Non-Goals
 
 - Deprecate existing authentication methods (passwords/2FA remain available)
@@ -85,12 +88,6 @@ The authentication landscape is evolving from traditional passwords toward more 
 ## Proposal
 
 Extend the existing `webauthn_registrations` table to support passkeys while maintaining clear separation between 2FA and passkey usage through an `authentication_mode` field. This approach minimizes risk by leveraging existing infrastructure while providing a clear upgrade path.
-
-- Continue with the usage of the [webauthn-ruby](https://github.com/cedarcode/webauthn-ruby) gem
-- Reference exisiting POCs by community contributors [[1](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/135324), [2](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/169365)] 
-- Use the WebAuthn credProps extension to detect passkey elegibility during registration and offer appropriate authentication flows based on credential type
-- Add a passkey_upgrade_prompt to drive adoption
-
 
 ### Technical Foundation
 
@@ -137,15 +134,107 @@ All phased work will be managed and tracked via this [epic](https://gitlab.com/g
 
 ### UX Designs
 
-Similar to the implementation, the UX flow are segmented into phased work. See the design [here](https://www.figma.com/design/h8xsQafKqKr205RSsJU5Wk/Passkeys).
+Similar to the implementation details, the UX flows are segmented into phased work. See the designs [here](https://www.figma.com/design/h8xsQafKqKr205RSsJU5Wk/Passkeys).
 
+
+### Architectural Diagram
+
+```mermaid
+
+graph TB
+    subgraph "Authenticator Layer"
+        VirtualAuth[Virtual Authenticators<br/>Password Managers]
+        PlatformAuth[Platform Authenticators<br/>Touch ID/Windows Hello]
+        RoamingAuth[Roaming Authenticators<br/>Security Keys/Titan/Phones]
+    end
+    
+    subgraph "Client Layer"
+        Browser[Browser<br/>WebAuthn API]
+    end
+    
+    subgraph "GitLab Application"
+        subgraph "Controllers"
+            PC[PasskeysController<br/>NEW]
+            SC[SessionsController<br/>MODIFIED]
+            TFC[TwoFactorAuthsController<br/>EXISTING]
+        end
+        
+        subgraph "Services Layer"
+            PKReg[Passkeys::RegisterService<br/>NEW]
+            PKAuth[Passkeys::AuthenticateService<br/>NEW]
+            PKDestroy[Passkeys::DestroyService<br/>NEW]
+            PKUpgrade[Passkeys::UpgradeService<br/>PHASE 2]
+            WAReg[Webauthn::RegisterService<br/>EXISTING]
+            WAAuth[Webauthn::AuthenticateService<br/>EXISTING]
+            WADestroy[Webauthn::DestroyService<br/>EXISTING]
+        end
+        
+        subgraph "Models"
+            WebauthnReg[WebauthnRegistration<br/>MODIFIED]
+            UserCallout[UserCallout<br/>EXISTING - Phase 2]
+        end
+    end
+    
+    subgraph "Data Layer"
+        PG[(PostgreSQL<br/>webauthn_registrations<br/>user_callouts)]
+        Redis[(Redis<br/>Challenges)]
+    end
+    
+    VirtualAuth --> Browser
+    PlatformAuth --> Browser
+    RoamingAuth --> Browser
+    
+    Browser --> PC
+    Browser --> SC
+    Browser --> TFC
+    
+    PC --> PKReg
+    PC --> PKAuth
+    PC --> PKDestroy
+    PC --> PKUpgrade
+    
+    SC --> PKAuth
+    
+    TFC --> WAReg
+    TFC --> WAAuth
+    TFC --> WADestroy
+    
+    PKReg --> WebauthnReg
+    PKAuth --> WebauthnReg
+    PKDestroy --> WebauthnReg
+    PKUpgrade --> WebauthnReg
+    PKUpgrade --> UserCallout
+    
+    WAReg --> WebauthnReg
+    WAAuth --> WebauthnReg
+    WADestroy --> WebauthnReg
+    
+    WebauthnReg --> PG
+    UserCallout --> PG
+    
+    PKReg --> Redis
+    PKAuth --> Redis
+    WAReg --> Redis
+    WAAuth --> Redis
+    
+    classDef new fill:#10b981,stroke:#059669,color:#fff
+    classDef modified fill:#f59e0b,stroke:#d97706,color:#fff
+    classDef existing fill:#6b7280,stroke:#4b5563,color:#fff
+    classDef phase2 fill:#8b5cf6,stroke:#7c3aed,color:#fff
+    
+    class PC,PKReg,PKAuth,PKDestroy new
+    class SC,WebauthnReg modified
+    class TFC,WAReg,WAAuth,WADestroy,UserCallout,PG,Redis existing
+    class PKUpgrade phase2
+
+```
 
 ### Sequence Diagrams
 
-
-#### Registration Flow
+#### Add Passkey Flow
 
 ```mermaid
+
 sequenceDiagram
     participant User
     participant Browser
@@ -155,33 +244,34 @@ sequenceDiagram
 
     User->>Browser: Navigate to Account Settings
     User->>Browser: Click "Add Passkey"
-    Browser->>GitLab: POST /profiles/passkeys/new
+    Browser->>GitLab: GET /profiles/passkeys/new (render passkey form)
+    Browser->>GitLab: POST /profiles/passkeys
     
-    GitLab->>GitLab: Generate registration options
-    Note over GitLab: Set authenticatorSelection:<br/>- requireResidentKey: true<br/>- userVerification: required
+    GitLab->>GitLab: Generate passkey registration options
+    Note over GitLab: AuthenticatorSelection:<br/>- residentKey: true<br/>- userVerification: required
     
-    GitLab->>Redis: Store challenge
+    GitLab->>Redis: Generate and store challenge
     GitLab-->>Browser: Return registration options
     
     Browser->>Browser: navigator.credentials.create()
-    Browser->>User: OS/Browser passkey prompt
+    Browser->>User: Passkey prompt
     User->>Browser: Authenticate (biometric/PIN)
     
-    Browser->>GitLab: POST /profiles/passkeys<br/>(credential response)
+    Browser->>GitLab: PublicKeyCredential.response 
     
     GitLab->>Redis: Retrieve challenge
     GitLab->>GitLab: Verify credential<br/>Check credProps.rk = true
     
     alt Valid Passkey
-        GitLab->>Database: Store credential<br/>authentication_level: first_factor<br/>is_discoverable: true
+        GitLab->>Database: Store credential<br/>authentication_mode: passwordless/second-factor <br/>passkey_eligible: boolean (check BE/BS flags) <br/>count: credential.sign_count (default 0)
         GitLab-->>Browser: Success + refresh UI
-    else Invalid/Non-discoverable
-        GitLab-->>Browser: Error: Device not passkey-capable
+    else Invalid Passkey
+        GitLab-->>Browser: WebAuthn Error
     end
 
 ```
 
-#### Sign-in Flow
+#### Passwordless Authentication Flow
 
 ```mermaid
 
@@ -193,39 +283,39 @@ sequenceDiagram
     participant Database
 
     User->>Browser: Visit GitLab login
-    Browser->>GitLab: GET /users/sign_in
     
-    alt Has passkey cookie/flag
-        GitLab-->>Browser: Show passkey button
+    alt 
+        User->>Browser: Click "Passkey" button
+    else or
+        User->>Browser: If 2FA is required after first-factor auth
     end
-    
-    User->>Browser: Click "Sign in with passkey"
-    Browser->>GitLab: GET /users/sign_in/passkey/challenge
+
+    Browser->>GitLab: POST /users/sign_in/passkey
     
     GitLab->>Redis: Generate & store challenge
-    GitLab-->>Browser: Return assertion options<br/>(empty allowCredentials)
+    GitLab->>GitLab: Generate passkey authentication options
+    Note over GitLab: AuthenticatorSelection: <br/>- allow: []<br/>- userVerification: required
+
+    GitLab-->>Browser: Return authentication options<br/>
     
     Browser->>Browser: navigator.credentials.get()
     Note over Browser: Browser shows<br/>available passkeys
     User->>Browser: Select passkey & authenticate
     
-    Browser->>GitLab: POST /users/sign_in/passkey<br/>(assertion + userHandle)
+    Browser->>GitLab: PublicKeyCredential.response
     
-    GitLab->>Database: Find user by userHandle
-    GitLab->>Database: Find credential by credential_id
+    GitLab->>Database: Find credential by credential_xid
     GitLab->>Redis: Retrieve challenge
     GitLab->>GitLab: Verify assertion
     
     alt Valid Assertion
-        GitLab->>GitLab: Create session
-        GitLab->>Database: Update last_used_at
-        GitLab-->>Browser: Redirect to dashboard
-    else Invalid
-        GitLab-->>Browser: Authentication failed
+        GitLab->>Database: Update credential<br/>last_used_at: Time.now <br/>passkey_eligible: boolean (re-check BE/BS flags) <br/>count: 0 or greater than previous to not fail
+        GitLab-->>Browser: Success + refresh UI
+    else Invalid Passkey
+        GitLab-->>Browser: WebAuthn Error
     end
 
 ```
-
 
 ### Development
 
@@ -236,56 +326,76 @@ ALTER TABLE webauthn_registrations
 ADD COLUMN authentication_mode integer DEFAULT 0 NOT NULL,
 ADD COLUMN passkey_eligible boolean DEFAULT false NOT NULL,
 ADD COLUMN last_used_at timestamp with time zone,
-
-CREATE INDEX index_passkeys_on_webauthn_registrations 
-ON webauthn_registrations (user_id, authentication_mode)
-
-CREATE INDEX index_passkey_eligible 
-ON webauthn_registrations (user_id, passkey_eligible) 
-WHERE passkey_eligible = true;
 ```
 
 ```ruby
-enum :authentication_level, %i[passwordless second_factor].index_with(&:to_s)
+enum :authentication_mode, %i[passwordless second_factor].index_with(&:to_s)
 ```
 
 ```ruby
-Feature.enabled?(:passkeys)                   
+Feature.enabled?(:passkeys)      
+Feature.enabled?(:passkey_upgrade)             
 Feature.enabled?(:passkey_add_hero)
 Feature.enabled?(:passkey_upgrade_hero)
-Feature.enabled?(:passkey_upgrade)
 ```
 
 #### Passkey Heroes
 
 Use [user_callouts](https://docs.gitlab.com/development/callouts/) to implement the following flow:
 
-- A dismissed alert can reappear if an action or system event reproduces it
+- Prompt passkey addition to account
+- Skip it
+- Ask again in 14 days
+- Skip it
+- Never ask again
 
-#### Upgrading Eligible Devices To Passkeys
+#### Upgrading Eligible WebAuthn Devices To Passkeys
 
-After registration of a new FIDO2 key for 2FA, we would send a request to the WebAuthn API to retrive the value of the [credProps](https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API/WebAuthn_extensions#credprops) key from the browser after user authentication. 
+During the registration of a new WebAuthn device for 2FA, we would send a request to the WebAuthn API to retrive the value of the [credProps](https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API/WebAuthn_extensions#credprops).
 
-If it returns `credProps.rk == true`, it confirms that the user's FIDO2 key is a discoverable credential (passkey).
+If it returns `credProps.rk == true`, it confirms that the user's credential is discoverable(passkey) and their authenticator is `passkey_eligible`.
 
-This means that after the first release, users will have to [re-register](https://www.w3.org/TR/webauthn-2/#sctn-authenticator-credential-properties-extension) their exisiting FIDO2 keys for 2FA before we can suggest upgrading their passkeys. 
+This means that after phase 1's release, users will have to [re-register](https://www.w3.org/TR/webauthn-2/#sctn-authenticator-credential-properties-extension) their exisiting 2FA WebAuthn devices before we can suggest upgrading to passkeys. 
 
-NB: As of this moment, this feature is not supported by the WebAuthn API on Safari. See [here](https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API/WebAuthn_extensions#browser_compatibility).
+The request options will be:
 
-#### Non-Core
+```ruby 
 
-##### Instrumentation 
+def base_webauthn_request_params
+  {
+    user: { 
+      id: current_user.webauthn_xid,
+      name: current_user.username,
+      displayName: current_user.name 
+    },
+    exclude: current_user.exisiting_webauthn_credentials,
+    authenticator_selection: { 
+      user_verification: 'discouraged',
+      residentKey: 'preferred' # This will try to create a passkey if applicable, else non-discoverable (current default)
+    },
+    rp: { name: 'GitLab' },
+    extensions: { credProps: true } # This will give us the credProps response hash to check if `rk: true` in the WebAuthn::RegistrationService
+  }
+end
+
+```
+The `WebAuthn::RegistrationService` will check `credProps.rk` and update `passkey_eligible` if needed. 
+
+Finally, when a user wants to upgrade their webauthn device to a passkey, the `WebAuthn::UpgradeService` will change `authentication_mode: second_factor` to `authentication_mode: passwordless`.
+
+
+### Instrumentation 
 
 Instrument the adoption of passkeys with the following metrics:
 - Number of unique users who signed up for passkeys
 - Number of unique users who authenticate with passkeys
 - Number of unique users who upgraded to passkeys
 
-##### Audit Events
+### Audit Events
 
 All passkey operations logged with context as audit-events
 
-##### Documentation
+### Documentation
 
 Collaborate with UX, Technical writing and Product to create an extensive documentation to education and clarify the phase released. See this [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/569727) for more details.
 
@@ -304,4 +414,4 @@ To account for future user growth and passkey adoption, we can create a separate
 
 ### Domain Binding 
 
-Although we currently use implicit domain binding with webauthn, there is an oportunity for us to restrict a list of domains per passkeys under the control of a top-level-group owner (enterprise users verified domains) and self-managed admin (self-hosted domain) through device attestation.
+Although we currently use implicit domain binding with webauthn, there is an opportunity for us to restrict a list of domains per passkeys under the control of a top-level-group owner (enterprise users verified domains) and self-managed admin (self-hosted domain) through device attestation.
