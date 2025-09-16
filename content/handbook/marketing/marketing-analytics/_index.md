@@ -15,15 +15,15 @@ description: >-
 
 Each functional marketing team has a designated point of contact within Marketing Analytics team member:
 
-| **Team Member** | **Role** | **Functional Teams Supported** |
+| **Team Member** | **Role** | **Areas of Focus** |
 |-----------------|----------|--------------------------------|
-| [David Egan](https://gitlab.com/degan) | Staff Data Analyst (team lead) | Demand Generation Campaigns, Partner, Digital Strategy, Lifecycle Marketing, Field Marketing*, Global Channel Marketing* |
-| [Djordje Micovic](https://gitlab.com/dmicovic) | Staff Data Analyst (team lead) | Account Based Marketing, Field Marketing*, Global Channel Marketing* |
+| [David Egan](https://gitlab.com/degan) | Sr. Manager, Marketing Analytics | Top to middle of funnel |
+| [Djordje Micovic](https://gitlab.com/dmicovic) | Sr. Manager, Marketing Analytics | Middle to bottom of funnel |
 | [Robert Kohnke](https://gitlab.com/rkohnke) | Senior Analytics Engineer | [Marketing Analytics Engineering](/handbook/marketing/marketing-analytics/marketing-analytics-engineering/), Developer Relations |
 | [Jerome Ahye](https://gitlab.com/jahye1) | Data Scientist | Marketing Data Science |
-| [Dennis Charukulvanich](https://gitlab.com/dennischarukulvanich) | Senior Data Analyst | Digital Experience, Brand*, SEO |
-| [Ankit Kanwar](https://gitlab.com/akanwar) | Senior Data Analyst | Brand*, Digital Experience*, Sales Development |
-| [Luke Salmas](https://gitlab.com/lsalmas) | Senior Data Analyst | Sales Development |
+| [Dennis Charukulvanich](https://gitlab.com/dennischarukulvanich) | Senior Data Analyst | Top of funnel |
+| [Ankit Kanwar](https://gitlab.com/akanwar) | Senior Data Analyst | Full-stack marketing |
+| [Luke Salmas](https://gitlab.com/lsalmas) | Senior Data Analyst | Bottom of funnel |
 
 *Note: *Shared responsibility*
 
