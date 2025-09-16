@@ -3,15 +3,15 @@ title: "Field Marketing"
 description: "The role of Field Marketing at GitLab is to work closely with sales to support marketing messages & pipeline building at a regional level through in-person and virtual interactions."
 ---
 
-## Field Marketing Mission
+# Field Marketing Mission
 
 The mission of Field Marketing at GitLab is to strategically support the Large, Mid-Market & Public Sector go-to-market teams at **a regional level** through in-person and virtual interactions (quality vs. quantity) as well as serving as the voice of the regional go-to-market teams to the wider marketing team, and being the voice of marketing into the go-to-market teams we support, in order to create, accelerate, and expand the sales pipeline with our direct sellers and partner ecosystem. In alignment with the marketing mission of being New First Order focused, Field Marketing also supports the expand motion with customers.
 
-## Field Marketing Vision
+# Field Marketing Vision
 
 We want to be the most innovative and pipeline centric team within the marketing organization that uses data to make informed decisions while also continuing to invest in ourselves to promote career growth and opportunities.
 
-## Field Marketing Goals
+# Field Marketing Goals
 
 - Sales Acceleration
   - Engaging with existing customers
@@ -24,11 +24,11 @@ We want to be the most innovative and pipeline centric team within the marketing
 - Market Intelligence
   - Test out new messaging or positioning
 
-## Countries of Focus
+# Countries of Focus
 
 In alignment with the FY25 Marketing strategy, Field Marketing focuses on specific countries. Details can be found here in our [internal handbook](https://internal.gitlab.com/handbook/marketing/fy25-strategy/#target-markets-and-segments).
 
-## Cities of Focus
+# Cities of Focus
 
 ## Tier 1 Cities
 
@@ -40,19 +40,19 @@ A Field Marketer should have no more than 3 Tier 2 cities - cities you want to b
 
 FMMs should work with Large & MM sales teams to determine these cities.
 
-## Types of Programs Field Marketing Runs
+# Campaigns & Events Types
 
-## GitLab Owned Field Events
+## Owned Events
 
 ### GitLab Connect
 
 [GitLab Connect](https://www.youtube.com/watch?v=aKwpNKoI4uU) is a full or half day event with both customers and prospects in attendance sharing stories & lessons learned about GitLab. SAE's will be responsible for asking customers to speak and Marketing, through a combination of SDR outreach, database and ad geotargeting will drive attendance to the event. If you would like to propose a GitLab Connect in your city, please follow [these instructions](/handbook/marketing/events/#suggesting-an-event) for requesting an event. Interested in seeing a GitLab Connect in action? [Check it out.](https://www.youtube.com/watch?v=aKwpNKoI4uU)
 
-### Field Marketing Owned Virtual Events
+## Field Marketing Owned Virtual Events
 
-For information regarding process, epic codes, templates and more, please visit our [**Field Marketing Owned Virtual Events**](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/) page.
+For more information regarding the various owned virtual events the team runs, please visit the [**Field Marketing Owned Virtual Events**](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/) page.
 
-### Executive Roundtables
+## Executive Roundtables
 
 Executive Roundtables can be run virtually or in-person, and be organized through a 3rd party vendor or GitLab. These events differ from webcasts/events mainly due to the size of the audience and the interactivity level. A roundtable is run as an open discussion between the host (usually 3rd party vendor), GitLab presenter and the audience. The host would open with an introduction of themselves and the topic for the session, then introduce the GitLab presenter and have them give an overview of GitLab followed by the host asking questions directly to specific people in the audience for them to openly answer and discuss. The advantage of a roundtable is that you can document the meeting more closely and understand more about an organization's pains and problems.
 
@@ -76,56 +76,72 @@ We will sponsor regional 3rd party events in an effort to build the GitLab brand
 - Customer/prospect run DevOps events on invite
 - Executive relationship building events via companies like Apex Assembly & Argyle Executive Forum
 
-### Executive Meetings
+## Executive Meetings
 
-#### SLA for Executive Meetings
+### SLA for Executive Meetings
 
 The SLA for executive meetings is at least 120 in advance of the conference start date. This allows time to confirm executive support, set up the scheduling process, and give Sales enough time to schedule meetings before the event.
 
-#### Executive meetings at conferences run by Corporate Events
+### Executive meetings at conferences run by Corporate Events
 
 This occurs when the Corporate Events team sponsors a large conference and requests that Regional Marketing manage scheduling the executive meetings during the event (in a separate meeting room). The Marketing Operations team will set up the main conference Marketo program and SFDC campaign for the Corporate Events team. The FMC will set up the executive meetings Marketo program and SFDC campaign. The FMC will then nest the Marketo program in the folder that was created by Marketing Ops, and add the SFDC campaign as a child campaign to the parent campaign created by Marketing Ops. Executive meetings do not have their own campaign type and they are categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the FMC will make sure the conference campaign type is indicated in Allocadia and the FMM will utilize the conference progression statuses for the lead list. The overall conference is owned by the Corporate Events team, but Regional Marketing owns the executive meetings.
 
-##### Setup
+#### Setup
 
 Once the program tracking task is completed in Asana for the main conference by the Marketing Ops team, that will trigger a task to be assigned to the AMER Regional Marketing Director to begin the executive meeting planning process utilizing [this Executive Meetings Asana template](https://app.asana.com/0/project-templates/1210812724499350/list). 
 
-#### Executive meetings at conferences run by Regional Marketing
+### Executive meetings at conferences run by Regional Marketing
 
 This occurs when the Regional Marketing team sponsors a large conference and obtains a separate meeting room to run executive meetings. The FMC will set up the Marketo program and SFDC campaign for both the conference and the executive meetings.  Executive meetings does not have its own campaign type and is categorized as a [conference](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference), so the conference progression statuses should be utilized. Both the conference and executive meetings will be owned by Regional Marketing.
 
-##### Setup 
+#### Setup 
 
 The Regional Marketing Manager will follow the general [Plan to WIP process](/handbook/marketing/field-marketing/#process-for-moving-events-from-plan-to-wip) for the main conference. The [Regional Marketing Asana Events template](https://app.asana.com/0/project-templates/1208622308556886/list) that is utilized during that process, includes a section for creating the [Regional Marketing Executive Meetings template](https://app.asana.com/0/project-templates/1210812724499350/list). That template will be utilized for planning the executive meetings.
 
-#### JiffleNow
+### JiffleNow
 
 The Regional Marketing team sometimes utilizes a meeting scheduling tool called [JiffleNow](/handbook/marketing/marketing-operations/jifflenow/). The parameters that must be met to utilize this tool for executive meeting scheduling are listed [here](/handbook/marketing/marketing-operations/jifflenow/#when-to-use-jifflenow). The [Regional Marketing Executive Meetings template](https://app.asana.com/0/project-templates/1210812724499350/list) provides two options - one section for meetings planned *with* JiffleNow and one section for meetings planned *without* JiffleNow.
 
-## Other Tactics
+# Regional Marketing Campaign Types and Progression Status
 
-Being the marketing experts for the region, GitLab Field Marketers are also responsible for using other tactics to help generate leads to build pipeline. We have options such as survey tools, both of current employees and past employees based on the 3rd party vendor we use, webcasts, direct mailings, and also various digital tactics.
+Regional Marketing utilizes many of [these campaign types](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status) and follows the specific progression statuses listed for each campaign. The various success statuses for each campaign type are utilized during the lead list upload process.
 
-## Digital Tactics
+# What's currently scheduled in my region?
 
-- To run plays where we are targeting a specific geography or where we would like to propose content syndication, we work through our Digital Marketing Programs team. Please create an issue utilizing DMPs [Paid Digital Request Issue Template](https://gitlab.com/gitlab-com/marketing/demand-generation/digital-marketing/-/issues/new?issuable_template=paid-digital-request) if you'd like them to do work for you.
-- To run plays where we are targeting a specific list of accounts, we utilize [6sense](/handbook/marketing/marketing-operations/6sense/).
+| Region | FM DRI | GitLab User ID | Slack Channel |
+| ------ | ------ | -------------- | ------------- |
+| AMER - FinServ | Beth Parker | `@BParker` | |
+| AMER - Northeast and Southeast| Stacey Goldman | `@sgoldman`  | | 
+| AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` | |
+| AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` | |
+| AMER - LATAM  |  Amy Moy | `@amoy1` | |
+| AMER - Public Sector | Annatasia DeAngelis and Micaila Gardiner |  `@adeangelis1` `@micailagardiner` | |
+| APJ - APAC/ANZ | Kate Baker | `@kbaker4` | |
+| APJ - APAC/SEATK and India | Catherine Chien | `@cchien1` | |
+| APJ - Japan  | Shu Kawaguchi | `@skawaguchi1` | |
+| [EMEA Southern Europe](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1426531?&label_name[]=Southern%20Europe) | Juliette Francon | `@ju` | [#emea_southern_europe_fieldmarketing](https://gitlab.slack.com/archives/CQ6FG8ETY) |
+| [EMEA Northern Europe](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1438252?scope=all&utf8=%E2%9C%93&label_name[]=Northern%20Europe&label_name[]=EMEA) | Neha Pujari | `@npujari2` |[#emea_northern_europe_fieldmarketing](https://gitlab.slack.com/archives/CQGV58A90) |
+| [EMEA UK](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1438265?&label_name[]=UK%2FI) | Neha Pujari | `@npujari2` | [#field-marketing-uki](https://gitlab.slack.com/archives/C048KPPE1V1) |
+| [EMEA Central Europe](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1438243?label_name[]=Central%20Europe&label_name[]=EMEA) | Sarina Kraft | `@sarinakraft` | [#emea_central_europe_fieldmarketing](https://gitlab.slack.com/archives/CQJ90VD8B)|
+| [EMEA Telco](https://gitlab.com/groups/gitlab-com/marketing/-/boards/9128658?label_name[]=Telco&label_name[]=FM%20EMEA) | Sergei Rogalin | @srogalin | [#emea_telco_fieldmarketing](https://gitlab.enterprise.slack.com/archives/C08E7CSQQ80)|
 
-### Tracking success of digital tactics
+To find out what upcoming events GitLab will be involved in please visit the [Asana Marketing Calendar](/handbook/marketing/field-marketing/#asana-marketing-calendar).
 
-Please ensure you are using our UTM tracker (look up `Google Analytics Campaign Tagging Tool - UTM generator for tracking` in the Gdrive to find doc). In order to identify which campaigns are from the Field Marketing team, you must add the letters `fmm` at the end of your campaign name in column E. All lowercase with no spaces or special characters. This allows us to pull ROI reporting, so please don't leave these letters out or else you will lose reporting from a dashboard standpoint.
+## Suggesting an Event or Tactic
 
-## Confidentiality in GitLab Issues and Epics
+If you are interested in requesting Field Marketing's support for a particular in-person or virtual event or tactic, please follow the process listed on our [Events Page](/handbook/marketing/events/#suggesting-an-event).
 
-When working in GitLab issues and epics, please remember that due to GitLab's value of [Transparency](/handbook/values/#transparency), many of our issues and epics are, by default, public. Best practice is to avoid including any PII or login details in issues and epics directly. If posting details of this nature is a necessity, please remember to always make your [issue](https://docs.gitlab.com/ee/user/project/issues/confidential_issues.html#make-an-issue-confidential) or [epic](https://docs.gitlab.com/ee/user/group/epics/manage_epics.html#make-an-epic-confidential) `Confidential` when doing so. Please also be diligent in your issues and epics regarding comments made by other team members as well. If you notice another team member has posted details that should not remain public, immediately make the [issue](https://docs.gitlab.com/ee/user/project/issues/confidential_issues.html#make-an-issue-confidential) or [epic](https://docs.gitlab.com/ee/user/group/epics/manage_epics.html#make-an-epic-confidential) `Confidential`. Other options to allow our issues to remain public, are including PII in a spreadsheet or document posted in the issue or epic that are only accessible by certain people. If logins need to be shared, please utilize the Marketing Vault in [1Password](/handbook/security/corporate/systems/1password/).
+# Confidentiality in GitLab Issues and Epics
+
+When working in GitLab issues and epics, please remember that due to GitLab's value of [Transparency](/handbook/values/#transparency), many of our issues and epics are, by default, public. The best practice is to avoid including any PII or login details in issues and epics directly. If posting details of this nature is a necessity, please remember to always make your [issue](https://docs.gitlab.com/ee/user/project/issues/confidential_issues.html#make-an-issue-confidential) or [epic](https://docs.gitlab.com/ee/user/group/epics/manage_epics.html#make-an-epic-confidential) `Confidential` when doing so. Please also be diligent in your issues and epics regarding comments made by other team members as well. If you notice another team member has posted details that should not remain public, immediately make the [issue](https://docs.gitlab.com/ee/user/project/issues/confidential_issues.html#make-an-issue-confidential) or [epic](https://docs.gitlab.com/ee/user/group/epics/manage_epics.html#make-an-epic-confidential) `Confidential`. Other options to allow our issues to remain public, are including PII in a spreadsheet or document posted in the issue or epic that are only accessible by certain people. If logins need to be shared, please utilize the Marketing Vault in [1Password](/handbook/security/corporate/systems/1password/).
 
 For more information regarding confidentiality levels and compliancy, please visit [this handbook page](/handbook/communication/confidentiality-levels/).
 
-## Global Field Marketing Vendor Feedback
+# Global Field Marketing Vendor Feedback
 
 [This feedback epic](https://gitlab.com/groups/gitlab-com/marketing/-/epics/4736)/spreadsheet is only open to GitLab team members. FMMs and managers to keep details in this spreadsheet regarding both positive and negative experiences with various event vendors for team reference.
 
-## How Regional Marketing utilizes Claude 
+# How Regional Marketing utilizes Claude 
 
 [Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. Below are just a few ways in which Field Marketing integrates Claude into our day-to-day business processes. 
 
@@ -144,11 +160,7 @@ For more information regarding confidentiality levels and compliancy, please vis
   - Give discussion points on data residency, AI regulations, and implementation
 - Using Claude to help create short fun quiz questions to be used at events. A quiz can be a great way to increase engagement, enhance learning, foster interaction, and create memorable experiences that extend well beyond the event itself. An example here of the prompt and quiz questions [here](https://docs.google.com/document/d/1oWGsV-6nIEJ4psJ3a7v62qu4ywbkHvu-gwvbfbbLcfg/edit?tab=t.8n5nqsxu4dh30)
 
-## Regional Marketing Campaign Types and Progression Status
-
-Regional Marketing utilizes many of [these campaign types](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status) and follows the specific progression statuses listed for each campaign. The various success statuses for each campaign type are utilized during the lead list upload process.
-
-## Event Lead Collection Should-Knows
+# Event Lead Collection Should-Knows
 
 Not every field event or lead are the same. There will be times when meeting/scanning leads and notetaking for the interaction will require a tweaked processing procedure. A few examples are below:
 
@@ -175,7 +187,7 @@ After Field Marketing has executed a campaign, the Field Marketing Manager is re
 
 For instructions on how to add a SFDC campaign to a lead for attribution, please watch this two minute [instructional video](https://youtu.be/IYzkR3h4Ajo) (you must be signed into GitLab Unfiltered to view).
 
-## Field Marketers within SFDC
+## SFDC and Sales Alignment
 
 To help with reporting within SFDC, each Field Marketing Manager is assigned the accounts based on SAE/AE assignment. Field Marketing has decided to align with the SAE/AE vs. 100% geo focused in an effort to foster collaboration.
 
@@ -188,39 +200,39 @@ Should you come across an account you believe should be owned (or perhaps NOT ow
 
 Complete details on how GitLab Sales handles rules of Account Engagement can be [found here](https://internal.gitlab.com/handbook/sales/go-to-market/rules-of-engagement/).
 
-### PathFactory
+# PathFactory
 
 Via our Marketing Operations team, Field Marketers can request Author Role access to PathFactory to upload and curate assets into tracks that are then disseminated for use in Marketo, about.gitlab.com, and other campaign-related channels. Field Marketing currently has Reporter level access. To view the difference in user roles, head over to the [PathFactory page](/handbook/marketing/marketing-operations/pathfactory/#access).
 
-### The Benefits of having Author Role Access
+## The Benefits of having Author Role Access
 
 1. Efficiency gains: It takes more time to create a request issue for the Campaigns Team and wait for the request to be processed than it takes to upload an asset or create the track yourself.
 1. Ownership: Having author role access to PathFactory will allow Field Marketing to have control on asset uploads and content tracks to ultimately personalise the PathFactory experience according to region, country and target accounts.
 1. Optimisation: Viewing each asset/track's performance can help Field Marketing refine and optimize the content with monthly or quarterly refreshes.
 
-### Getting Started
+## Getting Started
 
 Visit the [user role](/handbook/marketing/marketing-operations/pathfactory/#user-roles) section of the PathFactory page to learn more about the author role.
 
-### Required Training
+## Required Training
 
 Please review the [Pathfactory Training](/handbook/marketing/marketing-operations/pathfactory/#training) videos (specifically the author role training) before submitting an AR to request author role access.
 
 This section will continue to be fleshed out as we rollout to the global Field Marketing team.
 
-## Asana
+# Asana
 
 The global Field Marketing team is working with the Marketing Operations team to implement [Asana](https://asana.com/) as our new project management tool.
 
-### Asana Handbook Page
+## Asana Handbook Page
 
 - [Asana](/handbook/marketing/marketing-operations/asana/)
 
-### Asana Marketing Calendar
+## Asana Marketing Calendar
 
 Please visit the internal handbook page [here](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/asana/#fy26-marketing-calendar) for links to our Asana Marketing Calendar that highlights upcoming events and details. 
 
-### Asana tips and best practices
+## Asana tips and best practices
 
 1. If you do not need a task, please delete all subtasks and then the task itself. This will remove the task from the view of everyone involved and is less confusing. Changing the task status can be overwritten by the rules we have set in place, so it’s better to delete if you aren’t using it. Examples of tasks that should be deleted if you are not using them: Build Landing Page, Email tasks, Build Target List.
 1. Do not make any changes to or delete the “Host Live Event” task (or the task that just has the name of the event on it). This is used for the SSOT Marketing Calendar. It will auto-populate, no action required on your part.
@@ -229,7 +241,7 @@ Please visit the internal handbook page [here](https://internal.gitlab.com/handb
 1. If you copy new Email tasks from the template, please be sure to change the subtasks from “(template)” to the email number (as well as the main task). This will help avoid confusion in notifications and on My Tasks.
 1. We have added boards for MOps and Lifecycle to track their tasks. Relevant subtasks for these teams will be automatically added to the respective projects upon project creation. **If you create a new task** (or subtask, in the case of emails, landing pages, etc) after the project is created, please be sure to add the MOps subtasks to: `OP - Marketing Operations Support` and the Lifecycle subtasks to: `Lifecycle Marketing - Email Approvals`.
 
-## Process for moving events from Plan to WIP
+# Process for moving events from Plan to WIP
 
 The following is the process for when a Field Marketing event moves from the draft/plan phase to becoming finalized and actively managed in Asana (WIP).
 
@@ -271,7 +283,7 @@ Please plan your timelines accordingly based on the below SLAs. Keep in mind the
 
 - Once the event is over, the FMM will confirm the lead list has been processed and any remaining tasks for the event have been completed. **NOTE:** You must complete or delete all open tasks in a project or they will still show up in your assigned tasks (see how to bulk complete tasks [here](https://forum.asana.com/t/closing-tasks-for-a-project-set-for-a-completed-status/282266)). The FMM will then go to the top of the page and click `Set status` and select `Complete`. 
 
-## Rescheduling or Canceling Events
+# Rescheduling or Canceling Events
 
 ## Rescheduling or Canceling a Webcast or Virtual Workshop
 
@@ -328,11 +340,11 @@ For all other event types (including in-person workshops), please see instructio
 
 ## Process to Close Marketo Landing Pages and Landing Page Forms
 
-## Marketo Asset Expiration
+### Marketo Asset Expiration
 
 Please follow the instructions found on the [campaigns and programs](/handbook/marketing/marketing-operations/campaigns-and-programs/#asset-expiration-use-cases) handbook page to set expirations on program assets during program set up.
 
-## Options for Closing LPs and LP Forms
+### Options for Closing LPs and LP Forms
 
 There are two options for closing Marketo landing pages:
 
@@ -343,26 +355,26 @@ The FMC will track all open Marketo LPs and will be responsible for requesting t
 
 To close the LP registration form, the FMC will re-open the Marketo LP issue and request Marketing Ops follow one of the below processes (depending on campaign type, as Marketo program templates vary across different tactics). In the LP issue, the FMC will request Marketing Ops remove the registration form and will provide Marketing Ops specific verbiage for the top of the LP page. Please see standard verbiage options below. If the event is a workshop that was listed on the demo/workshop page, the FMC will also request Marketing Ops remove the listing. The FMC will update the due date of the issue.
 
-## If an event has reached capacity
+### If an event has reached capacity
 
 - The FMC will follow the above instructions to close the LP registration form and update the verbiage to specify the event has reached capacity.
 - If there are remaining invite issues open once registration is closed, the FMC will note this in the issue(s) and close them. If an invite is already scheduled to be sent, the FMC will ask Marketing Ops to unschedule the send before closing the issue. The FMC will update the due date of the issue.
 - If a LinkedIn campaign was run, the FMC will request the ABM team close the LinkedIn registration form in their ABM issue.
 - There is no need to remove the event listing from the [Events Page](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents) if an event has reached capacity. Having a sold out event listed could create more excitement over the event and encourage future attendees to register for events sooner.
 
-## Standard verbiage for closing a Marketo LP after the event has occurred
+### Standard verbiage for closing a Marketo LP after the event has occurred
 
 *The below verbiage can be utilized/sent to Marketing Ops when closing a Marketo LP form after an event has occurred.*
 
 Thank you for your interest in this [insert event type]. This event has concluded and registration is now closed, but GitLab has a number of hands-on events and educational programs scheduled at any given time. Please visit our [events page](https://about.gitlab.com/events/) for more information on upcoming events and dates.
 
-## Standard verbiage for closing a Marketo LP if an event is at capacity
+### Standard verbiage for closing a Marketo LP if an event is at capacity
 
 *The below verbiage can be utilized/sent to Marketing Ops when closing a Marketo LP form if an event is at capacity.*
 
 Thank you for your interest in this [insert event type]. The event has reached capacity and registration is now closed, but GitLab has a number of hands-on events and educational programs scheduled at any given time. Please visit our [events page](https://about.gitlab.com/events/) for more information on upcoming events and dates.
 
-## Closing a Marketo LP Form
+### Closing a Marketo LP Form
 
 These instructions explain how to close a Marketo LP form and how to update the LPs verbiage at the top of the page. The page and the information on it will still be visible to visitors, but there will no longer be a form to fill out for registration.
 
@@ -374,19 +386,7 @@ See instructions [here](/handbook/marketing/field-marketing/field-marketing-owne
 
 See instructions [here](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#instructions-for-closing-registration-for-a-workshop).
 
-## Adding and Removing Workshop Postings on the Regional Workshop Demo Pages
-
-We market our workshops on both the [GitLab events page](https://about.gitlab.com/events/) and via the below EMEA regional workshop/demo page (the AMER and APAC demo pages have been deprecated). The GitLab events page listings require an MR to add new events (see instructions [here](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents)) and events will automatically drop off the page once the event date passes. But the regional workshop/demo pages require manual adjustment. When an EMEA workshop LP is created by Marketing Ops, they will add to the EMEA workshop/demo page once the LP is approved. When the workshop is completed and the FMC requests that Marketing Ops closes the LP, Marketing Ops will also remove the listing from the regional workshop/demo page.
-
-- [EMEA Workshop/Demo Page](https://page.gitlab.com/technical-demo-series-emea.html)
-
-### Regional Workshop Demo Pages - Instructions for Marketing Ops
-
-Marketing Ops will add EMEA workshops only to the [EMEA Tech Demos and Workshop page](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/landingpage/16146).
-
-For more information regarding the regional workshop/demo pages, please visit [this handbook page](/handbook/marketing/virtual-events/webcasts/#technical-demo-landing-pages).
-
-## Closing a Marketo LP
+### Closing a Marketo LP
 
 These instructions are standard across all campaign types and will close down the entire LP and re-routes visitors to our about.gitlab.com page. If you have set up [asset expiration](/handbook/marketing/marketing-operations/campaigns-and-programs/#asset-expiration-use-cases) previously, this step will occur automatically.
 
@@ -400,7 +400,7 @@ These instructions are standard across all campaign types and will close down th
 - Go to your landing page URL and make sure the landing page is no longer active (the site that should pop up is `about.gitlab.com`)
 - Go to the `01a or 01b Registration Flow and deactivate the smart campaign`
 
-## Adding a Registrant after Marketo LP Reg Form is Closed
+### Adding a Registrant after Marketo LP Reg Form is Closed
 
 If you have closed a Marketo LP registration form because your event has reached capacity but need to add in an important registrant after the fact, please follow the below instructions.
 
@@ -422,7 +422,7 @@ Important context: The landing page and form themselves have no bearing on wheth
 
 You can use these steps to add anyone to a Marketo program.
 
-## Registration Problems on a GitLab Landing Page
+# Registration Problems on a GitLab Landing Page
 
 If a registrant is having issues registering for an event on a GitLab landing page, please have them first try the below fixes. If these still do not work, open a [bug issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/blob/master/.gitlab/issue_templates/bug_request.md?_gl=1%2a1652726%2a_ga%2aMTg4MDU0MzY5Ni4xNjAxMTI2MTEw%2a_ga_ENFH3X7M5Y%2aMTY2NzU3MzczMi4xNTAuMS4xNjY3NTc3MDQyLjAuMC4w) with Marketing Ops to help determine if there is a problem with the landing page.
 
@@ -430,27 +430,39 @@ If a registrant is having issues registering for an event on a GitLab landing pa
 - If they have not already, have them try registering utilizing Chrome.
 - Have them try registering using Incognito Mode.
 
-## Tactics that Involve Customer PII
+# Adding and Removing Workshop Postings on the Regional Workshop Demo Pages
+
+We market our workshops on both the [GitLab events page](https://about.gitlab.com/events/) and via the below EMEA regional workshop/demo page (the AMER and APAC demo pages have been deprecated). The GitLab events page listings require an MR to add new events (see instructions [here](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents)) and events will automatically drop off the page once the event date passes. But the regional workshop/demo pages require manual adjustment. When an EMEA workshop LP is created by Marketing Ops, they will add to the EMEA workshop/demo page once the LP is approved. When the workshop is completed and the FMC requests that Marketing Ops closes the LP, Marketing Ops will also remove the listing from the regional workshop/demo page.
+
+- [EMEA Workshop/Demo Page](https://page.gitlab.com/technical-demo-series-emea.html)
+
+## Regional Workshop Demo Pages - Instructions for Marketing Ops
+
+Marketing Ops will add EMEA workshops only to the [EMEA Tech Demos and Workshop page](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/landingpage/16146).
+
+For more information regarding the regional workshop/demo pages, please visit [this handbook page](/handbook/marketing/virtual-events/webcasts/#technical-demo-landing-pages).
+
+# Tactics that Involve Customer PII
 
 There are times that Field Marketing will run campaigns that involve building a landing page in Marketo in order to collect addresses for shipping swag. Examples of these instances are a 5k run, GitLab-hosted tasting event, direct mail campaigns, etc. When collecting addresses, please follow the below instructions for ensuring PII compliancy.
 
-### Landing Page Verbiage
+## Landing Page Verbiage
 
 When collecting addresses on our Marketo landing pages, make sure to always include the following verbiage on the page - `By giving us your address, you are giving us permission to mail items to your home or office. We will not use this data for any other purposes.`
 
-### Pulling Addresses for Swag Sends
+## Pulling Addresses for Swag Sends
 
 Please note that due to PII compliancy, addresses collected in Marketo landing pages are not synced to SFDC. As a result, Marketing Ops support is required to pull the address list from Marketo (Field Marketing does not have this level of access in Marketo).
 
-### Removing PII from Marketo
+## Removing PII from Marketo
 
 Once the report is downloaded (or the event/tactic has ended and all swag has been sent), Marketing Ops will then also delete the PII information directly in Marketo. To request this support, please review [this page](/handbook/marketing/marketing-operations/marketo/#list-exports) and open an [export request issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?issuable_template=export_request) to specify when a list pull and PII deletion is needed. Also remember to delete PII from any order spreadsheets once swag has shipped.
 
-### PII Compliancy Timeline
+## PII Compliancy Timeline
 
 Please remember to delete all customer PII within 90 days of an event (inlcuding lead list spreadsheets).
 
-## Field Marketing Swag
+# Field Marketing Swag
 
 ## Brand Details for Swag and Event Assets
 
@@ -575,15 +587,15 @@ Delivery options and timelines are provided during the ordering process. Any new
 
 If you are looking to order swag or event assets for a non-Field Marketing event or would like to order swag for a customer, please see [details here](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/).
 
-## AMER Field Marketing Badge and Event Check-In Process
+# AMER Field Marketing Badge and Event Check-In Process
 
 For details regarding this process, please visit our Events Page [here](/handbook/marketing/events/#amer-field-marketing-badge-and-event-check-in-process).
 
-## Field Marketing Fedex Account
+# Field Marketing Fedex Account
 
 The Field Marketing team utilizes the Field Marketing Fedex Account for shipping (details located in the Marketing 1pass). Please always include a reference when using the account (Allocadia ID, name of event, etc.) so charges can be tracked appropriately. For any questions regarding the Field Marketing Fedex account, please contact `@krogel`.
 
-## Field Marketing Food and Beverage Vendors for Virtual Events
+# Field Marketing Food and Beverage Vendors for Virtual Events
 
 ## AMER Field Marketing Virtual Food and Beverage Vendors
 
@@ -799,7 +811,7 @@ It is important to note that Pizzatime will be utilized for *pre-event meal cred
 
 It is important to note that there is no limit on link sharing when utilizing the Pizzatime platform. Meaning, once registrants receive the link to place their order, **they can share it with non-registrants** who can then redeem it for a meal.
 
-##### Limiting Meal Redemptions
+#### Limiting Meal Redemptions
 
  If attempting to limit the number of meal redemptions for an event, the below steps are recommended:
 
@@ -846,13 +858,7 @@ It is important to note that there is no limit on link sharing when utilizing th
 1. Once you have the Coupa virtual card information from your FMC, proceed to book/pay for your Pizzatime order via the Pizzatime website.
 1. Provide the payment receipt to your FMC for reference.
 
-## AMER Field Marketing Event Venue Tracking
-
-The below epic is for tracking venues we would like to utilize for future events, or as a way to evaluate event venues we have already worked with to note the pros and cons of various event space across different regions.
-
-- [AMER Field Marketing Event Venues Epic](https://gitlab.com/groups/gitlab-com/marketing/-/epics/625)
-
-## Corporate Memberships Owned by GitLab Field Marketing
+# Corporate Memberships Owned by GitLab Field Marketing
 
 - [AFCEA](https://www.afcea.org/) - Membership is handled by the Public Sector Field Marketing Manager. Account information is stored in the marketing 1Pass vault. Please ping Kira Aubrey for assistance.
 - [ACT-IAC](https://www.actiac.org) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details if you'd like to join.
@@ -864,39 +870,6 @@ The below epic is for tracking venues we would like to utilize for future events
 - [USGIF](https://usgif.org/) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details.
 - [NASTD](https://www.nastd.org/home) - Membership is handled by the Public Sector Field Marketing Manager. Please ping Kira Aubrey for details.
 
-## What's currently scheduled in my region?
-
-| Region | FM DRI | GitLab User ID | Slack Channel |
-| ------ | ------ | -------------- | ------------- |
-| AMER - FinServ | Beth Parker | `@BParker` | |
-| AMER - Northeast and Southeast| Stacey Goldman | `@sgoldman`  | | 
-| AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` | |
-| AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` | |
-| AMER - LATAM  |  Amy Moy | `@amoy1` | |
-| AMER - Public Sector | Annatasia DeAngelis and Micaila Gardiner |  `@adeangelis1` `@micailagardiner` | |
-| APJ - APAC/ANZ | Kate Baker | `@kbaker4` | |
-| APJ - APAC/SEATK and India | Catherine Chien | `@cchien1` | |
-| APJ - Japan  | Shu Kawaguchi | `@skawaguchi1` | |
-| [EMEA Southern Europe](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1426531?&label_name[]=Southern%20Europe) | Juliette Francon | `@ju` | [#emea_southern_europe_fieldmarketing](https://gitlab.slack.com/archives/CQ6FG8ETY) |
-| [EMEA Northern Europe](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1438252?scope=all&utf8=%E2%9C%93&label_name[]=Northern%20Europe&label_name[]=EMEA) | Neha Pujari | `@npujari2` |[#emea_northern_europe_fieldmarketing](https://gitlab.slack.com/archives/CQGV58A90) |
-| [EMEA UK](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1438265?&label_name[]=UK%2FI) | Neha Pujari | `@npujari2` | [#field-marketing-uki](https://gitlab.slack.com/archives/C048KPPE1V1) |
-| [EMEA Central Europe](https://gitlab.com/groups/gitlab-com/marketing/-/boards/1438243?label_name[]=Central%20Europe&label_name[]=EMEA) | Sarina Kraft | `@sarinakraft` | [#emea_central_europe_fieldmarketing](https://gitlab.slack.com/archives/CQJ90VD8B)|
-| [EMEA Telco](https://gitlab.com/groups/gitlab-com/marketing/-/boards/9128658?label_name[]=Telco&label_name[]=FM%20EMEA) | Sergei Rogalin | @srogalin | [#emea_telco_fieldmarketing](https://gitlab.enterprise.slack.com/archives/C08E7CSQQ80)|
-
-**NOTE:** to see the full list of events, you need to be logged into your GitLab account. There are times we make issues private.
-
-To find out what upcoming events GitLab will be involved in please visit our [Events Page](https://about.gitlab.com/events/).
-
-For details on how we handle events please visit the [GitLab Event Information](/handbook/marketing/events/) page.
-
-## AMER Field Marketing Event Tracker for Sales
-
-It is the responsibility of each field marketing manager to ensure that [this tracker](https://docs.google.com/spreadsheets/d/1-McecmJ7MVgdmVrjzBdrxrx6CfJ6U0dqnMILBNl67j0/edit#gid=0) is up to date with all AMER Field Marketing initiatives. Sales should consider this spreadsheet live and current daily.
-
-## Suggesting an Event or Tactic
-
-If you are interested in requesting Field Marketing's support for a particular in-person or virtual event or tactic, please follow the process listed on our [Events Page](/handbook/marketing/events/#suggesting-an-event).
-
 ## Field Marketing planning
 
 It is our goal to have [planning](https://drive.google.com/drive/folders/1xtePKOl4RSINaPPr3InQNisYTQyOJ5JE) for each qtr completed four (4) weeks before the next quarter starts. At this time, we have the following time line set for regional plans:
@@ -906,102 +879,14 @@ It is our goal to have [planning](https://drive.google.com/drive/folders/1xtePKO
 - Q3 plan is due July 3
 - Q4 plan is due Oct 2
 
-A standard deck will also be used to ensure consistency across the world in terms of how the plan is presented.
+# Regional Marketing and Partner Marketing
 
-The SSOT of the plan remains in GitLab on our [various issue boards](/handbook/marketing/field-marketing/#whats-currently-scheduled-in-my-region).
+For more information regarding Partner Marketing, channel, alliance, and hyperscaler details, as well as MDF processes, please head to the below pages.
+- [Global Channel Marketing](/handbook/marketing/channel-marketing/)
+- [Global Channel Marketing - MDF Operations Process](/handbook/marketing/channel-marketing/mdf-operations-process/)
+- [Hyperscaler Campaign](/handbook/marketing/channel-marketing/hyperscalers/)
 
-- [FY25 Standard deck](https://docs.google.com/presentation/d/1RtQuOE-mYoVUBygIihJlUvtZqUOhwIco9_xGv3ou17k/edit#slide=id.g1287bf62b57_0_209).
-  - Note: The deck is additive. You are only responsible for completing the slides that are due for the quarter we are in.
-  - As the slides are due one (1) month before the end of the quarter.
-  - The completed deck should be stored in your correct regions [shared folder](https://drive.google.com/drive/folders/1xtePKOl4RSINaPPr3InQNisYTQyOJ5JE). Anyone within GitLab has access to search and find this folder.
-
-## Regional Marketing QBRs
-
-Shortly following the day that the regional plans are due, each region will hold its own QBR. The regional Manager of Marketing will be responsible for setting up this meeting and inviting the necessary team members. The point of the QBR is for the Field & Channel Marketing Managers to share their qtrly long plans with their SDR Manager colleagues, Field Marketing colleagues, and Field Marketing Leadership. This time together is meant to be informative and also educational to all who are attending.
-
-This deck should also be used to present the regional plans to the sales teams.
-
-### FMM QBR attendees
-
-| Regional attendees:                                   |
-|-------------------------------------------------------|
-| VP of Regional Marketing                          |
-| Manager of FMM, REGION                                |
-| Regional FMMs & FMC/S                                 |
-| ABM delegate                                          |
-| Manager of SDR, REGION                                |
-| SDR Managers                                          |
-| Mktg Ops (optional)                                   |
-| Regional Campaign Manager (optional)  |
-| Anyone else the Manager of FMM REGION deems necessary |
-
-## Next Steps after Quarterly  plans are complete
-
-In an effort to share the regional marketing team's plans with the rest of the marketing team, the below steps will be followed:
-
-### Marketing SSoT calendar
-
-Within two days of the quarterly plan being [locked by Finance](https://internal.gitlab.com/handbook/finance/financial-planning-and-analysis/marketing-finance/#important-dates) in Allocadia, the Regional Managers will download the teams' plans from Allocadia and will upload to the shared Marketing Calendar.
-
-In order to ensure the formulas carry over properly, the download from Allocadia will need to be cleaned, similiar to how we clean our leads for list upload.
-
-The [Calendar cleaner spreadsheet](https://docs.google.com/spreadsheets/d/19XsjDlnAJ_lmWysIcD1XSL1JT3R0awDUd_7MRCGgMgs/edit#gid=777223734&range=A1) should be used to do this. Once the data is cleaned, it then can be copied into the Marketing Calendar.
-
-[Video walk through on how to clean.](https://youtu.be/xiABH1Gjkw4) *on GitLab Unfiltered.
-
-After the initial pull, the regional marketers are responsible for adding any new tactics for the quarter if we are mid-quarter.
-
-If an event is created after this quarterly transfer, the event DRI is responsible for adding the event to the SSoT calendar. Please see the [rescheduling or cancellation guidelines](/handbook/marketing/field-marketing/#rescheduling-or-canceling-events) for additional details regarding changes or cancellations to existing events.
-
-#### AMER SSoT
-
-In the AMER region, managers are responsible for the [Marketing SSoT above](/handbook/marketing/field-marketing/#marketing-ssot-calendar), but also the AMER SSoT [here](https://docs.google.com/spreadsheets/d/1Tss2_8rz9vZdDE68T11dOMlCZPRowhANKLHgAazmSJA/edit#gid=222941017) (internal).
-
-Within two days of the quarterly plan being [locked by Finance](https://internal.gitlab.com/handbook/finance/financial-planning-and-analysis/marketing-finance/#important-dates) in Allocadia, the AMER Regional Manager will download the team's plans from Allocadia and will upload to the [AMER SSoT](https://docs.google.com/spreadsheets/d/1Tss2_8rz9vZdDE68T11dOMlCZPRowhANKLHgAazmSJA/edit#gid=222941017) (internal).
-
-After the initial pull, the regional marketers are responsible for adding all details not included in the pull, any new tactics for the quarter that weren't pulled from Allocadia, and also moving completed tactics to the `Completed Events - Results` tab and providing all retrospective information required.
-
-### Asks into Digital Campaigns
-
-Details on how Field Marketing shares quarterly plans with the Digital team can be [found here](/handbook/marketing/integrated-marketing/digital-strategy/digital-strategy-management/).
-
-### Asks into Product Marketing
-
-~~By the 15th of the 3rd month of the quarter, all asks for the Portfolio Marketing team for the upcoming quarter should be opened up for their review. Following their process outlined here. It's the responsibility of each FMM to ensure their asks are in by this time. The ~Field Marketing label must be added to the request in order for the PM team to review. We will use [this list](https://gitlab.com/gitlab-com/marketing/strategic-marketing/product-marketing/-/issues?label_name%5B%5D=Field+Marketing&label_name%5B%5D=sm_request&scope=all&sort=due_date&state=opened&utf8=%E2%9C%93) to review.~~
-
-#### Asks into the Customer Reference team
-
-After the quarterly FMM plans have been added to the [marketing calendar](/handbook/marketing/#i-classfas-fa-calendar-check-fa-fw-color-orange-font-awesomei-marketing-calendar), the regional Manager of FMM will set up an alignment meeting with the Director of Market Strategy & Insights. The regional FMMs as well as the regional customer reference manager should also be invited to this meeting. During this meeting, the team will review asks into the [Customer reference team](/handbook/marketing/brand-and-product-marketing/product-and-solution-marketing/customer-advocacy/) and agree on asks for the quarter.
-
-You will note in Allocadia in the details panel if you need a customer speaker. [Video walk through](https://youtu.be/VYwBXmpJrDg) (you must be logged into GitLab Unfiltered to view.)
-
-### Asks into BDR org
-
-After the quarterly FMM plans have been added to the [marketing calendar](/handbook/marketing/#i-classfas-fa-calendar-check-fa-fw-color-orange-font-awesomei-marketing-calendar), the regional Manager of FMM will set up an alignment meeting with the Regional Manager of BDR and Director, Sales Dev Operations. The regional FMMs as well as the regional managers should also be invited to this meeting. During this meeting, the team will review asks into the BDR org. 
-
-You will note in Allocadia in the details panel if you need BDR support. [Video walk through](https://youtu.be/VYwBXmpJrDg) (you must be logged into GitLab Unfiltered to view.)
-
-### Asks into the SA org
-
-After the quarterly FMM plans have been added to the [marketing calendar](/handbook/marketing/#i-classfas-fa-calendar-check-fa-fw-color-orange-font-awesomei-marketing-calendar), the regional Manager of FMM will set up an alignment meeting with the Regional Manager of SAs. The regional FMMs as well as the regional managers should also be invited to this meeting. During this meeting, the team will review asks into the SA org.
-
-You will note in Allocadia in the details panel if you need SA support. [Video walk through](https://youtu.be/VYwBXmpJrDg) (you must be logged into GitLab Unfiltered to view.)
-
-## Field Marketing/Channel Marketing Engagement
-
-We know and understand the importance of working with our channel partners in region to help build pipeline, and ultimately contribute to closed won business. Jointly with their regionally aligned Channel Marketing Manager & Field Sales teams, Field Marketers should be thinking about which partners will help their sales teams build pipeline in the region and include them in their campaigns.
-
-### The Field Marketing team will work with channel partners that have successfully
-
-1. Executed at least 3 MDF campaigns in the last 12 months - achieving ROI of 10 x Pipe 2 Spend and targeted # of DRs
-1. Booked business threshold.
-    - Please revivew the internal handbook for the [required threshold of business booked](https://internal.gitlab.com/handbook/marketing/integrated-marketing/#threshold-of-booked-business).
-
-The Channel Marketing Manager is responsible for keeping track of which partners fall within this category and will support the FM campaign DRI as the link between channel partner and us to ensure a smooth campaign execution on both sides.
-
-The complete list of Marketing Channel Partners are identified in SFDC [here](https://gitlab.my.salesforce.com/00OPL0000002muz).
-
-## FMM/ESM alignment
+## FMM/ESM Alignment
 
 | Region | FMM | ESM |
 | ------ | ------ | -------------- |
@@ -1019,58 +904,7 @@ The complete list of Marketing Channel Partners are identified in SFDC [here](ht
 | EMEA DACH | Sarina Kraft | Michi Tluste (Germany)/Christian Heitzler (ALPS) |
 | EMEA Telco | Sergei Rogalin | Country Specific |
 
-## Field Marketing initiated and funded campaigns
-
-Once the partner has reached the threshold, the Channel Marketing Manager will collaborate with the Field Marketing Manager on planning and next steps.
-
-Suggested process:
-
-1. Identify region/area where there is a pipeline need
-1. Develop partner campaign objectives and set goal. Set up recurring biweekly cadence with partner, CMM, GitLab sales and FMM to keep planning and campaign action items on track
-1. Agree to campaign tactics and persona targets, develop budget request and expected outcomes in the form of Deal Registrations
-1. Ensure that you know and understand who/what each team is bringing to the campaign.
-   - If there is an invitation involved, ensure that both companies have [UTM tracking links](/handbook/marketing/utm-strategy/) to know who has driven who to the event so you all can stay aligned and ensure proper follow ups are taking place.
-
-Note: The Channel Partner Enablement team is the DRI to make sure each Partner is fully enabled prior to FMM engagement. FMMs should not be involved in any channel enablement.
-
-### Funding joint Marketing
-
-Campaigns with partners can be:
-
-- Fully funded by FMM budget
-- Funded jointly by FMM budget and Partner budget
-
-We cannot use GitLab MDF dollars to fund joint campaigns.
-
-### Sample types of activities to engage with partners
-
-- Workshops
-- Webcast / Lunch and Learn programs
-- Account Acceleration Programs such as executive roundtables
-- Direct Mail Programs
-- Surveys
-
-### Lead Management in the Channel
-
-Please refer to the [Channel Partner Joint GitLab events handbook page](/handbook/marketing/marketing-operations/campaigns-and-programs/#partner-campaign-setup) for details on how we set up our joint campaign and also lead sharing with the channel as a result of those campaings.
-
-All campaigns we are working with channel partners must flow through the outlined process as a way to ensure we are tracking the success of the campaign properly.
-
-### Useful Fields in SFDC that relate to Vartopia
-
-1. Please refer to [this handbook page](/handbook/marketing/marketing-operations/vartopia/#partner-prospect-admin) for further details.
-
-## Field Marketing with Alliance Partners
-
-## AWS
-
-## Google
-
-### Register your event with Google
-
-- If you have a joint event you are running with Google and you would like for their sales and marketing teams to help recruit attendees, you must [register your event here](https://docs.google.com/forms/d/e/1FAIpQLSfWoX35znH5PpR2LTlL7DQzCf3CoW2KkOc9egEa_FoaH6XC4A/viewform).
-
-## Field Marketing - Public Sector
+# AMER Public Sector
 
 ### Requesting support for a Public Sector event
 
