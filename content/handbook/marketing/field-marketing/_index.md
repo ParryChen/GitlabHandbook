@@ -144,61 +144,9 @@ For more information regarding confidentiality levels and compliancy, please vis
   - Give discussion points on data residency, AI regulations, and implementation
 - Using Claude to help create short fun quiz questions to be used at events. A quiz can be a great way to increase engagement, enhance learning, foster interaction, and create memorable experiences that extend well beyond the event itself. An example here of the prompt and quiz questions [here](https://docs.google.com/document/d/1oWGsV-6nIEJ4psJ3a7v62qu4ywbkHvu-gwvbfbbLcfg/edit?tab=t.8n5nqsxu4dh30)
 
-## Field Marketing Campaign Issue Templates, Epic Codes and Progression Status
+## Regional Marketing Campaign Types and Progression Status
 
-Field Marketing utilizes the below issue templates and epic codes for virtual events and other campaign tactics.
-
-## Conference (In-Person)
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference)
-
-## Conference (Virtual)
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference)
-
-## Conference (Hybrid)
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference)
-
-## Conference (Executive Meetings)
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#conference)
-
-## Content Syndication
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#content-syndication)
-
-## Direct Mail
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#direct-mail)
-
-## Executive Roundtable (In-Person, Virtual or Hybrid)
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#executive-roundtables)
-
-## Owned Event (In-Person, Virtual or Hybrid)
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#owned-event)
-
-## Sponsored Webcast
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#sponsored-webcast)
-
-## Survey
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#survey)
-
-## Vendor Arranged Meetings (In-Person, Virtual or Hybrid)
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#vendor-arranged-meetings)
-
-## Webcast
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#webcast)
-
-## Workshop (In-Person, Virtual or Hybrid)
-
-- [Progression Status](/handbook/marketing/marketing-operations/campaigns-and-programs/#workshop)
+Regional Marketing utilizes many of [these campaign types](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status) and follows the specific progression statuses listed for each campaign. The various success statuses for each campaign type are utilized during the lead list upload process.
 
 ## Event Lead Collection Should-Knows
 
@@ -215,7 +163,7 @@ Not every field event or lead are the same. There will be times when meeting/sca
 
 After Field Marketing has executed a campaign, the Field Marketing Manager is responsible for ensuring that the campaign has been fully operational to include the following:
 
-- he campaign DRI reviews and cleans up the list following the guidelines for[list imports](/handbook/marketing/marketing-operations/list-import/)
+- The campaign DRI reviews and cleans up the list following the guidelines for [list imports](/handbook/marketing/marketing-operations/list-import/)
 - SDRs should not be asked to follow up leads before they are added to Salesforce
 - If a follow-up email was to go out to all attendees and no-shows, the FMM is responsible for ensuring that emails were sent.
 - Did the campaign respondents receive the correct amount of MQL points they should have received the activity they participated in?
