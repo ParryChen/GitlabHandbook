@@ -149,6 +149,42 @@ Evaluate this issue based on the following checklist and provide recommendations
 Provide a concise summary to put in issue description upon close, include reference to any threads where research, discussion or data was referenced, create a summary table where appropriate
 ```
 
+### Manual Testing Plan Creation
+
+This prompt helps create testing plans for merge requests. Usually requires refinement to specify the testing approach:
+
+```markdown
+Create a manual testing plan for this merge request so I can run it myself.
+```
+
+Example refinement for specific scenarios:
+
+```markdown
+Create a manual testing plan using grpcurl for the new protofiles that are added.
+```
+
+### Code Review and Explanation
+
+During code reviews, use this prompt to understand changes:
+
+```markdown
+Why are the changes in file X needed? What are they doing?
+```
+
+Alternative prompt for more comprehensive analysis:
+
+```markdown
+explain what these changes are doing, why they are necessary, and what other possible alternatives to the current approach are.
+```
+
+### Documentation Updates
+
+During merge requests, check if documentation needs updating:
+
+```markdown
+Should I update any documentation anywhere?
+```
+
 ## Resources
 
 - Slack (internal): [#g_cells_infrastructure](https://gitlab.enterprise.slack.com/archives/C07URAK4J59), [#g_cells_infrastructure_standup](https://gitlab.enterprise.slack.com/archives/C07UWPM2Y0P)
