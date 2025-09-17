@@ -64,8 +64,8 @@ Exceptions to this policy will be managed in accordance with the [Information Se
 ## References
 
 - [Backups](/handbook/engineering/gitlab-com/policies/backup/)
-- [Postgresql Database Restore Validation Project](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-gprd)
-- [Postgresql Database Restore Validation Pipeline Runs](https://ops.gitlab.net/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-gprd/-/pipelines)
+- [PostgreSQL Database Restore Validation Project](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-gprd)
+- [PostgreSQL Database Restore Validation Pipeline Runs](https://ops.gitlab.net/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-gprd/-/pipelines)
 - [Gitaly snapshot verification Project](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/gitaly-snapshot-verification)
 - [Gitaly snapshot verification Project Pipeline Runs](https://ops.gitlab.net/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-prdsub/-/pipelines)
 - [Records Retention & Disposal](/handbook/security/standards/records-retention-deletion/)
