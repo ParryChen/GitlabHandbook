@@ -76,7 +76,7 @@ Establishing a complete and accurate inventory of assets is key to the success o
 
 ## Strategic Initiatives
 
-The Security Risk Team conducts periodic planning and prioritization to ensure that resources are dedicated to driving down risk. This includes facilitating risk treatment and, at times, taking ownership of control design and implementation where applicable. Please refer to the Critical and Cross-Functional Roadmap (CCFR) for significant cross-functional efforts. 
+The Security Risk Team conducts periodic planning and prioritization to ensure that resources are dedicated to driving down risk. This includes facilitating risk treatment and, at times, taking ownership of control design and implementation where applicable. Please refer to the Critical and Cross-Functional Roadmap (CCFR) for significant cross-functional efforts.
 
 ## Review and Updates
 
