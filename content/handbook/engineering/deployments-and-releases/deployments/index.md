@@ -131,7 +131,7 @@ Anyone can **halt or block a deployment to Production** by:
 
 ##### What does the `blocks deployments` flag do?
 
-When the `blocks deployments` label is active:
+When the `blocks deployments` flag is set:
 
 - **Canary deployments continue**: Deployments to staging-canary (gstg-cny) and production-canary (gprd-cny) are not blocked
 - **Migrations are not blocked**: Database migrations execute as part of canary deployments. If you would like to block migrations, please ping the Release Managers
