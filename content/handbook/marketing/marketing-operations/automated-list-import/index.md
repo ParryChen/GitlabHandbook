@@ -3,13 +3,13 @@ title: "Self-Service List Imports"
 description: "Automated process developed by Marketing Operations to facilitate self-service list imports"
 ---
 
-With the purpose of increasing efficiency through the use of automation, Marketing Operations has developed a self-service process for list imports, to be used by campaign managers when they have third party vendor lists from events/other campaigns or to update the member status on field marketing events.
+With the purpose of increasing efficiency through the use of automation, Marketing Operations has developed a self-service process for list imports, to be used by campaign managers when they have lists from events/other campaigns or to update the member status on field marketing events.
 
-The objective of this process is to reduce the SLA for list imports to a minimum, allowing leads to be followed up as soon as possible by SDR/BDR teams while minimising the busy work of the various teams involved.
+The objective of this process is to reduce the amount of time it takes to import a list, allowing leads to be followed up as soon as possible by SDR/BDR teams while minimising the busy work of the various teams involved.
 
 ### How it Works
 
-1. A google drive folder has been created for list import uploads. This folder is listening for any new CSV that is created.
+1. A [google drive folder](https://drive.google.com/drive/folders/1SvDR2KW8_vtPZjJ7WWihA1iOgSJn0_fv?usp=share_link) has been created for list import uploads. This folder is listening for any new CSV that is created.
 1. Once a CSV is created, it is processed through one of our systems and each record is individually validated to ensure data integrity. Certain corrections are applied like transforming country and state codes to country and state names, deleting white spaces, converting well known mistaken values to their correct form, etc.
 1. The process will activate the `Interesting Moments` campaign in the Marketo program so that the Interesting Moment is correctly applied.
 1. Each record is added to the Marketo program according to the program status specified in the import file.
@@ -25,7 +25,7 @@ The objective of this process is to reduce the SLA for list imports to a minimum
 
 At time of upload, a program should already exist in `Marketo` . Campaigns are to be created by the campaign owner. For a running list of program templates, go [here](/handbook/marketing/marketing-operations/campaigns-and-programs/#how-to-clone-the-marketo-program).
 
-Make sure that the campaign's `tokens` are filled in, which are found under the `My Tokens` tab in the main campaign. `Tokens` are used via `Smart Campaigns` to apply `Last Interesting Moments` to all leads whom appear in the campaign. The minimum `tokens` that should be used relate to the campaign's `Event Name`, `Event Date` and `Landing Page URL`. Without these filled out, `Last Interesting Moments` will fill in permanently `blank`. This does not mean your upload will fail or not complete. It just means in the LIM field you will see blank datapoints, for example: `Attended {{my.event name}}, which starts on {{my.event date}}. Location: {{my.event location}}` instead of `Attended Developer Conference, which starts on May 29, 2022, Location: San Francisco`.
+Make sure that the campaign's `tokens` are filled in, which are found under the `My Tokens` tab in the main campaign. `Tokens` are used via `Smart Campaigns` to apply `Last Interesting Moments` to all leads whom appear in the campaign. The minimum `tokens` that should be used relate to the campaign's `Event Name`, `Event Date` and `Landing Page URL`. Without these filled out, `Last Interesting Moments` will fill in permanently `blank`. This does not mean your upload will fail or not complete. It just means in the LIM field you will see blank datapoints, for example: `Attended {{my.event name}}, which starts on {{my.event date}}. Location: {{my.event location}}` instead of `Attended Developer Conference, which starts on May 29, 2025, Location: San Francisco`.
 
 Please note, the `Last Interesting Moments` and the `My Tokens` associated with them are separate from `Last Event Notes`. Tokens do not communicate with `Last Event Notes` and uploads from other columns in the list upload sheet. To ensure these are loaded correctly please make sure the SFDC campaign and the last event notes are filled out on your import sheet, Columns N and O. This will be explained more in the data cleaning steps below. Again, if this information is left blank it does not mean your import will fail, it will just be missing that information in the leads record.
 
@@ -93,9 +93,9 @@ Pubsec field marketers need to use `List Upload Complete - PubSec` label on eith
 
 ## Common errors
 
-1. Country or State Failed Validation: We check the country and state values against a strict picklist. Having wrong values in those fields results in Salesforce refusing to accept to sync a new lead.
+1. Country or State Failed Validation: We check the country and state values against a [strict picklist](/handbook/marketing/marketing-operations/marketo/#standardization-of-country-or-state-values). Having wrong values in those fields results in Salesforce refusing to accept to sync a new lead.
 1. Missing email, last name, company, program status or marketo program name: Those fields are all required for a successful import. Missing any of them will result in an error.
-1. Program status does not exist: The program status in the import file must match exactly the value in the Marketo Program. We strive to catch and correct errors before the import happens but edge cases will result in an error.
+1. Program status does not exist: The program status in the import file must match exactly the value in the Marketo Program. [See list here](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status). We strive to catch and correct errors before the import happens but edge cases will result in an error.
 1. Wrong value for `Opt-in`: This field only accepts TRUE/FALSE or YES/NO. Any other value will result in an error.
 1. Missing CRM Partner ID: This field is required for MDF Campaign type, and if missing, you'll be prompted with an error.
 
@@ -141,7 +141,9 @@ The following data cleanup is required for any list prior to sending it to the M
 
 - `Phone` **remove** obvious junk numbers 0000000000, 1234567890, etc
 
-- `State` should be empty unless `country` equals `United States` or `Canada`
+- `State` should be empty unless `country` equals `United States`, `Canada`. [Additional countries allow for state values](/handbook/marketing/marketing-operations/marketo/#standardization-of-country-or-state-values), but you must follow specific spellings for them, and state does not impact routing for them.
+
+1. `Washington DC` is a `State` value and is not to be split up between `City` `State`.
 
 1. **Blank fields** are better than junk data. We have enrichment tools that are designed to write to blank fields. Also we can run reports on the blank fields to find where our data gaps are.
 
@@ -160,8 +162,6 @@ The following data cleanup is required for any list prior to sending it to the M
 - Getting someone's name and/or business card from a meetup **does not** qualify as compliant.
 
 1. Remove all [embargoed country](/handbook/legal/trade-compliance/) records.
-
-1. `Washington DC` is a `State` value and is not to be split up between `City` `State`.
 
 1. `Zip Codes` contain five (5) numbers, States in US East may start with a `0`, make sure the `Zip/Postal Code` field is **plain text** and the leading `0` appears.
 
