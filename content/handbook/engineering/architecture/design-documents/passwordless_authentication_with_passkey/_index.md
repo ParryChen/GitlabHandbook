@@ -2,14 +2,14 @@
 # This is the title of your design document. Keep it short, simple, and descriptive. A
 # good title can help communicate what the design document is and should be considered
 # as part of any review.
-title: Passwordless authentication with passkey
+title: Passwordless authentication with passkeys
 status: proposed
 creation-date: "2025-06-26"
 authors: [ "@habdul-razak" ]
 coaches: [ "@bdenkovych" ]
 dris: [ "@adil.farrukh" ]
 owning-stage: "~devops::software_supply_chain_security"
-participating-stages: []
+participating-stages: "~devops::software_supply_chain_security"
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
 toc_hide: true
 ---
@@ -105,12 +105,14 @@ All phased work will be managed and tracked via this [epic](https://gitlab.com/g
 - [Phase 2](https://gitlab.com/groups/gitlab-org/-/epics/18887)
 
 **Pros:**
+
 - Leverages existing WebAuthn infrastructure and database schema, minimizing risk
 - Clear upgrade path for users with existing 2FA devices
 - POCs provide proven implementation patterns
 - Single source of auth devices simplifies user mental model
 
 **Cons:**
+
 - The webauthn_registrations serves dual purpose (2FA & passkeys), which could complicate future queries and cause performance issues
 - Requires careful data modeling to prevent authentication type confusion
 - Migrations of existing records needs careful consideration
@@ -125,7 +127,7 @@ All phased work will be managed and tracked via this [epic](https://gitlab.com/g
 - Add a `passkey_eligible` column to store a boolean for passkey eligibility
 - Add an `:authentication_mode` column to store an enumerable attribute to differenciate between passkeys (passwordless) and all other webauthn credentials (second-factor)
 
-2. Backward Compatibility
+1. Backward Compatibility
 
 - Gated behind feature flags
 - Default `authentication_mode: 'second_factor'` maintains existing 2FA behavior
@@ -384,7 +386,8 @@ Finally, when a user wants to upgrade their webauthn device to a passkey, the `W
 
 ### Instrumentation 
 
-Instrument the adoption of passkeys with the following metrics:
+Instrument the adoption of passkeys with the following suggested metrics:
+
 - Number of unique users who signed up for passkeys
 - Number of unique users who authenticate with passkeys
 - Number of unique users who upgraded to passkeys
@@ -396,7 +399,6 @@ All passkey operations logged with context as audit-events
 ### Documentation
 
 Collaborate with UX, Technical writing and Product to create an extensive documentation to education and clarify the phase released. See this [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/569727) for more details.
-
 
 ## Application Security 
 
