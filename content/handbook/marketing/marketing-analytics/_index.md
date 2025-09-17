@@ -11,21 +11,19 @@ description: >-
 - [Christine Lee, VP, Marketing Operations & Analytics](/handbook/marketing/readmes/christine-lee/)
 - [Viola Hempel, Director, Marketing Analytics](https://gitlab.com/vhempel)
 
-### Team Members & Stakeholder Alignment
+### Team Members
 
-Each functional marketing team has a designated point of contact within Marketing Analytics team member:
+Each functional marketing team has a designated point of contact with Marketing Analytics team member:
 
-| **Team Member** | **Role** | **Areas of Focus** |
+| **Team Member** | **Role** | **Area of Focus** |
 |-----------------|----------|--------------------------------|
 | [David Egan](https://gitlab.com/degan) | Sr. Manager, Marketing Analytics | Top to middle of funnel |
 | [Djordje Micovic](https://gitlab.com/dmicovic) | Sr. Manager, Marketing Analytics | Middle to bottom of funnel |
-| [Robert Kohnke](https://gitlab.com/rkohnke) | Senior Analytics Engineer | [Marketing Analytics Engineering](/handbook/marketing/marketing-analytics/marketing-analytics-engineering/), Developer Relations |
+| [Robert Kohnke](https://gitlab.com/rkohnke) | Senior Analytics Engineer | [Marketing Analytics Engineering](/handbook/marketing/marketing-analytics/marketing-analytics-engineering/) |
 | [Jerome Ahye](https://gitlab.com/jahye1) | Data Scientist | Marketing Data Science |
 | [Dennis Charukulvanich](https://gitlab.com/dennischarukulvanich) | Senior Data Analyst | Top of funnel |
-| [Ankit Kanwar](https://gitlab.com/akanwar) | Senior Data Analyst | Full-stack marketing |
+| [Ankit Kanwar](https://gitlab.com/akanwar) | Senior Data Analyst | Full Stack marketing |
 | [Luke Salmas](https://gitlab.com/lsalmas) | Senior Data Analyst | Bottom of funnel |
-
-*Note: *Shared responsibility*
 
 ## How to Work with Us
 
