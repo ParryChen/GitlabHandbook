@@ -17,8 +17,6 @@ The objective of this process is to reduce the amount of time it takes to import
 
 #### Video Explanation of list upload process
 
-[Video Explanation of list upload process](https://drive.google.com/file/d/1Wp3yYLZAPeBJs9J7wIBF3R8wFaGN0SF3/view?usp=share_link) (internal)
-
 ## How to use
 
 ### Step 1 - Before the import
