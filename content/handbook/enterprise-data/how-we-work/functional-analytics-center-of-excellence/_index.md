@@ -19,21 +19,21 @@ All functional analytics teams are welcome to participate. We regularly see enga
 
 * [Product Data Insights](/handbook/product/groups/product-analysis/)
 * [Marketing Analytics](/handbook/marketing/strategy-performance/)
-* [HVS-FO Analytics](/handbook/sales/high-velocity-sales-fo-team/hvs_fo_data_ops/)          
+* [HVS-FO Analytics](/handbook/sales/high-velocity-sales-fo-team/hvs_fo_data_ops/)
 * [Sales Analytics](/handbook/sales/field-operations/sales-strategy/)
 * [People Analytics](/handbook/people-group/people-ops-tech-analytics/people-analytics/)
 * [Enterprise Data Team](/handbook/enterprise-data/)
 
 ## Objectives of the FACE
 
-* **Efficiency**: it is not uncommon for our teams to be asked similar questions (eg how are trials converting) but it is inefficient and duplicative for each team to tackle these questions on our own.
+* **Efficiency**: it is not uncommon for our teams to be asked similar questions (e.g. how are trials converting) but it is inefficient and duplicative for each team to tackle these questions on our own.
 * **Alignment**: in cases where we are tackling similar questions, we need alignment of the assumptions and methodology we are using to answer those questions. The FACE ensures we all deliver cohesive data stories.
 * **Knowledge Share**: this forum will give us a formal venue to learn from one another as opposed waiting for organic moments of knowledge sharing.
 
 ## Outputs of the FACE
 
 * **Cadence**: our teams will meet at least once every month if not more. We will knowledge share, align on joint quarterly projects, and develop/prioritize joint asks we have of the enterprise data team. We will also have fun #StaySpoke.
-* **Consolidated asks to enterprise data team**: we have an opportunity to streamline, consolidate, and prioritize our asks to the enterprise data team. We also partner with the enterprise data team on data program-level evaluations and decisions (eg BI tooling).
+* **Consolidated asks to enterprise data team**: we have an opportunity to streamline, consolidate, and prioritize our asks to the enterprise data team. We also partner with the enterprise data team on data program-level evaluations and decisions (e.g. BI tooling).
 * **Subject Matter Expert Lookup**: we will develop a documented list of people and their associated areas of expertise. SME's will also be able to document their source of truth resources (eg snippets, dashboards, reports).
 * **Quarterly Projects**: we will propose and pick cross-functional projects for us to work on quarterly. This will make us all more efficient by assigning 1 DRI with 2 or more code reviewers.
 * **Peer Review + Assumptions Approval**: as a part of the quarterly projects, we will establish a code peer review and assumptions approval process that will ensure we will all be enthusiastic adopters of the ultimate output.
