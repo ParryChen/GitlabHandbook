@@ -50,7 +50,7 @@ We need to determine the optimal backup strategy for our Topology Service Spanne
 
 Google Cloud's official documentation warns that extending Spanner's point-in-time recovery retention beyond the default one-hour period may impact performance. However, our internal load testing contradicts this concern for our specific use case. When we tested our exact database configuration at production-equivalent scale, extending the retention period from 1 hour to 36 hours produced no detectable impact on either performance metrics or CPU utilization.
 
-Load testing was conducted in [Issue #474](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/474) to evaluate PITR impact:
+Load testing was conducted in [Issue #474](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/474) to evaluate PITR impact.
 
 ### Backup Recovery Testing
 
@@ -71,7 +71,7 @@ Testing details in [Issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/c
 
 Based on testing and analysis documented in [Spanner Failure Scenarios and Backup Protection](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/301#note_2691882252)
 
-| Failure Scenario | Description | Multi-Region Config | Full Backup | PITR | Best Solution | RPO | RTO |
+| Failure Scenario | Description | Multi-Region Config | Full/Incremental Backup | Point-in-Time Recovery (PITR) | Best Solution | RPO | RTO |
 |-----------------|-------------|-------------------|-------------|------|---------------|-----|-----|
 | **Logical Corruption (<1.5 days)** | Application bug corrupts data within PITR window | ❌ Unprotected | ✅ Protected | ✅ **Protected** | **PITR** - Restore to exact moment before corruption | < 1 minute | ~Hours |
 | **Failed Migration** | Schema migration fails and corrupts data | ❌ Unprotected | ✅ **Protected** | ✅ **Protected** | **PITR** - Immediate rollback capability | < 1 minute | ~Hours |
@@ -80,8 +80,6 @@ Based on testing and analysis documented in [Spanner Failure Scenarios and Backu
 | **Accidental Database Deletion** | Admin accidentally deletes entire database | ❌ Unprotected | ✅ **Protected** | ❌ Unprotected | **Full Backup** - Deletion protection in place | 24 hours | ~Hours |
 | **Regional Failure** | Entire region becomes unavailable | ✅ **Protected** | ❌ Unprotected | ❌ Unprotected | **Multi-Region Config** - Automatic failover | < 1 minute | < 1 minute  |
 | **Multi-Region Disaster** | Natural disaster affects multiple regions | ✅ **Protected** | ❌ Unprotected | ❌ Unprotected | **Multi-Region Config** - Geographic redundancy | < 1 minute | ~Hours if both writer regions fail otherwise < 1 minute |
-
-
 
 ## Storage Cost Analysis
 
@@ -108,8 +106,8 @@ Conservative estimates assume **75.96 GB** database size (2x current projections
 | **Multi-region base storage** | 75.96 GB | $89.20 | $1,070.40 | 4 read-write + 3 read-only replicas |
 | **36-hour PITR overhead** | ~7.6 GB (+10%) | $8.92 | $107.04 | MVCC versions for 6.48M changes |
 | **Backup Strategy Options:** | | | | |
-| Option A: Daily full (90-day) | 6,836.4 GB | $2,050.92 | $24,611.04 | 90× base storage |
-| Option B: Incremental (90-day) | 1,230.6 GB | $369.18 | $4,430.16 | 8 fulls + 82 incrementals @ 10% |
+| Option A: Daily full schedule (90-day) | 6,836.4 GB | $2,050.92 | $24,611.04 | 90× base storage |
+| Option B: Incremental schedule (90-day) | 1,230.6 GB | $369.18 | $4,430.16 | 8 fulls + 82 incrementals @ 10% |
 | **Total with Option A** | - | **$2,149.04** | **$25,788.48** | Full backup strategy |
 | **Total with Option B** | - | **$467.30** | **$5,607.60** | **Incremental strategy (78% savings)** |
 
@@ -125,23 +123,23 @@ Conservative estimates assume **75.96 GB** database size (2x current projections
 
 1. **PITR Performance Impact**: Testing showed no significant performance degradation with 36-hour PITR compared to the 1-hour baseline based on an approximation of our database size
 2. **Backup Storage**: According to [Cloud Spanner documentation](https://cloud.google.com/spanner/docs/backup#key-features), backups are automatically replicated across all configured regions
-3. **Recovery Time**: Restoration of small databases takes approximately 20+ minutes. More thorough testing to happen in [issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/483)
+3. **Recovery Time**: Database restoration takes approximately 20-30 minutes, plus ~1 hour for redeployment, totaling ~2 hours RTO (conservative estimate). More thorough testing planned in [issue #483](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/483)
 4. **Version Retention**: PITR maintains multiple versions using Multi-Version Concurrency Control (MVCC) with minimal overhead at our scale
 
 ## Decision
 
 We will implement the following backup strategy for the Cloud Spanner Topology Service:
 
-1. **Configure production as multi-region** as per the [existing ADR](015_spanner_multiregional.md) covers for regional failures without intervention and multi regional failures in combination with backups
-2. **Enable Point-in-Time Recovery for 36 hours** to provide immediate recovery capabilities for recent issues and protection from most identified failure scenarios that aren't covered by being multi region. Longer retention period provide minimal benefit with increased risk around performance impact. Data corruption is likely to cause issues that will be discovered immediately and the 36 hour window provides buffer for discovery and response window
-3. **Implement daily incremental backups with 90-day retention** matches our current backup policies, doesn't incur significant cost and protects from possible threat of un-noticed data corruption over a long period
+1. **Configure production as multi-region** as per the [existing ADR](015_spanner_multiregional.md) to handle regional failures automatically and multi-regional failures in combination with backups
+2. **Enable Point-in-Time Recovery for 36 hours** to provide immediate recovery capabilities for recent issues and protection from most identified failure scenarios that aren't covered by being multi region. Data corruption is likely to cause issues that will be discovered immediately and the 36 hour window provides buffer for discovery and response window
+3. **Implement daily incremental backup schedule with 90-day retention** to leverage Spanner's automatic full backup management (creates full backups as needed, then up to 13 incrementals per chain) while matching our current backup policies and protecting against long-term unnoticed data corruption
 
 ### Rationale
 
 1. **Comprehensive Coverage**: This strategy provides protection against all identified failure scenarios
-2. **Performance Validated**: Load testing confirms 36-hour PITR has no significant performance impact at our scale
+2. **Performance Validated**: Load testing confirms 36-hour PITR has no significant performance impact at our scale. Longer PITR retention period provides minimal benefit with increased risk around performance.
 3. **Alignment with Standards**: Meets or exceeds GitLab's existing [PostgreSQL backup policies](../../../../gitlab-com/policies/backup/)
-4. **Cost-Effective**: Balances storage costs with recovery capabilities
+4. **Cost-Effective**: Balances storage costs with recovery capabilities. Longer PITR retention period provides minimal benefit with increased storage cost.
 5. **Operational Flexibility**: Daily backups provide recovery options beyond PITR window
 
 ### Implementation Details
@@ -154,7 +152,7 @@ We will implement the following backup strategy for the Cloud Spanner Topology S
 
 **Backup Schedule:**
 
-- Incremental Backups: Daily at 02:00 UTC
+- Incremental Backups: Daily at 02:00 UTC (Full Backups Automatically created by Spanner as needed)
 - Retention: 90 days
 - Location: Multi-region replication (automatic)
 
@@ -172,16 +170,16 @@ We will implement the following backup strategy for the Cloud Spanner Topology S
 2. **Validated Performance**: Load testing proved 36-hour PITR adds negligible latency (<0.25ms) at our scale
 3. **Geographic Redundancy**: Multi-region configuration provides continental-level disaster protection with automatic failover
 4. **Flexible Recovery Options**: 36-hour PITR for precise recent recovery, 90-day backups for older incidents
-5. **Compliance Ready**: Meets enterprise DR requirements with <1 minute RTO/RPO for regional failures. Multi regional failures where both writer regions are affected would require a restore and RTO would be much higher.
+5. **Compliance Ready**: Meets enterprise DR requirements with <1 minute RTO/RPO for regional failures, ~2 hours RTO for backup restoration scenarios (including redeployment time)
 6. **Operational Efficiency**: Fully managed service eliminates backup maintenance overhead (saves ~0.5 FTE)
 
 ### Negative Consequences
 
 1. **Regional Change Limitation**: Cannot change instance regional configuration while backups exist
 2. **Performance Implications**: Possible long term performance implications of having longer PITR than default
-3. **Recovery Point Objective**: For data corruption outside of the 36 hour window our recover point is limited to 24 hour increments. This may make it more difficult to recover in certain situations
+3. **Recovery Point Objective**: For data corruption discovered after 36 hours, recovery point is limited to backup intervals (up to 24 hours of data loss)
 4. **Storage Costs**: Maintaining 90 days of daily backups incurs additional storage expenses
-5. **Recovery Time for Full Restores**: Full database restoration takes 20+ minutes minimum, no point in time recovery capabilities on full backups
+5. **Recovery Time for Backup Restores**: Database restoration from backups takes 20-30 minutes, plus ~1 hour for redeployment (~2 hours total conservative estimate), with no point-in-time recovery capabilities on restored backups
 
 ### Mitigations
 
