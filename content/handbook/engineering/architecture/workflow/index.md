@@ -108,6 +108,7 @@ benefit (guidance, coaching, visibility) ratio.
    multiple milestones, you may want to involve a [Coach Engineer](#the-coach-engineer):
    usually a Principal+ Engineer who will support you throughout process of
    describing a technical vision in your design document.
+1. For security-sensitive components, include a preliminary threat model in your design document. This should identify key security boundaries, potential attack vectors, security assumptions, and mitigation strategies. Consult existing [threat models examples](https://gitlab.com/gitlab-com/gl-security/product-security/appsec/threat-models/-/tree/master) for guidance..
 1. Work with the stakeholders and [domain experts](#domain-experts) to get your
    design reviewed and commented on. Design docs don't need to be comprehesive
    nor complete on the first iteration. They can be refined and enriched with
@@ -187,6 +188,7 @@ Experts:
    quality of work done in their area of interest
 1. Help to plan and draft necessary architectural and conceptual changes that
    will become a leverage in their area of interest
+1. [Application Security](/handbook/security/product-security/application-security/#contacting-us) can provide guidance and review for threat models when security-sensitive components are involved.
 
 A Domain Expert is an engineer, usually an individual contributor, who knows
 most about specific aspects of the codebase and a domain in the area of
@@ -213,6 +215,7 @@ A design doc is usually divided into multiple sections:
 1. Current state pointer
 1. Fundamental design areas
 1. Key design decisions
+1. Threat model
 1. Implementation details
 1. Closing summary and references
 
