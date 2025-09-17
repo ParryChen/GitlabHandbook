@@ -2,7 +2,7 @@
 title: "Google Tag Manager"
 ---
 
-Google Tag Manager (GTM) is a web tagging management tool that configures web tracking rules and sends data to various analytics and advertisement platforms such as [Google Analytics 4](/handbook/marketing/strategy-performance/google-analytics-4/), Google Ads, and LinkedIn Ads.
+Google Tag Manager (GTM) is a web tagging management tool that configures web tracking rules and sends data to various analytics and advertisement platforms such as [Google Analytics 4](/handbook/marketing/marketing-analytics/google-analytics-4/), Google Ads, and LinkedIn Ads.
 
 The [GTM code snippets](https://docs.google.com/document/d/1fPu19k55Xjeoz5PWziBrIoYTbbHT9saPLunzG6RzD04/edit?tab=t.0#heading=h.9yoza8raahpo) are deployed across GitLab's main subdomains including:
 

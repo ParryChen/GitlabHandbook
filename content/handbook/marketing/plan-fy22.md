@@ -95,7 +95,7 @@ On a monthly cadence, the **Marketing Key Review** will be used as the venue for
 
 <!-- DO NOT CHANGE ANCHOR -->
 
-All FY22 Marketing budgets are loaded into Allocadia. Please refer to the [Allocadia handbook page](/handbook/marketing/strategy-performance/allocadia/) for more details on the tool.
+All FY22 Marketing budgets are loaded into Allocadia. Please refer to the [Allocadia handbook page](/handbook/marketing/marketing-analytics/allocadia/) for more details on the tool.
 
 ### Glossary of terminology {#glossary}
 
