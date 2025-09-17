@@ -134,7 +134,7 @@ When the `blocks deployments` label is active:
 - **Canary deployments continue**: Deployments to staging-canary (gstg-cny) and production-canary (gprd-cny) are not blocked
 - **Migrations continue in canary stages**: Database migrations execute as part of canary deployments to maintain code-migration compatibility validation
 - **Main environment promotions are blocked**: Promotions to staging (gstg) and production (gprd) are prevented
-- **Post-deploy migrations are blocked**: Manual post-deploy migration pipelines will not execute
+- **Post-deploy migrations are blocked**: The post-deployment migration pipeline is blocked
 
 This design ensures continuous validation of code changes and migrations while creating deploy pressure only for main environment promotions.
 
