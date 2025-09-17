@@ -74,21 +74,9 @@ Establishing a complete and accurate inventory of assets is key to the success o
 |[Ryan Lawson](https://gitlab.com/rlawson1)|[Senior Security Risk Engineer](/job-families/security/security-assurance-job-family/#security-risk-1)|
 |[Kyle Smith](https://gitlab.com/kylesmith2)|[Staff Security Risk Engineer](/job-families/security/security-assurance-job-family/#security-risk-2)|
 
-## Success Metrics
+## Strategic Initiatives
 
-| **Key Metric** | **Why It Matters** | **How it's Calculated** | **Target Thresholds** | **Measurement Frequency** | **Reporting Mechanism** | **Additional Notes** |
-| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|Top 5 Risk Reduction over Time| The Top 5 risks represent the top 5 security risks to GitLab the company. These risks need to be reduced and managed effectively to reduce the likelihood of a significant security incident | Risk scores are calculated based on impact and likelihood. | Risks are considered in tolerance with a risk score of 10 or below. | Quarterly | [Tableau Dashboard (internal only)](https://10az.online.tableau.com/#/site/gitlab/views/Top5RiskReductionOverTime/Top5RiskReductionoverTimeDashboard)| n/a|
-| Third Party Risk Management Capacity | An indicator of third party risk, third party risk assessments proactively identify potential vendor security risks as part of onboarding or contracting, enabling business owners to make risk based decisions throughout the vendor lifecycle. | Count of total number security assessments completed QoQ  | Less than 70 per quarter. | Quarterly | [TPRM Metrics Sheet (internal only)](https://docs.google.com/spreadsheets/d/1g0G3YrPQXs0H2dGRUrtSVh97bTqjkslzNIzHdq2B8_M/edit?gid=1591436469#gid=1591436469) | Will be added back into Tableau in FY26Q2 |
-
-## FY26 Strategic Initiatives
-
-| # | Objective | Key Deliverables | Timeline |
-|:-:| :-------- | :--------------- | :------: |
-| 1 | Enhance our Acceptable Use Policy Program | - Block unnecessary or insecure integrations <br> - Define processes for new integrations <br> - Restrict privileges to install integrations without security and privacy reviews | Ongoing, FY26-27 |
-| 2 | Consolidate Security Division Issues/Recommendations | - Inventory of all sources of recommendations from the Security Division <br>- Centralized view of all issues/recs. across Security Division<br>- Standardization across issues/recs. with documentation standards<br>- Scalable management of issues/recs. to improve adoption | In progress<br>Target Comp.: Q3 |
-| 3 | Corporate and Product Disaster Recovery Planning and Governance | - Collaborate with Business Teams to plan and govern the execution of BC/DR control activities to fulfill external certification requirements <br> - Perform RTO/RPO analysis for critical vendor systems, escalate gaps/discrepancies compared to RTO/RPO recommendations, and draft a resolution plan | In progress; Target completion: Q2-end |
-| 4 | Update Security Assurance KPIs | Develop a comprehensive Security Assurance metrics dashboard to monitor, measure, and validate that all security process success criteria are being effectively tracked and achieved | In progress; Target completion: Q2 |
+The Security Risk Team conducts periodic planning and prioritization to ensure that resources are dedicated to driving down risk. This includes facilitating risk treatment and, at times, taking ownership of control design and implementation where applicable. Please refer to the Critical and Cross-Functional Roadmap (CCFR) for significant cross-functional efforts. 
 
 ## Review and Updates
 
