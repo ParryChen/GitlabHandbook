@@ -115,6 +115,8 @@ Example of the Staging environment rollback pipeline:
 
 ### Deployment blockers
 
+#### Blocking deployments with an incident
+
 Anyone can **halt or block a deployment to Production** by:
 
 1. [Declaring](https://gitlab.com/gitlab-com/runbooks/docs/incident-io-onboard/incident-management.md#how-to-raise-an-incident) an [incident](/handbook/engineering/infrastructure/incident-management/#reporting-an-incident):
