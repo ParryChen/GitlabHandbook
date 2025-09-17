@@ -138,6 +138,8 @@ When the `blocks deployments` label is active:
 
 This design ensures continuous validation of code changes and migrations while creating deploy pressure only for main environment promotions.
 
+#### Blocking deployments during change lock periods
+
 In addition, automated deployments to **any production environment** (including [canary]), are
 halted during the change lock period. Currently, the change lock period is between every **Friday 23:00 UTC and Monday 06:00 UTC** as well as during any [scheduled Production Change periods](/handbook/engineering/infrastructure-platforms/change-management/#production-change-lock-pcl).
 
