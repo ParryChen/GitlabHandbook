@@ -731,17 +731,17 @@ Both Field Marketing and Corporate Events utilize the same login found in the Ma
 
 1. Make a copy of the GitLab branded [Google Form](https://docs.google.com/forms/d/1zLqYmfC-yfFQagTri4QIOkExu8Z2IN80s-R7tGJB4E4/edit). *Ensure you are logged into your GitLab Google account in order to access the form.*
 1. Proceed to fill in all required information including:
-    - Event title
-    - Event description (optional)
+     - Event title
+     - Event description (optional)
 1. Proceed to fill in all required information you'd like to collect from participants. If you are using the QR code for lead collecting purposes, please include the following fields (remember to make all fields mandatory):
-    - First Name
-    - Last Name
-    - Email Address
-    - Phone Number (optional)
-    - Title
-    - Company
-    - Country
-    - State/Province for US and Canada only (if you are not located in the US or Canada, please respond with n/a)
+     - First Name
+     - Last Name
+     - Email Address
+     - Phone Number (optional)
+     - Title
+     - Company
+     - Country
+     - State/Province for US and Canada only (if you are not located in the US or Canada, please respond with n/a)
 1. If you are collecting addresses for a swag or raffle send, please make sure to add the following verbiage to your form - `By giving us your address, you are giving us permission to mail items to your home or office. We will not use this data for any other purposes.`
 1. Integrate your Google Form with your planning spreadsheet
     - With an established Planning Spreadsheet for your event (preferred method)
@@ -760,8 +760,8 @@ Both Field Marketing and Corporate Events utilize the same login found in the Ma
       - Now the newly created spreadsheet will be linked to your Google form
 1. Create your QR Code and link your Google Form
     - Navigate to the [QR Code Generator (HoverCode)](https://hovercode.com/) website and log in using the password found in the Marketing 1Password Vault
-    - Inesrt URL in the `Link` or upload file in the `PDF` destination
-1. Create your QR code 
+    - Insert URL in the `Link` or upload file in the `PDF` destination
+1. Create your QR code
     - There is already a pre-made GitLab branded template to use. If you need to create a different one, use the following design specs:
     - **Frame:** If adding a frame, enter `#171321` ([Charcoal](https://design.gitlab.com/brand-design/color/#primary-color-palette)) for the frame color.
       - This color ensures proper contrast (other brand approved colors can be used, but no need to get fancy with gradients or anything)
@@ -773,9 +773,9 @@ Both Field Marketing and Corporate Events utilize the same login found in the Ma
     - **NOTE:** Keep the design/shape of the QR code within the brand aesthetic (no odd or unorganized shapes).
     - **NOTE:** When placing the QR code into your collateral, the [design team](/handbook/marketing/brand-and-product-marketing/design/) advises that it should be no smaller than 1" x 1" for efficient scanning.
     - ![QR code styling](/images/marketing/events/qr-code-handbook.jpg)
-1. Use Tag & Organize Section to add Display Names and Tags to keep organized. 
+1. Use Tag & Organize Section to add Display Names and Tags to keep organized.
     - Use Display Name to be able to easily search QR codes
-    - You can also add UTMs to track QR code usage through our reporting (see [UTM Generator](https://handbook.gitlab.com/handbook/marketing/utm-strategy/#how-to-create-utms))
+    - You can also add UTMs to track QR code usage through our reporting (see [UTM Generator]/handbook/marketing/utm-strategy/#how-to-create-utms))
 1. Generate and Download QR code
 1. Test QR Code personally and send to at least 1 teammate to confirm the QR Code is live and analytics are being collected in the Hovercode Dashboard.
 1. To delete the QR Code when the event has concluded or the QR code is no longer in use, navigate to the QR code and click `edit`. Scroll to the bottom and select the `Delete this QR code` text and confirm deletion.
