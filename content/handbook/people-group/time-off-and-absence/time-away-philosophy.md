@@ -204,7 +204,7 @@ Google Calendar Sync: Time away entries flow into Time Off by Deel and sync with
 - **Monthly PTO Reminders**: Optional subscription to monthly prompts encouraging you to plan time off.
   - Sent on the first working day of each month.
   - To manage subscription: Go to Time Off by Deel app in Slack → Home tab → Notifications dropdown → Subscribe/Unsubscribe.
-- **Note**: Time Off by Deel syncs with Workday, Slack, and Time Off by Deel but it **does not** sync with GitLab.com. For absences over 48 hours, update your GitLab.com status with your out of office dates by clicking on your profile picture and selecting "Edit Status" (e.g., 'OOO Back on 2025-04-28'). This status is publicly accessible and helps you get skipped by [reviewer roulette](https://docs.gitlab.com/development/code_review/#reviewer-roulette).
+- **Note**: Time Off by Deel syncs with Workday, Slack, and Google Calendar but it **does not** sync with GitLab.com. For absences over 48 hours, update your GitLab.com status with your out of office dates by clicking on your profile picture and selecting "Edit Status" (e.g., 'OOO Back on 2025-04-28'). This status is publicly accessible and helps you get skipped by [reviewer roulette](https://docs.gitlab.com/development/code_review/#reviewer-roulette).
 
 </details>
 
