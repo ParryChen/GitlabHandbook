@@ -1,5 +1,5 @@
 ---
-title: "Create:Code Review AI prompts "
+title: "Create:Code Review AI prompts"
 description: Common prompts we can use with Duo Chat to be more efficient
 ---
 
