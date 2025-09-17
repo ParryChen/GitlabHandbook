@@ -42,26 +42,15 @@ We need to determine the optimal backup strategy for our Topology Service Spanne
 - Maintains compliance with GitLab's disaster recovery requirements. [GitLab.com current state](../../../../gitlab-com/policies/backup/), [Gitlab.com targets](../../disaster_recovery/), [Cells targets](../infrastructure/disaster_recovery/)
 - Minimizes performance impact on production workloads
 - Balances backup persistence with operational flexibility
+- Has restore validation performed on a regular basis
 
 ## Testing Methodology
 
 ### Performance Impact Testing
 
+Google Cloud's official documentation warns that extending Spanner's point-in-time recovery retention beyond the default one-hour period may impact performance. However, our internal load testing contradicts this concern for our specific use case. When we tested our exact database configuration at production-equivalent scale, extending the retention period from 1 hour to 36 hours produced no detectable impact on either performance metrics or CPU utilization.
+
 Load testing was conducted in [Issue #474](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/474) to evaluate PITR impact:
-
-**Test Infrastructure:**
-
-- Instance Configuration: [custom-nam3-topology-service-prod-v1](https://gitlab.com/gitlab-com/gl-infra/cells/topology-service-deployer/-/blob/c8a319da14665d0c293c69ffa3aee207e76ae557/terraform/prod/instance_config.tf#L3)] (multi-region)
-- Database Size: ~152 million rows preloaded
-- Background Load: 50 inserts/second sustained
-- Test Tool: [quickperf](https://github.com/googleapis/java-spanner-jdbc/tree/main/samples/quickperf)
-
-**Test Scenarios:**
-
-1. Baseline with 1-hour PITR (minimum allowed)
-2. Extended 36-hour PITR configuration
-3. Various node configurations (1, 3, and 5 nodes)
-4. Read loads up to 46,920 QPS which mirrors our worst case scenario of requests based on all routing requests hitting topology service
 
 ### Backup Recovery Testing
 
@@ -76,27 +65,23 @@ Testing performed in [project spanner_backups](https://gitlab.com/daveyleach/spa
 
 ### Performance Impact Analysis
 
-| PITR Configuration | Test Load | p50 (ms) | p95 (ms) | p99.95 (ms) | Peak Spanner CPU | Notes |
-|-------------------|-----------|----------|----------|-------------|----------|-------|
-| 1 hour (baseline) | 9 hosts x 16 threads | 4.01 | 8.02 | 33.57 | 31.8% | 5 nodes, 50 inserts/sec background |
-| 36 hours | 9 hosts x 16 threads | 3.72 | 7.62 | 30.13 | 34.11% | 5 nodes, 50 inserts/sec background |
-| **Difference** | - | **-0.29** | **-0.4** | **-3.44** |  | **No significant impact** |
-
-More testing details in [Issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/474)
+Testing details in [Issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/474)
 
 ### Failure Scenario Coverage Analysis
 
-Based on testing and analysis documented in [Issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/301):
+Based on testing and analysis documented in [Spanner Failure Scenarios and Backup Protection](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/301#note_2691882252)
 
-| Failure Scenario | Description | Multi-Region Config | Full Backup | PITR | Best Solution |
-|-----------------|-------------|-------------------|-------------|------|---------------|
-| **Logical Corruption (<1.5 days)** | Application bug corrupts data within PITR window | ❌ Unprotected | ✅ Protected | ✅ **Protected** | **PITR** - Restore to exact moment before corruption |
-| **Failed Migration** | Schema migration fails and corrupts data | ❌ Unprotected | ✅ **Protected** | ✅ **Protected** | **PITR** - Immediate rollback capability |
-| **Accidental Table Drop** | Production table dropped by mistake | ❌ Unprotected | ✅ Protected | ⚠️ Partially Protected (within PITR window) | **Full Backup** - Recreate table with original data |
-| **Logical Corruption (>1.5 days)** | Data corruption discovered after PITR expires | ❌ Unprotected | ✅ **Protected** | ❌ Unprotected | **Full Backup** - Longer retention period |
-| **Accidental Database Deletion** | Admin accidentally deletes entire database | ❌ Unprotected | ✅ **Protected** | ❌ Unprotected | **Full Backup** - Deletion protection in place |
-| **Regional Failure** | Entire region becomes unavailable | ✅ **Protected** | ❌ Unprotected | ❌ Unprotected | **Multi-Region Config** - Automatic failover |
-| **Multi-Region Disaster** | Natural disaster affects multiple regions | ✅ **Protected** | ❌ Unprotected | ❌ Unprotected | **Multi-Region Config** - Geographic redundancy |
+| Failure Scenario | Description | Multi-Region Config | Full Backup | PITR | Best Solution | RPO | RTO |
+|-----------------|-------------|-------------------|-------------|------|---------------|-----|-----|
+| **Logical Corruption (<1.5 days)** | Application bug corrupts data within PITR window | ❌ Unprotected | ✅ Protected | ✅ **Protected** | **PITR** - Restore to exact moment before corruption | < 1 minute | ~Hours |
+| **Failed Migration** | Schema migration fails and corrupts data | ❌ Unprotected | ✅ **Protected** | ✅ **Protected** | **PITR** - Immediate rollback capability | < 1 minute | ~Hours |
+| **Accidental Table Drop** | Production table dropped by mistake | ❌ Unprotected | ✅ Protected | ⚠️ Partially Protected (within PITR window) | **Full Backup** - Recreate table with original data | 24 hours | ~Hours |
+| **Logical Corruption (>1.5 days)** | Data corruption discovered after PITR expires | ❌ Unprotected | ✅ **Protected** | ❌ Unprotected | **Full Backup** - Longer retention period | 24 hours | ~Hours |
+| **Accidental Database Deletion** | Admin accidentally deletes entire database | ❌ Unprotected | ✅ **Protected** | ❌ Unprotected | **Full Backup** - Deletion protection in place | 24 hours | ~Hours |
+| **Regional Failure** | Entire region becomes unavailable | ✅ **Protected** | ❌ Unprotected | ❌ Unprotected | **Multi-Region Config** - Automatic failover | < 1 minute | < 1 minute  |
+| **Multi-Region Disaster** | Natural disaster affects multiple regions | ✅ **Protected** | ❌ Unprotected | ❌ Unprotected | **Multi-Region Config** - Geographic redundancy | < 1 minute | ~Hours if both writer regions fail otherwise < 1 minute |
+
+
 
 ## Storage Cost Analysis
 
@@ -140,7 +125,7 @@ Conservative estimates assume **75.96 GB** database size (2x current projections
 
 1. **PITR Performance Impact**: Testing showed no significant performance degradation with 36-hour PITR compared to the 1-hour baseline based on an approximation of our database size
 2. **Backup Storage**: According to [Cloud Spanner documentation](https://cloud.google.com/spanner/docs/backup#key-features), backups are automatically replicated across all configured regions
-3. **Recovery Time**: Restoration of small databases takes approximately 20+ minutes
+3. **Recovery Time**: Restoration of small databases takes approximately 20+ minutes. More thorough testing to happen in [issue](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/483)
 4. **Version Retention**: PITR maintains multiple versions using Multi-Version Concurrency Control (MVCC) with minimal overhead at our scale
 
 ## Decision
@@ -187,7 +172,7 @@ We will implement the following backup strategy for the Cloud Spanner Topology S
 2. **Validated Performance**: Load testing proved 36-hour PITR adds negligible latency (<0.25ms) at our scale
 3. **Geographic Redundancy**: Multi-region configuration provides continental-level disaster protection with automatic failover
 4. **Flexible Recovery Options**: 36-hour PITR for precise recent recovery, 90-day backups for older incidents
-5. **Compliance Ready**: Meets enterprise DR requirements with <1 minute RTO/RPO for regional failures
+5. **Compliance Ready**: Meets enterprise DR requirements with <1 minute RTO/RPO for regional failures. Multi regional failures where both writer regions are affected would require a restore and RTO would be much higher.
 6. **Operational Efficiency**: Fully managed service eliminates backup maintenance overhead (saves ~0.5 FTE)
 
 ### Negative Consequences

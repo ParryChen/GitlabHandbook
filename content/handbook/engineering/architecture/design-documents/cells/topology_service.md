@@ -943,6 +943,20 @@ The state is stored in Cloud Spanner, configured as [multi-regional](./decisions
 
 ### Backup Strategy
 
+#### Cloud Spanner Databases
+
+| Area                | Details                                                                                                           |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Backup frequency    | Daily incremental backups with 90-day retention                                                                   |
+| Storage             | Resides in the same instance as their source database and are replicated in the same geographic locations         |
+| Encryption          | Backup data is encrypted in transit and at rest                                                                   |
+| Retention           | 90 days for incremental backups, 36 hours for Point-in-Time Recovery (PITR)                                       |
+| Loss prevention     | Multi-region configuration with automatic failover and geographic redundancy                                      |
+| Location/redundancy | [Multi-region redundancy](./decisions/015_spanner_multiregional/) across 5 total regions (2xWriter)               |
+| Monitoring          | [WIP](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/471)                 |
+| Restore validation  | [WIP](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/483)                 |
+
+
 ### Point-in-Time Recovery (PITR)
 
 - **Retention period**: 36 hours - [chosen to balance performance and recoverability](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/301)
@@ -961,7 +975,7 @@ The state is stored in Cloud Spanner, configured as [multi-regional](./decisions
 
 We implement several layers of protection beyond backups:
 
-1. **Database deletion protection** [is enabled to prevent accidental database removal](https://cloud.google.com/spanner/docs/prevent-database-deletion#enable)
+1. [**Database deletion protection**](https://cloud.google.com/spanner/docs/prevent-database-deletion#enable) is enabled to prevent accidental database removal. [Configuration example](https://gitlab.com/gitlab-com/gl-infra/cells/topology-service-deployer/-/blob/5e027f859173ae0f769164f4bd6d33fed09863a3/terraform/prod/main.tf#L27)
 2. **Multi-regional configuration** provides automatic failover for regional outages
 3. **Application-level protections** [spanner.databaseUser is used as it has no access to drop a database or modify backups](https://cloud.google.com/spanner/docs/iam#spanner.databaseUser)
 
