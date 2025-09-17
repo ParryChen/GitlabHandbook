@@ -129,7 +129,7 @@ Anyone can **halt or block a deployment to Production** by:
 
 3. Alert the Release Managers in the [#releases](https://gitlab.slack.com/archives/C0XM5UU6B) channel.
 
-#### Migration Execution During Deployment Blocks
+##### What does the `blocks deployments` flag do?
 
 When the `blocks deployments` label is active:
 
