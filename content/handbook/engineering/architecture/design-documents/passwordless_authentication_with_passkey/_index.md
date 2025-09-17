@@ -48,8 +48,7 @@ toc_hide: true
 
 This document proposes implementing [FIDO2/WebAuthn](https://fidoalliance.org/fido2/) compliant [passkey](https://developers.google.com/identity/passkeys) support to enable [passwordless authentication](https://auth0.com/docs/authenticate/passwordless) and be a [two-factor authentication](https://docs.gitlab.com/user/profile/account/two_factor_authentication/) alternative in GitLab. Passkeys provide a more secure and user-friendly replacement to username & passwords, by leveraging [cryptographic keys](https://en.wikipedia.org/wiki/Public-key_cryptography) stored on user [authenticators](https://www.w3.org/TR/webauthn-2/#authenticator).
 
-The implementation extends our existing WebAuthn infrastructure, maintaining full backward compatibility with current 2FA implementations while enabling users to authenticate without passwords using [platform](https://www.w3.org/TR/webauthn-2/#platform-authenticators) (Touch ID, Windows Hello), [roaming](https://www.w3.org/TR/webauthn-2/#roaming-authenticators) (YubiKeys, phones), or [virtual](https://developers.google.com/identity/passkeys/supported-environments#virtual-authenticators) authenticators (password managers).
-
+The implementation extends our existing WebAuthn infrastructure, maintaining full backward compatibility with current 2FA implementations while enabling users to authenticate without passwords using [platform](https://www.w3.org/TR/webauthn-2/#platform-authenticators) (Touch ID, Windows Hello), [roaming authenticators](https://www.w3.org/TR/webauthn-2/#roaming-authenticators) (YubiKeys, phones), or [virtual](https://developers.google.com/identity/passkeys/supported-environments#virtual-authenticators) (password managers).
 
 ## Motivation
 
@@ -58,6 +57,7 @@ The authentication landscape is evolving from traditional passwords toward more 
 ### Goals
 
 #### Phase 1
+
 - Enable passwordless authentication using passkeys
 - Support passkeys as an enhanced 2FA option
 - Make passkeys the default 2FA method once a user has at least [one Gitlab 2FA method](https://docs.gitlab.com/user/profile/account/two_factor_authentication/#enable-two-factor-authentication) enabled
@@ -68,6 +68,7 @@ The authentication landscape is evolving from traditional passwords toward more 
 - Thorough documentation to educate the user base to prepare for Mandatory MFA
 
 #### Phase 2
+
 - Implement `Add` and `Upgrade` passkey heroes
 - Support `upgrading` a webauthn device to a passkey
 - Support WebAuthn authenticator attestation to obtain authenticator names for UX ([mds](https://fidoalliance.org/metadata/) and [non-mds](https://github.com/passkeydeveloper/passkey-authenticator-aaguids/blob/main/aaguid.json) authenticators)
@@ -76,14 +77,13 @@ The authentication landscape is evolving from traditional passwords toward more 
 - Implement audit events
 - Support multiple feature flags for each sub-feature (i.e. add & upgrade passkey heroes, upgrade webauthn device to passkey)
 
-NB: This ADR will focus on Phase 2 goals
+NB: This ADR will focus on Phase 1 goals
 
 ### Non-Goals
 
 - Deprecate existing authentication methods (passwords/2FA remain available)
 - Force passkeys first authentication adoption (remains optional)
 - Modify existing WebAuthn 2FA user experience (passkeys only add onto it)
-
 
 ## Proposal
 
@@ -96,7 +96,6 @@ Extend the existing `webauthn_registrations` table to support passkeys while mai
   - This will change after the full release of [W3C WebAuthn Level 3](https://www.w3.org/TR/webauthn-3/) with more passkey support
 - Build upon this [POC](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/202701) with reference to these community contributions [[1](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/135324), [2](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/169365)]
 - Follow this [UX](https://www.figma.com/design/h8xsQafKqKr205RSsJU5Wk/Passkeys) document as the central source of truth for any passkeys related UX designs
-
 
 ### Implementation Details
 
@@ -123,10 +122,10 @@ All phased work will be managed and tracked via this [epic](https://gitlab.com/g
 1. Single Table Approach
 
 - Reuse webauthn_registrations table to avoid data duplication
-- Add an `passkey_eligible` column to store a boolean for passkey eligibility
+- Add a `passkey_eligible` column to store a boolean for passkey eligibility
 - Add an `:authentication_mode` column to store an enumerable attribute to differenciate between passkeys (passwordless) and all other webauthn credentials (second-factor)
 
-3. Backward Compatibility
+2. Backward Compatibility
 
 - Gated behind feature flags
 - Default `authentication_mode: 'second_factor'` maintains existing 2FA behavior
@@ -135,7 +134,6 @@ All phased work will be managed and tracked via this [epic](https://gitlab.com/g
 ### UX Designs
 
 Similar to the implementation details, the UX flows are segmented into phased work. See the designs [here](https://www.figma.com/design/h8xsQafKqKr205RSsJU5Wk/Passkeys).
-
 
 ### Architectural Diagram
 
@@ -351,7 +349,7 @@ Use [user_callouts](https://docs.gitlab.com/development/callouts/) to implement 
 
 #### Upgrading Eligible WebAuthn Devices To Passkeys
 
-During the registration of a new WebAuthn device for 2FA, we would send a request to the WebAuthn API to retrive the value of the [credProps](https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API/WebAuthn_extensions#credprops).
+During the registration of a new WebAuthn device for 2FA, we would send a request to the WebAuthn API to retrieve the [credProps](https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API/WebAuthn_extensions#credprops) client extensions.
 
 If it returns `credProps.rk == true`, it confirms that the user's credential is discoverable(passkey) and their authenticator is `passkey_eligible`.
 
@@ -379,10 +377,10 @@ def base_webauthn_request_params
 end
 
 ```
+
 The `WebAuthn::RegistrationService` will check `credProps.rk` and update `passkey_eligible` if needed. 
 
-Finally, when a user wants to upgrade their webauthn device to a passkey, the `WebAuthn::UpgradeService` will change `authentication_mode: second_factor` to `authentication_mode: passwordless`.
-
+Finally, when a user wants to upgrade their webauthn device to a passkey, the `WebAuthn::UpgradeService` will change `authentication_mode: second_factor` to `authentication_mode: passwordless` if `passkey_eligible: true`.
 
 ### Instrumentation 
 
@@ -400,11 +398,9 @@ All passkey operations logged with context as audit-events
 Collaborate with UX, Technical writing and Product to create an extensive documentation to education and clarify the phase released. See this [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/569727) for more details.
 
 
-
 ## Application Security 
 
 See https://gitlab.com/gitlab-org/gitlab/-/issues/532450.
-
 
 ## Alternative Solutions
 
@@ -414,4 +410,4 @@ To account for future user growth and passkey adoption, we can create a separate
 
 ### Domain Binding 
 
-Although we currently use implicit domain binding with webauthn, there is an opportunity for us to restrict a list of domains per passkeys under the control of a top-level-group owner (enterprise users verified domains) and self-managed admin (self-hosted domain) through device attestation.
+Although we currently use implicit domain binding with our WebAuthn implementation, there is an opportunity for us to restrict a list of domains per passkey under the control of a top-level-group owner (enterprise users verified domains) and self-managed administrator (self-hosted domains) with authenticator attestation data.
