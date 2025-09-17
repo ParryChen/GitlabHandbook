@@ -30,7 +30,7 @@ As documented in the [Topology Service design](../topology_service.md), this ser
 
 - [Extending point in time recovery has performance implications](https://cloud.google.com/spanner/docs/pitr#performance)
 - [Maximum window for point in time recovery is 7 days](https://cloud.google.com/spanner/docs/pitr)
-- [Highest cadence for full backups is 24 hours and 4 hours for incremental](https://cloud.google.com/spanner/docs/backup#backup-schedules)
+- [The minimum interval is 12 hours for full backups and 4 hours for incremental backups.](https://cloud.google.com/spanner/docs/backup#backup-schedules)
 - [Spanner permits up to 13 incremental backups per chain of backups](https://cloud.google.com/spanner/docs/backup#incremental-backups)
 - [Full and incremental backups do not include point-in-time recovery capabilities](https://gitlab.com/gitlab-com/gl-infra/tenant-scale/cells-infrastructure/team/-/issues/301#note_2679808248)
 
@@ -51,7 +51,7 @@ Load testing was conducted in [Issue #474](https://gitlab.com/gitlab-com/gl-infr
 
 **Test Infrastructure:**
 
-- Instance Configuration: [custom-nam3-topology-service-prod-v1(https://ops.gitlab.net/gitlab-com/gl-infra/cells/topology-service-deployer/-/blob/c8a319da14665d0c293c69ffa3aee207e76ae557/terraform/prod/instance_config.tf#L3)] (multi-region)
+- Instance Configuration: [custom-nam3-topology-service-prod-v1](https://gitlab.com/gitlab-com/gl-infra/cells/topology-service-deployer/-/blob/c8a319da14665d0c293c69ffa3aee207e76ae557/terraform/prod/instance_config.tf#L3)] (multi-region)
 - Database Size: ~152 million rows preloaded
 - Background Load: 50 inserts/second sustained
 - Test Tool: [quickperf](https://github.com/googleapis/java-spanner-jdbc/tree/main/samples/quickperf)
@@ -92,7 +92,7 @@ Based on testing and analysis documented in [Issue](https://gitlab.com/gitlab-co
 |-----------------|-------------|-------------------|-------------|------|---------------|
 | **Logical Corruption (<1.5 days)** | Application bug corrupts data within PITR window | ❌ Unprotected | ✅ Protected | ✅ **Protected** | **PITR** - Restore to exact moment before corruption |
 | **Failed Migration** | Schema migration fails and corrupts data | ❌ Unprotected | ✅ **Protected** | ✅ **Protected** | **PITR** - Immediate rollback capability |
-| **Accidental Table Drop** | Production table dropped by mistake | ❌ Unprotected | ✅ Protected | ⚠️ Partially Protected | **Full Backup** - Recreate table with original data |
+| **Accidental Table Drop** | Production table dropped by mistake | ❌ Unprotected | ✅ Protected | ⚠️ Partially Protected (within PITR window) | **Full Backup** - Recreate table with original data |
 | **Logical Corruption (>1.5 days)** | Data corruption discovered after PITR expires | ❌ Unprotected | ✅ **Protected** | ❌ Unprotected | **Full Backup** - Longer retention period |
 | **Accidental Database Deletion** | Admin accidentally deletes entire database | ❌ Unprotected | ✅ **Protected** | ❌ Unprotected | **Full Backup** - Deletion protection in place |
 | **Regional Failure** | Entire region becomes unavailable | ✅ **Protected** | ❌ Unprotected | ❌ Unprotected | **Multi-Region Config** - Automatic failover |
@@ -113,6 +113,8 @@ Source: https://cloud.google.com/spanner/pricing
 | asia-southeast1 | Read-only | 1x | $0.01567 |
 
 Backup storage: $0.30/GB/month (flat rate for multi region backups)
+
+### Usage Cost Calculation
 
 Conservative estimates assume **75.96 GB** database size (2x current projections) to account for incomplete table and index designs.
 

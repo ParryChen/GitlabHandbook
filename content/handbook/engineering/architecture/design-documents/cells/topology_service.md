@@ -941,7 +941,7 @@ Ideally, we need smaller windows for recovery because this service is in the cri
 The service is stateless, and is deployed to multiple regions using runway
 The state is stored in Cloud Spanner, configured as [multi-regional](./decisions/015_spanner_multiregional/). This provides automatic failover with RTO and RPO of less than 1 minute for regional outages and offers 99.999% availability.
 
-## Backup Strategy
+### Backup Strategy
 
 ### Point-in-Time Recovery (PITR)
 
@@ -957,7 +957,7 @@ The state is stored in Cloud Spanner, configured as [multi-regional](./decisions
 - **Use case**: Storage-efficient protection against logical corruption discovered after PITR window expires
 - **Benefits**: Lower storage costs and faster backup times compared to full backups. Backups are stored in all zones that contain either a read-write or read-only replica.
 
-## Additional Protection Measures
+### Additional Protection Measures
 
 We implement several layers of protection beyond backups:
 
