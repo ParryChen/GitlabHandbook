@@ -51,8 +51,7 @@ To set up this alert:
 1. Leave the Trigger configuration set to `all` conditions
 1. Click on the **Ticket Events** Alert Condition and drag the `Created` condition into the box for the 1st trigger condition
 1. Click on the **Customer** Alert Condition on the right hand side panel and find the customer you want to monitor using their full Zendesk organization name. Click on that customer and it will be added as the second condition. You can select multiple customers for the same alert
-1. In Notification Method, you can alert using email and/or Slack by selecting them under **Send alerts to me**
-1. In Notification Method, you can alert other recipients via email and/or Slack by selecting them under **Notify the following recipients**
+1. In Notification Method, you can alert using email and/or Slack by selecting the option under **Notify the following recipients** and specify your Slack username and email. You can add other recipients for the alerts
 
 The following image shows the configuration.
 
