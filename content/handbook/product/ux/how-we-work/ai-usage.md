@@ -25,7 +25,7 @@ This page will be updated as new tools become available.
 Based on our [approved AI tools](https://internal.gitlab.com/handbook/company/ai-at-gitlab/#approved-ai-tools) (internal), the main AI tools for UX work at GitLab are:
 
 - Claude (general purpose)
-- Dovetail (past research and interview transcriptions)
+- Dovetail (interview transcriptions)
 - [FigJam](https://help.figma.com/hc/en-us/articles/16822138920343-Use-AI-tools-in-FigJam) (whiteboards and diagrams)
 - [Figma Design](https://help.figma.com/hc/en-us/articles/23870272542231-Use-AI-tools-in-Figma-Design) (content, images, design, and basic prototypes)
 - [Figma Make](https://help.figma.com/hc/en-us/articles/31304412302231-Explore-Figma-Make) (functional prototypes and web apps)
@@ -42,7 +42,7 @@ Success comes from using AI smartly while keeping human judgment and focusing on
 
 ## When to use AI
 
-### Getting feedback
+### Get feedback
 
 Use AI also as a critic, and not just as a generator.
 It can help you get things done quickly, but it can also help improve your work faster.
@@ -50,11 +50,13 @@ It can be a cost-effective way to get feedback before asking a colleague for an 
 
 To get feedback on your work:
 
-- **General**: Add documents, images, and links for Claude to review. Use the [Google Drive integration](https://support.anthropic.com/en/articles/10166901-using-the-google-drive-integration).
+- **General**: Add documents, images, and links for Claude to review.
+  Use the [Google Drive integration](https://support.anthropic.com/en/articles/10166901-using-the-google-drive-integration).
 - **GitLab**: Ask [GitLab Duo Code Review](https://docs.gitlab.com/user/project/merge_requests/duo_in_merge_requests/#have-gitlab-duo-review-your-code) to review of your merge request.
-- **Designing**: Add images or Figma Design links for Claude to review. For Figma Design, first install the [Figma Dev Mode desktop extension in Claude Desktop](https://intercom.help/anthropic-6f71807d7c3e/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop#h_df27ba7397) and [enable the MCP server in Figma](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server).
+- **Designing**: Add images or Figma Design links for Claude to review.
+  For Figma Design, first install the [Figma Dev Mode desktop extension in Claude Desktop](https://intercom.help/anthropic-6f71807d7c3e/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop#h_df27ba7397) and [enable the MCP server in Figma](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server).
 
-### Planning research
+### Plan research
 
 **Tools**: Claude.
 
@@ -64,7 +66,7 @@ To get feedback on your work:
 - **Role-playing - be careful**: Simulate participant responses or interactions to test study plans.
   It can't predict or replace real human behavior, so always test with actual users or run a small pilot before launch.
 
-### Collecting data
+### Collect data
 
 **Prompts**: See [UX Research Prompts](https://gitlab.com/gitlab-com/office-of-the-ceo/ai-at-gitlab/ai-at-gitlab-usecases/-/issues/64) (internal).
 
@@ -73,23 +75,25 @@ To get feedback on your work:
 - **Transcriptions**: Turn video interviews into text (transcription) with [Dovetail](https://docs.dovetail.com/help/transcribe-and-translate) or [Rally](https://help.rallyuxr.com/en/articles/9213503-observer-rooms).
    Download the transcription to analyze in Claude.
 - **Desk research**: Quickly summarize background info, related studies, and find references.
-  [Dovetail for past studies](https://docs.dovetail.com/help/search), [GitLab Duo Chat for GitLab info](https://docs.gitlab.com/user/gitlab_duo_chat/examples/), and [Claude for web search or research](https://support.anthropic.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research).
+  [GitLab Duo Chat for GitLab info](https://docs.gitlab.com/user/gitlab_duo_chat/examples/), and [Claude for web search or research](https://support.anthropic.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research).
 
-### Analyzing data
+### Analyze data
 
 **Prompts**: See [UX Research Prompts](https://gitlab.com/gitlab-com/office-of-the-ceo/ai-at-gitlab/ai-at-gitlab-usecases/-/issues/64) (internal).
 
-**Tools**: Claude (others are more prone to incorrect results).
+**Tools**: Claude (others are more often incorrect).
 
-- **Pattern finding**: Spot trends across different data and user sessions.
-- **Initial coding**: Create starting themes from research data.
+- **Pattern finding - be careful**: Spot trends across different data and user sessions.
+  Always [review](#review) all claims and ask for sources.
+- **Initial coding - be careful**: Create starting themes from research data.
+  Always [review](#review) all claims and ask for sources.
 - **Spreadsheet formulas**: Generate formulas for data analysis in tools like Google Sheets.
 - **Reporting**: Get help with storytelling, report outlines, and summaries from research results.
 - **Persona content**: Turn research insights into persona stories.
 - **Proto-personas**: Draft hypothetical personas.
   Clearly mark these as "based on assumptions" and plan to test them with real users later.
 
-## Whiteboarding and diagramming
+### Whiteboards and diagrams
 
 **Tools**: Claude, FigJam, GitLab Duo.
 
@@ -99,7 +103,7 @@ To get feedback on your work:
 - **Stickies**: Quickly sift through and categorize stickies to create alignment and outline next steps.
 - **Images**: Generate and edit images to go beyond text and stickies with FigJam.
 
-### Content and UX writing
+### UI text
 
 **Tools**: Claude, Figma Design.
 
@@ -107,7 +111,7 @@ To get feedback on your work:
 - **Tone changes**: Make content clearer, shorter, or match our brand voice.
 - **A/B test versions**: Generate different wordings for testing.
 
-### Designing
+### Design
 
 **Tools**: Claude, Figma Design.
 
@@ -119,7 +123,7 @@ To get feedback on your work:
 - **Fake data — be careful**: Create user input for testing (like many form entries or user profiles).
   It can't predict or replace real human behavior, so always test with actual users.
 
-### Prototyping
+### Prototype
 
 We are currently testing and choosing tools for AI prototyping in [this confidential issue](https://gitlab.com/gitlab-org/gitlab-design/-/issues/2816).
 
@@ -303,8 +307,8 @@ This lack of openness can also create ethical concerns about hidden AI involveme
 - Note which parts of deliverables used AI help.
 - [Disclose AI involvement in published content](https://internal.gitlab.com/handbook/ai-security-at-gitlab/ai-tool-usage-requirements/#attribution-of-published-content), like research reports and user-facing decisions.
   Examples:
-  - "Analysis for these interviews was done using Dovetail AI, checked by @username"
-  - "UI text variations created by Claude, reviewed and edited by @username"
+  - "Analysis for these interviews was done using Claude, checked by @username"
+  - "UI text variations created by Figma, reviewed and edited by @username"
 - Keep copies of successful prompts in shared documentation.
 - Share both AI successes and failures with the team to build group knowledge.
   See [documentation and knowledge sharing](#documentation-and-knowledge-sharing).
