@@ -60,7 +60,6 @@ The following people are permanent members of groups that belong to the Growth s
 
 {{< team-by-departments department="Activation Team" >}}
 
-
 ## Counterparts
 
 We work closely with our [Product Team](/handbook/product/categories/#growth-stage) counterparts to design and implement
@@ -358,7 +357,7 @@ Note:
 
 1. Demo days should focus on spreading awareness of current work impacting customers and team, soliciting feedback to improve solutions, and identifying gaps in collective understanding of Growth initiatives.
 2. Demos may showcase work-in-progress or ongoing development, not necessarily finished or merged work.
-2. The internal demos are not formal review gates or lengthy technical deep-dives. Keep presentations practical, outcome-focused, and encourage interactive discussion rather than one-way presentations.
+3. The internal demos are not formal review gates or lengthy technical deep-dives. Keep presentations practical, outcome-focused, and encourage interactive discussion rather than one-way presentations.
 
 ## Team Days
 
