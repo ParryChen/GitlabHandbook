@@ -88,7 +88,7 @@ Each week the EM will review the issue boards. The intent of the review is to:
 - Ensure that there are refined issues ready to be worked on. Refined issues are weighted, have sufficient context in the description, and a workflow label indicating that it is ready to be worked on.
 - Check that issues are aligned to our roadmap and status updates on relevant epics.
 
-#### AI Prompts used by the team
+## AI Prompts used by the team
 
 ### Weekly Epic Summaries
 
