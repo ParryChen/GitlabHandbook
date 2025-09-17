@@ -1,18 +1,18 @@
 ---
-title: "Semantic Indexing"
+title: "Codebase Semantic Indexing"
 description: "Advanced code search and discovery capabilities"
 ---
 
 ## Overview
 
-Semantic Indexing enhances code search and discovery by understanding the meaning and context of code, rather than relying solely on keyword matching. This enables developers to find relevant code more effectively and discover related functionality across large codebases. This is done by indexing projects and creating embeddings which are searchable. 
+Codebase Semantic Indexing enhances code search and discovery by understanding the meaning and context of code, rather than relying solely on keyword matching. This enables developers to find relevant code more effectively and discover related functionality across large codebases. This is done by indexing projects and creating code embeddings which are searchable. 
 
 This project is also known as:
 
 - Chat with your Codebase
 - Codebase as Chat Context
 - Codebase Embeddings
-- Semantic Search
+- Codebase Semantic Search
 
 ## Objectives
 
