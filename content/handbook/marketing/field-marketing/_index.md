@@ -108,7 +108,7 @@ The Regional Marketing team sometimes utilizes a meeting scheduling tool called 
 
 Regional Marketing utilizes many of [these campaign types](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status) and follows the specific progression statuses listed for each campaign. The various success statuses for each campaign type are utilized during the lead list upload process.
 
-## What's currently scheduled in my region?
+## Regional Marketing Manager Support
 
 | Region | FM DRI | GitLab User ID | Slack Channel |
 | ------ | ------ | -------------- | ------------- |
@@ -478,11 +478,11 @@ For information regarding Brand support, please visit the [Brand Design Handbook
 
 ### AMER Field Marketing Swag
 
-The AMER Field Marketing team utilizes GitLab's swag and fulfillment vendor [Brilliant](https://www.brilliantmade.com/) for all of our swag and event asset requirements. Brilliant is available to produce, ship, and store swag and event assets.
+The AMER Field Marketing team utilizes GitLab's swag and fulfillment vendor [Brilliant](https://www.brilliantmade.com/) for all of our swag and event asset requirements. Brilliant is available to produce, ship, and store swag and event assets. Please do not order swag from any other vendor unless prior approval from Brand and procurement has been obtained.
 
 #### Brilliant Store Portal
 
-Field Marketers are responsible for accessing the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) utilizing their individual logins to order all swag and assets for their events.
+Field Marketers are responsible for accessing the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in) utilizing their individual logins to order all swag and assets for their events. 
 
 ##### Brilliant Store Portal Training
 
@@ -1229,9 +1229,20 @@ Please make sure you have reviewed our company's [prepaid policy](/handbook/fina
 
 GitLab team members DO NOT have signature authority. This means that FMMs are not allowed to sign any legal documents pertaining to quotes, orders, contracts, BEOs, etc. If you have a document that requires a signature, please submit it in a contract request to your FMC to process through procurement.
 
+#### Certificate of Insurance (COI)
+
+Our standard COI runs from October 1 - September 30 of the following year. A renewed COI 
+If a COI is requested by a vendor, please email our broker at `GitLabcertrequests@lockton.com` and specify your request.
+- Include the insurance clause (copied or a screenshot of the clause from the contract) that states what the vendor requires in the COI
+- 
+
 #### Coupa Card Versus Navan Card
 
 This template is to be utilized for all contracts/orders/invoices that either require a signature/acceptance of terms and conditions and/or are over $5,000 in cost. If your order does not require a contract/signature and is under $5,000, you may utilize your [Navan credit card](/handbook/finance/accounts-payable/corp-credit-cards/) for payment.
+
+#### Swag
+
+Please do NOT use your Navan card for any type of swag purchases. Only a Coupa card or invoice payment through the procurement process is allowed for swag purchases of any kind.
 
 #### Coupa Card Limits
 
