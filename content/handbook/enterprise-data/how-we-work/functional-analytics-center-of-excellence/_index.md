@@ -72,7 +72,9 @@ We will collect sign ups and coordinate meeting schedules & facilitators in this
 
 * **[Agenda](https://docs.google.com/document/d/1H1AI-rwcubZ2UYuf8JGUiMUb7gLoeDXuPQ6Kmfyc2iE/edit#heading=h.2e7gftq6eevx)**
   * We collect notes, presentations, and Q&A during sessions.
-* **Recordings** Meeting recordings are appended to the agenda post-session.
+* **[Recordings](https://www.youtube.com/playlist?list=PL05JrBw4t0Krif3dRei5DBXx88gNiWdRP)** 
+  * Meeting recordings are appended to the agenda post-session. 
+  * To view these recordings you must be logged into the `GitLab Unfiltered` YouTube account
 
 ### Presenting SAFE Data
 
