@@ -2,12 +2,9 @@
 title: "List Imports"
 description: "Processes for importing records into Marketo"
 ---
+# Overview
 
-#### Video Explanation of list upload process
-
-[Video Explanation of list upload process](https://drive.google.com/file/d/1Q9KtQbitoBHszV46zslxcKVStA-V5avG/view?usp=sharing) (internal)
-
-**Field event list uploads are to be done *before* any kind of follow up or outreach is done so we can ensure proper order of operations & attribution is given correctly.**
+If you are looking for directions on how self-service uploads, please go to that [handbook page](/handbook/marketing/marketing-operations/automated-list-import/). The following information is for manual list uploads only.
 
 There are a few ways to import records into the database:
 
