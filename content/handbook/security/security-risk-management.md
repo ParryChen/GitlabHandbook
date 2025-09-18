@@ -8,7 +8,7 @@ This document establishes division-wide standards for security risk management a
 
 ## Scope
 
-This standard applies to all Security Division risk sources and teams responsible for generating security recommendations, findings, and observations. The onboarding of different risk sources into the USRM process will be deployed through a phased approach to ensure proper standardization and successful adoption across teams.
+This standard applies to all Security Division risk sources and teams responsible for generating security recommendations, findings, and observations. The onboarding of different risk sources into the Unified Risk Management Standard (USRM) process will be deployed through a phased approach to ensure proper standardization and successful adoption across teams.
 
 Coverage includes identified risk sources:
 
