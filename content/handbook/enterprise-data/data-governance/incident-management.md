@@ -54,7 +54,7 @@ Based on the above, the following events typically qualify as incidents:
 * Source system failures: External data feeds stopped or corrupted
 * Access issues: Users unable to reach essential data or systems
 
-Not all technical failures constitute incidents. The key criteria is whether there is immediate impact on business operations or data consumers and immediate action is needed to resolve the incident.
+Not all technical failures constitute incidents. The key criteria is whether there is immediate impact on business operations or data consumers (as evidenced by a SLO breach when SLOs are defined) and immediate action is needed to resolve the incident.
 
 #### For Analytics Instrumentation Team
 
@@ -103,11 +103,11 @@ Scenario 1:
 * Snowflake failures
 * permission related failures
 
-When the above failures happen, create an [Incident](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=incident&issue%5Bissue_type%5D=incident) using the “Incident Report” template directly in the Data Team Project. You should detail the relevant information with appropriate timestamps, add `incident` and appropriate `Sev` label, tag and assign people on the Data Team and any other teams that need to be informed
+When the above failures happen, create an issue using the “Incident Report” template (optionally) directly in the Data Team Project. You should detail the relevant information with appropriate timestamps, add `incident` and appropriate `Sev` label, tag and assign people on the Data Team and any other teams that need to be informed
 
 Scenario 2:
 
-For pipeline failure or airflow DAG failures from the [Data-Server Rebuild Ansible project](https://gitlab.com/gitlab-com/gl-infra/data-server-rebuild-ansible) (where two gitlab.com databases, i.e. Main*, Secure* and CI* database pipeline, gets destroyed and recreated from the latest GCP snapshots at 01:00 AM and 13:00 UTC. It takes approx 40 minutes to get the system recreated, sometimes even less.), after re-trigger the failed pipeline and rebuild the database:
+For pipeline failure or airflow DAG failures from the [Data-Server Rebuild Ansible project](https://gitlab.com/gitlab-com/gl-infra/data-server-rebuild-ansible), after re-trigger the failed pipeline and rebuild the database:
 
 * If the database does come up and there is no SLO breach, log all your steps in an Issue and close accordingly.
 * If the database does not come back up, then create an incident following this [runbook instructions](https://gitlab.com/gitlab-data/runbooks/-/blob/main/Gitlab_dotcom/Gitlab_DB_recreation_failure.md?ref_type=heads#step-3)
