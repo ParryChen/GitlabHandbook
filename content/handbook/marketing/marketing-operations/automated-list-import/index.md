@@ -97,7 +97,7 @@ Pubsec field marketers need to use `List Upload Complete - PubSec` label on eith
 1. Missing email, last name, company, program status or marketo program name: Those fields are all required for a successful import. Missing any of them will result in an error.
 1. Program status does not exist: The program status in the import file must match exactly the value in the Marketo Program. [See list here](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status). We strive to catch and correct errors before the import happens but edge cases will result in an error.
 1. Wrong value for `Opt-in`: This field only accepts TRUE/FALSE or YES/NO. Any other value will result in an error.
-1. Missing CRM Partner ID: This field is required for MDF Campaign type, and if missing, you'll be prompted with an error.
+1. Missing CRM Partner ID: This field is required for joint partner or MDF Campaign type, and if missing, you'll be prompted with an error.
 
 ## Data Cleaning Instructions
 
@@ -119,7 +119,7 @@ The following data cleanup is required for any list prior to upload or sending i
 
 1. Do not alter any rows or columns with the green column headers. These contain formulas that will reference your inputs under the blue column headers and provide you with proper capitalization (see clarifications below for more detail), as well as data entry that is acceptable for Marketo/Salesforce, and check the syntax of the email provided by your event organizer.
 
-1. Check for any ""warnings"" highlighted in red in the blue columns and erroneous emails marked as `FALSE` in the green columns - if there are none, you are good to go! (If there are highlighted cells, follow the instructions in the _Warning Handling_ steps below. Correct the errors and then proceed.)
+1. Check for any "warnings" highlighted in red in the blue columns and erroneous emails marked as `FALSE` in the green columns - if there are none, you are good to go! (If there are highlighted cells, follow the instructions in the _Warning Handling_ steps below. Correct the errors and then proceed.)
 
 1. Copy the data found under the green header and PASTE > VALUES into the blue header section of the spreadsheet. Erase the green header section after the formatted data has been copied over
 
@@ -135,6 +135,8 @@ The following data cleanup is required for any list prior to upload or sending i
 
 **Best Practices**
 
+1. Member Statuses must match exactly to the program type and member status [listed](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status). Definitions can also be found here. If you are updating the member status for an event where we collected registrations through a form, you must include both `No Show` and `Attended` records.
+
 1. Remove inaccurate entries
 
      - `Job Title` **remove** "self", "me", "n/a", etc
@@ -147,7 +149,27 @@ The following data cleanup is required for any list prior to upload or sending i
 
 1. If you do not have a CONTACT `Phone` **do not** substitute the ACCOUNT `Phone` and vice versa. Leave it blank.
 
+1. Be sure to include the country code for non-US phone numbers.
+
 1. Sort spreadsheet by `Email Address` and remove duplicates.
+
+1. Remove all [embargoed country](/handbook/legal/trade-compliance/) records.
+
+1. `Zip Codes` contain five (5) numbers, States in US East may start with a `0`, make sure the `Zip/Postal Code` field is **plain text** and the leading `0` appears.
+
+1. If list contains non-Latin characters (ex. Asian languages), it must be uploaded to Marketo using UTF-8 and UTF-16. [Marketo instructions here](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/email-marketing/email-programs/managing-people-in-email-programs/import-a-non-latin-characters-list). Salesforce Data Loader requires UTF-8 encoding, [instructions here](https://help.salesforce.com/s/articleView?id=sf.faq_import_dataloader_specialchars.htm&type=5).
+
+1. If there are notes added to the `Last Event Notes` column, add the `SFDC campaign name` to the column titled `Last Event SFDC Campaign Name` for each lead that has notes. If there are no notes for that lead, do not add anything to either column. This column is used to automatically move notes to the `Qualification Notes` field found on lead and contact pages in Salesforce. That field is not overridden like the `Last Event Notes` field and it's where we can keep the notes for much longer.
+
+1. If there are notes, the notes must be clear to someone who both was onsite and those who were not. Think to yourself, if someone was not there onsite, will they know what action to take as a result of these notes?
+
+1. Format of the import file has to be CSV. Any other type of import will cause an error and a message tagging the file owner on slack will alert of this issue.
+
+1. Record ownership will be assigned using established lead routing, which is [controlled by Traction Complete](/handbook/marketing/marketing-operations/traction-lead-complete/). For details on routing, visit the [Lead & Contact routing page](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/traction/).
+
+1. `Preferred Language` must be listed as a language, not a location. See the table below for common languages.
+
+**Opt-in information**
 
 1. Only lead records from authorized sources -- meaning sources have legally obtained lead record data-- will be flagged as `Opted-in`. **No exceptions**
 
@@ -156,26 +178,11 @@ The following data cleanup is required for any list prior to upload or sending i
      - Agreements to be contacted must explicitly state the individual has `opted-in` to receive communication and cannot leave room for nuance
      - Getting someone's name and/or business card from a meetup **does not** qualify as compliant.
 
-1. Remove all [embargoed country](/handbook/legal/trade-compliance/) records.
-
-1. `Zip Codes` contain five (5) numbers, States in US East may start with a `0`, make sure the `Zip/Postal Code` field is **plain text** and the leading `0` appears.
-
-1. Member Statuses must match exactly to the program type and member status [listed](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status). Definitions can also be found here. If you are updating the member status for an event where we collected registrations through a form, you must include both `No Show` and `Attended` records.
-
-1. If list contains non-Latin characters (ex. Asian languages), it must be uploaded to Marketo using UTF-8 and UTF-16. [Marketo instructions here](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/email-marketing/email-programs/managing-people-in-email-programs/import-a-non-latin-characters-list). Salesforce Data Loader requires UTF-8 encoding, [instructions here](https://help.salesforce.com/s/articleView?id=sf.faq_import_dataloader_specialchars.htm&type=5).
-
-1. If there are notes added to the `Last Event Notes` column, add the `SFDC campaign name` to the column titled `Last Event SFDC Campaign Name` for each lead that has notes. If there are no notes for that lead, do not add anything to either column. This column is used to automatically move notes to the `Qualification Notes` field found on lead and contact pages in Salesforce. That field is not overridden like the `Last Event Notes` field and it's where we can keep the notes for much longer.
-
-1. Format of the import file has to be CSV. Any other type of import will cause an error and a message tagging the file owner on slack will alert of this issue.
-
-1. Record ownership will be assigned using established lead routing, which is [controlled by Traction Complete](/handbook/marketing/marketing-operations/traction-lead-complete/)
-
 1. In order to mark leads as `Opt-in = TRUE`, a record of the terms and conditions the leads agreed to upon having their data collected must be recorded. Check the `terms of service` wording has been recorded in the upload issue **before** opting in leads to receive marketing communications. No ToS, no `Opt-in`. Period. To find the appropriate language, refer to [Marketing Rules and Consent Language](https://internal.gitlab.com/handbook/legal-and-corporate-affairs/legal-privacy/#marketing-rules-and-consent-language/)
 
      - If there are any records who have opted out of contact for any reason, define that on the spreadsheet by selecting `Opt-in = FALSE`
      - Leave `Opt-In` empty if no other option is available
 
-1. `Preferred Language` must be listed as a language, not a location. See the table below for common languages.
 
 </details>
 
@@ -189,7 +196,7 @@ The following data cleanup is required for any list prior to upload or sending i
 | State/Province         | No but preferable for US/Canada/Australia | See values [here](#reference-values-for-picklists)                                                                                        | |
 | Country                | Yes                                       | See values [here](#reference-values-for-picklists)                                                                                        | Missing this value will result in an **error**                                                                                                                                                                                                                          |
 | Campaign Member Status | Yes                                       | See values and definitions for your campaign type [here](/handbook/marketing/marketing-operations/campaigns-and-programs/#campaign-type--progression-status)                     | This will determine the status in the Marketo Program                                                                                                                                                                                                                   |
-| Label as Opt-In?       | No                                        | Yes/No or True/False                                                                                                                      | Leave blank if no option is provided                                                                                                                                                                                                                                    |
+| Label as Opt-In?       | No                                        | Yes/No or True/False                                                                                                                      | Leave blank if no option is provided. See details above related to marking leads as Opt-in=TRUE                                                                                                                                                                                                                                    |
 | CRM Partner ID         | Required only for MDF Campaigns                                       | You can find setup instructions [here](/handbook/marketing/channel-marketing/#joint-gitlab-and-partner-campaigns) | If this import is a part of a joint event and MDF campaigns with partners, you must include the CRM Partner ID as a column in your list upload. You can find setup instructions [here](/handbook/marketing/channel-marketing/#joint-gitlab-and-partner-campaigns) |
 | Preferred Language | No | Must be written exactly: French, German, Japanese, Italian, Korean, Spanish, Portuguese. Other languages available [here](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/8945). | Leave blank if value is English or unknown |
 | High Priority Reason? | No | High Priority Campaign <br> White Glove  | Only used if leads [need to appear in front of SDRs quickly due to some high propensity to purchase reason](/handbook/marketing/sales-development/#sdr-lead-views). More about [High Priority](/handbook/marketing/sales-development/#high-priority-campaigns-and-leads). Familiarize yourself with the [white glove](/handbook/marketing/sales-development/#white-glove-event-follow-up-sequences) process to determine if that dropdown should be used|
@@ -568,3 +575,11 @@ A: Workato is running the leads through all the processing needed to add leads, 
 **Q: Is there a size limit for lists?**
 
 A: So far we have tested list sizes primarily around `1,000` leads in size. We have no reason to believe there is a limit but the list size does seem to affect processing time. If the list is 2,000 or more, consult MktgOps as this may affect processing time.
+
+**Q: What happens after my list is loaded?**
+
+A: Leads will be added with the requested program status to Marketo, then [scored](/handbook/marketing/marketing-operations/marketo/#mql-and-lead-scoring) and run through our operational processes in Marketo. Once that completes, they will be added to the SFDC campaign and the lead/contact is synced to SFDC. For details on routing, visit the [Lead & Contact routing page](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/traction/).
+
+**Q: Tell me more about the `Follow up Requested` status.**
+
+A: With a record marked as `Follow Up Requested`, this will score the record with 100pts, as [noted here](/handbook/marketing/marketing-operations/marketo/#auto-mql), which will then in turn show up in the [Sales Dev's team S1 (Priority 1) view](/handbook/marketing/sales-development/#sdr-lead-views). The Sales Dev team is happy to have potential irrelevant records routed to them in an effort to speed up the records getting to them.
