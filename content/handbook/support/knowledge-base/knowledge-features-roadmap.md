@@ -48,7 +48,6 @@ We have features and requests that are being addressed and considered as part of
 |Level Up Training to be built around knowledge creation/Review/Etc.     | Completed August 2025      |
 |Promoting NEW Knowledge articles weekly  - IN THE SWIR                  | Completed August 2025.     |
 
-
 **Additional Resources**
 
 - [Knowledge Management Slides](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g3445c7f3436_2_41#slide=id.g3445c7f3436_2_41)
