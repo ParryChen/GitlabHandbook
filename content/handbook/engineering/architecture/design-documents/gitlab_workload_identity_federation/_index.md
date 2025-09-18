@@ -1,3 +1,4 @@
+
 ---
 title: "GitLab Workload Identity Federation"
 status: proposed

@@ -24,26 +24,26 @@ the Secure Token Service (STS) for Workload Identity Federation.
 
 **Positive:**
 
-*   **Codebase Consolidation:** Merging GLGO into the IAM service centralizes
+* **Codebase Consolidation:** Merging GLGO into the IAM service centralizes
     our identity management logic, reducing maintenance overhead.
-*   **Availability for Self-Managed:** Integrating this functionality into a
+* **Availability for Self-Managed:** Integrating this functionality into a
     core service like IAM makes it easier to package and deliver to
     self-managed GitLab customers.
-*   **Unified Architecture:** It establishes the IAM service as the single
+* **Unified Architecture:** It establishes the IAM service as the single
     place for identity-related features, creating a clearer and more
     maintainable architecture.
 
 **Negative:**
 
-*   **Migration Effort:** This decision requires a migration effort to move
+* **Migration Effort:** This decision requires a migration effort to move
     existing GLGO functionality into the new IAM service codebase.
 
 ## Alternatives
 
-1.  **Keep GLGO as a Standalone Service:** We could continue to develop GLGO as
+1. **Keep GLGO as a Standalone Service:** We could continue to develop GLGO as
 a separate service. However, this would lead to code duplication and increased
 maintenance complexity. It would also complicate efforts to bring this
 functionality to self-managed instances.
-2.  **Integrate GLGO into GitLab Rails:** This is not a viable alternative
+2. **Integrate GLGO into GitLab Rails:** This is not a viable alternative
 because it would not provide sufficient isolation for sensitive authentication
 data and signing materials from the rest of the GitLab monolith.
