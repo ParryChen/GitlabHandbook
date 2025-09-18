@@ -61,6 +61,26 @@ Use this information to compose a prompt such as:
 From the reviewers comment LINK_TO_COMMENT, I understand the following YOUR_INTERPRETATION. Does this make sense? Am I missing something?
 ```
 
+## Debugging legacy code
+
+### Use Case / Impact
+
+One of the most challenging things for our group (group::source code) is we work with legacy code that might be drifted quite apart from our current coding standards. More often than not, fixing something involves touching utils that are shared across the codebase. This broader reach means it takes a lot longer to verify a fix to avoid a regression.
+
+### Prompt
+
+```markdown
+Can you give me an overview of the code logic for [COMPONENT_NAME]?
+```
+
+```markdown
+There is an potential xss issue, can you locate the problematic file/method?
+```
+
+```markdown
+Can you tell me where we use this method and which product feature it covers? 
+```
+
 <!-- Use the template below, copy and paste to add your own:
 
 ## PROMPT_TITLE
