@@ -20,6 +20,12 @@ We focus on several key activities:
 - Provide analysis on spend trends, forecasting future expenses, and helping teams plan their budgets accordingly.
 - Helping stakeholders access and interpret the cloud cost data they need for decision-making.
 
+## Our Goals
+
+- Goal 1
+- Goal 2
+- Goal 3
+
 ## How We Work
 
 If something requires immediate attention, please tag the relevant person/team in the GitLab issue and include a clear description of the urgency. 
