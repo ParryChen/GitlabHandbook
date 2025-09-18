@@ -338,13 +338,14 @@ The assigned writer does not need to do the work. When they check the queue, the
 Along with Technical Writers' normally assigned work, there are recurring tasks
 that need to be regularly completed:
 
-- **Release Post Structural Check:** The Technical Writing Lead [reviews the content](/handbook/marketing/blog/release-posts/#tw-lead) for the release post published at the end of each milestone. See the [Release Post Scheduling](/handbook/marketing/blog/release-posts/managers/) Handbook page for each milestone's assigned writer.
+- **Release post structural check:** The Technical Writing Lead [reviews the content](/handbook/marketing/blog/release-posts/#tw-lead) for the release post published at the end of each milestone. See the [Release Post Scheduling](/handbook/marketing/blog/release-posts/managers/) Handbook page for each milestone's assigned writer.
 - **Monthly doc version:** At the end of each milestone, a Technical Writer [creates the monthly version for the docs site](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/blob/main/doc/releases.md). The Technical Writer assigned to this task is the writer who completed the release post structural check for the previous milestone.
 
   Schedule:
 
   <!-- vale handbook.Spelling = NO -->
 
+  - 18.9: {{< member-by-name "Brendan Lynch" >}}
   - 18.8: {{< member-by-name "Evan Read" >}}
   - 18.7: {{< member-by-name "Amy Qualls" >}}
   - 18.6: {{< member-by-name "Ashraf Khamis" >}}
@@ -355,7 +356,6 @@ that need to be regularly completed:
   - 18.1: {{< member-by-name "Phillip Wells" >}}
   - 18.0: {{< member-by-name "Roshni Sarangadharan" >}}
   - 17.11: {{< member-by-name "Achilleas Pipinellis" >}}
-  - 17.10: {{< member-by-name "Ryan Lehmann" >}}
 
   <!-- vale handbook.Spelling = YES -->
 
