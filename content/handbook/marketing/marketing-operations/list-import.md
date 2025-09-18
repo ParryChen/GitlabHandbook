@@ -27,7 +27,7 @@ Please find detailed data cleaning, formatting, and required data instructions o
 If your list load is being completed by MOps, please complete the additional following steps after cleaning your data file. 
 
 1. Give `edit access` of the spreadsheet to the relevant MktgOps member
-1. Post a link to the spreadsheet in the list upload issue
+1. Post a link to the spreadsheet in the list upload issue. Provide as Google Sheet in the upload issue. In order to protect data, **DO NOT** upload the file directly on the issue, always provide a link.
 1. Apply the ~"List Upload: Ready" label to the issue
 
 ### MOps instructions for manual uploads
@@ -45,8 +45,10 @@ In the event that a manual upload needs to occur for operational or transactiona
 - Some notable `Operational` programs already in place are listed below with links. This section will be updated on a needed basis:
   - [Opt-Outs](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/PG6625A1)
 - For transactional email list processing for security or other related notifications, be sure to run a campaign that accomplishes the flow steps outlined in the [List Processing smart campaign](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC24593C3ZN19).
+- Preferred format for Marketo upload is .csv, but will accept an .xls, or .xlsx. 
 
 #### Campaign uploads
+
 Campaign-related uploads. These should use the self-service import process, but in rare cases where that is not possible, the following instructions apply.
 
 In order to assure proper attribution of `MQL Scoring` and `Last Interesting Moments`, perform the following checks before any uploads occur:
@@ -58,7 +60,6 @@ In order to assure proper attribution of `MQL Scoring` and `Last Interesting Mom
   - `Static List(s)` in which to load lead list(s). The `static list(s)` should be renamed to resemble the program name. Depending on the campaign template, there may be more than one `static list` available. Some templates have been automated in a way that will fully launch relevant `Smart Campaigns` to append all relevant data, including `Campaign Member Statuses` and other important fields
   - `Smart Campaign` that triggers a `flow` when leads are added to the campaign's static list(s). This flow should set the following fields **if the fields are empty ONLY**: `Acquisition Program` and `Person Source` (same as `Initial Source` in SFDC), and `Change Program Status: to relevant status`. If updating no shows, you will need to add a flow step for `Registered > No Show`. On most program templates, we have a Manual List Upload Smart Campaign to help with this.
   - For campaign related uploads only: `Smart Campaign` to add an `Interesting Moment`. Check there are enough `triggers` and `flows` to activate for each `Campaign Member Status` that appears on the list. Usually these include, but are not limited to: `Attended`, `Attended On-Demand`, `Visited Booth` and `No Show`. A general rule is to not include `Registered`, `Sales Nominated` or `Marketing Nominated`. The previously mentioned `tokens` will be used to apply the full event data of the `Interesting Moments` to the leads. Depending on the template, sometimes this `Smart Campaign` and the previously mentioned campaign are one and the same
-
 
 #### Best Practices and Procedure
 
@@ -78,7 +79,6 @@ In order to assure proper attribution of `MQL Scoring` and `Last Interesting Mom
 1. Announce the upload in either the `event_list_upload` or `pub-sector-isr` Slack channels, depending on the campaign's intended `Sub-Region`. Include `Region` labels for private sector posts
 1. After verified completion of all tasks, remove ~"List Upload: Ready" label and notify in the issue of upload completion. Adjust the "MktgOps" label and apply a milestone
 1. Close list upload issue
-
 
 ### Trusted vs Non-Trusted Imports
 
