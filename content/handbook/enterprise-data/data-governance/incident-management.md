@@ -54,7 +54,7 @@ Based on the above, the following events typically qualify as incidents:
 * Source system failures: External data feeds stopped or corrupted
 * Access issues: Users unable to reach essential data or systems
 
-Not all technical failures constitute incidents. The key criteria is whether there is immediate impact on business operations or data consumers (as evidenced by a SLO breach when SLOs are defined) and immediate action is needed to resolve the incident.
+Not all technical failures constitute incidents. The key criteria is: 1. whether there is immediate impact on downstream models, business operations or data consumers; 2. whether there is an SLO breach per SLOs standards defined [here](/handbook/enterprise-data/platform/#data-sources); 3. whether immediate action is needed to resolve the incident.
 
 #### For Analytics Instrumentation Team
 
@@ -95,7 +95,12 @@ We decide on the severity level from business impact, availability and security 
 
 #### For Data Team
 
-Based on the specific types of scenarios, you should follow the guidance below:
+When determining whether to log an incident or escalate an issue to incident status, consider the following factors and use your best judgement:
+* whether there is immediate impact on downstream models, business operations or data consumers; 
+* whether there is an SLO breach per SLOs standards defined [here](/handbook/enterprise-data/platform/#data-sources); 
+* whether immediate action is needed to resolve the incident.
+
+The following common scenarios provide you practical examples to guide your decision-making:
 
 Scenario 1:
 
@@ -119,8 +124,7 @@ All Data Team Incidents can be reviewed in [Incident Overview page](https://git
 Depending on the types of incidents:
 
 * If it's Postgres pipeline incident, then use [incident.io](https://incident.io/) to log and track incidents. As DP team will collaborate with SREs on-call who also use this platform as well. However, there should always be a corresponding Incident within GitLab in our Analytics project, created by Data Engineers.
-* For all other types of incidents, create a brand new incident on GitLab [here](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=incident&issue%5Bissue_type%5D=incident) with `incident` label.
-* Note: there is NO function of converting an issue to an incident, hence you have to create an incident from scratch.
+* For all other types of incidents, create a brand new issue or incident on GitLab [here](https://gitlab.com/gitlab-data/analytics/-/issues/new?type=ISSUE) with `incident` label. You can use `/type incident` to convert the issue to incident.
 
 #### For Analytics Instrumentation Team
 
