@@ -620,7 +620,6 @@ PLEASE NOTE: The below instructions are only for virtual workshops. If you are c
 
 ### FMC Tasks
 
-- The FMC will update the [Marketing Calendar](/handbook/marketing/#marketing-calendar) by selecting the event line item and adding a strikethrough to indicate the event has been canceled.
 - The FMC will delete the invite in the [GitLab Hosted Zoom Webcasts](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV8xcXZlNmc4MWRwOTFyOWhldnRrZmQ5cjA5OEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) calendar.
 - The FMC will submit an MR to delete the event listing on the [Events Page](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents).
 - The FMC will comment regarding the cancellation in all open sub-issues and close out the issues. If there are any emails scheduled to send, the FMC will ping MOps specically in those issues to have them unschedule the sends first.
@@ -1008,7 +1007,6 @@ prize to. Option to CC the SAE who is tied to the account to allow them visibili
 **DRI: FMM**
 
 Normal FM close process: Send follow-up email, gather recap information from the team and close the issue.
-
 
 ## Owned Events Hosted on Personal Zoom Accounts
 
