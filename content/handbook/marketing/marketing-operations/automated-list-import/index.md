@@ -115,13 +115,11 @@ The following data cleanup is required for any list prior to upload or sending i
 
 **Steps (also documented in _How it Works_ tab of the spreadsheet):**
 
-1. Use the "Lead Data for upload" tab to drop your relevant data into the matching blue columns in the left-most rows (i.e. copy the column in your file for "First Name" and paste it in the column "First Name"). This tab will remain locked and untouched by MktgOps as they will `Duplicate` into a new tab for additional cleaning
+1. Use the "Lead Data for upload" tab to drop your relevant data into the matching columns (i.e. copy the column in your file for "First Name" and paste it in the column "First Name").
 
-1. Do not alter any rows or columns with the green column headers. These contain formulas that will reference your inputs under the blue column headers and provide you with proper capitalization (see clarifications below for more detail), as well as data entry that is acceptable for Marketo/Salesforce, and check the syntax of the email provided by your event organizer.
+1. Do not alter any rows or columns. These contain formulas that will reference your inputs and provide you with highighted errors (see clarifications below for more detail), as well as data entry that is acceptable for Marketo/Salesforce, and check the syntax of the email provided by your event organizer.
 
-1. Check for any "warnings" highlighted in red in the blue columns and erroneous emails marked as `FALSE` in the green columns - if there are none, you are good to go! (If there are highlighted cells, follow the instructions in the _Warning Handling_ steps below. Correct the errors and then proceed.)
-
-1. Copy the data found under the green header and PASTE > VALUES into the blue header section of the spreadsheet. Erase the green header section after the formatted data has been copied over
+1. Check for any "warnings" highlighted in red and erroneous emails marked as `FALSE` - if there are none, you are good to go! (If there are highlighted cells, follow the instructions in the _Warning Handling_ steps below. Correct the errors and then proceed.)
 
 1. Rename the spreadsheet to match the campaign tag name
 
