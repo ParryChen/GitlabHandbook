@@ -938,186 +938,6 @@ All GitLab donations to charitable organizations must follow the [Philanthropy A
 
 In alignment with the PubSec team's [process to lock down shared data](https://gitlab.com/gitlab-com/customer-success/okrs/-/issues/150) that is accessible to teams outside of our US PubSec team - (will link to handbook page once its been created!) the Public Sector Field Marketing Managers, by default, will mark their calendar details as private. Google calendar [has a feature](https://support.google.com/calendar/answer/37082?hl=en#zippy=%2Cunderstand-permission-settings-for-shared-calendars%2Cstop-sharing-your-calendar-publicly-with-your-organization-or-with-specific-people) that allows you to share your calendar with individuals once its been marketed as private and at a minimum, the FMM team member should share their calendar with both their direct manager as well as their aligned Field Marketing Specialist, pending those people are US Citizens.
 
-### GitLab Government User Group Program
-
-#### Purpose
-
-To build a community of GitLab users within Government and Education where peers can share best practices, connect with GitLab Team members and collaborate on how to best serve the public sector.
-
-#### Mission Statement
-
-To provide opportunities for discussion, education and community building for individuals who serve the Public Sector through Meetups (both virtual and in person), training and team building
-
-#### User Group Values
-
- Transformation, Collaboration, Education, Iteration, Inclusion
-
-#### Four Pillars of our User Group
-
-1. Member Development: Helping our members grow both through both technical and professional education
-1. Outreach: Engaging with the greater Public Sector community
-1. Awareness & Education: Helping to drive conversations on how DevOps can benefit the communities we serve
-1. Contributing: Continue to support the growth and transformation of DevOps within the technical community
-
-#### Code of Conduct
-
-To ensure a positive experience we will adhere to the GitLab code of conduct [found here](https://about.gitlab.com/community/contribute/code-of-conduct/)
-
-#### Boilerplate Verbiage
-
-Join us as we build a community of GitLab users within Government and Education where peers can share best practices, connect with public sector GitLab Team members and collaborate on how to best serve the public sector.
-
-We are committed to providing opportunities for discussion, education and community building for individuals who serve the public sector. We look forward to connecting through both virtual and in person events, training and team building!
-
-#### Branches
-
-- Caffeine and Collaboration #caffeineandcollaboration
-- User Group Workshops #usergroupworkshop
-- Iterate! Start something new!
-
-#### Recommended Formats for Event
-
-- Roughly 1.5 hours in length
-- Series of 2-3 speakers (one GitLab and 1-2 customers)
-- AMA or Panel
-
-#### Sample Agenda/Example Slide Deck
-
-[Sample Agenda/Example Slide Deck](https://docs.google.com/presentation/d/1hwU1nt8wb8ADtj9JFq-zTg1bbZNf3L5H/edit?usp=sharing&ouid=114806938780598580840&rtpof=true&sd=true)
-
-#### GitLab Forum
-
-- Encourage members, registrants and attendees to get involved and open up discussions on the [GitLab Forum page](https://forum.gitlab.com/c/gitlab-government-user-group/44) for the GitLab Government User Group.
-
-#### Imagery
-
-- Branding should remain consistent across the entire User Group program leveraging marketing approved Tanuki graphics.
-  - Press kit for Tanuki designs can be found [here](https://about.gitlab.com/press/press-kit/)
-
-#### Hashtags and Social Media Promotion
-
-- The following hashtags should be used when promoting on social platforms:
-  - #gitlabgovernmentusergroup
-  - #caffeineandcollaboration (when applicable)
-  - #gitlab
-  - #devops
-  - #devsecops
-  - #gitlabusergroupworkshop (when applicable)
-- Event should be promoted via GitLab's corporate LinkedIn Events page. Reach out to @KiraAubrey in Field Marketing to have the event placed on the site.
-- Event should be promoted via Bambu. Reach out to @KiraAubrey to get a post created, approved and ready for team sharing.
-- Encourage relevant people from the sales, marketing and technical teams to promote via their social pages.
-
-#### When Engaging a Partner
-
-**Consider the following items**:
-
-- Will the partner be hosting the meeting? (applicable to both in-person and virtual versions)
-- Will the partner be collecting the registrations and how/when will those be shared with GitLab?
-- Ensure that the partner is aware this is NOT a marketable event.
-- Ensure branding is in alignment with GitLab Government User Group branding.
-
-#### Backend Processes
-
-**Getting Started with Meetup.com**
-
-1. Create your meetup page on meetup.com
-1. Reach out to the community team to let them know you've created a new meetup and request the GitLab Corporate Account code
-1. The community team will provide you a unique ticket link. Click and follow prompts to have your meetup page join larger GitLab network on Meetup.com
-1. Once page is established alert your team that it is live and encourage page engagement
-1. Once an event has been established it should be announced on the [GitLab Government User Group meetup.com page](https://www.meetup.com/gitlab-government-user-group/). Please reach out to @pmejia and/or @KiraAubrey to have the event published.
-   - **Please Note**: Meetup.com will be leveraged for announcements and save the date messaging. Actual registration will take place on external registration sites via GitLab or the involved partner.
-   - **Best Practice**: Create a Save the Date event for your upcoming event on meetup.com!
-
-#### Best Practices - Sample Timeline for a User Group Run Through Carahsoft
-
-- GitLab Team Member nominates a Speaker and Proposed Topic/ Speaker submission form is received
-- Intro call with GitLab and Speaker
-  - **Agenda**
-    - Confirm topic
-    - Confirm availability for the event
-      - Confirm ability to reference agency in promo materials
-      - What approvals do they need
-      - What details do they need from GitLab to secure approvals
-  - **Discuss Desired Format**
-    - Presentation
-    - Interview
-    - Panel Interview
-  - **Review Logistics**
-    - Carahsoft hosts via Fed Zoom
-    - Meetup.com page will be leveraged (ask speaker to join our user group on meetup!)
-  - **Outline Next Steps**
-    - GitLab to provide speaker with any information needed for approvals
-    - Speaker to secure approvals
-    - GitLab to introduce Carahsoft to schedule the dry run
-    - GitLab and speaker walk through the agenda prior to Dry Run
-    - Speakers will need to provide a headshot and bio
-    - Carahsoft will host Dry Run
-  - **Event Completed**
-    - Follow up between GitLab and Speaker on approvals until they are secured
-    - Team effort between marketing channel and nominator
-    - Follow up between GitLab and Carahsoft once approvals are in flight
-  - **Invite email copy**
-    - Confirmation email copy and resources
-    - Assets
-    - Coffee order form if applicable
-  - **Request Graphics from Carahsoft**
-    - Email banner
-    - Social media
-  - **Update Meetup.com with a Save the Date or Event Placeholder**
-    - Once Approvals are secured Introduce Speakers to Carahsoft
-    - Carahsoft to work on scheduling dry run
-    - Carahsoft to share invite for speakers to leverage
-    - Carahsoft/GitLab to prompt speakers for headshots and bio
-  - **GitLab and Carahsoft to Collaborate on Event Assets**
-    - Slide Deck
-    - Script
-    - Polling Questions
-    - Best practice: separate doc for polling questions
-  - **GitLab and Speaker Sync to Review Content for the Event**
-    - Dry Run for GitLab, Carahsoft and Speaker
-    - Review Zoom logistics
-    - Early login for all participants
-    - Polling question logistics
-    - Review Script and flow for the day of the event
-    - Ensure speakers are comfortable
-    - Reminder to join user group on Meetup.com
-    - Reminder to order coffee if applicable
-  - **Carahsoft and GitLab to leverage cadence call prior to event for moderator prep**
-    - Review script and define responsibilities around hosting, muting, poll questions etc.
-    - Review slides
-  - **Finalize copy for Thank you email and confirm CTA's and resources**
-  - **Carahsoft to Load Poll questions into Zoom meeting**
-  - **Day Before Event**
-    - Carahsoft sends reminder email
-    - GitLab sends reminder email via meetup.com prompting RSVP's to register if they haven't already
-    - Carahsoft confirms all poll questions are loaded
-  - **Day of Event**
-    - GitLab checks meetup.com for any questions and updates invite with zoom link (in case folks want to attend but don't want to register via Carahsoft)
-    - Carahsoft and moderators to join 30 minutes early
-    - Speakers to join 15 minutes early
-    - Carahsoft to kick off event a couple minutes past the start time
-  - **Follow Up**
-    - Carahsoft to send thank you email with resources and prompt to join the next event
-
-#### User Group Event Checklist
-
-```text
-        - Invite Copy
-        - Confirmation email copy
-        - Resources for confirmation email
-        - Coffee order link (if applicable)
-        - Graphics
-        - Email banner
-        - Social
-        - Slide template
-        - Zoom background
-        - Script
-        - Poll questions
-        - Thank you email
-        - Resources
-        - Invite for next event (or meetup.com save the date link)
-```
-
 ## AMER Field Marketing iPad Purchasing and Setup Instructions
 
 ### Purchasing Details
@@ -1188,7 +1008,7 @@ Field Marketing manages its budget in [Allocadia](/handbook/marketing/strategy-p
 1. As it relates to procurement issues being approved, it is essential that the contract details are submitted with the procurement issue, that way the approver is clear about what they are signing off on.
     - We aim for an MQL to not cost us more than $500, should a contract be submitted that is over the $500 goal, there needs to be a documented reason + path to success shown in the procurement issue. It is the responsibility of the FMM Country Manager to ensure this documentation is listed in the procurement issue before the issue is sent on to further leadership to review/approve. For C-level and other campaign where we target decision makers, the customer journey needs to be documented and we acknowledge that the MQL might be higher.
 
-## Field Marketing and the Procurement Process
+## Regional Marketing and the Procurement Process
 
 ### Request for a New Regional Marketing Tool/Platform/Software Product
 
@@ -1198,9 +1018,9 @@ If you are looking into a new tool, platform, or software product for your team,
 
 [Useful Company Information](https://gitlab.com/gitlab-com/Finance-Division/finance/-/wikis/company-information)
 
-### Field Marketing Contract Requests
+### Regional Marketing Contract Requests
 
-In Field Marketing, the FMCs manage all [Zip requisitions](/handbook/business-technology/enterprise-applications/guides/zip-guide) for their regions. For contracts or invoices ready to submit for approval, the FMM will utilize the Contract Request task in the Asana project and follow the instructions to provide important details required.
+In Regional Marketing, the FMCs manage all [Zip requisitions](/handbook/business-technology/enterprise-applications/guides/zip-guide) for their regions. For contracts or invoices ready to submit for approval, the FMM will utilize the Contract Request task in the Asana project and follow the instructions to provide important details required.
 
 #### SLAs
 
@@ -1228,6 +1048,10 @@ Please make sure you have reviewed our company's [prepaid policy](/handbook/fina
 #### Signature Authority
 
 GitLab team members DO NOT have signature authority. This means that FMMs are not allowed to sign any legal documents pertaining to quotes, orders, contracts, BEOs, etc. If you have a document that requires a signature, please submit it in a contract request to your FMC to process through procurement.
+
+#### BEOs/Event Orders
+
+Per the above, we do not have signature authority for any legal/formal document. Please request the vendor provide the final BEOs/event orders (if required) as early as possible. The FMM will submit the document to the FMC in the contract request task. The FMC will then open the existing ZIP for the original contract/agreement, ping the legal and procurement POC, and submit the BEO for signature with an explanation that this is simply the summary of the event and final numbers for approval. The FMC will also specify when the BEO is due to the vendor, so procurement is aware of the turnaround time.
 
 #### Certificate of Insurance (COI)
 
