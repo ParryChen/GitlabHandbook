@@ -13,7 +13,7 @@ In the tables below, "Valid for List Import" indicates if this particular status
 
 ### Campaign Cost Tracking
 
-For information on how Marketing tracks campaign costs, please visit [this page](/handbook/marketing/#how-marketing-tracks-campaign-expenses).
+For information on how Marketing tracks campaign costs, please visit [this page](/handbook/marketing/marketing-team-processes/#how-marketing-tracks-campaign-expenses).
 
 ### Campaign Type & Progression Status
 
@@ -44,7 +44,7 @@ For list loads greater than 5,000 `attendees`, Mktgops will need to confer with 
 | Meeting No Show | Scheduled meeting at conference was cancelled or not attended |  | Yes |
 | Meeting Attended | Scheduled meeting at conference was attended | Yes | Yes |
 | Attended| Attended the event, did not engage at booth OR attended expo floor speaking session | Yes | Yes |
-| Visited Booth | Stopped by booth for any reason (most common conference status) | Yes | Yes 
+| Visited Booth | Stopped by booth for any reason (most common conference status) | Yes | Yes |
 | Follow Up Requested | Requested to be followed up with by sales post event | Yes | Yes |
 | Attended On-Demand | Watched/consumed conference materials post-event on-demand | Yes| Yes |
 
@@ -210,7 +210,7 @@ Program type is included on the smart campaign meant to clear `dietary restricti
 
 #### Partner - MDF
 
-This is for an activity that our Channel Partner is executing utilizing MDF Funds. We track membership, but the partner, not GitLab follows up with these leads. See more details [here](/handbook/marketing/marketing-operations/campaigns-and-programs/#mdf-campaigns).
+This is for an activity that our Channel Partner is executing utilizing MDF Funds. We track membership, but the partner, not GitLab follows up with these leads. See more details [here](handbook/marketing/marketing-operations/campaigns-and-programs/#partner---mdf).
 
 **Bizible:** This is tracked as an _offline_ channel. Touchpoints for offline channels are created through our AMM (formerly known as Bizible) campaign sync rules that can be found in this [spreadsheet](https://docs.google.com/spreadsheets/d/1xR2Q7YKskfNaxclnfGOkK8Vi739zdKypQ6GgF9MLG58/edit#gid=92970564).
 
@@ -1010,7 +1010,7 @@ It is critical that any reference to asset number in the upload or send from the
 
 There are a few common errors we see with Content Syndication leads. You can address most of these before sending the first test by working with the vendor to confirm they have the correct values.
 
-- `Employee Bucket` (Employee count): Values [here](/handbook/marketing/marketing-operations/list-import/#required-data-and-recommended-data). These values must be written exactly as shown (using commas and correct spacing).
+- `Employee Bucket` (Employee count): Values [here](handbook/marketing/marketing-operations/automated-list-import/#data-cleaning-instructions). These values must be written exactly as shown (using commas and correct spacing).
 - `State`: We only accept [State values](/handbook/marketing/marketing-operations/marketo/#standardization-of-country-or-state-values) for the United States, Canada, and Australia. The vendor must pass blank values for any other country, otherwise SFDC will reject the lead.
 - `Content Syndication Asset`: Required field. The values for this field need to be passed exactly as outlined above in step 5. If they are not, the automation on the program will fail.
 - `Content Syndication Asset 2`: Only required for double touch campaigns. This value should be pushed as blank otherwise. The values for this field need to be passed exactly as outlined above in step 5. If they are not, the automation on the program will fail.
