@@ -3,15 +3,15 @@ title: "Regional Marketing"
 description: "The role of Regional Marketing at GitLab is to work closely with sales to support marketing messages & pipeline building at a regional level through in-person and virtual interactions."
 ---
 
-## Field Marketing Mission
+## Regional Marketing Mission
 
 The mission of Field Marketing at GitLab is to strategically support the Large, Mid-Market & Public Sector go-to-market teams at **a regional level** through in-person and virtual interactions (quality vs. quantity) as well as serving as the voice of the regional go-to-market teams to the wider marketing team, and being the voice of marketing into the go-to-market teams we support, in order to create, accelerate, and expand the sales pipeline with our direct sellers and partner ecosystem. In alignment with the marketing mission of being New First Order focused, Field Marketing also supports the expand motion with customers.
 
-## Field Marketing Vision
+## Regional Marketing Vision
 
 We want to be the most innovative and pipeline centric team within the marketing organization that uses data to make informed decisions while also continuing to invest in ourselves to promote career growth and opportunities.
 
-## Field Marketing Goals
+## Regional Marketing Goals
 
 - Sales Acceleration
   - Engaging with existing customers
@@ -46,7 +46,7 @@ FMMs should work with Large & MM sales teams to determine these cities.
 
 [GitLab Connect](https://www.youtube.com/watch?v=aKwpNKoI4uU) is a full or half day event with both customers and prospects in attendance sharing stories & lessons learned about GitLab. SAE's will be responsible for asking customers to speak and Marketing, through a combination of SDR outreach, database and ad geotargeting will drive attendance to the event. If you would like to propose a GitLab Connect in your city, please follow [these instructions](/handbook/marketing/events/#suggesting-an-event) for requesting an event. Interested in seeing a GitLab Connect in action? [Check it out.](https://www.youtube.com/watch?v=aKwpNKoI4uU)
 
-### Field Marketing Owned Virtual Events
+### Owned Virtual Events
 
 For more information regarding the various owned virtual events the team runs, please visit the [**Field Marketing Owned Virtual Events**](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/) page.
 
@@ -117,7 +117,9 @@ Regional Marketing utilizes many of [these campaign types](/handbook/marketing/m
 | AMER - North and Canada  | Julie Wyatt | `@Julie Wyatt` | |
 | AMER - West Coast and Southwest |  Em Liberato  | `@eliberato` | |
 | AMER - LATAM  |  Amy Moy | `@amoy1` | |
-| AMER - Public Sector | Annatasia DeAngelis and Micaila Gardiner |  `@adeangelis1` `@micailagardiner` `@Rpokrashevsky` | |
+| AMER - Public Sector Manager | Annatasia DeAngelis  |  `@adeangelis1` | |
+| AMER - Public Sector Federal | Micaila Gardiner |  `@micailagardiner` | |
+| AMER - Public Sector State, Local, and Education (SLED) | Robert Pokrashevsky | `@Rpokrashevsky` | |
 | APJ - APAC/ANZ | Kate Baker | `@kbaker4` | |
 | APJ - APAC/SEATK and India | Catherine Chien | `@cchien1` | |
 | APJ - Japan  | Shu Kawaguchi | `@skawaguchi1` | |
@@ -175,7 +177,7 @@ Not every field event or lead are the same. There will be times when meeting/sca
 
 ### Post event lead flow for each campaign
 
-After Field Marketing has executed a campaign, the Field Marketing Manager is responsible for ensuring that the campaign has been fully operational to include the following:
+After Regional Marketing has executed a campaign, the Regional Marketing Manager is responsible for ensuring that the campaign has been fully operational to include the following:
 
 - The campaign DRI reviews and cleans up the list following the guidelines for [list imports](/handbook/marketing/marketing-operations/list-import/)
 - SDRs should not be asked to follow up leads before they are added to Salesforce
