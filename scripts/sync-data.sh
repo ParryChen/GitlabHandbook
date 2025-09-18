@@ -5,6 +5,18 @@ set -eu
 PUBLIC_DATA_DIR="data/public"
 PUBLIC_HANDBOOK_REF=${PUBLIC_HANDBOOK_REF:-"master"}
 
+# Only show debug info if DEBUG_DOWNSTREAM_SYNC is true
+if [ "$DEBUG_DOWNSTREAM_SYNC" = "true" ]; then
+  echo "=== SYNC DATA DEBUG INFO ==="
+  echo "PUBLIC_HANDBOOK_REF: ${PUBLIC_HANDBOOK_REF}"
+  echo "CI_COMMIT_SHA: ${CI_COMMIT_SHA:-'not set'}"
+  echo "CI_PIPELINE_SOURCE: ${CI_PIPELINE_SOURCE:-'not set'}"
+  echo "BUILD_AND_TEST_ONLY: ${BUILD_AND_TEST_ONLY:-'not set'}"
+  echo "DEBUG_DOWNSTREAM_SYNC: ${DEBUG_DOWNSTREAM_SYNC}"
+  echo "Expected: specific commit SHA (not 'master')"
+  echo "============================="
+fi
+
 download() {
   url=$1
   outfile=$2
@@ -36,14 +48,26 @@ stages.yml \
 tech_stack.yml \
 "
 
+echo "=== DOWNLOADING FILES FROM COMMIT: ${PUBLIC_HANDBOOK_REF} ==="
+
 for file in $data_files; do
   outfile=$(basename "$file")
   url="https://gitlab.com/gitlab-com/www-gitlab-com/-/raw/${PUBLIC_HANDBOOK_REF}/data/${file}"
 
   download "$url" "$PUBLIC_DATA_DIR/$outfile"
+  
+  # Only show detailed verification if DEBUG_DOWNSTREAM_SYNC is true
+  if [ "$DEBUG_DOWNSTREAM_SYNC" = "true" ]; then
+    echo "=== FILE SOURCE VERIFICATION: $outfile ==="
+    echo "Downloaded from URL: $url"
+    echo "Content hash: $(sha256sum "$PUBLIC_DATA_DIR/$outfile" | cut -d' ' -f1)"
+    echo "=============================================="
+  fi
 done
 
 # Download the team.yml file direct from the public handbook website.
 # The combined team.yml is generated, so it's not checked in the repo.
 # See www-gitlab-com/doc/team_database.md for more details.
 download "https://about.gitlab.com/company/team/team.yml" "$PUBLIC_DATA_DIR/team.yml"
+
+echo "=== SYNC COMPLETE ==="
