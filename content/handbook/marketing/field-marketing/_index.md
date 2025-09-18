@@ -508,7 +508,7 @@ For Brilliant support, please see email addresses below. For any questions or co
 
 ##### Approval Process through the Brilliant Store Portal
 
-- Brilliant will send the FMM an order estimate through the [Brilliant store portal](/handbook/marketing/field-marketing/#brilliant-store-portal) (FMM will receive an email notification). FMM to go to the order estimate and save the order to PDF and submit a [contract request](/handbook/marketing/regional-marketing/#regional-marketing-contract-requests) to the FMC.
+- Brilliant will send the FMM an order estimate through the [Brilliant store portal](/handbook/marketing/field-marketing/#brilliant-store-portal) (FMM will receive an email notification). FMM to go to the order estimate and save the order to PDF and submit a [contract request](/handbook/marketing/field-marketing/#regional-marketing-contract-requests) to the FMC.
 - FMC to route the order through the procurement process.
 - Once the PO number is obtained, the FMM will log back into the Brilliant store portal, go to the order estimate, and click `approve`. An additional screen will pop up where the FMM will include the PO number and then submit.
 - Once the order is approved in the store portal, Brilliant will submit the order to the vendor.
@@ -832,7 +832,7 @@ It is important to note that there is no limit on link sharing when utilizing th
 ##### Details Regarding Pizzatime Financials and Budgeting
 
 - It is important to note that in order to place an order with Pizzatime, you will be required to request a [Coupa Virtual Card](/handbook/business-technology/enterprise-applications/guides/coupa-virtual-cards/) for payment.
-- Please submit a [Contract Request](/handbook/marketing/regional-marketing/#regional-marketing-contract-requests) for the Coupa Virtual Card to your FMC with all the required details pertaining to your event.
+- Please submit a [Contract Request](/handbook/marketing/field-marketing/#regional-marketing-contract-requests) for the Coupa Virtual Card to your FMC with all the required details pertaining to your event.
 - **Note**: Ensure all cost estimates have been added to Allocadia. If the final Pizzatime order cost is 10% above the requested Coupa Virtual Card amount, please inform your FMC as they will need to submit a [PO Change Request](/handbook/business-technology/enterprise-applications/guides/coupa-guide/#how-to-do-a-purchase-order-change-request).
 - **Note**: The order confirmation page on Pizzatime will serve as your SOW. The steps below detail how to get to the confirmation page.
 - *To confirm which month the spend will hit, please refer to our [Prepaid Policy](/handbook/finance/accounting/#prepaid-expense-policy).*
@@ -862,7 +862,7 @@ It is important to note that there is no limit on link sharing when utilizing th
 1. Proceed to [book your Pizzatime order](https://app.pizzatime.xyz/book/date).
 1. Follow all of the prompts, selecting food & drink options relative to your event.
 1. Once you reach the confirmation/payment page, take a screenshot of the entire page. Attach this screenshot to your contract request (this serves as your SOW).
-1. Submit a [Contract Request](/handbook/marketing/regional-marketing/#regional-marketing-contract-requests) to your FMC. They will provide you with your Coupa virtual card information, once the order has been approved and the card has been issued.
+1. Submit a [Contract Request](/handbook/marketing/field-marketing/#regional-marketing-contract-requests) to your FMC. They will provide you with your Coupa virtual card information, once the order has been approved and the card has been issued.
 1. Once you have the Coupa virtual card information from your FMC, proceed to book/pay for your Pizzatime order via the Pizzatime website.
 1. Provide the payment receipt to your FMC for reference.
 
