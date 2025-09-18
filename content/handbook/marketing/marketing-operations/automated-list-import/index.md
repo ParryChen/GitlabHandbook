@@ -183,7 +183,6 @@ The following data cleanup is required for any list prior to upload or sending i
      - If there are any records who have opted out of contact for any reason, define that on the spreadsheet by selecting `Opt-in = FALSE`
      - Leave `Opt-In` empty if no other option is available
 
-
 </details>
 
 | Field Name             | Required                                  | Accepted Values                                                                                                                           | Notes                                                                                                                                                                                                                                                                   |
