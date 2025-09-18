@@ -11,7 +11,7 @@ Release Managers can have complex daily handovers.  Incident.io provides nice su
 
 ### 2. Assist in summarizing and reading out weekly release metrics like deployment blockers
 
-In our weekly Delivery meeting, we have a readout on [our metrics](https://about.gitlab.com/handbook/engineering/deployments-and-releases/#weekly-delivery-metrics-review) for how the last week went.  One of those steps is to categorize, describe and look at trends in [Deployment Blockers](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1496).  This work is currently manual.  The summarization work could be done by asking for a summary on a give release task issue ([example](https://gitlab.com/gitlab-org/release/tasks/-/issues/21317)).
+In our weekly Delivery meeting, we have a readout on [our metrics](https://about.gitlab.com/handbook/engineering/deployments-and-releases/#weekly-delivery-metrics-review) for how the last week went.  One of those steps is to categorize, describe and look at trends in [Deployment Blockers](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1496).  This work is currently manual.  The summarization work could be done by asking for a summary on a given release task issue ([example](https://gitlab.com/gitlab-org/release/tasks/-/issues/21317)).
 
 ### 3. Future extensions of chatops to ease deployment manager work
 
