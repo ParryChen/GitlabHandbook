@@ -349,7 +349,7 @@ that need to be regularly completed:
   - 18.7: {{< member-by-name "Amy Qualls" >}}
   - 18.6: {{< member-by-name "Ashraf Khamis" >}}
   - 18.5: {{< member-by-name "Zach Painter" >}}
-  - 18.4: {{< member-by-name "Russell Dickenson" >}}
+  - 18.4: {{< member-by-name "Lysanne Pinto" >}}
   - 18.3: {{< member-by-name "Isaac Durham" >}}
   - 18.2: {{< member-by-name "Lorena Ciutacu" >}}
   - 18.1: {{< member-by-name "Phillip Wells" >}}
