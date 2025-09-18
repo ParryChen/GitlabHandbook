@@ -39,7 +39,7 @@ As documented in the [Topology Service design](../topology_service.md), this ser
 We need to determine the optimal backup strategy for our Topology Service Spanner instance that:
 
 - Provides comprehensive protection against various failure scenarios
-- Maintains compliance with GitLab's disaster recovery requirements. [GitLab.com current state](../../../../gitlab-com/policies/backup/), [Gitlab.com targets](../../disaster_recovery/), [Cells targets](../infrastructure/disaster_recovery/)
+- Maintains compliance with GitLab's disaster recovery requirements. [GitLab.com current state](../../../../gitlab-com/policies/backup/), [Gitlab.com targets](../../disaster_recovery/), [Cells targets](../infrastructure/disaster_recovery.md)
 - Minimizes performance impact on production workloads
 - Balances backup persistence with operational flexibility
 - Has restore validation performed on a regular basis

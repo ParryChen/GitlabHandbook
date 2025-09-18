@@ -986,7 +986,7 @@ We implement several layers of protection beyond backups:
 | Regional outage | Multi-region failover | < 1 minute | < 1 minute |
 | Logical corruption (> 36 hours) | Incremental backup | ~1.5 hours including re-deployment | 24 hours |
 | Multi-region disaster | Multi-region failover | < 1 minute | < 1 minute |
-| Complete multi-region failure | Backup restoration | ~1.5 hours including re-deployment | 4 hours |
+| Complete multi-region failure | Backup restoration | ~1.5 hours including re-deployment | 24 hours |
 
 ## Storage Considerations
 
