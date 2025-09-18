@@ -3,12 +3,12 @@
 set -eu
 
 PUBLIC_DATA_DIR="data/public"
-PUBLIC_HANDBOOK_REF=${PUBLIC_HANDBOOK_REF:-"master"}
+WWW_GITLAB_COM_REF=${WWW_GITLAB_COM_REF:-"master"}
 
 # Only show debug info if DEBUG_DOWNSTREAM_SYNC is true
 if [[ -n "${DEBUG_DOWNSTREAM_SYNC:-}" ]]; then
   echo "=== SYNC DATA DEBUG INFO ==="
-  echo "PUBLIC_HANDBOOK_REF: ${PUBLIC_HANDBOOK_REF}"
+  echo "WWW_GITLAB_COM_REF: ${WWW_GITLAB_COM_REF}"
   echo "CI_COMMIT_SHA: ${CI_COMMIT_SHA:-'not set'}"
   echo "CI_PIPELINE_SOURCE: ${CI_PIPELINE_SOURCE:-'not set'}"
   echo "BUILD_AND_TEST_ONLY: ${BUILD_AND_TEST_ONLY:-'not set'}"
@@ -48,11 +48,11 @@ stages.yml \
 tech_stack.yml \
 "
 
-echo "=== DOWNLOADING FILES FROM COMMIT: ${PUBLIC_HANDBOOK_REF} ==="
+echo "=== DOWNLOADING FILES FROM COMMIT: ${WWW_GITLAB_COM_REF} ==="
 
 for file in $data_files; do
   outfile=$(basename "$file")
-  url="https://gitlab.com/gitlab-com/www-gitlab-com/-/raw/${PUBLIC_HANDBOOK_REF}/data/${file}"
+  url="https://gitlab.com/gitlab-com/www-gitlab-com/-/raw/${WWW_GITLAB_COM_REF}/data/${file}"
 
   download "$url" "$PUBLIC_DATA_DIR/$outfile"
   
