@@ -87,7 +87,7 @@ sequenceDiagram
 
 ## Decisions
 
-1.  STS-001: Open-source the GLGO service built for GCP integration.
-1.  STS-002: Build the GitLab Secure Token Service inside GLGO.
+1.  [STS-001: Open-source the GLGO service built for GCP integration.](./decisions/001_open_source_glgo.md)
+1.  [STS-002: Merge GLGO into IAM service.](./decisions/002_merge_glgo_into_iam_service.md)
 1.  STS-003: Implement mapping from external identities to GitLab service accounts.
 1.  STS-004: Add support for accessing GitLab APIs with JWTs minted by the GitLab STS.
