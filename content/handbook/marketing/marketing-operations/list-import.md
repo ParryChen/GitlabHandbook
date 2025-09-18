@@ -13,13 +13,13 @@ For non-event/campaign list uploads, there are a couple of ways to get leads int
 | Zoominfo w/in SFDC | self-managed | [Instruction video how to do this can be found in the handbook](/handbook/marketing/marketing-operations/zoominfo/) | Not applicable |
 | csv file | **Accepted by OPS** - 24 business hours<br><br>**Upload to SFDC** - up to 5 business days | Use [MktgOPS **general** list import request template](https://gitlab.com/gitlab-com/marketing/marketing-operations/issues/new?issuable_template=general-list-import-request), format as a Google Sheet (Gsheet) & place **link to Gsheet in issue**<br><br>Written Instructions how to use template | Ad Hoc Upload |
 
-#### Import Methods and their SLA
+## Import Methods and their SLA
 
 The SLA for each import method has been decided based on the perceived optimal response time. If a list of prospects cannot be considered "warm", please expect a turnaround time of the listed 5 day SLA and use the appropriate template.
 
 **If a last minute request, please indicate the rush request in your issue or ping OPS in `#mktgops` slack channel to discuss options**
 
-#### Import Cleaning Template - Info for Pre-MktgOps Hand-off
+## Import Cleaning Template - Info for Pre-MktgOps Hand-off
 
 Please find detailed data cleaning, formatting, and required data instructions on the [self-service page, under Data Cleaning Instructions](/handbook/marketing/marketing-operations/automated-list-import/#data-cleaning-instructions). The process is the same for both types of imports.
 
