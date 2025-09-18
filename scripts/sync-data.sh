@@ -6,7 +6,7 @@ PUBLIC_DATA_DIR="data/public"
 PUBLIC_HANDBOOK_REF=${PUBLIC_HANDBOOK_REF:-"master"}
 
 # Only show debug info if DEBUG_DOWNSTREAM_SYNC is true
-if [ "$DEBUG_DOWNSTREAM_SYNC" = "true" ]; then
+if [[ -n "${DEBUG_DOWNSTREAM_SYNC:-}" ]]; then
   echo "=== SYNC DATA DEBUG INFO ==="
   echo "PUBLIC_HANDBOOK_REF: ${PUBLIC_HANDBOOK_REF}"
   echo "CI_COMMIT_SHA: ${CI_COMMIT_SHA:-'not set'}"
@@ -57,7 +57,7 @@ for file in $data_files; do
   download "$url" "$PUBLIC_DATA_DIR/$outfile"
   
   # Only show detailed verification if DEBUG_DOWNSTREAM_SYNC is true
-  if [ "$DEBUG_DOWNSTREAM_SYNC" = "true" ]; then
+  if [[ -n "${DEBUG_DOWNSTREAM_SYNC:-}" ]]; then
     echo "=== FILE SOURCE VERIFICATION: $outfile ==="
     echo "Downloaded from URL: $url"
     echo "Content hash: $(sha256sum "$PUBLIC_DATA_DIR/$outfile" | cut -d' ' -f1)"
