@@ -96,6 +96,7 @@ We decide on the severity level from business impact, availability and security 
 #### For Data Team
 
 When determining whether to log an incident or escalate an issue to incident status, consider the following factors and use your best judgement:
+
 * whether there is immediate impact on downstream models, business operations or data consumers; 
 * whether there is an SLO breach per SLOs standards defined [here](/handbook/enterprise-data/platform/#data-sources); 
 * whether immediate action is needed to resolve the incident.
