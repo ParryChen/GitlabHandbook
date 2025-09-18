@@ -32,26 +32,20 @@ For the PREP process, our immediate focus is on establishing automated discovery
 1. **Feature Epic Discovery System**: Ensure consistency in feature epic labeling to assist in identifying feature epics requiring readiness assessments
 2. **Framework Awareness & Adoption**: Ensure new and existing work-in-progress features are properly onboarded into the FRA process
 
-For the Quality Insights app, we plan on implementing analytics for Quarantine tests and test Coverage for the Test Health vertical.
+At the same time we are investigating options for automating the PREP process. Options we are investigating are:
+
+* Using Duo Agent Platform (DAP) for initiating, coordinating and completing the assessments
+* Using a custom tool that utilizes an LLM (such as Claude) along with GitLab's official MCP server to initiate, drive and complete the assessments.
+
+For the Quality insights, the team is focused on introducing Quarantine Tests metric in the Test Health vertical.
 
 ### Next (FY26-Q4 to FY27-Q1)
 
-Next we will focus on implementing the and Single Point of Entry System with initial automation along with a tracking system for the assessments:
-
-1. **Feature Readiness Catalog**: Build comprehensive dashboard for tracking Feature Readiness status, development stage and platform availability of features that go through the FRA process
-2. **Intelligent Assessment Questionnaire**: Deploy smart questionnaire to determine required checklists based on feature characteristics
-3. **Automated MR Creation**: Automatically generate assessment MRs based on single point of entry responses
-4. **AI Agent Foundation**: Establish the foundational AI system with comprehensive knowledge of all assessment questions and domains
-5. **Evidence Collection Framework**: Implement structured evidence gathering (issues, documentation, code references) to support AI-assisted assessments
+TBA
 
 ### Future (FY27-Q2 and beyond)
 
-Advanced AI-assisted assessment system and continuous improvements:
-
-* **Intelligent Evidence Analysis**: AI agent studies collected evidence and automatically answers high-confidence assessment questions
-* **Adaptive Question Filtering**: AI removes irrelevant questions based on feature context and evidence analysis
-* **Smart Question Prioritization**: AI flags uncertain areas and prioritizes remaining questions for DRI review
-* **Progressive Disclosure**: Show only relevant checklist items based on AI analysis and user context
+TBA
 
 ## Team members
 
@@ -82,8 +76,8 @@ Our preference is to work asynchronously, within our projects issues trackers.
 
 The team does have a set of regular synchronous calls:
 
-- Feature Readiness Team meeting
-- 1-1s between the Individual Contributors and Engineering Manager
+* Feature Readiness Team meeting
+* 1-1s between the Individual Contributors and Engineering Manager
 
 ### Project Management
 
@@ -93,4 +87,4 @@ For more information on current projects, refer to [parent epic](https://gitlab.
 
 #### Status Updates
 
-- ASYNC weekly epic project status updates
+* ASYNC weekly epic project status updates
