@@ -126,7 +126,7 @@ In specific situations, to reduce the burden on development groups of handling i
 
 - **Software vendor will not release a fix**:
 
-    Software vendor has assessed the vulnerability impact and will not be releasing a security update. These issues have the label `Vulnerability::Vendor Package::Will Not Be Fixed`, and may be closed. The **vulnerability status should be dissmissed as "Acceptable risk"**.
+    Software vendor has assessed the vulnerability impact and will not be releasing a security update. These issues have the label `Vulnerability::Vendor Package::Will Not Be Fixed`, and may be closed. The **vulnerability status should be dismissed as "Acceptable risk"**.
 
 - **False positive detections**:
     
