@@ -136,7 +136,7 @@ Anyone can **halt or block a deployment to Production** by:
 When the `blocks deployments` flag is set:
 
 - **Canary deployments continue**: Deployments to staging-canary (gstg-cny) and production-canary (gprd-cny) are not blocked
-- **Migrations are not blocked**: Database migrations execute as part of canary deployments. If you would like to block migrations, please ping the Release Managers
+- **Migrations are not blocked**: Database migrations execute as part of canary deployments. If you would like to block migrations, please [contact Release Managers](/handbook/engineering/deployments-and-releases/#how-to-contact-a-release-manager)
 - **Main environment promotions are blocked**: Promotions to staging (gstg) and production (gprd) are prevented
 - **Post-deploy migrations are blocked**: The post-deployment migration pipeline is blocked
 
