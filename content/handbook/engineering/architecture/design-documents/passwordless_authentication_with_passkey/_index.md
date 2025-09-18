@@ -145,7 +145,7 @@ graph TB
     subgraph "Authenticator Layer"
         VirtualAuth[Virtual Authenticators<br/>Password Managers]
         PlatformAuth[Platform Authenticators<br/>Touch ID/Windows Hello]
-        RoamingAuth[Roaming Authenticators<br/>Security Keys/Titan/Phones]
+        RoamingAuth[Roaming Authenticators<br/>Security Keys/Phones]
     end
     
     subgraph "Client Layer"
