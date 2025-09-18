@@ -45,8 +45,6 @@ Engineering Manager: Marek Komor
 | 3        | John McDonnell      |
 | 4        | Nivetha Prabakaran |
 | 5        | Vishal Patel  |
-
-
 ## Primary Projects
 
 | Name | Description |
