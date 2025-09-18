@@ -3,9 +3,11 @@ title: "List Imports"
 description: "Processes for importing records into Marketo"
 ---
 
-# Overview
+**For event or other lead generation campaign list uploads, please use the instructions for [self-service uploads](/handbook/marketing/marketing-operations/automated-list-import/)**. 
 
-For event or other lead generation campaign list uploads, please use the instructions for [self-service uploads](/handbook/marketing/marketing-operations/automated-list-import/). The following information is for manual list uploads only. If you are unable to use the self-service import for an event/campaign upload, please open an issue with Marketing Operations for assistance.
+The following information is for manual list uploads only. If you are unable to use the self-service import for an event/campaign upload, please [open an issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/-/issues/new?type=ISSUE&description_template=event-clean-upload-list) with Marketing Operations for assistance.
+
+## Import Methods and their SLA
 
 For non-event/campaign list uploads, there are a couple of ways to get leads into our systems.
 
@@ -13,8 +15,6 @@ For non-event/campaign list uploads, there are a couple of ways to get leads int
 | :------------ | :-- | :---------- | :-------- |
 | Zoominfo w/in SFDC | self-managed | [Instruction video how to do this can be found in the handbook](/handbook/marketing/marketing-operations/zoominfo/) | Not applicable |
 | csv file | **Accepted by OPS** - 24 business hours<br><br>**Upload to SFDC** - up to 5 business days | Use [MktgOPS **general** list import request template](https://gitlab.com/gitlab-com/marketing/marketing-operations/issues/new?issuable_template=general-list-import-request), format as a Google Sheet (Gsheet) & place **link to Gsheet in issue**<br><br>Written Instructions how to use template | Ad Hoc Upload |
-
-## Import Methods and their SLA
 
 The SLA for each import method has been decided based on the perceived optimal response time. If a list of prospects cannot be considered "warm", please expect a turnaround time of the listed 5 day SLA and use the appropriate template.
 
@@ -36,16 +36,29 @@ At time of upload, a campaign should already exist in `Marketo` . Campaigns are 
 
 ### Upload Process
 
+#### Operational uploads
+
+In the event that a manual upload needs to occur for operational or transactional email needs. Note that this process can be variable depending on the purpose of the upload, so please use your discretion when selecting and building programs/smart campaigns. 
+
+- Use a current or create a new program or smart list within the [Non-Event List Loads](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/MF4394A1) folder or the appropriate [email program](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/MF4267A1).
+- For transactional emails, clone the appropriate program template. For other operational list loads, you can clone [this program](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/PG4420A1) to get started.
+- Some notable `Operational` programs already in place are listed below with links. This section will be updated on a needed basis:
+  - [Opt-Outs](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/PG6625A1)
+- For transactional email list processing for security or other related notifications, be sure to run a campaign that accomplishes the flow steps outlined in the [List Processing smart campaign](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC24593C3ZN19).
+
+#### Campaign uploads
+Campaign-related uploads. These should use the self-service import process, but in rare cases where that is not possible, the following instructions apply.
+
 In order to assure proper attribution of `MQL Scoring` and `Last Interesting Moments`, perform the following checks before any uploads occur:
 
-- If a campaign does not exist, tag the `Campaign Owner` on the `campaign epic` or `upload issue` to ask for campaign creation
-- Check that the campaign's `tokens` are filled in, which are found under the `My Tokens` tab in the main campaign
+- If a campaign does not exist, tag the `Campaign Owner` on the `campaign epic` or `upload issue` to ask for campaign creation and token completion.
+- Check that the campaign's `tokens` are filled in, which are found under the `My Tokens` tab in the main campaign.
   - `Tokens` are used via `Smart Campaigns` to apply `Last Interesting Moments` to all leads whom appear in the campaign. The minimum `tokens` that should be used relate to the campaign's `Event Name`, `Event Date` and `Landing Page URL`. Without these filled out, `Last Interesting Moments` will fill in permanently `blank`
 - Review the components of the campaign. The needed components include:
   - `Static List(s)` in which to load lead list(s). The `static list(s)` should be renamed to resemble the program name. Depending on the campaign template, there may be more than one `static list` available. Some templates have been automated in a way that will fully launch relevant `Smart Campaigns` to append all relevant data, including `Campaign Member Statuses` and other important fields
-  - `Smart List` for finding loading errors, or leads Marketo perceives as `duplicates`. If the `Smart List` list is not present, create a `Smart List` with the following filters: `Member of Program = current program name` and `SFDC Created Date = is empty`
-  - `Smart Campaign` that triggers a `flow` when leads are added to the campaign's static list(s). This flow should set to append data to all of the following fields **if the fields are empty ONLY**: `Acquisition Program` and `Person Source` (same as `Initial Source` in SFDC). This `Smart Campaign` should end with a `Wait 5 Minutes` followed by `Change Program Status: Registered -> No Show`
-  - `Smart Campaign` to add an `Interesting Moment`. Check there are enough `triggers` and `flows` to activate for each `Campaign Member Status` that appears on the list. Usually these include, but are not limited to: `Attended`, `Attended On-Demand`, `Visited Booth` and `No Show`. A general rule is to not include `Registered`, `Sales Nominated` or `Marketing Nominated`. The previously mentioned `tokens` will be used to apply the full event data of the `Interesting Moments` to the leads. Depending on the template, sometimes this `Smart Sampaign` and the previously mentioned campaign are one and the same
+  - `Smart Campaign` that triggers a `flow` when leads are added to the campaign's static list(s). This flow should set the following fields **if the fields are empty ONLY**: `Acquisition Program` and `Person Source` (same as `Initial Source` in SFDC), and `Change Program Status: to relevant status`. If updating no shows, you will need to add a flow step for `Registered > No Show`. On most program templates, we have a Manual List Upload Smart Campaign to help with this.
+  - For campaign related uploads only: `Smart Campaign` to add an `Interesting Moment`. Check there are enough `triggers` and `flows` to activate for each `Campaign Member Status` that appears on the list. Usually these include, but are not limited to: `Attended`, `Attended On-Demand`, `Visited Booth` and `No Show`. A general rule is to not include `Registered`, `Sales Nominated` or `Marketing Nominated`. The previously mentioned `tokens` will be used to apply the full event data of the `Interesting Moments` to the leads. Depending on the template, sometimes this `Smart Campaign` and the previously mentioned campaign are one and the same
+
 
 #### Best Practices and Procedure
 
@@ -66,16 +79,6 @@ In order to assure proper attribution of `MQL Scoring` and `Last Interesting Mom
 1. After verified completion of all tasks, remove ~"List Upload: Ready" label and notify in the issue of upload completion. Adjust the "MktgOps" label and apply a milestone
 1. Close list upload issue
 
-#### Operational uploads
-
-In the event that a manual upload needs to occur for operational needs:
-
-- Use a current or create a new program or smart list within the [Non-Event List Loads](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/MF4394A1) folder
-  - If creating a new program or smart list, start by making a new, appropriately named sub-folder under the `Non-Event List Loads` folder
-- Create a new program or smart list within the appropriate folder by right clicking the correct folder
-  - If creating a new program, select the correct `Channel` for the task. For most non-event uploads, `Operational` should work
-- Some notable `Operational` programs already in place are listed below with links. This section will be updated on a needed basis:
-  - [Opt-Outs](https://engage-ab.marketo.com/?munchkinId=194-VVC-221#/classic/MF6347A1)
 
 ### Trusted vs Non-Trusted Imports
 
