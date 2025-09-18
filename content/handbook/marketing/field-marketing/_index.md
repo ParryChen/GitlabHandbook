@@ -32,7 +32,7 @@ We want to be the most innovative and pipeline centric team within the marketing
 
 ### Owned Virtual Events
 
-For more information regarding the various owned virtual events the team runs, please visit the [**Field Marketing Owned Virtual Events**](/handbook/marketing/field-marketing/regional-marketing-owned-virtual-events/) page.
+For more information regarding the various owned virtual events the team runs, please visit the [**Regional Marketing Owned Virtual Events**](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/) page.
 
 ### Executive Roundtables
 
@@ -272,7 +272,7 @@ Complete details on how GitLab Sales handles rules of Account Engagement can be 
 
 Please note that the process for rescheduling or canceling a webcast or virtual workshop involves additional steps. For details regarding these instructions, please see below.
 
-Please see process [here](/handbook/marketing/field-marketing/regional-marketing-owned-virtual-events/#rescheduling-a-workshop-or-webcast) for rescheduling and [here](/handbook/marketing/field-marketing/regionalmarketing-owned-virtual-events/#canceling-a-workshop-or-webcast) for canceling.
+Please see process [here](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#rescheduling-a-workshop-or-webcast) for rescheduling and [here](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#canceling-a-workshop-or-webcast) for canceling.
 
 For all other event types (including in-person workshops), please see instructions below.
 

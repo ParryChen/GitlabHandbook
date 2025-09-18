@@ -25,9 +25,7 @@ In most cases we work closely with an advocate within an account to drive produc
 
 1. The FMM works with the account team (SAL, AE, SA, TAM) to determine accounts to be targeted and choose the relevant topic ([currrently vailable topics](https://drive.google.com/drive/folders/1L_kd6QudSWcvAKDM-h6oPvvC6LiNj_ER))
 1. The FMM sets up the [event](/handbook/marketing/events/#event-execution) and is hosted on the team member's personal zoom account.
-1. Before the Lunch and Learn session, the participants receive an e-voucher (example value $25), uber eat gift card, Just Eat or similar depending on availability in their area. The FMC will coordinate the advanced purchase of these vouchers and send through a [Reachdesk campaign](/handbook/marketing/marketing-operations/#e-gift-cards-and-reward-pass). Small swag items (e.g Stickers and socks) can be sent instead of food vouchers.
-1. If budget allows, the participants may receive a GitLab swag gift through a [Reachdesk Landing Page](/handbook/marketing/marketing-operations/#creating-a-landing-page)
-1. All participants are followed up by email with session recording and SDR/SALs direct follow-up.
+1. Before the Lunch and Learn session, the participants receive an e-voucher (example value $25), uber eat gift card, Just Eat or similar depending on availability in their area. The FMC will coordinate the advanced purchase of these vouchers.
 
 ## Webcasts and Workshops Hosted on the Regional Marketing Zoom License
 
@@ -254,7 +252,7 @@ Buckle up! There are a lot of tokens, but for good reason. This is an **advanced
 These will be completed by the FMC when setting up the Marketo program.
 
 - `{{my.utm}}` - UTM to track traffic to the proper campaign in reporting dashboards (append integrated campaign utm or program name, if webcast is not part of an integrated campaign, to the utm campaign token)
-  - If this is a joint campaign with a partner, make sure the partner includes `utm_partnerid=` [more details here](/handbook/marketing/marketing-operations/campaigns-and-programs/#joint-gitlab-and-partner-campaigns). For a list of IDs for each partner, [go here](/handbook/marketing/marketing-operations/campaigns-and-programs/#crm-partner-id).
+  - If this is a joint campaign with a partner, make sure the partner includes `utm_partnerid=`.
 - `{{my.partner name}}` - If this is a campaign run with a partner, you may list mulitple here
 - `{{my.webcastDate}}` - the webcast LIVE date
 - `{{my.webcastTime}}` - token with the webcast time in local timezone/UTC timezone
@@ -589,7 +587,6 @@ PLEASE NOTE: The below instructions are only for virtual workshops. If you are r
 
 #### FMC Tasks
 
-- The FMC will update the event listing in the [Marketing Calendar](/handbook/marketing/#marketing-calendar) with the updated date.
 - The FMC will update the date in the [GitLab Hosted Zoom Webcasts](https://calendar.google.com/calendar/u/0?cid=Z2l0bGFiLmNvbV8xcXZlNmc4MWRwOTFyOWhldnRrZmQ5cjA5OEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t) calendar invite.
 - The FMC will submit an MR to remove the Webcast listing on the [Events Page](/handbook/marketing/events/#how-to-add-events-to-aboutgitlabcomevents) so we are not promoting an outdated event (FMC will re-submit a new listing in steps further below).
 - The FMC will update the epic details and sub-issue due dates (and issue titles), as well as make the necessary changes to any upcoming asset send dates. If there are any emails scheduled to send, the FMC will ping MOps specifically in those issues to have them unschedule the sends first.
@@ -1012,20 +1009,6 @@ prize to. Option to CC the SAE who is tied to the account to allow them visibili
 
 Normal FM close process: Send follow-up email, gather recap information from the team and close the issue.
 
-### Location for Slide decks and project references
-
-GDrive Folder:
-
-Base Lab Project (example below):
-
-| Agenda Item | Slide Deck | Labs | Project Link (If any) | Status |
-| ------ | ------ | ------ | ------ | ------ |
-| Technology Review | [Deck](https://docs.google.com/presentation/d/1XZmOqN6S2XCVrMi1UR5SYSfTdAaCLSk6u_506--5oDY/edit#slide=id.g7dd1ed64d9_0_5929)  | | |
-| Introduction to GitLab |  [Deck](https://docs.google.com/presentation/d/1ElGXe8eUwBpeZzQENYeRTHLj7TL8jdx2o44_YjuAfu4/) |  | | |
-| Using GitLab as a PM tool | [Deck](https://docs.google.com/presentation/d/1wYRdM7dIdLT0OESJDUnlpw9hqIXXtOvzE7ha3YCdq9Y/edit?usp=sharing) | [Lab](https://docs.google.com/presentation/d/1rpK-TfxzK8BvvIUWqTzYTXMDbB7M1SP9NoBs-jZkZ90/edit?usp=sharing) |[Project](https://gitlab.com/gitlab-com/customer-success/workshops/virtual-devops-workshop) | |
-| GitLab Basics for Developers | [Deck](https://docs.google.com/presentation/d/1K1By7nvz9O0DqRFzd6QiNKWSB_14yv1gugBTYAVD8Xo/edit?usp=sharing) |[Lab](https://docs.google.com/presentation/d/1rpK-TfxzK8BvvIUWqTzYTXMDbB7M1SP9NoBs-jZkZ90/edit?usp=sharing) |
-[Project](https://gitlab.com/gitlab-com/customer-success/workshops/virtual-devops-workshop) | |
-| Digging deeper in to CI/CD | [Deck](https://docs.google.com/presentation/d/1ZI4jw0UsT-X6IkorhM5TMBDIZOXNYTk_DM9apXrtZdU/edit?usp=sharing) | [Lab](https://docs.google.com/presentation/d/1rpK-TfxzK8BvvIUWqTzYTXMDbB7M1SP9NoBs-jZkZ90/edit?usp=sharing) |[Project](https://gitlab.com/gitlab-com/customer-success/workshops/virtual-devops-workshop) | |
 
 ## Owned Events Hosted on Personal Zoom Accounts
 
