@@ -9,7 +9,7 @@ owning-stage: "~devops::sec"
 toc_hide: true
 ---
 
-{{< design-document-header >}}
+{{< engineering/design-document-header >}}
 
 ## Summary
 
@@ -38,12 +38,12 @@ GitLab principals using OIDC identity tokens from external identity providers.
 
 ## Requirements
 
-1.  GitLab users can define a list of external identity providers that are allowed to access
+1. GitLab users can define a list of external identity providers that are allowed to access
     GitLab resources within configured groups and projects.
-1.  GitLab users can map external identities to GitLab service accounts.
-1.  GitLab users can define rules for the mapping using claims from external identity tokens.
-1.  GitLab users can audit access granted to external identities through audit logs.
-1.  External identity tokens can be used to authenticate with GitLab APIs, provided the external
+1. GitLab users can map external identities to GitLab service accounts.
+1. GitLab users can define rules for the mapping using claims from external identity tokens.
+1. GitLab users can audit access granted to external identities through audit logs.
+1. External identity tokens can be used to authenticate with GitLab APIs, provided the external
     identity provider is properly configured in GitLab.
 
 ## Proposal
@@ -87,7 +87,7 @@ sequenceDiagram
 
 ## Decisions
 
-1.  [STS-001: Open-source the GLGO service built for GCP integration.](./decisions/001_open_source_glgo.md)
-1.  [STS-002: Merge GLGO into IAM service.](./decisions/002_merge_glgo_into_iam_service.md)
-1.  STS-003: Implement mapping from external identities to GitLab service accounts.
-1.  STS-004: Add support for accessing GitLab APIs with JWTs minted by the GitLab STS.
+1. [STS-001: Open-source the GLGO service built for GCP integration.](./decisions/001_open_source_glgo.md)
+1. [STS-002: Merge GLGO into IAM service.](./decisions/002_merge_glgo_into_iam_service.md)
+1. STS-003: Implement mapping from external identities to GitLab service accounts.
+1. STS-004: Add support for accessing GitLab APIs with JWTs minted by the GitLab STS.
