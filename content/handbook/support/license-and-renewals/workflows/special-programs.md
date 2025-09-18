@@ -46,16 +46,6 @@ In this case, please direct customers to contact the appropriate inbox under the
 
 - [ZD#382970](https://gitlab.zendesk.com/agent/tickets/382970)
 
-### Organisation not appearing in SheerID list
-
-Please direct customers to contact the appropriate inbox under the ['Program-specific contact inboxes' section](#program-specific-contact-inboxes).
-
-If after several days the customer reports they have not heard back from the Community Programs team, please reassure them and raise the ticket in `#community-programs` (ideally providing the email address the customer contacted the team with).
-
-#### Example Tickets
-
-- [ZD#375293](https://gitlab.zendesk.com/agent/tickets/375293)
-
 ### "This code has already been used." error when attempting to redeem coupon
 
 Please raise the ticket in `#community-programs` as the coupon may have been erroneously issued.
