@@ -1231,10 +1231,11 @@ GitLab team members DO NOT have signature authority. This means that FMMs are no
 
 #### Certificate of Insurance (COI)
 
-Our standard COI runs from October 1 - September 30 of the following year. A renewed COI 
-If a COI is requested by a vendor, please email our broker at `GitLabcertrequests@lockton.com` and specify your request.
+Our standard COI runs from October 1 to September 30 of the following year. Our current COI can be found [in this gdrive](https://drive.google.com/drive/u/0/folders/1swllrjk5rHUSdXKAyVT3UPEhAyHy2Sz0). GitLab's legal team works with our broker to renew our policy each year and a new COI will be available towards the end of September. Some venues will ask for our standard COI as proof of insurance, in which case, you can send our current COI to them with no changes. However, some venues require we add certain vendors as insurers to the standard COI. In this case, please follow the below instructions.
+
+- Please email our broker at `GitLabcertrequests@lockton.com`
 - Include the insurance clause (copied or a screenshot of the clause from the contract) that states what the vendor requires in the COI
-- 
+- Once the broker provides the customized COI, please send to the vendor. Note that the adjusted COI can only be utilized for that particular event.
 
 #### Coupa Card Versus Navan Card
 
