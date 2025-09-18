@@ -1,30 +1,30 @@
 ---
-title: 'GitLab WLIF: STS-001 Open source GLGO'
+title: 'GitLab WLIF: STS-001 Open-Source GLGO'
 toc_hide: true
 ---
 
 ## Context
 
-We built GLGO as an identity translation layer between GitLab and Google Cloud
-Platform / AWS. Now we plan to extend it to become a generic-purpose GitLab
-Secure Token Service: a service which will be able to mint tokens users will
-then be able to use to authenticate against GitLab APIs.
+We developed GLGO as an identity translation layer between GitLab and cloud providers like
+Google Cloud Platform and AWS. We now plan to extend it into a general-purpose
+GitLab Secure Token Service (STS). This service will be responsible for minting tokens that
+users can use to authenticate with GitLab APIs.
 
 ## Decision
 
-Make GLGO open-source project, using permissive licensing.
+We have decided to make GLGO an open-source project under a permissive license.
 
 ## Consequences
 
-GLGO will be available for the community to audit and contribute to.
+Making GLGO open-source will allow the community to audit the code and contribute to its
+development.
 
 ## Alternatives
 
-Keeping GLGO as a closed-source project will limit its availability in GitLab
-distribution packages, which can hinder our plans to deliver GitLab WLIF and
-other engineering projects which could depend on us having GLGO available
-everywhere.
+Keeping GLGO as a closed-source project would limit its availability in GitLab distribution
+packages. This could hinder our plans to deliver GitLab Workload Identity Federation and other
+engineering projects that depend on GLGO's availability.
 
-We can build the functionality which today belongs to GLGO inside GitLab Rails,
-but this would not provide sufficient isolation of authentication data and
-signing material from the rest of GitLab monolith.
+While we could build this functionality directly into GitLab Rails, it would not provide
+sufficient isolation for authentication data and signing materials from the rest of the
+GitLab monolith.

@@ -1,5 +1,5 @@
 ---
-title: GitLab Workload Identity Federation
+title: "GitLab Workload Identity Federation"
 status: proposed
 creation-date: "2025-03-21"
 authors: [ "@grzesiek" ]
@@ -13,54 +13,47 @@ toc_hide: true
 
 ## Summary
 
-Today, the main way in which machine-type identities interact with GitLab is vy
-using Personal Access Tokens. Because of Personal Access Token being relatively
-long-lived tokens, there is a significant risk associated with PATs leaking or
-being stolen by malicious actors.
+Currently, the primary method for machine-type identities to interact with GitLab is through
+Personal Access Tokens (PATs). Since PATs are relatively long-lived, there is a significant
+risk of them being leaked or stolen by malicious actors.
 
-Users are often using OAuth access tokens too, to rely on shorter-lived
-credentials. This is not perfect, however, because OAuth tokens are
-impersonating human-users and can't be easily associated with service accounts,
-and tools built for machine-type identities.
+While users sometimes use OAuth access tokens for shorter-lived credentials, this approach is not
+ideal. OAuth tokens impersonate human users and cannot be easily associated with service accounts
+or tools designed for machine-type identities.
 
-There is an alternative solution, widely adopted across the industry. It is
-[workload identity federation](https://cloud.google.com/iam/docs/workload-identity-federation),
-built on top of OpenId Connect (OIDC). GitLab users are already using this
-method to authenticate with Google Cloud Platform or AWS, but there is no way
-to authenticate with GitLab by using identity federation.
+A widely adopted alternative in the industry is [workload identity federation](https://cloud.google.com/iam/docs/workload-identity-federation),
+which is built on top of OpenID Connect (OIDC). GitLab users already use this method to authenticate
+with platforms like Google Cloud Platform and AWS, but there is no way to authenticate with GitLab
+using identity federation.
 
-This design doc describes the way towards GitLab Workload Identity Federation:
-making GitLab users able to grant access to GitLab instance to external
-identities by mapping external principals onto GitLab identities, and defining
-rules around how the authentication and authorization is supposed to work for
-those principals.
+This design document outlines the path toward implementing GitLab Workload Identity Federation.
+This will enable GitLab users to grant access to a GitLab instance to external identities by
+mapping external principals to GitLab identities and defining rules for their authentication
+and authorization.
 
 ## Goals
 
-Add support for GitLab being able to recognize external identities, and to map
-those external indentities onto GitLab principals, by using OIDC identity
-tokens comming from external identity providers.
+The main goal is to add support for GitLab to recognize external identities and map them to
+GitLab principals using OIDC identity tokens from external identity providers.
 
 ## Requirements
 
-1. GitLab users are able to define a list of external identity provides which
-will be allowed to access GitLab resources within configured groups / projects.
-1. GitLab users can map external identities onto GitLab service accounts.
-1. GitLab users can define the rules governing the mapping using claims carried
-by external identity tokens.
-1. GitLab users can audit access granted to external identities using audit logs.
-1. External identity token can be used to authenticate with GitLab APIs
-provided that the external identity provider has been properly added and
-confiured in GitLab.
+1.  GitLab users can define a list of external identity providers that are allowed to access
+    GitLab resources within configured groups and projects.
+1.  GitLab users can map external identities to GitLab service accounts.
+1.  GitLab users can define rules for the mapping using claims from external identity tokens.
+1.  GitLab users can audit access granted to external identities through audit logs.
+1.  External identity tokens can be used to authenticate with GitLab APIs, provided the external
+    identity provider is properly configured in GitLab.
 
 ## Proposal
 
-Build a token exchange service which will read GitLab Workload Identity
-Federation rules from GitLab API based on this metadata, it will be able to
-recognize and validate identity tokens issued by external identity providers.
-The claims in the identity tokens will be used to map external identity onto
-GitLab principal. After a successful mapping, GitLab STS will mint another
-token which will be used by client SDKs to interact with GitLab APIs.
+The proposed solution is to build a token exchange service that reads GitLab Workload Identity
+Federation rules from the GitLab API. Based on this metadata, the service will recognize and
+validate identity tokens from external identity providers. The claims in these tokens will be
+used to map an external identity to a GitLab principal. After a successful mapping, the GitLab
+Secure Token Service (STS) will mint a new token that client SDKs can use to interact with
+GitLab APIs.
 
 ```mermaid
 sequenceDiagram
@@ -94,7 +87,7 @@ sequenceDiagram
 
 ## Decisions
 
-1. STS-001: Open source GLGO service built for GCP integration.
-1. STS-002: Build GitLab Secure Token Service inside GLGO.
-1. STS-003: Implement external identity to GitLab service account mapping.
-1. STS-004: Add support for accessing GitLab APIs with JWTs minted by GitLab STS.
+1.  STS-001: Open-source the GLGO service built for GCP integration.
+1.  STS-002: Build the GitLab Secure Token Service inside GLGO.
+1.  STS-003: Implement mapping from external identities to GitLab service accounts.
+1.  STS-004: Add support for accessing GitLab APIs with JWTs minted by the GitLab STS.
