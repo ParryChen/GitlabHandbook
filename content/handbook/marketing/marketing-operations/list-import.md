@@ -2,6 +2,7 @@
 title: "List Imports"
 description: "Processes for importing records into Marketo"
 ---
+
 # Overview
 
 For event or other lead generation campaign list uploads, please use the instructions for [self-service uploads](/handbook/marketing/marketing-operations/automated-list-import/). The following information is for manual list uploads only. If you are unable to use the self-service import for an event/campaign upload, please open an issue with Marketing Operations for assistance.
