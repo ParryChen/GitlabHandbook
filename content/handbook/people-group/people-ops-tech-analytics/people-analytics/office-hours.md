@@ -84,6 +84,7 @@ To accommodate GitLab's global workforce, we alternate between different time zo
 ## Getting Help Between Sessions
 
 While Office Hours provide regular touchpoints, don't hesitate to reach out between sessions for:
+
 * **Urgent Requests**: Use our [People Analytics project](https://gitlab.com/gitlab-com/people-group/people-analytics/general/) issue templates
 * **Quick Questions**: Reach out directly through Slack in the `#people-analytics` channel
 * **Complex Projects**: Schedule dedicated sync meeting to talk through your needs
@@ -140,4 +141,5 @@ Absolutely! Submit topic requests through the agenda document or reach out to th
 ### What if my question requires sensitive data discussion?
 
 While Office Hours are great for general guidance, questions involving sensitive individual data should be handled through private consultations. Reach out to us directly to schedule dedicated time.
+
 </details>
