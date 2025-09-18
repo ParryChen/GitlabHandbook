@@ -19,4 +19,4 @@ We are looking at further extending chatops to add a deployment manager like rol
 
 ### 4. Automation of Backport work
 
-With the extension of the [maintenance policy soft launching](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/21474), we are continueing to look at ways to make it easer for development teams to do backports to supported versions.  Part of that work is creating MRs to stable branches after a bug has been for the version currently in development.  We wonder if Duo Agent could help create these backport MRs.
+With the extension of the [maintenance policy soft launching](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/21474), we are continuing to look at ways to make it easier for development teams to do backports to supported versions.  Part of that work is creating MRs to stable branches after a bug has been fixed for the version currently in development.  We wonder if Duo Agent could help create these backport MRs.
