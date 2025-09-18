@@ -387,7 +387,6 @@ Below are tools in the Marketing Technology stack, organized by tier.
 - [EveryOne Social](/handbook/marketing/integrated-marketing/digital-strategy/social-marketing/team-member-social-advocacy/#team-member-social-media-advocacy-and-enablement)
 - [Vimeo](/handbook/marketing/marketing-operations/vimeo/) (Brand)
 - [Zendesk Community](/handbook/marketing/developer-relations/workflows-tools/#tool-stack-overview)
-- [Typeform](/handbook/marketing/marketing-operations/typeform/)
 
 ### Requesting access to an existing tool
 
