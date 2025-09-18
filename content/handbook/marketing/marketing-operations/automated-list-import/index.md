@@ -439,7 +439,7 @@ The following data cleanup is required for any list prior to upload or sending i
 | Zambia |
 | Zimbabwe |
 
-**State Values **
+**State Values**
 
 | Country | States/Provinces |
 |---------|------------------|
@@ -531,6 +531,7 @@ The following data cleanup is required for any list prior to upload or sending i
 **Employees bucket (not required)**
 
 Acceptable values:
+
 - 1-99
 - 100-499
 - 500-1,999
