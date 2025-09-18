@@ -48,7 +48,7 @@ FMMs should work with Large & MM sales teams to determine these cities.
 
 ### Field Marketing Owned Virtual Events
 
-For more information regarding the various owned virtual events the team runs, please visit the [**Field Marketing Owned Virtual Events**](/handbook/marketing/regional-marketing/regional-marketing-owned-virtual-events/) page.
+For more information regarding the various owned virtual events the team runs, please visit the [**Field Marketing Owned Virtual Events**](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/) page.
 
 ### Executive Roundtables
 

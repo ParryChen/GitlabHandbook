@@ -1,6 +1,6 @@
 ---
-title: "Regional Marketing Owned Virtual Events"
-description: "Step by Step instructions for Regional Marketers on how to set up various owned virtual events."
+title: "Field Marketing Owned Virtual Events"
+description: "Step by Step instructions for Field Marketers on how to set up various owned virtual events."
 ---
 
 ## Overview of Zoom Virtual Event Types
