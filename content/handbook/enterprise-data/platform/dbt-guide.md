@@ -136,6 +136,7 @@ Recommended workflow for anyone running a Mac system.
   - If you get an error like this `ssh: connect to host gitlab.com port 22: Operation timed out fatal: Could not read from remote repository.`, and you've made sure you have correct access rights and the repository exists, then it could be an SSH issue where SSH connections to GitLab on port 22 were being blocked by network/firewall. To colve this, configure SSH to use GitLab's alternative SSH service on port 443.
     
     Steps:
+    
     1. Update SSH config for GitLab. Change the port in ~/.ssh/config file. 
 
     ```bash
@@ -980,8 +981,8 @@ With a sample table the developer creates a table that represents a sub set of t
 Workflow steps:
 
 - Clone the target sample tables
-  - Using a command such as [`clone-dbt-select-local-user`](/handbook/enterprise-data/platform/dbt-guide/#cloning-into-local-user-db) ensure that there is a full data table to sample from.
-- Configure the sample for each table to be created
+  - Using a command such as [`clone-dbt-select-local-user`](/handbook/enterprise-data/platform/dbt-guide/#cloning-models-locally) ensure that there is a full data table to sample from.
+- Configure the sample for each table to be createdhttps://handbook.gitlab.com
   - Samples are configured in the `samples` macro in the `samples_yml` variable
 
     ```yml
@@ -1321,7 +1322,7 @@ This single snapshot table, due to its SCD Type 2 nature, captures the entire hi
 
 For more on snapshots, including examples, go to [dbt docs](https://docs.getdbt.com/docs/build/snapshots).
 
-Take note of how we [talk about and define snapshots](/handbook/enterprise-data/platform/#snapshots-definition).
+Take note of how we [talk about and define snapshots](/handbook/enterprise-data/platform/#snapshots).
 
 #### Create snapshot tables with `dbt snapshot`
 
@@ -1657,7 +1658,7 @@ Increasing the warehouse size will not always mean an increase in performance an
 - If refactoring has not improved the Model Efficiency, an increase to the Warehouse Size may be warranted.
 - If Model Efficiency is Good but the model is reaching the timeout limit for the warehouse then an increase to the Warehouse Size may be warranted.
 
-The [Snowflake warehouse sizing](/handbook/enterprise-data/platform/pipelines/snowflake-warehouse-optimization/) handbook page has guidelines on properly sizing dbt models.
+The [Snowflake warehouse sizing](/handbook/enterprise-data/platform/snowflake-warehouse-optimization/) handbook page has guidelines on properly sizing dbt models.
 
 ## Upgrading dbt
 
