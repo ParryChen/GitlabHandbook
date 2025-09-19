@@ -48,7 +48,7 @@ toc_hide: true
 
 This document proposes implementing [FIDO2/WebAuthn](https://fidoalliance.org/fido2/) compliant [passkey](https://developers.google.com/identity/passkeys) support to enable [passwordless authentication](https://auth0.com/docs/authenticate/passwordless) and be a [two-factor authentication](https://docs.gitlab.com/user/profile/account/two_factor_authentication/) alternative in GitLab. Passkeys provide a more secure and user-friendly replacement to username & passwords, by leveraging [cryptographic keys](https://en.wikipedia.org/wiki/Public-key_cryptography) stored on user [authenticators](https://www.w3.org/TR/webauthn-2/#authenticator).
 
-The implementation extends our existing WebAuthn infrastructure, maintaining full backward compatibility with current 2FA implementations while enabling users to authenticate without passwords using [platform](https://www.w3.org/TR/webauthn-2/#platform-authenticators) (Touch ID, Windows Hello), [roaming authenticators](https://www.w3.org/TR/webauthn-2/#roaming-authenticators) (YubiKeys, phones), or [virtual](https://developers.google.com/identity/passkeys/supported-environments#virtual-authenticators) (password managers).
+The implementation extends our existing WebAuthn infrastructure, maintaining full backward compatibility with current 2FA implementations while enabling users to authenticate without passwords using [platform](https://www.w3.org/TR/webauthn-2/#platform-authenticators) (Touch ID, Windows Hello), [roaming authenticators](https://www.w3.org/TR/webauthn-2/#roaming-authenticators) (security keys), or [virtual authenticators](https://developers.google.com/identity/passkeys/supported-environments#virtual-authenticators) (password managers).
 
 ## Motivation
 
@@ -121,13 +121,13 @@ All phased work will be managed and tracked via this [epic](https://gitlab.com/g
 
 ### Key Design Decisions
 
-1. Single Table Approach
+**Single Table Approach**
 
 - Reuse webauthn_registrations table to avoid data duplication
 - Add a `passkey_eligible` column to store a boolean for passkey eligibility
 - Add an `:authentication_mode` column to store an enumerable attribute to differenciate between passkeys (passwordless) and all other webauthn credentials (second-factor)
 
-1. Backward Compatibility
+**Backward Compatibility**
 
 - Gated behind feature flags
 - Default `authentication_mode: 'second_factor'` maintains existing 2FA behavior
@@ -355,7 +355,7 @@ During the registration of a new WebAuthn device for 2FA, we would send a reques
 
 If it returns `credProps.rk == true`, it confirms that the user's credential is discoverable(passkey) and their authenticator is `passkey_eligible`.
 
-This means that after phase 1's release, users will have to [re-register](https://www.w3.org/TR/webauthn-2/#sctn-authenticator-credential-properties-extension) their exisiting 2FA WebAuthn devices before we can suggest upgrading to passkeys. 
+This means that after phase 1's release, users will have to [re-register](https://www.w3.org/TR/webauthn-2/#sctn-authenticator-credential-properties-extension) their existing 2FA WebAuthn devices before we can suggest upgrading to passkeys. 
 
 The request options will be:
 
@@ -368,7 +368,7 @@ def base_webauthn_request_params
       name: current_user.username,
       displayName: current_user.name 
     },
-    exclude: current_user.exisiting_webauthn_credentials,
+    exclude: current_user.existing_webauthn_credentials,
     authenticator_selection: { 
       user_verification: 'discouraged',
       residentKey: 'preferred' # This will try to create a passkey if applicable, else non-discoverable (current default)
@@ -394,11 +394,11 @@ Instrument the adoption of passkeys with the following suggested metrics:
 
 ### Audit Events
 
-All passkey operations logged with context as audit-events
+All passkey operations logged with context as audit-events.
 
 ### Documentation
 
-Collaborate with UX, Technical writing and Product to create an extensive documentation to education and clarify the phase released. See this [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/569727) for more details.
+Collaborate with UX, Technical Writing, and Product teams to create comprehensive documentation that educates users about the phased release. See this [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/569727) for more details.
 
 ## Application Security 
 
