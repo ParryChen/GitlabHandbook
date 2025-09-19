@@ -9,8 +9,7 @@ echo "[]" >vale-codequality.json
 # if CI_PROJECT_ID matches the current project and CI_PIPELINE_SOURCE is not from a merge request, then it is not a fork
 if [ "${CI_MERGE_REQUEST_SOURCE_PROJECT_PATH:-}" = "gitlab-com/content-sites/handbook" ] || ([ "${CI_PROJECT_ID:-}" = "42817607" ] && [ "${CI_PIPELINE_SOURCE:-}" != "merge_request_event" ]); then
     BRANCH_POINT="$(git merge-base "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}" "origin/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}")"
-    MODIFIED_VALE_FILES="$(git diff --name-only --diff-filter=d "${BRANCH_POINT}" "origin/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep '^\.vale' || true)"
-    MODIFIED_CI_CONFIG="$(git diff --name-only --diff-filter=d "${BRANCH_POINT}" "origin/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep '^\.gitlab-ci\.yml$' || true)"
+    MODIFIED_DEPENDENCY_FILES="$(git diff --name-only --diff-filter=d "${BRANCH_POINT}" "origin/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep -E '(^\.vale|\.gitlab-ci\.yml$)' || true)"
     MODIFIED_MD_FILES="$(git diff --name-only --diff-filter=d "${BRANCH_POINT}" "origin/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep '^content/.*\.md$' || true)"
 elif [ -n "${CI_PROJECT_ID:-}" ]; then
     # assume otherwise it's a fork
@@ -19,8 +18,7 @@ elif [ -n "${CI_PROJECT_ID:-}" ]; then
     git remote add fork "${CI_MERGE_REQUEST_SOURCE_PROJECT_URL}"
     git fetch fork "${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}"
     BRANCH_POINT="$(git merge-base "origin/${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}")"
-    MODIFIED_VALE_FILES="$(git diff --name-only "${BRANCH_POINT}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep '^\.vale' || true)"
-    MODIFIED_CI_CONFIG="$(git diff --name-only "${BRANCH_POINT}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep '^\.gitlab-ci\.yml$' || true)"
+    MODIFIED_DEPENDENCY_FILES="$(git diff --name-only "${BRANCH_POINT}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep -E '(^\.vale|\.gitlab-ci\.yml$)' || true)"
     MODIFIED_MD_FILES="$(git diff --name-only "${BRANCH_POINT}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" | grep '^content/.*\.md$' || true)"
     echo "CI_MERGE_REQUEST_TARGET_BRANCH_NAME: ${CI_MERGE_REQUEST_TARGET_BRANCH_NAME}"
     echo "CI_MERGE_REQUEST_SOURCE_PROJECT_URL: ${CI_MERGE_REQUEST_SOURCE_PROJECT_URL}"
@@ -33,17 +31,16 @@ elif [ -n "$1" ]; then
       STARTING_COMMIT="main..."
     fi
 
-    MODIFIED_VALE_FILES="$(git diff --name-only --diff-filter=d "${STARTING_COMMIT}$1" | grep '^\.vale' || true)"
-    MODIFIED_CI_CONFIG="$(git diff --name-only --diff-filter=d "${STARTING_COMMIT}$1" | grep '^\.gitlab-ci\.yml$' || true)"
+    MODIFIED_DEPENDENCY_FILES="$(git diff --name-only --diff-filter=d "${STARTING_COMMIT}$1" | grep -E '(^\.vale|\.gitlab-ci\.yml$)' || true)"
     MODIFIED_MD_FILES="$(git diff --name-only --diff-filter=d "${STARTING_COMMIT}$1" | grep '^content/.*\.md$' || true)"
 else
     echo "No branch specified. If testing locally, specify source branch to check against main."
     exit 1
 fi
 
-# Check if Vale version changed in CI config
+# Check if Vale version changed in CI config (only if .gitlab-ci.yml was modified)
 VALE_VERSION_CHANGED=""
-if [ -n "${MODIFIED_CI_CONFIG}" ]; then
+if echo "${MODIFIED_DEPENDENCY_FILES}" | grep -q '\.gitlab-ci\.yml$'; then
     # Check if VALE_VERSION line changed
     if [ -n "${CI_PROJECT_ID:-}" ]; then
         if [ "${CI_MERGE_REQUEST_SOURCE_PROJECT_PATH:-}" = "gitlab-com/content-sites/handbook" ] || ([ "${CI_PROJECT_ID:-}" = "42817607" ] && [ "${CI_PIPELINE_SOURCE:-}" != "merge_request_event" ]); then
@@ -59,14 +56,9 @@ fi
 MIN_ALERT_LEVEL="warning"
 
 ## lint all markdown files if .vale files or Vale version are changed, otherwise only lint the changed markdown files
-NON_TXT_VALE_FILES="$(echo "${MODIFIED_VALE_FILES}" | grep -v '\.txt$' || true)"
+NON_TXT_VALE_FILES="$(echo "${MODIFIED_DEPENDENCY_FILES}" | grep '^\.vale' | grep -v '\.txt$' || true)"
 if [ -n "${NON_TXT_VALE_FILES}" ] || [ -n "${VALE_VERSION_CHANGED}" ]; then
-    if [ -n "${NON_TXT_VALE_FILES}" ]; then
-        echo "Vale configuration files have changed. Linting all markdown files..."
-    fi
-    if [ -n "${VALE_VERSION_CHANGED}" ]; then
-        echo "Vale version changed in CI config. Linting all markdown files..."
-    fi
+    echo "Vale config or dependencies changed, running full markdown linting..."
     MODIFIED_MD_FILES="$(find content -name '*.md')"
     MIN_ALERT_LEVEL="error"
 elif [ -n "${MODIFIED_MD_FILES}" ]; then

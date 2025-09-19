@@ -8,9 +8,7 @@ if [ -n "$CI_PROJECT_ID" ]; then
     # if CI_PROJECT_ID matches the current project and CI_PIPELINE_SOURCE is not from a merge request, then it is not a fork
     if [ "${CI_MERGE_REQUEST_SOURCE_PROJECT_PATH:-}" = "gitlab-com/content-sites/handbook" ] || ([ "${CI_PROJECT_ID:-}" = "42817607" ] && [ "${CI_PIPELINE_SOURCE:-}" != "merge_request_event" ]); then
         BRANCH_POINT=$(git merge-base origin/$CI_MERGE_REQUEST_TARGET_BRANCH_NAME origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME)
-        MODIFIED_MARKDOWN_CONFIG=$(git diff --name-only --diff-filter=d $BRANCH_POINT origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep 'markdownlint-cli2.jsonc')
-        MODIFIED_PACKAGE_FILES=$(git diff --name-only --diff-filter=d $BRANCH_POINT origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep -E '^(package\.json|package-lock\.json)$')
-        MODIFIED_CI_CONFIG=$(git diff --name-only --diff-filter=d $BRANCH_POINT origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep '^\.gitlab-ci\.yml$')
+        MODIFIED_DEPENDENCY_FILES=$(git diff --name-only --diff-filter=d $BRANCH_POINT origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep -E '(markdownlint-cli2\.jsonc|^package\.json$|^package-lock\.json$|^\.gitlab-ci\.yml$)')
         MODIFIED_MD_FILES=$(git diff --name-only --diff-filter=d $BRANCH_POINT origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep '\.md$')
     else
         # assume otherwise it's a fork
@@ -19,9 +17,7 @@ if [ -n "$CI_PROJECT_ID" ]; then
         git remote add fork $CI_MERGE_REQUEST_SOURCE_PROJECT_URL
         git fetch fork $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME
         BRANCH_POINT=$(git merge-base origin/$CI_MERGE_REQUEST_TARGET_BRANCH_NAME fork/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME)
-        MODIFIED_MARKDOWN_CONFIG=$(git diff --name-only $BRANCH_POINT fork/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep 'markdownlint-cli2.jsonc')
-        MODIFIED_PACKAGE_FILES=$(git diff --name-only $BRANCH_POINT fork/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep -E '^(package\.json|package-lock\.json)$')
-        MODIFIED_CI_CONFIG=$(git diff --name-only $BRANCH_POINT fork/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep '^\.gitlab-ci\.yml$')
+        MODIFIED_DEPENDENCY_FILES=$(git diff --name-only $BRANCH_POINT fork/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep -E '(markdownlint-cli2\.jsonc|^package\.json$|^package-lock\.json$|^\.gitlab-ci\.yml$)')
         MODIFIED_MD_FILES=$(git diff --name-only $BRANCH_POINT fork/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME | grep '\.md$')
         printf "CI_MERGE_REQUEST_TARGET_BRANCH_NAME: $CI_MERGE_REQUEST_TARGET_BRANCH_NAME\nCI_MERGE_REQUEST_SOURCE_PROJECT_URL: $CI_MERGE_REQUEST_SOURCE_PROJECT_URL\nCI_MERGE_REQUEST_SOURCE_BRANCH_NAME: $CI_MERGE_REQUEST_SOURCE_BRANCH_NAME\nBRANCH_POINT: $BRANCH_POINT\n"
         echo "MODIFIED_MD_FILES: $MODIFIED_MD_FILES"
@@ -32,18 +28,16 @@ elif [ -n "$1" ]; then
       STARTING_COMMIT="main..."
     fi
 
-    MODIFIED_MARKDOWN_CONFIG=$(git diff --name-only --diff-filter=d ${STARTING_COMMIT}$1 | grep 'markdownlint-cli2.jsonc')
-    MODIFIED_PACKAGE_FILES=$(git diff --name-only --diff-filter=d ${STARTING_COMMIT}$1 | grep -E '^(package\.json|package-lock\.json)$')
-    MODIFIED_CI_CONFIG=$(git diff --name-only --diff-filter=d ${STARTING_COMMIT}$1 | grep '^\.gitlab-ci\.yml$')
+    MODIFIED_DEPENDENCY_FILES=$(git diff --name-only --diff-filter=d ${STARTING_COMMIT}$1 | grep -E '(markdownlint-cli2\.jsonc|^package\.json$|^package-lock\.json$|^\.gitlab-ci\.yml$)')
     MODIFIED_MD_FILES=$(git diff --name-only --diff-filter=d ${STARTING_COMMIT}$1 | grep '\.md$')
 else
     echo "No branch specified. If testing locally, specify source branch to check against main."
     exit 1
 fi
 
-# Check if markdownlint version changed in CI config
+# Check if markdownlint version changed in CI config (only if .gitlab-ci.yml was modified)
 MARKDOWNLINT_VERSION_CHANGED=""
-if [ -n "$MODIFIED_CI_CONFIG" ]; then
+if echo "$MODIFIED_DEPENDENCY_FILES" | grep -q '^\.gitlab-ci\.yml$'; then
     # Check if MARKDOWNLINT_VERSION line changed
     if [ -n "$CI_PROJECT_ID" ]; then
         if [ "${CI_MERGE_REQUEST_SOURCE_PROJECT_PATH:-}" = "gitlab-com/content-sites/handbook" ] || ([ "${CI_PROJECT_ID:-}" = "42817607" ] && [ "${CI_PIPELINE_SOURCE:-}" != "merge_request_event" ]); then
@@ -57,16 +51,8 @@ if [ -n "$MODIFIED_CI_CONFIG" ]; then
 fi
 
 ## lint all files if markdownlint config or dependencies change, otherwise only lint changed markdown files
-if [ -n "$MODIFIED_MARKDOWN_CONFIG" ] || [ -n "$MODIFIED_PACKAGE_FILES" ] || [ -n "$MARKDOWNLINT_VERSION_CHANGED" ]; then
-  if [ -n "$MODIFIED_MARKDOWN_CONFIG" ]; then
-    echo "Markdown config file changed, running full markdown linting..."
-  fi
-  if [ -n "$MODIFIED_PACKAGE_FILES" ]; then
-    echo "Package dependencies changed, running full markdown linting..."
-  fi
-  if [ -n "$MARKDOWNLINT_VERSION_CHANGED" ]; then
-    echo "Markdownlint version changed in CI config, running full markdown linting..."
-  fi
+if [ -n "$MODIFIED_DEPENDENCY_FILES" ] || [ -n "$MARKDOWNLINT_VERSION_CHANGED" ]; then
+  echo "Markdownlint config or dependencies changed, running full markdown linting..."
   markdownlint-cli2 "content/**/*.md"
 elif [ -n "$MODIFIED_MD_FILES" ]; then
   echo "Running linting only on modified markdown files..."
