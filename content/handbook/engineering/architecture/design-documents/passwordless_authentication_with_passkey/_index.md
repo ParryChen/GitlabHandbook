@@ -2,177 +2,414 @@
 # This is the title of your design document. Keep it short, simple, and descriptive. A
 # good title can help communicate what the design document is and should be considered
 # as part of any review.
-title: Passwordless authentication with passkey
+title: Passwordless authentication with passkeys
 status: proposed
 creation-date: "2025-06-26"
-authors: [ "@bdenkovych" ]
-coaches: [ "@username" ]
-dris: [ "@hsutor", "@adil.farrukh" ]
+authors: [ "@habdul-razak" ]
+coaches: [ "@bdenkovych" ]
+dris: [ "@adil.farrukh" ]
 owning-stage: "~devops::software_supply_chain_security"
-participating-stages: []
+participating-stages: "~devops::software_supply_chain_security"
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
 toc_hide: true
 ---
 
-<!--
-Before you start:
+## Table of Contents
 
-- Copy this file to a sub-directory and call it `_index.md` for it to appear in
-  the design documents list.
-- Remove comment blocks for sections you've filled in.
-  When your document ready for review, all of these comment blocks should be
-  removed.
-
-To get started with a document you can use this template to inform you about
-what you may want to document in it at the beginning. This content will change
-/ evolve as you move forward with the proposal.  You are not constrained by the
-content in this template. If you have a good idea about what should be in your
-document, you can ignore the template, but if you don't know yet what should
-be in it, this template might be handy.
-
-- **Fill out this file as best you can.** At minimum, you should fill in the
-  "Summary", and "Motivation" sections.  These can be brief and may be a copy
-  of issue or epic descriptions if the initiative is already on Product's
-  roadmap.
-- **Create a MR for this document.** Assign it to an Architecture Evolution
-  Coach (i.e. a Principal+ engineer).
-- **Merge early and iterate.** Avoid getting hung up on specific details and
-  instead aim to get the goals of the document clarified and merged quickly.
-  The best way to do this is to just start with the high-level sections and fill
-  out details incrementally in subsequent MRs.
-
-Just because a document is merged does not mean it is complete or approved.
-Any document is a working document and subject to change at any time.
-
-When editing documents, aim for tightly-scoped, single-topic MRs to keep
-discussions focused. If you disagree with what is already in a document, open a
-new MR with suggested changes.
-
-If there are new details that belong in the document, edit the document. Once
-a feature has become "implemented", major changes should get new blueprints.
-
-The canonical place for the latest set of instructions (and the likely source
-of this file) is
-[content/handbook/engineering/architecture/design-documents/_template.md](https://gitlab.com/gitlab-com/content-sites/handbook/-/blob/main/content/handbook/engineering/architecture/design-documents/_template.md).
-
-Document statuses you can use:
-
-- "proposed"
-- "accepted"
-- "ongoing"
-- "implemented"
-- "postponed"
-- "rejected"
-
--->
-
-<!-- Design Documents often contain forward-looking statements -->
-<!-- vale gitlab.FutureTense = NO -->
-
-<!-- This renders the design document header on the detail page, so don't remove it-->
-{{< engineering/design-document-header >}}
-
-<!--
-Don't add a h1 headline. It'll be added automatically from the title front matter attribute.
-
-For long pages, consider creating a table of contents.
--->
+- [Summary](#summary)
+- [Motivation](#motivation)
+  - [Goals](#goals)
+    - [Phase 1](#phase-1)
+    - [Phase 2](#phase-2)
+  - [Non-Goals](#non-goals)
+- [Proposal](#proposal)
+  - [Technical Foundation](#technical-foundation)
+  - [Implementation Details](#implementation-details)
+- [Design and Implementation Details](#design-and-implementation-details)
+  - [Key Design Decisions](#key-design-decisions)
+  - [UX Designs](#ux-designs)
+  - [Architectural Diagram](#architectural-diagram)
+  - [Sequence Diagrams](#sequence-diagrams)
+    - [Add Passkey Flow](#add-passkey-flow)
+    - [Passwordless Authentication Flow](#passwordless-authentication-flow)
+  - [Development](#development)
+    - [Database](#database)
+    - [Passkey Heroes](#passkey-heroes)
+    - [Upgrading Eligible Devices To Passkeys](#upgrading-eligible-webauthn-devices-to-passkeys)
+  - [Instrumentation](#instrumentation)
+  - [Audit Events](#audit-events)
+  - [Documentation](#documentation)
+- [Application Security](#application-security)
+- [Alternative Solutions](#alternative-solutions)
+  - [Multi-table Implementation](#multi-table-implementation)
+  - [Domain Binding](#domain-binding)
 
 ## Summary
 
-<!--
-This section is very important, because very often it is the only section that
-will be read by team members. We sometimes call it an "Executive summary",
-because executives usually don't have time to read entire documents like this.
-Focus on writing this section in a way that anyone can understand what it says,
-the audience here is everyone: executives, product managers, engineers, wider
-community members.
+This document proposes implementing [FIDO2/WebAuthn](https://fidoalliance.org/fido2/) compliant [passkey](https://developers.google.com/identity/passkeys) support to enable [passwordless authentication](https://auth0.com/docs/authenticate/passwordless) and be a [two-factor authentication](https://docs.gitlab.com/user/profile/account/two_factor_authentication/) alternative in GitLab. Passkeys provide a more secure and user-friendly replacement to username & passwords, by leveraging [cryptographic keys](https://en.wikipedia.org/wiki/Public-key_cryptography) stored on user [authenticators](https://www.w3.org/TR/webauthn-2/#authenticator).
 
-A good summary is probably at least a paragraph in length.
--->
+The implementation extends our existing WebAuthn infrastructure, maintaining full backward compatibility with current 2FA implementations while enabling users to authenticate without passwords using [platform](https://www.w3.org/TR/webauthn-2/#platform-authenticators) (Touch ID, Windows Hello), [roaming](https://www.w3.org/TR/webauthn-2/#roaming-authenticators) (security keys), or [virtual authenticators](https://developers.google.com/identity/passkeys/supported-environments#virtual-authenticators) (password managers).
 
 ## Motivation
 
-<!--
-This section is for explicitly listing the motivation, goals and non-goals of
-this document. Describe why the change is important, all the opportunities,
-and the benefits to users.
-
-The motivation section can optionally provide links to issues that demonstrate
-interest in a document within the wider GitLab community. Links to
-documentation for competing products and services is also encouraged in cases
-where they demonstrate clear gaps in the functionality GitLab provides.
-
-For concrete proposals we recommend laying out goals and non-goals explicitly,
-but this section may be framed in terms of problem statements, challenges, or
-opportunities. The latter may be a more suitable framework in cases where the
-problem is not well-defined or design details not yet established.
--->
+The authentication landscape is evolving from traditional passwords toward more secure passwordless authentication using passkeys. This shift is being accelerated by [widespread early adoption across the DevSecOps industry](https://www.passkeys.io/who-supports-passkeys). Passkeys offer phishing-resistant sign-in while protecting users from weak password vulnerabilities and [credential breaches](https://cybernews.com/security/billions-credentials-exposed-infostealers-data-leak). Given our existing compatible infrastructure, adopting passkeys is a logical next step.
 
 ### Goals
 
-<!--
-List the specific goals / opportunities of the document.
+#### Phase 1
 
-- What is it trying to achieve?
-- How will we know that this has succeeded?
-- What are other less tangible opportunities here?
--->
+- Enable passwordless authentication using passkeys
+- Support passkeys as an enhanced 2FA option
+- Make passkeys the default 2FA method once a user has at least [one Gitlab 2FA method](https://docs.gitlab.com/user/profile/account/two_factor_authentication/#enable-two-factor-authentication) enabled
+- Maintain full backward compatibility with existing WebAuthn 2FA credentials
+- Support passkey email notifications
+- Instrument usage adoption of passkeys
+- Gated behind a feature flag for a controlled rollout plan
+- Thorough documentation to educate the user base to prepare for Mandatory MFA
+
+#### Phase 2
+
+- Implement `Add` and `Upgrade` passkey heroes
+- Support `upgrading` a webauthn device to a passkey
+- Support WebAuthn authenticator attestation to obtain authenticator names for UX ([mds](https://fidoalliance.org/metadata/) and [non-mds](https://github.com/passkeydeveloper/passkey-authenticator-aaguids/blob/main/aaguid.json) authenticators)
+- Allow deletion of WebAuthn devices and/or passkeys in Gitlab to [also delete](https://developer.mozilla.org/en-US/docs/Web/API/PublicKeyCredential/signalUnknownCredential_static) its credential on the user's authenticator
+- Add admin/top-level-group owner configuration settings for granular passkey authentication control
+- Implement audit events
+- Support multiple feature flags for each sub-feature (i.e. add & upgrade passkey heroes, upgrade webauthn device to passkey)
+
+NB: This ADR will focus on Phase 1 goals
 
 ### Non-Goals
 
-<!--
-Listing non-goals helps to focus discussion and make progress. This section is
-optional.
-
-- What is out of scope for this document?
--->
+- Deprecate existing authentication methods (passwords/2FA remain available)
+- Force passkeys first authentication adoption (remains optional)
+- Modify existing WebAuthn 2FA user experience (passkeys only add onto it)
 
 ## Proposal
 
-<!--
-This is where we get down to the specifics of what the proposal actually is,
-but keep it simple!  This should have enough detail that reviewers can
-understand exactly what you're proposing, but should not include things like
-API designs or implementation. The "Design Details" section below is for the
-real nitty-gritty.
+Extend the existing `webauthn_registrations` table to support passkeys while maintaining clear separation between 2FA and passkey usage through an `authentication_mode` field. This approach minimizes risk by leveraging existing infrastructure while providing a clear upgrade path.
 
-You might want to consider including the pros and cons of the proposed solution so that they can be
-compared with the pros and cons of alternatives.
--->
+### Technical Foundation
+
+- Continue with the usage of the [webauthn-ruby](https://github.com/cedarcode/webauthn-ruby) gem
+- Use [W3C WebAuthn Level 2](https://www.w3.org/TR/webauthn-2/) as the central source of truth for any passkeys and WebAuthn API related documentation
+  - This will change after the full release of [W3C WebAuthn Level 3](https://www.w3.org/TR/webauthn-3/) with more passkey support
+- Build upon this [POC](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/202701) with reference to these community contributions [[1](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/135324), [2](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/169365)]
+- Follow this [UX](https://www.figma.com/design/h8xsQafKqKr205RSsJU5Wk/Passkeys) document as the central source of truth for any passkeys related UX designs
+
+### Implementation Details
+
+All phased work will be managed and tracked via this [epic](https://gitlab.com/groups/gitlab-org/-/epics/10897), with its implementation being handled across multiple milestones. See the sub-epics below for the full-stack and cross team breakdown:
+
+- [Phase 1](https://gitlab.com/groups/gitlab-org/-/epics/18185)
+- [Phase 2](https://gitlab.com/groups/gitlab-org/-/epics/18887)
+
+**Pros:**
+
+- Leverages existing WebAuthn infrastructure and database schema, minimizing risk
+- Clear upgrade path for users with existing 2FA devices
+- POCs provide proven implementation patterns
+- Single source of auth devices simplifies user mental model
+
+**Cons:**
+
+- The webauthn_registrations serves dual purpose (2FA & passkeys), which could complicate future queries and cause performance issues
+- Requires careful data modeling to prevent authentication type confusion
+- Migrations of existing records needs careful consideration
 
 ## Design and implementation details
 
-<!--
-This section should contain enough information that the specifics of your
-change are understandable. This may include API specs (though not always
-required) or even code snippets. If there's any ambiguity about HOW your
-proposal will be implemented, this is the place to discuss them.
+### Key Design Decisions
 
-If you are not sure how many implementation details you should include in the
-document, the rule of thumb here is to provide enough context for people to
-understand the proposal. As you move forward with the implementation, you may
-need to add more implementation details to the document, as those may become
-valuable context for important technical decisions made along the way. A
-document is also a register of such technical decisions. If a technical
-decision requires additional context before it can be made, you probably should
-document this context in a document. If it is a small technical decision that
-can be made in a merge request by an author and a maintainer, you probably do
-not need to document it here. The impact a technical decision will have is
-another helpful information - if a technical decision is very impactful,
-documenting it, along with associated implementation details, is advisable.
+**Single Table Approach**
 
-If it's helpful to include workflow diagrams or any other related images.
-Diagrams authored in GitLab flavored markdown are preferred. In cases where
-that is not feasible, images should be placed under `images/` in the same
-directory as the `index.md` for the proposal.
--->
+- Reuse webauthn_registrations table to avoid data duplication
+- Add a `passkey_eligible` column to store a boolean for passkey eligibility
+- Add an `:authentication_mode` column to store an enumerable attribute to differenciate between passkeys (passwordless) and all other webauthn credentials (second-factor)
+
+**Backward Compatibility**
+
+- Gated behind feature flags
+- Default `authentication_mode: 'second_factor'` maintains existing 2FA behavior
+- No breaking changes to existing queries 
+
+### UX Designs
+
+Similar to the implementation details, the UX flows are segmented into phased work. See the designs [here](https://www.figma.com/design/h8xsQafKqKr205RSsJU5Wk/Passkeys).
+
+### Architectural Diagram
+
+```mermaid
+
+graph TB
+    subgraph "Authenticator Layer"
+        VirtualAuth[Virtual Authenticators<br/>Password Managers]
+        PlatformAuth[Platform Authenticators<br/>Touch ID/Windows Hello]
+        RoamingAuth[Roaming Authenticators<br/>Security Keys/Phones]
+    end
+    
+    subgraph "Client Layer"
+        Browser[Browser<br/>WebAuthn API]
+    end
+    
+    subgraph "GitLab Application"
+        subgraph "Controllers"
+            PC[PasskeysController<br/>NEW]
+            SC[SessionsController<br/>MODIFIED]
+            TFC[TwoFactorAuthsController<br/>EXISTING]
+        end
+        
+        subgraph "Services Layer"
+            PKReg[Passkeys::RegisterService<br/>NEW]
+            PKAuth[Passkeys::AuthenticateService<br/>NEW]
+            PKDestroy[Passkeys::DestroyService<br/>NEW]
+            PKUpgrade[Passkeys::UpgradeService<br/>PHASE 2]
+            WAReg[Webauthn::RegisterService<br/>EXISTING]
+            WAAuth[Webauthn::AuthenticateService<br/>EXISTING]
+            WADestroy[Webauthn::DestroyService<br/>EXISTING]
+        end
+        
+        subgraph "Models"
+            WebauthnReg[WebauthnRegistration<br/>MODIFIED]
+            UserCallout[UserCallout<br/>EXISTING - Phase 2]
+        end
+    end
+    
+    subgraph "Data Layer"
+        PG[(PostgreSQL<br/>webauthn_registrations<br/>user_callouts)]
+        Redis[(Redis<br/>Challenges)]
+    end
+    
+    VirtualAuth --> Browser
+    PlatformAuth --> Browser
+    RoamingAuth --> Browser
+    
+    Browser --> PC
+    Browser --> SC
+    Browser --> TFC
+    
+    PC --> PKReg
+    PC --> PKAuth
+    PC --> PKDestroy
+    PC --> PKUpgrade
+    
+    SC --> PKAuth
+    
+    TFC --> WAReg
+    TFC --> WAAuth
+    TFC --> WADestroy
+    
+    PKReg --> WebauthnReg
+    PKAuth --> WebauthnReg
+    PKDestroy --> WebauthnReg
+    PKUpgrade --> WebauthnReg
+    PKUpgrade --> UserCallout
+    
+    WAReg --> WebauthnReg
+    WAAuth --> WebauthnReg
+    WADestroy --> WebauthnReg
+    
+    WebauthnReg --> PG
+    UserCallout --> PG
+    
+    PKReg --> Redis
+    PKAuth --> Redis
+    WAReg --> Redis
+    WAAuth --> Redis
+    
+    classDef new fill:#10b981,stroke:#059669,color:#fff
+    classDef modified fill:#f59e0b,stroke:#d97706,color:#fff
+    classDef existing fill:#6b7280,stroke:#4b5563,color:#fff
+    classDef phase2 fill:#8b5cf6,stroke:#7c3aed,color:#fff
+    
+    class PC,PKReg,PKAuth,PKDestroy new
+    class SC,WebauthnReg modified
+    class TFC,WAReg,WAAuth,WADestroy,UserCallout,PG,Redis existing
+    class PKUpgrade phase2
+
+```
+
+### Sequence Diagrams
+
+#### Add Passkey Flow
+
+```mermaid
+
+sequenceDiagram
+    participant User
+    participant Browser
+    participant GitLab
+    participant Redis
+    participant Database
+
+    User->>Browser: Navigate to Account Settings
+    User->>Browser: Click "Add Passkey"
+    Browser->>GitLab: GET /profiles/passkeys/new (render passkey form)
+    Browser->>GitLab: POST /profiles/passkeys
+    
+    GitLab->>GitLab: Generate passkey registration options
+    Note over GitLab: AuthenticatorSelection:<br/>- residentKey: true<br/>- userVerification: required
+    
+    GitLab->>Redis: Generate and store challenge
+    GitLab-->>Browser: Return registration options
+    
+    Browser->>Browser: navigator.credentials.create()
+    Browser->>User: Passkey prompt
+    User->>Browser: Authenticate (biometric/PIN)
+    
+    Browser->>GitLab: PublicKeyCredential.response 
+    
+    GitLab->>Redis: Retrieve challenge
+    GitLab->>GitLab: Verify credential<br/>Check credProps.rk = true
+    
+    alt Valid Passkey
+        GitLab->>Database: Store credential<br/>authentication_mode: passwordless/second-factor <br/>passkey_eligible: boolean <br/>count: credential.sign_count (default 0)
+        GitLab-->>Browser: Success + refresh UI
+    else Invalid Passkey
+        GitLab-->>Browser: WebAuthn Error
+    end
+
+```
+
+#### Passwordless Authentication Flow
+
+```mermaid
+
+sequenceDiagram
+    participant User
+    participant Browser
+    participant GitLab
+    participant Redis
+    participant Database
+
+    User->>Browser: Visit GitLab login
+    
+    alt 
+        User->>Browser: Click "Passkey" button
+    else or
+        User->>Browser: If 2FA is required after first-factor auth
+    end
+
+    Browser->>GitLab: POST /users/sign_in/passkey
+    
+    GitLab->>Redis: Generate & store challenge
+    GitLab->>GitLab: Generate passkey authentication options
+    Note over GitLab: AuthenticatorSelection: <br/>- allow: []<br/>- userVerification: required
+
+    GitLab-->>Browser: Return authentication options<br/>
+    
+    Browser->>Browser: navigator.credentials.get()
+    Note over Browser: Browser shows<br/>available passkeys
+    User->>Browser: Select passkey & authenticate
+    
+    Browser->>GitLab: PublicKeyCredential.response
+    
+    GitLab->>Database: Find credential by credential_xid
+    GitLab->>Redis: Retrieve challenge
+    GitLab->>GitLab: Verify assertion
+    
+    alt Valid Assertion
+        GitLab->>Database: Update credential<br/>last_used_at: Time.now <br/>passkey_eligible: boolean <br/>count: 0 or greater than previous to not fail
+        GitLab-->>Browser: Success + refresh UI
+    else Invalid Passkey
+        GitLab-->>Browser: WebAuthn Error
+    end
+
+```
+
+### Development
+
+#### Database
+
+```sql
+ALTER TABLE webauthn_registrations
+ADD COLUMN authentication_mode integer DEFAULT 0 NOT NULL,
+ADD COLUMN passkey_eligible boolean DEFAULT false NOT NULL,
+ADD COLUMN last_used_at timestamp with time zone,
+```
+
+```ruby
+enum :authentication_mode, %i[passwordless second_factor].index_with(&:to_s)
+```
+
+```ruby
+Feature.enabled?(:passkeys)      
+Feature.enabled?(:passkey_upgrade)             
+Feature.enabled?(:passkey_add_hero)
+Feature.enabled?(:passkey_upgrade_hero)
+```
+
+#### Passkey Heroes
+
+Use [user_callouts](https://docs.gitlab.com/development/callouts/) to implement the following flow:
+
+- Prompt passkey addition to account
+- Skip it
+- Ask again in 14 days
+- Skip it
+- Never ask again
+
+#### Upgrading Eligible WebAuthn Devices To Passkeys
+
+During the registration of a new WebAuthn device for 2FA, we would send a request to the WebAuthn API to retrieve the [credProps](https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API/WebAuthn_extensions#credprops) client extensions.
+
+If it returns `credProps.rk == true`, it confirms that the user's credential is discoverable(passkey) and their authenticator is `passkey_eligible`.
+
+This means that after phase 1's release, users will have to [re-register](https://www.w3.org/TR/webauthn-2/#sctn-authenticator-credential-properties-extension) their existing 2FA WebAuthn devices before we can suggest upgrading to passkeys. 
+
+The request options will be:
+
+```ruby 
+
+def base_webauthn_request_params
+  {
+    user: { 
+      id: current_user.webauthn_xid,
+      name: current_user.username,
+      displayName: current_user.name 
+    },
+    exclude: current_user.existing_webauthn_credentials,
+    authenticator_selection: { 
+      user_verification: 'discouraged',
+      residentKey: 'preferred' # This will try to create a passkey if applicable, else non-discoverable (current default)
+    },
+    rp: { name: 'GitLab' },
+    extensions: { credProps: true } # This will give us the credProps response hash to check if `rk: true` in the WebAuthn::RegistrationService
+  }
+end
+
+```
+
+The `WebAuthn::RegistrationService` will check `credProps.rk` and update `passkey_eligible` if needed. 
+
+Finally, when a user wants to upgrade their webauthn device to a passkey, the `WebAuthn::UpgradeService` will change `authentication_mode: second_factor` to `authentication_mode: passwordless` if `passkey_eligible: true`.
+
+### Instrumentation 
+
+Instrument the adoption of passkeys with the following suggested metrics:
+
+- Number of unique users who signed up for passkeys
+- Number of unique users who authenticate with passkeys
+- Number of unique users who upgraded to passkeys
+
+### Audit Events
+
+All passkey operations logged with context as audit-events.
+
+### Documentation
+
+Collaborate with UX, Technical Writing, and Product teams to create comprehensive documentation that educates users about the phased release. See this [issue](https://gitlab.com/gitlab-org/gitlab/-/issues/569727) for more details.
+
+## Application Security 
+
+See https://gitlab.com/gitlab-org/gitlab/-/issues/532450.
 
 ## Alternative Solutions
 
-<!--
-It might be a good idea to include a list of alternative solutions or paths considered, although it is not required. Include pros and cons for
-each alternative solution/path.
+### Multi-table Implementation 
 
-"Do nothing" and its pros and cons could be included in the list too.
--->
+To account for future user growth and passkey adoption, we can create a separate passkeys table that belongs to each user. What we lose in duplication, we gain in scalable growth.
+
+### Domain Binding 
+
+Although we currently use implicit domain binding with our WebAuthn implementation, there is an opportunity for us to restrict a list of domains per passkey under the control of a top-level-group owner (enterprise users verified domains) and self-managed administrator (self-hosted domains) with authenticator attestation data.
