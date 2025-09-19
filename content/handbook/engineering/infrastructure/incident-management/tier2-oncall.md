@@ -100,7 +100,7 @@ Teams are responsible for arranging their own coverage. This can be done through
 
 ### Communication Requirements
 
-- Rotation owners must communicate holiday plans to the [Networking and Incident Management](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) (NIM) team
+- Rotation owners must communicate holiday plans to the [Networking and Incident Management](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/) (NIM) team by [opening an issue in the Production Engineering tracker](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=request-networking-and-incident-management)
 - Any changes to normal escalation procedures during holidays must be documented
 - Holiday coverage information should be shared in the relevant team channels and with stakeholders
 
