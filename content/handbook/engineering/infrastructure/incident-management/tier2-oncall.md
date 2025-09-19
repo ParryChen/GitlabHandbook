@@ -89,12 +89,14 @@ Holiday coverage for Tier 2 rotations requires advance planning to ensure contin
 
 ### Coverage Options
 
-Teams can handle holiday coverage through several approaches:
+Teams are responsible for arranging their own coverage. This can be done through several suggested approaches:
 
 - **Extended shifts**: Team members volunteer for longer coverage periods
-- **Backup assignments**: Secondary team members provide coverage for primary on-call engineers
+- **Trades and Overrides**: Team members who are not scheduled can provide coverage for primary on-call engineers
 - **Cross-team support**: Coordination with related teams that have overlapping expertise
-- **Reduced scope**: For teams without 24/7 coverage, clearly communicate any limitations during holiday periods
+- **Splitting the shift**: Have several team members each cover a smaller time period
+- **Deny Leave**: If an easy solution can't be found, managers can deny leave requests to ensure coverage
+- **Reduced scope**: For teams who can't arrange 24/7 coverage, start a conversation with the Network and Incident Management team to explore other options early
 
 ### Communication Requirements
 
