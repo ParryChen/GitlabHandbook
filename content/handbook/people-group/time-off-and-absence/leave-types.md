@@ -124,6 +124,7 @@ Team Members may be eligible for statutory leave under their own country’s [Mi
 - If a team member is offboarded from GitLab during the course of their Military service, they will be guaranteed reinstatement rights for up to 2 years after their service ends. Team members with disabilities have two years after their service ends—for purposes of recuperation and convalescence—to seek re-employment.
 
 To be entitled to reinstatement, the following conditions must have been met:
+
 - The team member gave the employer notice of the need for military leave,
 - The team member was released under honorable conditions,
 - The team member returned and applied for re-employment within the following time restrictions:
@@ -136,4 +137,5 @@ When team members return from military service, they will be entitled to return 
 ### How to Apply for Military Leave
 
 Team members should first review their own country’s Military Leave policies to ensure they are reporting their leave in accordance with any reporting requirements. Whenever possible team members need to provide at least 30 days advance notice by selecting Military Leave under the Leaves dropdown in Workday. GitLab reserves the right to request documentation related to the team member’s Military service. The Absence Management Team will contact you if documentation is needed.
+
 - For any questions about how to initiate a military leave or requests for reinstatement, please contact the Absence Management team by submitting a HelpLab ticket. For GitLab Inc or GitLab Federal team members, please additionally review the [Military Leave policy](/handbook/people-policies/leave-of-absence/us/#us-military-leave).
