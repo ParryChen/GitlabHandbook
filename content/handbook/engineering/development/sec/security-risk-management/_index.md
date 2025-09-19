@@ -17,7 +17,6 @@ description: >-
 
 ## AI Prompts
 
-
 ## Teams
 
 ### Security Infrastructure

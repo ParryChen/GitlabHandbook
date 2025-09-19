@@ -30,7 +30,6 @@ It is important to delineate who the EM and PM DRIs are for every functionality,
 
 ## AI Prompts
 
-
 ## Product Direction
 
 Product direction can be found on the [Sec Section Product Direction](https://about.gitlab.com/direction/security/) handbook page.

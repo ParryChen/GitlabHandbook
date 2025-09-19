@@ -23,7 +23,6 @@ The Application Security Testing team works on GitLab's [Secure stage](https://a
 
 ## AI Prompts
 
-
 ## Sub-department development people leaders
 
 {{< team-by-manager-slug manager="thomaswoodham" team="Manager(.*)Application Security Testing" >}}

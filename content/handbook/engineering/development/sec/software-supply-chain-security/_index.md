@@ -133,7 +133,6 @@ The intent of [shifting left and testing at the right level](https://docs.gitlab
 
 ## AI Prompts
 
-
 ## Links and resources
 
 {{% include "includes/engineering/software_supply_chain_security-shared-links.md" %}}
