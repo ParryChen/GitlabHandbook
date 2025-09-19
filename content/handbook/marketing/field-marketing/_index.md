@@ -883,7 +883,7 @@ As incentive for attending an event, GitLab can promote and process a monetary d
 
 All GitLab donations to charitable organizations must follow the [Philanthropy Approval Process](/handbook/legal/esg/#philanthropic-requests).
 
-### PubSec alendar Share
+### PubSec Calendar Share
 
 In alignment with the PubSec team's [process to lock down shared data](https://gitlab.com/gitlab-com/customer-success/okrs/-/issues/150) that is accessible to teams outside of our US PubSec team - (will link to handbook page once its been created!) the Public Sector Regional Marketing Managers, by default, will mark their calendar details as private. Google calendar [has a feature](https://support.google.com/calendar/answer/37082?hl=en#zippy=%2Cunderstand-permission-settings-for-shared-calendars%2Cstop-sharing-your-calendar-publicly-with-your-organization-or-with-specific-people) that allows you to share your calendar with individuals once its been marketed as private and at a minimum, the team member should share their calendar with both their direct manager as well as their regional team.
 
@@ -905,7 +905,7 @@ In the AMER region, we utilize [this issue](https://gitlab.com/gitlab-com/market
 
 #### EMEA
 
-In the EMEA region, [Ten&One](/handbook/marketing/field-marketing/#emea-field-marketing-swag) is utilized for the team's iPad tracking.
+TBD
 
 #### APAC
 
