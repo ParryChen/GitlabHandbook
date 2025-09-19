@@ -109,7 +109,7 @@ Scenario 1:
 * Snowflake failures
 * permission related failures
 
-When the above failures happen, create an issue using the “Incident Report” template (optionally) directly in the Data Team Project. You should detail the relevant information with appropriate timestamps, add `incident` and appropriate `Sev` label, tag and assign people on the Data Team and any other teams that need to be informed
+When the above failures happen, create an incident using the “Incident Report” template (optionally) directly in the Data Team Project. You should detail the relevant information with appropriate timestamps, and appropriate `Sev` label, tag and assign people on the Data Team and any other teams that need to be informed
 
 Scenario 2:
 
@@ -124,7 +124,7 @@ All Data Team Incidents can be reviewed in [Incident Overview page](https://git
 
 Depending on the types of incidents:
 
-* If it's Postgres pipeline incident, then use [incident.io](https://incident.io/) to log and track incidents. As DP team will collaborate with SREs on-call who also use this platform as well. However, there should always be a corresponding Incident within GitLab in our Analytics project, created by Data Engineers.
+* If you have to collaborate with SREs on-call (i.e. in case of Postgres pipeline issues), then use [incident.io](https://incident.io/) to log and track incidents. However, there should always be a corresponding Incident within GitLab in our Analytics project (created by data team members).
 * For all other types of incidents, create a brand new issue or incident on GitLab [here](https://gitlab.com/gitlab-data/analytics/-/issues/new?type=ISSUE) with `incident` label. You can use `/type incident` to convert the issue to incident.
 
 #### For Analytics Instrumentation Team
