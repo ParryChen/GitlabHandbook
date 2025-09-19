@@ -171,9 +171,13 @@ As the CEOC you will work with the customer along with other Support Engineers t
    above, and is therefore entitled to emergency support. If they are not,
    lower the priority of the ticket and inform the customer kindly that their
    subscription does not include emergency support.
-1. Work with the on-call Support Manager to [determine if the situation qualifies as an emergency](#determine-if-the-situation-qualifies-as-an-emergency).
-   1. Create a Public Comment in the ticket acknowledging receipt of the emergency request and communicating according to the qualification determination. Please note that the responding Support Engineer needs to add a Public Comment to ensure that the ticket SLA is "reset".
-1. If the situation does not qualify as an emergency, work on [downgrading the emergency report](#handling-an-emergency-downgrade).
+1. Work with the on-call Support Manager to [determine if we will accept the emergency request](#determine-if-we-will-accept-the-emergency-request).
+   1. Create a Public Comment in the ticket acknowledging receipt of the
+      emergency request and communicating according to the acceptance
+      determination. Please note that the responding Support Engineer needs
+      to add a Public Comment to ensure that the ticket SLA is "reset".
+1. If we are not accepting the emergency request, work on
+   [downgrading the emergency report](#handling-an-emergency-downgrade).
 
 ### Stage 3: Engage
 
@@ -217,24 +221,61 @@ As the CEOC you will work with the customer along with other Support Engineers t
 2. For some emergencies, it would be beneficial to conduct a [retrospective](/handbook/support/workflows/customer-emergency-retro) after the issue is resolved,
    to help support engineers identify any areas that can be improved and iterate on it.
 
-#### Determine if the situation qualifies as an emergency
+#### Determine if we will accept the emergency request
 
-According to our [definition of Severity 1](https://about.gitlab.com/support/definitions/#severity-1) an emergency exists when a "GitLab server or cluster in production is not available, or otherwise unusable". In the event that the situation does not clearly qualify under the strict definition of emergency, an exception may be granted.
+What we want to do here is to determine **quickly** whether it makes sense to
+accept the emergency request. **Most of the time, because we
+[assume positive intent](/handbook/values/#assume-positive-intent), and because
+we want to take good care of our customers, we will accept the request.** So:
 
-We [assume positive intent](/handbook/values/#assume-positive-intent) and use our [criteria for exceptions](/handbook/support/workflows/emergency_exception_workflow#exception-criteria) in the [Emergency Exception Workflow](/handbook/support/workflows/emergency_exception_workflow) as a framework for understanding the business impact of situations customers raise. During any crisis, the customer may be stressed and have immense pressure on them. Later, after the crisis, if we've determined that the ticket didn't strictly qualify as an emergency, the CSM for the customer or a Support Manager can discuss that with the customer.
+- Lean in that direction
+- Expect that the request is appropriate
+- Don't allow yourself to have the mindset of looking for ways to disqualify the
+  request
+- Seek to understand the business impact and to make that understanding the
+  focus of your decision process
+
+How do you make this determination? Run through these questions:
+
+1. Does the request line up so well with our
+   [definition of Severity 1](https://about.gitlab.com/support/definitions/#severity-1)
+   that it is clearly an emergency?
+   - The heart of that definition is the statement that a "GitLab server or
+     cluster in production is not available, or is otherwise unusable"
+1. Does the request align with any of our
+   [criteria for exceptions](/handbook/support/workflows/emergency_exception_workflow#exception-criteria)?
+1. Is there some other way in which the problem has created a significant
+   impact to the customer's business?
+   - This question opens the door to many possibilities, and that's intentional
+   - We cannot know all the possible emergencies that might occur, so we have to
+     be open to understanding the customer's situation and acting with genuine
+     empathy
+
+And **then** set the rules aside for a moment and just ask:  "what's the right
+thing to do for this customer?" If you end up making your determination based
+solely on this question, you'll be ok.
+
+Remember that when a customer submits an emergency request, they are likely
+feeling some sense of panic or crisis. They are likely under stress and have
+immense pressure on them. Use your calmness, your empathy, your generosity to
+lead them kindly out of crisis.
+
+Later, after the crisis, if we've determined that the ticket really didn't
+present an emergency, the CSM or a Support Manager can discuss with the customer
+how to use the emergency service more appropriately.
 
 | When you decide the request... | Then apply the Zendesk macro... | and communicate to the customer... |
 | ------------------------------ | ------------------------------- | ---------------------------------- |
 | ...meets the [definition of Severity 1](https://about.gitlab.com/support/definitions/#severity-1), | `General::Emergency::Strict Definition` | ...your plan to work the emergency. |
-| ...qualifies under one of our [exception criteria](/handbook/support/workflows/emergency_exception_workflow#exception-criteria), | `General::Emergency::Exception` | ...that the situation is being treated as an emergency as a courtesy. |
-| ...needs more information to allow us to determine whether it qualifies as an emergency, | `General::Emergency::Needs more info` | ...that you [will proceed asynchronously](#communicating-that-you-need-more-info) until that determination can be made. |
-| ...does not meet the criteria for an [emergency](https://about.gitlab.com/support/definitions/#severity-1) or an [exception](/handbook/support/workflows/emergency_exception_workflow#exception-criteria), | `General::Emergency::Not an Emergency` and `Downgrade emergency ticket` | ...that their situation does not qualify for emergency service. Follow the section [Handling an emergency downgrade](#handling-an-emergency-downgrade). |
+| ...aligns with one of our [exception criteria](/handbook/support/workflows/emergency_exception_workflow#exception-criteria), | `General::Emergency::Exception` | ...your plan to work the emergency. |
+| ...needs more information to allow us to determine whether to accept the request, | `General::Emergency::Needs more info` | ...that you [will proceed asynchronously](#communicating-that-you-need-more-info) for the moment. |
+| ...just truly cannot be accepted, | `General::Emergency::Not an Emergency` and `Downgrade emergency ticket` | ...that their situation does not qualify for emergency service. Follow the section [Handling an emergency downgrade](#handling-an-emergency-downgrade). |
 
 #### Communicating that you need more info
 
 When an emergency request ticket does not contain information sufficient to
-allow you to determine whether the situation qualifies as an emergency or for
-an exception, send the customer a message through the ticket:
+allow you to determine whether to accept the emergency request, send the
+customer a message through the ticket:
 
 1. explaining that in order to correctly categorise the situation, you would
    like to understand more about the effect it is having on their ability to
@@ -242,7 +283,9 @@ an exception, send the customer a message through the ticket:
 1. asking for the specific additional context that you require in order to
    understand what problem they are facing and what help they need
 
-Once you have enough information to make a determination, use one of the other macros to tag the ticket with the final qualification determination. Note that the `Needs more info` tag will intentionally remain attached.
+Once you have enough information to make a determination, use one of the
+other macros to tag the ticket with the final qualification determination. Note
+that the `Needs more info` tag will intentionally remain attached.
 
 #### Handling an emergency downgrade
 
