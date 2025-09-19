@@ -46,3 +46,4 @@ As a new team within Production Engineering, we are currently establishing our w
 - [Top level project epic](https://gitlab.com/groups/gitlab-com/gl-infra/-/epics/1676)
 - [Issue tracker](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/?sort=created_asc&state=opened&label_name%5B%5D=group%3A%3ANetworking%20%26%20Incident%20Management&first_page_size=100)
 - [Disaster Recovery Practice](/handbook/engineering/infrastructure-platforms/production-engineering/networking-and-incident-management/dr-practice/)
+- [AI Prompt library](ai-prompts.md)
