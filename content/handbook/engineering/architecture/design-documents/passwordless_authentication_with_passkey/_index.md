@@ -48,7 +48,7 @@ toc_hide: true
 
 This document proposes implementing [FIDO2/WebAuthn](https://fidoalliance.org/fido2/) compliant [passkey](https://developers.google.com/identity/passkeys) support to enable [passwordless authentication](https://auth0.com/docs/authenticate/passwordless) and be a [two-factor authentication](https://docs.gitlab.com/user/profile/account/two_factor_authentication/) alternative in GitLab. Passkeys provide a more secure and user-friendly replacement to username & passwords, by leveraging [cryptographic keys](https://en.wikipedia.org/wiki/Public-key_cryptography) stored on user [authenticators](https://www.w3.org/TR/webauthn-2/#authenticator).
 
-The implementation extends our existing WebAuthn infrastructure, maintaining full backward compatibility with current 2FA implementations while enabling users to authenticate without passwords using [platform](https://www.w3.org/TR/webauthn-2/#platform-authenticators) (Touch ID, Windows Hello), [roaming authenticators](https://www.w3.org/TR/webauthn-2/#roaming-authenticators) (security keys), or [virtual authenticators](https://developers.google.com/identity/passkeys/supported-environments#virtual-authenticators) (password managers).
+The implementation extends our existing WebAuthn infrastructure, maintaining full backward compatibility with current 2FA implementations while enabling users to authenticate without passwords using [platform](https://www.w3.org/TR/webauthn-2/#platform-authenticators) (Touch ID, Windows Hello), [roaming](https://www.w3.org/TR/webauthn-2/#roaming-authenticators) (security keys), or [virtual authenticators](https://developers.google.com/identity/passkeys/supported-environments#virtual-authenticators) (password managers).
 
 ## Motivation
 
