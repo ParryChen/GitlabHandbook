@@ -340,42 +340,25 @@ that need to be regularly completed:
 
 - **Release post structural check:** The Technical Writing Lead [reviews the content](/handbook/marketing/blog/release-posts/#tw-lead) for the release post published at the end of each milestone. See the [Release Post Scheduling](/handbook/marketing/blog/release-posts/managers/) Handbook page for each milestone's assigned writer.
 - **Monthly doc version:** At the end of each milestone, a Technical Writer [creates the monthly version for the docs site](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/blob/main/doc/releases.md). The Technical Writer assigned to this task is the writer who completed the release post structural check for the previous milestone.
-
-  Schedule:
-
-  <!-- vale handbook.Spelling = NO -->
-
-  - 18.9: {{< member-by-name "Brendan Lynch" >}}
-  - 18.8: {{< member-by-name "Evan Read" >}}
-  - 18.7: {{< member-by-name "Amy Qualls" >}}
-  - 18.6: {{< member-by-name "Ashraf Khamis" >}}
-  - 18.5: {{< member-by-name "Zach Painter" >}}
-  - 18.4: {{< member-by-name "Lysanne Pinto" >}}
-  - 18.3: {{< member-by-name "Isaac Durham" >}}
-  - 18.2: {{< member-by-name "Lorena Ciutacu" >}}
-  - 18.1: {{< member-by-name "Phillip Wells" >}}
-  - 18.0: {{< member-by-name "Roshni Sarangadharan" >}}
-  - 17.11: {{< member-by-name "Achilleas Pipinellis" >}}
-
-  <!-- vale handbook.Spelling = YES -->
-
 - **Docs project maintenance tasks:** Each month, one Technical Writer is assigned to complete maintenance tasks for the documentation site and its content. This involves [creating a new issue using the `tw-monthly-tasks` template](https://gitlab.com/gitlab-org/technical-writing/team-tasks/-/issues/new?issue[title]=Docs%20project%20maintenance%20tasks%2C%20Month%20YYYY&issuable_template=tw-monthly-tasks) in the `technical-writing` project to track maintenance work. If additional work beyond what's described in the maintenance issue is required, the Technical Writer creates merge requests and additional issues as needed.
 
-  Schedule:
+Schedule:
 
   <!-- vale handbook.Spelling = NO -->
 
-  - April 2026: {{< member-by-name "Ryan Lehmann" >}}
-  - March 2026: {{< member-by-name "Brendan Lynch" >}}
-  - February 2026: {{< member-by-name "Evan Read" >}}
-  - January 2026: {{< member-by-name "Amy Qualls" >}}
-  - December 2025: {{< member-by-name "Ashraf Khamis" >}}
-  - November 2025: {{< member-by-name "Zach Painter" >}}
-  - October 2025: {{< member-by-name "Lysanne Pinto" >}}
-  - September 2025: {{< member-by-name "Isaac Durham" >}}
-  - August 2025: {{< member-by-name "Lorena Ciutacu" >}}
-  - July 2025: {{< member-by-name "Phillip Wells" >}}
-  - June 2025: {{< member-by-name "Achilleas Pipinellis" >}}
+| Release | Month | Docs Version | Maintenance Tasks |
+|---------|-------|--------------|-------------------|
+| 18.10| March 2026 | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
+| 18.9 | February 2026 | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} |
+| 18.8 | January 2026 | {{< member-by-name "Evan Read" >}} | {{< member-by-name "Amy Qualls" >}} |
+| 18.7 | December 2025 | {{< member-by-name "Amy Qualls" >}} | {{< member-by-name "Ashraf Khamis" >}} |
+| 18.6 | November 2025 | {{< member-by-name "Ashraf Khamis" >}} | {{< member-by-name "Zach Painter" >}} |
+| 18.5 | October 2025 | {{< member-by-name "Zach Painter" >}} | {{< member-by-name "Lysanne Pinto" >}} |
+| 18.4 | September 2025 | {{< member-by-name "Lysanne Pinto" >}} | {{< member-by-name "Isaac Durham" >}} |
+| 18.3 | August 2025 | {{< member-by-name "Isaac Durham" >}} | {{< member-by-name "Lorena Ciutacu" >}} |
+| 18.2 | July 2025 | {{< member-by-name "Lorena Ciutacu" >}} | {{< member-by-name "Phillip Wells" >}} |
+| 18.1 | June 2025 | {{< member-by-name "Phillip Wells" >}} | {{< member-by-name "Achilleas Pipinellis" >}} |
+
 
   <!-- vale handbook.Spelling = YES -->
 
