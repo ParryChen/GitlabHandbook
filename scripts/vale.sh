@@ -43,7 +43,7 @@ MIN_ALERT_LEVEL="warning"
 ## lint all markdown files if .vale files or CI config are changed, otherwise only lint the changed markdown files
 NON_TXT_VALE_FILES="$(echo "${MODIFIED_DEPENDENCY_FILES}" | grep '^\.vale' | grep -v '\.txt$' || true)"
 if [ -n "${NON_TXT_VALE_FILES}" ] || echo "${MODIFIED_DEPENDENCY_FILES}" | grep -q '\.gitlab-ci\.yml$'; then
-    echo "Vale config or dependencies changed, running full markdown linting..."
+    echo "Vale config or dependencies changed, linting all markdown files..."
     MODIFIED_MD_FILES="$(find content -name '*.md')"
     MIN_ALERT_LEVEL="error"
 elif [ -n "${MODIFIED_MD_FILES}" ]; then

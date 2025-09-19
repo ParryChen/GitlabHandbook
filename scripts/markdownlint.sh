@@ -37,7 +37,7 @@ fi
 
 ## lint all files if markdownlint config or dependencies change, otherwise only lint changed markdown files
 if [ -n "$MODIFIED_DEPENDENCY_FILES" ]; then
-  echo "Markdownlint config or dependencies changed, running full markdown linting..."
+  echo "Markdownlint config or dependencies changed, linting all markdown files..."
   markdownlint-cli2 "content/**/*.md"
 elif [ -n "$MODIFIED_MD_FILES" ]; then
   echo "Running linting only on modified markdown files..."
