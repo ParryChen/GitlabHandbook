@@ -134,10 +134,14 @@ Recommended workflow for anyone running a Mac system.
   - This will run a [series of commands](https://gitlab.com/gitlab-data/analytics/-/blob/master/Makefile#L111-114) including downloading and running a `poetry` install script.
   - If you get a certificate error like this `urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1124)>`, follow these [StackOverflow instructions](https://stackoverflow.com/questions/50236117/scraping-ssl-certificate-verify-failed-error-for-http-en-wikipedia-org/53310545#53310545).
   - If you get an error like this `ssh: connect to host gitlab.com port 22: Operation timed out fatal: Could not read from remote repository.`, and you've made sure you have correct access rights and the repository exists, then it could be an SSH issue where SSH connections to GitLab on port 22 were being blocked by network/firewall. To colve this, configure SSH to use GitLab's alternative SSH service on port 443.
+    
     Steps:
     1. Update SSH config for GitLab. Change the port in ~/.ssh/config file. 
 
-    ```nano ~/.ssh/config ```
+    ```bash
+    nano ~/.ssh/config
+    ```
+
     2. Add this configuration:
 
     ```Host gitlab.com
@@ -147,14 +151,18 @@ Recommended workflow for anyone running a Mac system.
       PreferredAuthentications publickey
       IdentityFile ~/.ssh/id_rsa
     ```
-  3. Test connection
 
-  ```ssh -T git@gitlab.com```
-  4. Accept the host key when prompted
+    3. Test connection
+
+     ```ssh -T git@gitlab.com
+    ```
+
+   4. Accept the host key when prompted
   
-  ```The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
-  Are you sure you want to continue connecting (yes/no/[fingerprint])?
-  ```
+    ```The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
+     Are you sure you want to continue connecting (yes/no/[fingerprint])?
+    ```
+
 - To start a `dbt` container and run commands from a shell inside it, use `make run-dbt`. This command will install or update the dependencies required for running dbt.
 - To start a `dbt` container without the dependency update use `make run-dbt-no-deps`. This command assumes you already have the dbt dependencies installed. When using this command, if you make changes in any of the dependency packages (e.g. data-tests), you will need to run either `dbt deps` (from within the shell) or `make run-dbt` again for these changes to show up in your repository.
 - This will automatically import everything `dbt` needs to run, including your local `profiles.yml` and repo files
