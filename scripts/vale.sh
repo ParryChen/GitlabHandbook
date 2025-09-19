@@ -38,26 +38,11 @@ else
     exit 1
 fi
 
-# Check if Vale version changed in CI config (only if .gitlab-ci.yml was modified)
-VALE_VERSION_CHANGED=""
-if echo "${MODIFIED_DEPENDENCY_FILES}" | grep -q '\.gitlab-ci\.yml$'; then
-    # Check if VALE_VERSION line changed
-    if [ -n "${CI_PROJECT_ID:-}" ]; then
-        if [ "${CI_MERGE_REQUEST_SOURCE_PROJECT_PATH:-}" = "gitlab-com/content-sites/handbook" ] || ([ "${CI_PROJECT_ID:-}" = "42817607" ] && [ "${CI_PIPELINE_SOURCE:-}" != "merge_request_event" ]); then
-            VALE_VERSION_CHANGED="$(git diff "${BRANCH_POINT}" "origin/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" -- .gitlab-ci.yml | grep '^[+-].*VALE_VERSION:' || true)"
-        else
-            VALE_VERSION_CHANGED="$(git diff "${BRANCH_POINT}" "fork/${CI_MERGE_REQUEST_SOURCE_BRANCH_NAME}" -- .gitlab-ci.yml | grep '^[+-].*VALE_VERSION:' || true)"
-        fi
-    else
-        VALE_VERSION_CHANGED="$(git diff "${STARTING_COMMIT}$1" -- .gitlab-ci.yml | grep '^[+-].*VALE_VERSION:' || true)"
-    fi
-fi
-
 MIN_ALERT_LEVEL="warning"
 
-## lint all markdown files if .vale files or Vale version are changed, otherwise only lint the changed markdown files
+## lint all markdown files if .vale files or CI config are changed, otherwise only lint the changed markdown files
 NON_TXT_VALE_FILES="$(echo "${MODIFIED_DEPENDENCY_FILES}" | grep '^\.vale' | grep -v '\.txt$' || true)"
-if [ -n "${NON_TXT_VALE_FILES}" ] || [ -n "${VALE_VERSION_CHANGED}" ]; then
+if [ -n "${NON_TXT_VALE_FILES}" ] || echo "${MODIFIED_DEPENDENCY_FILES}" | grep -q '\.gitlab-ci\.yml$'; then
     echo "Vale config or dependencies changed, running full markdown linting..."
     MODIFIED_MD_FILES="$(find content -name '*.md')"
     MIN_ALERT_LEVEL="error"

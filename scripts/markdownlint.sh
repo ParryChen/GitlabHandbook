@@ -35,23 +35,8 @@ else
     exit 1
 fi
 
-# Check if markdownlint version changed in CI config (only if .gitlab-ci.yml was modified)
-MARKDOWNLINT_VERSION_CHANGED=""
-if echo "$MODIFIED_DEPENDENCY_FILES" | grep -q '^\.gitlab-ci\.yml$'; then
-    # Check if MARKDOWNLINT_VERSION line changed
-    if [ -n "$CI_PROJECT_ID" ]; then
-        if [ "${CI_MERGE_REQUEST_SOURCE_PROJECT_PATH:-}" = "gitlab-com/content-sites/handbook" ] || ([ "${CI_PROJECT_ID:-}" = "42817607" ] && [ "${CI_PIPELINE_SOURCE:-}" != "merge_request_event" ]); then
-            MARKDOWNLINT_VERSION_CHANGED=$(git diff $BRANCH_POINT origin/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME -- .gitlab-ci.yml | grep '^[+-].*MARKDOWNLINT_VERSION:' || true)
-        else
-            MARKDOWNLINT_VERSION_CHANGED=$(git diff $BRANCH_POINT fork/$CI_MERGE_REQUEST_SOURCE_BRANCH_NAME -- .gitlab-ci.yml | grep '^[+-].*MARKDOWNLINT_VERSION:' || true)
-        fi
-    else
-        MARKDOWNLINT_VERSION_CHANGED=$(git diff ${STARTING_COMMIT}$1 -- .gitlab-ci.yml | grep '^[+-].*MARKDOWNLINT_VERSION:' || true)
-    fi
-fi
-
 ## lint all files if markdownlint config or dependencies change, otherwise only lint changed markdown files
-if [ -n "$MODIFIED_DEPENDENCY_FILES" ] || [ -n "$MARKDOWNLINT_VERSION_CHANGED" ]; then
+if [ -n "$MODIFIED_DEPENDENCY_FILES" ]; then
   echo "Markdownlint config or dependencies changed, running full markdown linting..."
   markdownlint-cli2 "content/**/*.md"
 elif [ -n "$MODIFIED_MD_FILES" ]; then
