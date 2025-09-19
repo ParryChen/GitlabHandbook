@@ -3,9 +3,9 @@ title: "GitLab Navigation"
 description: "Navigation refers to elements that aid users in moving around GitLab, which includes organization and wayfinding clues."
 ---
 
-## Navigation Ownership
+## Ownership
 
-Navigation ownership is split between [Growth: Engagement](/handbook/product/categories/#engagement-group) and [Foundations: Design System](/handbook/product/categories/#design-system-group). Use the RACI matrix below to determine which team is responsible for each task.
+The below RACI table outlines the collaboration between the [Growth: Engagement](/handbook/product/categories/#engagement-group) and [Foundations: Design System](/handbook/product/categories/#design-system-group) teams in building our product's wayfinding experience. While the Engagement team serves as the ultimate owner of navigation decisions and user flow optimization, the Design System team takes primary responsibility for creating the structural foundation that enables these experiences - including component frameworks, layout templates, responsive design patterns, and consistency standards. The Design System team builds the scaffolding and reusable systems, while the Engagement team determines how users navigate through and interact with these structures to achieve business objectives.
 
 ### Key
 
