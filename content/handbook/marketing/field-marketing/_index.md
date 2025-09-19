@@ -143,7 +143,7 @@ This section will continue to be fleshed out as we rollout to the global Regiona
 
 The global Regional Marketing team has worked closely with the Marketing Operations team to implement [Asana](https://asana.com/) as our new project management tool.
 
-### Asana Handbook Page
+### Asana Handbook Pages
 
 - [External Asana Page](/handbook/marketing/marketing-operations/asana/)
 - [Internal Asana Page](https://internal.gitlab.com/handbook/marketing/marketing-ops-and-analytics/marketing-operations/asana/)
@@ -424,6 +424,10 @@ Please remember to delete all customer PII within 90 days of an event (inlcuding
 
 ## Regional Marketing Swag
 
+### Swag for Non-Regional Marketing Teams
+
+If you are looking to order swag or event assets for a non-Regional Marketing event or would like to order swag for a customer, please see [details here](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/).
+
 ### Customer Speaker Gifts
 
 If you require information about paying for Speaker travel and hotel stay, please refer to [this section](/handbook/marketing/events/#paying-for-speaker-travel) in the GitLab Event Information page.
@@ -548,10 +552,6 @@ Delivery options and timelines are provided during the ordering process. Any new
   - Date (timeline when shipping can arrive)
   - Swag items required and Quantities
 - **Return Event Material from event locations to warehouse**: FMC will coordinate with Ten&One the return of all banners, table cloths, back walls, counter top, iPads (not SWAG) back to Ten&One Address: Agentur, Meyerbeerstraße 12, 81247 München, Germany, Phone: +49 89 2554190
-
-### Swag for Non-Regional Marketing Teams
-
-If you are looking to order swag or event assets for a non-Regional Marketing event or would like to order swag for a customer, please see [details here](/handbook/marketing/brand-and-product-marketing/brand/merchandise-handling/).
 
 ## AMER Event Check-In Process
 
