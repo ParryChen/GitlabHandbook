@@ -136,14 +136,14 @@ Recommended workflow for anyone running a Mac system.
   - If you get an error like this `ssh: connect to host gitlab.com port 22: Operation timed out fatal: Could not read from remote repository.`, and you've made sure you have correct access rights and the repository exists, then it could be an SSH issue where SSH connections to GitLab on port 22 were being blocked by network/firewall. To colve this, configure SSH to use GitLab's alternative SSH service on port 443.
     
     Steps:
-    
-    1. Update SSH config for GitLab. Change the port in ~/.ssh/config file. 
+
+    Update SSH config for GitLab. Change the port in ~/.ssh/config file. 
 
     ```bash
     nano ~/.ssh/config
     ```
 
-    2. Add this configuration:
+    Add this configuration:
 
     ```Host gitlab.com
       Hostname altssh.gitlab.com
@@ -153,12 +153,12 @@ Recommended workflow for anyone running a Mac system.
       IdentityFile ~/.ssh/id_rsa
     ```
 
-    3. Test connection
+    Test connection
 
      ```ssh -T git@gitlab.com
     ```
 
-   4. Accept the host key when prompted
+   Accept the host key when prompted
   
     ```The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
      Are you sure you want to continue connecting (yes/no/[fingerprint])?
