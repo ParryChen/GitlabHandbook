@@ -22,7 +22,7 @@ Figma has four different seat types depending on your needs:
 
 ### Access request issues
 
-Every approved paid Figma seat must have a corresponding [Lumos access request](https://handbook.gitlab.com/handbook/security/corporate/systems/lumos/ar/) with budget approval. Seat upgrades can only happen with Okta access through Lumos and not by using the Figma admin or Figma's sharing tools.
+Every approved paid Figma seat must have a corresponding [Lumos access request](/handbook/security/corporate/systems/lumos/ar/) with budget approval. Seat upgrades can only happen with Okta access through Lumos and not by using the Figma admin or Figma's sharing tools.
 
 Provisioners are automatically pinged when a Lumos access request is opened. As a provisioner, ensure:
 
