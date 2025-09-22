@@ -145,7 +145,7 @@ Recommended workflow for anyone running a Mac system.
 
     Add this configuration:
 
-    ```
+    ```text
        Host gitlab.com
       Hostname altssh.gitlab.com
       User git
@@ -156,15 +156,15 @@ Recommended workflow for anyone running a Mac system.
 
     Test connection
 
-     ```
+    ```bash
        ssh -T git@gitlab.com
     ```
 
    Accept the host key when prompted
   
-    ```
-      The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
-     Are you sure you want to continue connecting (yes/no/[fingerprint])?
+    ```text
+    The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
+    Are you sure you want to continue connecting (yes/no/[fingerprint])?
     ```
 
 - To start a `dbt` container and run commands from a shell inside it, use `make run-dbt`. This command will install or update the dependencies required for running dbt.
