@@ -346,7 +346,7 @@ Schedule:
 
   <!-- vale handbook.Spelling = NO -->
 
-| Release | Month | Docs version | Maintenance tasks |
+| Release | Month | Monthly docs version | Maintenance tasks |
 |---------|-------|--------------|-------------------|
 | 18.10| March 2026 | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
 | 18.9 | February 2026 | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} |
