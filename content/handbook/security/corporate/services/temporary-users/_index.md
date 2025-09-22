@@ -19,7 +19,7 @@ All steps below must be completed prior to any onboarding or access assignment.
 * Procurement process must be completed. [How to submit a Zip request for a contingent worker](/handbook/finance/procurement/#how-to-start-the-procurement-process)
 * PO approved in Coupa with a confirmed engagement end date.
 * Security and Legal Reviews must be complete in Zip.
-* Background checks complete if accessing [orange/red data](/handbook/security/data-classification-standard/)
+* Background checks complete if accessing [orange/red data](/handbook/security/standards/data-classification-standard/)
 * If accessing orange/red data, a GitLab issued laptop is required for your contingent worker. Laptops can be delivered to [these countries](/handbook/finance/procurement/contingent-worker-policy/#4-country-hiring-guidelines)
 * Contingent worker accounts cannot be open ended and need to have an end date specified. The maximum length is 2 years.
 
