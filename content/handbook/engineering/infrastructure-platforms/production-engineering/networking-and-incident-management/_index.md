@@ -45,8 +45,8 @@ As a new team within Production Engineering, we are currently establishing our w
 For access requests:
 
 - `~"NIM::Todo" - This is applied automatically on all of the baseline entitlement templates for Cloudflare access.
+- `~"NIM::Doing" - [Optional] Use this if it is going to take some time to action and you want to signal to others it's already been picked up.
 - `~"NIM::Done" - Once an access request is actioned, change it to this label.
-- `~"NIM::Doing" - You can optionally use this if it is going to take some time to action and you want to signal to others it's already been picked up.
 
 For incoming requests and keep the lights on (KTLO) work use `~"NIM::Requests"` and `~"NIM::KTLO"` labels to help organize these issues and make them easily found. Many issues templates already apply these labels.
 
