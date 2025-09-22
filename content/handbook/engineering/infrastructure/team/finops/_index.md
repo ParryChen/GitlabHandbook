@@ -22,12 +22,23 @@ We focus on several key activities:
 
 ## Our Goals
 
-- Infrastructure Cost Optimization and Efficiency
-    - Identify and eliminate cloud waste, right-size resources, and implement cost-saving strategies like reserved instances or spot pricing. This includes continuous monitoring of spending patterns and working with engineering teams to optimize resource usage without compromising performance.
-- Infrastructure Financial Visibility and Accountability
-    - Establishing a clear cost allocation and real-time spending visibility and share them across teams and business units. Build comprehensive monitoring and observability into infrastructure spending, creating clear visibility from individual resources up to full environment costs. This should enable direct ownership from cloud cost to DRI of a project. 
-- Infrastructure Governance and Process Optimization
-    - Establish infrastructure-as-code standards and automated governance controls that enforce best practices. This includes support budget planning, spending alerts, tagging strategies, and creating a culture of cost awareness throughout the organization.
+1. **Enable comprehensive cost visibility and accountability**
+- Build and maintain the foundational infrastructure for accurate cost tracking (tagging, account structure, governance)
+- Establish clear cost allocation and real-time spending visibility across teams and business units 
+- Create dashboards and reporting that tie infrastructure cloud costs directly to business outcomes and ownership (DRI-level attribution)
+
+2. **Drive proactive cost optimization and efficiency**
+- Identify and eliminate infrastructure cloud waste through continuous monitoring of spending patterns
+- Implement cost-saving strategies like right-sizing, reserved instances, and spot pricing
+- Work with engineering teams to optimize resource usage without compromising performance
+- Track and measure optimization impact
+
+3. **Establish governance and enable cost-conscious culture**
+- Implement automated controls, approval workflows, and policies to prevent cost overruns while enabling velocity
+- Support budget planning, spending alerts, and proactive cost management
+- Create infrastructure-as-code standards that enforce cost best practices
+- Foster cost awareness and accountability throughout the engineering organization
+
 
 ## How We Work
 
