@@ -286,8 +286,8 @@ The metadata file holds the following information:
 - `instance_enterprise`: Whether or not the source instance was enterprise edition.
 - `export_tag`: Prefix for all files included in the current export. This allows multiple exports of the same entities to exist in object storage at the same time.
 - `source_hostname`: Source hostname specified by the user.
-- `batched`: Whether or not relations were exported in batches. In the current architecture, all batchable are exported in batches or no exports are batched. There is no way to batch some relations but not others.
-- `entities_mapping`: Hash of entity full paths as keys to its object storage entity prefix. This shortens full paths into a short key to avoid excessively long object storage keys. It has no effect on the order that entities are imported, or on the heirarchy of the entities.
+- `batched`: Whether or not relations were exported in batches. In the current architecture, either all relations are exported in batches or none is exported. There is no way to batch some relations but not others.
+- `entities_mapping`: Hash of entity full paths as keys to its object storage entity prefix. This shortens full paths into a short key to avoid excessively long object storage keys. It has no effect on the order that entities are imported or on the hierarchy of the entities.
 
 Example metadata file:
 
@@ -295,9 +295,9 @@ Example metadata file:
 {"instance_version":"17.0.0"}
 {"instance_enterprise":true}
 {"export_tag":"export_2025-09-18_1hrwkrv"}
-{"source_hostname":"airgappedinstance.com"}
+{"source_hostname":"https://airgappedinstance.com"}
 {"batched":true}
-{"entities_mapping:
+{"entities_mapping":
   {
     "top_level_group":"group_1"
     "top_level_group/group":"group_2",
@@ -321,8 +321,8 @@ File keys in object storage follow the format `#{export_tag}/#{entity_prefix}/#{
 The `user_contributions` relation export file was implemented in direct transfer, but was never fully used in the import process in direct transfer. This file will be necessary in offline transfer because no API calls can be made to the source instance to fetch missing source user attributes. This means fetching user contribution data will be notably different between direct transfer and offline transfer:
 
 - The `user_contributions` relation can be skipped entirely for direct transfer exports.
-- A new pipeline for `user_contributions` will need to be implemented for offline transfer and it must only run in offline transfer imports.
-- `SourceUsersAttributesWorker` does not need to be enqueued at all for offline exports unless source users may be created before importing from `user_contributions.ndjson`. In which case, the worker must run a new service that references `user_contributions.ndjson` instead of making API calls to the source.
+- A new pipeline for `user_contributions` will need to be implemented for offline transfer and must only run in offline transfer imports.
+- `SourceUsersAttributesWorker` does not need to be enqueued at all for offline exports unless source users are created before importing from `user_contributions.ndjson`. In that case, the worker must run a new service that references `user_contributions.ndjson` instead of making API calls to the source.
 
 ### Export Architecture
 
@@ -336,24 +336,24 @@ To facilitate offline transfer exports from the source instance without a destin
 
 ### User Contribution Mapping
 
-[User contribution and membership mapping](https://docs.gitlab.com/user/project/import/#user-contribution-and-membership-mapping) using placeholder users relies on a source hostname in order to map a real user to a placeholder user. In the current import process, a source hostname is the host of the import URL used to import groups and projects, and each importer must make repeated, successful API calls to the source host in order to complete the import. Offline transfer, however, never contacts the source instance directly, raising unique challenges for user contribution mapping that are not a concern in other importers:
+[User contribution and membership mapping](https://docs.gitlab.com/user/project/import/#user-contribution-and-membership-mapping) relies on a source hostname to map a real user to a placeholder user. In the current import process, a source hostname is the host of the import URL used to import groups and projects. Each importer must make repeated, successful API calls to the source host to complete the import. Offline transfer, however, never contacts the source instance directly, raising unique challenges for user contribution mapping that are not a concern in online transfers:
 
-- The destination instance never contacts the source instance directly, making it impossible to determine where the export data originated from with certainty.
+- The destination instance never contacts the source instance directly, making it impossible to determine where the export data originated from with certainty. Additionally, the data can be maliciously manipulated.
 - One object storage location may have data from multiple hosts.
-- An incorrect or vague does not allow reassigned users to be confident in what contributions they may be accepting, opening an opportunity for abuse.
-- Blank hostnames are not valid and must be present for user contribution mapping on the source. Users who do not want to expose the source hostname for security or privacy reasons must choose some alias for the hostname.
+- An incorrect or vague hostname does not allow reassigned users to be confident in what contributions they may be accepting, opening an opportunity for abuse.
+- Hostnames are required and cannot be blank for user contribution mapping. Users who do not want to expose the source hostname for security or privacy reasons must choose some alias for the hostname.
 
 **Proposed solution:**
 
-Given these challenges, exporting users must provide a source hostname when generating an offline transfer export. For convenience, it will be written to `metadata.ndjson` so the importing user does not need to re-specify it. The export UI, when it comes time to implement it, must warn the user that this is the hostname users will see on the destination when accepting their placeholder user reassignments, and using a different hostname on subsequent imports will result in users having to accept placeholder reassignments a second time.
+Given these challenges, exporting users must provide a source hostname when generating an offline transfer export. For convenience, it will be written to `metadata.ndjson` so the importing user does not need to re-specify it. The export UI, when it comes time to implement it, must warn the user that this is the hostname users will see on the destination when accepting their placeholder user reassignments. Using a different hostname on subsequent imports will result in users having to accept placeholder reassignments a second time.
 
 Additionally, the email to accept user contributions must be updated to display a warning that the source hostname was manually entered by a user and it should not be trusted. It should also explicitly tell the user that the import type was offline transfer. This way, a malicious user can't send a reassignment request to a user from offline transfer where the source hostname was manually set to a trusted domain like `https://github.com`.
 
-**Potential nice-to-have user mapping enhancements**
+**Potential user mapping enhancements:**
 
 - Allow offline transfer migrations to set `source_hostname` as a plain string so that users who wish to not expose the source instance hostname can use any alias they wish.
-- Ideally, individual users should be able to limit who can send them requests for reassignment (e.g. specific users or owners of a trusted group), or opt out entirely.
-- For offline exports out of GitLab SaaS, set the hostname to `https://gitlab.com` and do not allow the user to edit it in the UI. A user can always edit the export files manually, but it could provide a bit of convenience and consistency for regular users.
+- Ideally, individual users should be able to limit who can send them requests for reassignment (for example, specific users or owners of a trusted group) or to opt out entirely.
+- For offline exports out of GitLab.com, set the hostname to `https://gitlab.com` and do not allow the user to edit it in the UI. A user can always edit the export files manually, but it could provide a bit of convenience and consistency for regular users.
 - Implement a mechanism to verify ownership of a source hostname and prevent placeholder user reassignment from non-verified hosts. This may be impossible to implement.
 
 ## Iterations
