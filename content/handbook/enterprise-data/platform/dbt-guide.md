@@ -146,21 +146,21 @@ Recommended workflow for anyone running a Mac system.
     Add this configuration:
 
     ```text
-       Host gitlab.com
-      Hostname altssh.gitlab.com
-      User git
-      Port 443
-      PreferredAuthentications publickey
-      IdentityFile ~/.ssh/id_rsa
+    Host gitlab.com
+    Hostname altssh.gitlab.com
+    User git
+    Port 443
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/id_rsa
     ```
 
     Test connection
 
     ```bash
-       ssh -T git@gitlab.com
+    ssh -T git@gitlab.com
     ```
 
-   Accept the host key when prompted
+    Accept the host key when prompted
   
     ```text
     The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
