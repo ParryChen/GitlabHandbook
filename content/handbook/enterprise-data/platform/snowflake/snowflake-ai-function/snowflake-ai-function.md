@@ -3,17 +3,19 @@ title: "Snowflake AI Functions: Usage and Cost Management Guide"
 description: "How to use Snowflake AI Functions effectively while managing costs and token consumption in GitLab's Enterprise Data Platform"
 ---
 
-## What and Why
+## What is Snowflake AI Functions?
 
 Snowflake AI Functions are built-in machine learning capabilities that enable data analysts and engineers to perform advanced analytics directly within our [Enterprise Data Warehouse](/handbook/enterprise-data/platform/snowflake/). These functions leverage Snowflake's native AI/ML capabilities to provide insights without requiring external tools or complex model deployments.
 
-AI Functions in Snowflake allow GitLab team members to:
+#### AI Functions in Snowflake allow GitLab team members to:
 
 - Perform sentiment analysis on text data
 - Extract insights from unstructured data
 - Generate predictions and classifications
 - Enhance data quality through intelligent data processing
 - Accelerate time-to-insight for business decisions
+
+⚠️ Important Cost Consideration: AI Functions use token-based billing separate from standard warehouse credits. Always estimate costs before processing large datasets.
 
 ## Purpose
 
@@ -48,7 +50,7 @@ Credits are Snowflake's billing unit for AI services and compute resources
 
 <b>Conversion:</b> Different models charge different rates per million tokens
 
-<b>Current Model Rates (Credits per million tokens):</b>
+<b>[Current Model Rates](https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf) (Credits per million tokens):</b>
 
 - `mistral-7b:`     0.12 credits/million tokens
 - `mixtral-8x7b:`    0.22 credits/million tokens
@@ -70,6 +72,17 @@ Credits are Snowflake's billing unit for AI services and compute resources
 
 *Based on $3.00/credit (Enterprise Edition, US regions). 
 
+### Understanding Token-Based Billing
+
+Snowflake AI services use token-based billing, distinct from standard warehouse credit billing:
+
+- **AI Credits**: Depend on token usage (input + output tokens)
+- **Warehouse Credits**: Separate billing based on runtime and warehouse size  
+- **Token Calculation**: Based on the specific model used and text length processed
+- **Cost Variability**: Different models have different token consumption rates
+
+**Example**: Running a 1-hour query on a Large warehouse costs the same warehouse credits whether you process 100 or 100,000 records. However, AI function costs scale directly with the amount of text processed
+
 
 ## Available AI Functions
 
@@ -77,32 +90,182 @@ Snowflake provides several AI functions through the CORTEX namespace:
 
 ### Text Analysis Functions
 
-| Function | Purpose | Model Options | Typical Use Cases |
-|----------|---------|---------------|-------------------|
-| `SNOWFLAKE.CORTEX.SENTIMENT` | Analyze sentiment of text | Built-in sentiment model | Customer feedback, support tickets |
-| `SNOWFLAKE.CORTEX.EXTRACT_ANSWER` | Extract answers from text | Various LLMs | Document Q&A, information extraction |
-| `SNOWFLAKE.CORTEX.SUMMARIZE` | Generate text summaries | Various LLMs | Issue summaries, report generation |
-| `SNOWFLAKE.CORTEX.TRANSLATE` | Translate between languages | Built-in translation | Internationalization analysis |
-| [`SNOWFLAKE.CORTEX.COMPLETE`](https://internal.gitlab.com/handbook/enterprise-data/platform/ai_to_data/technical_documentation_ai_to_data/#snowflake-cortex-complete) | Text completion/generation | Various LLMs | Content generation, data enrichment |
+| Function | Purpose | Cost (Credits/M Tokens) | Typical GitLab Use Cases |
+|----------|---------|-------------------------|--------------------------|
+| `SNOWFLAKE.CORTEX.SENTIMENT` | Analyze sentiment of text | 0.08 | Customer feedback, support ticket mood |
+| `SNOWFLAKE.CORTEX.EXTRACT_ANSWER` | Extract answers from text | 0.08 | Issue root cause extraction, feature requirements |
+| `SNOWFLAKE.CORTEX.SUMMARIZE` | Generate text summaries | 0.10 | MR summaries, release note generation |
+| `SNOWFLAKE.CORTEX.TRANSLATE` | Translate between languages | 1.50 | Internationalization analysis |
+| [`SNOWFLAKE.CORTEX.COMPLETE`](https://internal.gitlab.com/handbook/enterprise-data/platform/ai_to_data/technical_documentation_ai_to_data/#snowflake-cortex-complete) | Text completion/generation | 0.05-12.00* | Content generation, categorization |
 
-### Available Models
+*Varies by model selected
 
-Common models available in our Snowflake instance:
+### Available Models for COMPLETE Function
 
-- `mistral-7b` - Efficient for most tasks, lower token consumption
-- `llama3.1-70b` - Higher accuracy, higher token consumption  
-- `mixtral-8x7b` - Balanced performance and cost
+| Model Tier | Examples | Cost Range | Best For |
+|------------|----------|------------|----------|
+| **Budget** | `mistral-7b`, `openai-gpt-oss-20b` | 0.05-0.12 | High-volume simple tasks, categorization |
+| **Balanced** | `mixtral-8x7b`, `llama4-maverick` | 0.22-0.25 | Most general-purpose tasks |
+| **Performance** | `llama3.1-70b`, `snowflake-arctic` | 0.84-1.21 | Complex analysis, nuanced reasoning |
+| **Premium** | `claude-4-sonnet`, `mistral-large2` | 2.55-1.95 | Customer-facing content, highest quality |
 
-## Understanding Token-Based Billing
 
-Snowflake AI services use token-based billing, distinct from standard warehouse credit billing:
+💡 **Cost Tip**: Use specialized functions (SENTIMENT, SUMMARIZE, EXTRACT_ANSWER) whenever possible - they're 3-30x cheaper than using COMPLETE for the same tasks!
 
-- **AI Credits**: Depend on token usage (input + output tokens)
-- **Warehouse Credits**: Separate billing based on runtime and warehouse size
-- **Token Calculation**: Based on the specific model used and text length processed
-- **Cost Variability**: Different models have different token consumption rates
+# Snowflake AI Functions: Fixed vs Variable Pricing
 
-## Recommended Practices for Token Counting
+## Fixed-Price Functions
+
+These functions have **fixed costs** - no model selection required, consistent pricing:
+
+**Basic Functions**  
+
+| Function | Cost (Credits/M Tokens) | Purpose |
+|----------|-------------------------|---------|
+| `SNOWFLAKE.CORTEX.SENTIMENT` | 0.08 | Sentiment analysis |
+| `SNOWFLAKE.CORTEX.EXTRACT_ANSWER` | 0.08 | Q&A extraction from text |
+| `SNOWFLAKE.CORTEX.SUMMARIZE` | 0.10 | Text summarization |
+| `SNOWFLAKE.CORTEX.GUARD` | 0.25 | Content safety filtering |
+
+ **Advanced Functions** 
+
+| Function | Cost (Credits/M Tokens) | Purpose |
+|----------|-------------------------|---------| 
+| `SNOWFLAKE.CORTEX.AI_TRANSCRIBE` | 1.30 | Speech to text conversion |
+| `SNOWFLAKE.CORTEX.AI_CLASSIFY` | 1.39 | Advanced classification |
+| `SNOWFLAKE.CORTEX.AI_FILTER` | 1.39 | Intelligent data filtering |
+| `SNOWFLAKE.CORTEX.TRANSLATE` | 1.50 | Language translation |
+| `SNOWFLAKE.CORTEX.AI_AGG` | 1.60 | AI-powered aggregation |
+| `SNOWFLAKE.CORTEX.AI_SENTIMENT` | 1.60 | Enhanced sentiment analysis |
+| `SNOWFLAKE.CORTEX.AI_SUMMARIZE_AGG` | 1.60 | Aggregated summarization |
+| `SNOWFLAKE.CORTEX.ENTITY_SENTIMENT` | 1.60 | Entity-level sentiment |
+| `SNOWFLAKE.CORTEX.AI_EXTRACT` | 2.55 | Advanced data extraction |
+
+## Variable-Price Functions (Model Selection Required)
+
+These functions require **model selection** and costs vary based on your choice:
+
+| Function Category | Price Range (Credits/M Tokens) | Purpose |
+|-------------------|--------------------------------|---------|
+| **Text Generation/Completion** |
+| `SNOWFLAKE.CORTEX.COMPLETE` | 0.05 - 12.00 | Text generation, completion, custom tasks |
+| **Text Embeddings** |
+| `SNOWFLAKE.CORTEX.EMBED_TEXT_768` | 0.03 | Basic text embeddings (768 dimensions) |
+| `SNOWFLAKE.CORTEX.EMBED_TEXT_1024` | 0.05 - 0.07 | Advanced text embeddings (1024 dimensions) |
+| **Multimodal Embeddings** |
+| `SNOWFLAKE.CORTEX.EMBED_IMAGE_1024` | 0.06 | Image and text embeddings |
+
+
+## Getting Started: 3-Step Approach
+
+### Step 1: Test on Sample Data First
+
+Always start with a small sample to understand function behavior and token consumption:
+
+```sql
+-- Test sentiment analysis on sample data
+SELECT 
+    email,
+    SNOWFLAKE.CORTEX.SENTIMENT(email) as sentiment_score,
+    SNOWFLAKE.CORTEX.COUNT_TOKENS('mistral-7b', email) as tokens_used
+FROM RAW.AIRFLOW_STITCH.AB_USER
+SAMPLE (10 ROWS)
+ORDER BY tokens_used DESC;
+```
+- Note: For SENTIMENT, no token counting needed (fixed cost function)
+- Token counting mainly applies to COMPLETE function
+
+### Step 2: Estimate Costs Before Full Run
+
+Calculate estimated costs before processing your entire dataset:
+
+```sql
+-- Calculate estimated cost before processing full table
+WITH sample_estimate AS (
+    SELECT 
+        COUNT(*) as sample_rows,
+        SUM(SNOWFLAKE.CORTEX.COUNT_TOKENS(
+            'mistral-7b',
+            'Your prompt here: ' || your_column
+        )) as sample_tokens
+    FROM your_table
+    SAMPLE (100 ROWS)  -- Sample 100 rows
+),
+cost_projection AS (
+    SELECT 
+        sample_tokens,
+        sample_rows,
+        (SELECT COUNT(*) FROM your_table) as total_rows,
+        sample_tokens * total_rows / sample_rows as estimated_total_tokens
+    FROM sample_estimate
+)
+SELECT 
+    estimated_total_tokens / 1000000 as estimated_million_tokens,
+    estimated_million_tokens * 0.12 as estimated_credits  -- Check current rates
+FROM cost_projection;
+```
+
+## Is My Token Usage Reasonable?
+
+### Daily Usage Planning: How Much Can I Process Today?
+
+**Your Daily Budget: 250 Credits** | **Resets at 00:00 UTC**
+
+| Zone | Credits Used | What This Means | 
+|------|--------------|-----------------|
+| 🟢 **Safe Zone** | 0-125 credits (0-50%) | Normal daily usage | 
+| 🟡 **Monitor Zone** | 126-200 credits (51-80%) | Moderate usage | 
+| 🟠 **Caution Zone** | 201-240 credits (81-96%) | High usage | 
+| 🔴 **Final Zone** | 241-249 credits (97-99%) | Nearly at limit | 
+| 🚫 **Limit Exceeded** | 250+ credits (100%+) | Access revoked for AI function. Contact Data Platform Team |  
+
+
+💡 **Daily Limit Reminder**: Each user has a 250 credit daily limit. Plan your processing accordingly!
+
+-- Quick check: How many credits do I have left today?
+```sql
+WITH daily_usage AS (
+    SELECT 
+        SUM(h.TOKEN_CREDITS) as credits_used_today
+    FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_FUNCTIONS_QUERY_USAGE_HISTORY h
+    JOIN SNOWFLAKE.ACCOUNT_USAGE.QUERY_HISTORY q ON h.QUERY_ID = q.QUERY_ID
+    WHERE DATE(q.START_TIME) = CURRENT_DATE 
+    AND q.USER_NAME = CURRENT_USER()
+)
+SELECT 
+    COALESCE(credits_used_today, 0) as credits_used_today,
+    250 - COALESCE(credits_used_today, 0) as remaining_daily_credits,
+    CASE 
+        WHEN (250 - COALESCE(credits_used_today, 0)) >= 125 THEN '🟢 Plenty of capacity'
+        WHEN (250 - COALESCE(credits_used_today, 0)) >= 75 THEN '🟡 Moderate capacity'  
+        WHEN (250 - COALESCE(credits_used_today, 0)) >= 25 THEN '🟠 Limited capacity'
+        ELSE '🔴 Very limited capacity'
+    END as capacity_status,
+    ROUND(((COALESCE(credits_used_today, 0) / 250) * 100), 1) as percent_of_daily_limit
+FROM daily_usage;
+```
+
+### Step 3: Process in Controlled Batches
+
+For large datasets, process data in manageable batches:
+
+```sql
+-- Process data in daily batches
+SELECT 
+    date_day,
+    issue_id,
+    SNOWFLAKE.CORTEX.COMPLETE(
+        'mistral-7b',
+        'Categorize this GitLab issue: ' || title || '. Categories: bug, feature, documentation'
+    ) as issue_category
+FROM RAW.AIRFLOW_STITCH.AB_USER
+WHERE date_day = '2024-01-01'  -- Process one day at a time
+ORDER BY issue_id;
+```
+
+## Advanced Usage & Optimization
+
+### Token Counting Best Practices
 
 - Always validate token estimates using Snowflake’s built-in functions (SNOWFLAKE.CORTEX.COUNT_TOKENS).
 
@@ -119,9 +282,7 @@ SELECT
 FROM your_table;
 ```
 
-Always count tokens on the complete concatenated string (prompt + data), not separately. To avoid ±5% error or more due to token boundaries, delimiters, or encoding quirks:
-
-Concatenate prompts and row data exactly as they will appear during inference.
+**Critical Rule:** Count tokens on the complete concatenated string (prompt + data), not separately. This avoids ±5% estimation errors due to token boundaries, delimiters, or encoding differences.
 
 Count tokens on this combined string per row and sum across all rows:
 
@@ -136,19 +297,24 @@ SELECT
 FROM your_table;
 ```
 
-## Managing Token Consumption
+### Cost Optimization Strategies
 
+**1. Function Selection Priority**
+
+- First choice: Use specialized functions (SENTIMENT, SUMMARIZE, EXTRACT_ANSWER) when possible
+- Second choice: Budget models for COMPLETE function (mistral-7b, openai-gpt-oss-20b)
 Use shorter prompts and limit input data size wherever possible.
 
-Regularly review token usage reports:
+**2. Data Preprocessing**
+- Apply WHERE clauses before AI functions to reduce data volume
+- Process only meaningful content (filter out empty or very short text)
 
-```sql
-SELECT START_TIME, END_TIME, FUNCTION_NAME, TOKENS, TOKEN_CREDITS
-FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_FUNCTIONS_USAGE_HISTORY
-ORDER BY TOKEN_CREDITS DESC;
-```
 
-## Model Selection and Performance
+**3. Smart Batching**
+
+- Process similar data together for consistency
+- Use daily batches rather than real-time processing
+- Store and reuse results to avoid reprocessing
 
 ### Token Usage Comparison
 
@@ -177,163 +343,93 @@ FROM sample_text;
 
 ![Token Usage Comparison](static/images/enterprise-data/snowflake-ai-function/model_comparison.png)
 
-### Model Selection Guidelines
+**Selection Strategy:** Start with mistral-7b for initial testing, then upgrade only when accuracy requirements justify the additional cost.
 
-| Model | Best For | Token Efficiency | Accuracy | Cost |
-|-------|----------|------------------|----------|------|
-| `mistral-7b` | Simple classification, sentiment | High | Good | Low |
-| `mixtral-8x7b` | Complex analysis, reasoning | Medium | Better | Medium |
-| `llama3.1-70b` | Advanced reasoning, nuanced tasks | Low | Best | High |
 
-**General Rule**: Start with `mistral-7b` for most tasks, upgrade to larger models only when accuracy requirements justify the additional cost.
 
-## Cost Monitoring and Anomaly Detection
+## Monitoring & Support
 
-Regularly check the Account Usage views to spot anomalies:
-
+### Daily Usage Tracking
+Monitor your daily credit consumption against the 250 credit limit:
 ```sql
-SELECT QUERY_ID, USER_NAME, TOKEN_CREDITS
-FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_FUNCTIONS_QUERY_USAGE_HISTORY
-ORDER BY TOKEN_CREDITS DESC;
-```
 
-## Getting Started: 3-Step Approach
-
-### Step 1: Test on Sample Data First
-
-Always start with a small sample to understand function behavior and token consumption:
-
-```sql
--- Test sentiment analysis on sample data
-SELECT 
-    email,
-    SNOWFLAKE.CORTEX.SENTIMENT(email) as sentiment_score,
-    SNOWFLAKE.CORTEX.COUNT_TOKENS('mistral-7b', email) as tokens_used
-FROM RAW.AIRFLOW_STITCH.AB_USER
-SAMPLE (10 ROWS)
-ORDER BY tokens_used DESC;
-```
-
-### Step 2: Estimate Costs Before Full Run
-
-Calculate estimated costs before processing your entire dataset:
-
-```sql
--- Calculate estimated cost before processing full table
-WITH sample_estimate AS (
+sql-- Check current daily usage and remaining capacity
+WITH daily_usage AS (
     SELECT 
-        COUNT(*) as sample_rows,
-        SUM(SNOWFLAKE.CORTEX.COUNT_TOKENS(
-            'mistral-7b',
-            'Your prompt here: ' || your_column
-        )) as sample_tokens
-    FROM your_table
-    SAMPLE (100 ROWS)  -- Sample 100 rows
-),
-cost_projection AS (
-    SELECT 
-        sample_tokens,
-        sample_rows,
-        (SELECT COUNT(*) FROM your_table) as total_rows,
-        sample_tokens * total_rows / sample_rows as estimated_total_tokens
-    FROM sample_estimate
+        SUM(h.TOKEN_CREDITS) as credits_used_today
+    FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_FUNCTIONS_QUERY_USAGE_HISTORY h
+    JOIN SNOWFLAKE.ACCOUNT_USAGE.QUERY_HISTORY q ON h.QUERY_ID = q.QUERY_ID
+    WHERE DATE(q.START_TIME) = CURRENT_DATE 
+    AND q.USER_NAME = CURRENT_USER()
 )
 SELECT 
-    estimated_total_tokens / 1000000 as estimated_million_tokens,
-    estimated_million_tokens * 1.39 as estimated_credits  -- Check current rates
-FROM cost_projection;
+    COALESCE(credits_used_today, 0) as credits_used_today,
+    250 - COALESCE(credits_used_today, 0) as remaining_daily_credits,
+    CASE 
+        WHEN (250 - COALESCE(credits_used_today, 0)) >= 125 THEN '🟢 Plenty of capacity'
+        WHEN (250 - COALESCE(credits_used_today, 0)) >= 75 THEN '🟡 Moderate capacity'  
+        WHEN (250 - COALESCE(credits_used_today, 0)) >= 25 THEN '🟠 Limited capacity'
+        ELSE '🔴 Very limited capacity'
+    END as capacity_status,
+    ROUND(((COALESCE(credits_used_today, 0) / 250) * 100), 1) as percent_of_daily_limit
+FROM daily_usage;
 ```
-
-### Is My Token Usage Reasonable?
-
-| Data Volume | Expected Tokens | Reasonable Credit Range | Action Required |
-|-------------|-----------------|------------------------|-----------------|
-| 100 support tickets | 50K-100K | 0.05-0.14 credits | ✅ Proceed |
-| 1,000 emails | 500K-1M | 0.5-1.4 credits | ✅ Proceed with monitoring |
-| 10,000 issues | 5M-10M | 5-14 credits | ⚠️ Review with manager |
-| 100,000+ records | 50M+ | 50+ credits | 🛑 Requires approval |
-
-### Step 3: Process in Controlled Batches
-
-For large datasets, process data in manageable batches:
+### High-Cost Query Identification:
 
 ```sql
--- Process data in daily batches
+-- Find your most expensive queries
 SELECT 
-    date_day,
-    issue_id,
-    SNOWFLAKE.CORTEX.COMPLETE(
-        'mistral-7b',
-        'Categorize this GitLab issue: ' || title || '. Categories: bug, feature, documentation'
-    ) as issue_category
-FROM RAW.AIRFLOW_STITCH.AB_USER
-WHERE date_day = '2024-01-01'  -- Process one day at a time
-ORDER BY issue_id;
-```
+    h.QUERY_ID,
+    h.FUNCTION_NAME,
+    h.TOKEN_CREDITS,
+    q.QUERY_TEXT,
+    q.START_TIME
+FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_FUNCTIONS_QUERY_USAGE_HISTORY h
+JOIN SNOWFLAKE.ACCOUNT_USAGE.QUERY_HISTORY q ON h.QUERY_ID = q.QUERY_ID
+WHERE q.USER_NAME = CURRENT_USER()
+AND q.START_TIME >= CURRENT_DATE - 30
+ORDER BY h.TOKEN_CREDITS DESC
+LIMIT 10;
+``` 
 
-## Cost Management Best Practices
 
-### Monitor Usage Regularly
-
-```sql
--- Review recent AI function usage and costs
-SELECT 
-    DATE(START_TIME) as usage_date,
-    FUNCTION_NAME,
-    SUM(TOKENS) as total_tokens,
-    SUM(TOKEN_CREDITS) as total_credits
-FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_FUNCTIONS_USAGE_HISTORY
-WHERE START_TIME >= CURRENT_DATE - 30
-GROUP BY usage_date, FUNCTION_NAME
-ORDER BY usage_date DESC, total_credits DESC;
-```
-
-### Model Selection Guidelines
-
-Choose models based on your accuracy vs. cost requirements:
-
-- **mistral-7b**: Best for simple tasks, lowest cost
-- **mixtral-8x7b**: Good balance of performance and cost
-- **llama3.1-70b**: Highest accuracy, highest cost
-
-### Token Optimization Tips
-
-1. **Shorter Prompts**: Use concise, specific prompts
-2. **Data Filtering**: Apply WHERE clauses before AI functions
-3. **Batch Processing**: Process similar data together
-4. **Result Caching**: Store results to avoid reprocessing
-
-## Troubleshooting
-
-### Common Issues
-
+### Troubleshooting Common Issues
 #### High Token Consumption
+**Problem: Approaching or exceeding daily credit limits**
 
-**Problem**: Unexpectedly high credit usage
-**Solutions**:
+**Diagnostic Steps:**
 
-- Use `COUNT_TOKENS` to estimate before running
-- Switch to smaller models for simple tasks
-- Optimize prompt length
-- Filter data more aggressively
+- Check which functions consumed the most credits
+- Review prompt efficiency
+- Verify model selection appropriateness
+
+Solutions:
+
+- Switch to specialized functions when possible
+- Use budget models (mistral-7b, openai-gpt-oss-20b) for initial analysis
+- Implement more aggressive data filtering
+- Process in smaller, controlled batches
 
 #### Function Timeouts
+**Problem: AI function queries failing or timing out** 
 
-**Problem**: AI function queries timing out
-**Solutions**:
+Solutions:
 
-- Use larger warehouses (`dev_m` instead of `dev_xs`)
-- Process smaller batches
-- Simplify prompts
+- Use larger compute warehouses (dev_m instead of dev_xs)
+- Reduce batch sizes (process 1,000 records instead of 10,000)
+- Simplify prompts to reduce processing complexity
+- Split complex queries into multiple steps
 
 #### Inconsistent Results
+**Problem: AI functions returning variable or unexpected outputs** 
 
-**Problem**: AI functions returning inconsistent outputs
-**Solutions**:
+Solutions:
 
-- Use more specific prompts
-- Consider using larger, more accurate models
-- Add examples in your prompts
+- Use more specific, structured prompts
+- Include examples in prompts for better consistency
+- Consider upgrading to higher-accuracy models
+- Implement result validation and retry logic
+
 
 # Access Control Strategy -- Red Button 
 
