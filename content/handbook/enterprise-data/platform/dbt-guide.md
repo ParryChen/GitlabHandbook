@@ -1649,7 +1649,7 @@ Not all models need to be incremental due to the increased design complexity.
 #### Check never full refresh viability
 
 - Event stream data that does not change is a prime candidate for never full refreshing.
-- Check data source [guidelines from the handbook](/handbook/enterprise-data/platform/infrastructure/#current-state-of-extraction-full-refreshes).
+- Check data source [guidelines from the handbook](/handbook/enterprise-data/platform/infrastructure/#data-source-and-data-lineage-information-used-to-determine-full-refresh-policy).
 
 #### Check Warehouse Size viability
 
