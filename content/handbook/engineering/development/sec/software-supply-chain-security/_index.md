@@ -131,6 +131,8 @@ During the planning phase of a milestone, the EM for each group will create a ne
 
 The intent of [shifting left and testing at the right level](https://docs.gitlab.com/ee/development/testing_guide/testing_levels.html#how-to-test-at-the-correct-level) is that teams are responsible for testing and to have engineers doing the feature coverage reviews and adding specs or E2E test as needed. The reason for including the SET is to give oversight across the groups and provide guidance/support. If the SET has capacity then they can contribute as needed, using the priority labels, but this is not the expectation.
 
+## AI Prompts
+
 ## Links and resources
 
 {{% include "includes/engineering/software_supply_chain_security-shared-links.md" %}}
