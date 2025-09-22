@@ -3,7 +3,7 @@ title: Time Off Types
 description:  
 ---
 
-## Flexible Paid Time Off
+## Flexible Paid Time Off (PTO)
 
 *This page focuses specifically on GitLab's Flexible PTO policy and is written with a focus on using PTO to fulfill personal obligations, rest or recharge, enjoy a vacation, or spend time with family and friends. You can learn more about GitLab's overall Philosophy to Time Away from Work here and find more detailed policies on all Time Off types and Leave types in their respective handbook sections.*
 
