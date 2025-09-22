@@ -60,7 +60,7 @@ In the spirit of having stable counterparts, we plan headcount as follows:
 
 ### Procurement requests
 
-To request a new product/service, open an issue using the [UX procurement proposal issue template](). Your manager will work with UX Leadership to identify spending needs and partner with FP&A to secure budget before following the [vendor lifecycle](/handbook/finance/procurement/#vendor-lifecycle-management).
+To request a new product/service, open an issue using the [UX procurement proposal issue template](https://gitlab.com/gitlab-com/Product/-/issues/new?related_item_id=undefined&type=ISSUE&description_template=UX-Procurement-Request). Your manager will work with UX Leadership to identify spending needs and partner with FP&A to secure budget before following the [vendor lifecycle](/handbook/finance/procurement/#vendor-lifecycle-management).
 
 ### UX labels
 
