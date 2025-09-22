@@ -7,9 +7,9 @@ description:
 
 ### Why Time Away Matters
 
-Time away from work isn't just beneficial—it's [just as important as your work ethic](/handbook/company/culture/all-remote/mental-health/#your-rest-ethic-is-as-important-as-your-work-ethic) and can contribute to [productivity](/handbook/company/culture/all-remote/mental-health/#rest-and-time-off-are-productive). At GitLab, we understand that regular breaks from work serve multiple important purposes:
+Time away from work isn't just beneficial—it's just as important as your work ethic and can contribute to productivity. At GitLab, we understand that regular breaks from work serve multiple important purposes:
 
-- Maintaining [mental health and preventing burnout](/handbook/company/culture/all-remote/mental-health/)
+- Maintaining mental health and preventing burnout
 - Refreshing creativity and problem-solving abilities
 - Strengthening personal relationships and family connections
 - Gaining new perspectives that enhance your contributions
