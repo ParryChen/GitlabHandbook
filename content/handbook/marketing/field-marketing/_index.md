@@ -100,6 +100,10 @@ When working in GitLab issues and epics, please remember that due to GitLab's va
 
 For more information regarding confidentiality levels and compliancy, please visit [this handbook page](/handbook/communication/confidentiality-levels/).
 
+## Helpful Links Spreadsheet
+
+[This spreadsheet](https://docs.google.com/spreadsheets/d/10GNnLT1-r_DV8UZQxNA6Iui4N3wm3-3GgH-VEYZi42U/edit?gid=0#gid=0) helps the team track important links for our Regional Marketing process.
+
 ## How Regional Marketing utilizes Claude 
 
 [Claude](/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. Below are just a few ways in which Regional Marketing integrates Claude into our day-to-day business processes. 
@@ -511,7 +515,7 @@ Waukegan, IL 60085
 
 #### Stickers
 
-For sticker orders, please reach out to `@krogel` for details. If all stickers are not utilized at an event, please keep the stickers with you for future events.
+For sticker orders, please see the process [in this spreadsheet](https://docs.google.com/spreadsheets/d/10GNnLT1-r_DV8UZQxNA6Iui4N3wm3-3GgH-VEYZi42U/edit?gid=376942100#gid=376942100&range=A1). If all stickers are not utilized at an event, please keep the stickers with you for future events.
 
 #### Print Collateral
 
@@ -523,39 +527,21 @@ If you would like to order an item(s) from the [GitLab Swag Shop](https://shop.g
 
 **Note:** Order Code = Allocadia line item ID
 
-### EMEA Regional Marketing Swag
+## AMER Badge Process
 
-The EMEA Regional Marketing team utilises Brilliant to source, fulfill, ship and store (European and UK warehouses) swag branded swag items.  We also utilise vendor [Ten&One](https://tenandone.com/) who can source swag items and who also currently store all EMEA event material. The FMC is responsible for ensuring adequate stock levels and coordinating regional event swag logistics. Additional event assets utilized for shows (including backwalls, tablecloths, popup banners, etc.) are stocked at the Ten&One warehouse and can be shipped
-
-- **Budget Allocation:**
-  - If there is an individual order dedicated to support one specific event (e.g Cloud Expo) an Allocadia line item should be created by the FMM in their regional activity plan under this specific event.
-  - If swag is required from the bulk order (e.g AWS, GCP, smaller events) the FMM should assign budget and move it to All EMEA per Quarter.
-  - If the event e.g Connect Day is handled by Ten & One as an all-in budget under the contract with Ten & One this should be included in that event sponsorship line item within the FMM's regional plan.
-Please note shipping cost to be included in the SWAG cost that you budget per event.
-
-- **Invoicing:** All invoices for Regional Marketing are required to include the campaign's Allocadia ID to allow for proper finance coding.
-
-- **Existing Items:** Item descriptions and quantities are listed on the Reachdesk portal, please reach out to `@helenadixon` for current inventory levels.
-- **New Items and Designs:** Requests for new swag items not already available require management approval. Any new swag designs must be approved by the brand team for brand consistency. You can suggest new designs in the swag slack channel or more formally in an issue in the [Swag Project](https://gitlab.com/gitlab-com/swag_suggestions).
-- **Large Orders:** For orders over 500 pieces, contact `@helenadixon` for assistance.
-- **Shipping:** Please make sure to specify all shipping requirements and deadlines when ordering your items and include in the swag section of the relevant issue.
-- **Lead Times:** Please be aware that ordering newly designed swag or placing reorders for existing items requires adequate lead time. Timeframes vary greatly based on the items selected and design approval. General Lead Times: 6 weeks to produce a new item and 2-3 weeks to reorder current designs.
-- **Stickers:** For sticker orders, please utilize our [Sticker Mule](https://www.stickermule.com/) account or contact `@helenadixon` for assistance with ordering.
-Delivery options and timelines are provided during the ordering process. Any new sticker designs must be approved by the brand team for brand consistency. You can suggest new designs in the swag slack channel or more formally in an issue in the [Swag Project](https://gitlab.com/gitlab-com/swag_suggestions).
-- **Non-Marketing, How to request SWAG for EMEA events:** For orders from non-marketing, create an issue in the [regional marketing project](https://gitlab.com/gitlab-com/marketing/field-marketing/issues) using the `EMEA_SWAG_Request_template`. This will add all labels automatically.
-- **Regional Marketing, How to request SWAG for EMEA events:** For Regional Marketing EMEA, add your SWAG request to the description in the `EMEA_Event_Regional_Marketing` template.
-- **Required information**:
-  - Contact name(s)(onsite contact)
-  - Complete shipping address (Be specific as possible)
-  - Phone number
-  - Email address
-  - Date (timeline when shipping can arrive)
-  - Swag items required and Quantities
-- **Return Event Material from event locations to warehouse**: FMC will coordinate with Ten&One the return of all banners, table cloths, back walls, counter top, iPads (not SWAG) back to Ten&One Address: Agentur, Meyerbeerstraße 12, 81247 München, Germany, Phone: +49 89 2554190
-
-## AMER Event Check-In Process
+### Self-Serve Badges
 
 For details regarding this process, please visit our Events Page [here](/handbook/marketing/events/#amer-field-marketing-badge-and-event-check-in-process).
+
+### Vendor-created Badges
+
+Boston Business Printing has been approved by Procurement. Badges can be paid for with your Navan card and approprioate event Allocadia ID.  
+
+Bill Joseph  		
+Boston Business Printing  		
+Phone (617) 482-7955. 		
+www.bostonbusinessprinting.com. 		
+info@bostonbusinessprinting.com. 		
 
 ## Regional Marketing Fedex Account
 
