@@ -228,8 +228,10 @@ accept the emergency request. **Most of the time, because we
 [assume positive intent](/handbook/values/#assume-positive-intent), and because
 we want to take good care of our customers, we will accept the request.** So:
 
-- Lean in that direction
-- Expect that the request is appropriate
+- First, remind yourself that you're there to help a real person, not just
+  to update a ticket
+- Ask yourself how you would feel if you were in that real person's situation
+- Start with the belief that the request is appropriate
 - Don't allow yourself to have the mindset of looking for ways to disqualify the
   request
 - Seek to understand the business impact and to make that understanding the
