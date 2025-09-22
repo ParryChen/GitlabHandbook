@@ -116,7 +116,13 @@ We use the issue `Status` field to indicate state, following the [Product Develo
 
 ### Issues' refinement
 
-Every two weeks we run a refinement checkpoint to keep the top of the backlog current and focused. The goals are to re-prioritize and adopt to the changing requirements, and customer issues support needed so the next issues to pick up are always clear,, and give everyone a chance to surface and champion issues (new/urgent bugs, tech improvements or debt). This cadence provides consistent oversight to confirm priorities, capture new work, and prevent items from slipping through.
+- **Purpose:** Keep our backlog focused and up-to-date
+  - We re-prioritize and adapt to the changing requirements
+  - Create clarity about what customer support issues we need to implement
+  - Give everyone a chance to surface and champion issues (new/urgent bugs, tech improvements or debt)
+- **Format:** 3 stage process described in the "Flow" section below
+- **Cadence:** Every 2 weeks
+
 
 {{% details summary="Expand for more details"%}}
 
@@ -160,6 +166,7 @@ If you want to bring an issue to the attention of the team, please create an iss
    - Please bring your own tech improvement issue you want to include
    - Don't spend time deep investigating any issue at this point, just high level overview of the priorities is enough
 3. **EM + PM Sync call:**  Read team comments, confirm ranking, make trade-offs, and pick target deliverables for the next two weeks. (and once every month use this output to create a milestone planning issue that can be subject to change with the next refinement)
+   - Record and use zoom transcript so team can have transparency on the reasoning and arguments behind changing an issue priority or order, also consider adding those reasons directly in the issue when appropriate.
 
 {{% /details %}}
 
