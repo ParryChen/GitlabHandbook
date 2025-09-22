@@ -37,7 +37,8 @@ The knowledge base turns the effort used to solve a single ticket for one custom
 
 ## How Knowledge Articles differ from GitLab docs
 
-The Knowledge Base and our product documentation are both key elements of GitLab's digital support experience that serve different needs
+The Knowledge Base and our product documentation are both key elements of GitLab's digital support experience that serve different needs.
+See [examples and learn more here](../knowledge-base/docs-vs-kb/)
 
 ### Docs
 
@@ -170,7 +171,7 @@ Technical Reviewers are expected to:
 - Identify trends and opportunities from reporting.
 - Provides feedback for knowledge articles.
 
-### Knowledge Champioon
+### Knowledge Champion
 
 A knowledge champion is someone who will advocate for knowledge, promote KCS and knowledge articles, as well as assist with  driving knowledge management for the product/features. The knowledge champion will help bridge the gap between knowledge and support engineers.
 

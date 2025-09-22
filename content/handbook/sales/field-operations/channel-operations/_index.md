@@ -1074,8 +1074,8 @@ See [IBM (OEM) Partner Requests & QTC Process](https://docs.google.com/document/
 
 ### Channel Partner Private Offers (CPPO and MCPO)
 
-- For more information on our AWS CPPO Program, please reference the following [program guide.](https://docs.google.com/document/d/11P1Iva6ksIuw-UrxCvq5G5i2k0a-cplxAsCKi4msjpY/edit)
-- For more information on our GCP MCPO Program, please reference the following [program guide.](https://docs.google.com/document/d/1S6bg1d6CobRVqqmJ-d9UT7ohZqGjgFb08v3-wjyiFbI/edit?tab=t.0)
+- For more information on our AWS CPPO program and process, please reference the following [program guide](https://docs.google.com/document/d/11P1Iva6ksIuw-UrxCvq5G5i2k0a-cplxAsCKi4msjpY/edit) and [process guide](https://docs.google.com/document/d/1kYGi4Nj7m0Ej_YlZwUQUasLtamJhW2vRv8-QyTTXh18/edit?tab=t.0#heading=h.wkx7iaqr4vzy).
+- For more information on our GCP MCPO program and process, please reference the following [program and process guide.](https://docs.google.com/document/d/1S6bg1d6CobRVqqmJ-d9UT7ohZqGjgFb08v3-wjyiFbI/edit?tab=t.0)
 
 ### Registering Opportunities with Marketplace Providers
 
@@ -1083,7 +1083,7 @@ Just as our partners register opportunities with GitLab, Ecosystem Sales Manager
 
 #### Amazon Web Services
 
-AWS registrations can be received and submitted directly through your SFDC opportunity using the Labra Referrals and Labra Leads tools. Instructions can be found in this [Labra Process Guide](https://docs.google.com/document/d/1wdru-IPPj-lKnq4n25XQGPH3d06Z1xClxXnNdHE7LwU/edit#heading=h.rfec1j50uxik).
+AWS registrations can be received, submitted, and managed directly through your SFDC opportunity using the Tackle Cosell integration. Instructions can be found in the [Tackle Co-Sell | How To Guide](https://docs.google.com/document/d/1LFU0jQHbC0nPxxycYI7MGLvwirsj7o-weGQVXruS9T4/edit?tab=t.0) .
 
 #### Google Cloud
 
