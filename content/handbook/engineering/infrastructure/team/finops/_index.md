@@ -22,9 +22,12 @@ We focus on several key activities:
 
 ## Our Goals
 
-- Goal 1
-- Goal 2
-- Goal 3
+- Infrastructure Cost Optimization and Efficiency
+    - Identify and eliminate cloud waste, right-size resources, and implement cost-saving strategies like reserved instances or spot pricing. This includes continuous monitoring of spending patterns and working with engineering teams to optimize resource usage without compromising performance.
+- Infrastructure Financial Visibility and Accountability
+    - Establishing a clear cost allocation and real-time spending visibility and share them across teams and business units. Build comprehensive monitoring and observability into infrastructure spending, creating clear visibility from individual resources up to full environment costs. This should enable direct ownership from cloud cost to DRI of a project. 
+- Infrastructure Governance and Process Optimization
+    - Establish infrastructure-as-code standards and automated governance controls that enforce best practices. This includes support budget planning, spending alerts, tagging strategies, and creating a culture of cost awareness throughout the organization.
 
 ## How We Work
 
