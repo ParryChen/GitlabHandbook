@@ -114,23 +114,23 @@ We use the issue `Status` field to indicate state, following the [Product Develo
 - [By assignee](https://gitlab.com/groups/gitlab-org/-/boards/9154815?label_name[]=group%3A%3Aeditor%20extensions)
 - [By Status](https://gitlab.com/groups/gitlab-org/-/boards/9651444?label_name%5B%5D=group%3A%3Aeditor%20extensions)
 
-### Tickets' refinement
+### Issues' refinement
 
-Every two weeks we run a refinement checkpoint to keep the top of the backlog current and focused. The goals are to re-prioritize and adopt to the changing requirements, and customer issues support needed so the next tickets to pick up are always clear,, and give everyone a chance to surface and champion issues (new/urgent bugs, tech improvements or debt). This cadence provides consistent oversight to confirm priorities, capture new work, and prevent items from slipping through.
+Every two weeks we run a refinement checkpoint to keep the top of the backlog current and focused. The goals are to re-prioritize and adopt to the changing requirements, and customer issues support needed so the next issues to pick up are always clear,, and give everyone a chance to surface and champion issues (new/urgent bugs, tech improvements or debt). This cadence provides consistent oversight to confirm priorities, capture new work, and prevent items from slipping through.
 
 {{% details summary="Expand for more details"%}}
 
 #### [Rolling Backlog Issue](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/248)
 
-This updated ticket is the output of this refinement process, it serves as a visible, prioritized, and team-reviewed top-of-backlog list for every scope we own.
+This updated issue is the output of this refinement process, it serves as a visible, prioritized, and team-reviewed top-of-backlog list for every scope we own.
 
-**Note:** We also take into account most thumbed up tickets to make sure we also capture community feedback.
+**Note:** We also take into account most thumbed up issues to make sure we also capture community feedback.
 
 ---
 
 #### How to Participate (for team members)
 
-To contribute or push a ticket forward:
+To contribute or push a issue forward:
 
 - Add one of these labels:
   - [`group::editor extensions`](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues?label_name%5B%5D=group%3A%3Aeditor%20extensions)
@@ -139,7 +139,7 @@ To contribute or push a ticket forward:
   - `Planning breakdown`
   - `Ready for development`
 - Comment as needed
-  - Comment in the relevant issue itself or in the rolling backlog ticket if your comment is more relevant there e.g. more about order of issues than about a particular issue
+  - Comment in the relevant issue itself or in the rolling backlog issue if your comment is more relevant there e.g. more about order of issues than about a particular issue
   - tag EM + PM in your comment
   - For example, comment why this issue is not longer needed, should not be priotize now, is blocked by other work, is urgent or time-sensitive, is missing info, etc..
 
@@ -156,16 +156,16 @@ If you want to bring an issue to the attention of the team, please create an iss
 1. **EM + PM async pre-pass**: Review the backlog, slack pings, re-order, de-duplicate, link and move issues as needed to prepare the initial draft update of the [Rolling Backlog Issue](#rolling-backlog-issue)
 
 2. **Team async review (timebox ~30 min, triggered by Slack reminder)**: Review the [Rolling Backlog Issue](#rolling-backlog-issue), include any issues you want to push forward, and validate the current priorities if they make sense, and comment as needed
-   - Feel free to move tickets directly, just please comment your reasoning and tag EM + PM
-   - Please bring your own tech improvement ticket you want to include
+   - Feel free to move issues directly, just please comment your reasoning and tag EM + PM
+   - Please bring your own tech improvement issue you want to include
    - Don't spend time deep investigating any issue at this point, just high level overview of the priorities is enough
-3. **EM + PM Sync call:**  Read team comments, confirm ranking, make trade-offs, and pick target deliverables for the next two weeks. (and once every month use this output to create a milestone planning ticket that can be subject to change with the next refinement)
+3. **EM + PM Sync call:**  Read team comments, confirm ranking, make trade-offs, and pick target deliverables for the next two weeks. (and once every month use this output to create a milestone planning issue that can be subject to change with the next refinement)
 
 {{% /details %}}
 
 ### Planning
 
-Following the ticket refinement and getting our priorities in order, below is our planning process
+Following the issue refinement and getting our priorities in order, below is our planning process
 
 {{% details summary="Expand for more details"%}}
 
@@ -199,8 +199,8 @@ While the monthly milestone issue shape our product priority every month includi
 
 For those reasons we assign [Deliverable](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Deliverable) to the issues we prioritize and expect to ship every 2 weeks:
 
-- At the start of the milestone, following the [ticket refinement process](#tickets-refinement) then creating the [milestone planning issue](#milestone-planning-issues)
-- Mid-milestone following the second [ticket refinement process](#tickets-refinement)
+- At the start of the milestone, following the [issue refinement process](#issues-refinement) then creating the [milestone planning issue](#milestone-planning-issues)
+- Mid-milestone following the second [issue refinement process](#issues-refinement)
 
 {{% /details %}}
 
@@ -243,3 +243,5 @@ Team members post weekly async updates on the in progress issues using the [Dev 
   - [Weekly Sync Meeting Agenda](https://docs.google.com/document/d/1UJg-Prf5qGjiGImvaYl5HNjMcJddoeE4u33Ri6SxQ6g)
   - [Category Direction - Editor Extensions](https://about.gitlab.com/direction/create/editor_extensions/)
   - [Team's Youtube Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KoC0pFfuNOAQjKxe4_ypFKc) on GitLab Unfiltered Channel
+
+
