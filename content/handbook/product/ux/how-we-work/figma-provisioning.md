@@ -16,7 +16,7 @@ Figma has four different seat types depending on your needs:
 * **View:** Default seat type for all GitLab team members. You can access Figma by logging in via SSO. No access request is required.
 * **Full:** Full access to all Figma products, including Figma Design, Figma Make, Dev Mode, Figma Draw, Figma Slides, and FigJam.
 * **Dev:** Access to Dev Mode, Figma Slides, and FigJam. View and comment access in Figma Design files.
-* **Collab:** Access to Figjam and Figma Slides. View and comment access in Figma Design files.
+* **Collab:** Access to FigJam and Figma Slides. View and comment access in Figma Design files.
 
 ## Provisioning
 
