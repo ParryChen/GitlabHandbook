@@ -45,8 +45,8 @@ We will implement a phased migration strategy with backward compatibility guaran
 ### Phase 2: Bidirectional Synchronization (Weeks 3-4)
 
 1. **Dual Write Implementation**:
-   - Update existing state change operations to write to both old and new systems
-   - Implement synchronization jobs to backfill historical data
+   - Update existing state change operations to write to both old and new systems using ActiveRecord callbacks (like before_save) to write in the same transaction, avoiding consistency issues
+   - Implement batched background migration to backfill historical data
    - Add validation to ensure consistency between old and new state representations
 
 2. **Backward Compatibility Layer**:
@@ -59,15 +59,16 @@ We will implement a phased migration strategy with backward compatibility guaran
        # Maintain existing API methods
        def marked_for_deletion_at
          return nil unless deletion_scheduled?
-         state_metadata&.dig('scheduled_at')&.to_time
+         # Use existing columns if the feature flag is disabled
+         return deletion_schedule.marked_for_deletion_on unless Feature.enabled?('namespace_state_management')
+
+         # Use state management if the feature flag is enabled
+         state_metadata.dig('scheduled_at').to_time
        end
 
-       def archived?
-         state == 'archived' || super
-       end
-
-       def soft_deleted?
-         deletion_scheduled? || deletion_in_progress?
+       def marked_for_deletion_at=
+         # Update the existing columns as well as the state management data
+         self.deletion_schedule.marked_for_deletion_on = state_metadata['scheduled_at'] = self.deletion_schedule.marked_for_deletion_on
        end
      end
    end
@@ -90,9 +91,9 @@ We will implement a phased migration strategy with backward compatibility guaran
 1. **Historical Data Migration**:
 
    ```ruby
-   class MigrateNamespaceStatesWorker
-     def perform(batch_start_id, batch_end_id)
-       Namespace.where(id: batch_start_id..batch_end_id).find_each do |namespace|
+   class MigrateNamespaceStatesBatchedMigrationJob < ::Gitlab::BackgroundMigration::BatchedMigrationJob
+     def perform
+       each_sub_batch.find_each do |namespace|
          migrate_namespace_state(namespace)
        end
      end
@@ -153,7 +154,7 @@ We will implement a phased migration strategy with backward compatibility guaran
    - No data loss as dual writes maintain legacy system
 
 2. **Data Rollback** (if issues detected in Phase 4):
-   - Stop migration workers
+   - Pause batched background migration [using ChatOps](https://docs.gitlab.com/development/database/batched_background_migrations/#pause-a-batched-background-migration)
    - Restore from database backups if necessary
    - Re-enable legacy system with dual writes
 

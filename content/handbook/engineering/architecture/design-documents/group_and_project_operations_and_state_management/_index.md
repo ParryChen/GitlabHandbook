@@ -6,7 +6,7 @@ title: Group and project operations and state management
 status: ongoing
 creation-date: "2025-05-26"
 authors: [ "@lohrc", "@rymai" ]
-dris: [ "@lohrc", "@rymai" ]
+dris: [ "@lohrc", "@rymai", "@abdwdd" ]
 owning-stage: "~devops::runtime"
 participating-stages: []
 # Hides this page in the left sidebar. Recommended so we don't pollute it.
@@ -82,58 +82,11 @@ See [005: Migration Strategy and Backward Compatibility](decisions/005_migration
 
 - Group transfers (P1 priority - currently 51s at 99.95th percentile)
 - Project transfers (P1 priority - currently 27s at 99.95th percentile)
-- Large group archival operations
 
 **Optimization strategies:**
 
 - Reduced database writes by not propagating state to descendants and using state inheritance through ancestor lookup
 - Database indexes on `state` and related columns
-
-## Alternative solutions
-
-The proposed solution balances complexity with benefits, providing immediate improvements while enabling future enhancements,
-but the following alternative solutions were also considered.
-
-### Alternative 1: Separate state tables per type
-
-**Pros:**
-
-- Clear separation of concerns
-- Type-specific optimizations possible
-
-**Cons:**
-
-- Maintains current inconsistency
-- Duplicated logic and maintenance overhead
-- No unified querying capabilities
-
-### Alternative 2: Event sourcing approach
-
-**Pros:**
-
-- Complete audit trail
-- Time-travel capabilities
-- Excellent for compliance
-
-**Cons:**
-
-- Significant complexity increase
-- Performance overhead for simple state queries
-- Steep learning curve for team
-
-### Alternative 3: Do nothing
-
-**Pros:**
-
-- No development effort required
-- No migration risks
-
-**Cons:**
-
-- Performance issues persist (P1 transfer operations)
-- Inconsistency continues to create bugs
-- Technical debt accumulates
-- Poor user experience remains
 
 ## Metrics and success criteria
 

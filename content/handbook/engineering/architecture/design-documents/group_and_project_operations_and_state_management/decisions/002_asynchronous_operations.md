@@ -46,7 +46,6 @@ Based on current performance metrics, these operations require immediate async i
 
 1. **Group transfers** (P99.95: 51s) - Priority 1
 2. **Project transfers** (P99.95: 27s) - Priority 1
-3. **Group archiving** - Priority 2 (upcoming feature)
 
 ### Implementation Pattern Example
 

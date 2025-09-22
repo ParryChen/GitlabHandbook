@@ -8,16 +8,8 @@ authors: [ "@rymai" ]
 
 ## Context
 
-Groups and Projects currently have inconsistent state management implementations that create several problems:
-
-- No consistency in group state management
-- No consistency in project state management
-- No consistency between group and project state management
-- State in descendants is sometimes inferred from ancestors inconsistently
-- Different data models for similar operations (e.g., `group_deletion_schedules` vs `projects.marked_for_deletion_at`)
-- Performance issues with long-running synchronous operations (99.95th percentile: group transfer 51s, project transfer 27s)
-
-This inconsistency creates poor user experience, increased support burden, difficulty in auditing and compliance, and maintenance overhead from duplicated code.
+As detailed in the [current issues section of the design document](../_index.md#motivation), Groups and Projects currently have inconsistent state management implementations that
+create poor user experience, increased support burden, difficulty in auditing and compliance, and maintenance overhead from duplicated code.
 
 ## Decision
 
@@ -46,6 +38,12 @@ We will implement a unified state management system for all namespace types usin
       "last_changed_by_user_id": 12345,
       "last_error": "Transfer failed: insufficient permissions"
     }
+    ```
+
+    The JSON schema will be validated to ensure data consistency and maintainability:
+
+    ```ruby
+    validates :state_metadata, json_schema: { filename: "namespace_state_metadata" }
     ```
 
 ### State transitions

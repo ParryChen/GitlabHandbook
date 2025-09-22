@@ -51,13 +51,13 @@ module Namespaces
 
         # Validation guards to prevent inconsistent state updates
         before_transition any => :deletion_scheduled do |namespace|
-          if namespace.archived?
-            raise StateMachine::InvalidTransition, "Cannot schedule deletion when ancestor is archived"
+          if namespace.ancestor_archived?
+              raise StateMachine::InvalidTransition, "Cannot schedule deletion when ancestor is archived"
           end
         end
 
         before_transition any => :archived do |namespace|
-          if namespace.deletion_scheduled?
+          if namespace.ancestor_deletion_scheduled?
             raise StateMachine::InvalidTransition, "Cannot archive when ancestor is scheduled for deletion"
           end
         end
