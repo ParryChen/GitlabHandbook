@@ -3,7 +3,7 @@ title: Multi Editor Extensions Group
 description: "We own and maintain code editor extensions for JetBrains, Visual Studio, Neovim & Eclipse IDEs, as well as contributing to the Language Server bringing GitLab’s core features and AI capabilities directly into developer workflows"
 ---
 
-## 🚀 Vision
+## Vision
 
 We bring GitLab’s core features and AI capabilities directly into developer workflows, unlocking productivity by making GitLab accessible in the tools developers use every day.
 
@@ -11,13 +11,13 @@ We bring GitLab’s core features and AI capabilities directly into developer wo
 
 ---
 
-## 👨‍💻 Team Members
+## Team Members
 
 {{< team-by-manager-slug "aelhusseiny" >}}
 
 ---
 
-## 🤝 Stable counterparts
+## Stable counterparts
 
 Below are our [stable counterparts](/handbook/leadership/#stable-counterparts)
 
@@ -25,7 +25,7 @@ Below are our [stable counterparts](/handbook/leadership/#stable-counterparts)
 
 ---
 
-## 💬 Where to find us
+## Where to find us
 
 ### Slack
 
@@ -46,7 +46,7 @@ Editor Extensions Shared Calendar (Calendar ID: c_673d889354d021f7fa9f20a003b586
 
 ---
 
-## 💻 Scope
+## Scope
 
 ### Our team owns the following products
 
@@ -80,7 +80,7 @@ Editor Extensions Shared Calendar (Calendar ID: c_673d889354d021f7fa9f20a003b586
 
 ---
 
-## 🏗️ How we work
+## How we work
 
 Something about how we take this as an iterative approach
 
