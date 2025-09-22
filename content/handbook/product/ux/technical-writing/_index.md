@@ -359,12 +359,11 @@ Schedule:
 | 18.2 | July 2025 | {{< member-by-name "Lorena Ciutacu" >}} | {{< member-by-name "Phillip Wells" >}} |
 | 18.1 | June 2025 | {{< member-by-name "Phillip Wells" >}} | {{< member-by-name "Achilleas Pipinellis" >}} |
 
-
   <!-- vale handbook.Spelling = YES -->
 
 ## Reviews
 
-Technical Writers are assigned to review merge requests that contain documentation changes authored by GitLab team members and community contributors. The reviews are assigned by subject matter according to the [Technical Writer assignments](#assignments) to [stage groups](../../product/product-categories/#devops-stages) or other specialties.
+Technical Writers are assigned to review merge requests that contain documentation changes authored by GitLab team members and community contributors. The reviews are assigned by subject matter according to the [Technical Writer assignments](#assignments) to [stage groups](../product/categories/#devops-stages) or other specialties.
 
 ### Levels of edit
 
@@ -428,7 +427,7 @@ can efficiently perform the necessary verification.
 
 ### Review workflow
 
-To balance [velocity](/handbook/engineering/development/principles/#the-importance-of-velocity) and quality, the Technical Writers use this workflow:
+To balance [velocity](/handbook/engineering/development/principles/#velocity) and quality, the Technical Writers use this workflow:
 
 - When a Technical Writer opens a merge request, another Technical Writer must review and merge.
   - The Technical Writer should not approve or merge their own MR. Instead, they should [request a review](#selecting-a-reviewer) from a peer with Maintainer access. The reviewer merges the MR after the final approval.
