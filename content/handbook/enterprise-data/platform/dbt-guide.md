@@ -982,7 +982,7 @@ Workflow steps:
 
 - Clone the target sample tables
   - Using a command such as [`clone-dbt-select-local-user`](/handbook/enterprise-data/platform/dbt-guide/#cloning-models-locally) ensure that there is a full data table to sample from.
-- Configure the sample for each table to be createdhttps://handbook.gitlab.com
+- Configure the sample for each table to be created
   - Samples are configured in the `samples` macro in the `samples_yml` variable
 
     ```yml
@@ -1649,7 +1649,7 @@ Not all models need to be incremental due to the increased design complexity.
 #### Check never full refresh viability
 
 - Event stream data that does not change is a prime candidate for never full refreshing.
-- Check data source [guidelines from the handbook](/handbook/enterprise-data/platform/infrastructure/#data-source-and-data-lineage-information-used-to-determine-full-refresh-policy).
+- Check data source [guidelines from the handbook](/handbook/enterprise-data/platform/infrastructure/#dbt-full-refresh).
 
 #### Check Warehouse Size viability
 
