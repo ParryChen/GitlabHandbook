@@ -338,15 +338,15 @@ The assigned writer does not need to do the work. When they check the queue, the
 Along with Technical Writers' normally assigned work, there are recurring tasks
 that need to be regularly completed:
 
-- **Release post structural check:** The Technical Writing Lead [reviews the content](/handbook/marketing/blog/release-posts/#tw-lead) for the release post published at the end of each milestone. See the [Release Post Scheduling](/handbook/marketing/blog/release-posts/managers/) Handbook page for each milestone's assigned writer.
-- **Monthly doc version:** At the end of each milestone, a Technical Writer [creates the monthly version for the docs site](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/blob/main/doc/releases.md). The Technical Writer assigned to this task is the writer who completed the release post structural check for the previous milestone.
+- **Release post structural check:** The Technical Writing Lead [reviews the content](/handbook/marketing/blog/release-posts/#tw-lead) for the release post published at the end of each milestone. For assignments, see the [Release Post Scheduling](/handbook/marketing/blog/release-posts/managers/) page.
+- **Monthly documentation release:** At the end of each milestone, a Technical Writer [creates the monthly release for the docs site](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/blob/main/doc/releases.md). The Technical Writer assigned to this task is the writer who completed the release post structural check for the previous milestone.
 - **Docs project maintenance tasks:** Each month, one Technical Writer is assigned to complete maintenance tasks for the documentation site and its content. This involves [creating a new issue using the `tw-monthly-tasks` template](https://gitlab.com/gitlab-org/technical-writing/team-tasks/-/issues/new?issue[title]=Docs%20project%20maintenance%20tasks%2C%20Month%20YYYY&issuable_template=tw-monthly-tasks) in the `technical-writing` project to track maintenance work. If additional work beyond what's described in the maintenance issue is required, the Technical Writer creates merge requests and additional issues as needed.
 
-Schedule:
+### Schedule
 
-  <!-- vale handbook.Spelling = NO -->
+<!-- vale handbook.Spelling = NO -->
 
-| Release | Month | Monthly docs version | Maintenance tasks |
+| Version | Month | Monthly doc release | Maintenance tasks |
 |---------|-------|--------------|-------------------|
 | 18.10| March 2026 | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
 | 18.9 | February 2026 | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} |
@@ -359,7 +359,7 @@ Schedule:
 | 18.2 | July 2025 | {{< member-by-name "Lorena Ciutacu" >}} | {{< member-by-name "Phillip Wells" >}} |
 | 18.1 | June 2025 | {{< member-by-name "Phillip Wells" >}} | {{< member-by-name "Achilleas Pipinellis" >}} |
 
-  <!-- vale handbook.Spelling = YES -->
+<!-- vale handbook.Spelling = YES -->
 
 ## Reviews
 
