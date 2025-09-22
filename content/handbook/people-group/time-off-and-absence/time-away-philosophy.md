@@ -15,7 +15,7 @@ Time away from work isn't just beneficial—it's [just as important as your work
 - Gaining new perspectives that enhance your contributions
 - Demonstrating our commitment to sustainable, [efficient](/handbook/values/#efficiency) and results-focused performance
 
-Taking time off aligns with GitLab's operating principle of ["Family and friends first, work second"](/handbook/values/#family-and-friends-first-work-second) and is vital for maintaining [mental health](/handbook/company/culture/all-remote/mental-health/) —-making it an essential component of productivity rather than selfish behavior. GitLab encourages managers and [leadership](/handbook/leadership/) to model this by taking time off when needed and ensuring their reports do the same, fostering a healthy work-life balance across all levels.
+GitLab encourages managers and leadership to model this by taking time off when needed and ensuring their reports do the same, fostering a healthy work-life balance across all levels.
 
 When you return from time away, you bring renewed energy and fresh perspectives that benefit both you and GitLab. This makes time off not just personally restorative but prepares you to do your best work ever!
 
