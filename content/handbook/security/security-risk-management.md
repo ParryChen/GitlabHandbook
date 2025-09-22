@@ -96,15 +96,15 @@ Required labels need to be applied to enable prioritization and reporting and me
 | **Division**| `Division:Security`| To identify the security division issues|
 | **Priority** | `priority::1`, `priority::2`, `priority::3`, `priority::4` | Aligns with GitLab standard priority framework |
 | **Severity** | `severity::1`, `severity::2`, `severity::3`, `severity::4` | Aligns with GitLab standard severity framework |
-| **Team** | `team::[team-name]` | `team::sec-compliance`, `team::prodsec` |
-| **Risk Type** | `risk-type::vulnerability`, `risk-type::compliance`, `risk-type::policy`, `risk-type::configuration`, `risk-type::process` | Risk categorization |
+| **Team** | `team:[team-name]` | `team:sec-compliance`, `team:prodsec` |
+| **Risk Type** | `risk-type:vulnerability`, `risk-type:compliance`, `risk-type:policy`, `risk-type:configuration`, `risk-type:process` | Risk categorization |
 | **STORM Risk** | `STORM RISK:#` | To enable risk reporting |
 
 #### Optional Labels
 
 | Label Category | Options | Usage |
 |----------------|---------|-------|
-| **System** | `system::[system-name]` | For affected systems |
+| **System** | `system:[system-name]` | For affected systems |
 | **Fiscal Year and Quarter** | `FY25-Q3`, `FY25-Q4` | Planning alignment |
 | **Escalation** | `escalated::level-1`, `escalated::level-2` | When escalated |
 | **Product Group** | `group::authorization` | For action owning group |
@@ -124,7 +124,7 @@ Required labels need to be applied to enable prioritization and reporting and me
 
 ### Risk Rating
 
-Use the standardized GitLab [priority](https://docs.gitlab.com/development/labels/#priority-labels) and [severity](https://docs.gitlab.com/development/labels/#severity-labels) framework, adapted for security division requirements:
+Many teams (example [SIRT](/handbook/security/security-operations/sirt/severity-matrix/)) have existing risk assessment methodologies. For those that don't, please use the standardized GitLab [priority](https://docs.gitlab.com/development/labels/#priority-labels) and [severity](https://docs.gitlab.com/development/labels/#severity-labels) framework, adapted for security division requirements:
 
 #### Priority Rating (Business Impact and Urgency)
 
