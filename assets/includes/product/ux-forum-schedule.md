@@ -1,7 +1,7 @@
 <!-- markdownlint-disable-next-line MD041 -->
 #### Upcoming UX Forums
 
-| Date       | Host                 | Speaker 1              | Speaker 2              | Speaker 3              | Speaker 4 (reserved rescheduled forums) |
+| Date       | Host                 | Speaker 1              | Speaker 2              | Speaker 3              | Speaker 4 (as needed) |
 |------------|----------------------|------------------------|------------------------|------------------------|------------------------|
 | 2025-10-01 | Rayana Verissimo     | Austin Regnery         | Pedro Moreira da Silva | Becka Lippert          |                        |
 | 2025-10-15 | Marcel van Remmerden | Jeremy Elder           | Emily Bauman           | Jesse Young            |                        |
