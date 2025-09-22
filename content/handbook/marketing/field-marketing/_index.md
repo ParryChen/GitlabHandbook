@@ -533,16 +533,6 @@ If you would like to order an item(s) from the [GitLab Swag Shop](https://shop.g
 
 For details regarding this process, please visit our Events Page [here](/handbook/marketing/events/#amer-field-marketing-badge-and-event-check-in-process).
 
-### Vendor-created Badges
-
-Boston Business Printing has been approved by Procurement. Badges can be paid for with your Navan card and approprioate event Allocadia ID.
-
-- Bill Joseph
-- Boston Business Printing
-- Phone (617) 482-7955		
-- www.bostonbusinessprinting.com	
-- info@bostonbusinessprinting.com	
-
 ## Regional Marketing Fedex Account
 
 The Regional Marketing team utilizes the Regional Marketing Fedex Account for shipping (details located in the Marketing 1pass). Please always include a reference when using the account (Allocadia ID, name of event, etc.) so charges can be tracked appropriately. For any questions regarding the Regional Marketing Fedex account, please contact `@krogel`.
