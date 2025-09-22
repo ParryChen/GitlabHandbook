@@ -156,7 +156,8 @@ Recommended workflow for anyone running a Mac system.
 
     Test connection
 
-     ```ssh -T git@gitlab.com
+     ```
+       ssh -T git@gitlab.com
     ```
 
    Accept the host key when prompted
