@@ -865,7 +865,7 @@ Note:
 When a new epic is created, post a note addressing the author to consider adding a type label.
 
 * Automation conditions:
-  * For gitlab-org epics
+  * For new epics under gitlab/gitlab-org group
   * When a `~type::*` label is not present
 * Automation actions:
   * Post a comment asking the author to consider adding one of the labels from ~type::feature, ~type::maintenance, ~type::bug or ~type::ignore.
