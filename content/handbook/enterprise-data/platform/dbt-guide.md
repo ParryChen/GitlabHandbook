@@ -1450,7 +1450,9 @@ If there is more than one model partition then the metric is calculated as the m
 
 #### Efficiency Score
 
+<!-- markdownlint-disable MD037 -->
 \\[E = [(E_l * w_l) + (E_r * w_r) + (E_p * w_p)]*100\\]
+<!-- markdownlint-enable MD037 -->
 
 - Where \\(E\\) is the model Efficiency Score
 - Where \\(E_p\\) is the model Partition Scan Efficiency
