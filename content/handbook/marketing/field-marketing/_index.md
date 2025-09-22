@@ -537,11 +537,11 @@ For details regarding this process, please visit our Events Page [here](/handboo
 
 Boston Business Printing has been approved by Procurement. Badges can be paid for with your Navan card and approprioate event Allocadia ID.  
 
-Bill Joseph  		
-Boston Business Printing  		
-Phone (617) 482-7955. 		
-www.bostonbusinessprinting.com. 		
-info@bostonbusinessprinting.com. 		
+- Bill Joseph  		
+- Boston Business Printing  		
+- Phone (617) 482-7955 		
+- www.bostonbusinessprinting.com		
+- info@bostonbusinessprinting.com		
 
 ## Regional Marketing Fedex Account
 
