@@ -145,7 +145,8 @@ Recommended workflow for anyone running a Mac system.
 
     Add this configuration:
 
-    ```Host gitlab.com
+    ```
+       Host gitlab.com
       Hostname altssh.gitlab.com
       User git
       Port 443
