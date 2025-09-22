@@ -162,7 +162,8 @@ Recommended workflow for anyone running a Mac system.
 
    Accept the host key when prompted
   
-    ```The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
+    ```
+      The authenticity of host '[altssh.gitlab.com]:443 ([IP]:443)' can't be established.
      Are you sure you want to continue connecting (yes/no/[fingerprint])?
     ```
 
