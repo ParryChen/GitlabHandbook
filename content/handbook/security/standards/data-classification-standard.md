@@ -52,50 +52,6 @@ Regardless of whether customer uploaded/created/generated data exists within pri
 
 Examples of each data type: [See Data Classification Index](https://internal.gitlab.com/handbook/security/data_classification/) (internal only)
 
-<!-- markdownlint-disable MD022 -->
-#### REGULATED
-{style="color: #8B0000" #regulated}
-<!-- markdownlint-enable MD022 -->
-
-Data subject to specific regulatory frameworks requiring enhanced security controls and compliance measures. Access to this data requires explicit approval and must comply with applicable regulatory requirements. Exposure of this data to unauthorized parties could cause significant loss to GitLab and/or its customers, trigger regulatory violations, and potentially result in loss of certifications, authorizations, or legal penalties.
-
-Regulated Data is organized into subcategories based on the applicable regulatory framework:
-
-##### REGULATED-PII
-
-Personal Data subject to privacy regulations (GDPR, CCPA, PIPEDA, etc.)
-
-- Any vendor who is in possession of any form of Personal Data must have appropriate contractual terms that address GitLab data protection requirements (e.g. a Data Processing Agreement).
-- If Personal Data comprises a part of the data set to be processed, then the data classification for that data set should be REGULATED-PII and the classification cannot be Yellow or Green, even if the majority of the data set is Yellow or Green data.
-- The source of the Personal Data should not change its classification to a level below REGULATED-PII since Personal data gathered from public sources is not exempt from protection under certain data protection laws.
-- If you have doubts as to whether something is Personal Data, please see an exhaustive list of Personal Data elements in the [Data Classification Index](https://internal.gitlab.com/handbook/security/data_classification/) (internal only)
-
-{{% alert title="Personal Data Exception" %}}
-While Personal Data is classified as REGULATED-PII, there is an exception for GitLab Team Member names, their work email addresses, and their GitLab usernames, which are classified as Yellow. These two Personal Data elements are not considered high-risk or sensitive types of Personal Data. Given GitLab's value of [transparency](/handbook/values/#transparency) and because GitLab is [public by default](/handbook/values/#public-by-default), most Team Member names are available [publicly](/handbook/company/team/#close-modal). As they are often processed in support of everyday corporate operations, the application of REGULATED-level controls for these lower risk data elements would disproportionately inhibit GitLab's business functions.
-{{% /alert %}}
-
-{{% alert title="Personal Data and Team Member Safety" %}}
-Please be aware of how combining data elements could lead to impacting a Team Member's safety. For example, Team Member names are classified as [Yellow](#yellow), per the classification description below. But if you combine a Team Member's name along with their dates of travel and site for a work event, then you are possibly revealing that Team Member's exact location, which is REGULATED-PII level Personal Data. Any document or Issue containing a Team Member's specific location should be set as "Confidential" in accordance with our [REGULATED Data](#regulated) and [Confidentiality Levels](/handbook/communication/confidentiality-levels/) guidelines.
-{{% /alert %}}
-
-##### REGULATED-CUI
-
-Controlled Unclassified Information as defined by NIST SP 800-171 and other U.S. government regulations
-
-- Data marked or identified as CUI by customers or partners and intended for NIST SP 800-171-compliant environments
-- Information requiring safeguarding under various U.S. laws, regulations, or government policies
-- Must comply with NIST SP 800-171 security controls and requirements
-
-##### REGULATED-FEDRAMP
-
-Data requiring FedRAMP Moderate or High security controls for federal cloud services
-
-- Customer data explicitly designated for FedRAMP-authorized environments (e.g. GitLab Dedicated for Government in AWS GovCloud)
-- Data requiring compliance with FedRAMP security control baselines
-- Information systems processing federal data under FedRAMP authorizations
-
-Regulated Data may not be transmitted from an approved Regulated data source to any other systems or solutions without first obtaining approval from the Privacy, Security, and Compliance teams. Any vendors that process Regulated Data must first undergo a comprehensive factual and legal analysis that justifies their processing in accordance with applicable regulatory frameworks, customer agreements, and global privacy and data security laws. For any questions or concerns related to the transmission of Regulated data between systems, please reach out to `# security_help` or `# legal` channel. 
-
 #### RED{.text-danger #red}
 
 Restricted and must remain confidential. This is GitLab's most sensitive data and access to it should be considered privileged and must be explicitly approved. Exposure of this data to unauthorized parties could cause extreme loss to GitLab and/or its customers. In the gravest scenario, exposure of this data could trigger or cause a business extinction event.
@@ -104,7 +60,32 @@ Examples include:
 
 - Customer Data (see definition above in the [Data Classification Definitions section](/handbook/security/standards/data-classification-standard/#data-classification-definitions))
 
-Red Data may not be transmitted from an approved Red data source to any other systems or solutions without first obtaining approval from the Privacy and Security teams.  Any Vendors that process Red Data must first undergo a factual and legal analysis that justifies their processing in accordance with our Customer agreements, as well as global privacy and data security laws. For any questions or concerns related to the transmission of Red data between systems, please reach out to # security_help.
+<!-- markdownlint-disable MD022 -->
+##### REGULATED RED
+{style="color: #8B0000" #regulated}
+<!-- markdownlint-enable MD022 -->
+
+Data subject to specific regulatory frameworks requiring enhanced security controls and compliance measures. Some Red Data is Regulated and needs to be treated differently than other Red Data. Access to this data requires explicit approval and must comply with applicable regulatory requirements. Exposure of this data to unauthorized parties could cause significant loss to GitLab and/or its customers, trigger regulatory violations, and potentially result in loss of certifications, authorizations, or legal penalties.
+
+Regulated Data is organized into subcategories based on the applicable regulatory framework:
+
+###### REGULATED-CUI
+
+Controlled Unclassified Information as defined by NIST SP 800-171 and other U.S. government regulations
+
+- Data marked or identified as CUI by customers or partners and intended for NIST SP 800-171-compliant environments
+- Information requiring safeguarding under various U.S. laws, regulations, or government policies
+- Must comply with NIST SP 800-171 security controls and requirements
+
+###### REGULATED-FEDRAMP
+
+Data requiring FedRAMP Moderate or High security controls for federal cloud services
+
+- Customer data explicitly designated for FedRAMP-authorized environments (e.g. GitLab Dedicated for Government in AWS GovCloud)
+- Data requiring compliance with FedRAMP security control baselines
+- Information systems processing federal data under FedRAMP authorizations
+
+Red Data including Regulated Data may not be transmitted from an approved Red data source to any other systems or solutions without first obtaining approval from the Privacy and Security teams.  Any Vendors that process Red Data must first undergo a factual and legal analysis that justifies their processing in accordance with our Customer agreements, as well as global privacy and data security laws. For any questions or concerns related to the transmission of Red data between systems, please reach out to # security_help.
 
 <!-- markdownlint-disable MD022 -->
 #### ORANGE
@@ -115,11 +96,23 @@ Data subject to laws and regulation that should not be made generally available.
 
 Examples include:
 
+- Personal Data
+  - Any vendor who is in possession of any form of Personal Data must have appropriate contractual terms that address GitLab data protection requirements (e.g. a Data Processing Agreement).
+  - If Personal Data comprises a part of the data set to be processed, then the data classification for that data set should be Orange and the classification cannot be Yellow or Green, even if the majority of the data set is Yellow or Green data.
+  - The source of the Personal Data should not change its classification to a level below Orange since Personal data gathered from public sources is not exempt from protection under certain data protection laws.
+  - If you have doubts as to whether something is Personal Data, please see an exhaustive list of Personal Data elements in the [Data Classification Index](https://internal.gitlab.com/handbook/security/data_classification/) (internal only)
 - GitLab Intellectual property
-- Customer metadata (non-personal)
+- Customer metadata
 - Audit logs
 - Open security incidents, vulnerabilities and risks
-- Business-sensitive information not subject to specific regulatory frameworks
+
+{{% alert title="Personal Data Exception" %}}
+While Personal Data is classified as Orange, there is an exception for GitLab Team Member names, their work email addresses, and their GitLab usernames, which are classified as Yellow. These two Personal Data elements are not considered high-risk or sensitive types of Personal Data. Given GitLab's value of [transparency](/handbook/values/#transparency) and because GitLab is [public by default](/handbook/values/#public-by-default), most Team Member names are available [publicly](/handbook/company/team/#close-modal). As they are often processed in support of everyday corporate operations, the application of Orange-level controls for these lower risk data elements would disproportionately inhibit GitLab's business functions.
+{{% /alert %}}
+
+{{% alert title="Personal Data and Team Member Safety" %}}
+Please be aware of how combining data elements could lead to impacting a Team Member's safety. For example, Team Member names are classified as [Yellow](#yellow), per the classification description below. But if you combine a Team Member's name along with their dates of travel and site for a work event, then you are possibly revealing that Team Member's exact location, which is Orange level Personal Data. Any document or Issue containing a Team Member's specific location should be set as "Confidential" in accordance with our [Orange Data](#orange) and [Confidentiality Levels](/handbook/communication/confidentiality-levels/) guidelines.
+{{% /alert %}}
 
 <!-- markdownlint-disable MD022 -->
 #### YELLOW
