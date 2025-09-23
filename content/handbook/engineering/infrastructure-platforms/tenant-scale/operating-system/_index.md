@@ -26,7 +26,3 @@ Engineering excellence requires more than technical skill—it demands thoughtfu
 - **Fosters a culture** of continuous improvement and professional growth
 
 By providing this clear structure, we allow our leadership team to focus on what truly matters: supporting our teams, delivering exceptional results, and developing the next generation of engineering talent.
-
-## Contents
-
-1. [Project Management](./project-management)
