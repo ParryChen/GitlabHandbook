@@ -28,6 +28,8 @@ The following teams comprise the sub-department:
 
 It is important to delineate who the EM and PM DRIs are for every functionality, especially where this may not be obvious. This is documented on a dedicated [delineation page](delineate-sec.html).
 
+## AI Prompts
+
 ## Product Direction
 
 Product direction can be found on the [Sec Section Product Direction](https://about.gitlab.com/direction/security/) handbook page.

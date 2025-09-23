@@ -23,7 +23,7 @@ The following people are permanent members of the Verify:CI Platform group:
 ## Useful Links
 
 - [Issue tracker: `~group::ci platform`](https://gitlab.com/groups/gitlab-org/-/issues?label_name%5B%5D=group%3A%3Aci+platform&scope=all)
-- [Slack channel: `#g_ci-platform`](https://gitlab.slack.com/archives/CPCJ8CCCX)
+- [Slack channel: `#g_ci-platform`](https://gitlab.enterprise.slack.com/archives/C06URHZUTBP)
 - [Issue board: `CI Platform Workflow`](https://gitlab.com/groups/gitlab-org/-/boards/7604546)
 
 ## Dashboards
@@ -62,7 +62,7 @@ Instrumentation is a key requirement for all features to measure impact and effe
 We use the issue status field to note the current state of the issue.
 
 - **New/Start**: issues that have just been created
-- **Problem Validation**: applies to features and bugs we want to work on but have not a clear proposal or implementation details (need refinement)
+- **Problem Validation**: applies to features and bugs we want to work on but have not a clear proposal or implementation details ([need refinement](#problem-validation--refinement))
 - **Blocked**: issues that require other issues to be completed first
 - **Ready for development**: issues that have a clear implementation and have [weight set](#issue-weighting-guidelines)
 - **In dev**: work has started and is currently in progress
@@ -81,6 +81,20 @@ We use the issue status field to note the current state of the issue.
 | Larger | Should be broken down into smaller issues | ≥40% |
 
 An issue with weight 1 should take no more than 2 days to complete.
+
+#### Problem Validation / Refinement
+
+When an issue is in the `Problem Validation` state and is part of the current milestone, the aim is to have it ready for development
+in the following milestone. For example, if issue #123 state is `Problem Validation` in milestone 18.4, refinement should have been completed
+before the end of the milestone. It should be `Ready for development` in 18.5.
+
+Follow these steps:
+
+1. Review description for accuracy and verify if proposal/solution is ready for development
+   1. If issue it's not ready, schedule time during the milestone to clarify the requirements
+   1. If necessary, break down the issue into smaller sub issues or open a Spike issue to investigate the problem further
+1. Assign [appropriate weight](#issue-weighting-guidelines)
+1. Set status to `Ready for development`
 
 #### Async Status Updates
 
@@ -106,6 +120,13 @@ The async update comment should include:
 ```
 
 ### Async Collaboration
+
+#### Duo Agentic Chat Prompts
+
+We use Duo's Agentic chat capabilities to help the team manage continous tasks that improve our efficiency.
+This list contains prompts we use in our day-to-day activities.
+
+1. Help me triage this bug to apply severity and priority labels. Verify that this report belongs to "~group::ci platform".
 
 #### Every other day
 
