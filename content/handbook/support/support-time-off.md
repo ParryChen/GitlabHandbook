@@ -160,7 +160,7 @@ will maintain sufficient staffing levels to meet customer needs.
 
 ### APAC
 
-APAC plans for several high-impact holiday periods.  Details of these dates are noted in the [APAC support page](https://handbook.gitlab.com/handbook/support/apac/#holiday-coverage-planning).
+APAC plans for several high-impact holiday periods.  Details of these dates are noted in the [APAC support page](/handbook/support/apac/#holiday-coverage-planning).
 
 For end of year coverage, planning begins in September-October.
 
