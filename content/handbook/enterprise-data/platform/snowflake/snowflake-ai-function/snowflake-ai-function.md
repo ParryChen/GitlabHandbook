@@ -155,6 +155,14 @@ These functions require **model selection** and costs vary based on your choice:
 | **Multimodal Embeddings** |
 | `SNOWFLAKE.CORTEX.EMBED_IMAGE_1024` | 0.06 | Image and text embeddings |
 
+## ⚡ Quick Start Checklist
+
+Before using any AI functions:
+- [ ] **Check your daily credit usage** (see monitoring query below)
+- [ ] **Start with specialized functions** (SENTIMENT, SUMMARIZE) when possible - they're 3-30x cheaper
+- [ ] **Use budget models** (mistral-7b) for initial testing
+- [ ] **Always test on small samples** before processing full datasets
+
 
 ## Getting Started: 3-Step Approach
 
@@ -211,6 +219,14 @@ FROM cost_projection;
 
 **Your Daily Budget: 250 Credits** | **Resets at 00:00 UTC**
 
+⚠️ **DAILY LIMIT ENFORCEMENT**
+
+When you exceed 250 credits in a single day:
+1. AI function access is **automatically revoked**
+2. An issue is created in the analytics project  
+3. You must contact the Data Platform Team for restoration
+4. Access will only be restored after review and approval
+
 | Zone | Credits Used | What This Means | 
 |------|--------------|-----------------|
 | 🟢 **Safe Zone** | 0-125 credits (0-50%) | Normal daily usage | 
@@ -218,7 +234,6 @@ FROM cost_projection;
 | 🟠 **Caution Zone** | 201-240 credits (81-96%) | High usage | 
 | 🔴 **Final Zone** | 241-249 credits (97-99%) | Nearly at limit | 
 | 🚫 **Limit Exceeded** | 250+ credits (100%+) | Access revoked for AI function. Contact Data Platform Team |  
-
 
 💡 **Daily Limit Reminder**: Each user has a 250 credit daily limit. Plan your processing accordingly!
 
