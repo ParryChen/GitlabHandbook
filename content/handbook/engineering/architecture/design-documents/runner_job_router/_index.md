@@ -212,6 +212,7 @@ KAS evolves GitLab CI from polling-based to intelligent job routing across three
 **Key GitLab Issues:**
 - [GitLab Runner Admissions Controller (MVC) - Issue #378322](https://gitlab.com/gitlab-org/gitlab/-/issues/378322)
 - [Runner Priority - Issue #14976](https://gitlab.com/gitlab-org/gitlab/-/issues/14976)
+- [Runner Load Balance - Issue #15963](https://gitlab.com/gitlab-org/gitlab/-/issues/15963)
 
 **Architecture Blueprints:**
 - [Reverse gRPC Tunnel for Workspaces and CI](https://docs.gitlab.com/ee/architecture/blueprints/reverse-grpc-tunnel-workspaces-and-ci/)
