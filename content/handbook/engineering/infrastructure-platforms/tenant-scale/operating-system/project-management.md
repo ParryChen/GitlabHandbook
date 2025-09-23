@@ -34,6 +34,6 @@ Structured and consistent project management practices are important for ensurin
 
 ## Operating Cadences
 
-
-
-
+1. Protocells Code Yellow Standup (weekly on Tuesdays)
+1. GTS Weekly Grand Review Update
+1. GTS Weekly CXO Company Update
