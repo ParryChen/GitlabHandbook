@@ -44,9 +44,9 @@ As a new team within Production Engineering, we are currently establishing our w
 
 For access requests:
 
-- `~"NIM::Todo" - This is applied automatically on all of the baseline entitlement templates for Cloudflare access.
-- `~"NIM::Doing" - [Optional] Use this if it is going to take some time to action and you want to signal to others it's already been picked up.
-- `~"NIM::Done" - Once an access request is actioned, change it to this label.
+- `~"NIM::Todo"` - This is applied automatically on all of the baseline entitlement templates for Cloudflare access.
+- `~"NIM::Doing"` - [Optional] Use this if it is going to take some time to action and you want to signal to others it's already been picked up.
+- `~"NIM::Done"` - Once an access request is actioned, change it to this label.
 
 For incoming requests and keep the lights on (KTLO) work use `~"NIM::Requests"` and `~"NIM::KTLO"` labels to help organize these issues and make them easily found. Many issues templates already apply these labels.
 
@@ -66,7 +66,7 @@ The team manages several recurring tasks that require regular attention with a s
 
 #### Task Ownership Expectations
 
-- Each task has a designated owner who is accountable for its completion on a regular cadence.
+- Each task has a [DRI](https://handbook.gitlab.com/handbook/people-group/directly-responsible-individuals/) who is accountable for its completion on a regular cadence.
 - Task owners must arrange coverage when they will be out of office.
 - Coverage arrangements should be communicated in a PTO coverage issue.
 
