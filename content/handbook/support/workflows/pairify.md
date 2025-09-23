@@ -58,6 +58,14 @@ The reactions are mutually exclusive - Pairify will only process the first react
 
 See [specifying the pairing issue type](https://gitlab.com/gitlab-com/support/toolbox/pairify#specifying-the-pairing-session-type) for more information.
 
+## Automatic labels
+
+Pairify automatically applies certain labels based on the content and context of pairing sessions. For a complete list of automatic labels, see [automatic labels](https://gitlab.com/gitlab-com/support/toolbox/pairify#automatic-labels) for more information.
+
+## Reminders
+
+Pairify can also send automatic reminder messages for idle threads. See [reminders](https://gitlab.com/gitlab-com/support/toolbox/pairify#reminders) for more information.
+
 ## Channels monitored by Pairify
 
 Refer to the [`.settings.production.yml`](https://gitlab.com/gitlab-com/support/toolbox/pairify/-/blob/main/config/.settings.production.yml) file for a list of channels being monitored by Pairify.
