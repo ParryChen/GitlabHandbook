@@ -346,7 +346,7 @@ that need to be regularly completed:
 
 <!-- vale handbook.Spelling = NO -->
 
-| Version | Month | Release post structural check | Monthly doc release | Maintenance tasks |
+| Version | Month | Release post check | Monthly doc release | Maintenance tasks |
 |---------|-------|------------------------------|---------------------|-------------------|
 | 18.10| March 2026 | {{< member-by-name "Steve Cawood" >}} | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} |
 | 18.9 | February 2026 | {{< member-by-name "Ryan Lehmann" >}} | {{< member-by-name "Brendan Lynch" >}} | {{< member-by-name "Evan Read" >}} |
