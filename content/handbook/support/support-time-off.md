@@ -160,7 +160,23 @@ will maintain sufficient staffing levels to meet customer needs.
 
 ### APAC
 
-APAC TEAM PLEASE DOCUMENT YOUR PROCESS HERE
+APAC plans for several high-impact holiday periods.  Details of these dates are noted in the [APAC support page](https://handbook.gitlab.com/handbook/support/apac/#holiday-coverage-planning). 
+
+For end of year coverage, planning begins in September-October.  
+
+This typically invovles reviewing the volume of incoming tickets during the holiday period the previous year, comparing that with the general trend of growth or shrinkage in ticket volumes since then compared to the previous year and determining appropriate coverage from that information.
+
+The team then sign up in the planning issue to provide the necessary coverage by the end of October. This allows time for discussion if anything is at risk.
+
+Other factors taken into account for coverage include:
+  - L&R expertise
+  - CEOC, CMOC & Support-Manager on-call coverage - we prefer people covering on-call roles to be working rather than doing it while they are on PTO, so we'll generally seek to swap shifts with those providing coverage. 
+  - region coverage - as a wide region, we need to ensure we have sufficient people on in both the first and second halves of the APAC day
+  - shift coverage for 24/7 support
+
+Previous planning issues can be seen in this [epic](https://gitlab.com/groups/gitlab-com/support/-/epics/252). 
+
+
 
 ### EMEA
 
