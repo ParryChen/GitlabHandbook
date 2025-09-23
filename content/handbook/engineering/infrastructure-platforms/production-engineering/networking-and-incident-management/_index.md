@@ -66,7 +66,7 @@ The team manages several recurring tasks that require regular attention with a s
 
 #### Task Ownership Expectations
 
-- Each task has a [DRI](https://handbook.gitlab.com/handbook/people-group/directly-responsible-individuals/) who is accountable for its completion on a regular cadence.
+- Each task has a [DRI](/handbook/people-group/directly-responsible-individuals/) who is accountable for its completion on a regular cadence.
 - Task owners must arrange coverage when they will be out of office.
 - Coverage arrangements should be communicated in a PTO coverage issue.
 
