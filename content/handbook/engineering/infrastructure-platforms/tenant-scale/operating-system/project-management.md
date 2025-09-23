@@ -16,7 +16,7 @@ Structured and consistent project management practices are important for ensurin
   - Epics/issues that are in-progress have an assignee.
   - Epics/issues have a clearly defined exit criteria.
   - Epics that are in-progress and planned have start and due dates set. Due dates are regularly evaluated and updated as needed. Issues that are in-progress or planned have a milestone assigned. 
-  - Epics contain a status section that is updated weekly.
+  - Epics that are in progress contain a status section that is updated weekly.
 2. Epics must have a defined way to measure progress. It’s up to you how you want to measure progress (examples: issues closed, weight finished, % exit criteria completed, etc).
 
 ## Inputs and Artifacts
