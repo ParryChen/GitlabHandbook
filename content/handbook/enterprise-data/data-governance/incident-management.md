@@ -35,9 +35,25 @@ Improved Collaboration
 
 ### 1. Incident Definition
 
-#### For Data Team
+An incident is any anomalous condition that results in—or may lead to—service degradation, data quality issues, or system outages that require immediate human intervention to prevent disruptions or restore operational status.
 
-According to [Incident Management](/handbook/engineering/infrastructure/incident-management/) from Engineering: Incidents are anomalous conditions that result in—or may lead to—service degradation or outages, requiring immediate human intervention to prevent disruptions or restore operational status.
+Incidents may manifest through:
+
+* **Availability Issues**: Data, dashboards, or analytics tools becoming inaccessible or unavailable to users
+* **Quality Degradation**: Data inaccuracy, corruption, validation failures, or unexpected schema changes
+* **Timeliness Violations**: Data not refreshing within expected timeframes, stale metrics, or delayed reporting
+* **Processing Failures**: Pipeline breakages, ETL/ELT job failures, model errors, or instrumentation logic failures that impact downstream processes
+* **Security Concerns**: Unauthorized data exposure, access control breaches, or data leakage
+* **Collection Disruptions**: Interruption to event tracking, data capture mechanisms, or source system failures
+
+**Incident Criteria** - not all issues qualify as incidents. An incident must meet one or more of these criteria:
+
+* Whether there is immediate impact on downstream models or dependencies, business operations or data consumers
+* Whether there is an SLO breach
+* Whether there is immediate action required
+* Whether there is potential for permanent data loss or corruption if not addressed immediately
+
+#### For Data Team
 
 For data systems, service degradation or outages manifest as:
 
@@ -68,6 +84,14 @@ An incident is any deviation from standard processes that significantly disrupts
 
 ### 2. Incident Severity
 
+Incident severity is determined by evaluating three key dimensions: 
+
+* Business disruption and impact
+* Data criticality and impact
+* Downstream dependencies
+
+When in doubt between two severity levels, choose the higher one initially. Severity can be downgraded or re-classified as more information becomes available and understanding improves.
+
 #### For Data Team
 
 Below is a comprehensive severity decision matrix for our data team, based on [Data Source Tier](/handbook/enterprise-data/platform/#data-sources), business impact and if downstream jobs are impacted.
@@ -92,6 +116,16 @@ We decide on the severity level from business impact, availability and security 
 * Sev4: Nice-to-have missing with no real impact.
 
 ### 3. Incident Creation
+
+Once you decide to create an incident, you can follow the following steps:
+
+1. Use the incident template in the appropriate project folder
+2. Document all essential information
+3. Add `incident` and `sev` labels
+4. Assign to the right DRI and tag relevant team members
+5. Communicate via Slack
+
+Incident VS Issue: Use `/type incident` to convert issues to incidents when escalation is needed.
 
 #### For Data Team
 
