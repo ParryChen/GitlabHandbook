@@ -56,7 +56,7 @@ When the BCP is triggered due to a security incident, a thread will be opened in
 
 ### Vendor communication and service restoration plan
 
-A plan cannot be successful without restoring customer confidence. As a final step, ensure that there is a detailed vendor communication plan as part of the Business continuity preparation plan. This plan will check for all the systems and services to ensure normal operations have resumed as intended once the damage is repaired in the area. Also, include the section to check with the main service providers on restoration and access. Alternate suppliers and service providers should be identified for critical services if applicable. This is the responsibility of system owners. 
+System owners are responsible for maintaining vendor communication plans as part of Business Continuity preparation. These plans ensure all systems and services return to normal operations following the outage, establish communication protocols with service providers for coordination, and identify alternate suppliers for critical services when applicable.
 
 ### Root Cause Analysis
 
