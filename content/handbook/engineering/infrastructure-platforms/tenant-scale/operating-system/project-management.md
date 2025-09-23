@@ -13,7 +13,7 @@ Structured and consistent project management practices are important for ensurin
 
 ## Expectations
 
-1. We align to the Infrastructure Platforms [guidance](https://handbook.gitlab.com/handbook/engineering/infrastructure/platforms/project-management/#epics) for implementation epics for both epics and issues. Most importantly:
+1. We align to the Infrastructure Platforms [guidance](../../../infrastructure//platforms/project-management/#epics) for implementation epics for both epics and issues. Most importantly:
 
 - Epics/issues have a problem statement that explains why we’re doing the work and how it delivers customer value.
 - Epics/issues that are in-progress have an assignee.
