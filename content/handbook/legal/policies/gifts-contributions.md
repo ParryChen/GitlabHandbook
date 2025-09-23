@@ -54,7 +54,7 @@ For these reasons, GitLab restricts the provision of gifts and entertainment to 
 - When submitting an expense report in Navan, Team Members must identify all government officials, including their (valid) email addresses, in the “Participants” field;
 - Gifts and entertainment must never be intended to influence official actions; and
 - No gifts or entertainment should be provided during pending licensing, investigations, or regulatory matters.
-- In addition to the restrictions in this Policy, any gifts or entertainment provided to government officials must also comply with GitLab’s [Public Sector Rules of Engagement](https://handbook.gitlab.com/handbook/sales/public-sector/#federal-government-rules-of-engagement://handbook.gitlab.com/handbook/sales/public-sector/#federal-government-rules-of-engagement) and [GitLab Federal Code of Ethics](https://drive.google.com/file/d/1whEuxvIwy3M33N3vbUUkGrOKvkow5LAw/view) as applicable.
+- In addition to the restrictions in this Policy, any gifts or entertainment provided to government officials must also comply with GitLab’s [Public Sector Rules of Engagement](/handbook.gitlab.com/handbook/sales/public-sector/#federal-government-rules-of-engagement://handbook.gitlab.com/handbook/sales/public-sector/#federal-government-rules-of-engagement) and [GitLab Federal Code of Ethics](https://drive.google.com/file/d/1whEuxvIwy3M33N3vbUUkGrOKvkow5LAw/view) as applicable.
 
 ### Marketing Promotional Activities Exception
 
@@ -108,7 +108,7 @@ Conference sweepstakes, contests, giveaways, and other broad-reach marketing act
 - All government official restrictions outlined in this Policy continue to apply; and,
 - Must comply with GitLab's standard approval processes for promotional games and all applicable laws.
 
-*See* [Marketing Guide: Collaborating with GitLab Legal; and Process for a Conference Sweepstakes](https://handbook.gitlab.com/handbook/legal/marketing-collaboration/) 
+*See* [Marketing Guide: Collaborating with GitLab Legal; and Process for a Conference Sweepstakes](/handbook.gitlab.com/handbook/legal/marketing-collaboration/) 
 
 **Interaction with Targeted Activities** 
 
