@@ -15,6 +15,6 @@
 | 2026-02-04 | Emily Sybrant        | Nick Brandt            | Veethika Mishra        | Sayo Bittencourt       |                        |
 | 2026-02-18 | Rayana Verissimo     | Graham Bachelder       | Annabel Gray           | Erhan D'Silva          |                        |
 
-_* A fourth speaker spot is available to allow for flexibility in scheduling, but ideally most UX forums should only have three speakers._
+_*A fourth speaker spot is available to allow for flexibility in scheduling, but ideally most UX forums should only have three speakers._
 
 Tip for Product Design Managers: Create the schedule in a temporary spreadsheet, and then copy/paste the rows into an online [markdown generator](https://www.google.com/search?q=copy-table-in-excel-and-paste-as-a-markdown-table).
