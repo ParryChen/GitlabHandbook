@@ -64,8 +64,6 @@ For data systems, service degradation or outages manifest as:
 
 Based on the above, the following events typically qualify as incidents:
 
-* Pipeline failures: DBT model failures causing downstream impacts, ETL job failures
-* Data quality issues: DBT test failures, data validation errors, freshness threshold breaches
 * Infrastructure outages: Snowflake, Tableau, or other critical platform unavailability
 * Source system failures: External data feeds stopped or corrupted
 * Access issues: Users unable to reach essential data or systems
