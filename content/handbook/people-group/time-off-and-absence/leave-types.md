@@ -24,7 +24,7 @@ GitLab provides 16 weeks of paid Parental Leave, which must be used prior to the
 
 If you need additional time after your Parental Leave:
 
-- You may utilize GitLab's Flexible Paid Time Off policy with manager coordination. If business critical deadlines will be missed, your Manager may ask you to change the dates.
+- You may utilize [GitLab's Flexible Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto) policy with manager coordination. If business critical deadlines will be missed, your Manager may ask you to change the dates.
 - Discuss this with your manager following standard PTO guidelines (double the amount of notice as time requested).
 - Submit PTO dates in Workday by selecting "Paid Time Off" and notify the Absence Management team.
 

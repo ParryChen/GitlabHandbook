@@ -5,11 +5,11 @@ description:
 
 ## Flexible Paid Time Off (PTO)
 
-*This page focuses specifically on GitLab's Flexible PTO policy and is written with a focus on using PTO to fulfill personal obligations, rest or recharge, enjoy a vacation, or spend time with family and friends. You can learn more about GitLab's overall Philosophy to Time Away from Work here and find more detailed policies on all Time Off types and Leave types in their respective handbook sections.*
+*This page focuses specifically on GitLab's Flexible PTO policy and is written with a focus on using PTO to fulfill personal obligations, rest or recharge, enjoy a vacation, or spend time with family and friends. You can learn more about GitLab's overall Philosophy to Time Away from Work [here](/handbook/people-group/time-off-and-absence/time-away-philosophy/) and find more detailed policies on all [Time Off types](/handbook/people-group/time-off-and-absence/time-off-types/) and [Leave types](/handbook/people-group/time-off-and-absence/leave-types/) in their respective handbook sections.*
 
 ### Overview
 
-GitLab offers a Flexible PTO policy that empowers team members to take the time they need while ensuring business continuity. This policy reflects our values of transparency, collaboration, and our GitLab's overall Philosophy to Time Away from Work.
+GitLab offers a Flexible PTO policy that empowers team members to take the time they need while ensuring business continuity. This policy reflects our values of transparency, collaboration, and GitLab's overall Philosophy to Time Away from Work.
 
 - Our Flexible PTO policy means that as long as you have coordinated with your manager about your planned time off and made a coverage plan, you are free to take PTO.
 - GitLab does not set a specific limit on the amount of PTO a team member can take per year. However, for time off exceeding 25 consecutive calendar days (including weekends and holidays), special permission is required from your Manager, People Business Partner, and the Absence Management Team at leaves@gitlab.com.
