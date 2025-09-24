@@ -54,7 +54,7 @@ Returning from time away can feel overwhelming, but how you re-enter work is jus
 
 The way you return to work can determine how long the benefits of your time away last. A mindful transition helps you integrate rest and reflection into your ongoing work, rather than immediately negating those benefits.
 
-**Note:** *While this page focuses on our philosophy regarding time away, you can find detailed policies on all Time Off types (Paid Time Off, Sick Time, etc.) and Leave types (Parental Leave, Sick Leave, etc.) in their respective handbook sections.*
+**Note:** *While this page focuses on our philosophy regarding time away, you can find detailed policies on all [Time Off types](/handbook/people-group/time-off-and-absence/time-off-types/) (Paid Time Off, Sick Time, etc.) and [Leave types](/handbook/people-group/time-off-and-absence/leave-types/) (Parental Leave, Sick Leave, etc.) in their respective handbook sections.*
 
 ## Communicating (& Preparing for) Planned Time Away
 
@@ -159,9 +159,9 @@ After notifying your manager, and as soon as reasonably practicable, please ensu
 
 Please click on each of the time-off types listed below for more information.
 
-1. Sick Time Policy
-1. Bereavement Policy
-1. Emergency Leave Policy
+1. [Sick Time Policy](/handbook/people-group/time-off-and-absence/time-off-types/#sick-time)
+1. [Bereavement Policy](/handbook/people-group/time-off-and-absence/time-off-types/#bereavement)
+1. [Emergency Leave Policy](/handbook/people-group/time-off-and-absence/leave-types/#emergency-leave)
 
 {{% /details %}}
 
