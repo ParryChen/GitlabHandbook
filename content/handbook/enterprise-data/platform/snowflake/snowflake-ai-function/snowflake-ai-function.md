@@ -7,7 +7,7 @@ description: "How to use Snowflake AI Functions effectively while managing costs
 
 Snowflake AI Functions are built-in machine learning capabilities that enable data analysts and engineers to perform advanced analytics directly within our [Enterprise Data Warehouse](/handbook/enterprise-data/platform/snowflake/). These functions leverage Snowflake's native AI/ML capabilities to provide insights without requiring external tools or complex model deployments.
 
-#### AI Functions in Snowflake allow GitLab team members to:
+### AI Functions in Snowflake allow GitLab team members to
 
 - Perform sentiment analysis on text data
 - Extract insights from unstructured data
@@ -62,7 +62,6 @@ Credits are Snowflake's billing unit for AI services and compute resources
 
 <b>Cost Examples (Using Standard Enterprise Edition Rate)</b>
 
-
 | Model | Credits per Million Tokens | Cost per Million Tokens* | Cost for 10M Tokens* |
 |-------|---------------------------|--------------------------|---------------------|
 | mistral-7b | 0.12 | $0.36 | $3.60 |
@@ -82,7 +81,6 @@ Snowflake AI services use token-based billing, distinct from standard warehouse 
 - **Cost Variability**: Different models have different token consumption rates
 
 **Example**: Running a 1-hour query on a Large warehouse costs the same warehouse credits whether you process 100 or 100,000 records. However, AI function costs scale directly with the amount of text processed
-
 
 ## Available AI Functions
 
@@ -112,7 +110,7 @@ Snowflake provides several AI functions through the CORTEX namespace:
 
 💡 **Cost Tip**: Use specialized functions (SENTIMENT, SUMMARIZE, EXTRACT_ANSWER) whenever possible - they're 3-30x cheaper than using COMPLETE for the same tasks!
 
-# Snowflake AI Functions: Fixed vs Variable Pricing
+## Snowflake AI Functions: Fixed vs Variable Pricing
 
 ## Fixed-Price Functions
 
@@ -158,11 +156,11 @@ These functions require **model selection** and costs vary based on your choice:
 ## ⚡ Quick Start Checklist
 
 Before using any AI functions:
+
 - [ ] **Check your daily credit usage** (see monitoring query below)
 - [ ] **Start with specialized functions** (SENTIMENT, SUMMARIZE) when possible - they're 3-30x cheaper
 - [ ] **Use budget models** (mistral-7b) for initial testing
 - [ ] **Always test on small samples** before processing full datasets
-
 
 ## Getting Started: 3-Step Approach
 
@@ -180,6 +178,7 @@ FROM RAW.AIRFLOW_STITCH.AB_USER
 SAMPLE (10 ROWS)
 ORDER BY tokens_used DESC;
 ```
+
 - Note: For SENTIMENT, no token counting needed (fixed cost function)
 - Token counting mainly applies to COMPLETE function
 
@@ -222,6 +221,7 @@ FROM cost_projection;
 ⚠️ **DAILY LIMIT ENFORCEMENT**
 
 When you exceed 250 credits in a single day:
+
 1. AI function access is **automatically revoked**
 2. An issue is created in the analytics project  
 3. You must contact the Data Platform Team for restoration
@@ -321,6 +321,7 @@ FROM your_table;
 Use shorter prompts and limit input data size wherever possible.
 
 **2. Data Preprocessing**
+
 - Apply WHERE clauses before AI functions to reduce data volume
 - Process only meaningful content (filter out empty or very short text)
 
@@ -360,12 +361,11 @@ FROM sample_text;
 
 **Selection Strategy:** Start with mistral-7b for initial testing, then upgrade only when accuracy requirements justify the additional cost.
 
-
-
 ## Monitoring & Support
 
 ### Daily Usage Tracking
 Monitor your daily credit consumption against the 250 credit limit:
+
 ```sql
 
 sql-- Check current daily usage and remaining capacity
@@ -389,7 +389,8 @@ SELECT
     ROUND(((COALESCE(credits_used_today, 0) / 250) * 100), 1) as percent_of_daily_limit
 FROM daily_usage;
 ```
-### High-Cost Query Identification:
+
+### High-Cost Query Identification
 
 ```sql
 -- Find your most expensive queries
@@ -409,6 +410,7 @@ LIMIT 10;
 
 
 ### Troubleshooting Common Issues
+
 #### High Token Consumption
 **Problem: Approaching or exceeding daily credit limits**
 
@@ -445,8 +447,7 @@ Solutions:
 - Consider upgrading to higher-accuracy models
 - Implement result validation and retry logic
 
-
-# Emergency Access Control Procedures - Data Platform Team 
+## Emergency Access Control Procedures - Data Platform Team 
 
 **Audience**: Data Platform Team administrators only.  
 **Purpose**: Emergency lockdown.
@@ -455,12 +456,14 @@ Solutions:
 ## When to Use These Procedures
 
 **Emergency Lockdown Triggers:**
+
 - Security incident involving AI functions
 - Compliance violation requiring immediate action
 - Cost overrun emergency (>$X in single day)
 - Legal requirement for immediate cessation
 
 ## Emergency Lockdown Procedures
+
 ### Phase 1: Complete Cortex Lockdown
 
 In exceptional circumstances, you may need to completely disable Cortex functionality. Use the following commands responsibly, usually under guidance from the Data Platform Team or legal/compliance approval.
@@ -479,8 +482,10 @@ ALTER ACCOUNT SET CORTEX_MODELS_ALLOWLIST = 'None';
 -- Verify the setting
 SHOW PARAMETERS LIKE 'CORTEX_MODELS_ALLOWLIST' IN ACCOUNT;
 ```
+
 #### Step 1.2: Revoke All Database Roles from PUBLIC
 Remove Cortex access from the PUBLIC role, which affects all users by default:  
+
 ```sql
 -- Revoke primary Cortex database roles
 REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_USER FROM ROLE PUBLIC;
@@ -493,8 +498,10 @@ REVOKE IMPORTED PRIVILEGES ON DATABASE SNOWFLAKE FROM ROLE PUBLIC;
 REVOKE USAGE ON SCHEMA SNOWFLAKE.CORTEX FROM ROLE PUBLIC;
 REVOKE USAGE ON SCHEMA SNOWFLAKE.MODELS FROM ROLE PUBLIC;
 ```
+
 #### Step 1.3: Revoke Model Application Roles
 Remove access to specific LLM models through application roles:
+
 ```sql
 -- Initialize model RBAC system (required before revoking application roles)
 CALL SNOWFLAKE.MODELS.CORTEX_BASE_MODELS_REFRESH();
@@ -511,6 +518,7 @@ REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-GEMMA-7B" FROM ROLE PUBLIC;
 
 #### Step 1.4: Audit and Revoke from Existing Roles
 Identify and clean up any existing Cortex permissions on custom roles:
+
 ```sql
 -- Find all roles currently with Cortex access
 SHOW GRANTS OF DATABASE ROLE SNOWFLAKE.CORTEX_USER;
@@ -528,8 +536,10 @@ SHOW GRANTS OF DATABASE ROLE SNOWFLAKE.CORTEX_AGENT_USER;
 REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER FROM ROLE analytic_engineer;
 
 ```
+
 #### Step 1.5: Verification of Complete Lockdown
 Verify that all Cortex access has been removed:
+
 ```sql
 -- Check no roles have CORTEX_USER access
 SELECT 
@@ -562,10 +572,10 @@ Next Steps
 
 ⚠️ Important: Do NOT attempt to restore access without proper incident resolution and business approval.
 
-
-# AI Functions Access Management - Standard Operations
+## AI Functions Access Management - Standard Operations
 
 ## Overview
+
 **Purpose:** Standard procedures for setting up and managing AI Functions access.  
 **Audience:** Data Platform Team for routine access provisioning.  
 **Usage:** Normal business operations, user onboarding, role management.  
@@ -576,6 +586,7 @@ Next Steps
 
 ### Role Hierarchy Design
 Create a structured approach with different roles for Cortex access:
+
 ```sql
 -- Create cortex_analyst role
 CREATE ROLE IF NOT EXISTS cortex_analyst 
@@ -598,13 +609,16 @@ ALTER ACCOUNT SET CORTEX_MODELS_ALLOWLIST =
 -- Verify the change
 SHOW PARAMETERS LIKE 'CORTEX_MODELS_ALLOWLIST' IN ACCOUNT;
 ```
+
 ### Database Role Assignment
 Assign appropriate access levels to tiers:
+
 ```sql
 -- Basic users: Core AI functions only
 GRANT DATABASE ROLE SNOWFLAKE.CORTEX_USER TO ROLE cortex_analyst;
 GRANT DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER TO ROLE cortex_analyst;
 ```
+
 ### Configure Specific Model Access 
 
 ```sql
@@ -622,6 +636,7 @@ GRANT APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-ALL" TO ROLE cortex_analyst;
 
 ### Grant Additional Database and Schema Access
 Provide necessary database and schema privileges:
+
 ```sql
 -- Grant imported privileges on SNOWFLAKE database
 GRANT IMPORTED PRIVILEGES ON DATABASE SNOWFLAKE TO ROLE cortex_analyst;
@@ -630,9 +645,11 @@ GRANT IMPORTED PRIVILEGES ON DATABASE SNOWFLAKE TO ROLE cortex_analyst;
 GRANT USAGE ON SCHEMA SNOWFLAKE.CORTEX TO ROLE cortex_analyst;
 GRANT USAGE ON SCHEMA SNOWFLAKE.MODELS TO ROLE cortex_analyst;
 ```
+
 ### User role Assignment 
 
 Grant the tiered roles to specific users based on their needs:
+
 ```sql
 -- Business analysts - basic summarization and analysis
 GRANT ROLE cortex_analyst TO ROLE john_doe;
@@ -641,6 +658,7 @@ GRANT ROLE cortex_analyst TO ROLE john_doe;
 ### Test Access Controls
 
 Verify that the access controls work as expected:
+
 ```sql
 -- Test basic user access (should work with limited models)
 USE ROLE john_doe;
@@ -667,6 +685,7 @@ SELECT SNOWFLAKE.CORTEX.COMPLETE('deepseek-r1', 'Hello, world!');
 - [SQL Style Guide](/handbook/enterprise-data/platform/sql-style-guide/) - SQL coding standards
 - [Data Platform Overview](/handbook/enterprise-data/platform/) - Enterprise Data Platform architecture
 - [Interacting with Data Using AI](https://internal.gitlab.com/handbook/enterprise-data/platform/ai_to_data/)
+
 ### External Documentation
 
 - [Snowflake Cortex AI Functions](https://docs.snowflake.com/en/user-guide/snowflake-cortex/llm-functions)
