@@ -88,7 +88,7 @@ The Verify stage is made up of 5 groups:
 
 ### Verify:CI Platform
 
-{{< team-by-manager-role role="Senior Manager(.+)Verify" team="CI Platform" >}}
+{{< team-by-manager-role role="Engineering Manager(.+)CI Platform" >}}
 
 ### Verify Engineering Leaders
 
