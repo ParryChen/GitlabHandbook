@@ -12,7 +12,7 @@ toc_hide: true
 
 {{< engineering/design-document-header >}}
 
-# KAS Job Router Module Design
+## KAS Job Router Module Design
 
 *Note: "KAS Job Router Module" will be referred to as just "KAS" going forward.*
 
@@ -25,13 +25,16 @@ This design reframes the GitLab Runner as an Agent which connects to KAS. The mo
 ## Architecture Evolution
 
 ### Current State
-```
+
+```text
 GitLab Rails ←→ GitLab Runner (HTTP polling every few seconds)
 ```
+
 *Note: Polling goes through Workhorse, which continues in all phases but is omitted from diagrams for clarity.*
 
 ### Phase 1 Target State
-```
+
+```text
  Steps Debug Clients/Admission Controllers
                     ↓
 GitLab Rails ← KAS Job Router ← GitLab Runner (jobs)
@@ -41,7 +44,8 @@ Prority
 ```
 
 ### Phase 2 Target State
-```
+
+```text
  Steps Debug Clients/Admission Controllers
                     ↓
 GitLab Rails ← KAS Job Router ←→ GitLab Runner (jobs and autoscaling signals)
@@ -53,7 +57,8 @@ Metrics
 ```
 
 ### Phase 3 Target State
-```
+
+```text
  Steps Debug Clients/Admission Controllers
                     ↓
 GitLab Rails → KAS Job Router ←→ GitLab Runner (jobs and autoscaling signals)
@@ -71,6 +76,7 @@ Central to the job router design is **capability fingerprinting** - a stable has
 - **Project Access**: Which projects/groups the runner can access
 
 Runners with identical fingerprints can handle the exact same set of jobs, enabling:
+
 - **Efficient Grouping**: Runners sharing capabilities are managed together
 - **Priority Routing**: Within capability groups, apply cost/performance preferences
 - **Autoscaling Coordination**: Calculate demand per capability group across KAS instances
@@ -96,30 +102,35 @@ Job routing decisions can consider network topology when assigning jobs to runne
 **Goal**: Replace runner HTTP polling with runner polling over bidirectional gRPC stream and implement spillover-based runner prioritization
 
 #### Core Features
+
 - **Bidirectional KAS-Runner gRPC Streaming**: Persistent KAS-Runner connections replace HTTP polling
 - **Spillover Algorithm**: Higher priority runners get first choice within capability groups
 - **Admission Control**: gRPC-based access restrictions and resource quotas
 - **Direct Log Streaming**: Job logs stream directly to GitLab, not through KAS proxy
 
 #### gRPC Protocol
+
 - Bidirectional streaming service between runners and KAS
 - Runner messages: registration, job requests, status updates, capacity metrics
 - KAS messages: job assignments, wait responses for spillover control, autoscaling signals
 - Uses runner credentials plus machine_id for individual runner tracking
 
 #### Routing Algorithm
+
 - Priority configuration per capability fingerprint stored in GitLab
 - KAS retrieves configuration through configuration streaming from GitLab
 - Concurrency limits continue to be configured in individual runner config.toml
 - Runner reports concurrency saturation to KAS through bidirectional stream
 
 **Spillover Logic**:
+
 - Group runners by capability fingerprint
 - Within each group, apply priority ordering
 - Let job requests through to GitLab based on runner priority
 - Lower priority runners are not proxied until higher priority runners reach capacity
 
 #### Admission Control
+
 - Multiple Controllers: Support multiple admission controllers configured in GitLab for each instance, group and project
 - gRPC Streaming: Controllers establish bidirectional gRPC streaming connections to KAS
 - Sequential Processing: Jobs make their way through relevant controllers from instance, to group, to project. All must pass
@@ -128,10 +139,12 @@ Job routing decisions can consider network topology when assigning jobs to runne
 - Timeout Handling: Jobs time out and fail if no controllers are available or responsive
 
 #### GitLab API Enhancement
+
 - Add capability fingerprint to runner check endpoint response
 - Enables priority configuration per capability fingerprint
 
 #### Redis State Management
+
 - Priority-based runner tracking per capability fingerprint
 - Individual runner capacity tracking per runner token and machine_id
 - Current job counts and concurrent limits per runner
@@ -141,18 +154,22 @@ Job routing decisions can consider network topology when assigning jobs to runne
 **Goal**: Enable queue depth autoscaling coordination across multiple KAS instances without taking over job orchestration yet
 
 #### GitLab API Enhancement
+
 - Extend GraphQL jobs resolver with capability fingerprinting
 - Add stable hash of job-runner compatibility factors for autoscaling coordination
 - Enables efficient grouping of runners by capabilities
 
 #### Redis Coordination Schema
+
 - Distributed runner tracking per capability fingerprint
 - Job tracking with Redis sets for deduplication across KAS instances
 - TTL strategy: longer for runners (config changes infrequently), shorter for jobs (queue changes frequently)
 
 #### Autoscaling Algorithm
+
 **Per capability fingerprint calculation:**
-```
+
+```pseudocode
 for each capability_fingerprint:
     total_runners = count_runners(fingerprint)
     total_jobs = count_jobs(fingerprint)
@@ -166,6 +183,7 @@ for each capability_fingerprint:
 ```
 
 #### Scalability Properties
+
 - **Write Complexity**: O(J×R) per KAS instance
 - **Read Complexity**: O(F) where F = unique capability fingerprints
 - **Memory Usage**: O(F×(R+J)) with automatic deduplication via Redis sets
@@ -175,18 +193,21 @@ for each capability_fingerprint:
 **Goal**: KAS owns complete job lifecycle with GitLab pushing all actionable jobs
 
 #### New Job States
-```
+
+```text
 pending → routing → admitted → assigned → running → completed/failed
                  ↘ rejected
 ```
 
 #### Job Push Protocol
+
 - GitLab pushes all actionable jobs to KAS via gRPC
 - Pushed jobs include the capability fingerprint
 - KAS reports job state changes back to GitLab
 - Bidirectional job lifecycle management
 
 #### Complete Job Selection Engine
+
 Based on GitLab's `Ci::Queue::BuildQueueService`, implements:
 
 1. Tag Matching: Exact match between job and runner tags
@@ -197,6 +218,7 @@ Based on GitLab's `Ci::Queue::BuildQueueService`, implements:
 6. Advanced Features: Cost optimization, performance history, affinity rules
 
 #### Distributed Job Management
+
 - Job deduplication across KAS instances
 - Priority queue for admitted jobs
 - Runner assignment tracking
@@ -210,13 +232,16 @@ KAS evolves GitLab CI from polling-based to intelligent job routing across three
 ## References
 
 **Key GitLab Issues:**
+
 - [GitLab Runner Admissions Controller (MVC) - Issue #378322](https://gitlab.com/gitlab-org/gitlab/-/issues/378322)
 - [Runner Priority - Issue #14976](https://gitlab.com/gitlab-org/gitlab/-/issues/14976)
 - [Runner Load Balance - Issue #15963](https://gitlab.com/gitlab-org/gitlab/-/issues/15963)
 
 **Architecture Blueprints:**
+
 - [Reverse gRPC Tunnel for Workspaces and CI](https://docs.gitlab.com/ee/architecture/blueprints/reverse-grpc-tunnel-workspaces-and-ci/)
 - [Runner Admission Controller Blueprint](https://docs.gitlab.com/ee/architecture/blueprints/runner_admission_controller/)
 
 **Step-Runner Integration:**
+
 - [Step-Runner Debug API and Demo - MR !168](https://gitlab.com/gitlab-org/step-runner/-/merge_requests/168)
