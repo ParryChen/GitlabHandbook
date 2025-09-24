@@ -239,8 +239,8 @@ KAS evolves GitLab CI from polling-based to intelligent job routing across three
 
 **Architecture Blueprints:**
 
-- [Reverse gRPC Tunnel for Workspaces and CI](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/reverse-grpc-tunnel-workspaces-and-ci/)
-- [Runner Admission Controller Blueprint](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/runner_admission_controller/)
+- [Reverse gRPC Tunnel for Workspaces and CI](../reverse-grpc-tunnel-workspaces-and-ci/)
+- [Runner Admission Controller Blueprint](../runner_admission_controller/)
 
 **Step-Runner Integration:**
 
