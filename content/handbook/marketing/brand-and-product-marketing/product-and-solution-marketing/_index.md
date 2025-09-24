@@ -91,11 +91,13 @@ All Product and Solution Marketing work is aligned to the overall Marketing OKRs
 
 - @ozerdo - VP, Product Marketing
 - @jhurwitz - Senior Manager, Product Marketing
-- @anair - Product Marketing Manager
+- 
 - @jkempton - Senior Product Marketing Manager, Competitive Intelligence
+- @ashhers - Principal Product Marketing Manager, Platform
 - @sladha - Principal Product Marketing Manager, Security
 - @rcarter3 - Principal Product Marketing Manager, AI
-- @thelle - Senior Product Marketing Manager, AI
+- @thelle - Senior Product Marketing Manager, CI/CD
+- @anair - Product Marketing Manager, Dedicated and Plan
 - @aholland - Senior Product Marketing Manager, Financial Services
 - @lburrows - Senior Product Marketing Manager, Public Sector 
 - @mdelaney - Senior Product Marketing Manager, Embedded Systems/Automotove/Aerospace
