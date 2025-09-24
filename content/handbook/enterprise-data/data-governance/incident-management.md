@@ -53,33 +53,6 @@ Incidents may manifest through:
 * Whether there is immediate action required
 * Whether there is potential for permanent data loss or corruption if not addressed immediately
 
-#### For Data Team
-
-For data systems, service degradation or outages manifest as:
-
-* Data unavailability or inaccessibility
-* Data inaccuracy or corruption
-* Data freshness violations (stale/outdated data)
-* Unauthorized data exposure or leakage
-
-Based on the above, the following events typically qualify as incidents:
-
-* Infrastructure outages: Snowflake, Tableau, or other critical platform unavailability
-* Source system failures: External data feeds stopped or corrupted
-* Access issues: Users unable to reach essential data or systems
-
-Not all technical failures constitute incidents. The key criteria is: 1. whether there is immediate impact on downstream models, business operations or data consumers; 2. whether there is an SLO breach per SLOs standards defined [here](/handbook/enterprise-data/platform/#data-sources); 3. whether immediate action is needed to resolve the incident.
-
-#### For Analytics Instrumentation Team
-
-An incident is any deviation from standard processes that significantly disrupts metric reporting and requires immediate action to resolve. The following situations warrant incident creation:
-
-* **Monte Carlo Alerts**: Any SEV-1 alert posted to #g_analytics_instrumentation_alerts that is not already associated with an existing incident
-* **Event Collection Disruptions**: Any interruption to data collection on the main Snowplow event collection infrastructure
-* **Data Loss or Delays**: Any suspected loss or delay of analytics data that affects metrics with a `performance_indicator_type` and originates within the Analytics Instrumentation domain.
-* **Schema compatibility issues**: Upstream schema changes that break downstream processes and datasets
-* **Instrumentation logic failures**: Errors in data capture logic resulting in data loss, such as: data not updating within expected timeframes, sudden drops in record counts, unexpected duplicate records
-
 ### 2. Incident Severity
 
 Incident severity is determined by evaluating three key dimensions: 
@@ -88,30 +61,14 @@ Incident severity is determined by evaluating three key dimensions:
 * Data criticality and impact
 * Downstream dependencies
 
+Based on the factors above, we formulate the severity levels below:
+
+* Sev1: Production data pipelines failed, customer-facing teams blocked, critical business decisions cannot be made, data breach/exposure, impending or actual data loss affecting multiple systems/metrics, or moderate to severe degradation in business-critical metrics.
+* Sev2: Significant workflow disruption requiring manual workarounds, data pipeline delays impacting downstream consumers, potential security vulnerability/compliance issues, or partial system/service degradation.
+* Sev3: Inconvenience but work continues with minimal impact, non-critical data pipeline delays, internal-only data inappropriately accessed, performance degradation in development/staging environments, or minor data quality issues with known workarounds.
+* Sev4: Nice-to-have features/improvements missing, cosmetic issues, documentation updates needed, or technical debt items with no immediate operational impact.
+
 When in doubt between two severity levels, choose the higher one initially. Severity can be downgraded or re-classified as more information becomes available and understanding improves.
-
-#### For Data Team
-
-Below is a comprehensive severity decision matrix for our data team, based on [Data Source Tier](/handbook/enterprise-data/platform/#data-sources), business impact and if downstream jobs are impacted.
-
-| Severity Level | Data Source Tier | Business Impact | Downstream Jobs Impacted |
-| :-- | :-- | :-- | :-- |
-| Sev1 | Tier 1 | any | any |
-| Sev2 | Tier 2 | department operations blocked | any |
-| Sev2 | Tier 2 | Individual workflows affected | yes |
-| Sev3 | Tier 2 | Individual workflows affected | no |
-| Sev3 | Tier 3 | department operations blocked | any |
-| Sev3 | Tier 3 | Individual workflows affected | yes |
-| Sev4 | Tier 3 | Individual workflows affected | no |
-
-#### For Analytics Instrumentation Team
-
-We decide on the severity level from business impact, availability and security perspectives.
-
-* Sev1: Customer-facing teams blocked, critical decisions can't be made, or data breach/exposure, or impending loss of data for many metrics or moderate to severe loss in business critical metrics that have a performance_indicator_type value.
-* Sev2: Significant workflow disruption with workarounds, or potential security vulnerability/compliance issues
-* Sev3: Inconvenience but work continues, or internal-only data inappropriately accessed
-* Sev4: Nice-to-have missing with no real impact.
 
 ### 3. Incident Creation
 
@@ -125,48 +82,11 @@ Once you decide to create an incident, you can follow the following steps:
 
 Incident VS Issue: Use `/type incident` to convert issues to incidents when escalation is needed.
 
-#### For Data Team
-
-When determining whether to log an incident or escalate an issue to incident status, consider the following factors and use your best judgement:
-
-* whether there is immediate impact on downstream models, business operations or data consumers; 
-* whether there is an SLO breach per SLOs standards defined [here](/handbook/enterprise-data/platform/#data-sources); 
-* whether immediate action is needed to resolve the incident.
-
-The following common scenarios provide you practical examples to guide your decision-making:
-
-Scenario 1:
-
-* dbt model/test failures
-* Snowflake failures
-* permission related failures
-
-When the above failures happen, create an incident using the “Incident Report” template (optionally) directly in the Data Team Project. You should detail the relevant information with appropriate timestamps, and appropriate `Sev` label, tag and assign people on the Data Team and any other teams that need to be informed
-
-Scenario 2:
-
-For pipeline failure or airflow DAG failures from the [Data-Server Rebuild Ansible project](https://gitlab.com/gitlab-com/gl-infra/data-server-rebuild-ansible), after re-trigger the failed pipeline and rebuild the database:
-
-* If the database does come up and there is no SLO breach, log all your steps in an Issue and close accordingly.
-* If the database does not come back up, then create an incident following this [runbook instructions](https://gitlab.com/gitlab-data/runbooks/-/blob/main/Gitlab_dotcom/Gitlab_DB_recreation_failure.md?ref_type=heads#step-3)
-
-All Data Team Incidents can be reviewed in [Incident Overview page](https://gitlab.com/gitlab-data/analytics/-/incidents) within the main project.
-
 **Tooling**:
 
 Depending on the types of incidents:
 
 * If you have to collaborate with SREs on-call (i.e. in case of Postgres pipeline issues), then use [incident.io](https://incident.io/) to log and track incidents. However, there should always be a corresponding Incident within GitLab in our Analytics project (created by data team members).
 * For all other types of incidents, create a brand new issue or incident on GitLab [here](https://gitlab.com/gitlab-data/analytics/-/issues/new?type=ISSUE) with `incident` label. You can use `/type incident` to convert the issue to incident.
-
-#### For Analytics Instrumentation Team
-
-* Create an incident and fill all necessary information using the [Analytics Instrumentation Incident Template](https://gitlab.com/gitlab-org/gitlab/-/issues/new?issuable_template=Analytics%20Instrumentation%20Incident).
-* Add appropriate `Sev` label 
-* Add `incident` label
-* Assign the Incident to [Analytics Instrumentation Group PM and EM](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/#team-members).
-* Post in the #g_analyze_analytics_instrumentation slack channel and tag Analytics Instrumentation Group PM and EM.
-* Notify these slack channels #analytics-section, #data-rd-analytics, #data with link to the incident.
-* Depending on your own experience either take on the role of resolution DRI, or actively tag EM and engineers in slack to find DRI for incident.
 
 Note: For cases when there is minimal impact on data and manual steps or correction is needed, please raise a bug rather than an incident.
