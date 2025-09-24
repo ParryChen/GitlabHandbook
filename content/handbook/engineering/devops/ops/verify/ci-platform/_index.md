@@ -12,7 +12,7 @@ Our team is responsible for the following categories:
 ## Mission
 
 - Ensure that GitLab Continuous Integration is scalable, performant and reliable, by improving the resiliency of our product, as well as future proofing the CI platform as we grow.
-- Support database and infrastructure initiatives that our CI Platform requires to remain operation. [Operational aspects outlined in our technical roadmap](https://handbook.gitlab.com/handbook/engineering/devops/ops/verify/#fy25-to-fy26).
+- Support database and infrastructure initiatives that our CI Platform requires to remain operation. [Operational aspects outlined in our technical roadmap](/handbook/engineering/devops/ops/verify/#fy25-to-fy26).
 
 ## Team Members
 
@@ -49,9 +49,9 @@ Team member responsibilities:
 
 Non-roadmap items that may be planned include:
 
-- Security issues (to meet SLAs)
-- Customer bugs and requests for help (RFH)
-- Minor reliability/performance fixes
+  - Security issues (to meet SLAs)
+  - Customer bugs and requests for help (RFH)
+  - Minor reliability/performance fixes
 
 Instrumentation is a key requirement for all features to measure impact and effectiveness. This helps us validate adoption and make data-driven decisions.
 
@@ -123,14 +123,14 @@ The async update comment should include:
 
 #### Duo Agentic Chat Prompts
 
-We use Duo's Agentic chat capabilities to help the team manage continous tasks that improve our efficiency.
+We use Duo's Agentic chat capabilities to help the team manage continuous tasks that improve our efficiency.
 This list contains prompts we use in our day-to-day activities.
 
 1. Help me triage this bug to apply severity and priority labels. Verify that this report belongs to "~group::ci platform".
 
 #### Every other day
 
-We use [geekbot](https://geekbot.com/) integrated with Slack for our every-other-day async standup to make our current work and upcoming work more visible.
+We use [Geekbot](https://geekbot.com/) integrated with Slack for our every-other-day async standup to make our current work and upcoming work more visible.
 
 #### Weekly
 
