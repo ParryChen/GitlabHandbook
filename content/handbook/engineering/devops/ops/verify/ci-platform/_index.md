@@ -12,7 +12,7 @@ Our team is responsible for the following categories:
 ## Mission
 
 - Ensure that GitLab Continuous Integration is scalable, performant and reliable, by improving the resiliency of our product, as well as future proofing the CI platform as we grow.
-- Support database and infrastructure initiatives that our CI Platform requires to remain operational.
+- Support database and infrastructure initiatives that our CI Platform requires to remain operation. [Operational aspects outlined in our technical roadmap](https://handbook.gitlab.com/handbook/engineering/devops/ops/verify/#fy25-to-fy26).
 
 ## Team Members
 
