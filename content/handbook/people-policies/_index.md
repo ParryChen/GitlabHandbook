@@ -50,9 +50,15 @@ This policy applies to all current team members and candidates for open roles. I
 
 Please report any relationship with a significant other or family member to your People Business Partner, if you find yourself in a reporting relationship with the significant other or family member. Furthermore, if two team members who are in a reporting relationship become significant others or family members in the course of their employment, they should also report the relationship to the People Business Partner. Transfers, promotions, and future work assignments will be made in accordance with all applicable anti-discrimination laws and policies.
 
-## Individuals with Disabilities Policy
+## Global Accessibility and Accommodations Policy
 
-GitLab (“The Company”) complies with all applicable laws, which make it unlawful to discriminate in employment against a qualified individual with a disability. The Company prohibits discrimination against team members and applicants with disabilities in all aspects of employment. Our company’s commitment to this policy includes making reasonable accommodations to otherwise qualified persons with disabilities to enable them to perform the essential functions of their jobs, unless doing so would pose an undue hardship on our business, would pose a direct threat of substantial harm to the team member or others or is otherwise not required by applicable law. GitLab's approach to disability inclusion encompasses both individual accommodations and an ongoing commitment to supporting and improving accessibility.
+###Global Accessibility Definition
+
+Accessibility refers to the design of environments, systems, products, and services so that they can be used by all people — regardless of disability or difference — without the need for adaptation.
+
+**Standard Equipment and Accommodations Framework**
+
+**Standard Equipment:** Available to all team members. This includes ergonomic equipment, adjustable desks, and a standard home office setup accessed through regular processes and budgets. Individualized workplace modifications beyond standard equipment offerings may be provided as a reasonable accommodation/adjustment (see definition below) in accordance with applicable law.
 
 ### Global Reasonable Accommodation/Adjustment Definition
 
@@ -75,18 +81,6 @@ An accommodation request would create an undue hardship (or disproportionate bur
 - Create legal challenges that are extremely difficult to manage across multiple countries and jurisdictions
 
 This assessment is made through a partnership between the team member, their manager, People Business Partners, Team Member Relations, and Legal, considering the specific essential functions of the role and departmental context.
-
-### Global Accessibility Definition
-
-Accessibility refers to the design of environments, systems, products, and services so that they can be used by all people — regardless of disability or difference — without the need for adaptation.
-
-**Standard Equipment and Accommodations Framework**
-
-GitLab provides two pathways for workplace support: 
-
-**Standard Equipment:** Available to all team members. This includes ergonomic equipment, adjustable desks, and a standard home office setup accessed through regular processes and budgets.
-
-**Reasonable Accommodations:** Individualized workplace modifications beyond standard equipment offerings in accordance with applicable law.
 
 ### Team Members Requesting Accommodations
 
