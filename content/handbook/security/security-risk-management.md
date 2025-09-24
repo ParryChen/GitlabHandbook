@@ -33,11 +33,21 @@ Coverage includes identified risk sources:
 
 ## Roles and Responsibilities
 
-|Role | Responsibility|
-|--|--|
-| Risk Manager| Responsible for being the DRI through the issue's lifecycle including verifying and fine tuning recommended remediation plans in order to meet requirements.|
-| Remediation Owner| Validates issue, confirms assignee, due date, finalizes remediation plan and conducts remediation activity based on defined remediation SLAs.|
-| Managers to executive leadership| Responsible for escalation as necessary and resource allocation for remediation activity.|
+| Role            | Responsibility                                                        |
+|-----------------|-----------------------------------------------------------------------|
+| Risk Identifier | DRI for identifying the risk and for providing recommendation and for escalating as necessary |
+| Business Risk Manager | DRI for validating the risk is valid and identifies a remediation owner <br><br> If no remediation path is available, the business risk manager must follow the formal risk acceptance process and document the decision. |
+| Remediation Owner| DRI of risk management lifecycle including confirming assignees, due dates and fine tuning remediation plans in order to meet requirements identified in recommendation. |
+| Security Risk Manager | DRI for validating the risk is valid and identifies a remediation owner the remediation plan addresses the recommendation |
+
+### Approval Authority Matrix
+
+| Risk Priority | Business Risk Manager Approval | Security Risk Manager Approval |
+|---------------|--------------------------------|--------------------------------|
+| **Low (Priority 4)** | Manager level | Manager level (from originating security team) |
+| **Medium (Priority 3)** | Director level | Director level (from originating security team) |
+| **High (Priority 2)** | VP level | VP level (from originating security team) |
+| **Critical (Priority 1)** | VP level | VP level (from originating security team) |
 
 ## Procedure
 
@@ -48,7 +58,7 @@ graph TD;
     A[Security Risk Identification] --> B[Risk Rating]
     B --> C[Recommendation]
     C --> D[Business Acknowledgment]
-    D --> E[Action Plan]
+    D --> E[Remediation Plan]
     E --> F[Security Acknowledgment]
     F --> G[Monitoring]
     G --> H[Remediation/Closure]
