@@ -86,7 +86,7 @@ GitLab offers resources related to [Financial Wellness](/handbook/total-rewards/
 
 ## Paid Time Off
 
-GitLab has a "Flexible PTO policy" [time off policy](/handbook/people-group/paid-time-off/) applicable to vacations up to 25 consecutive calendar days off.
+GitLab has a "Flexible PTO policy" [time off policy](/handbook/people-group/time-off-and-absence/time-off-types/) applicable to vacations up to 25 consecutive calendar days off.
 
 ## Growth and Development Fund
 
@@ -251,7 +251,7 @@ You don't have to take your Parental Leave in one continuous period, we encourag
 
 ### Taking PTO After Taking Parental Leave
 
-If you need to take more time off after Parental Leave, you may utilize GitLab's [Paid Time Off policy](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) with manager coordination. This time off should be discussed with your Manager following the same reporting guidelines outlined in the PTO policy (double the amount of notice as the amount requested), but if business critical deadlines will be missed your Manager may ask you to change the dates.
+If you need to take more time off after Parental Leave, you may utilize GitLab's [Paid Time Off policy](/handbook/people-group/time-off-and-absence/time-off-types/) with manager coordination. This time off should be discussed with your Manager following the same reporting guidelines outlined in the PTO policy (double the amount of notice as the amount requested), but if business critical deadlines will be missed your Manager may ask you to change the dates.
 
 Please submit the dates of your PTO in Workday by selecting `Paid Time Off`.
 
