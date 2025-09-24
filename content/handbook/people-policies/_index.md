@@ -52,7 +52,7 @@ Please report any relationship with a significant other or family member to your
 
 ## Global Accessibility and Accommodations Policy
 
-###Global Accessibility Definition
+### Global Accessibility Definition
 
 Accessibility refers to the design of environments, systems, products, and services so that they can be used by all people — regardless of disability or difference — without the need for adaptation.
 
