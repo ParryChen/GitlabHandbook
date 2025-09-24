@@ -66,7 +66,7 @@ These accommodations are implemented unless they would:
 
 _Note: Specific legal standards for reasonableness vary by country. Please consult with your Team Member Relations Partner for any country-specific queries._
 
-**Global Undue Hardship Definition
+**Global Undue Hardship Definition**
 
 An accommodation request would create an undue hardship (or disproportionate burden) if it would:
 
@@ -80,11 +80,21 @@ This assessment is made through a partnership between the team member, their man
 
 Accessibility refers to the design of environments, systems, products, and services so that they can be used by all people — regardless of disability or difference — without the need for adaptation.
 
+**Standard Equipment and Accommodations Framework**
+
+GitLab provides two pathways for workplace support: 
+
+**Standard Equipment:** Available to all team members. This includes ergonomic equipment, adjustable desks, and a standard home office setup accessed through regular processes and budgets.
+
+**Reasonable Accommodations:** Individualized workplace modifications beyond standard equipment offerings in accordance with applicable law.
+
 ### Team Members Requesting Accommodations
 
 Please submit your request for an accommodation by submitting a ticket in HelpLab. Your answers will be viewed only by the Team Member Relations Team (TMR), and only the requested accommodation(s) will be shared with your Manager/PBP as needed.
 
 Team Members are under no obligation to provide GitLab with a diagnosis, but you may be asked questions related to how your condition impacts your ability to perform the essential functions of your job, in accordance with applicable law. The TMR will provide you with any necessary paperwork, and assist you with your request.
+
+**Equipment Procurement:** Any specialized equipment or technology beyond GitLab's standard offerings requires pre-approval before purchase. Equipment purchased without prior approval may not be reimbursed.  All requests can be submitted by opening an Accommodations ticket via HelpLab. 
 
 - [U.S. Specific Policy](/handbook/people-policies/inc-usa/)
 
