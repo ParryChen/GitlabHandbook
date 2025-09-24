@@ -22,32 +22,81 @@ These controls apply to information and information processing systems at the ap
 
 ## Policy
 
-### Access requests and reviews
+1. Each system, whether owned and operated by the organization or externally maintained by a vendor, will have a system owner, designated by <TODO ROLE>, who will specify authorized users of the system, approve requests for access by users and other systems, and remove users when access is no longer needed. The system owner will designate themselves or a team to perform account management functions. The use of automated account management and role-based access control is strongly encouraged whenever practicable. All actions that grant, remove, enable, or disable permissions will be logged. (AC-2, AC-2.1, AC-2.4, AC-3, AC-14)
+2. Access to systems will not be granted before the <TODO ONBOARDING> have been completed. (AC-2)
+3. System owners and account managers will be notified in advance of planned employee transfer or termination events, and as soon as possible in the case of unplanned events. Upon such events, they will revoke all no-longer-necessary access within five business days In the case of an involuntary termination, the organization will revoke access to all systems within a maximum of eight business hours, and in any case as soon as practicable. As part of access termination, the organization will take possession of any organization-owned equipment, including authenticator hardware, in the possession of the employee or contractor, and disable, if possible, or delete the employee or contractor’s accounts on all systems. (AC-2)
+4. System owners and/or account managers will, not less frequently than once per quarter, review all users with access to their system and determine if access is still required and has been used within the last six months; if it is not, they will remove access and require a new access request to be completed before access will be restored. (AC-2, AC-2.1)
+5. Superuser access requests, if granted, will not be granted to a user’s day-to-day use account; instead, users must use a separate account with a distinctive name to utilize superuser permissions, and must not use this account for other purposes. Access to superuser privileges will be restricted to personnel requiring such access as part of their role. (AC-2.7)
+6. Users will use individually-assigned credentials to communicate with any system that can be configured not to allow shared credentials. Where shared credentials are unavoidable, whenever any employee with access to a shared credential no longer needs that access (e.g., through leaving the organization), the system owner or their designee will rotate the credential. If this is not possible, there must be an approved security exemption for the credential explaining why it cannot be rotated, reviewed not less than annually. (AC-2, IA-2)
+7. Multifactor authentication (MFA), such as a FIDO2 token (in software or hardware) or a PKCS#11 card (e.g., a PIV credential), will be required for user access to any system that can be configured to support it. OATH TOTP tokens, or other epoch-based replayable MFA credentials, are acceptable only where non-replayable credentials cannot be used. (IA-2, IA-2.1, IA-2.2, IA-2.8, IA-2.12)
+8. System owners will be responsible for considering requests to connect systems or transfer information between systems, and will approve or deny such requests (in conjunction with <TODO ROLE TPRM, Assurance, Risk>) before systems are connected. <TODO Link TPRM process> Unapproved connections are prohibited, and are subject to termination without notice. Removable media may not be used without an approved security exception, to be reviewed annually. (AC-4, AC-20, AC-20.5) 
+9. Mobile devices (laptops, phones, tablets) that are connected to organization systems, or used to process organization data, including email, must be configured for full-disk encryption that requires a password to be entered upon system startup, at a minimum. Devices for which this is not possible must be individually approved for connection to organization systems by <TODO ROLE>. Phones and tablets which are “jailbroken” (the core security measures have been removed) may not be connected to organization systems or used to process organization data at any time. (AC-19, AC-19.5)
+10. Users will lock their screen or log out whenever they expect to be inactive for more than 15 minutes. Endpoints with human users will automatically lock their screens after no more than 15 minutes of inactivity. Remote sessions will terminate after no more than 12 hours of inactivity. (AC-2.5, AC-11, AC-12)
+11. Logs will be monitored for unusual activities or patterns from allowed users. If unusual activities are detected and determined to be of high risk, the associated accounts will be disabled within one hour. (AC-2.12, AC-2.13)
+12. When granting access to systems, system owners and account managers will employ the principles of least privilege and separation of duties to ensure that a single person cannot gain excessive permissions or subvert organizational controls. (AC-5, AC-6)
+13. Remote superuser access to systems will be appropriately encrypted (<TODO link cryptographic policy>), and use auditable access mechanisms, following the <TODO link Justin's new standard>. (AC-17, AC-17.1, AC-17.2, AC-17.3, AC-17.4)
 
-Access requests are opened for all new or changing access. (AC-2)
+### FedRAMP
 
-Access requests are approved prior to making access changes. (AC-2)
+In a FedRAMP environment, we make the following changes to the above policy statement
 
-Access requests and reviews are documented. (AC-2, AC-6(7))
+* AC-2: 24 hours for access no longer required, 8 hours for transfers or changes of need-to-know, 2h for termination.
+* AC-11: Logout, not screen lock, required in FedRAMP.
+* AC-12 FedRAMP uses 15 minutes inactivity for remote session termination.
+* AC-7, AC-8, AC-18 (+ 18.1, 18.3), AC-21, AC-22 are added.
+* IA-2.6: MFA must use a separate hardware device with FIPS certification
+* IA-2.8: Ban OATH TOTP or other replayable MFA
 
-An exception process exists for access requests.
-
-### Access revocation
-
-Access is deprovisioned upon cessation of employment. (AC-2(3))
-
-### Job transfers
-
-Access is deprovisioned or provisioned upon job transfer, as appropriate for the transfer. (AC-2, AC-2(3))
-
-### Access reviews
-
-Access reviews are performed to confirm existing access. (AC-6(7))
-
-### Access Management Standard
+## Access Management Standard
 
 For further details on GitLab's access management processes, please review the [Access Management Standard](https://internal.gitlab.com/handbook/security/access-management-standard/) in the Internal Handbook.
 
 ## Exceptions
 
 Exceptions to this policy will be tracked as per the [Security and Technology Policy Exception Management Process](/handbook/security/security-and-technology-policy-exception/).
+
+## NIST 800-53r5 Controls in Scope
+
+* AC-2 + 1, 3, 4, 5, 7, 12, 13
+* AC-3
+* AC-4
+* AC-5
+* AC-6
+* AC-11
+* AC-12
+* AC-14
+* AC-17 + 1, 2, 3, 4
+* AC-19 + 5
+* AC-20 + 2
+* IA-2 + 1, 2, 5, 6, 8, 12
+* IA-3
+* IA-4 + 4
+* IA-5 + 1, 2, 6, 7
+* IA-6
+* IA-7
+* IA-8 + 1, 2, 4
+* IA-11
+* IA-12 + 2, 3, 5
+
+### Additionally for FedRAMP
+
+AC-7
+AC-8
+AC-18 + 1, 3
+AC-21
+AC-22
+
+## Revision History
+
+<!-- markdownlint-disable MD055 MD056 MD058 MD046 -->
+
+| Date | Author | Notes |
+| --- | --- | --- |
+{{ with .GitInfo }}
+  {{ range .Ancestors }} 
+    | {{ .CommitDate.Format "2006-01-02" }} | {{ .AuthorName }} | {{ .Subject }} |
+  {{ end }}
+{{ end }}
+| --- | --- | --- |
+
+<!-- markdownlint-enable MD055 MD056 MD058 MD046 -->
