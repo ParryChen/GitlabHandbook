@@ -7,7 +7,7 @@
   {{ with .Page.GitInfo }}
     {{ range .Ancestors }} 
       <tr>
-        <td>{{ .CommitDate.Format "2006-01-02" }}</td>
+        <td><a href="https://gitlab.com/gitlab-com/content-sites/handbook/-/commit/{{- .Hash -}}">{{ .CommitDate.Format "2006-01-02" }}</a></td>
         <td>{{ .AuthorName }}</td>
         <td>{{ .Subject }}</td>
       </tr>
