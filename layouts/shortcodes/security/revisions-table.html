@@ -1,0 +1,16 @@
+<table>
+  <tr>
+    <th>Date</th>
+    <th>Author</th>
+    <th>Notes</th>
+  </tr>
+  {{ with .GitInfo }}
+    {{ range .Ancestors }} 
+      <tr>
+        <td>{{ .CommitDate.Format "2006-01-02" }}</td>
+        <td>{{ .AuthorName }}</td>
+        <td>{{ .Subject }}</td>
+      </tr>
+    {{ end }}
+  {{ end }}
+</table>

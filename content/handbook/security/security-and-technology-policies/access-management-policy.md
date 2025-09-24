@@ -29,6 +29,12 @@ These controls apply to information and information processing systems at the ap
 5. Superuser access requests, if granted, will not be granted to a user’s day-to-day use account; instead, users must use a separate account with a distinctive name to utilize superuser permissions, and must not use this account for other purposes. Access to superuser privileges will be restricted to personnel requiring such access as part of their role. (AC-2.7)
 6. Users will use individually-assigned credentials to communicate with any system that can be configured not to allow shared credentials. Where shared credentials are unavoidable, whenever any employee with access to a shared credential no longer needs that access (e.g., through leaving the organization), the system owner or their designee will rotate the credential. If this is not possible, there must be an approved security exemption for the credential explaining why it cannot be rotated, reviewed not less than annually. (AC-2, IA-2)
 7. Multifactor authentication (MFA), such as a FIDO2 token (in software or hardware) or a PKCS#11 card (e.g., a PIV credential), will be required for user access to any system that can be configured to support it. OATH TOTP tokens, or other epoch-based replayable MFA credentials, are acceptable only where non-replayable credentials cannot be used. (IA-2, IA-2.1, IA-2.2, IA-2.8, IA-2.12)
+8. Where it is technically feasible, systems should log and consider as many of the following pieces of data as possible when granting access:
+  1. Whether the authenticators (e.g., password, MFA, mTLS) match the user.
+  2. Whether the user is logging in from an expected network or geographic location.
+  3. Whether the user is logging in at an expected time.
+  4. Whether the user's endpoint has passed applicable security posture checks.
+  5. Whether the user's behavior is anomalous or high-risk in some way. (AC-2.12, AC-2.13, IA-3)
 8. System owners will be responsible for considering requests to connect systems or transfer information between systems, and will approve or deny such requests (in conjunction with <TODO ROLE TPRM, Assurance, Risk>) before systems are connected. <TODO Link TPRM process> Unapproved connections are prohibited, and are subject to termination without notice. Removable media may not be used without an approved security exception, to be reviewed annually. (AC-4, AC-20, AC-20.5) 
 9. Mobile devices (laptops, phones, tablets) that are connected to organization systems, or used to process organization data, including email, must be configured for full-disk encryption that requires a password to be entered upon system startup, at a minimum. Devices for which this is not possible must be individually approved for connection to organization systems by <TODO ROLE>. Phones and tablets which are “jailbroken” (the core security measures have been removed) may not be connected to organization systems or used to process organization data at any time. (AC-19, AC-19.5)
 10. Users will lock their screen or log out whenever they expect to be inactive for more than 15 minutes. Endpoints with human users will automatically lock their screens after no more than 15 minutes of inactivity. Remote sessions will terminate after no more than 12 hours of inactivity. (AC-2.5, AC-11, AC-12)
@@ -38,7 +44,7 @@ These controls apply to information and information processing systems at the ap
 
 ### FedRAMP
 
-In a FedRAMP environment, we make the following changes to the above policy statement
+In a FedRAMP environment, we make the following changes to the above policy statements:
 
 * AC-2: 24 hours for access no longer required, 8 hours for transfers or changes of need-to-know, 2h for termination.
 * AC-11: Logout, not screen lock, required in FedRAMP.
@@ -46,6 +52,7 @@ In a FedRAMP environment, we make the following changes to the above policy stat
 * AC-7, AC-8, AC-18 (+ 18.1, 18.3), AC-21, AC-22 are added.
 * IA-2.6: MFA must use a separate hardware device with FIPS certification
 * IA-2.8: Ban OATH TOTP or other replayable MFA
+
 
 ## Access Management Standard
 
@@ -80,23 +87,12 @@ Exceptions to this policy will be tracked as per the [Security and Technology Po
 
 ### Additionally for FedRAMP
 
-AC-7
-AC-8
-AC-18 + 1, 3
-AC-21
-AC-22
+* AC-7
+* AC-8
+* AC-18 + 1, 3
+* AC-21
+* AC-22
 
 ## Revision History
 
-<!-- markdownlint-disable MD055 MD056 MD058 MD046 -->
-
-| Date | Author | Notes |
-| --- | --- | --- |
-{{ with .GitInfo }}
-  {{ range .Ancestors }} 
-    | {{ .CommitDate.Format "2006-01-02" }} | {{ .AuthorName }} | {{ .Subject }} |
-  {{ end }}
-{{ end }}
-| --- | --- | --- |
-
-<!-- markdownlint-enable MD055 MD056 MD058 MD046 -->
+{{< security/revisions-table >}}
