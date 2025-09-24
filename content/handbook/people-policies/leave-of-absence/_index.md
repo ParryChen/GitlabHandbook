@@ -37,4 +37,4 @@ GitLab's paid Parental Leave is for any team member (regardless of gender) who b
 
 ### Military Leave
 
-GitLab is committed to protecting the rights of team members absent from work due to military leave. To learn more about this Policy, please refer to the [Miliary Leave](/handbook/people-group/time-off-and-absence/leave-types/#military-leave) section in our handbook.
+GitLab is committed to protecting the rights of team members absent from work due to military leave. To learn more about this Policy, please refer to the Miliary Leave section in our handbook.

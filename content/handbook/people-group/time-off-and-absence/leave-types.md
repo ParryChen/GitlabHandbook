@@ -1,11 +1,11 @@
 ---
 title: Leave Types
-description: On this page you will find GitLab's leave policies, including GitLab Parental Leave, Emergency Leave, Military Leave, Sick Leave, and Caregiving Sick Leave.
+description:
 ---
 
 ## GitLab Parental Leave
 
-*GitLab’s paid Parental Leave is available for any active team member (regardless of gender) who becomes a parent through childbirth or adoption while working at GitLab. The information in this section is specific to GitLab’s 16-week paid Parental Leave. Different countries or US states may provide team members with their own statutory Parental Leave benefits. Please review your [country/state](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits) Parental Leave benefits for more information on how to apply and tenure requirements (if applicable).*
+*GitLab’s paid Parental Leave is available for any active team member (regardless of gender) who becomes a parent through childbirth or adoption while working at GitLab. The information in this section is specific to GitLab’s 16-week paid Parental Leave. Different countries or US states may provide team members with their own statutory Parental Leave benefits. Please review your country/state Parental Leave benefits for more information on how to apply and tenure requirements (if applicable).*
 
 ### Eligibility, Entitlement and Planning Your Leave
 
@@ -18,22 +18,22 @@ GitLab provides 16 weeks of paid Parental Leave, which must be used prior to the
 - When calculating leave dates, GitLab uses a 1/7 formula (1 week = 7 days), meaning if you return on a Monday, your leave ends on Sunday.
 - If your Parental Leave falls within the 4 scheduled Family and Friends Days, your parental leave will be extended by 4 days.
 - ***FAQ: What happens with public holidays while I'm on Parental Leave?***
-  - [GitLab’s Public Holiday](/handbook/people-group/time-off-and-absence/time-off-types/#public-holiday) policy provides each team member with a public holiday balance to use flexibly to celebrate what’s important to them and must be used within that calendar year. Unused public holidays will not rollover to the next calendar year while on parental leave, unless statutorily required by law.
+  - GitLab’s Public Holiday policy provides each team member with a public holiday balance to use flexibly to celebrate what’s important to them and must be used within that calendar year. Unused public holidays will not rollover to the next calendar year while on parental leave, unless statutorily required by law.
 
 ### Supplement with Paid Time Off
 
 If you need additional time after your Parental Leave:
 
-- You may utilize [GitLab's Flexible Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto) policy with manager coordination. If business critical deadlines will be missed, your Manager may ask you to change the dates.
+- You may utilize GitLab's Flexible Paid Time Off policy with manager coordination. If business critical deadlines will be missed, your Manager may ask you to change the dates.
 - Discuss this with your manager following standard PTO guidelines (double the amount of notice as time requested).
 - Submit PTO dates in Workday by selecting "Paid Time Off" and notify the Absence Management team.
 
-You may not extend paid parental leave through the use of Paid [Caregiver Sick Time](/handbook/people-group/time-off-and-absence/time-off-types/#caregiver-sick-time), unless you have a family member with a serious health condition.
+You may not extend paid parental leave through the use of Paid Caregiver Sick Leave, unless you have a family member with a serious health condition.
 
 ### How to Initiate Your Leave
 
 1. **Share when comfortable**: You can share your news with your manager whenever you feel ready, but we recommend communicating 2-3 months before your leave starts for workload planning.
-1. **30-45 days prior to leave**: *remember to review your [location's reporting requirements](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits)!* Enter your Parental Leave into Workday by selecting the "GitLab Parental Leave" option under the Leaves dropdown menu.
+1. **30-45 days prior to leave**: *remember to review your location's reporting requirements!* Enter your Parental Leave into Workday by selecting the "GitLab Parental Leave" option under the Leaves dropdown menu.
 
 - This request will route to the Absence Management team who will gather information and next steps relevant to your location. You can expect to receive an email within 48 hours of your submission (please keep in mind that this may vary depending on your timezone).
 - **We understand that babies arrive on their own schedule!** If you need to change your leave dates, please contact the Absence Management team to make those edits, as team members cannot edit dates themselves once the request has been approved in Workday.
@@ -90,7 +90,7 @@ We realize that advance notice may not always be possible in these circumstances
 
 1. Notify Your Manager: Inform your manager about your need for emergency leave as soon as possible. You only need to share details you're comfortable discussing. You can also work directly with the Absence Management team if you prefer (email leaves@gitlab.com).
 
-- More information about [Communicating Unplanned Time Away found here](/handbook/people-group/time-off-and-absence/time-away-philosophy/#communicating-unplanned-time-away)!
+- More information about Communicating Unplanned Time Away found here!
 
 1. Document in Workday: Enter your emergency leave request through the Workday app or Slack integration:
 
@@ -139,11 +139,3 @@ When team members return from military service, they will be entitled to return 
 Team members should first review their own country’s Military Leave policies to ensure they are reporting their leave in accordance with any reporting requirements. Whenever possible team members need to provide at least 30 days advance notice by selecting Military Leave under the Leaves dropdown in Workday. GitLab reserves the right to request documentation related to the team member’s Military service. The Absence Management Team will contact you if documentation is needed.
 
 - For any questions about how to initiate a military leave or requests for reinstatement, please contact the Absence Management team by submitting a HelpLab ticket. For GitLab Inc or GitLab Federal team members, please additionally review the [Military Leave policy](/handbook/people-policies/leave-of-absence/us/#us-military-leave).
-
-## Sick Leave
-
-Sick absences that are 6 days or longer are considered a leave of absence. You can read more about this [here](/handbook/people-group/time-off-and-absence/time-off-types/#for-sick-absences-that-exceed-6-consecutive-days).
-
-## Caregiving Sick Leave
-
-Caregiver sick absences that are 6 days or longer are considered a leave of absence. You can read more about this [here](/handbook/people-group/time-off-and-absence/time-off-types/#for-caregiver-sick-absences-6-consecutive-days).
