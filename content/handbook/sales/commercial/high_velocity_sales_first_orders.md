@@ -125,8 +125,14 @@ Process Steps:
 Important Notes
 
 - Always forward the entire email thread to ensure Advocates receive full context
-- Do not reply to the customer before forwarding - let the system create and auto-assign the cacse first
+- Do not reply to the customer before forwarding - let the system create and auto-assign the case first
 - Manual intervention is only needed if the case cannot auto-assign (HVS Ops will intervene and assign the case)
+
+Potential Scenario
+
+**Email Attached to an Existing Case**: Please note that if the email thread is currently attached to an existing case in SFDC *(check the Chatter feed of the existing case to confirm)*, attaching the smallbusiness alias will not create a net new Case.
+
+- If this happens, navigate to the aforementioned Account/Opportunity/Contact record in SFDC and create the SMB Sales Case
 
 ## Tracking Cases you have created
 
