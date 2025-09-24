@@ -27,8 +27,8 @@ These controls apply to information and information processing systems at the ap
 3. System owners and account managers will be notified in advance of planned employee transfer or termination events, and as soon as possible in the case of unplanned events. Upon such events, they will revoke all no-longer-necessary access within five business days In the case of an involuntary termination, the organization will revoke access to all systems within a maximum of eight business hours, and in any case as soon as practicable. As part of access termination, the organization will take possession of any organization-owned equipment, including authenticator hardware, in the possession of the employee or contractor, and disable, if possible, or delete the employee or contractor’s accounts on all systems. (AC-2)
 4. System owners and/or account managers will, not less frequently than once per quarter, review all users with access to their system and determine if access is still required and has been used within the last six months; if it is not, they will remove access and require a new access request to be completed before access will be restored. (AC-2, AC-2.1)
 5. Superuser access requests, if granted, will not be granted to a user’s day-to-day use account; instead, users must use a separate account with a distinctive name to utilize superuser permissions, and must not use this account for other purposes. Access to superuser privileges will be restricted to personnel requiring such access as part of their role. (AC-2.7)
-6. Users will use individually-assigned credentials to communicate with any system that can be configured not to allow shared credentials. Where shared credentials are unavoidable, whenever any employee with access to a shared credential no longer needs that access (e.g., through leaving the organization), the system owner or their designee will rotate the credential. If this is not possible, there must be an approved security exemption for the credential explaining why it cannot be rotated, reviewed not less than annually. (AC-2)
-7. Multifactor authentication, such as a one-time password token or FIDO2 token (in software or hardware), will be required for user access to any system that can be configured to support it.
+6. Users will use individually-assigned credentials to communicate with any system that can be configured not to allow shared credentials. Where shared credentials are unavoidable, whenever any employee with access to a shared credential no longer needs that access (e.g., through leaving the organization), the system owner or their designee will rotate the credential. If this is not possible, there must be an approved security exemption for the credential explaining why it cannot be rotated, reviewed not less than annually. (AC-2, IA-2)
+7. Multifactor authentication (MFA), such as a FIDO2 token (in software or hardware) or a PKCS#11 card (e.g., a PIV credential), will be required for user access to any system that can be configured to support it. OATH TOTP tokens, or other epoch-based replayable MFA credentials, are acceptable only where non-replayable credentials cannot be used. (IA-2, IA-2.1, IA-2.2, IA-2.8, IA-2.12)
 8. System owners will be responsible for considering requests to connect systems or transfer information between systems, and will approve or deny such requests (in conjunction with <TODO ROLE TPRM, Assurance, Risk>) before systems are connected. <TODO Link TPRM process> Unapproved connections are prohibited, and are subject to termination without notice. Removable media may not be used without an approved security exception, to be reviewed annually. (AC-4, AC-20, AC-20.5) 
 9. Mobile devices (laptops, phones, tablets) that are connected to organization systems, or used to process organization data, including email, must be configured for full-disk encryption that requires a password to be entered upon system startup, at a minimum. Devices for which this is not possible must be individually approved for connection to organization systems by <TODO ROLE>. Phones and tablets which are “jailbroken” (the core security measures have been removed) may not be connected to organization systems or used to process organization data at any time. (AC-19, AC-19.5)
 10. Users will lock their screen or log out whenever they expect to be inactive for more than 15 minutes. Endpoints with human users will automatically lock their screens after no more than 15 minutes of inactivity. Remote sessions will terminate after no more than 12 hours of inactivity. (AC-2.5, AC-11, AC-12)
@@ -44,6 +44,8 @@ In a FedRAMP environment, we make the following changes to the above policy stat
 * AC-11: Logout, not screen lock, required in FedRAMP.
 * AC-12 FedRAMP uses 15 minutes inactivity for remote session termination.
 * AC-7, AC-8, AC-18 (+ 18.1, 18.3), AC-21, AC-22 are added.
+* IA-2.6: MFA must use a separate hardware device with FIPS certification
+* IA-2.8: Ban OATH TOTP or other replayable MFA
 
 ## Access Management Standard
 
@@ -53,20 +55,36 @@ For further details on GitLab's access management processes, please review the [
 
 Exceptions to this policy will be tracked as per the [Security and Technology Policy Exception Management Process](/handbook/security/security-and-technology-policy-exception/).
 
-
 ## NIST 800-53r5 Controls in Scope
-AC-2 + 1, 3, 4, 5, 7, 12, 13
-AC-3
-AC-4
-AC-5
-AC-6
-AC-11
-AC-12
-AC-14
-AC-17 + 1, 2, 3, 4
-AC-19 + 5
-AC-20 + 2
 
+* AC-2 + 1, 3, 4, 5, 7, 12, 13
+* AC-3
+* AC-4
+* AC-5
+* AC-6
+* AC-11
+* AC-12
+* AC-14
+* AC-17 + 1, 2, 3, 4
+* AC-19 + 5
+* AC-20 + 2
+* IA-2 + 1, 2, 5, 6, 8, 12
+* IA-3
+* IA-4 + 4
+* IA-5 + 1, 2, 6, 7
+* IA-6
+* IA-7
+* IA-8 + 1, 2, 4
+* IA-11
+* IA-12 + 2, 3, 5
+
+### Additionally for FedRAMP
+
+AC-7
+AC-8
+AC-18 + 1, 3
+AC-21
+AC-22
 
 ## Revision History
 
@@ -74,7 +92,7 @@ AC-20 + 2
 | --- | --- | --- |
 {{ with .GitInfo }}
   {{ range .Ancestors }} 
-    {{ .CommitDate.Format "2006-01-02" }} | {{ .AuthorName }} | {{ .Subject }}
+    | {{ .CommitDate.Format "2006-01-02" }} | {{ .AuthorName }} | {{ .Subject }} |
   {{ end }}
 {{ end }}
 | --- | --- | --- |
