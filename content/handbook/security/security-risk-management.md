@@ -38,7 +38,7 @@ Coverage includes identified risk sources:
 | Risk Identifier | DRI for identifying the risk and for providing recommendation and for escalating as necessary |
 | Business Risk Manager | DRI for validating the risk is valid and identifies a remediation owner <br><br> If no remediation path is available, the business risk manager must follow the formal risk acceptance process and document the decision. |
 | Remediation Owner| DRI of risk management lifecycle including confirming assignees, due dates and fine tuning remediation plans in order to meet requirements identified in recommendation. |
-| Security Risk Manager | DRI for validating the risk is valid and identifies a remediation owner the remediation plan addresses the recommendation |
+| Security Risk Manager | DRI for validating the remediation plan addresses the recommendation |
 
 ### Approval Authority Matrix
 
