@@ -88,6 +88,8 @@ AC-22
 
 ## Revision History
 
+<!-- markdownlint-disable MD055 MD056 MD058 MD046 -->
+
 | Date | Author | Notes |
 | --- | --- | --- |
 {{ with .GitInfo }}
@@ -96,3 +98,5 @@ AC-22
   {{ end }}
 {{ end }}
 | --- | --- | --- |
+
+<!-- markdownlint-enable MD055 MD056 MD058 MD046 -->
