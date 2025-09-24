@@ -22,6 +22,7 @@ Structured and consistent project management practices are important for ensurin
 - Epics that are in progress contain a status section that is updated weekly.
 
 1. Epics must have a defined way to measure progress. It’s up to you how you want to measure progress (examples: issues closed, weight finished, % exit criteria completed, etc).
+1. Epics/Issues are measurable. Customer facing features always include success/ ROI metrics. Technical deliverables always include availability or performance metrics. This enables quick and accurate prioritization and trade-off decisions.
 
 ## Inputs and Artifacts
 
