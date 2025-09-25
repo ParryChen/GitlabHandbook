@@ -30,7 +30,7 @@ The Shift Chair brings queue visibility to the collaboration level (Slack), enab
 
 **At shift start**, run the Shift Chair script to identify, sort, and publish a prioritized ticket list using the following criteria:
 
-**Priority 1**: NEW tickets, breached or breaching FRT SLO within **shift hours** +1h*<br>
+**Priority 1**: NEW tickets, breached or breaching FRT SLA within **shift hours** +1h*<br>
 **Priority 2**: OPEN EMEA tickets, BREACHED or breaching NRT SLO within **shift hours** +1h*<br>
 **Priority 3**: All other NEW or OPEN EMEA tickets within **EMEA hours** +1h*
 
@@ -44,7 +44,7 @@ The Shift Chair brings queue visibility to the collaboration level (Slack), enab
 - Share the curated ticket list with all shift participants
 - Allow engineers to volunteer for tickets based on interest and expertise
 - Enable flexible coordination formats - feel free to experiment!
-- **Active Outreach**: When tickets lack immediate volunteers or SLO is endangered, ping specific individuals based on a combination of:
+- **Active Outreach**: When tickets lack immediate volunteers or SLA/SLO is endangered, ping specific individuals based on a combination of:
   - [ZenDuo's Product Category Prompt](https://handbook.gitlab.com/handbook/support/workflows/product_category_field/)
   - [Skills by Subject](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html) page recommendations
 
@@ -88,7 +88,7 @@ The Shift Chair brings queue visibility to the collaboration level (Slack), enab
    - Facilitate any discussions about ticket complexity or assignment
 
 3. **Routing Suggestions**
-   - If there areunclaimed high-priority tickets:
+   - If there are unclaimed high-priority tickets:
      - Run [ZenDuo's Product Category Prompt](https://handbook.gitlab.com/handbook/support/workflows/product_category_field/) on the ticket
      - Try to match the relevant Product Categories to engineers using the [Skills by Subject](https://gitlab-com.gitlab.io/support/team-pages/skills-by-subject.html) page.
      - Tag engineers with the relevant expertise as routing suggestions for each remaining unassigned ticket
@@ -131,7 +131,7 @@ Participation as Shift Chair is open to all team members. Chairs rotate among vo
 
 ### Feedback Collection
 - Regular input from voluntary shift chairs and the wider team on process effectiveness
-- Management review of SLO performance and capacity patterns
+- Management review of SLA/SLO performance and capacity patterns
 - Documentation of successful practices and challenges
 
 ### Process Evolution
