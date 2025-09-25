@@ -70,6 +70,7 @@ This document is limited to describe the Data Platform conceptually. There are o
 * [dbt Guide](/handbook/enterprise-data/platform/dbt-guide/)
 * [Enterprise Data Warehouse](/handbook/enterprise-data/platform/edw/)
 * [Data Pump](/handbook/enterprise-data/platform/#data-pump)
+* [Incident Management](/handbook/enterprise-data/data-governance/incident-management/)
 * [Jupyter Guide](/handbook/enterprise-data/platform/jupyter-guide/)
 * [Permifrost](/handbook/enterprise-data/platform/permifrost/)
 * [Python Guide](/handbook/enterprise-data/platform/python-guide/)
