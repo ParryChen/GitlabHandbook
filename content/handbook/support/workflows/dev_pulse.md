@@ -49,14 +49,14 @@ E3 --> F3
 
 2. Take the following steps depending if you have an issue or MR:
 
-- Bug Issue or related MR
-Apply the macro `General::Waiting on bug resolution`
+   - Bug Issue or related MR
+   Apply the macro `General::Waiting on bug resolution`
 
-- Feature request issue or related MR
-Apply the macro `General::Waiting on feature request resolution`
+   - Feature request issue or related MR
+   Apply the macro `General::Waiting on feature request resolution`
 
-- [Request for Help (RFH) issue](../workflows/how-to-get-help.md)
-Apply the macro `General::Waiting on RFH`
+   - [Request for Help (RFH) issue](../workflows/how-to-get-help.md)
+   Apply the macro `General::Waiting on RFH`
 
 3. The macro will set your ticket status to `On-hold`, just submit the update to start the process.
 
