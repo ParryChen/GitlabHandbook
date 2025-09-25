@@ -53,7 +53,8 @@ To set up this alert:
 
 NOTE: Notifications typically arrive 10-15 minutes after a ticket is created.
 
-The following image shows the configuration:
+The following image shows the configuration.
+
 ![New ticket submitted alert configuration](/images/support/supportlogic-new-ticket-alert.png)
 
 </details>
