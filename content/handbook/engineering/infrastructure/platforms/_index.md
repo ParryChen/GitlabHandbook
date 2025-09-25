@@ -142,7 +142,7 @@ The Engineering Manager is expected to:
 
 1. Confirm that the question is not a duplicate and that the answer to the question is not already discoverable in the handbook or the tracker itself.
 2. Confirm the urgency of the request.
-3. Respond to the help request or assign to an engineer to help with the request.
+3. Respond to the help request or assign to an engineer to help with the request. rgr
 
 ### Slack to GitLab Issue Tracker Integration
 
