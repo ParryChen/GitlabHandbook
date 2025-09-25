@@ -1,14 +1,14 @@
 ---
-title: Security Division Risk Management Procedure
+title: Security Observations & Exceptions Manangement Procedure
 ---
 
 ## Purpose
 
-This document establishes division-wide standards for security risk management across all Security Division teams at GitLab. The standard ensures consistent identification, documentation, prioritization, treatment, and tracking of security recommendations and findings to improve efficiency, enable holistic visibility, and increase adoption rates of security recommendations.
+This document establishes division-wide procedures for security risk management across all Security Division teams at GitLab. These procedures ensures consistent identification, documentation, prioritization, treatment, and tracking of security observations, recommendations and findings to improve efficiency, enable holistic visibility, and increase adoption rates of security recommendations.
 
 ## Scope
 
-This standard applies to all Security Division risk sources and teams responsible for generating security recommendations, findings, and observations. The onboarding of different risk sources into the Unified Risk Management Standard (USRM) process will be deployed through a phased approach to ensure proper standardization and successful adoption across teams.
+These procedures applies to all Security Division risk sources and teams responsible for generating security recommendations, findings, and observations. The onboarding of different risk sources into the Security Observations & Exceptions Manangement (SOEM) process will be deployed through a phased approach to ensure proper standardization and successful adoption across teams.
 
 Coverage includes identified risk sources:
 
