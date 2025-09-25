@@ -35,7 +35,7 @@ The following people are members of the team:
 
 {{< team-by-manager-slug "cjwilburn" >}}
 
-Product Manager: [Martin Brümmer](https://claude.ai/handbook/company/team/#mbruemmer)
+Product Manager: [Martin Brümmer](/handbook/company/team/#mbruemmer)
 
 ## Core Responsibilities
 
