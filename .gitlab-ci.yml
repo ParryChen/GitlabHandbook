@@ -95,7 +95,7 @@ variables:
   ### TOOLING ###
   # Specify versions of tools used in pipelines
   HUGO_VERSION: '0.149.0'
-  HUGO_IMAGE: "docker.io/hugomods/hugo:exts-$HUGO_VERSION"
+  HUGO_IMAGE: "klakegg/hugo:ext-alpine"
   HUGOLINT_VERSION: '2.0.3'
   MARKDOWNLINT_VERSION: '0.18.1'
   VALE_VERSION: '3.11.2'
@@ -288,14 +288,13 @@ markdownlint:
 
 vale:
   image:
-    name: jdkato/vale:v${VALE_VERSION}
+    name: alpine:latest
     entrypoint: [""]
-    docker:
-      user: root
   stage: build
   needs: []
   before_script:
-    - apk add git bash
+    - apk add git bash curl
+    - curl -sfL https://install.goreleaser.com/github.com/ValeLint/vale.sh | sh -s -- -b /usr/local/bin v${VALE_VERSION}
   script:
     - scripts/vale.sh
   rules:
