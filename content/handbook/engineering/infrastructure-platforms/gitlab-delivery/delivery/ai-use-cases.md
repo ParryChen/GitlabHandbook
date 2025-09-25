@@ -22,4 +22,5 @@ We are looking at further extending chatops to add a deployment manager like rol
 With the extension of the [maintenance policy soft launching](https://gitlab.com/gitlab-com/gl-infra/delivery/-/issues/21474), we are continuing to look at ways to make it easier for development teams to do backports to supported versions.  Part of that work is creating MRs to stable branches after a bug has been fixed for the version currently in development.  We wonder if Duo Agent could help create these backport MRs.
 
 ### 5. Assist finding release documents
+
 Release&Deploy team has extensive documentation at https://gitlab.com/gitlab-org/release/docs for knowledge sharing and guiding engineers how a code change makes it to different types of release. Using GitLab Duo Agentic Chat saves time for both stakeholders and Release&Deploy team members by reducing question&answer effort.
