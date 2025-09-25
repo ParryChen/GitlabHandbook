@@ -113,7 +113,6 @@ Here's a practical example of this system in practice:
 
 ![Shift Chair Trial](/images/support/workflows/team/shift_chair_trial.png)
 
-
 ## Tools and Resources
 
 ### Current Tools
@@ -152,6 +151,7 @@ Participation as Shift Chair is open to all team members. Chairs rotate among vo
 ### Process Evolution
 
 This handbook represents the initial implementation. As the system matures:
+
 - Automation will be added for ticket curation
 - Coordination methods will be refined based on team feedback
 - Success metrics will be adjusted based on performance data
