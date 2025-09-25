@@ -13,14 +13,14 @@ The Editor Extensions group consists of two Engineering teams in the AI Engineer
 
 | Team                       | Engineering Manager                                   | Focus |
 |----------------------------|-------------------------------------------------------|-------|
-| Editor Extensions:IDE      | [Mavryck](/handbook/company/team/#kisha.mavryck)      | VS Code, Web IDE, and supporting features through the Language Server. |
-| Editor Extensions:Platform | [Amr Elhusseiny](/handbook/company/team/#aelhusseiny) | Multi-platform (IDE and CLI) feature enablement and architecture of Language Server features. |
+| Editor Extensions (Mavryck)     | [Mavryck](/handbook/company/team/#kisha.mavryck)      | VS Code, Web IDE, and supporting features through the Language Server. |
+| Editor Extensions (Amr) | [Amr Elhusseiny](/handbook/company/team/#aelhusseiny) | Multi-platform (IDE and CLI) feature enablement and architecture of Language Server features. |
 
-#### Editor Extensions:IDE
+#### Editor Extensions (Mavryck)
 
 {{< team-by-manager-slug "kisha.mavryck" >}}
 
-#### Editor Extensions:Platform
+#### Editor Extensions (Amr)
 
 {{< team-by-manager-slug "aelhusseiny" >}}
 
