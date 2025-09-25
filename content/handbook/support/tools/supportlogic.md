@@ -38,7 +38,7 @@ to send notifications and alerts based on conditions you define. Some example us
 <details>
   <summary markdown="span">New ticket submitted alert configuration</summary>
 
-The new ticket alert can be configured to notify you of new tickets submitted by specific customers. 
+The new ticket alert can be configured to notify you of new tickets submitted by specific customers.
 
 To set up this alert:
 
@@ -51,9 +51,9 @@ To set up this alert:
 1. Click on the **Customer** Alert Condition on the right hand side panel, search for and select the customer you want to monitor using their exact Zendesk organization name. You can select multiple customers for the same alert
 1. In Notification Method, you can alert using email and/or Slack by selecting the option under **Notify the following recipients** and specify your Slack username and email. You can add other recipients for the alerts
 
-NOTE: Notifications typically arrive 10-15 minutes after a ticket is created. 
+NOTE: Notifications typically arrive 10-15 minutes after a ticket is created.
 
-The following image shows the configuration: 
+The following image shows the configuration:
 ![New ticket submitted alert configuration](/images/support/supportlogic-new-ticket-alert.png)
 
 </details>
