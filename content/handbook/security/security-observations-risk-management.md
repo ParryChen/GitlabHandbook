@@ -40,9 +40,9 @@ Coverage includes identified risk sources:
 | Remediation Owner| DRI of risk management lifecycle including confirming assignees, due dates and fine tuning remediation plans in order to meet requirements identified in recommendation. |
 | Security Risk Manager | DRI for validating the remediation plan addresses the recommendation |
 
-### Approval Authority Matrix
+### Risk Response Authority Matrix
 
-| Risk Priority | Business Risk Manager Approval | Security Risk Manager Approval |
+| Risk Priority | Business Risk Manager Authority Level | Security Risk Manager Authority Level |
 |---------------|--------------------------------|--------------------------------|
 | **Low (Priority 4)** | Manager level | Manager level (from originating security team) |
 | **Medium (Priority 3)** | Director level | Director level (from originating security team) |
