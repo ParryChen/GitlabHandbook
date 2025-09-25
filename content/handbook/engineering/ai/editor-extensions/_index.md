@@ -44,7 +44,7 @@ Recordings are uploaded to the [Editor Extensions Category](https://www.youtube.
 When the discussion is finished, we stop the recording and stay on the call for the remaining time to have a group [coffee chat](/handbook/company/culture/all-remote/informal-communication/#coffee-chats).
 
 - Our team and stable counterparts frequent the following Slack channels:
-  - [#ai-engineering](https://gitlab.slack.com/archives/C058YCHP17C)
+  - [#ai-engineering](https://gitlab.slack.com/archives/C08TUAH45NG)
   - [#g_editor-extensions](https://gitlab.slack.com/archives/C058YCHP17C)
   - [#g_editor-extensions_social](https://gitlab.slack.com/archives/C062W19B8NR)
   - [#g_editor-extensions-standup](https://gitlab.slack.com/archives/C058YCWPKMG)
