@@ -324,6 +324,7 @@ Incidents are anomalous conditions that result in—or may lead to—service deg
 - **Unauthorized data exposure or leakage**
 
 **Incident Criteria**: Not all technical failures constitute incidents. The key criteria are:
+
 1. Whether there is an SLO breach per [SLOs standards](/handbook/enterprise-data/platform/#data-sources)
 2. Whether there is immediate impact on downstream models, business operations or data consumers
 3. Whether immediate action is needed to resolve the incident
@@ -339,6 +340,7 @@ The following events typically qualify as incidents; others may also apply:
 - **Incorrect data** Report shows incorrect data
 
 **Incident Criteria**. Not all technical failures constitute incidents: The key criteria are:
+
 1. Whether there is immediate impact on data, downstream models, business operations or data consumers
 2. Whether there is an SLO breach per [SLOs standards](/handbook/enterprise-data/platform/#data-sources)
 3. Whether immediate action is needed to resolve the incident
@@ -349,7 +351,7 @@ For detailed incident definitions, severity levels, and creation procedures, see
 
 - Open an [Incident issue](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=incident&issue[issue_type]=incident) using the "Incident Report" template. Alternatively, you can convert an existing issue into an incident if it meets the incident criteria. (Note: this can be done by adding a new line and typing `/incident` in the respective issue).
   - Note: Incidents related to the [Data Program](https://gitlab.com/gitlab-data/) are always created in the [Analytics project](https://gitlab.com/gitlab-data/analytics/) to maintain centralized incident tracking and management.
-- Detail the relevant information with appropriate timestamps and [severity level](/handbook/enterprise-data/data-governance/incident-management/#incident-severity).
+- Detail the relevant information with appropriate timestamps and [severity level](/handbook/enterprise-data/data-governance/incident-management.md#2-incident-severity).
 - Tag and assign people on the Data Team and any other teams that need to be informed.
 - For infrastructure issues requiring SRE collaboration, also use [incident.io](https://incident.io/) while maintaining a corresponding GitLab incident.
 
