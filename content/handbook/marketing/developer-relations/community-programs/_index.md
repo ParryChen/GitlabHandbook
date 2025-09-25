@@ -8,11 +8,13 @@ description: "The Strategy Programs team is part of Developer Relations at GitLa
 The Strategy Programs team supports communities that align with [GitLab's CREDIT](/handbook/values/) values driving programs that help these communities grow and thrive. Our mission is to help these communities experience GitLab's vision of a world where everyone can contribute. At our core, we aim to create and sustain mutually beneficial relationships between members of our programs and GitLab.
 
 We work in collaboration with:
+
 * Product and Engineering teams to ensure each communities' needs are represented on the GitLab roadmap.
 * Marketing to showcase our members' success through case studies, blog posts, presentations, videos, meetups, and webcasts.
 * Sales to match demand with selling opportunities latent in our repsective communities.
 
 We develop and manage scalable programs that deliver measurable value to both GitLab and our stakeholders in the community. Our main responsibilities are: 
+
 * Defining our portfolio of programs in each focus area
 * Define and curate a program, including scope, objectives, metrics, and requirements
 * Act as the DRI of a program, identifying, prioritizing and driving specific activities that contribute to its success
@@ -34,10 +36,11 @@ For visiblity into the ongoing work in community programs please refer to the [C
 
 We receive support requests via email (see table below). Email requests are private to maintain confidentiality.
 Customer account teams can view our support queue via the following links:
-- Education Programs: [Support queue](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/strategy-programs/education-program/-/issues)
-- Open Source Programs: [Support queue](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/strategy-programs/open-source-program/-/issues)
 
-## Strategic Focus Areas 
+* Education Programs: [Support queue](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/strategy-programs/education-program/-/issues)
+* Open Source Programs: [Support queue](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/strategy-programs/open-source-program/-/issues)
+
+## Meet the programs
 
 We design, execute, and optimize comprehensive programs and initiatives that expand GitLab's impact in key strategic areas: enabling educational institutions to build the next generation of developers, fostering thriving open source ecosystems, and empowering the individual contributors who drive innovation across the software development landscape. 
 
@@ -49,5 +52,6 @@ For more information about specific programs in each area please check the handb
 | Contributors Programs | Handbook(TBD) | [Website](https://contributors.gitlab.com) | [Co-Create](https://about.gitlab.com/solutions/startups/join/), [Notable Contributors](https://contributors.gitlab.com/docs/notable-contributors) | `contributors@gitlab.com` |
 
 The following GitLab programs are not part of the Developer Relations Strategy Programs. For more information about these programs, please refer to their handbook pages:
+
 * GitLab for Non-Profits Program: Managed by GitLab Environment, Social, and Governance (ESG) [handbook](/handbook/legal/esg/#gitlab-for-non-profits) 
 * GitLab for Startups: [Handbook](/handbook/marketing/developer-relations/community-programs/startups-program/)
