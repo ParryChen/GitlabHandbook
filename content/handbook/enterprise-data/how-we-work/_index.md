@@ -348,8 +348,8 @@ For detailed incident definitions, severity levels, and creation procedures, see
 #### Process for working through incidents
 
 - Open an [Incident issue](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=incident&issue[issue_type]=incident) using the "Incident Report" template. Alternatively, you can convert an existing issue into an incident if it meets the incident criteria. (Note: this can be done by adding a new line and typing `/incident` in the respective issue).
-   - Note: Incidents related to the [Data Program](https://gitlab.com/gitlab-data/) are always created in the [Analytics project](https://gitlab.com/gitlab-data/analytics/) to maintain centralized incident tracking and management.
-- Detail the relevant information with appropriate timestamps and [severity level](/Users/dennisvanrooijen/handbook/content/handbook/enterprise-data/data-governance/incident-management#2-incident-severity).
+  - Note: Incidents related to the [Data Program](https://gitlab.com/gitlab-data/) are always created in the [Analytics project](https://gitlab.com/gitlab-data/analytics/) to maintain centralized incident tracking and management.
+- Detail the relevant information with appropriate timestamps and [severity level](/handbook/enterprise-data/data-governance/incident-management/#incident-severity).
 - Tag and assign people on the Data Team and any other teams that need to be informed.
 - For infrastructure issues requiring SRE collaboration, also use [incident.io](https://incident.io/) while maintaining a corresponding GitLab incident.
 
