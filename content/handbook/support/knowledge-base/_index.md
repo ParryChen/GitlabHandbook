@@ -208,7 +208,7 @@ Note: Not **EVER** ticket will require a link. Do not just link for the sake of 
 **How do I link**
 
 - Use the Knowledge Capture app (on the right side when you are in a support ticket) 
-- Use the Search - and search for an article or a document.
+- Use the **Search**- to search for an article or a document.
 - You can view the article in the ticket view or you can view it on the page view.
 - Use the link icon to link the article or document to the Support Ticket. 
 
