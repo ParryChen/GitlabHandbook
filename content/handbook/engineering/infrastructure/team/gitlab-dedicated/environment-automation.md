@@ -51,7 +51,7 @@ The team also has a set of regular synchronous calls:
 
 Quarterly planning is used to balance **strategic priorities** with **team capacity**. It ensures consistent execution, async alignment, and visibility across stakeholders. Planning starts 4 weeks before the new quarter.
 
-##### Step 1 – Planning Issue Creation (Week –4)
+#### Step 1 – Planning Issue Creation (Week –4)
 
 - **Owner:** Engineering Manager (EM)
 - **Actions:**
@@ -60,7 +60,7 @@ Quarterly planning is used to balance **strategic priorities** with **team capac
   - Share issue link with PMs, team, and stakeholders.
 - **Deliverables:** Planning issue opened and shared with all stakeholders.
 
-##### Step 2 – Strategic Input (Weeks –4 to –3)
+#### Step 2 – Strategic Input (Weeks –4 to –3)
 
 - **Owners:** PMs, Company Interlock process
 - **Actions:**
@@ -72,7 +72,7 @@ Quarterly planning is used to balance **strategic priorities** with **team capac
     3. Quarterly planning inputs and updates
 - **Deliverables:** Strategic priorities documented in the planning issue.
 
-##### Step 3 – Team Planning (Weeks –3 to –1)
+#### Step 3 – Team Planning (Weeks –3 to –1)
 
 - **Owners:** EMs and Team Members
 - **Actions:**
@@ -81,7 +81,7 @@ Quarterly planning is used to balance **strategic priorities** with **team capac
   - EMs and team **use comments in the planning issue to gauge capacity and connect their inputs**.
 - **Deliverables:** Draft quarterly execution plan linked in the planning issue.
 
-##### Step 4 – Finalization (Week 0)
+#### Step 4 – Finalization (Week 0)
 
 - **Owners:** EMs with PM + stakeholders
 - **Actions:**
@@ -91,7 +91,7 @@ Quarterly planning is used to balance **strategic priorities** with **team capac
   - EA EMs and PM use the **weekly Tuesday conversation** to review outstanding issues, flags, and confirm quarterly decisions.
 - **Deliverables:** Locked-in quarterly plan; planning issue closed.
 
-##### Step 5 – Quarterly Kickoff (Week 1)
+#### Step 5 – Quarterly Kickoff (Week 1)
 
 - **Owners:** EMs with PM + stakeholders
 - **Actions:**
@@ -100,19 +100,19 @@ Quarterly planning is used to balance **strategic priorities** with **team capac
   - PMs and EMs record kickoff video and share with the team
 - **Deliverables:** Quarterly kickoff presentation and recorded video for team alignment
 
-##### Planning Inputs & Sources
+#### Planning Inputs & Sources
 
 - **Strategic:** Company Interlock Process, PM Roadmap, Customer Commitments
 - **Operational:** KTLO Work, On-call Capacity, Unplanned Work, Engineering Backlog
 
-##### Planning Artifacts & Templates
+#### Planning Artifacts & Templates
 
 - [FY26 Dedicated Stage Roadmap Planning](https://docs.google.com/spreadsheets/d/1LLxUPQ5nEaC7J9OcO3TbG1txVOtAQdtqKbkJYa4Jcvk/edit?gid=0#gid=0)
 - Customer Roadmap Presentation
 - [Company Interlock Tracker](https://docs.google.com/spreadsheets/d/10ZMNCQVhRTbELC1WV4Zme5uEOrmOH3WMqYC1sHdJouw/edit?gid=2120796429#gid=2120796429)
 - [EA Continuous Planning Spreadsheet](https://docs.google.com/spreadsheets/d/10ZMNCQVhRTbELC1WV4Zme5uEOrmOH3WMqYC1sHdJouw/edit?gid=0#gid=0)
 
-##### Roles & Responsibilities
+#### Roles & Responsibilities
 
 | Role | Responsibilities |
 |------|-----------------|
@@ -121,7 +121,7 @@ Quarterly planning is used to balance **strategic priorities** with **team capac
 | Team Members | Review estimates, flag risks, surface dependencies, async discussion |
 | Stakeholders | Provide feedback, validate commitments during Finalization |
 
-##### Success Metrics
+#### Success Metrics
 
 - Planning issue closed by Week 0
 - Team acknowledges capacity commitments
@@ -129,7 +129,7 @@ Quarterly planning is used to balance **strategic priorities** with **team capac
 - Dependencies and risks clearly identified
 - Balanced allocation: Feature Dev 40–60%, KTLO 20–30%, On-call 15–25%, Engineering 10–15%
 
-##### Risks & Best Practices
+#### Risks & Best Practices
 
 - Assume 10–20% buffer for reactive/unplanned work
 - Document discussions inside the planning issue
