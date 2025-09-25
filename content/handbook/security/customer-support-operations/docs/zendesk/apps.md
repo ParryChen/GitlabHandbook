@@ -299,6 +299,23 @@ App information:
   - BPO
 - This application was developed by Unbabel and is available in the [Zendesk Marketplace](https://www.zendesk.com/marketplace/apps/support/43875/unbabel-for-zendesk-support/).
 
+### Configuring Unbabel in Zendesk
+
+Every Agent profile in Zendesk needs to be individually configured so that only
+tickets submitted in the [supported languages](https://about.gitlab.com/support/portal/#language-support) are translated.
+
+To do this you can use [a javascript snippet](https://gitlab.com/gitlab-com/support/toolbox/snippets/snippets/1971515) created internally.
+
+You can also do the configuration manually by following these steps.
+
+1. Open any existing ticket in Zendesk and navigate to and open the Apps sidebar.
+1. Scroll to the Unbabel app and click on Settings.
+   ![App](/images/support/Unbabel_App_New.png)
+   ![Settings](/images/support/Unbabel_Settings_New.png)
+1. Add all the languages *except* those supported by GitLab to the "Languages you speak" list.
+   ![Languages](/images/support/Unbabel_Languages_New.png)
+1. When you are finished, click the Save button.
+
 #### Replying with a Translation
 
 To request a translation automatically, simply reply as you normally would as an internal note with the #unbabel hashtag included at the top of your content.
