@@ -3,7 +3,7 @@ title: "AI-Powered:Editor Extensions Group"
 description: The AI-Powered:Editor Extensions Group is responsible for all product categories that fall under the Editor Extensions group of the AI-Powered stage.
 ---
 
-The AI-Powered:Editor Extensions Group is responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group) of the [Create stage](/handbook/product/categories/#create-stage) of the [DevOps lifecycle](/handbook/product/categories/#devops-stages).
+The AI-Powered:Editor Extensions Group is responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group) of the [AI-Powered stage](/handbook/product/categories/#ai-powered-stage) of the [DevOps lifecycle](/handbook/product/categories/#devops-stages).
 
 ## Group overview
 
