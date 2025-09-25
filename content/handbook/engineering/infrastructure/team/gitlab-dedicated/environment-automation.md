@@ -51,53 +51,60 @@ The team also has a set of regular synchronous calls:
 
 Quarterly planning is used to balance **strategic priorities** with **team capacity**. It ensures consistent execution, async alignment, and visibility across stakeholders. Planning starts 4 weeks before the new quarter.
 
-##### Step 1 – Planning Issue Creation (Week –4)
-- **Owner:** Engineering Manager (EM)  
-- **Actions:**  
-  - Create a [Quarterly Planning Issue](../templates/quarterly-planning-issue.md) (example: *Q4 FY26 Planning*).  
-  - Use this issue for async discussion, links to strategic docs, and final decision logging.  
-  - Share issue link with PMs, team, and stakeholders.  
+#### Step 1 – Planning Issue Creation (Week –4)
+
+- **Owner:** Engineering Manager (EM)
+- **Actions:**
+  - Create a Quarterly Planning Issue ([example: Q4 FY26 Planning](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/issues/9938)).
+  - Use this issue for async discussion, links to strategic docs, and final decision logging.
+  - Share issue link with PMs, team, and stakeholders.
 - **Deliverables:** Planning issue opened and shared with all stakeholders.
 
-##### Step 2 – Strategic Input (Weeks –4 to –3)
-- **Owners:** PMs, Company Interlock process  
-- **Actions:**  
-  - PMs **regularly update** the [FY26 Dedicated Stage Roadmap Planning spreadsheet](https://docs.google.com/spreadsheets/d/1LLxUPQ5nEaC7J9OcO3TbG1txVOtAQdtqKbkJYa4Jcvk/edit?gid=0#gid=0).  
-  - Company Interlock process provides top-tier initiatives ([Interlock Tracker](https://docs.google.com/spreadsheets/d/10ZMNCQVhRTbELC1WV4Zme5uEOrmOH3WMqYC1sHdJouw/edit?gid=2120796429#gid=2120796429)).  
+#### Step 2 – Strategic Input (Weeks –4 to –3)
+
+- **Owners:** PMs, Company Interlock process
+- **Actions:**
+  - PMs **regularly update** the [FY26 Dedicated Stage Roadmap Planning spreadsheet](https://docs.google.com/spreadsheets/d/1LLxUPQ5nEaC7J9OcO3TbG1txVOtAQdtqKbkJYa4Jcvk/edit?gid=0#gid=0).
+  - Company Interlock process provides top-tier initiatives ([Interlock Tracker](https://docs.google.com/spreadsheets/d/10ZMNCQVhRTbELC1WV4Zme5uEOrmOH3WMqYC1sHdJouw/edit?gid=2120796429#gid=2120796429)).
   - EA EMs and Chris Balane hold a **weekly Tuesday conversation** to discuss:
     1. Issues-of-the-day
     2. Flags for team awareness
-    3. Quarterly planning inputs and updates  
+    3. Quarterly planning inputs and updates
 - **Deliverables:** Strategic priorities documented in the planning issue.
 
-##### Step 3 – Team Planning (Weeks –3 to –1)
-- **Owners:** EMs and Team Members  
-- **Actions:**  
-  - EMs update the [EA Continuous Planning Spreadsheet](https://docs.google.com/spreadsheets/d/10ZMNCQVhRTbELC1WV4Zme5uEOrmOH3WMqYC1sHdJouw/edit?gid=0#gid=0) with projects, timeline estimates, and staffing needs.  
-  - Team members review estimates, flag risks, and surface dependencies.  
-  - EMs and team **use comments in the planning issue to gauge capacity and connect their inputs**.  
+#### Step 3 – Team Planning (Weeks –3 to –1)
+
+- **Owners:** EMs and Team Members
+- **Actions:**
+  - EMs update the [EA Continuous Planning Spreadsheet](https://docs.google.com/spreadsheets/d/10ZMNCQVhRTbELC1WV4Zme5uEOrmOH3WMqYC1sHdJouw/edit?gid=0#gid=0) with projects, timeline estimates, and staffing needs.
+  - Team members review estimates, flag risks, and surface dependencies.
+  - EMs and team **use comments in the planning issue to gauge capacity and connect their inputs**.
 - **Deliverables:** Draft quarterly execution plan linked in the planning issue.
 
-##### Step 4 – Finalization (Week 0)
-- **Owners:** EMs with PM + stakeholders  
-- **Actions:**  
-  - Async review in the planning issue.  
-  - Confirm scope, capacity allocation, and commitments.  
-  - Post summary comment with final decisions, artifacts, and links.  
-  - EA EMs and Chris Balane use the **weekly Tuesday conversation** to review outstanding issues, flags, and confirm quarterly decisions.  
+#### Step 4 – Finalization (Week 0)
+
+- **Owners:** EMs with PM + stakeholders
+- **Actions:**
+  - Async review in the planning issue.
+  - Confirm scope, capacity allocation, and commitments.
+  - Post summary comment with final decisions, artifacts, and links.
+  - EA EMs and Chris Balane use the **weekly Tuesday conversation** to review outstanding issues, flags, and confirm quarterly decisions.
 - **Deliverables:** Locked-in quarterly plan; planning issue closed.
 
-##### Planning Inputs & Sources
-- **Strategic:** Company Interlock Process, PM Roadmap, Customer Commitments  
-- **Operational:** KTLO Work, On-call Capacity, Unplanned Work, Engineering Backlog  
+#### Planning Inputs & Sources
 
-##### Planning Artifacts & Templates
-- [FY26 Dedicated Stage Roadmap Planning](https://docs.google.com/spreadsheets/d/1LLxUPQ5nEaC7J9OcO3TbG1txVOtAQdtqKbkJYa4Jcvk/edit?gid=0#gid=0)  
-- Customer Roadmap Presentation  
-- [Company Interlock Tracker](https://docs.google.com/spreadsheets/d/10ZMNCQVhRTbELC1WV4Zme5uEOrmOH3WMqYC1sHdJouw/edit?gid=2120796429#gid=2120796429)  
-- [EA Continuous Planning Spreadsheet](https://docs.google.com/spreadsheets/d/10ZMNCQVhRTbELC1WV4Zme5uEOrmOH3WMqYC1sHdJouw/edit?gid=0#gid=0)  
+- **Strategic:** Company Interlock Process, PM Roadmap, Customer Commitments
+- **Operational:** KTLO Work, On-call Capacity, Unplanned Work, Engineering Backlog
 
-##### Roles & Responsibilities
+#### Planning Artifacts & Templates
+
+- [FY26 Dedicated Stage Roadmap Planning](https://docs.google.com/spreadsheets/d/1LLxUPQ5nEaC7J9OcO3TbG1txVOtAQdtqKbkJYa4Jcvk/edit?gid=0#gid=0)
+- Customer Roadmap Presentation
+- [Company Interlock Tracker](https://docs.google.com/spreadsheets/d/10ZMNCQVhRTbELC1WV4Zme5uEOrmOH3WMqYC1sHdJouw/edit?gid=2120796429#gid=2120796429)
+- [EA Continuous Planning Spreadsheet](https://docs.google.com/spreadsheets/d/10ZMNCQVhRTbELC1WV4Zme5uEOrmOH3WMqYC1sHdJouw/edit?gid=0#gid=0)
+
+#### Roles & Responsibilities
+
 | Role | Responsibilities |
 |------|-----------------|
 | Product Managers | Maintain strategic roadmap, update planning spreadsheet, provide inputs |
@@ -105,18 +112,20 @@ Quarterly planning is used to balance **strategic priorities** with **team capac
 | Team Members | Review estimates, flag risks, surface dependencies, async discussion |
 | Stakeholders | Provide feedback, validate commitments during Finalization |
 
-##### Success Metrics
-- Planning issue closed by Week 0  
-- Team acknowledges capacity commitments  
-- Strategic priorities mapped to execution capacity  
-- Dependencies and risks clearly identified  
+#### Success Metrics
+
+- Planning issue closed by Week 0
+- Team acknowledges capacity commitments
+- Strategic priorities mapped to execution capacity
+- Dependencies and risks clearly identified
 - Balanced allocation: Feature Dev 40–60%, KTLO 20–30%, On-call 15–25%, Engineering 10–15%
 
-##### Risks & Best Practices
-- Assume 10–20% buffer for reactive/unplanned work  
-- Document discussions inside the planning issue  
-- Link spreadsheets and roadmaps for traceability  
-- Review past quarter's unplanned work  
+#### Risks & Best Practices
+
+- Assume 10–20% buffer for reactive/unplanned work
+- Document discussions inside the planning issue
+- Link spreadsheets and roadmaps for traceability
+- Review past quarter's unplanned work
 - Balance strategic work with operational requirements
 
 </details>
