@@ -51,6 +51,7 @@ When the discussion is finished, we stop the recording and stay on the call for 
 - Discuss specific features in their dedicated channels:
   - Language Server: [#f_language_server](https://gitlab.slack.com/archives/C05B1PFHRPU)
   - VS Code extension: [#f_vscode_extension](https://gitlab.slack.com/archives/C013QJ9NEPL)
+  - Web IDE: [#f_vscode_web_ide](https://gitlab.enterprise.slack.com/archives/C03CEHDPQGH)
   - Visual Studio extension: [#f_visual_studio_extension](https://gitlab.slack.com/archives/C0581SE363C)
   - Eclipse plugin: [#f_eclipse_plugin](https://gitlab.enterprise.slack.com/archives/C07MKHCFGHG)
   - JetBrains plugin: [#f_jetbrains_plugin](https://gitlab.slack.com/archives/C02UY9XKABH)
