@@ -81,8 +81,8 @@ At this time, CA supports customer speaker sourcing for Corporate Events.
 Regional Marketing event speaker sourcing is supported by the Regional Marketers directly. However, CA needs visibility and proactive alignment for all ways we are activating customers in market in order to protect our customer’s experience and align our key customers to the most strategic opportunities. 
 
 - FMM partners with their sales counterpart to develop a specific event and identify when a customer speaker is needed
-- FMM x sales create a copy of the Customer Speaker Brief template to identify the ideal customer profile for the event, based on goals and audience demographics
-- Ideal customer speaker profile parameters include
+- FMM and sales create a copy of the [Customer Speaker Brief template](https://docs.google.com/document/d/1AcWpc0pVjeV29GxL_d9uVWdQyyHjgSp8r9Oe13TFL94/edit?tab=t.0) to identify the ideal customer profile for the event, based on goals and audience demographics, and also compile a list of speaker options.
+- Ideal customer speaker profile parameters include:
   - Account segment
   - Account region
   - Account vertical 
@@ -90,10 +90,9 @@ Regional Marketing event speaker sourcing is supported by the Regional Marketers
   - Account use cases
   - Speaker title / level
   - Speaker expertise
-- FMM x sales also compiles a list of speaker options in the Customer Speaker Brief
-- FMM creates the Asana event project and completes the “Request staffing and internal support” task, following the instructions for requesting a customer speaker (which involves adding a CA tag to the task and tagging Nicole Smith)
+- FMM creates the Asana event project and completes the `Request staffing and internal support` task, following the instructions for requesting a customer speaker (which involves adding a CA tag to the task and tagging Nicole Smith)
 - Nicole Smith will review (or assign someone) to ensure we do not have larger, strategic advocacy plans for that advocate, and/or haven’t over-activated that advocate. The CA POC can also provide feedback and help with suggestions, if needed.
-- Once confirmed, FMM will continue on to source the speaker
+- Once confirmed, the FMM will continue to source the speaker
 
 ### Press Opportunities
 
