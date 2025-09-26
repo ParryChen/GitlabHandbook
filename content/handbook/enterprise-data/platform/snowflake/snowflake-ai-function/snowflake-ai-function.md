@@ -236,6 +236,7 @@ When you exceed 250 credits in a single day:
 💡 **Daily Limit Reminder**: Each user has a 250 credit daily limit. Each day the limit resets. When overrun, AI function access is revoked until consultation with the Data Platform Team is completed. Plan your processing accordingly!
 
 -- Quick check: How many credits do I have left today?
+
 ```sql
 WITH daily_usage AS (
     SELECT 
@@ -322,7 +323,6 @@ Use shorter prompts and limit input data size wherever possible.
 
 - Apply WHERE clauses before AI functions to reduce data volume
 - Process only meaningful content (filter out empty or very short text)
-
 
 **3. Smart Batching**
 
@@ -590,6 +590,7 @@ Next Steps
 ## Access Control Architecture
 
 ### Role Hierarchy Design
+
 Create a structured approach with different roles for Cortex access:
 
 ```sql
@@ -616,6 +617,7 @@ SHOW PARAMETERS LIKE 'CORTEX_MODELS_ALLOWLIST' IN ACCOUNT;
 ```
 
 ### Database Role Assignment
+
 Assign appropriate access levels to tiers:
 
 ```sql
@@ -640,6 +642,7 @@ GRANT APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-ALL" TO ROLE cortex_analyst;
 ```
 
 ### Grant Additional Database and Schema Access
+
 Provide necessary database and schema privileges:
 
 ```sql
