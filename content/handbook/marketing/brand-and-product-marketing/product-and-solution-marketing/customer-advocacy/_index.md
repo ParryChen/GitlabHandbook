@@ -3,7 +3,7 @@ title: "Customer Advocacy at GitLab"
 
 ---
 
-## Overview:
+## Overview
 
 **The Customer Advocacy team fosters evergreen co-marketing relationships with customer accounts and advocates that fuel an integrated strategy aligned to pipeline-driving initiatives, threading the customer voice into GTM motions.**
 
@@ -11,13 +11,13 @@ title: "Customer Advocacy at GitLab"
 - We partner with Sales and Customer Success to identify, capture, and tell the right stories that help us sell and reinforce our enterprise-trusted brand promise.
 - We support the bottom line by fueling our integrated campaign motion with powerful customer evidence.
 
-## Meet the team:
+## Meet the team
 
 - Nicole Smith — Director, Product Marketing, Customer Advocacy
 - Jocelyn Hernández Vázquez — Product Marketing Manager, Customer Advocacy
 - Rachel Lurie — Product Marketing Manager, Customer Advocacy
 
-## How to work with us:
+## How to work with us
 
 - **Questions** - Reach us in the **#customer-advocacy-and-references** Slack channel.
 - **Information & Resources** - Review the [Customer Advocacy Overview deck](https://docs.google.com/presentation/d/1QyqHRQzhNE7WdvYqM6evCbX3zRGM5QGf2WJABx8I0gk/edit#slide=id.p) and the [Customer Stories Hub in Highspot](https://gitlab.highspot.com/spots/6830d55d25920f42ec43e435).
