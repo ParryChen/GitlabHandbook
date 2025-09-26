@@ -207,7 +207,7 @@ Check out the content library for a [list of the latest awards and recognition](
 
 ### How we apply for employer and workplace awards
 
-We partner closely with the Corporate Marketing team to apply for and track employer awards and recognition each year. More details and our process for applying to these awards can be found [on this page](/handbook/people-group/employment-branding/awards-process/).
+We partner closely with the Corporate Marketing team to apply for and track employer awards and recognition each year. More details and our process for applying to these awards can be found [on this page](/handbook/people-group/employment-branding/).
 
 These awards are important to GitLab's talent brand beacuse they raise awareness for why GitLab is such a unqiue place to work.
 

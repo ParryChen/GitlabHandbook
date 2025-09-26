@@ -11,7 +11,7 @@ The Talent Acquisition Operations and Insights team tracks Glassdoor reviews on 
 
 ## Responding to reviews
 
-We respond to ~50% of positive "company" reviews, and we respond to most negative "company" reviews (see ["when we do not respond" list](/handbook/people-group/employment-branding/glassdoor-escalation/#when-we-do-not-respond)). The reason we don't respond to every review is because this becomes very redundant, can appear inauthentic, and does not align with our efficiency value. We also do not respond to "interview" reviews.
+We respond to ~50% of positive "company" reviews, and we respond to most negative "company" reviews (see ["when we do not respond" list](/handbook/people-group/employment-branding/)). The reason we don't respond to every review is because this becomes very redundant, can appear inauthentic, and does not align with our efficiency value. We also do not respond to "interview" reviews.
 
 ## When we do not respond
 
