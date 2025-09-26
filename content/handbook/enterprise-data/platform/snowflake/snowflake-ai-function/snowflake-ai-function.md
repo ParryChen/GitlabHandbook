@@ -211,7 +211,6 @@ FROM cost_projection;
 
 ### Daily Usage Planning: How Much Can I Process Today?
 
-
 In order to control costs, we have budgets in place. These budgets applies to named users.
 
 **Your Daily Budget: 250 Credits** | **Resets at 00:00 UTC**
