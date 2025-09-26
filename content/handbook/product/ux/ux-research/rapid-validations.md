@@ -15,19 +15,24 @@ These streamlined research cycles answer focused questions in around two weeks: 
 
 Rapids will inform you with quantified scores and qualitative insights around how well your concept or design performs with users, and clear recommendations to help guide your next steps. See report template [here](https://docs.google.com/document/d/1l3GoZslHhSzYBtM1rjMwS4etHsZufVuRvFWPf0aOd78/edit?usp=sharing) (internal link).
 
-
 ### Quantified UX Metrics
 
 Clear scores on how well your concept or design performs with users:
 
 #### For Concepts
+
 - **Value-fit** - Does this solve a meaningful problem for users?
+
 - **Workflow-fit** - Can users see how this fits into their current process?
+
 - **Understandability** - Do users grasp what this concept does? (depends on concept maturity)
 
 #### For Designs
+
 - **Perceived efficiency** - Will this save users time compared to their current approach?
+
 - **Task success or First click** - How easy to use or intuitive does this appear?
+
 - **Overall satisfaction** - What's the general user sentiment?
 
 ### Qualitative Insights

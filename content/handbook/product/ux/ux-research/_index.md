@@ -203,5 +203,5 @@ Below is a full list of our UX Research team handbook content:
   - [Category Maturity - Competitor Comparison](/handbook/product/ux/category-maturity/competitor-comparison/)
 - [Tracking research velocity](/handbook/product/ux/ux-research/tracking-research-velocity/)
 - [Tracking gold, silver, and bronze UX research projects](/handbook/product/ux/ux-research/tracking-research-projects/)
-- [Tracking actionable insights](/handbook/product/ux/ux-research/tracking-actionable-insights/) 
-- [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/)
+- [Tracking actionable insights](/handbook/product/ux/ux-research/tracking-actionable-insights/)
+- [Rapid Validations](/handbook/product/ux/ux-research/rapid-validations/) 
