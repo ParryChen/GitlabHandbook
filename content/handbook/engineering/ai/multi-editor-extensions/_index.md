@@ -126,9 +126,9 @@ We use the issue `Status` field to indicate state, following the [Product Develo
 
 {{% details summary="Expand for more details"%}}
 
-#### [Rolling Backlog Issue](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/248)
+#### Rolling Backlog Issue
 
-This updated issue is the output of this refinement process, it serves as a visible, prioritized, and team-reviewed top-of-backlog list for every scope we own.
+This [rolling issue](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/248) is the output of this refinement process, it serves as a visible, prioritized, and team-reviewed top-of-backlog list for every scope we own.
 
 **Note:** We also take into account most thumbed up issues to make sure we also capture community feedback.
 
