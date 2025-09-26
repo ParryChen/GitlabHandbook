@@ -11,15 +11,15 @@ We work in collaboration with:
 
 * Product and Engineering teams to ensure each communities' needs are represented on the GitLab roadmap.
 * Marketing to showcase our members' success through case studies, blog posts, presentations, videos, meetups, and webcasts.
-* Sales to match demand with selling opportunities latent in our repsective communities.
+* Sales to match demand with selling opportunities latent in our respective communities.
 
-We develop and manage scalable programs that deliver measurable value to both GitLab and our stakeholders in the community. Our main responsibilities are: 
+We develop and manage scalable programs that deliver measurable value to both GitLab and our stakeholders in the community. Our main responsibilities are:
 
 * Defining our portfolio of programs in each focus area
 * Define and curate a program, including scope, objectives, metrics, and requirements
 * Act as the DRI of a program, identifying, prioritizing and driving specific activities that contribute to its success
 * Oversee the entitlement process for the GitLab for Education|Open Source program (free, unlimited seats of GitLab Ultimate to qualifying applicants)
-* Provide support to the community via Service Desk 
+* Provide support to the community via Service Desk
 
 Please see the [Developer Relations Program Manager Job Family](/job-families/marketing/devrel-program-manager/) for more details about individual roles on the team.
 
@@ -32,17 +32,17 @@ We strive to be thought leaders in each respective community.
 
 ## What are we working on?
 
-For visiblity into the ongoing work in community programs please refer to the [Community Programs issue board](https://gitlab.com/groups/gitlab-com/-/boards/8983654).
+For visibility into the ongoing work in community programs please refer to the [Community Programs issue board](https://gitlab.com/groups/gitlab-com/-/boards/8983654).
 
-We receive support requests via email (see table below). Email requests are private to maintain confidentiality.
-Customer account teams can view our support queue via the following links:
+We receive support requests through email (see table below). Email requests are private to maintain confidentiality.
+Customer account teams can view our support queues by using the following links:
 
 * Education Programs: [Support queue](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/strategy-programs/education-program/-/issues)
 * Open Source Programs: [Support queue](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/strategy-programs/open-source-program/-/issues)
 
 ## Meet the programs
 
-We design, execute, and optimize comprehensive programs and initiatives that expand GitLab's impact in key strategic areas: enabling educational institutions to build the next generation of developers, fostering thriving open source ecosystems, and empowering the individual contributors who drive innovation across the software development landscape. 
+We design, execute, and optimize comprehensive programs and initiatives that expand GitLab's impact in key strategic areas: enabling educational institutions to build the next generation of developers, fostering thriving open source ecosystems, and empowering the individual contributors who drive innovation across the software development landscape.
 
 For more information about specific programs in each area please check the handbook pages below.
 
@@ -53,5 +53,5 @@ For more information about specific programs in each area please check the handb
 
 The following GitLab programs are not part of the Developer Relations Strategy Programs. For more information about these programs, please refer to their handbook pages:
 
-* GitLab for Non-Profits Program: Managed by GitLab Environment, Social, and Governance (ESG) [handbook](/handbook/legal/esg/#gitlab-for-non-profits) 
+* GitLab for Non-Profits Program: Managed by GitLab Environment, Social, and Governance (ESG) [handbook](/handbook/legal/esg/#gitlab-for-non-profits)
 * GitLab for Startups: [Handbook](/handbook/marketing/developer-relations/community-programs/startups-program/)
