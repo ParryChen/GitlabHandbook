@@ -218,7 +218,7 @@ Workday time away entries will flow into Time Off by Deel allowing you to sync t
 
 A calendar invite will also be sent to your manager to help them keep track of their team's time away. This event will always be based on the calendar date and will not adjust for timezones. If you are a manager with team members in varying timezones, you may end up with calendar invites that do not accurately reflect the actual time away. As a manager, you can simply decline the calendar invite and manually create a correct entry on your own calendar without affecting the actual time off request.
 
-More information regarding this sync can be found on the [Team PTO Calendar](/handbook/people-group/engineering/team-pto-calendar/) handbook page.
+More information regarding this sync can be found on the [Team PTO Calendar](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) handbook page.
 
 #### Automatic Status + Do Not Disturb Updates
 
