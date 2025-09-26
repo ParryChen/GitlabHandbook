@@ -169,11 +169,6 @@ We use epics and issues to manage our work. [Our project management process](/ha
 
 The Platforms section builds and maintains various tools to help deploy, operate and monitor our SaaS platforms. You can view a list of these tools in the [Platforms Tools Index](/handbook/engineering/infrastructure/platforms/tools/).
 
-### OKR
-
-We use objective and key results to set goals in alignment with [OKRs at GitLab](/handbook/company/okrs/).
-[Our OKR process](/handbook/engineering/infrastructure/platforms/okrs/) is shared between all teams in Platforms.
-
 ### Hiring
 
 [Our hiring process](/handbook/engineering/infrastructure/platforms/hiring/) is shared between all teams in Platforms.
