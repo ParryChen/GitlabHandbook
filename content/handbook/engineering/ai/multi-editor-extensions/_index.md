@@ -21,7 +21,7 @@ We bring GitLab’s core features and AI capabilities directly into developer wo
 
 Below are our [stable counterparts](/handbook/leadership/#stable-counterparts)
 
-{{< group-by-slugs dashaadu mcorren sam_reiss>}}
+{{< group-by-slugs dashaadu mcorren sam_reiss matthewpetersen>}}
 
 ---
 
@@ -86,7 +86,7 @@ Something about how we take this as an iterative approach
 
 ### Issues' state
 
-We use the issue `Status` field to indicate state, following the [Product Development Flow](/product-development/how-we-work/product-development-flow/)
+We use the issue `Status` field to indicate state, following the [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/)
 
 {{% details summary="Expand for more details"%}}
 . To keep things simple, we focus on the main states below and optionally use others when appropriate.
@@ -122,7 +122,6 @@ We use the issue `Status` field to indicate state, following the [Product Develo
   - Give everyone a chance to surface and champion issues (new/urgent bugs, tech improvements or debt)
 - **Format:** 3 stage process described in the "Flow" section below
 - **Cadence:** Every 2 weeks
-
 
 {{% details summary="Expand for more details"%}}
 
@@ -240,15 +239,16 @@ Team members post weekly async updates on the in progress issues using the [Dev 
 ## Useful Links
 
 - **Planning**
-  - [Issues Board By Assignee](https://gitlab.com/groups/gitlab-org/-/boards/9154815?label_name[]=group%3A%3Aeditor%20extensions)
-  - [Issues Board By Assignee](https://gitlab.com/groups/gitlab-org/-/boards/9651444?label_name%5B%5D=group%3A%3Aeditor%20extensions)
-  - [Milestones Planning Issues](https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/?sort=created_date&state=all&label_name%5B%5D=Planning%20Issue)
+  - <a href="https://gitlab.com/groups/gitlab-org/-/boards/9154815?label_name[]=group%3A%3Aeditor%20extensions" target="_blank">Issues Board By Assignee</a>
+  - <a href="https://gitlab.com/groups/gitlab-org/-/boards/9651444?label_name%5B%5D=group%3A%3Aeditor%20extensions" target="_blank">Issues Board By Status</a>
+  - <a href="https://gitlab.com/gitlab-org/editor-extensions/meta/-/issues/?sort=created_date&state=all&label_name%5B%5D=Planning%20Issue" target="_blank">Milestones Planning Issues</a>
 - **Dashboard & Monitoring**
-  - [Tableau code suggestions IDE metrics](https://10az.online.tableau.com/#/site/gitlab/views/PDCodeSuggestions/IDEMetrics)
-  - [Agent Platform Session Error Rates](https://session-error-rates-dashboard-87d159.gitlab.io/)
+  - <a href="https://10az.online.tableau.com/#/site/gitlab/views/PDCodeSuggestions/IDEMetrics" target="_blank">Tableau code suggestions IDE metrics</a>
+  - <a href="https://session-error-rates-dashboard-87d159.gitlab.io/" target="_blank">Agent Platform Session Error Rates</a>
+  - <a href="https://dashboards.gitlab.net/dashboards/f/editor-extensions/?orgId=1" target="_blank">Grafana Dashboard</a>
+  - <a href="https://10az.online.tableau.com/#/site/gitlab/views/DRAFTCentralizedGMAUDashboard/MetricReporting/48493d6c-cd11-45b9-bdc5-bf5242e0de0b/EditorExtensionsMAU?:iid=2" target="_blank">Tableau MAU</a>
+
 - **Miscellaneous**
-  - [Weekly Sync Meeting Agenda](https://docs.google.com/document/d/1UJg-Prf5qGjiGImvaYl5HNjMcJddoeE4u33Ri6SxQ6g)
-  - [Category Direction - Editor Extensions](https://about.gitlab.com/direction/create/editor_extensions/)
-  - [Team's Youtube Playlist](https://www.youtube.com/playlist?list=PL05JrBw4t0KoC0pFfuNOAQjKxe4_ypFKc) on GitLab Unfiltered Channel
-
-
+  - <a href="https://docs.google.com/document/d/1UJg-Prf5qGjiGImvaYl5HNjMcJddoeE4u33Ri6SxQ6g" target="_blank">Weekly Sync Meeting Agenda</a>
+  - <a href="https://about.gitlab.com/direction/create/editor_extensions/" target="_blank">Category Direction - Editor Extensions</a>
+  - <a href="https://www.youtube.com/playlist?list=PL05JrBw4t0KoC0pFfuNOAQjKxe4_ypFKc" target="_blank">Editor Extensions playlist</a> on the GitLab Unfiltered YouTube channel
