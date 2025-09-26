@@ -1450,11 +1450,11 @@ If an SDR will be out for a prolonged period of time, please follow the proper p
 
 ### Offboarding
 
-The full process for offboarding at GitLab differs based on whether it is voluntary or involuntary. These processes can be found on the [offboarding handbook page](/handbook/people-group/offboarding/#offboarding).
+The full process for offboarding at GitLab differs based on whether it is voluntary or involuntary. These processes can be found on the [offboarding handbook page](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854).
 
 #### Manager Offboarding Checklist
 
-- The people team will create an [offboarding issue](/handbook/people-group/offboarding/#offboarding), complete all 'Manager' tasks on the issue. If you have any questions use the #managers Slack channel or reach out to the People Operations team via HelpLab. You can also reach out to the assigned People Operations team member on the issue.
+- The people team will create an [offboarding issue](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854), complete all 'Manager' tasks on the issue. If you have any questions use the #managers Slack channel or reach out to the People Operations team via HelpLab. You can also reach out to the assigned People Operations team member on the issue.
 
 #### Sales Dev Handover Issue
 

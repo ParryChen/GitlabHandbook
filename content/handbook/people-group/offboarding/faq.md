@@ -19,11 +19,11 @@ Your access will be deactivated on your last day at 4pm (local time) on Monday-F
 
 Departing team members are encouraged to work with their Manager to compile and release an announcement in the #team-member-updates channel.  This should only take place once there is complete alignment with your leadership around the timelines involved and the impacted team/stakeholders have been informed.
 
-A guideline and template for managers has been provided in the [Communicating Departures Company-Wide](/handbook/people-group/offboarding#communicating-departures-company-wide) section of the Offboarding Guidelines which highlights options to add a little color to the announcement e.g. favourite contribution to the handbook in addition to outlining what [information should and should not](/handbook/people-group/offboarding#what-do-we-share).
+A guideline and template for managers has been provided in the [Communicating Departures Company-Wide](/handbook/people-group/offboarding#communicating-departures-company-wide) section of the Offboarding Guidelines which highlights options to add a little color to the announcement e.g. favourite contribution to the handbook in addition to outlining what [information should and should not](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854).
 
 ### When will I receive access to the Slack Channel `#gitlab-alumni`?
 
-If you are [eligible](/handbook/people-group/offboarding#gitlab-alumni-program) for the Alumni channel, you will receive an email within 3 business days after offboarding.
+If you are [eligible](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) for the Alumni channel, you will receive an email within 3 business days after offboarding.
 
 ### Is there anything I need to do before my last day?
 

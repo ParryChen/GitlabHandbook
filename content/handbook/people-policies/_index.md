@@ -136,7 +136,7 @@ The image GitLab projects to the public is reflected in the appearance of our te
 
 ### Job Abandonment
 
-When a team member is absent from work for **three consecutive workdays**, there is no entry on the availability calendar for time off, and fails to contact their supervisor, they may be [terminated](/handbook/people-group/offboarding/#involuntary-terminations) for job abandonment unless otherwise required by law. If a manager is unable to reach a team member via email or Slack within a 24 hour period they should contact their [People Business Partner](/handbook/people-group/#how-to-reach-the-right-member-of-the-people-group). The People Business partner will access the team member's information to obtain additional contact methods and numbers. The manager and People Business Partner will create an action plan to make all attempts to contact the team member.
+When a team member is absent from work for **three consecutive workdays**, there is no entry on the availability calendar for time off, and fails to contact their supervisor, they may be [terminated](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) for job abandonment unless otherwise required by law. If a manager is unable to reach a team member via email or Slack within a 24 hour period they should contact their [People Business Partner](/handbook/people-group/#how-to-reach-the-right-member-of-the-people-group). The People Business partner will access the team member's information to obtain additional contact methods and numbers. The manager and People Business Partner will create an action plan to make all attempts to contact the team member.
 
 Throughout this process, managers and People Business Partners must maintain detailed records of: dates and times of all contact attempts, methods used for each attempt, any responses or information received, consultation with other GitLab teams (if applicable), and jurisdiction-specific considerations.
 
@@ -249,7 +249,7 @@ Any questions or concerns? Please feel free to contact the People Operations tea
 - [Paid Time Off](/handbook/people-group/paid-time-off/)
 - [General Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/)
 - [Leave of Absence](/handbook/people-policies/leave-of-absence/)
-- [Return of Property](/handbook/people-group/offboarding/#returning-property-to-gitlab)
+- [Return of Property](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)
 
 ## GitLab Legal Policies
 

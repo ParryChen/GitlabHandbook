@@ -108,6 +108,6 @@ Exceptions to this policy must be approved by the People Operations team.
 ## References
 
 - [Information Security Parent Policy](/handbook/security/)
-- [GitLab Offboarding](/handbook/people-group/offboarding/)
+- [GitLab Offboarding](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)
 - [GitLab Offboarding FAQ](/handbook/people-group/offboarding/faq/)
 - [Offboarding Automation Flow](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854)

@@ -104,7 +104,7 @@ Our entire workforce is remote, making it easier for people of diverse backgroun
 
 Our approach to talent management is underscored by our values, particularly of transparency and diversity, inclusion, and belonging. It is also bolstered by the resources we provide to help our team members grow and succeed.
 
-Through our website and [handbook](/handbook/), we are transparent about [available positions](https://about.gitlab.com/jobs/all-jobs/), [benefits](/handbook/total-rewards/), [job descriptions](/job-families/), [onboarding](/handbook/people-group/general-onboarding/) and [offboarding](/handbook/people-group/offboarding/) procedures, facilitating connections with various internal groups, and much more.
+Through our website and [handbook](/handbook/), we are transparent about [available positions](https://about.gitlab.com/jobs/all-jobs/), [benefits](/handbook/total-rewards/), [job descriptions](/job-families/), [onboarding](/handbook/people-group/general-onboarding/) and [offboarding](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854) procedures, facilitating connections with various internal groups, and much more.
 
 We also work to build a diverse team to drive extraordinary outcomes by expanding outreach and inclusivity initiatives to increase the number of team members and our Manager+ population who identify as part of an underrepresented group.
 
