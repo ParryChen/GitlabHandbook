@@ -306,20 +306,13 @@ If a user was created in Snowflake either before the implementation of SCIM via 
 
 When a user needs a role , i.e `analyst_core` role beyond the standard `snowflake_analyst` or `snowflake_analyst_safe` roles, this needs to go through Permifrost and so `roles.yml` must be updated.
 
-There are two ways to do this, via CI job, and Manual Approach.
+<details><summary>instructions</summary>
 
-#### CI Job Approach
+**Key user and role concepts:**
 
-1. **Run CI jobs** following the [MR template](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/.gitlab/merge_request_templates/snowflake_provisioning.md)
-2. After the two CI jobs complete, **add the extra role**, i.e `analyst_core` to the user in `roles.yml`
-
-If you use the CI job approach, you will not have to worry about whether or not the user exists in `roles.yml` and in Snowflake.
-
-#### Manual Approach (Alternative)
-
-<details><summary>Click to expand</summary>
-
-If you prefer to handle this outside of CI jobs, you'll need to determine the current state first:
+* **User**: The individual person (e.g., `jdoe`)
+* **User role**: The user's individual role that matches their username (e.g., `jdoe` role)
+* **Service account role**: Functional roles like `loader`, `snowplow`, etc. that get granted to user roles
 
 **Step 1: Check if user exists:**
 
@@ -328,18 +321,32 @@ This query should tell you if the user exists, and also how it was created:
 ```sql
 SELECT name, created_on, deleted_on, disabled, owner
 FROM SNOWFLAKE.ACCOUNT_USAGE.users
-WHERE LOWER(name) IN 'username';
+WHERE LOWER(name) IN ('username');
 ```
 
-**Step 2: Handle accordingly based on user's current state:**
+**Step 2: Create user role if necessary:**
 
-* **User created via Permifrost/Security Admin:** Just add the extra role to `roles.yml`
-* **User created via Okta:** Add user + extra role to `roles.yml` + create just the role in Snowflake
-* **User never provisioned:** Add user + extra role to `roles.yml` + create user and role in Snowflake
+You will have to create the user's role (e.g., `jdoe`) if the user was provisioned via Lumos/Okta.
+
+This can be done by updating the terraform in [snowflake-infrastructure/infra/roles.tf](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/blob/main/infra/roles.tf).
+
+**Step 3: Handle accordingly based on user's current state:**
+
+* **User created via Lumos/Okta:**
+  * create the user role in terraform per previous step
+  * Grant the service account role to the user role in `roles.yml`
+* **User created via Permifrost/Security Admin:** Just grant the service account role (e.g., `loader`) to the user role in `roles.yml`
+* **User never provisioned:** Provision via Permifrost:
+  * Create user role in terraform, per previous step
+  * Create user in Snowflake (via CI job `👥 users_snowflake_provisioning_snowflake` or manually)
+  * In `roles.yml`, add the following (this can also be done via `📚 roles_yaml_snowflake_provisioning`):
+    * User
+    * User role
+    * Any additional service account roles (e.g., `loader`) to the user role
 
 </details>
 
-**Important:** All extra roles must always be added to `roles.yml` (Permifrost), regardless of the approach used.
+**Important:** All service account role grants must always be added to `roles.yml` (Permifrost), regardless of the approach used.
 
 ### Additional Access Reminders
 
