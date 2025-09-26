@@ -342,6 +342,23 @@ The Growth stage tracks number of experiments deployed as a development metric. 
 New experiments added to the codebase using [experiment feature flags](https://docs.gitlab.com/ee/development/feature_flags/#experiment-type) are tracked until removal.
 Current experiments shows the total number of experiments in the codebase (pending, active, or concluded and ready to be removed).
 
+## Internal Demo Days
+
+Demo Days create a lightweight but recurring forum to share information across the Growth stage, enabling visibility into active development, experiments, and technical improvements happening within different groups.
+
+Time: 8:00 AM PST / 11:00 AM EST / 5:00 PM CET / 4:00 PM GMT (~45 mins)
+
+1. Every two weeks, Growth EM + PMs will be selecting presenters from completed experiments, feature releases, and technical improvements. Voluntary participations are also encouraged.
+2. Demo nominations will be added to the [agenda](tbd) atleast 3 days before the scheduled date. No more than 2 presenter to be selected for a demo day to keep it minimal but contextual.
+3. Each presenter will get 20 minutes including demonstration and Q&As.
+4. All demos will be recorded and uploaded to GitLab Unfiltered [Growth Demo Day Playlist](tbd).
+
+Note:
+
+1. Demo days should focus on spreading awareness of current work impacting customers and team, soliciting feedback to improve solutions, and identifying gaps in collective understanding of Growth initiatives.
+2. Demos may showcase work-in-progress or ongoing development, not necessarily finished or merged work.
+3. The internal demos are not formal review gates or lengthy technical deep-dives. Keep presentations practical, outcome-focused, and encourage interactive discussion rather than one-way presentations.
+
 ## Team Days
 
 On occasion we hold virtual team days or meetings to take a break and participate in fun, social activities with our Growth counterparts.
