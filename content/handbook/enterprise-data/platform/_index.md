@@ -334,12 +334,12 @@ WHERE LOWER(name) IN ($username);
 
 **Step 2: Handle accordingly based on user's current state:**
 
-* **_State:_ User already exists in `roles.yml`:**
+* ***State:* User already exists in `roles.yml`:**
   * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
-* **_State:_ User exists in Snowflake, but needs a [user role](/handbook/enterprise-data/platform/#user-roles) created for `roles.yml`:**
+* ***State:* User exists in Snowflake, but needs a [user role](/handbook/enterprise-data/platform/#user-roles) created for `roles.yml`:**
   * Add the user role to [snowflake-infrastructure/infra/roles.tf](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/blob/main/infra/roles.tf)
   * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
-* **_State:_ User does not exist in Snowflake:**
+* ***State:* User does not exist in Snowflake:**
   * Create user in Snowflake
     * The requesting user can do this step themselves via Lumos
     * sometimes it's easier in bulk requests for the provisioner to do this. options include:
@@ -347,7 +347,6 @@ WHERE LOWER(name) IN ($username);
       * manually using snowflake commands
   * Add the user role to [snowflake-infrastructure/infra/roles.tf](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/blob/main/infra/roles.tf)
   * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
-
 
 </details>
 
