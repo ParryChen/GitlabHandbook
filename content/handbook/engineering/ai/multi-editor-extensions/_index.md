@@ -160,7 +160,8 @@ If you want to bring an issue to the attention of the team, please create an iss
 
 1. **EM + PM async pre-pass**: Review the backlog, slack pings, re-order, de-duplicate, link and move issues as needed to prepare the initial draft update of the [Rolling Backlog Issue](#rolling-backlog-issue)
 
-2. **Team async review (timebox ~30 min, triggered by Slack reminder)**: Review the [Rolling Backlog Issue](#rolling-backlog-issue), include any issues you want to push forward, and validate the current priorities if they make sense, and comment as needed
+2. **Team async review (timebox ~30 min)**: Review the [Rolling Backlog Issue](#rolling-backlog-issue), include any issues you want to push forward, and validate the current priorities if they make sense, and comment as needed
+   - EM will create a ticket to trigger this review and assign all engineers, please unassign yourself when you finish review
    - Feel free to move issues directly, just please comment your reasoning and tag EM + PM
    - Please bring your own tech improvement issue you want to include
    - Don't spend time deep investigating any issue at this point, just high level overview of the priorities is enough
