@@ -68,13 +68,9 @@ GitLab’s Customer Advocacy (CA) team elevates customer stories and voices at s
 
 To request a customer to speak at and/or otherwise support an event, please open the [Customer Speaker Request](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/product-marketing/-/issues/new?issuable_template=customer-speaker-request) issue template a minimum of 60 days before the event and assign it to Jocelyn Hernández Vázquez.
 
-#### SLA
-
-60 days prior to event
-
 #### Corporate Events
 
-At this time, CA supports customer speaker sourcing for Corporate Events.
+At this time, CA supports customer speaker sourcing for Corporate Events based on a 60 day SLA.
 
 #### Regional Marketing
 
