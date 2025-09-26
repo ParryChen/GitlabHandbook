@@ -297,7 +297,7 @@ We have a [checklist for writers in the blog handbook](/handbook/marketing/blog/
 
 #### Are the images inclusive?
 
-- Are images (cover image and any screengrabs) [inclusive](/handbook/marketing/blog/#inclusive-photos)?
+- Are images (cover image and any screengrabs) [inclusive](/handbook/marketing/blog/)?
 - Is the alternative text descriptive (for SEO and accessibility)? If not, tag the author or make the change yourself. Here are some [tips on writing descriptive alternative text](https://moz.com/learn/seo/alt-text).
 
 #### Is the writing inclusive?
