@@ -68,7 +68,6 @@ Credits are Snowflake's billing unit for AI services and compute resources
 | llama3.1-70b | 1.21 | $3.63 | $36.30 |
 | claude-4-sonnet | 2.55 | $7.65 | $76.50 |
 
-
 *Based on $3.00/credit (Enterprise Edition, US regions). 
 
 ### Understanding Token-Based Billing
@@ -106,7 +105,6 @@ Snowflake provides several AI functions through the CORTEX namespace:
 | **Balanced** | `mixtral-8x7b`, `llama4-maverick` | 0.22-0.25 | Most general-purpose tasks |
 | **Performance** | `llama3.1-70b`, `snowflake-arctic` | 0.84-1.21 | Complex analysis, nuanced reasoning |
 | **Premium** | `claude-4-sonnet`, `mistral-large2` | 2.55-1.95 | Customer-facing content, highest quality |
-
 
 💡 **Cost Tip**: Use specialized functions (SENTIMENT, SUMMARIZE, EXTRACT_ANSWER) whenever possible - they're 3-30x cheaper than using COMPLETE for the same tasks!
 
@@ -225,7 +223,7 @@ In order to control costs, we have budgets in place. These budgets applies to na
 
 When you exceed 250 credits in a single day:
 
-1. AI function access is **automatically revoked**
+1. AI function access is **revoked**
 2. An issue is created in the analytics project  
 3. You must contact the Data Platform Team for restoration
 4. Access will only be restored after review and approval
