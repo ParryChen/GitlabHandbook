@@ -64,16 +64,16 @@ Anything outside of the standard set-up does not fall under the 7 business day S
 
 If you are planning a program that requires anything outside of the standard set-up, bring MOps in early during your planning process. We can help guide you on the best way to use our available technology to reach your goals and keep your program timeline on track.
 
-#### Field Marketing
+#### Regional Marketing
 
-Please see Field Marketing SLAs pertaining to this process [here](/handbook/marketing/field-marketing/#slas).
+Please see Regional Marketing SLAs pertaining to this process [here](/handbook/marketing/field-marketing/#slas).
 
 ### Triage Steps
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-1. **Field Marketing / Corporate Events**: Create a new project using either the Regional Marketing or Corporate Events template. For Field Marketing, this process is automated through a sync from GitLab > Asana. 
-1. **Field Marketing / Corporate Events**: If the copy references analyst reports, the FMM must open the [Analyst Citation Review issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/product-marketing/-/issues/new?issuable_template=AR-CitationReview) and associate it to the MOps email request. You do not need to complete the entire issue, but you must link the email issue and the copy doc with your proposed copy. To expedite email approval, you can use the content found [here](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/product-marketing/-/issues/7130#previously-approved-email-copy-still-requires-reapproval) as it is most likely to be approved quickly. We do not have previously approved landing page copy.
-1. **Field Marketing / Corporate Events**: For Field Marketing, follow the steps outlined in [Project Management](/handbook/marketing/marketing-operations/campaign-operations/#project-management).
+1. **Regional Marketing / Corporate Events**: Create a new project using either the Regional Marketing or Corporate Events template. For Regional Marketing, this process is automated through a sync from GitLab > Asana. 
+1. **Regional Marketing / Corporate Events**: If the copy references analyst reports, the FMM must open the [Analyst Citation Review issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/product-marketing/-/issues/new?issuable_template=AR-CitationReview) and associate it to the MOps email request. You do not need to complete the entire issue, but you must link the email issue and the copy doc with your proposed copy. To expedite email approval, you can use the content found [here](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/product-marketing/-/issues/7130#previously-approved-email-copy-still-requires-reapproval) as it is most likely to be approved quickly. We do not have previously approved landing page copy.
+1. **Regional Marketing / Corporate Events**: For Regional Marketing, follow the steps outlined in [Project Management](/handbook/marketing/marketing-operations/campaign-operations/#project-management).
     - At this time, all details must be provided and final (including copy reviewed by relevant stakeholders, and all hyperlinks double-checked and confirmed).
     - The requested send date is the due date of the task. If the requested send date is less than 7 Business Days from the date it is passed to Mktg Ops, the date of the issue may be scheduled 7 business days out to abide by SLAs. This is at the discretion of Mktg Ops based on other work in progress and upcoming. Please note that we do not send invites or follow-up emails on Thursdays.
 1. **Lifecycle**: Reviews the email copy and once final and approved, update the “Lifecycle Approval Status” custom field to `Copy approved, layout pending` and close the subtask.
@@ -81,11 +81,11 @@ Please see Field Marketing SLAs pertaining to this process [here](/handbook/mark
 1. **MktgOps**: DRI sends a test email to the FMM/FMC listed in the project and posts a screenshot of the email in the issue.
 1. **MktgOps**: DRI comments into the issue tagging the reviewers/approvers and documenting that the test email was sent to their inbox and changes status label to `FM Review Required` and close the subtask.
 1 **Lifecycle** Review the layout and once approved, update the “Lifecycle Approval Status” custom field to `Email fully approved` and close the subtask.
-1. **Field Marketing / Corporate Events**: The approver must complete all steps in the [Business Owner Email QA checklist](/handbook/marketing/lifecycle-marketing/email-processes-requests/#qa-checklist-requestor) approve email (or provide corrections) via comment in the task
+1. **Regional Marketing / Corporate Events**: The approver must complete all steps in the [Business Owner Email QA checklist](/handbook/marketing/lifecycle-marketing/email-processes-requests/#qa-checklist-requestor) approve email (or provide corrections) via comment in the task
     - SLA: 24 hours *from when the test email is sent and comment added to issue). Feedback and approval in a timeley manner is critical.
 1. **MktgOps**: DRI makes any necessary corrections. If no corrections needed and approval provided by reviewer and Lifecycle, DRI sets the email to send (time for send to be determined in copy doc or using the standard send times) and adds the status label `Scheduled to Send` to the task
 1. **MktgOps**: DRI checks that email was sent, confirms in comments (tagging issue requester), paste a screenshot of the preliminary send report, and closes out the subtask. The main task will close automatically upon closure of the final subtask.
-1. **Field Marketing / Corporate Events** Post event reporting. To Request a full Marketo Recap reporting, please  request in the Follow Up email sub issue.
+1. **Regional Marketing / Corporate Events** Post event reporting. To Request a full Marketo Recap reporting, please  request in the Follow Up email sub issue.
 
 ### Responsibilities of email requesters
 <!-- DO NOT CHANGE THIS ANCHOR -->
@@ -111,7 +111,7 @@ Note that if questions arise, ask in the `#mktgops` Slack channel.
 
 Due to nurture protocols, we do not send non-operational emails (invites, follow-ups) on Thursdays.
 
-If the Field Marketer/Event Manager does not provide a specific time, then emails will send at the following times:
+If the Regional Marketer/Event Manager does not provide a specific time, then emails will send at the following times:
 
 - AMER label: 9 AM ET
 - EMEA label: 10 AM CET
