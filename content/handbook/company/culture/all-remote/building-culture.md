@@ -165,7 +165,7 @@ Whatever behavior you reward will become your values. New hires and promotions s
 1. Criteria we use for our [annual compensation review](/handbook/total-rewards/compensation/compensation-review-cycle/).
 1. Criteria we use for [promotions](/handbook/people-group/promotions-transfers/).
 1. Criteria we use to [manage underperformance](/handbook/leadership/underperformance/).
-1. We do when we [let people go](/handbook/people-group/offboarding).
+1. We do when we [let people go](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854).
 1. We give value awards for during [Contribute](/handbook/company/culture/summit/).
 
 In negative feedback, one should be specific about what the problem is. For example, saying someone is "[not living the values](https://hbr.org/2017/05/how-corporate-values-get-hijacked-and-misused)" isn't helpful.
