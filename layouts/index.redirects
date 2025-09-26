@@ -215,3 +215,6 @@
 /handbook/eba/vp-scheduling/ /handbook/eba/ 301
 /handbook/people-group/employment-branding/awards-process/ /handbook/people-group/employment-branding/ 301
 /handbook/people-group/employment-branding/glassdoor-escalation/ /handbook/people-group/employment-branding/ 301
+
+# Paid Time Off move to Time Off Types - remove 2025-09-24
+/handbook/people-group/paid-time-off/ /handbook/people-group/time-off-and-absence/time-off-types/ 301
