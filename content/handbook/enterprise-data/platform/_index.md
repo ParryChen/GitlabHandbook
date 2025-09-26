@@ -304,49 +304,52 @@ If a user was created in Snowflake either before the implementation of SCIM via 
 
 ### Provisioning Additional Access
 
-When a user needs a role , i.e `analyst_core` role beyond the standard `snowflake_analyst` or `snowflake_analyst_safe` roles, this needs to go through Permifrost and so `roles.yml` must be updated.
+When a user needs a role , i.e `analyst_core` role beyond the standard `snowflake_analyst` or `snowflake_analyst_safe` roles, this needs to go through permifrost and so [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) must be updated. Please refer to our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm) for more information about how we use permifrost.
 
 <details><summary>instructions</summary>
 
-**Key user and role concepts:**
+**Step 1: Check current access state:**
 
-* **User**: The individual person (e.g., `jdoe`)
-* **User role**: The user's individual role that matches their username (e.g., `jdoe` role)
-* **Service account role**: Functional roles like `loader`, `snowplow`, etc. that get granted to user roles
+Check to see if the user is already provisioned via permifrost by searching for the username in [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml).
+If the username is not present in `roles.yml`, you will likely need to create the role and maybe the user in Snowflake.
 
-**Step 1: Check if user exists:**
-
-This query should tell you if the user exists, and also how it was created:
+This state can be verified in Snowflake using the following query, which will return a row for the user and the user role in Snowflake if they exist.
 
 ```sql
-SELECT name, created_on, deleted_on, disabled, owner
+SET username = 'username';
+SELECT
+ 'user' AS record,
+ name, created_on,deleted_on,
+ disabled, owner
 FROM SNOWFLAKE.ACCOUNT_USAGE.users
-WHERE LOWER(name) IN ('username');
+ WHERE LOWER(name) IN ($username)
+UNION
+SELECT
+  'role' AS record,
+  name, created_on, deleted_on,
+  null AS disabled, owner
+FROM SNOWFLAKE.ACCOUNT_USAGE.ROLES
+WHERE LOWER(name) IN ($username);
 ```
 
-**Step 2: Create user role if necessary:**
+**Step 2: Handle accordingly based on user's current state:**
 
-You will have to create the user's role (e.g., `jdoe`) if the user was provisioned via Lumos/Okta.
+* **_State:_ User already exists in `roles.yml`:**
+  * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
+* **_State:_ User exists in Snowflake, but needs a [user role](/handbook/enterprise-data/platform/#user-roles) created for `roles.yml`:**
+  * Add the user role to [snowflake-infrastructure/infra/roles.tf](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/blob/main/infra/roles.tf)
+  * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
+* **_State:_ User does not exist in Snowflake:**
+  * Create user in Snowflake
+    * The requesting user can do this step themselves via Lumos
+    * sometimes it's easier in bulk requests for the provisioner to do this. options include:
+      * via CI job `👥 users_snowflake_provisioning_snowflake`
+      * manually using snowflake commands
+  * Add the user role to [snowflake-infrastructure/infra/roles.tf](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/blob/main/infra/roles.tf)
+  * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
 
-This can be done by updating the terraform in [snowflake-infrastructure/infra/roles.tf](https://gitlab.com/gitlab-data/snowflake-infrastructure/-/blob/main/infra/roles.tf).
-
-**Step 3: Handle accordingly based on user's current state:**
-
-* **User created via Lumos/Okta:**
-  * create the user role in terraform per previous step
-  * Grant the service account role to the user role in `roles.yml`
-* **User created via Permifrost/Security Admin:** Just grant the service account role (e.g., `loader`) to the user role in `roles.yml`
-* **User never provisioned:** Provision via Permifrost:
-  * Create user role in terraform, per previous step
-  * Create user in Snowflake (via CI job `👥 users_snowflake_provisioning_snowflake` or manually)
-  * In `roles.yml`, add the following (this can also be done via `📚 roles_yaml_snowflake_provisioning`):
-    * User
-    * User role
-    * Any additional service account roles (e.g., `loader`) to the user role
 
 </details>
-
-**Important:** All service account role grants must always be added to `roles.yml` (Permifrost), regardless of the approach used.
 
 ### Additional Access Reminders
 
