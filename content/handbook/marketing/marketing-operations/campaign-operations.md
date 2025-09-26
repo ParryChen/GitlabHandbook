@@ -28,7 +28,7 @@ If you are managing a project in Asana, the required tasks for MOps support on e
 ### Process documentation shortcuts
 <!-- DO NOT CHANGE THIS ANCHOR -->
 
-- [Sales Nominated Invitations](/handbook/marketing/lifecycle-marketing/email-processes-requests/#sales-nominated)
+- [Sales Nominated Invitations](/handbook/marketing/lifecycle-marketing/email-processes-requests/#sales-nominated-flows-in-marketo)
 - [Marketo Program + Salesforce Campaigns](/handbook/marketing/marketing-operations/campaigns-and-programs/#marketo-program-and-salesforce-campaign-set-up)
 - [Workshop Landing Page and Marketo Setup](/handbook/marketing/field-marketing/field-marketing-owned-virtual-events/#virtual-workshop-logistical-set-up)
 
@@ -39,20 +39,22 @@ All email and landing page builds are handled in Asana.
 [Video Explainer (3-minute video)](https://drive.google.com/file/d/18rRtY0YUMphfY9ztPNX7PNO1z5Ju1B_7/view?usp=sharing)
 
 **Process**
-* FMM completes copy. Do not complete the next steps until copy is complete. 
-* FMM moves the "Write Copy" task to the appropriate section in the project. To move a task, you can either drag and drop it to the section you want, or if you are on the task, select the down arrow next to the project name and select the appropriate section.
-* The system will create any necessary subtasks and assign Lifecycle and MOps. This process takes a minute, so please wait until the process is complete.
-* FMM checks the due date on the main task and adjusts to the desired send date or Landing Page live date. Please be sure to stay in line with [SLAs](/handbook/marketing/marketing-operations/campaign-operations/#slas) and we do not send invite or follow-up emails on Thursday.
-* Communicate via comments with Lifecycle and MOps. FMM will not have a task assigned to them, but they will need to approve and provide input when requested by the team. You will be able to find comments in your Asana Inbox.
+
+- FMM completes copy. Do not complete the next steps until copy is complete. 
+- FMM moves the "Write Copy" task to the appropriate section in the project. To move a task, you can either drag and drop it to the section you want, or if you are on the task, select the down arrow next to the project name and select the appropriate section.
+- The system will create any necessary subtasks and assign Lifecycle and MOps. This process takes a minute, so please wait until the process is complete.
+- FMM checks the due date on the main task and adjusts to the desired send date or Landing Page live date. Please be sure to stay in line with [SLAs](/handbook/marketing/marketing-operations/campaign-operations/#slas) and we do not send invite or follow-up emails on Thursday.
+- Communicate via comments with Lifecycle and MOps. FMM will not have a task assigned to them, but they will need to approve and provide input when requested by the team. You will be able to find comments in your Asana Inbox.
 
 **Sections**
-* Landing Page Requests (all types) - If your "Write Copy" task is for the landing page and your copy is complete, move the task to this section.
-* Email Requests (non-workshop) - Use this section if your email requires Lifecycle review. All non-workshop emails require Lifecycle review.
-* Email Requests (Workshop) - Use this section if your email does not require Lifeycle review. Reminder emails and Workshop emails do not require Lifecycle review.
+
+- Landing Page Requests (all types) - If your "Write Copy" task is for the landing page and your copy is complete, move the task to this section.
+- Email Requests (non-workshop) - Use this section if your email requires Lifecycle review. All non-workshop emails require Lifecycle review.
+- Email Requests (Workshop) - Use this section if your email does not require Lifeycle review. Reminder emails and Workshop emails do not require Lifecycle review.
  
 ### Shortcut list views
 <!-- DO NOT CHANGE THIS ANCHOR -->
-* [Marketing Operations Support board](https://app.asana.com/1/306855239930259/project/1209435555145979/board/1209446656810646)
+[Marketing Operations Support board](https://app.asana.com/1/306855239930259/project/1209435555145979/board/1209446656810646)
 
 ### SLAs
 
@@ -77,11 +79,11 @@ Please see Regional Marketing SLAs pertaining to this process [here](/handbook/m
     - At this time, all details must be provided and final (including copy reviewed by relevant stakeholders, and all hyperlinks double-checked and confirmed).
     - The requested send date is the due date of the task. If the requested send date is less than 7 Business Days from the date it is passed to Mktg Ops, the date of the issue may be scheduled 7 business days out to abide by SLAs. This is at the discretion of Mktg Ops based on other work in progress and upcoming. Please note that we do not send invites or follow-up emails on Thursdays.
 1. **Lifecycle**: Reviews the email copy and once final and approved, update the “Lifecycle Approval Status” custom field to `Copy approved, layout pending` and close the subtask.
-1. **MktgOps**: DRI completes the setup in Marketo, and for email, completes all steps on the [Technical Email QA checklist](/handbook/marketing/lifecycle-marketing/email-processes-requests/#qa-checklist-technical).
+1. **MktgOps**: DRI completes the setup in Marketo, and for email, completes all steps on the [Technical Email QA checklist](/handbook/marketing/lifecycle-marketing/email-processes-requests/#email-qa-checklist---technical).
 1. **MktgOps**: DRI sends a test email to the FMM/FMC listed in the project and posts a screenshot of the email in the issue.
 1. **MktgOps**: DRI comments into the issue tagging the reviewers/approvers and documenting that the test email was sent to their inbox and changes status label to `FM Review Required` and close the subtask.
 1 **Lifecycle** Review the layout and once approved, update the “Lifecycle Approval Status” custom field to `Email fully approved` and close the subtask.
-1. **Regional Marketing / Corporate Events**: The approver must complete all steps in the [Business Owner Email QA checklist](/handbook/marketing/lifecycle-marketing/email-processes-requests/#qa-checklist-requestor) approve email (or provide corrections) via comment in the task
+1. **Regional Marketing / Corporate Events**: The approver must complete all steps in the [Business Owner Email QA checklist](/handbook/marketing/lifecycle-marketing/email-processes-requests/#email-qa-checklist---business-owner) approve email (or provide corrections) via comment in the task
     - SLA: 24 hours *from when the test email is sent and comment added to issue). Feedback and approval in a timeley manner is critical.
 1. **MktgOps**: DRI makes any necessary corrections. If no corrections needed and approval provided by reviewer and Lifecycle, DRI sets the email to send (time for send to be determined in copy doc or using the standard send times) and adds the status label `Scheduled to Send` to the task
 1. **MktgOps**: DRI checks that email was sent, confirms in comments (tagging issue requester), paste a screenshot of the preliminary send report, and closes out the subtask. The main task will close automatically upon closure of the final subtask.
@@ -92,7 +94,7 @@ Please see Regional Marketing SLAs pertaining to this process [here](/handbook/m
 
 - Issue (email) requesters are responsible for submitting **all details**, including **final approved copy**, reviewed by all stakeholders, PRIOR to moving the task.
 - Issue (email) requesters are responsible for **timely feedback and answers**.
-- Issue (email) requesters are responsible for **FINAL QA** (including spelling, grammar, readability, and checking that all links direct to the proper URLs and contain proper tracking parameters). Refer to the [QA checklist](/handbook/marketing/lifecycle-marketing/email-processes-requests/#qa-checklist-requestor).
+- Issue (email) requesters are responsible for **FINAL QA** (including spelling, grammar, readability, and checking that all links direct to the proper URLs and contain proper tracking parameters). Refer to the [QA checklist](/handbook/marketing/lifecycle-marketing/email-processes-requests/#email-qa-checklist---business-owner).
 
 ### Review Process
 
@@ -133,6 +135,6 @@ Should a requested send time be missed, MktgOps can schedule the email within 8 
 - When using the URL in emails or other uses with utm values, Marketo page URLs (starting with page.gitlab.com) should not have a `/` at the end of the page URL before the `?`. This will likely cause the page to redirect. (Correct example: `https://page.gitlab.com/webcast-example?{{my.utm}}`).
 - When using the URL in emails or other uses with utm values, about.gitlab.com page URLs (starting with about.gitlab.com) must have a `/` at the end of the page URL before the `?`. Omitting the `/` can cause the form not to display on the page. (Correct example: `https://about.gitlab.com/webcast-example/?{{my.utm}}`).
 - For localized emails, be sure to use the [Localized Email Snippet](/handbook/marketing/marketing-operations/marketo/#snippets)
-- Prior to sending to the business owner review, the email creator must complete all steps in the [Technical email QA checklist](/handbook/marketing/lifecycle-marketing/email-processes-requests/#qa-checklist-technical)
+- Prior to sending to the business owner review, the email creator must complete all steps in the [Technical email QA checklist](/handbook/marketing/lifecycle-marketing/email-processes-requests/#email-qa-checklist---technical)
 
 ### Technical set-up - landing pages
