@@ -143,12 +143,9 @@ These functions require **model selection** and costs vary based on your choice:
 
 | Function Category | Price Range (Credits/M Tokens) | Purpose |
 |-------------------|--------------------------------|---------|
-| **Text Generation/Completion** |
 | `SNOWFLAKE.CORTEX.COMPLETE` | 0.05 - 12.00 | Text generation, completion, custom tasks |
-| **Text Embeddings** |
 | `SNOWFLAKE.CORTEX.EMBED_TEXT_768` | 0.03 | Basic text embeddings (768 dimensions) |
 | `SNOWFLAKE.CORTEX.EMBED_TEXT_1024` | 0.05 - 0.07 | Advanced text embeddings (1024 dimensions) |
-| **Multimodal Embeddings** |
 | `SNOWFLAKE.CORTEX.EMBED_IMAGE_1024` | 0.06 | Image and text embeddings |
 
 ## ⚡ Quick Start Checklist
@@ -365,11 +362,11 @@ FROM sample_text;
 ## Monitoring & Support
 
 ### Daily Usage Tracking
+
 Monitor your daily credit consumption against the 250 credit limit:
 
 ```sql
-
-sql-- Check current daily usage and remaining capacity
+-- Check current daily usage and remaining capacity
 WITH daily_usage AS (
     SELECT 
         SUM(h.TOKEN_CREDITS) as credits_used_today
@@ -409,10 +406,10 @@ ORDER BY h.TOKEN_CREDITS DESC
 LIMIT 10;
 ``` 
 
-
 ### Troubleshooting Common Issues
 
 #### High Token Consumption
+
 **Problem: Approaching or exceeding daily credit limits**
 
 **Diagnostic Steps:**
@@ -429,6 +426,7 @@ Solutions:
 - Process in smaller, controlled batches
 
 #### Function Timeouts
+
 **Problem: AI function queries failing or timing out** 
 
 Solutions:
@@ -439,6 +437,7 @@ Solutions:
 - Split complex queries into multiple steps
 
 #### Inconsistent Results
+
 **Problem: AI functions returning variable or unexpected outputs** 
 
 Solutions:
@@ -485,6 +484,7 @@ SHOW PARAMETERS LIKE 'CORTEX_MODELS_ALLOWLIST' IN ACCOUNT;
 ```
 
 #### Step 1.2: Revoke All Database Roles from PUBLIC
+
 Remove Cortex access from the PUBLIC role, which affects all users by default:  
 
 ```sql
@@ -501,6 +501,7 @@ REVOKE USAGE ON SCHEMA SNOWFLAKE.MODELS FROM ROLE PUBLIC;
 ```
 
 #### Step 1.3: Revoke Model Application Roles
+
 Remove access to specific LLM models through application roles:
 
 ```sql
@@ -518,6 +519,7 @@ REVOKE APPLICATION ROLE SNOWFLAKE."CORTEX-MODEL-ROLE-GEMMA-7B" FROM ROLE PUBLIC;
 ```
 
 #### Step 1.4: Audit and Revoke from Existing Roles
+
 Identify and clean up any existing Cortex permissions on custom roles:
 
 ```sql
@@ -539,6 +541,7 @@ REVOKE DATABASE ROLE SNOWFLAKE.CORTEX_ANALYST_USER FROM ROLE analytic_engineer;
 ```
 
 #### Step 1.5: Verification of Complete Lockdown
+
 Verify that all Cortex access has been removed:
 
 ```sql
@@ -564,6 +567,7 @@ SELECT SNOWFLAKE.CORTEX.COMPLETE('llama3.1-8b', 'test');
 -- Return to ACCOUNTADMIN for next phase
 USE ROLE ACCOUNTADMIN;
 ```
+
 Next Steps
 
 **Document incident:** Record all actions taken and verification results. 
