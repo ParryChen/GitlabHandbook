@@ -1,6 +1,6 @@
 ---
 title: "Intake Process"
-description: "Defines the intake and prioritization funnel for Database Operations requests.
+description: "Defines the intake and prioritization funnel for Database Operations requests."
 ---
 
 ## Funnel
