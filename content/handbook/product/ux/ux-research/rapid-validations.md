@@ -7,9 +7,9 @@ While comprehensive research provides valuable deep insights, teams often need f
 
 ## What are Rapids
 
-Rapids are usually set up for a product domain or an initiative, as a continuously running research programme that runs on a **two weeks** cycly, answering focused questions like: *Should we build this? Does our approach make sense? Will users find value?*
+Rapids are usually set up for a product domain or an initiative, as a continuously running research programme that runs on a **two weeks** cycle, answering focused questions like: *Should we build this? Does our approach make sense? Will users find value?*
 
-UX Researcher responsible for the product domain or the initiative works with the Product Design Manager, and the Product Manager to assess whether Rapids is needed, and when, based on how fast the team is moving, and how much research is needed. Rapids are usually set up when the team needs to adopt a move fast, learn fast delivery model, and paused when the team switch to the plan thoroughly, move deliberately model.
+UX Researcher responsible for the product domain or the initiative works with the Product Design Manager, and the Product Manager to assess whether Rapids is needed, and when, based on how fast the team is moving, and how much research is required. Rapids are usually set up when the team needs to adopt a move fast, learn fast delivery model, and paused when the team switch to the plan thoroughly, move deliberately model.
 
 **What are Rapids for?** Quickly test concepts and designs you're unsure about, from early ideas to specific solutions like wireframes, mockups, or prototypes.
 
