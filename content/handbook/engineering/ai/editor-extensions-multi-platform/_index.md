@@ -7,7 +7,7 @@ description: We own and maintain code editor extensions for JetBrains, Visual St
 
 We bring GitLab's core features and AI capabilities directly into developer workflows, unlocking productivity by making GitLab accessible in the tools developers use every day.
 
-**Note:** Along with the [Editor Extensions: VSCode](/handbook/engineering/ai/editor-extensions-vscode/) team, we are responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group) of the [AI-Powered stage](/handbook/product/categories/#ai-powered-stage) of the [DevOps lifecycle](/handbook/product/categories/#devops-stages).
+**Note:** Along with the [Editor Extensions: VS Code](/handbook/engineering/ai/editor-extensions-vscode/) team, we are responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group) of the [AI-Powered stage](/handbook/product/categories/#ai-powered-stage) of the [DevOps lifecycle](/handbook/product/categories/#devops-stages).
 
 ---
 
@@ -218,7 +218,7 @@ For those reasons we assign [Deliverable](https://gitlab.com/groups/gitlab-org/-
 
 ### Team sync meetings
 
-We have a sync meeting once per week. This is collaborative meeting between this team and the [Editor Extensions: VSCode](/handbook/engineering/ai/editor-extensions-vscode/) team
+We have a sync meeting once per week. This is collaborative meeting between this team and the [Editor Extensions: VS Code](/handbook/engineering/ai/editor-extensions-vscode/) team
 
 - Recordings are uploaded to the [Editor Extensions Category](https://www.youtube.com/playlist?list=PL05JrBw4t0KoC0pFfuNOAQjKxe4_ypFKc) playlist on GitLab Unfiltered.
 - The timing of the call alternate every week between APAC/AMER & EMEA/AMER so everyone in both team in different timezones can join sync conveniently at least every other call, and everyone can contribute async as well every week

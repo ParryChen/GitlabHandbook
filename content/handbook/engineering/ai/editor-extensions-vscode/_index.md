@@ -1,6 +1,6 @@
 ---
-title: "Editor Extensions: VSCode Group"
-description: We own and maintain code editor extensions for VSCode, WebIDE as well as contributing to the Language Server bringing GitLab’s core features and AI capabilities directly into developer workflows.
+title: "Editor Extensions: VS Code Group"
+description: We own and maintain code editor extensions for VS Code, WebIDE as well as contributing to the Language Server bringing GitLab’s core features and AI capabilities directly into developer workflows.
 ---
 
 **Note:** Along with the [Editor Extensions: Multi-Platform](/handbook/engineering/ai/editor-extensions-multi-platform/) team, we are responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group) of the [AI-Powered stage](/handbook/product/categories/#ai-powered-stage) of the [DevOps lifecycle](/handbook/product/categories/#devops-stages).
