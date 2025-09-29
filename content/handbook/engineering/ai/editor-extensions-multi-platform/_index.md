@@ -1,11 +1,11 @@
 ---
 title: "Editor Extensions: Multi-Platform Group"
-description: We own and maintain code editor extensions for JetBrains, Visual Studio, Neovim & Eclipse IDEs, as well as contributing to the Language Server bringing GitLab’s core features and AI capabilities directly into developer workflows.
+description: We own and maintain code editor extensions for JetBrains, Visual Studio, Neovim & Eclipse IDEs, as well as contributing to the Language Server bringing GitLab's core features and AI capabilities directly into developer workflows.
 ---
 
 ## 🚀 Vision
 
-We bring GitLab’s core features and AI capabilities directly into developer workflows, unlocking productivity by making GitLab accessible in the tools developers use every day.
+We bring GitLab's core features and AI capabilities directly into developer workflows, unlocking productivity by making GitLab accessible in the tools developers use every day.
 
 **Note:** Along with the [Editor Extensions: VSCode](/handbook/engineering/ai/editor-extensions-vscode/) team, we are responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group) of the [AI-Powered stage](/handbook/product/categories/#ai-powered-stage) of the [DevOps lifecycle](/handbook/product/categories/#devops-stages).
 
@@ -71,7 +71,7 @@ Editor Extensions Shared Calendar (Calendar ID: c_673d889354d021f7fa9f20a003b586
    3. [Backlog](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3ANeovim)
    4. Slack Channel: [#f_neovim_plugin](https://gitlab.enterprise.slack.com/archives/C05BF7L6PEX)
 
-### As well as co-own with the Editor Extensions: VSCode group
+### As well as co-own with the Editor Extensions: VS Code group
 
 1. **GitLab Language Server**
    1. [Repo](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp)
@@ -103,7 +103,7 @@ We use the issue `Status` field to indicate state, following the [Product Develo
 
 - **Blocked →** Cannot proceed due to a dependency or external constraint; comment the blocker and next check-in date.
 
-- **Closed →** Done (or closed as duplicate/won’t fix) with outcome noted.
+- **Closed →** Done (or closed as duplicate/won't fix) with outcome noted.
 
 **Note:** We chose `Planning breakdown` & `Ready for development` as these statues exist on both Issues and Tasks, letting us build one unified set of boards and embedded tables with a single status filter easily.
 
@@ -146,7 +146,7 @@ To contribute or push a issue forward:
 - Comment as needed
   - Comment in the relevant issue itself or in the rolling backlog issue if your comment is more relevant there e.g. more about order of issues than about a particular issue
   - tag EM + PM in your comment
-  - For example, comment why this issue is not longer needed, should not be priotize now, is blocked by other work, is urgent or time-sensitive, is missing info, etc..
+  - For example, comment why this issue is not longer needed, should not be prioritize now, is blocked by other work, is urgent or time-sensitive, is missing info, etc.
 
 ---
 
