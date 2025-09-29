@@ -145,7 +145,8 @@ To contribute or push a issue forward:
   - `Ready for development`
 - Comment as needed
   - Comment in the relevant issue itself or in the rolling backlog issue if your comment is more relevant there, for example more about order of issues than about a particular issue.
-  - tag EM + PM in your comment
+  - Tag EM + PM in your comment
+  - Link to [references](https://docs.gitlab.com/user/markdown/#gitlab-specific-references) to specific GitLab resources to improve discoverability.
   - For example, comment why this issue is not longer needed, should not be prioritize now, is blocked by other work, is urgent or time-sensitive, is missing info, etc.
 
 ---
