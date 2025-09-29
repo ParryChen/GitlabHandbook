@@ -763,7 +763,7 @@ Both Field Marketing and Corporate Events utilize the same login found in the Ma
     - Insert URL in the `Link` or upload file in the `PDF` destination
 1. Create your QR code
     - There is an existing GitLab branded template in Hovercode that is ready to use. It has the following design specs:
-    - **Logo:** A single color tanuki is featured in the center with `Logo round` option selected `#171321`
+    - **Logo:** A single color tanuki is featured in the center with `Logo round` option selected.
     - **Color:** `Pattern color` and `Eye color` both use our Charcoal color, `#171321`. The background color is set to White, `#FFFFFF`, for optimal contrast.
     - **Pattern:** The 4th option with the thick dots is selected.
     - **Eye style:** The 3rd option with the dynamic corner is selected.
