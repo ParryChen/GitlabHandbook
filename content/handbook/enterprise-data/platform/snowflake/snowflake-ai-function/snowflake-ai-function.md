@@ -211,7 +211,7 @@ FROM cost_projection;
 
 ### Daily Usage Planning: How Much Can I Process Today?
 
-In order to control costs, we have budgets in place. These budgets applies to named users.
+To control costs, we have budgets assigned to Team members/named Snowflake users. We've implemented these hard budgets as a safety net because Snowflake costs can escalate quickly and unintentionally. These budget limits can be discussed and revisited if needed.
 
 **Your Daily Budget: 250 Credits** | **Resets at 00:00 UTC**
 
