@@ -1,13 +1,13 @@
 ---
 title: Support Stable Counterparts
-description: The purpose of this page is to give an overview and outline the expectations of the Support Stable Counterparts initiative.
+description: An overview of the Support Stable Counterpart role and related expectations and goals.
 ---
 
 ## Overview
 
 As a result of our direct interactions with customers, the Support Team occupies a unique position in GitLab that gives us the opportunity to connect product managers with customer feedback, and influence changes. To take advantage of this opportunity, we've adopted a model that is known within GitLab as "Stable Counterparts." In brief, a "stable counterpart" is an assigned, permanent contact for a GitLab Team Member within another function in the company. See the [Stable counterparts](/handbook/leadership/#stable-counterparts) item on the Leadership page, and [An ode to stable counterparts](https://about.gitlab.com/blog/2018/10/16/an-ode-to-stable-counterparts/) for more information.
 
-## Expected outcomes of the Support Stable Counterpart (SSC) Initiative
+## Expected outcomes
 
 - SSCs act as a bridge between the wider Support team and the Product groups to **share information both ways**.
 - SSCs become the voice of the customer in product forums, and can influence product decisions.
@@ -17,15 +17,31 @@ As a result of our direct interactions with customers, the Support Team occupies
 ## How do we align Support Team Members to the Product?
 
 - Development of the product is broken down into [sections, stages and groups; that page](/handbook/product/categories/#devops-stages) is the single source of truth about who is performing this role.
-- Each group can have one or more individual contributor counterparts.
-- Each section can have a Support manager counterpart.
+- We want to optimize for covering all important product groups. Regardless of that, it can make sense for a group to have more than one counterpart, especially to have coverage across multiple regions.
 
-## Expectations from an SSC
+## Requirements of the SSC role
+
+To succeed in the role, there is a handful of **required tasks** you need to perform as a SSC:
+
+1. Update the [Support MBR slides](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/?sort=created_asc&state=all&label_name%5B%5D=Support%20MBR&search=Support%20Stable%20Counterpart%20Feedback&first_page_size=20) for your product group(s) every month
+   - This is meant to be a forcing function for the goal to [Enable Support with periodic communication relevant to the group](#enable-support-with-periodic-communication-relevant-to-the-group). This does not mean there have to be significant updates every month – but by dedicating some time every month to review if there _are_ relevant updates, you will automatically [Be alert and engaged on what's happening with the group](#be-alert-and-engaged-on-whats-happening-with-the-group).
+1. Subscribe to new RFH issues for your group via CC on the [corresponding issue template](https://gitlab.com/gitlab-com/request-for-help/-/tree/main/.gitlab/issue_templates?ref_type=heads)
+   - You will be notified anytime someone in Support reaches out to your group for help. You might be able to provide additional context, help colleagues yourself with your subject matter experience – or at least benefit from awareness yourself. This will allow you to [Be alert and engaged on what's happening with the group](#be-alert-and-engaged-on-whats-happening-with-the-group).
+1. Attend the team sync of your product group at least once a month
+   - Just showing up to a meeting can feel like you're not really doing anything, but consistently being visible is key to [Establish and maintain a relationship with your product group(s)](#establish-and-maintain-a-relationship-with-your-product-groups). By being present, you create opportunities to connect and are laying the foundation for easier and more efficient collaboration.
+   - _Note_: While this approach is recommended for most, the individual nature of product groups and timezones may prevent this task. Discuss a reasonable alternative – e.g. catching up on the agenda doc async or a monthly sync with PM/EM – with your manager.
+1. Engage with relevant tickets at least once a month
+   - You can only [Enable Product with periodic communication relevant to the group](#enable-product-with-periodic-communication-relevant-to-the-group) if you have a good understanding of what customers are dealing with. There is many ways to engage with relevant tickets, for example: Attend a relevant Support Pod pairing session, actively participate in your group's RFH issues, host office hours, or just assign or CC tickets to yourself.
+
+Each of these tasks is meant to help empower you to have an impact on the goals the SSC role that are listed below. These requirements are a baseline for performing in the SSC role, but should not limit your imagination when trying to exceed – if you're doing additional things that work well, keep doing it and think about if and how it could be formalized for everyone.
+
+## Goals of the SSC role
 
 ### Establish and maintain a relationship with your product group(s)
 
 Just like us, the product teams are spread across the globe. Due to this, it might not always be possible to sync with your counterparts.
 
+- **Required task**: Attend the team sync of your product group at least once a month
 - If time zones permit, have an introductory coffee chat with your Product Manager.
   - Talk about your interest in the group, and why you chose to become an SSC in it. Ask about the team and their day-to-day.
   - Ask them about their expectations of the SSC. Manage them and align.
@@ -36,26 +52,22 @@ Just like us, the product teams are spread across the globe. Due to this, it mig
   - Get yourself added to their team sync - you can read the agenda doc if you're unable to join the sync call!
   - Join their Slack channel.
 - If the group you chose already has an SSC, schedule a coffee chat with the existing counterpart to learn more!
-- [Section SSC] Schedule a coffee chat with the Support counterparts in the groups within the section.
 
 ### Be alert and engaged on what's happening with the group
 
-- Subscribe to the pertinent trackers and labels to be aware of new issues in that group.
+- **Required task**: Subscribe to new RFH issues for your group via CC on the [corresponding issue template](https://gitlab.com/gitlab-com/request-for-help/-/tree/main/.gitlab/issue_templates?ref_type=heads)
 - Be aware of major issues (especially severity::1) in the product area, including workarounds.
 - Be aware of the tickets raised by customers pertinent to the category, surfacing and advocating for them.
-- Be aware of major changes related to the group in upcoming releases. At the section level, awareness of major changes will be 6+ months away instead.
+- Be aware of major changes related to the group in upcoming releases.
 - Inquire about the group's plans for breaking changes in the next major release well in advance (three months/releases prior). Try to get a proper understanding of how customers will be affected early on.
 - Be aware of the priorities and challenges of the product group.
-- Strive to become a subject matter expert in the use of the features they cover. At the section level, focus on becoming knowledgeable on feature usage and effect on customers.
-- Consider adding yourself as a CC to the [RFH issue template](https://gitlab.com/gitlab-com/request-for-help/-/tree/main/.gitlab/issue_templates?ref_type=heads) for your product group. This ensures you will be notified anytime someone in Support needs to reach out to your group via an issue. You might be able to provide additional context, help your colleague or just benefit from increased awareness yourself.
-- [Section SSC] Provide insight into relevant product KPIs and their potential impact on customers and Support.
+- Strive to become a subject matter expert in the use of the features they cover.
 
 ### Enable Support with periodic communication relevant to the group
 
-- A monthly communication cadence is recommended. Since your group might not have a lot of updates to share with Support every month, set a cadence that is appropriate for the situation.
-- [Section SSC] Ensure a regular cadence of communication with the group level SSCs to ensure alignment and balance of prioritization of issues.
+- **Required task**: Update the [Support MBR slides](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/?sort=created_asc&state=all&label_name%5B%5D=Support%20MBR&search=Support%20Stable%20Counterpart%20Feedback&first_page_size=20) for your product group(s) every month
 - Share announcements through the [SWIR](/handbook/support/#support-week-in-review) and in relevant Support Slack channels.
-  - Use the prefix `[SSC Update: Group_Name: GitLab(Major).(Minor).(Patch)]` for your updates in both SWIR and in relevant slack channels. Having consistency in this will help us measure the success and usefulness of this initiative.
+  - Use the prefix `[SSC Update: Group_Name: GitLab(Major).(Minor).(Patch)]` for your updates in both SWIR and in relevant Slack channels. This consistency helps highlight the impact and significance of the SSC role.
 - Group related updates and announcements can be:
   - New features added in an upcoming release
   - Bug fixes in an upcoming release
@@ -68,16 +80,19 @@ Just like us, the product teams are spread across the globe. Due to this, it mig
 - If you have not had any updates to share in a long time, consider sending out a quick "Nothing major you have to watch out for with this release, all is well!" or "Here is an awesome new unfiltered video on this topic" etc.
 - Catalyze training materials and sessions as needed.
 - [Optional] Consider doing quarterly office hours to chat about your group and share your experiences as an SSC with newer team members.
-- [Optional] Be the DRI or ensure to find a DRI on any [Support Readiness issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/?sort=due_date&state=all&label_name%5B%5D=Support%20Readiness&first_page_size=100) from your product group to ensure major changes are widely communicated.
+- [Optional] Be the DRI or ensure to find a DRI on any [Support Preparedness issue](https://gitlab.com/gitlab-com/support/support-team-meta/-/issues/?sort=due_date&state=all&label_name%5B%5D=Support%20Preparedness&first_page_size=100) from your product group to ensure major changes are widely communicated.
 
 ### Enable Product with periodic communication relevant to the group
 
+- **Required task**: Engage with relevant tickets at least once a month
 - Share customer feedback from tickets with the Product team.
   - Loop them in to relevant issues, tickets and Slack threads.
 - Be the customers' voice and an influencing agent on product related decisions and future roadmap.
 - [Optional] Help with questions in the Product team's Slack channels.
 
-#### Examples of SSC activities
+## Working in the role
+
+### Specific examples of past SSC activities
 
 There's many different groups, and no one approach to being a SSC will be the perfect fit for all. Finding out how to best work with your group can take a while (one Senior Support Engineer said it took them more than two years to feel they really figured it out), and as everything at GitLab it is an iterative and – hopefully – transparent process. The expectations listed in the section above are a good starting point, but they are neither compulsory nor can they be complete.
 
@@ -97,11 +112,11 @@ Here's some things that other SSCs are doing that might serve as additional insp
 - Being an SSC is a different experience based on the group. However, you will have certain tried and tested best practices that will help newly onboarded SSCs. Consider sharing them with the other SSCs in the team.
   - Use the `@gitlab-com/support/support-stable-counterparts` GitLab group, and `#spt_stable-counterparts` Slack channel to share best practices with other SSCs, and to gather input and feedback on process changes, improvements and other discussions.
     - This Slack channel has both Slackbot's reminder app and Geekbot enabled to encourage channel participants to share periodic updates.
-- Iterate on this page and other templates used in this initiative based on what works and what doesn't in the real world. Support Engineers looking to become SSCs will benefit from these.
+- Iterate on this page and other aspects of the process based on what works and what doesn't in the real world so that future SSCs can benefit from your learnings.
 
 ### Raise concerns with your manager if unable to set aside required time to be an SSC
 
-- The success of this initiative depends heavily on the ability of the SSC to build and maintain a relationship with the Product team. You will need to dedicate time to it regularly.
+- Your success in the SSC role depends on your ability to build and maintain a relationship with the Product team. You will need to dedicate time to it regularly.
 - If you find yourself unable to do justice to the expectations, have a chat with your manager and let them help you with time management and prioritization.
 - It is perfectly alright to step aside for a few weeks and get back into it again once you have the bandwidth to do so.
 
@@ -124,16 +139,6 @@ Here's some things that other SSCs are doing that might serve as additional insp
 - Set and manage expectations to get the most out of this!
 
 If your group doesn't have an SSC assigned and you'd like to request one, please create an issue in [the support-stable-counterpart project](https://gitlab.com/gitlab-com/support/support-stable-counterpart/-/issues/new?issuable_template=Request%20new%20SSC%20for%20Group) and share in [#support_team-chat](https://gitlab.slack.com/archives/CCBJYEWAW) and [#spt_stable-counterparts](https://gitlab.slack.com/archives/C01SEKQ1SMS).
-
-## Feedback on the current initiative
-
-During Q3-FY23 the SSC create and document process to ensure alignment of Support and Product issue prioritization and track results OKR focused on reaching out to Product and Engineering Managers, and their SSC/s to gather feedback. A common theme highlighted an interest from Product Managers having inputs from Support that may be able to provide insights for product planning and prioritization meetings with Product Managers.
-
-SSCs that are regularly engaging with their product group are informing Support with knowledge they have picked up and the Product and Engineering Managers have built a steady relationship in these particular groups. There are still a few groups who are yet to build these foundational relationships, however, the feedback issues created an opportunity to encourage these discussions to start and a path forward for these groups to be carved out.
-
-## Support Customer Impact Dashboard
-
-Based on feedback from SSCs regarding how to better inform product groups of the impact that issues have on customers, I have begun work on a Support-centric dashboard that will enable Support to identify trending issues and produce data to assist in prioritization. For more details, refer to [Customer Support Linked Issues Dashboard](https://gitlab.com/gitlab-data/analytics/-/issues/14593).
 
 ## Current SSC Vacancies
 
@@ -161,7 +166,7 @@ Non-group specific counterparts typically also step in when the related group ha
 |:----------------:|:--------------:|:-------------------:|:-------------------:|:-------------------:|
 | Finance          | Accounts               | TBD                                          | TBD                                    | N/A |
 | Finance          | Budget                 | {{< member-by-name "Chase Wright" >}}        | TBD                                    | 1x Qtr on budget + once per month |
-| Legal            | Legal                  | {{< member-by-name "Robin Schulman" >}}      | {{< member-by-name "Jason Colyer" >}}  | N/A |
+| Legal            | Legal                  | {{< member-by-name "Robin Schulman" >}}      | {{< member-by-name "Lee Matos" >}} {{< member-by-name "Val Parsons" >}}| N/A |
 | PeopleOps        | After-hire care        | {{< member-by-name "Jessica Mitchell" >}}    | TBD                                    | N/A |
 | PeopleOps        | Talent Acquisition     | {{< member-by-name "Cyndi Walsh" >}}         | TBD                                    | N/A |
 | Performance      | Performance            | {{< member-by-name "Stan Hu" >}}             | {{< member-by-name "Lee Matos" >}}     | N/A |
@@ -176,6 +181,6 @@ Non-group specific counterparts typically also step in when the related group ha
 
 ## Product counterparts
 
-{{< section-counterparts >}}
+{{< engineering/section-counterparts >}}
 
-{{< stages-counterparts >}}
+{{< engineering/stages-counterparts >}}

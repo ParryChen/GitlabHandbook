@@ -33,7 +33,7 @@ As a product manager at GitLab, you are primarily responsible for:
 
 1. Understanding the problem of our users and customers (Sensing Mechanisms)
 1. Defining requirements for a solution that is loved by our users and customers (Product Roadmap & PLG)
-1. Establish plans for your team to realize commericial viability from the product (Aligning Teams with Values)
+1. Establish plans for your team to realize commercial viability from the product (Aligning Teams with Values)
 1. Communicating and enabling adoption of your product area and the entire platform (Thought Leadership)
 
 In addition, as a PM, you also play a critical role in the regular development and operating cadence of GitLab. There are a few specific required tasks that the PMs are directly responsible:
@@ -42,7 +42,7 @@ In addition, as a PM, you also play a critical role in the regular development a
 | --- | --- |
 | Maintain and update [Direction pages](https://about.gitlab.com/direction/#devops-stages) | Direction pages communicate our [vision](https://about.gitlab.com/direction/) and plan externally and internally. |
 | Review PIs and update [PI pages](https://internal.gitlab.com/handbook/company/performance-indicators/product/) | Product Indicators are how we know whether or not we are making the right investments or measuring the right thing. PMs should be intimately knowledgeable with the PIs in their domain. |
-| Release planning for every milestone | PMs are the DRIs for planning and [prioritizing](/handbook/product/product-processes/#prioritization-ahead-of-kickoff) the work for their respective development group. Some of the output for release planning can be planning issues and [kick-off](/handbook/product/product-processes/#kickoff-meetings) videos. |
+| Release planning for every milestone | PMs are the DRIs for planning and [prioritizing](/handbook/product/product-processes/#prioritization-ahead-of-kickoff) the work for their respective development group. Some of the output for release planning can be planning issues. |
 | Create [release post content](/handbook/product/product-processes/#release-posts) | The release post is the way to broadcast what features have been released. PMs are responsible to ensure release post item MRs are created, reviews are complete and posted. |
 | Drive alignment with stable counterparts via [OKRs](/handbook/product/product-processes/#objectives-and-key-results-okrs) | PMs play a role in facilitating alignment by ensuring individual functional groups' objectives are appropriately prioritized within their development group. |
 | Connect user and customer insights with [product prioritization](/handbook/product/product-processes/#issues-important-to-customers) | Customer interviewing, collecting insights about customer adoption, pain points, and reprioritizing "What's Next". PMs are responsible for continuously refining the most important feature, bugs, and tech debt to ensure relevance to the market, install base, and expansion. |
@@ -79,7 +79,7 @@ Producing a lovable product requires more than a deep understanding of the probl
 
 It is not sufficient to just know the problems. It is also insufficient to have a solution to the problem that our customers love. PMs also need to ensure that the solution is viable for GitLab.
 
-- PMs participate in and follow the [product development flow](/handbook/product-development-flow/) so that their development group can consistently release features [every month](https://about.gitlab.com/releases/).
+- PMs participate in and follow the [product development flow](/handbook/product-development/how-we-work/product-development-flow/) so that their development group can consistently release features [every month](https://about.gitlab.com/releases/).
 - PMs [determine the tiers of features](/handbook/company/pricing/)
 - PMs ensure that issues that impact GitLab are appropriately [prioritized](/handbook/product/product-processes/#prioritization)
 - PMs interface with marketing and sales to promote and enable the sale of the product.
@@ -246,7 +246,7 @@ The Principal Product Manager is a [grade 9](/handbook/total-rewards/compensatio
 
 #### Requirements
 
-Beyond the [base requirements](#base-pm-requirements) and Senior Product Manager Requirements, Prinicipal Product Manager requirements are:
+Beyond the [base requirements](#base-pm-requirements) and Senior Product Manager Requirements, Principal Product Manager requirements are:
 
 - Operational affluence in annual, quarterly, and monthly planning
 - Adept at user journey mapping
@@ -327,8 +327,8 @@ The Senior Principal Product Manager is a [grade 10](/handbook/total-rewards/com
 Beyond the [base requirements](#base-pm-requirements), Senior Principal Product Manager requirements are:
 
 - Represent GitLab and its values in public communication around specific projects and community contributions.
-- In addition to being an individual contributor product manager of one (or more) of the groups, the Senior Principal PM should be designated as the [product collaborator](/handbook/engineering/incubation/#incubation-engineering-department) for one (or more) [SEG](/handbook/company/structure/#single-engineer-groups)s.
-- Lead cross stage initiatives, for example: [Top Cross-Functional Initiatives](/handbook/company/working-groups/#top-cross-functional-initiatives)
+- In addition to being an individual contributor product manager of one (or more) of the groups, the Senior Principal PM should be designated as the product collaborator for one (or more) [SEG](/handbook/company/structure/#single-engineer-groups)s.
+- Lead cross stage initiatives, for example: [Working group](/handbook/company/working-groups/)
 - Maintains and owns [cross-section directions](/handbook/product/product-processes/#navigating-cross-stage-or-cross-section-direction-pages).
 -Leads working groups to accomplish cross-section [BHAG](/handbook/company/mission/#big-hairy-audacious-goal-bhag)s and targets
 - Identifies and submits investment cases for SEGs, Product Groups, and Categories
@@ -431,7 +431,7 @@ We're looking for product managers that can help us work on the future of develo
 
 #### Requirements
 
-- Experience with import/export/migration features and funcitonality
+- Experience with import/export/migration features and functionality
 - Experience with competitor products
 
 ### Create
@@ -533,7 +533,7 @@ Are you a PM who loves data? Are you interested in being at the nexus of GitLab'
 
 ### Product Analytics
 
-Do you have a passion for ensuring what gets shipped to users is valuable? Are you a Product Manager who has always wanted to build tools that enable other Product Managers and whole organization to make data driven decsions? GitLab's Analytics section will enable different stakeholders (from product, engineering to finance) to answer the key question of DevOps delivery - is what I built valuable to my users?
+Do you have a passion for ensuring what gets shipped to users is valuable? Are you a Product Manager who has always wanted to build tools that enable other Product Managers and whole organization to make data driven decisions? GitLab's Analytics section will enable different stakeholders (from product, engineering to finance) to answer the key question of DevOps delivery - is what I built valuable to my users?
 
 We're looking for a Product Manager to chart GitLab's course in this new stage specifically as we invest in it's key category - Product Analytics.
 
@@ -571,7 +571,7 @@ We're looking for a product manager to mature GitLab Dedicated, GitLab's Enterpr
 #### Responsibilities
 
 - Drive the adoption of GitLab Dedicated
-- Collaborate with Engineering and other teams to build a strong foundation (automated, re-usable, extensible)
+- Collaborate with Engineering and other teams to build a strong foundation (automated, reusable, extensible)
 - Collaborate closely with sales, professional services, support and go-to market teams to scale Dedicated
 - Refine pricing and packaging of Dedicated features
 - Manage P&L statement for the service
@@ -726,6 +726,16 @@ We're looking for a Product Manager to drive the roadmap for [MLOps](https://abo
 - Deep understanding of the production pain points of data science products
 - Prior experience with data science products and use cases
 - Demonstrated ability to work in a cross-functional team in a large Product organization.
+
+## Interview process
+
+### Interview Process
+
+1. **Recruiter Screen** with one of our global recruiters. Expect to discuss your background, your experience in relation to the role, your core PM comptencies, compensation expectations and a time for your questions at the end. Typically 30-45 minutes.
+1. **Hiring Manager Interview** - This interview will touch on a number of topics to determine product management, company and values fit for the PM team at GitLab. 45 minutes.
+1. **Deep Dive Interview** - The goal of this interview is to understand your ability to communicate a long term vision as well as short term MVC, both verbally during the interview itself, and written via a couple of follow up issues. The PM interviewer will provide feedback and see how you respond to that feedback. This mimics the way we operate at GitLab. 45 minutes + a couple of follow ups.
+1. **Engineering Manager and Product Design Interview** - You will meet with stable-counterparts in Engineering and UX where we will be assessing your collaboration, soft skills, and development group fit. 45 minutes.
+1. **Leadership Interview** - The final interview will focus on two main areas, your product thinking as well as a case interview to determine your business skills. 60 minutes.
 
 ## Relevant links
 

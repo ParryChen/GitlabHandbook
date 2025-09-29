@@ -8,10 +8,6 @@ This document explains the workflow for determining if a feature will be include
 
 Each release post is composed of many MRs created by PMs to describe the various sections of the post. When these MRs have been reviewed and are ready to be published, they will be assigned to the relevant engineering manager at which point, this process begins. For example: [https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/32608](https://gitlab.com/gitlab-com/www-gitlab-com/merge_requests/32608).
 
-## Automation
-
-To help make this work a bit easier, a tool has been created to automate the manual process described below. The tool can be found here: [https://gitlab.com/darbyfrey/releasepost](https://gitlab.com/darbyfrey/releasepost).
-
 ## Manual Process
 
 In some cases the automation won't be able to determine the status, in which case the manual process described below should be used.
@@ -24,7 +20,7 @@ Each of these MRs contain one or more yaml files describing the updates. EMs wil
 
 From the relevant issue page, look at the related MRs for that issue. All related MRs assigned to the current milestone should be merged in order to be included in the release. If there are any MRs assigned to the current milestone that are not merged it should be determined that the feature is not complete.
 
-If all the related MRs assigned to the current milestone have been merged, the next step will be to verify that those MRs have been deployed and are running in production. This can be done by [querying chatops with the sha of the merge commit](/handbook/engineering/infrastructure-platforms/developer-experience/debugging-end-to-end-test-failures/#determine-if-a-change-has-been-deployed-to-an-environment-using-revision-sha).
+If all the related MRs assigned to the current milestone have been merged, the next step will be to verify that those MRs have been deployed and are running in production. This can be done by [querying chatops with the sha of the merge commit](https://docs.gitlab.com/development/testing_guide/end_to_end/debugging_end_to_end_test_failures/#determine-if-a-change-has-been-deployed-to-an-environment-using-revision-sha).
 
 If all of the chatops queries return a status indicating the sha is currently running in production, then it should be determined that the feature is complete.
 

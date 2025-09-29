@@ -108,7 +108,7 @@ we will need to put more work into building a simple solution.
 
 **Availability/Reliability**, **Quality**, **Security**, and **Performance** are the pillars for building reliable software. Reliability is our contract with our customers that say you can count on us to deliver an available and dependable product. Everyone in the organization has a role to play.
 
-Engineers, Product Managers, and Designers have the most direct influence over the reliability of the code through either planning, implementation, monitoring (e.g. [Kibana](/handbook/support/workflows/kibana/), [Sentry](/handbook/support/workflows/sentry/), Grafana and other [GitLab.com monitoring tools](/handbook/engineering/monitoring/#monitoring)), or prioritization of the work. Product and Engineering management monitors (e.g. [Error Budgets](/handbook/engineering/error-budgets/)) and measures the reliability of features and makes recommendations if necessary. Our focus on [learning and development](/handbook/people-group/learning-and-development/) will also ensure that teams have the tools and training required to build reliable software. The [Infrastructure](/handbook/engineering/infrastructure/#mission), [Application Security](/handbook/security/product-security/application-security/#application-security-mission), [Database](/handbook/engineering/infrastructure-platforms/data-access/database-framework/) and [Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience) teams are the Subject Matter Experts supporting product development teams.
+Engineers, Product Managers, and Designers have the most direct influence over the reliability of the code through either planning, implementation, monitoring (e.g. [Kibana](/handbook/support/workflows/kibana/), [Sentry](/handbook/support/workflows/sentry/), Grafana and other [GitLab.com monitoring tools](/handbook/engineering/monitoring/#monitoring)), or prioritization of the work. Product and Engineering management monitors (e.g. [Error Budgets](/handbook/engineering/error-budgets/)) and measures the reliability of features and makes recommendations if necessary. Our focus on [learning and development](/handbook/people-group/learning-and-development/) will also ensure that teams have the tools and training required to build reliable software. The [Infrastructure Platforms](/handbook/engineering/infrastructure-platforms/), [Application Security](/handbook/security/product-security/application-security/#application-security-mission), [Database](/handbook/engineering/data-engineering/data-frameworks/database-framework/) and [Developer Experience](/handbook/engineering/infrastructure-platforms/developer-experience) teams are the Subject Matter Experts supporting product development teams.
 
 ## Velocity
 
@@ -235,7 +235,7 @@ Despite the high priority of velocity to our project and our company, there is o
 
 Our hundreds of Engineers collectively make thousands of independent decisions each day that can impact GitLab.com and our users and customers there. They all need to keep availability and security in mind as we endeavor to be the most productive engineering organization in the world. We can only move as fast as GitLab.com is available and secured. Availability of self-managed GitLab instances is also extremely important to our success, and this needs to happen in partnership with our customers' admins (whereas we are the admins for GitLab.com).
 
-For security, we prioritize it more highly by having strict SLAs around priorities labels with [security issues](/handbook/security/#severity-and-priority-labels-on-security-issues). This shows a security first mindset as these issues take precedence in a given timeframe.
+For security, we prioritize it more highly by having strict SLAs around priorities labels with [security issues](/handbook/security/engaging-with-security/#severity-and-priority-labels-on-security-issues). This shows a security first mindset as these issues take precedence in a given timeframe.
 
 ### Leverage Established Processes
 
@@ -246,7 +246,7 @@ For example, the following processes exist to reduce the risk and improve code q
 - [Feature Flags Usage](https://docs.gitlab.com/ee/development/feature_flags/index.html)
 - [Code Review Guidelines](https://docs.gitlab.com/ee/development/code_review.html)
 
-We find opportunities for improvement through analyzing metrics to identify trends, hosting retrospectives (e.g. [Group Retrospectives](/handbook/engineering/management/group-retrospectives/), [Iteration Retrospectives](/handbook/engineering/development/dev/create/engineers/iteration/)), performing [Root Cause Analyses](/handbook/customer-success/professional-services-engineering/workflows/internal\root-cause-analysis/), and receiving feedback from team members. Team members are encouraged to identify opportunities to improve our processes and propose solutions, examples of this could be an MR or and issue describing these opportunities.
+We find opportunities for improvement through analyzing metrics to identify trends, hosting retrospectives (e.g. [Group Retrospectives](/handbook/engineering/management/group-retrospectives/), [Iteration Retrospectives](/handbook/engineering/devops/dev/create/engineers/iteration/)), performing [Root Cause Analyses](/handbook/customer-success/professional-services-engineering/workflows/internal\root-cause-analysis/), and receiving feedback from team members. Team members are encouraged to identify opportunities to improve our processes and propose solutions, examples of this could be an MR or and issue describing these opportunities.
 
 Everyone can contribute by proposing new processes and improving upon existing processes.
 
@@ -265,14 +265,14 @@ As the first of these is a monthly release, it's tempting to try to rush to get 
 
 Due date pressure logically leads to a few outcomes:
 
-1. People are at [increased risk of burnout](/handbook/people-group/paid-time-off/#recognizing-burnout).
+1. People are at [increased risk of burnout](/handbook/people-group/time-off-and-absence/time-off-types/).
 1. We may compromise on our [definition of done](https://docs.gitlab.com/ee/development/contributing/merge_request_workflow.html#definition-of-done).
 1. We [cut scope](/handbook/values/#move-fast-by-shipping-the-minimal-valuable-change).
 1. We miss the due date.
 
 Only the last two outcomes are acceptable as a general rule. Missing a 'due date' in the form of an assigned milestone is often OK as we put [velocity above predictability](/handbook/engineering/development/principles/#the-importance-of-velocity), and missing the monthly self-managed release does not prevent code from reaching GitLab.com.
 
-For these reasons, and others, we intentionally [do not define a specific date](/handbook/engineering/releases/#timelines) for code to be merged in order to reach a self-managed monthly release. The earlier it is merged, the better. This also means that:
+For these reasons, and others, we intentionally [do not define a specific date](/handbook/engineering/releases/monthly-releases#timelines) for code to be merged in order to reach a self-managed monthly release. The earlier it is merged, the better. This also means that:
 
 1. We don't want merge request authors to [work extra hours](/handbook/values/#measure-impact-not-activity) or otherwise rush to meet a due date.
 1. We don't want [reviewers and maintainers](/handbook/engineering/workflow/code-review/) to be put under pressure to do anything other than meet the [regular SLOs](/handbook/engineering/workflow/code-review/#review-response-slo).
@@ -283,7 +283,7 @@ In general, there is no need to change any behavior close to the self-managed re
 
 ### Dogfooding
 
-We [dogfood everything](/handbook/product/product-processes/#dogfood-everything). Based on our [product principles](/handbook/product/#product-principles), it is the Engineering division's responsibility to dogfood features or do the required discovery work to provide feedback to Product. It is Product's responsibility to prioritize improvements or rebuild functionality in GitLab.
+We [dogfood everything](/handbook/product/product-processes/dogfooding-for-r-d/). Based on our [product principles](/handbook/product/#product-principles), it is the Engineering division's responsibility to dogfood features or do the required discovery work to provide feedback to Product. It is Product's responsibility to prioritize improvements or rebuild functionality in GitLab.
 
 #### Dogfooding Antipatterns
 

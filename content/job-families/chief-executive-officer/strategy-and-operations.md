@@ -7,15 +7,15 @@ The Strategy and Operations team are GitLab's internal strategy consultants who 
 
 ## Levels
 
-### Senior Strategy and Operations Manager
+### Senior Strategy and Operations
 
-The Senior Strategy and Operations Manager reports to the [Chief of Staff to the CEO](/job-families/chief-executive-officer/chief-of-staff/) or another designated individual within the Strategy and Operations Team.
+The Senior Strategy and Operations reports to the [Chief of Staff to the CEO](/job-families/chief-executive-officer/chief-of-staff/) or another designated individual within the Strategy and Operations Team.
 
-#### Senior Strategy and Operations Manager Job Grade
+#### Senior Strategy and Operations Job Grade
 
 The Senior Manager Strategy and Operations is a [grade 7](/handbook/total-rewards/compensation/compensation-calculator/#gitlab-job-grades) role.
 
-#### Senior Strategy and Operations Manager Responsibilities
+#### Senior Strategy and Operations Responsibilities
 
 - Achieve results on assigned projects and activities
 - Support the creation of prepared materials, content, and programs
@@ -24,7 +24,7 @@ The Senior Manager Strategy and Operations is a [grade 7](/handbook/total-reward
 - Provide input into the broader strategy
 - Demonstrate GitLab values in all work
 
-#### Senior Strategy and Operations Manager Requirements
+#### Senior Strategy and Operations Requirements
 
 - Detail-oriented forward thinker
 - Ability to influence cross-functionally without direct authority
@@ -154,7 +154,7 @@ The Senior Director of Strategy and Operations is a [grade 11](/handbook/total-r
 
 #### Senior Director of Strategy and Operations Requirements
 
-- Evidences the ability to seemlessly align cross-functional stakeholders in important initiatives with tradeoffs and
+- Evidences the ability to seamlessly align cross-functional stakeholders in important initiatives with tradeoffs and
 dependencies to achieve project goals
 - Can directly partner with the CEO and other E-Group leaders on projects of importance. Proactively flags areas that need input, and can proactively lead projects
 - Exercises great discretion. Knows when to ask for input, how to effectively work with other team members, and is aware of business sensitivities
@@ -218,7 +218,7 @@ dependencies to achieve project goals
 #### Strategic Technical Partnership Manager for JiHu
 
 - Extends that of the Staff, Principal, or Director level Strategy and Operations
-- Is GitLab's key point of contact with [JiHu](https://about.gitlab.com/blog/2021/03/18/gitlab-licensed-technology-to-new-independent-chinese-company/), an indepedent company in China that is licensed to sell GitLab software
+- Is GitLab's key point of contact with [JiHu](https://about.gitlab.com/blog/2021/03/18/gitlab-licensed-technology-to-new-independent-chinese-company/), an independent company in China that is licensed to sell GitLab software
 - Has experience with B2B and startup tech businesses in China
 - Has a proven ability to manage strategic business alliances and support external groups while coordinating with the internal team, including finance, sales, legal, technical and other team members
 - Has cross-functional and operational experience. This should include direct experience in supporting the operations of different business functions
@@ -231,7 +231,7 @@ dependencies to achieve project goals
 
 - Extends that of the Senior Manager, Staff, Principal, or Director level Strategy and Operations
 - Proven ability to write high-quality, long-form or short-form content on complex topics
-- Captures the voice of the CEO in key internal and external communiations
+- Captures the voice of the CEO in key internal and external communications
 - Manages end-to-end development of content with internal teams, ensuring all production deliverables are met on-time and within scope on multiple concurrent projects
 - Strategically translates messaging into accurate, targeted, and compelling content
 - Ability to produce multiple blogs, LinkedIn posts, and Twitter blasts each week
@@ -241,9 +241,7 @@ dependencies to achieve project goals
 
 ## Performance Indicators
 
-- [Throughput - Issues or merge requests closed as measurement of projects iterated on](/handbook/ceo/office-of-the-ceo/performance-indicators/#throughput-for-the-office-of-the-ceo)
-
-In addition, we are exploring [additional ways to measure performance](/handbook/ceo/office-of-the-ceo/#measuring-results).
+We are exploring [ways to measure performance](/handbook/ceo/office-of-the-ceo/#measuring-results).
 
 ## Career Ladder
 

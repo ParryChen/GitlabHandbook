@@ -1,12 +1,12 @@
 ---
-title: "The Infrastructure SaaS Platforms Project Management"
+title: "The Infrastructure Platforms Project Management"
 ---
 
-## Project Management in SaaS Platforms
+## Project Management in Platforms
 
 We use GitLab epics and issues to communicate the progress and status of our work.
-The [SaaS Platforms epic](https://gitlab.com/groups/gitlab-com/-/epics/2115) is indexing the top level epic for each team, and links to active OKR's for a given quarter.
-All teams in SaaS Platforms follow these guidelines so that it is easy for team-members to contribute to different projects if needed.
+The [Platforms epic](https://gitlab.com/groups/gitlab-com/-/epics/2115) is indexing the top level epic for each team, and links to active OKR's for a given quarter.
+All teams in Infrastructure Platforms follow these guidelines so that it is easy for team-members to contribute to different projects if needed.
 
 ### Projects are reviewed weekly in the Grand Review
 
@@ -27,7 +27,37 @@ This automation runs several times each day, and can be triggered by [running th
 #### Status updates on project epics
 
 Comments are automatically generated on project epics to report status.
-To enable this functionality, please ensure the epic follows [these steps](https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries/-/blob/26295198fedcde8af09bf6b6abb22ed3acd52f07/README.md#child-epics).
+To enable this functionality, please ensure the epic follows [these steps](https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries/-/blob/42365bbd7df9757f49d6dd4eb3d2625c399fac59/README.md#child-epics)
+
+Once weekly status updates are enabled for a project epic, there will be a comment with instructions on how to provide a status update.
+
+The assignee of the epic will be mentioned in a note that looks like this:
+
+```markdown
+@<user> Reply to this note to update the status of your epic for YYYY-MM-DD
+...
+```
+
+GitLab Duo Agentic Chat can help generate a starting point for the update:
+
+1. Load the epic and go to the status note where you are mentioned (after it is enabled).
+2. Click "GitLab Duo Chat" in the sidebar, and enable Agentic Mode.
+3. Use the following prompt to draft a status note update
+
+```markdown
+Please provide a terse high level summary of the last 7 days of activity using the child issues of this epic, highlighting new and issues that were closed in the last 7 days using the following format:
+
+<overview>
+
+:tada: **achievements**:
+- ...
+:issue-blocked: **blockers**:
+- ...
+:arrow_forward: **next**:
+- ...
+
+Give the status update in raw markdown (preformatted text) and do not use any markdown headings.
+```
 
 #### When a project is finished
 
@@ -52,7 +82,6 @@ Epics must always have the following sections:
 - A Problem Statement
 - Directly responsible individuals (DRI) responsible for the project completion
 - Defined exit criteria
-- Issue admin section to provide the issue priority, labels and epic for quick actions
 - Development Log, containing the previous Status Updates and any other relevant information to log
 - Status Update, with the latest status update of the Epic
 - Start date and estimated due date
@@ -95,16 +124,17 @@ We also work on corrective actions and security issues labeled as `~"corrective 
 For these issues, `severity::*` labels are set to meet specific SLOs.
 
 - For security issue see the [Time to resolve table by severity](/handbook/security/#severity-and-priority-labels-on-security-issues)
-- Corrective Actions SLOs are currently based on definitions from [Quality](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/#severity-slos):
+- Corrective Actions SLOs are currently based on definitions from [Quality](/handbook/product-development/how-we-work/issue-triage/#severity-slos):
 
 ## Labels
 
-The SaaS Platform teams uses the following set of labels:
+The Infrastructure Platform teams uses the following set of labels:
 
 | Description | Labels |
 |-------------|--------|
-| The group label | `group::Scalability` <br/>`group::Delivery` <br/>`group::GitLab Dedicated` <br/>`group::Production Engineering`|
-| The team label | `team::Scalability-Observability` <br/> `team::Scalability-Practices` <br/> `team::Delivery:Deployments` <br/> `team::Delivery-Releases` <br/> `team::Environment Automation` <br/> `team::Switchboard` <br/> `team::US PubSec` <br/> `team::Foundations` <br/> `team::Ops`|
+| The section label | `section::developer experience`<br/>`section::gitlab delivery`<br/>`section::gitlab dedicated`<br/>`section::production engineering`<br/>`section::tenant scale` |
+| The stage label | `devops::developer experience`<br/>`devops::gitlab delivery`<br/>`devops::gitLab dedicated`<br/>`devops::production engineering`<br/>`devops::data access`<br/>`devops::runtime` |
+| The group label | `group::development tooling`<br/>`group::development analytics`<br/>`group::feature readiness`<br/>`group::performance enablement`<br/>`group::test governance`<br/>`group::build`<br/>`group::release-and-deploy`<br/>`group::operate`<br/>`group::environment automation`<br/>`group::US PubSec`<br/>`group::switchboard`<br/>`group::Foundations`<br/>`group::Observability`<br/>`group::Ops`<br/>`group::Runners Platform`<br/>`group::runway`<br/>`group::database frameworks`<br/>`group::database operations`<br/>`group::durability`<br/>`group::git`<br/>`group::gitaly`<br/>`group::cells infrastructure`<br/>`group::geo`<br/>`group::organizations` |
 | Scoped `workflow-infra::*` labels | (see below) |
 | Optional Scoped `Service` labels | `Service::*` |
 
@@ -133,23 +163,9 @@ There are three other workflow labels of importance:
 | ![Stalled](/images/engineering/infrastructure/platforms/project-management/label-stalled.png) | Work is not abandoned but other work has higher priority. After applying this label, team Engineering Manager is mentioned in the issue to either change the priority or find more help. |
 | ![Blocked](/images/engineering/infrastructure/platforms/project-management/label-blocked.png) | Work is blocked due external dependencies or other external factors. Where possible, a [blocking issue](https://docs.gitlab.com/ee/user/project/issues/related_issues.html) should also be set. After applying this label, issue will be regularly triaged by the team until the label can be removed. |
 
-### Priority labels
-
-The SaaS Platform section has only one priority label: `SaaS Platforms::P1`.
-
-Only issues of the utmost importance are given this label.
-
-When an issue is given this label, a message should be pasted in the section's Slack channel so that an owner can be found as quickly as possible.
-
-These issues should be picked up soon as possible after completing ongoing tasks unless directly communicated otherwise.
-
-It is a scoped label as we previously had 4 levels of priority.
-We found that in practise we primarily used P4, and used P1 to indicate the issues of greatest importance.
-This was discussed on a [Scalability issue](https://gitlab.com/gitlab-com/gl-infra/scalability/-/issues/863), but we have seen similar usage in other teams.
-
 ### Labels in gitlab-org group
 
-Stage groups use [type labels](/handbook/product/groups/product-analysis/engineering/dashboards/#data-classification) to label merge requests in projects in the `gitlab-org` group.
+Stage groups use [type labels](/handbook/product/groups/product-analysis/engineering/metrics/#work-type-classification) to label merge requests in projects in the `gitlab-org` group.
 If you need a stage group to perform work, it is best to apply the relevant stage group label when the issue is created.
 
 ## Issue Trackers

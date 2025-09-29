@@ -63,7 +63,7 @@ You can find someone to review your merge requests by:
 
 ## Review turnaround time
 
-Because [unblocking others is always a top priority](/handbook/values/#global-optimization),
+Because [unblocking others is always a top priority](/handbook/values/#efficiency-for-the-right-group),
 reviewers are expected to review merge requests in a timely manner,
 even when this may negatively impact their other tasks and priorities.
 
@@ -88,7 +88,7 @@ and try to help them find another reviewer or maintainer who is able to, so that
 and get on with their work quickly. Remove yourself as a reviewer.
 
 Of course, if you are out of office and have
-[communicated](/handbook/people-group/paid-time-off/#communicating-your-time-off)
+[communicated](/handbook/people-group/time-off-and-absence/time-off-types/)
 this through your GitLab.com Status, authors are expected to realize this and
 find a different reviewer themselves.
 

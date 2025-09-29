@@ -16,7 +16,7 @@ Please note that all links are GitLab-internal only.
 
 ## Insider Trading Policy and Insider Trading Policy FAQ
 
-- [Insider Trading Policy](https://drive.google.com/file/d/184tkDZaPmZAxwQRQ5BwBv2JpfTWbWmBW/view?usp=sharing)
+- [Insider Trading Policy](https://drive.google.com/file/d/1yK4-L3nCEjVi14UwFfp9LNJzJNQdvvLB/view?usp=sharing)
 - [Insider Trading Policy FAQ](https://docs.google.com/document/d/1vKFiYuieDQtKmrak-aAB2dTT3B3Q-aU4DtbcRm27X4U/edit?usp=sharing)
 
 ## Designated Insiders
@@ -29,7 +29,7 @@ Please note that all links are GitLab-internal only.
 ## Policies & Guidelines
 
 - [Company Information](https://gitlab.com/gitlab-com/finance/wikis/company-information) - general information about each legal entity of the company
-- [Corporate Governance Guidlines](https://ir.gitlab.com/static-files/f108c2c0-2426-4bf5-b1db-054498136c0b) - guidelines to assist the Board of Directors in the exercise of its governance responsibilities and serve as framework within which the Board of Directors may conduct its business
+- [Corporate Governance Guidlines](https://ir.gitlab.com/governance/governance-documents/default.aspx) - guidelines to assist the Board of Directors in the exercise of its governance responsibilities and serve as framework within which the Board of Directors may conduct its business
 
 ## Corporate Resources
 

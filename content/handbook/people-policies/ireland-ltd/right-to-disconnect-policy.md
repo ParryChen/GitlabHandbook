@@ -4,7 +4,7 @@ description: GitLab Ireland Ltd Right to Disconnect Policy
 ---
 
 {{% panel header="**This is a Secure Document**" header-bg="orange" %}}
-Per the stated [Roles & Responsibilities](/handbook/people-policies/ireland-ltd/#roles--responsibilities), changes to this page must be approved or merged by a code owner. All contributions are welcome and encouraged.
+Per the stated [Roles & Responsibilities](#roles-and-responsibilities), changes to this page must be approved or merged by a code owner. All contributions are welcome and encouraged.
 {{% /panel %}}
 
 ## Roles and Responsibilities
@@ -17,7 +17,7 @@ Per the stated [Roles & Responsibilities](/handbook/people-policies/ireland-ltd/
 
 ## 1. Purpose
 
-At GitLab (the "Company"), we support the safety, health and [well-being](/handbook/company/culture/all-remote/mental-health/#introduction) of all team members and we operate with an emphasis on [asynchronous communication](/handbook/company/culture/all-remote/asynchronous/) and a focus on impact, not activity. We believe that [family and friends should come first and work should come second](/handbook/values/#family-and-friends-first-work-second). In line with company values, we understand that "disconnecting" from work is critical in order to foster a healthy and well-rounded life. Technological advancements, world events, and work demands, can, at times, cause us to forget that we need a break from work to recharge.
+At GitLab (the "Company"), we support the safety, health and [well-being](/handbook/company/culture/all-remote/mental-health/) of all team members and we operate with an emphasis on [asynchronous communication](/handbook/company/culture/all-remote/asynchronous/) and a focus on impact, not activity. We believe that [family and friends should come first and work should come second](/handbook/values/#family-and-friends-first-work-second). In line with company values, we understand that "disconnecting" from work is critical in order to foster a healthy and well-rounded life. Technological advancements, world events, and work demands, can, at times, cause us to forget that we need a break from work to recharge.
 
 It is expected that team members will disconnect from work and work-related communications outside of their normal working hours and during PTO, and the purpose of this Right to Disconnect Policy ("Policy") is to encourage disconnection, and to provide guidance on how the Company is committed to supporting all team members to do so.
 
@@ -92,7 +92,7 @@ The Company asks that we [be respectful of others' time](/handbook/values/#be-re
 
 ## 10. Tips to help
 
-In addition to the company-wide tips in [Communicating Your Time Off](/handbook/people-group/paid-time-off/#communicating-your-time-off), take a look at these tips to increase your ability to disconnect from work, truly make the most of your time off, and make it easier to return to work:
+In addition to the company-wide tips in [Communicating Your Time Off](/handbook/people-group/time-off-and-absence/time-off-types/), take a look at these tips to increase your ability to disconnect from work, truly make the most of your time off, and make it easier to return to work:
 
 - Unsubscribe from any MRs that will likely resolve while you're away, and then you won't have to deal with all the emails from them when you return.
 - Set up some email filters to move emails into buckets that you can address one-at-a-time when you return.

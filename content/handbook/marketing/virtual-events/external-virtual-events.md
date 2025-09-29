@@ -86,8 +86,8 @@ The project owner is responsible for following the steps below to create the epi
 * **MDF Requested:**
 
 ## Program Tracking <!-- Delete if not receiving leads -->
-* [ ] [main SFDC campaign](tbd)
-* [ ] [main Marketo program](tbd)
+* [ ] main SFDC campaign (tbd)
+* [ ] main Marketo program (tbd)
 * [ ] [List clean and upload issue](https://gitlab.com/gitlab-com/marketing/marketing-operations/issues/new?issuable_template=event-clean-upload-list)
 
 ## Existing Material/Assets/Presentations
@@ -121,7 +121,7 @@ Follow [Webcast process in handbook](/handbook/marketing/virtual-events/webcasts
 * [ ] [Pathfactory track issue](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-pathfactory-track) (only open if we receive and can use recording)
 
 ## Post event tasks
-- [ ] [Ordering a swag appreciation gift](/handbook/marketing/developer-relations/contributor-success/community-appreciation/) for speakers
+- [ ] [Award swag credits](https://contributors.gitlab.com/rewards) to the [Contributor Success store](https://rewards.gitlab.com/) for speakers
 - [ ] [Request add to Resources](https://gitlab.com/gitlab-com/marketing/demand-generation/campaigns/-/issues/new?issuable_template=request-resource-page-addition)
 
 #### Opt in language applicable to all scenarios below and all geographies

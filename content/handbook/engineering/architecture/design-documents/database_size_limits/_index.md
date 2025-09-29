@@ -13,7 +13,7 @@ no_list: true
 ---
 
 <!-- vale gitlab.FutureTense = NO -->
-{{< design-document-header >}}
+{{< engineering/design-document-header >}}
 
 This document is a proposal to work towards reducing and limiting table sizes on GitLab.com. We establish a **measurable target** by limiting table size to a certain threshold (100 GB). Action however should be taken as early as 10 GB.
 
@@ -185,7 +185,7 @@ The [epic for `~group::database`](https://gitlab.com/groups/gitlab-org/-/epics/6
 
 <!-- vale gitlab.Spelling = NO -->
 
-Identifying solutions for offending tables is driven by the [GitLab Database Team](../../../infrastructure-platforms/data-access/database-framework/_index.md) and respective stage groups.
+Identifying solutions for offending tables is driven by the [GitLab Database Team](../../../data-engineering/data-frameworks/database-framework/_index.md) and respective stage groups.
 
 | Role               | Who |
 |--------------------|-----|

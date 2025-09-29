@@ -34,7 +34,7 @@ Engineering Analytics Manager manages a team of Engineering Analysts that work o
 - Working knowledge of HTML.
 - Able to thrive in a fully remote organization.
 - Able to use GitLab.
-- BS degree in Computer Science, Finance, Accounting or Economics (MS Prefered)
+- BS degree in Computer Science, Finance, Accounting or Economics (MS Preferred)
 - Confidentiality in handling sensitive organizational information.
 
 ### Nice to haves
@@ -138,7 +138,7 @@ The Director, Engineering Analytics is a [grade 10](/handbook/total-rewards/comp
 Candidates for this position can expect the hiring process to follow the order below. Please keep in mind that candidates can be declined from the position at any stage of the process. To learn more about someone who may be conducting the interview, find their job title on our [team page](/handbook/company/team/).
 
 - Selected candidates will be invited to fill out a short questionnaire.
-- Next, candidates will be invited to schedule a [screening call](/handbook/hiring/#screening-call) with our Global Recruiters.
+- Next, candidates will be invited to schedule a [screening call](/handbook/hiring/candidate-faq/#screening-call) with our Global Recruiters.
 - Next, candidates will be invited to schedule a first interview with the hiring manager, currently the VP of Quality
 - Next, candidates will be invited to schedule a second interview with a peer Engineering Manager in the Quality Department.
 - Next, candidates will be invited to schedule a third technical interview with an Engineering Analyst.

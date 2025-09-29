@@ -14,7 +14,7 @@ The GitLab Finance Department includes multiple Teams: Accounting, Financial Pla
   - Please use confidential issues for topics that should only be visible to team members at GitLab.
 - [Accounts Payable](accounts-payable/)
 - [Expense Guidelines](expenses/)
-- [Operating Metrics](/handbook/company/key-review/)
+- Operating Metrics
 - [Procurement](procurement/)
 - [Sales Comp Plan](sales-comp-plan/)
 - [Signature Authorization Matrix](authorization-matrix/)
@@ -51,7 +51,7 @@ The GitLab Finance Department includes multiple Teams: Accounting, Financial Pla
 - [Business Technology](/handbook/business-technology/)
 - [Financial Planning & Analysis](financial-planning-and-analysis/)
 - [Investor Relations](investor-relations//)
-- [Tax](/handbook/tax)
+- [Tax](/handbook/finance/tax/)
 
 ---
 
@@ -70,7 +70,7 @@ on 1Password:
 - Amazon
 - IND (Immigratie en Naturalisatie Dienst, in the Netherlands) company number
 
-If you need this information but cannot find it in your shared vaults, check with the People Connect Team members to get access.
+If you need this information but cannot find it in your shared vaults, check with the People Operations Team members to get access.
 
 ### Fiscal Year
 

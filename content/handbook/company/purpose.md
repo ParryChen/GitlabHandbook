@@ -43,10 +43,9 @@ Our knowledge sharing empowers everyone, not only to GitLab team members but als
 
 #### Aimed at under-represented or under-resourced groups
 
-1. [Coaching & mentoring program for people from underrepresented groups](/handbook/engineering/volunteer-coaches-for-urgs/)
-1. [Morehouse College Advanced Software Engineering Course](/handbook/company/culture/inclusion/erg-minorities-in-tech/advanced-software-engineering-course/)
+1. [Morehouse College Advanced Software Engineering Course](/handbook/company/culture/inclusion/)
 1. Targeted events such as [workshops organized for Rails Girls](/handbook/people-group/givelab-volunteer-initiatives/#rails-girls)
-1. [Minorities in Tech (MIT) mentoring](/handbook/company/culture/inclusion/erg-minorities-in-tech/mentoring/program-structure/) for GitLab team members
+1. [Minorities in Tech (MIT) mentoring](/handbook/company/culture/inclusion/) for GitLab team members
 1. [Women at GitLab Mentorship program](/handbook/company/culture/inclusion/tmrg-gitlab-women/mentorship-program/)
 
 ### Access to Opportunities
@@ -62,7 +61,7 @@ We empower how people work by providing thought leadership on remote work which 
 1. All remote [certification](/handbook/company/culture/all-remote/remote-certification/) to allow more companies to hire remote team members
 1. Reaching hundreds of thousands of remote transitioners via our [How to Manage a Remote Team](https://www.coursera.org/learn/remote-team-management) course on Coursera
 1. REMOTE by GitLab Event
-1. Network effects around evangelizing the remote movement: 30+ organizations openly [inspired by GitLab](/handbook/company/inspired-by-gitlab/)
+1. Network effects around evangelizing the remote movement: 30+ organizations openly [inspired by GitLab](/handbook/)
 1. [Asynchronous communication](/handbook/company/culture/all-remote/asynchronous/) gives flexibility which better allows child care providers to combine work with parental responsibilities
 1. [Non-linear workday](/handbook/company/culture/all-remote/non-linear-workday/)
 
@@ -78,8 +77,8 @@ We empower how people work by providing thought leadership on remote work which 
 1. Collaboration with [The Last Mile](https://about.gitlab.com/blog/2020/11/13/thelastmile-gitlab/)
 1. Guidance and coaching on [how to use open source contributions to build resumes and network](https://thenewstack.io/the-opportunity-of-open-source-to-create-opportunities-for-others/)
 1. Participation in internship programs such as [Outreachy](https://about.gitlab.com/blog/2021/04/15/outreachy-sponsorship-winter-2020/) and [Google of Summer Code](https://summerofcode.withgoogle.com/organizations/4961424868114432/)
-1. [Engineering Internships](/handbook/hiring/emerging-talent/) at GitLab
-1. [Engineering mentoring and coaching programs](/handbook/engineering/#mentorship-and-coaching-programs) for GitLab team members
+1. [Engineering Internships](/handbook/hiring/) at GitLab
+1. [Engineering mentoring and coaching programs](/handbook/engineering/mentorship/) for GitLab team members
 1. [GitLab Learn](https://gitlab.edcast.com/) courses which can create pathways for targeted groups (for example, career transitioning or new to Open Source)
 
 ### DevSecOps Platform
@@ -121,7 +120,7 @@ By making it so **everyone can contribute**, we increase access for people to be
 
 Access to a broader set of more valuable opportunities ultimately **increases people's lifetime earnings**.
 
-[Our mission](/handbook/company/mission) is on the same 30 year cadence as our purpose. Our purpose informs our mission, which directly or indirectly informs the rest of the items in [our cadence](/handbook/company/cadence/). As a result, our purpose indirectly informs all of the items in [our cadence](/handbook/company/cadence/), and progress for the items on our [cadence page](/handbook/company/cadence/) like [Yearlies](/handbook/company/yearlies/) creates progress for both our mission and purpose.
+[Our mission](/handbook/company/mission) is on the same 30 year cadence as our purpose. Our purpose informs our mission, which directly or indirectly informs the rest of the items in [our cadence](/handbook/company/cadence/). As a result, our purpose indirectly informs all of the items in [our cadence](/handbook/company/cadence/), and progress for the items on our [cadence page](/handbook/company/cadence/) creates progress for both our mission and purpose.
 
 ## Purpose Resources
 

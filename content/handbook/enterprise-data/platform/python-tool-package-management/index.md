@@ -66,6 +66,7 @@ There are several images we are using 🐍`Python`. Various versions are in use 
 | [dbt-image](https://gitlab.com/gitlab-data/dbt-image/-/blob/main/src/Dockerfile)             | `3.10.3`       | `python:3.10.3`                                                    | `TBA`     | `Data Platform`       |
 | [gitlab-data-meltano](https://gitlab.com/gitlab-data/gitlab-data-meltano/-/blob/main/Dockerfile?ref_type=heads)   | `3.8`          | `meltano/meltano:v2.16.1-python3.8`                                | `TBA`     | `Data Platform`       |
 | [mlfow-infra](https://gitlab.com/gitlab-data/mlflow-infra/-/blob/main/mlflow_image/Dockerfile?ref_type=heads)     | `3.8`          | `python:3.8`                                                       | `TBA`     | `Data Scientists`     |
+| [ci-streamlit-image](https://gitlab.com/gitlab-data/ci-streamlit-image)     | `3.12`          | `python:3.12-slim`                                                       | `@rbacovic`     | `Data Platform`     |
 
 <details><summary>Dependency graph (Click to expand)</summary>
 
@@ -77,6 +78,7 @@ flowchart LR
     P38  --> pip
     P388 --> pip
     P310 --> pip
+    P312 --> poetry
     pip --> airflow-image
     pip --> ci-python-image
     pip --> data-image
@@ -84,6 +86,7 @@ flowchart LR
     pip --> mlfow-infra
     pip --> gitlab-data-meltano
     pip --> permifrost
+    poetry --> ci-streamlit-image
 
     data-image      --Inherit--> gitlab-data-utils
     data-image      --Inherit--> analytics
@@ -94,10 +97,12 @@ flowchart LR
         P38[Python 3.8]
         P388[Python 3.8.8]
         P310[Python 3.10.3]
+        P312[Python 3.12]
     end
 
     subgraph Package manager
        pip[pip]
+       poetry[poetry]
     end
 
     subgraph Images
@@ -110,6 +115,7 @@ flowchart LR
         mlfow-infra
         gitlab-data-meltano
         permifrost
+        ci-streamlit-image
     end
 
     subgraph DEV [Development environment]
@@ -149,7 +155,7 @@ This is because anything becomes deprecated usually no longer receives any bug f
 
 | Tool name                                                                                                   | Version in use | Version supported timeline                                                                                                                                                                                                                                                                         | How to upgrade   | DRI       | Users                                                               | Upgrade Policy |
 |-------------------------------------------------------------------------------------------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|-----------|---------------------------------------------------------------------| ------------ |
-| [dbt](/handbook/enterprise-data/platform/dbt-guide/)                  | `1.8.0`        | [link](https://docs.getdbt.com/docs/dbt-versions/core#latest-releases)| - [dbt best practices for upgrading](https://docs.getdbt.com/docs/dbt-versions/core#best-practices-for-upgrading)<br>- [Upgrading dbt version](https://gitlab.com/gitlab-data/runbooks/-/blob/main/infrastructure/upgrading_dbt_version.md)  | `TBA`     | - `Data Platform`<br>- `Analytics Engineers`<br>- `Data Scientists` | Not more than 2 versions behind (beta release excluded) and minimum support level `critical` |
+| [dbt](/handbook/enterprise-data/platform/dbt-guide/)                  | `1.9.2`        | [link](https://docs.getdbt.com/docs/dbt-versions/core#latest-releases)| - [dbt best practices for upgrading](https://docs.getdbt.com/docs/dbt-versions/core#best-practices-for-upgrading)<br>- [Upgrading dbt version](https://gitlab.com/gitlab-data/runbooks/-/blob/main/infrastructure/upgrading_dbt_version.md)  | `TBA`     | - `Data Platform`<br>- `Analytics Engineers`<br>- `Data Scientists` | Not more than 2 versions behind (beta release excluded) and minimum support level `critical` |
 | [airflow](/handbook/enterprise-data/platform/infrastructure/#airflow) | `2.5.3`        | [link](https://airflow.apache.org/docs/apache-airflow/stable/installation/supported-versions.html#version-life-cycle) | [Upgrade Plan for Airflow](https://gitlab.com/gitlab-data/analytics/-/issues/11804)                                                                                                                                                          | `TBA`     | `Data Platform`                                                     | Current version released > 1 year |
 | [permifrost](/handbook/enterprise-data/platform/permifrost/)          | `0.15.4`       | [link](https://gitlab.com/gitlab-data/permifrost)                                                                     | [Upgrading permifrost version](https://gitlab.com/gitlab-data/permifrost/-/blob/master/RELEASE.md?ref_type=heads)                                                                                                                            | @rbacovic | `Data Platform`                                                     | Not more than 2 versions behind (beta release excluded) |
 | [meltano](/handbook/enterprise-data/platform/Meltano-Gitlab/)         | `2.16.1`       | [link](https://github.com/meltano/meltano/releases)                                                                   | [Upgrade Meltano version](https://gitlab.com/gitlab-data/gitlab-data-meltano/-/merge_requests/34)                                                                                                                                            | `TBA`     | `Data Platform`                                                     | Current version released > 1 year |
@@ -161,10 +167,10 @@ This is because anything becomes deprecated usually no longer receives any bug f
 | [snowflake_spend](https://gitlab.com/gitlab-data/snowflake_spend)                           | `1.1`          | `N\A` |-Data Engineers<br>-Analytics Engineers |
 | [data-tests](https://gitlab.com/gitlab-data/data-tests)                                     | `N\A`          | `N\A` |-Data Engineers<br>-Analytics Engineers |
 | [dbt-labs/audit_helper](https://github.com/dbt-labs/dbt-audit-helper)                       | `0.9.0`        | `N\A` |-Data Engineers<br>-Analytics Engineers |
-| [dbt-labs/dbt_utils](https://github.com/dbt-labs/dbt-utils)                                 | `1.2.0`        | `N\A` |-Data Engineers<br>-Analytics Engineers |
+| [dbt-labs/dbt_utils](https://github.com/dbt-labs/dbt-utils)                                 | `1.1.1`        | `N\A` |-Data Engineers<br>-Analytics Engineers |
 | [dbt-labs/snowplow](https://github.com/dbt-labs/snowplow/tree/0.15.1/)                      | `0.15.1`       | `N\A` |-Data Engineers<br>-Analytics Engineers |
 | [dbt-labs/dbt_external_tables](https://hub.getdbt.com/dbt-labs/dbt_external_tables/latest/) | `0.8.7`        | `N\A` |-Data Engineers<br>-Analytics Engineers |
-| [brooklyn-data/dbt_artifacts](https://github.com/brooklyn-data/dbt_artifacts)               | `2.6.1`        | `N\A` |-Data Engineers<br>-Analytics Engineers |
+| [brooklyn-data/dbt_artifacts](https://github.com/brooklyn-data/dbt_artifacts)               | `2.8.0`        | `N\A` |-Data Engineers<br>-Analytics Engineers |
 
 ### Approach to update tools version
 

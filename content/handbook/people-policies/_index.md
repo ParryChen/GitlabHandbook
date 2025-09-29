@@ -4,6 +4,8 @@ description: "GitLab's People policies support all GitLab team members and ensur
 controlled_document: true
 ---
 
+<!-- markdownlint-disable MD049 -->
+
 ## Purpose
 
 All of the policies listed below are important for GitLab team members to read and understand as they deal with people benefits, entity specific issues, and procedures and requirements of the company. If you have any questions around the internal policies, please reach out to People Operations via HelpLab.
@@ -22,7 +24,7 @@ These policies apply to all GitLab team members, contractors, advisors, and cont
 
 ## Translations
 
-There are translations available of many of our policies, for reference purposes, currently in Dutch, French, German and Spanish, with further additions planned during FY25. They can be accessed [here](https://drive.google.com/drive/folders/1ZYIAuqGcIpaYVg8hMVDneK1FJg1b8zkN?usp=drive_link).
+There are translations available of many of our policies, for reference purposes, currently in Dutch, French, German and Spanish, with further additions planned. They can be accessed [here](https://drive.google.com/drive/folders/1ZYIAuqGcIpaYVg8hMVDneK1FJg1b8zkN?usp=drive_link).
 
 ## General Employment Practices
 
@@ -48,11 +50,56 @@ This policy applies to all current team members and candidates for open roles. I
 
 Please report any relationship with a significant other or family member to your People Business Partner, if you find yourself in a reporting relationship with the significant other or family member. Furthermore, if two team members who are in a reporting relationship become significant others or family members in the course of their employment, they should also report the relationship to the People Business Partner. Transfers, promotions, and future work assignments will be made in accordance with all applicable anti-discrimination laws and policies.
 
+## Global Accessibility and Accommodations Policy
+
+### Global Accessibility Definition
+
+Accessibility refers to the design of environments, systems, products, and services so that they can be used by all people — regardless of disability or difference — without the need for adaptation.
+
+**Standard Equipment and Accommodations Framework**
+
+**Standard Equipment:** Available to all team members. This includes ergonomic equipment, adjustable desks, and a standard home office setup accessed through regular processes and budgets. Individualized workplace modifications beyond standard equipment offerings may be provided as a reasonable accommodation/adjustment (see definition below) in accordance with applicable law.
+
+### Global Reasonable Accommodation/Adjustment Definition
+
+A reasonable accommodation (or reasonable adjustment) refers to any change or modification made to the work environment, job duties, or application process that enables a qualified individual with a disability to perform the essential functions of their job.
+
+These accommodations are implemented unless they would:
+
+- Create an undue hardship or disproportionate burden for the company
+- Pose a direct threat to health or safety
+- Conflict with local legal requirements
+
+_Note: Specific legal standards for reasonableness vary by country. Please consult with your Team Member Relations Partner for any country-specific queries._
+
+**Global Undue Hardship Definition**
+
+An accommodation request would create an undue hardship (or disproportionate burden) if it would:
+
+- Require significant difficulty or expense that is disproportionate to GitLab's available resources
+- Significantly change the core way we operate as a remote-first organization
+- Create legal challenges that are extremely difficult to manage across multiple countries and jurisdictions
+
+This assessment is made through a partnership between the team member, their manager, People Business Partners, Team Member Relations, and Legal, considering the specific essential functions of the role and departmental context.
+
+### Team Members Requesting Accommodations
+
+Please submit your request for an accommodation by submitting a ticket in HelpLab. Your answers will be viewed only by the Team Member Relations Team (TMR), and only the requested accommodation(s) will be shared with your Manager/PBP as needed.
+
+Team Members are under no obligation to provide GitLab with a diagnosis, but you may be asked questions related to how your condition impacts your ability to perform the essential functions of your job, in accordance with applicable law. The TMR will provide you with any necessary paperwork, and assist you with your request.
+
+**Equipment Procurement:** Any specialized equipment or technology beyond GitLab's standard offerings requires pre-approval before purchase. Equipment purchased without prior approval may not be reimbursed.  All requests can be submitted by opening an Accommodations ticket via HelpLab. 
+
+- [U.S. Specific Policy](/handbook/people-policies/inc-usa/)
+
+**Applicants Requesting Accommodations**
+The Talent Aquisition team should contact the Team Member Relations team (TMR) if a candidate requests an accommodation during the interview process. The TMR team will reach out to the candidate directly if more information is needed. Applicants are under no obligation to provide GitLab with a diagnosis, but you may be asked questions related to how your condition impacts your ability to interview for the role, in accordance with applicable law.
+
 ## Workplace Conduct
 
 ### Confidentiality
 
-As stated in the **Confidentiality and Corporate Assets and Corporate Opportunities** section of the [Code of Business Conduct and Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d), team members are, on occasion, entrusted with confidential GitLab information and with the confidential information of GitLab suppliers, customers, or other business partners. This information may include:
+As stated in the **Confidentiality and Corporate Assets and Corporate Opportunities** section of the [Code of Business Conduct and Ethics](https://s204.q4cdn.com/984476563/files/doc_downloads/govdoc/GitLab-Code-of-Business-Conduct-Ethics-2024-06-25.pdf), team members are, on occasion, entrusted with confidential GitLab information and with the confidential information of GitLab suppliers, customers, or other business partners. This information may include:
 
 1. technical or scientific information about current and future services or research;
 1. business or marketing plans or projections;
@@ -67,9 +114,9 @@ Team members shall not take for themselves, or for family members, or any other 
 
 Team members also have obligations to protect the personal and sensitive information of our fellow team members. Therefore, you may not access and/or disseminate any team member's personal information (i.e. address, personal phone number, salary, etc.) that the team member has not made publicly available, unless the team member has provided written permission to share this information. An exception to this restriction would be when access is a necessary function of your job duties. A violation of this obligation is considered severe and could result in disciplinary action, up to and including termination.
 
-#### Exceptions
+**Exceptions**
 
-Exceptions to this procedure will be tracked as per the [Information Security Policy Exception Management Process](/handbook/security/controlled-document-procedure/#exceptions). 
+Exceptions to the above procedures will be tracked as per the [Information Security Policy Exception Management Process](/handbook/security/controlled-document-procedure/#exceptions).
 
 ### Anti-Harassment
 
@@ -89,19 +136,31 @@ Please see our [Environmental, Social, and Governance](/handbook/company/esg/) p
 
 ### Personal Appearance
 
-The image GitLab projects to the public is reflected in the appearance of our team members. Simply stated, team members should be dressed and groomed appropriately for their specific duties. Team members are expected to use good judgment in their appearance and grooming. Read our [GitLab Events Code of Conduct](/handbook/company/culture/ecoc/) for more information. Please read our GitLab Events Code of Conduct for more information regarding team member responsibility during attendance at company-sponsored events.
+The image GitLab projects to the public is reflected in the appearance of our team members. Simply stated, team members should be dressed and groomed appropriately for their specific duties. Team members are expected to use good judgment in their appearance and grooming. Please read our [GitLab Events Code of Conduct](/handbook/company/culture/ecoc/) for more information regarding team member responsibility during attendance at company-sponsored events.
 
 ### Job Abandonment
 
-When a team member is absent from work for three consecutive workdays, there is no entry on the availability calendar for time off, and fails to contact their supervisor, they may be [terminated](/handbook/people-group/offboarding/#involuntary-terminations) for job abandonment unless otherwise required by law. If a manager is unable to reach a team member via email or slack within a 24 hour period they should contact their [People Business Partner](/handbook/people-group/#how-to-reach-the-right-member-of-the-people-group). The People Business partner will access the team member's information to obtain additional contact methods and numbers. The manager and People Business Partner will create an action plan to make all attempts to contact the team member.
+When a team member is absent from work for **three consecutive workdays**, there is no entry on the availability calendar for time off, and fails to contact their supervisor, they may be [terminated](/handbook/people-group/offboarding/#involuntary-terminations) for job abandonment unless otherwise required by law. If a manager is unable to reach a team member via email or Slack within a 24 hour period they should contact their [People Business Partner](/handbook/people-group/#how-to-reach-the-right-member-of-the-people-group). The People Business partner will access the team member's information to obtain additional contact methods and numbers. The manager and People Business Partner will create an action plan to make all attempts to contact the team member.
 
-#### Exceptions
+Throughout this process, managers and People Business Partners must maintain detailed records of: dates and times of all contact attempts, methods used for each attempt, any responses or information received, consultation with other GitLab teams (if applicable), and jurisdiction-specific considerations.
 
-GitLab understands there are extenuating circumstances that can occur. In the instance that a team member is absent from work for three consecutive workdays due to an emergency outside of the team members' control (ex. an internet outage in their country of residence), the recommendation is:
+#### Exceptions to the Job Abandonment Policy
+
+GitLab understands there are extenuating circumstances that can occur. In the instance that a team member is absent from work for three consecutive workdays due to an emergency outside of the team members' control (see examples below), the recommendation is:
 
 - The team member should notify their manager about the situation, should a period of unavailability be a foreseen possibility.
 - The team member and manager should consider exchanging cell phone numbers to stay in contact as much as possible in the case that the situation should escalate. If you are based in different countries, consider ensuring you and your manager both have an app that facilitates international communication (ex. Whatsapp, Zalo, etc.). If costs are incurred when trying to contact your manager, this can be considered a business expense and can be submitted for reimbursement through [Navan Expense](/handbook/finance/expenses/).
-- Consider leveraging GitLab's flexible [time off policy](/handbook/people-group/paid-time-off/) to take the time you need.
+- Consider leveraging GitLab's flexible [time off policy](/handbook/people-group/time-off-and-absence/time-off-types/) to take the time you need.
+
+#### Examples of Potential Extenuation Circumstances
+
+- Regional internet or telecommunications outages
+- Natural disasters or severe weather events
+- Sudden medical emergencies affecting the team member or immediate family
+- Civil unrest, political instability, or government actions affecting communications
+- Technology failures when no alternative communication means are available
+- Sudden travel emergencies with no connectivity
+- Unexpected legal detention or immigration issues
 
 ## Team Member Safety
 
@@ -117,20 +176,11 @@ In general, please consider the following recommendations to ensure safety when 
 1. Try not to draw attention. People who appear to be from out of town are more vulnerable to crimes. Try to respect the culture you are visiting by blending in. Consider protective clothing to avoid pickpockets or other theft. Do not flash money or credit cards unnecessarily.
 1. Make copies of important documents. Consider carrying hard copies of important documents (passport, driver's license) in a separate location in the event your documents are misplaced or stolen.
 1. Keep friends and family updated. No matter whether you're going on an overnight jaunt or a week-long international journey, it's always a good idea to let friends or family know your plans. Before you leave, send a copy of your itinerary to a few trusted people who can keep tabs on your whereabouts. Check in regularly with your contacts so they know you're where you're supposed to be.
-1. Be wary of public Wi-Fi. Be aware that hackers can steal sensitive information in the public forum. Use a VPN or other secure access if you plan to access sensitive data. More information on [VPN usage at GitLab](/handbook/security#why-we-dont-have-a-corporate-vpn) and the [Personal VPN](/handbook/tools-and-tips/personal-vpn/) page.
+1. Be wary of public Wi-Fi. Be aware that hackers can steal sensitive information in the public forum. Use a VPN or other secure access if you plan to access sensitive data. More information on [VPN usage at GitLab](/handbook/security/product-security/security-platforms-architecture/security-architecture/zero-trust/#why-we-dont-have-a-corporate-vpn) and the [Personal VPN](/handbook/tools-and-tips/personal-vpn/) page.
 1. Safeguard your hotel. Lock and deadbolt the door while you are in the room. Ensure the door is locked when you leave. Keep the windows closed. Try to give the impression that you're in your room even when you're away, such as placing the Do Not Disturb sign on the outside of your door and keeping the blinds or windows closed. Don't let any strangers into your room, even if they say they work for the hotel. You can always call the front desk to check whether someone was ordered by hotel staff to come to your room.
 1. Be aware of your surroundings. Always keep an eye on your personal belongings and use good judgment when talking to strangers. A big part of the joy of traveling is the opportunities it affords to meet new people and learn about their cultures. But if someone near you is acting suspiciously, or if you feel uncomfortable, leave the area immediately. Trust your instincts.
-1. Adhere to any recommended safety recommendations made by the GitLab group. For all large self-hosted events we (jointly completed by our internal security team and our contracted security agency) will do a full risk assessment before we converge. It will be up to employees to read said risk assessment and adhere to recommendations outlined.
+1. Adhere to any recommended safety recommendations made by the GitLab group. For all large self-hosted events we (jointly completed by our internal security team and our contracted security agency) will do a full risk assessment before we converge. It will be up to team members to read said risk assessment and adhere to recommendations outlined.
 1. If you are sick please do not come or participate in person workplace activities. This is for your safety and for others. We recommend that GitLab team members not travel while sick.
-
-### Measures GitLab Takes to Aid Employee Health and Safety
-
-- Hand sanitizers placed around the venue of live events or attendees are given hand sanitizer.
-- Team members can expense masks for traveling if suggested in the risk assessment outlined above.
-- Sick team members should not travel per our travel policy.
-- Team members who become sick while traveling should expense masks if flying back home.
-- If health risk is considered high, all food to be served by food health professionals rather than team.
-- Fist bumps over handshakes.
 
 ### Responding to Unsafe Situations
 
@@ -138,21 +188,27 @@ The following are GitLab's procedures in the event a team member feels threatene
 
 1. If at any point, a team member feels that they are in danger of physical harm, please contact the local authorities immediately. Local law enforcement can act quickly to protect the individual and neutralize any threats.
 1. If at any point, a team member feels like they or another team member may require immediate medical assistance, please contact the local authorities.
-1. Once the immediate threat is controlled, team members should report any safety concerns to People Connect.
-1. If you believe that a certain location, event or area presents greater risk or exposure to individuals, please notify People Connect. People Connect will strive to proactively communicate the concerns to other potentially affected team members.
-1. If at any point you believe you, personally, may commit an unsafe act, People Connect can assist in providing information about available [Employee Assistance](/handbook/total-rewards/benefits/general-and-entity-benefits/#employee-assistance-program) options.
+1. Once the immediate threat is controlled, team members should report any safety concerns to People Operations.
+1. If you believe that a certain location, event or area presents greater risk or exposure to individuals, please notify People Operations. People Operations will strive to proactively communicate the concerns to other potentially affected team members.
+1. If at any point you believe you, personally, may commit an unsafe act, People Operations can assist in providing information about available [Modern Health](/handbook/total-rewards/benefits/modern-health/) options.
 
 ## Workers' Compensation
 
-If you have been injured at work, at a co-working site, or traveling to a customer location please contact the Absence Management team (leaves@gitlab.com). The Absence Management team will provide you with paperwork to file your claim and explain your benefits.
+Workers' compensation provides benefits to team members who suffer work-related injuries or illnesses. If you have been injured at work, at a co-working site, or traveling to a customer location please follow our reporting procedures:
 
-**CA Team Members Only**: Complete this [form](https://www.dir.ca.gov/dwc/DWCForm1.pdf) and email to the Absence Management Team at leaves@gitlab.com.
+- Seek appropriate medical attention immediately for serious injuries. For emergency situations, call local emergency services (911 in the US).
+- Report all injuries, regardless of severity, to your manager as soon as possible.
+- Contact the Absence Management team through HelpLab within 24 hours of the injury. The Absence Management team will provide you with paperwork to file your claim and explain your benefits.
+- Complete all required documentation as directed by the Absence Management team.
+
+**CA Team Members Only**: Complete this [form](https://www.dir.ca.gov/dwc/DWCForm1.pdf) and submit to the Absence Management Team in HelpLab.
 
 The following states are considered "monopolistic" workers compensation states, meaning employers must purchase workers compensation coverage directly from the state. If a team member in these states is injured, they may file the claim themselves or the Absence Management Team will file on their behalf. **Team members in these States are still required to contact the Absence Management Team, even if they file their own claim through the State**:
 
 - [Ohio](https://info.bwc.ohio.gov/)
 - [Washington](https://www.lni.wa.gov/)
 - [North Dakota](https://www.workforcesafety.com/)
+- [Wyoming](https://dws.wyo.gov/dws-division/workers-compensation/injured-workers/report-an-injury/)
 
 ## Substance Abuse
 
@@ -176,7 +232,7 @@ GitLab strives to maintain a workplace that is free from illegal use, possession
     - Encourage consultation with our employee assistance programs.
 1. What are we doing to get there?
     - Talk about mental health issues and ideas in the #mental_health_aware Slack channel.
-    - GitLab would also like to encourage GitLab team members to take [time off](/handbook/people-group/paid-time-off/) to properly take care of themselves. We encourage the team to go to yoga, take a long lunch, or anything else in their day to day life that assists in their mental and emotional well-being.
+    - GitLab would also like to encourage GitLab team members to take [time off](/handbook/people-group/time-off-and-absence/time-off-types/) to properly take care of themselves. We encourage the team to go to yoga, take a long lunch, or anything else in their day to day life that assists in their mental and emotional well-being.
     - In addition to our current EAP programs available for employees, we encourage GitLab team members to take a look at these [Resources for Employees](https://www.workplacestrategiesformentalhealth.com/topic/Resources-for-employees) for insight into reclaiming well-being at work, off work, and return to work.
     - We believe that our values and culture lends itself to being able to discuss mental health open and honestly without being stigmatized, but let's work together to make it even more inclusive. For example, Finding the right words:
         - "How can we help you do your job?"
@@ -185,16 +241,16 @@ GitLab strives to maintain a workplace that is free from illegal use, possession
         - "It's always OK to ask for help."
         - "It's hard for me to understand exactly what you're going through, but I can see that it's distressing for you."
 
-        For additional information, please see the Mental Wellness Services offered through [Modern Health](/handbook/total-rewards/benefits/modern-health/) and tips on [Leading Through Adversity](/handbook/leadership/managing-conflict/leading-through-adversity/). Additionally, team members should learn to [recognize burnout](/handbook/people-group/paid-time-off/#recognizing-burnout) and to [prevent it](https://about.gitlab.com/blog/2022/05/03/preventing-burnout-a-managers-toolkit/).
+        For additional information, please see the Mental Wellness Services offered through [Modern Health](/handbook/total-rewards/benefits/modern-health/) and tips on [Leading Through Adversity](/handbook/leadership/managing-conflict/leading-through-adversity/). Additionally, team members should learn to [recognize burnout](/handbook/people-group/time-off-and-absence/time-off-types/) and to [prevent it](https://about.gitlab.com/blog/2022/05/03/preventing-burnout-a-managers-toolkit/).
 
-Any questions or concerns? Please feel free to contact the People Connect team via HelpLab.
+Any questions or concerns? Please feel free to contact the People Operations team via HelpLab.
 
 ## Other People Policies
 
 - [Backgound Screenings](/handbook/people-group/contracts-probation-periods/#background-screenings)
 - [Contracts, Background Screenings, Probation Periods, and PIAA](/handbook/people-group/contracts-probation-periods/#piaa-proprietary-information-and-assignment-agreement)
 - [Outside Employment and Activities](/handbook/people-group/contracts-probation-periods/#outside-employment-paid-or-unpaid-projects-and-potentially-conflicting-activities)
-- [Paid Time Off](/handbook/people-group/paid-time-off/)
+- [Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/)
 - [General Benefits](/handbook/total-rewards/benefits/general-and-entity-benefits/)
 - [Leave of Absence](/handbook/people-policies/leave-of-absence/)
 - [Return of Property](/handbook/people-group/offboarding/#returning-property-to-gitlab)
@@ -237,8 +293,8 @@ There are a number of GitLab Legal Policies which are important for GitLab team 
 
 ### France
 
-- [Remote Work Charter](/handbook/people-policies/france-sas/remote-work-charter)
-- [Right to Disconnect Charter](/handbook/people-policies/france-sas/right-to-disconnect-charter)
+- [Remote Work Charter](/handbook/people-policies/france-sas/remote-work-charter/)
+- [Right to Disconnect Charter](/handbook/people-policies/france-sas/right-to-disconnect-charter/)
 {{% /details %}}
 
 {{% details summary="GitLab GmbH (Germany)" %}}
@@ -247,7 +303,7 @@ There are a number of GitLab Legal Policies which are important for GitLab team 
 
 **Health and Safety**
 
-To ensure the health and safety of our team members in Germany, and to maintain compliance with the German Occupational Safety and Health Act, all team members in Germany will complete the following checklist at onboarding. If you think you may need accommodations in order to achieve and/or maintain a healthy and safe work environment, please contact the People Connect team via HelpLab. If you need to report an accident or injury, please contact [Team Member Relations](mailto:teammemberrelations@gitlab.com).
+To ensure the health and safety of our team members in Germany, and to maintain compliance with the German Occupational Safety and Health Act, all team members in Germany will complete the following checklist at onboarding. If you think you may need accommodations in order to achieve and/or maintain a healthy and safe work environment, please contact the People Operations team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d). If you need to report an accident or injury, please contact [Team Member Relations](mailto:teammemberrelations@gitlab.com).
 
 - [Work from Home Checklist](https://docs.google.com/document/d/1Z3i-vrkcU5ald0j-scf2rgTumwFCc_sI/edit?usp=sharing&ouid=106298195226644329866&rtpof=true&sd=true)
 {{% /details %}}
@@ -279,14 +335,14 @@ To ensure the health and safety of our team members in Germany, and to maintain 
 - [Bullying, Harassment, and Sexual Harassment Policy](https://docs.google.com/document/d/192-0TKUm1x0EmP_SQCnTDOJlDiT_O-O4n7qFFfhWnyA/edit?usp=sharing)
 - [Disciplinary Procedure](https://docs.google.com/document/d/1cTSESXTt1Fn8680AVAcpq1g3wkJ_voFj192ak3rXNcA/edit?usp=sharing)
 - [Grievance Procedure](https://docs.google.com/document/d/1RJ5rWMz_FRiKDOOyAgCn5b4XZkV0dcrKZ82D7etBlUo/edit?usp=sharing)
-- [Protected Disclosure Policy](https://docs.google.com/document/d/1cIRHYLBCKJy2doHcpL4Yg-A4PWaw16IgjWLUCb34OyE/edit?usp=sharing)
+- [Protected Disclosure Policy](https://drive.google.com/drive/folders/1e3EisOUPDKGh4XgjpwOOkrnvW2X8WdAK?usp=drive_link) (This policy is also list on the 'Whistleblowing at GitLab Handbook page' (https://handbook.gitlab.com/handbook/legal/whistleblowing/#country-specific-whistleblower-policies))
 - [Right to Disconnect Policy](/handbook/people-policies/ireland-ltd/right-to-disconnect-policy)
 
 **Health and Safety**
 
 - [Display Screen Equipment Regulations 2007](https://www.irishstatutebook.ie/eli/2007/si/299/made/en/print#partii-chapv)
 
-- To ensure the physical and mental health and safety of our team members in Ireland, and to maintain compliance with local employment regulations, all team members in Ireland will complete a [home working checklist](https://forms.gle/bmXqNdH1xEw2bFTa8) at onboarding. This checklist will be reviewed annually. If you think you may need accommodations in order to achieve and/or maintain a healthy and safe work environment, please contact the People Connect team. If you need to report an accident or injury, please contact [Team Member Relations](mailto:teammemberrelations@gitlab.com).
+- To ensure the physical and mental health and safety of our team members in Ireland, and to maintain compliance with local employment regulations, all team members in Ireland will complete a [home working checklist](https://forms.gle/bmXqNdH1xEw2bFTa8) at onboarding. This checklist will be reviewed annually. If you think you may need accommodations in order to achieve and/or maintain a healthy and safe work environment, please contact the People Operations team. If you need to report an accident or injury, please contact [Team Member Relations](mailto:teammemberrelations@gitlab.com).
 {{% /details %}}
 
 {{% details summary="GitLab Korea LTD" %}}
@@ -306,7 +362,7 @@ None currently applicable specific to team members in Korea.
 
 [GitLab Ltd (UK) Health and Safety Risk Assessment](https://docs.google.com/document/d/1c1Miem37ysMvddyhhQYfp1Tz07rQ7P3MnyUrFyhoTmc/edit#)
 
-To ensure the physical and mental health and safety of our team members in the UK, and to maintain compliance with local employment regulations, all team members employed by GitLab Ltd. must review the [guidelines for working comfortably at home](https://docs.google.com/document/d/1aFVBgpfLIyuV14kE0kavHsdl5_fWjnnP/edit?usp=sharing&ouid=106298195226644329866&rtpof=true&sd=true) and complete a [home working risk assessment](https://docs.google.com/document/d/1hJDuR1wqEcSCq3us2FnsV_b4My7STgctyM-c_FDqfAU/edit?usp=sharing) at onboarding. If you think you may need accommodations in order to achieve and/or maintain a healthy and safe work environment, please contact the People Connect team via HelpLab. If you need to report an accident or injury, please contact [Team Member Relations](mailto:teammemberrelations@gitlab.com). Team members should regularly inspect their home offices for potential hazards related to the following:
+To ensure the physical and mental health and safety of our team members in the UK, and to maintain compliance with local employment regulations, all team members employed by GitLab Ltd. must review the [guidelines for working comfortably at home](https://docs.google.com/document/d/1aFVBgpfLIyuV14kE0kavHsdl5_fWjnnP/edit?usp=sharing&ouid=106298195226644329866&rtpof=true&sd=true) and complete a [home working risk assessment](https://docs.google.com/document/d/1hJDuR1wqEcSCq3us2FnsV_b4My7STgctyM-c_FDqfAU/edit?usp=sharing) at onboarding. If you think you may need accommodations in order to achieve and/or maintain a healthy and safe work environment, please contact the People Operations team via HelpLab. If you need to report an accident or injury, please contact [Team Member Relations](mailto:teammemberrelations@gitlab.com). Team members should regularly inspect their home offices for potential hazards related to the following:
 
 - Electrical equipment: make sure that your plugs, wiring, and casings are in good working order and there is no fraying.
 - Fire: regularly check your smoke detectors and develop an escape plan in case of fire, if you haven't already.
@@ -317,8 +373,8 @@ The handbook also has a wealth of information and recommendations for setting up
 
 - [How to Create an Ergonomic Workspace](/handbook/company/culture/all-remote/tips/#create-an-ergonomic-workspace)
 - [Focus your Workspace](/handbook/company/culture/all-remote/getting-started/#focus-your-workspace)
-- [Combating Burnout, Isolation, and Anxiety in a Remote Workplace](/handbook/company/culture/all-remote/mental-health/)
-- [Considerations for a Productive Home Office](/handbook/company/culture/all-remote/workspace/#introduction)
+- [Combating Burnout, Isolation, and Anxiety in a Remote Workplace](/handbook/total-rewards/benefits/modern-health/)
+- [Considerations for a Productive Home Office](/handbook/company/culture/all-remote/workspace/)
 - [Equipment Examples](/handbook/finance/procurement/office-equipment-supplies/)
 
 **Working Time Regulations**
@@ -336,7 +392,7 @@ For more information about the 48-hour working week restrictions, please visit t
 *How to opt-out of the 48-hour working week*
 
 It is entirely your decision if you would like to work more than an average of 48 hours a week. GitLab is committed to enabling team members to maintain a healthy work-life balance, but on occasion (for example during periods of high customer demand) you may be asked to work longer hours. To ensure that we remain compliant with the regulations, we ask you to opt out of them, in case such a need arises.
-If you would like to opt-out, you can do this by signing this written agreement, known as the opt-out agreement. You may have chosen to sign/confirm this agreement already during your onboarding. The duration of the agreement is indefinite. If you haven't already signed [this agreement](https://docs.google.com/document/d/1DRu62fqQW7OQV0lS6evf_XxdQ-0IVZl1Jk_LmSgEhDo/edit#heading=h.tkxekwf0szl9) but would like to do so, you can make a copy of this document, add your name and sign it, and attach a copy of it to a new case to the People Connect team within HelpLab, with a request that it be saved with your documents in Workday.
+If you would like to opt-out, you can do this by signing this written agreement, known as the opt-out agreement. You may have chosen to sign/confirm this agreement already during your onboarding. The duration of the agreement is indefinite. If you haven't already signed [this agreement](https://docs.google.com/document/d/1DRu62fqQW7OQV0lS6evf_XxdQ-0IVZl1Jk_LmSgEhDo/edit#heading=h.tkxekwf0szl9) but would like to do so, you can make a copy of this document, add your name and sign it, and attach a copy of it to a new case to the People Operations team within [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d), with a request that it be saved with your documents in Workday.
 
 *How do I cancel my opt-out agreement?*
 
@@ -349,7 +405,7 @@ You can choose to cancel your opt-out agreement at any time. The notice period y
 
 **Health and Safety**
 
-To ensure the physical and mental health and safety of our team members in Australia, and to maintain compliance with local employment regulations, all team members in Australia will complete the following checklist at onboarding. This checklist will be reviewed annually. If you think you may need accommodations in order to achieve and/or maintain a healthy and safe work environment, please contact the People Connect team via HelpLab. If you need to report an accident or injury, please contact [Team Member Relations](mailto:teammemberrelations@gitlab.com).
+To ensure the physical and mental health and safety of our team members in Australia, and to maintain compliance with local employment regulations, all team members in Australia will complete the following checklist at onboarding. This checklist will be reviewed annually. If you think you may need accommodations in order to achieve and/or maintain a healthy and safe work environment, please contact the People Operations team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d). If you need to report an accident or injury, please contact [Team Member Relations](mailto:teammemberrelations@gitlab.com).
 
 - [Remote Work Checklist](https://docs.google.com/document/d/1_sHk3ksGLDVxBZsnO3pMD-U_R_Fy0Yyu/edit?usp=sharing&ouid=106298195226644329866&rtpof=true&sd=true)
 
@@ -364,7 +420,7 @@ To ensure the physical and mental health and safety of our team members in Austr
 
 **Health and Safety**
 
-To ensure the physical and mental health and safety of our team members in New Zealand, and to maintain compliance with local employment regulations, all team members in New Zealand will complete the following survey at onboarding. The responses will be reviewed annually. If you think you may need accommodations in order to achieve and/or maintain a healthy and safe work environment, please contact the People Connect team via HelpLab. If you need to report an accident or injury, please contact [Team Member Relations](mailto:teammemberrelations@gitlab.com).
+To ensure the physical and mental health and safety of our team members in New Zealand, and to maintain compliance with local employment regulations, all team members in New Zealand will complete the following survey at onboarding. The responses will be reviewed annually. If you think you may need accommodations in order to achieve and/or maintain a healthy and safe work environment, please contact the People Operations team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d). If you need to report an accident or injury, please contact [Team Member Relations](mailto:teammemberrelations@gitlab.com).
 
 - [Remote Work Checklist](https://forms.gle/DszZNkBA22Rhy3VW7)
 {{% /details %}}
@@ -377,9 +433,8 @@ To ensure the physical and mental health and safety of our team members in New Z
 
 - [How to Create an Ergonomic Workspace](/handbook/company/culture/all-remote/tips/#create-an-ergonomic-workspace)
 - [Focus your Workspace](/handbook/company/culture/all-remote/getting-started/#focus-your-workspace)
-- [Combating Burnout, Isolation, and Anxiety in a Remote Workplace](/handbook/company/culture/all-remote/mental-health/)
-- [Considerations for a Productive Home Office](/handbook/company/culture/all-remote/workspace/#introduction)
-- [Equipment Examples](/handbook/finance/procurement/office-equipment-supplies/)
+- [Combating Burnout, Isolation, and Anxiety in a Remote Workplace](/handbook/total-rewards/benefits/modern-health/)
+- [Considerations for a Productive Home Office](/handbook/company/culture/all-remote/workspace/)
 
 **Data Protection/Privacy Policy**
 
@@ -389,7 +444,7 @@ To ensure the physical and mental health and safety of our team members in New Z
 **Workplace Harassment Policy**
 
 - [Anti-Harassment Policy](/handbook/people-group/anti-harassment/#introduction)
-- [Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d)
+- [Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx)
 
 **Fair Employment Practices Policy**
 

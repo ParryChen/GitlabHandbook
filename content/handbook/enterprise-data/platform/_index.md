@@ -3,6 +3,47 @@ title: "Data Team Platform"
 description: "GitLab Data Team Platform"
 ---
 
+## Our Data Platform Vision
+
+These ambitions are set to be a guiding vision for GitLab's data platform.
+
+### Makes it Easier to Contribute
+
+Contributing to GitLab's Data Platform is easy and using the platform is intuitive
+
+* Documentation is complete and relevant for users and contributors
+* All data transformations are implemented in dbt
+* CI/CD is seamless, intuitive, automated for contributors and reviewers
+* Data state is derivative from sources and transformations
+* Data pipelines are idempotent
+
+### Is Reliable
+
+The data plaform along with the data it delivers is consitent in availability and accuracy
+
+* All breaking changes are testable in Dev and/or Staging Environments
+* Automated tests are implemented at every stage of the data delivery process
+* Every component of the platform can and should be defined in code and version controlled
+
+### Is Secure
+
+The Data Platform doesn't put people at risk
+
+* Data is only accisible to those authorized by documented approvals
+* The GitLab data team will stick with the [Principle of Least Privilege](https://internal.gitlab.com/handbook/security/access-management-standard/#principle-of-least-privilege) regarding the authorization and authentication
+
+### Is Maintainable
+
+* The Data Platform component will be created with considering the good engineering practices for the [ease of maintainability](https://en.wikipedia.org/wiki/Maintainability). It means tracking of maintainability is intended to help reduce or reverse a system's tendency toward "code entropy" or degraded integrity
+
+### Benefits a Larger Community
+
+GitLab's Data Platform is relevant to a community larger than GitLab's and depends on a larger community of engineers.
+
+* Relevant Platform code is open sourced
+* Platform enhancements are contributed back into community projects
+* We prefer generalizable specifications and standards over idiosyncratic custom development
+
 ## Purpose
 
 The Data Platform is used for data analytics purposes. This document conceptually describes on high level the components which all together are defined as the Data Platform.
@@ -23,22 +64,22 @@ This document is limited to describe the Data Platform conceptually. There are o
 
 ## <i class="fas fa-map-marked-alt fa-fw -text-purple"></i>Quick Links
 
-- [Data Infrastructure](/handbook/enterprise-data/platform/infrastructure/)
-- [Data Pipelines](/handbook/enterprise-data/platform/pipelines/)
-- [Data CI Jobs](/handbook/enterprise-data/platform/ci-jobs/)
-- [dbt Guide](/handbook/enterprise-data/platform/dbt-guide/)
-- [Enterprise Data Warehouse](/handbook/enterprise-data/platform/edw/)
-- [Data Pump](/handbook/enterprise-data/platform/#data-pump)
-- [Jupyter Guide](/handbook/enterprise-data/platform/jupyter-guide/)
-- [Permifrost](/handbook/enterprise-data/platform/permifrost/)
-- [Python Guide](/handbook/enterprise-data/platform/python-guide/)
-- [Python/Tools package management and inventory](/handbook/enterprise-data/platform/python-tool-package-management/)
-- [Snowflake](/handbook/enterprise-data/platform/snowflake/)
-- [Snowplow](/handbook/enterprise-data/platform/snowplow/)
-- [SQL Style Guide](/handbook/enterprise-data/platform/sql-style-guide/)
-- [Meltano](https://internal.gitlab.com/handbook/enterprise-data/platform/Meltano-Gitlab/)
-- [R/RStudio](/handbook/enterprise-data/platform/rstudio/)
-- [Tableau](/handbook/enterprise-data/platform/tableau/)
+* [Data Infrastructure](/handbook/enterprise-data/platform/infrastructure/)
+* [Data Pipelines](/handbook/enterprise-data/platform/pipelines/)
+* [Data CI Jobs](/handbook/enterprise-data/platform/ci-jobs/)
+* [dbt Guide](/handbook/enterprise-data/platform/dbt-guide/)
+* [Enterprise Data Warehouse](/handbook/enterprise-data/platform/edw/)
+* [Data Pump](/handbook/enterprise-data/platform/#data-pump)
+* [Jupyter Guide](/handbook/enterprise-data/platform/jupyter-guide/)
+* [Permifrost](/handbook/enterprise-data/platform/permifrost/)
+* [Python Guide](/handbook/enterprise-data/platform/python-guide/)
+* [Python/Tools package management and inventory](/handbook/enterprise-data/platform/python-tool-package-management/)
+* [Snowflake](/handbook/enterprise-data/platform/snowflake/)
+* [Snowplow](/handbook/enterprise-data/platform/snowplow/)
+* [SQL Style Guide](/handbook/enterprise-data/platform/sql-style-guide/)
+* [Meltano](https://internal.gitlab.com/handbook/enterprise-data/platform/Meltano-Gitlab/)
+* [R/RStudio](/handbook/enterprise-data/platform/rstudio/)
+* [Tableau](/handbook/enterprise-data/platform/tableau/)
 
 ## <i class="fas fa-cubes fa-fw -text-orange"></i>Our Data Stack
 
@@ -81,86 +122,17 @@ The following table indexes all of the RAW data sources we are loading into the 
 
 **Key**
 
-- Pipeline: The technology we use to replicate data.
-- RF (Replication Frequency): How often we load new and updated data.
-- Raw Schema: The schema in the `RAW` database where data is stored.
-- Prep Schema: The schema in the `PREP` database where [source models](/handbook/enterprise-data/platform/dbt-guide/#source-models) are materialized.
-- Audience: The primary users of the data.
-- SLO: Service Level Objective. Our SLO is the time between real-time and the data made available for consumption.
-  - Technically, this means the time between when an entry is made in an upstream system and when the data is available in the Snowflake `PROD` layer (which includes transformations in dbt).
-- `x` indicates undefined or not run
+* Pipeline: The technology we use to replicate data.
+* RF (Replication Frequency): How often we load new and updated data.
+* Raw Schema: The schema in the `RAW` database where data is stored.
+* Prep Schema: The schema in the `PREP` database where [source models](/handbook/enterprise-data/platform/dbt-guide/#source-models) are materialized.
+* Audience: The primary users of the data.
+* SLO: Service Level Objective. Our SLO is the time between real-time and the data made available for consumption.
+  * Technically, this means the time between when an entry is made in an upstream system and when the data is available in the Snowflake `PROD` layer (which includes transformations in dbt).
+`x` indicates undefined or not run
 
-| [Data Source](/handbook/enterprise-data/platform/pipelines) | Pipeline | Raw Schema | Prep Schema | Audience | RF / SLO | MNPI | Tier |
-|-------------|----------|------------|-------------|----------|----------|------|------|
-| [Adaptive](https://www.workday.com/en-us/products/adaptive-planning/overview.html) | Airflow | `adaptive_custom` | x | Finance |  | Yes | Tier 2 |
-| [Adobe / Bizible](https://experienceleague.adobe.com/docs/bizible/using/home.html) | Airflow | `bizible` | `sensitive` | Marketing | 24h / 36h | No | Tier 2 |
-| [Airflow](https://airflow.apache.org/) | Stitch | `airflow_stitch` | `airflow` | Data Team | 24h / 24h | No | Tier 3 |
-| [AWS Billing](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/billing-what-is.html) | Snowflake external tables | `aws_billing` | `aws_billing` | Engineering | 24h / 24h | No | Tier 2 |
-| [Clari](https://www.clari.com/) | Airflow | `clari` | `clari` | Sales | 24h / 24h | Yes | Tier 2 |
-| [Clearbit](https://clearbit.com/) | x | x | x | x / x |  | No | Tier 3 |
-| [Common Room](https://www.commonroom.io/) | Snowflake task | `commonroom` | `commonroom` | `DevRels`/`Developer Advocates` |  | No | Tier 3 |
-| [Coupa Production](https://www.coupa.com/) | Fivetran | `coupa` | `coupa` | Marketing | 24h / 48h | No | Tier 2 |
-| [Coupa Sandbox](https://www.coupa.com/) | Fivetran | `coupa_sandbox` | `coupa_sandbox` | Marketing | Ad-hoc | No | Tier 3 |
-| [CustomersDot](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/#gitlab-customer-dot-database) [ERD](https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/staging/doc/db_erd.pdf) | pgp | `tap_postgres` | `customers` | Product | 24h / x | No | Tier 1 |
-| [Demandbase](https://www.demandbase.com/) | Snowflake task | `demandbase` | `demandbase` | Marketing | 24h / x | No | Tier 2 |
-|[Demo Architecture Portal](https://cloud.gitlabdap.com/)|Stitch|`demo_architecture_portal`|`demo_architecture_portal`|Sales and marketing|7 Days/7 Days|No|Tier 3|
-| [Elastic Search Billing](https://www.elastic.co/docs/api/doc/cloud/group/endpoint-billingcostsanalysis) | Airflow | `elasticsearch_billing` | `elastic_billing` | Engineering | 24h / 24h | No | Tier 2 |
-| End to End test metrics | Snowflake tasks | `e2e_metrics` | `e2e_metrics` | Engineering | 24h / 48h | No | Tier 2 |
-| [Ecosystems BVA](https://www.ecosystems.us/) | Airflow | `ecosystems` | `ecosystems` | Sales | 24h / 48h | No | Tier 3 |
-| [Facebook_ads](https://www.facebook.com/business/ads) | Fivetran | `facebook_ads` | `facebook_ads` | Marketing | 24h / 48h | No | Tier 3 |
-| Fivetran_Logs | Fivetran | `N/A` | `N/A` | Data | 24h / 48h | No | Tier 3 |
-| [Gainsight Customer Success](https://gitlab.gainsightcloud.com/v1/ui/home) | Fivetran | `gainsight_customer_success` | `gainsight_customer_success` | Customer Success | 24h / 48h | No | Tier 3 |
-| [GitLab.com](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/saas-gitlab-com/) | pgp | `tap_postgres` | `gitlab_dotcom` | Product, Engineering | 12h / 55h | No | Tier 1 |
-| [GitLab Ops DB](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/#gitlab-ops-database) | pgp | `tap_postgres` | `gitlab_ops` | Engineering | 6h / x | No | Tier 1 |
-| GitLab Profiler DB | x | x | x | x | x / x | No | Tier 3 |
-| GitLab Container Registry Logs | Airflow | `Container Registry` | `Container Registry` | Engineering | x | No | Tier 2 |
-| [Google Ads](https://ads.google.com/) | Fivetran | `google_ads` | `google_ads` | Marketing | 24h / 48h | No | Tier 2 |
-| [Google Analytics 360](https://marketingplatform.google.com/about/analytics-360/) | Fivetran | `google_analytics_360_fivetran` | `google_analytics_360` | Marketing | 6h / 32h | No | Tier 2 |
-| [Google Analytics 4](https://developers.google.com/analytics/devguides/collection/ga4) | [BigQuery Exporter](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/#bigquery-exporter) | `google_analytics_4_bigquery` | `google_analytics_4` | Marketing | 24h / 48h | No | Tier 2 |
-| [Google Cloud Billing](https://cloud.google.com/support/billing) | [BigQuery Exporter](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/#bigquery-exporter) | `gcp_billing` | `gcp_billing` | Engineering | 24h / x | No | Tier 1 |
-| [Google Search Console](https://search.google.com/search-console/about) | Fivetran | `google_search_console` | `google_search_console` | Marketing | 24h / 48h | No | Tier 2 |
-| [Graphite API](https://graphite-api.readthedocs.io/en/latest/) | Airflow | `engineering_extracts` | x | Engineering | 24h / 48h | No | Tier 3 |
-| [Greenhouse](https://www.greenhouse.com/) | Sheetload | `greenhouse` | `greenhouse` | People | 24h / 48h | No | Tier 2 |
-| [Hackerone](https://www.hackerone.com/) | Airflow | `hackerone` | x | Security/Engineering | 24h / 48h | No | Tier 2 |
-| [Handbook YAML Files](https://gitlab.com/gitlab-data/analytics/-/tree/master/extract/gitlab_data_yaml) | Airflow | `gitlab_data_yaml` | `gitlab_data_yaml` | Multiple | 8h / 24h | No | Tier 2 |
-| [Handbook MR Data](https://gitlab.com/gitlab-data/analytics/-/blob/master/dags/extract/handbook_mrs_extract.py) | Airflow | `handbook` | `handbook` | Multiple | 24h / 24h | No | Tier 2 |
-| [Handbook Git Log Data](https://gitlab.com/gitlab-data/analytics/-/blob/master/dags/extract/values_page_extract.py) | Airflow | `handbook` | `handbook` | Multiple | 1w / 1m | No | Tier 2 |
-| Iterable | Fivetran | `iterable` | n/a | Multiple | 24h / 48h | No | Tier 3 |
-| Just Global Campaigns | Snowflake task | `just_global_campaigns` | `just_global_campaigns` | Marketing | 7d / 14d | No | Tier 3 |
-| [Kantata](https://developer.kantata.com/tag/Insights-Report-Exports/#operation/get-scheduled-report-export) | Airflow | `kantata` | `kantata` | Customer Success | 24h / 48h | Yes | Tier 3 |
-| [Level Up/Thought Industries](https://api.thoughtindustries.com/#thought-industries-api) | Airflow | `level_up` | `level_up` | People | 24h / 24h | No | Tier 3 |
-| [LinkedIn ads](https://business.linkedin.com/marketing-solutions/ads) | Fivetran | `linkedin_ads` | `n/a` | Marketing | 24h / 48h | No | Tier 3 |
-| [MailGun](https://https://www.mailgun.com/) | Airflow | `mailgun` | `sensitive` | Sales, Marketing, Customer Success, Digital Success | 24h / 24h | No | Tier 3 |
-| [Marketo](https://business.adobe.com/blog/basics/marketing-automation) | Fivetran | `marketo` | x | Marketing | 24h / 24h | No | Tier 2 |
-| Monte Carlo | Snowflake Share | `n/a` | `prep_legacy` | Data | 12h / 24h | No | Tier 3 |
-| [Netsuite](https://www.netsuite.com/portal/home.shtml) | Fivetran | `netsuite_fivetran` | `netsuite` | Finance | 6h / 24h | Yes | Tier 2 |
-| [Omamori](https://gitlab.com/gitlab-com/gl-security/security-operations/trust-and-safety/omamori) | Airflow | `omamori` | `omamori` | Engineering | 1h / 24h | No  | Tier 2 |
-| Pajamas Adoption Scanner | Airflow | `pajamas_adoption_scanner` | `pajamas_adoption_scanner` | Engineering | 24h / 48h | No | Tier 3 |
-| [PMG](https://www.pmg.com/) | x | `pmg` | `pmg` | x | x / x | No | Tier 3 |
-| [Time Off by Deel](https://www.deel.com/plugins/pto/) | Snowpipe | `pto` | `gitlab_pto` | Engineering Productivity / People | 7 days / x | No | Tier 3 |
-| [Qualtrics](https://www.qualtrics.com/) | Airflow | `qualitrics` | `qualtrics` | Marketing | 12h / 48h | No | Tier 2 |
-| [Rally](https://help.rallyuxr.com/en/) | Stitch Webhook | `rally_webhook_stitch` | `sensitive` | UX | 24h / 48h | No | Tier 3 |
-| [SaaS Service Ping](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/#service-ping) | Airflow | `saas_usage_ping` | `saas_usage_ping` | Product | 1 week / 24h ([more context](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/#slo-explanation-for-automated-service-ping)) | No | Tier 1 |
-| [Salesforce](https://www.salesforce.com/us/?ir=1) | Stitch | `salesforce_v2_stitch` | `sfdc` | Sales | 6h / 24h | Yes | Tier 1 |
-| [Salesforce Sandbox](https://gitlab--staging.sandbox.my.salesforce.com/)| Stitch | `salesforce_stitch_sandbox_v2` | `TBC` |Sales | 24h / 48h| Yes| Tier 3|
-| SheetLoad | SheetLoad | `sheetload` | `sheetload` | Multiple | 24h / 48h | Yes | Tier 1 |
-| SIRT Alertapp | Snowflake task | `sirt_alertapp` | `sirt_alertapp` | Engineering | 24h / 48h | No | Tier 3 |
-| [Snowplow](https://snowplow.io/) | Snowpipe | `snowplow` | `snowplow` | Product | 15m / 24h | No | Tier 1 |
-| [Tableau Cloud](https://www.tableau.com/products/cloud-bi) | Tableau Prep | `tableau_cloud` | `tableau_cloud` | Data Team | 24h / 24h | No | Tier 3 |
-| [Tableau Back-end Data](https://fivetran.com/docs/connectors/applications/tableau) | Fivetran | `tableau_fivetran` | N/A | Data Team | 24h / 48h | No | Tier 3 |
-| [Thanos](https://thanos-query.ops.gitlab.net/graph) | Snowflake Task | `prometheus` | `prometheus` | Engineering | 24 h / x | No | Tier 3 |
-| [Version DB](https://version.gitlab.com/users/sign_in) | Automatic Process | `version_db` | `version_db` | Product | 24 h / 48 h | No | Tier 1 |
-| [Workday](https://www.workday.com/) | Fivetran | `workday` | `workday` | People | 6h / 24h / | No | Tier 2 |
-| [Xactly](https://www.xactlycorp.com) | Meltano | `tap_xactly` | N/A | Sales | 24h / N/A | Yes | Tier 2 |
-| [Zendesk](https://www.zendesk.com/) | Meltano | `tap_zendesk` | `zendesk` | Support | 24h / 48h | No | Tier 2 |
-| [Zendesk Community Relations](https://www.zendesk.com/) | Meltano | `tap_zendesk_community_relations` | `zendesk_community_relations` | Support | 6h / 24h | No | Tier 2 |
-| [Zoom](https://zoom.us/) | Meltano | `tap_zoom` | N/A | People | 24h / N/A | No | Tier 3 |
-| [Zuora](https://www.zuora.com/) | Stitch | `zuora_stitch` | `zuora` | Finance | 6h / 24h | Yes | Tier 1 |
-| [Zuora API Sandbox](https://www.zuora.com) | Stitch | `zuora_api_sandbox_stitch` | `Legacy` | Finance | 24h / 24h | Yes | Tier 3 |
-| [Zuora Central Sandbox](https://www.zuora.com/) | Fivetran | `zuora_central_sandbox_fivetran` | `zuora_central_sandbox` | Finance Sandbox | - | Yes | Tier 3 |
-| [Zuora Developer Sandbox](https://www.zuora.com/) | Fivetran | `zuora_dev_sandbox_fivetran` | `TBD` | Finance Sandbox | - | Yes | Tier 3 |
-| [Zuora Data Query](https://knowledgecenter.zuora.com/Zuora_Platform/Data/Data_Query/A_Overview_of_Data_Query#Using_Data_Query)| Airflow | `zuora_query_api`| `zuora_query_api`|Finance | 24h / 48h | Yes | Tier 1 |
-| [Zuora Revenue](https://knowledgecenter.zuora.com/Zuora_Revenue) | Airflow | `zuora_revenue` | `zuora_revenue` | Finance | 24h / 48h | Yes | Tier 1 |
+{{% all-data-warehouse-sources %}}
+<!-- Add or edit data sources in https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/data_warehouse_sources.yml -->
 
 #### Source contacts
 
@@ -187,13 +159,13 @@ Sensitive data is locked down through the security paradigms listed below;
 
 ### Data Source Overviews
 
-- [Customer Success Dashboards](https://drive.google.com/open?id=1FsgvELNmQ0ADEC1hFEKhWNA1OnH-INOJ)
-- [Netsuite](https://www.youtube.com/watch?v=u2329sQrWDY)
-  - [Netsuite and Campaign Data](https://drive.google.com/open?id=1KUMa8zICI9_jQDqdyN7mGSWSLdw97h5-)
-- [Version (pings)](https://drive.google.com/file/d/1S8lNyMdC3oXfCdWhY69Lx-tUVdL9SPFe/view)
-  - Note that up until October 2019, the data team referred to the entire **version** data source as "pings". However, usage ping is only one subset of the version data source which is why we now use "version" or "version app" to refer to the version.gitlab.com *data source* and "usage data" or "usage pings" or "pings" to refer to the [specific usage data feature](https://docs.gitlab.com/ee/administration/settings/usage_statistics.html) of the version data source. In the context of Data extraction, when it comes to `Service ping` data ingestion, specific details should be found in the [Service ping](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/#service-ping) page or in the [Readme.md](https://gitlab.com/gitlab-data/analytics/-/blob/master/extract/saas_usage_ping/README.md) page for Service ping
-- [Salesforce](https://youtu.be/KwG3ylzWWWo)
-- [Zendesk](https://drive.google.com/open?id=1oExE1ZM5IkXcq1hJIPouxlXSiafhRRua)
+* [Customer Success Dashboards](https://drive.google.com/open?id=1FsgvELNmQ0ADEC1hFEKhWNA1OnH-INOJ)
+* [Netsuite](https://www.youtube.com/watch?v=u2329sQrWDY)
+  * [Netsuite and Campaign Data](https://drive.google.com/open?id=1KUMa8zICI9_jQDqdyN7mGSWSLdw97h5-)
+* [Version (pings)](https://drive.google.com/file/d/1S8lNyMdC3oXfCdWhY69Lx-tUVdL9SPFe/view)
+  * Note that up until October 2019, the data team referred to the entire **version** data source as "pings". However, usage ping is only one subset of the version data source which is why we now use "version" or "version app" to refer to the version.gitlab.com *data source* and "usage data" or "usage pings" or "pings" to refer to the [specific usage data feature](https://docs.gitlab.com/ee/administration/settings/usage_statistics.html) of the version data source. In the context of Data extraction, when it comes to `Service ping` data ingestion, specific details should be found in the [Service ping](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/#service-ping) page or in the [Readme.md](https://gitlab.com/gitlab-data/analytics/-/blob/master/extract/saas_usage_ping/README.md) page for Service ping
+* [Salesforce](https://youtu.be/KwG3ylzWWWo)
+* [Zendesk](https://drive.google.com/open?id=1oExE1ZM5IkXcq1hJIPouxlXSiafhRRua)
 
 ### Snowplow Infrastructure
 
@@ -215,10 +187,10 @@ We currently use [Snowflake](https://docs.snowflake.net/manuals/index.html) as o
 
 In order not to extract geo data into Snowplow, the following columns were nullified:
 
-- `geo_zipcode`
-- `geo_latitude`
-- `geo_longitude`
-- `user_ipaddress`
+* `geo_zipcode`
+* `geo_latitude`
+* `geo_longitude`
+* `user_ipaddress`
 
 This nullified is applied in Snowplow from `2023-02-01` and the files have the same structure, just column values are set to `NULL`. The Data Team updated old files and set mentioned columns to `NULL`, and also set columns to `NULL` in Snowflake. This is applicable to the `RAW`, `PREP` and `PROD` layers in Snowflake.
 
@@ -252,7 +224,7 @@ to the new structure:
 
 In order to be compliant with data into Snowplow, the following columns were pseudo-anonymized:
 
-- `page_url_path`
+* `page_url_path`
 
 This pseudo-anonymization is applied for `Snowplow` data, for the period `2022-10-26` - `2024-12-01` and the files have the same structure, just column values are pseudonymized.
 The Data Team updated old files and pseudo-anonymized  `page_url_path` column, and also pseudo-anonymized `page_url_path` column in Snowflake.
@@ -297,48 +269,121 @@ to the new structure:
 
 To get access to snowflake support portal, please follow the below steps.
 
-- When you are in your [Snowsight](https://docs.snowflake.com/en/user-guide/ui-snowsight) instance, open your account (bottom-left corner) and go to the Support option
+* When you are in your [Snowsight](https://docs.snowflake.com/en/user-guide/ui-snowsight) instance, open your account (bottom-left corner) and go to the Support option
 
 ![Account](/images/data/support_sf_1.png)
 
-- On the panel, you can see the already open cases
+* On the panel, you can see the already open cases
 
 ![Open cases](/images/data/support_sf_2.png)
 
-- In the top-right corner, to open a new case, press `+ Support Case` button
-- Fill in the data to describe your issue and the Snowflake team will handle it
+* In the top-right corner, to open a new case, press `+ Support Case` button
+* Fill in the data to describe your issue and the Snowflake team will handle it
 
 ![Support case](/images/data/support_sf_3.png)
 
-- For each update on your case, you will be informed by email
+* For each update on your case, you will be informed by email
 
 ### Warehouse Access
 
 To gain access to Snowflake:
 
-- Create an issue in the [access requests project](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
-- Do not request a shared account - each account must be tied to a user.
-- We loosely follow the paradigm explained in [this blog post](https://www.getdbt.com/blog/how-we-configure-snowflake) around permissioning users.
-- When asking to mirror an existing account, please note that access to restricted SAFE data will **not** be provisioned/mirrored (currently provided via `restricted_safe` role).
-- Snowflake is part of the [Access Review Procedure](/handbook/security/security-assurance/security-compliance/access-reviews/) and manager will be asked on a quarterly basis to review the access their team members have in Snowflake. It is expected from the manager to understand the available roles(structure) in Snowflake if approving an AR or reviewing their team member access.
-  - In the access review, only the first level of Snowflake roles are reported (the ones that are directly attached to the user). I.e. If a team member does have the `analyst_marketing` role, only the `analyst_marketing` is reported and all inherited roles in the `analyst_marketing` are not.
-    - Roles could be distinguished between functional roles and object roles
-      - See this list of functional roles in Snowflake [here](/handbook/enterprise-data/platform/#Functional_Role_Assignment) and object roles.
-      - Object roles are directly related to systems and gives Team Members access to **all** of the data we extract from those upstream source systems.
-      - To know in all detail what a role entails check this YAML [file](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml).
-      - If unsure, during AR process or Access Review, please reach out to a Data Platform Team Member to understand in detail what a specific role entails.
+In order to be granted access to a default `snowflake_analyst` role, utilize a [Lumos Access Request](/handbook/security/corporate/systems/lumos/ar/). A new user will be created with access to query the `PROD` database.
+There are 2 levels of default data access:
 
-#### Snowflake Analyst
-
-Snowflake can be used to perform analyses on the data that is available by writing SQL-code. Anything created and any outcome of the analyses is considered as an [ad-hoc analyses](/handbook/enterprise-data/data-development/#data-development-at-gitlab). It is important to know that anything that is created (i.e. worksheets and dashboards) is not version controlled and not supported or managed by the Central Data Team. I.e. When a team member off-boards from GitLab, the worksheets and dashboards are not accessible anymore. In order to persist analyses, team members can build Tableau workbooks, store code snippets in a GitLab project, or commit code to the Data Team's [dbt project](https://gitlab.com/gitlab-data/analytics/-/tree/master/transform/snowflake-dbt).
-
-In order to be granted access to Snowflake, an AR must be opened as [described](/handbook/enterprise-data/platform/#warehouse-access). A new user will be created with access to query the `PROD` database.
-There are 2 levels of data access:
-
-- General data --> Adding the Snowflake `snowflake_analyst` role to their account.
-- SAFE data (you must be or will become a designated insider) --> Adding the Snowflake `snowflake_analyst_safe` to their account. See the [SAFE Guide](/handbook/enterprise-data/platform/safe-data/#snowflake) for the needed approvals.
+* General data --> Lumos adds the Snowflake `snowflake_analyst` role to their account.
+* SAFE data (you must be or will become a designated insider) --> Lumos adds the Snowflake `snowflake_analyst_safe` to their account. See the [SAFE Guide](/handbook/enterprise-data/platform/safe-data/#snowflake) for the needed approvals.
 
 All users will have access to `dev_xs` and `reporting` -(size M) warehouse. When creating the user, the `dev_xs` warehouse as default warehouse.
+
+Snowflake can be used to perform analyses on the data that is available by writing SQL-code. Anything created and any outcome of the analyses is considered as an [ad-hoc analyses](/handbook/enterprise-data/how-we-work/data-development/#data-development-at-gitlab). It is important to know that anything that is created (i.e. worksheets and dashboards) is not version controlled and not supported or managed by the Central Data Team. I.e. When a team member off-boards from GitLab, the worksheets and dashboards are not accessible anymore. In order to persist analyses, team members can build Tableau workbooks, store code snippets in a GitLab project, or commit code to the Data Team's [dbt project](https://gitlab.com/gitlab-data/analytics/-/tree/master/transform/snowflake-dbt).
+
+## Additional Access
+
+If a user was created in Snowflake either before the implementation of SCIM via Lumos & okta or if access beyond the default `snowflake_analyst` and `snowflake_analyst_safe` is needed, including the creation of a dev database needed for contrubuting to our dbt project, then please use an  [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
+
+### Provisioning Additional Access
+
+When a user needs a role , i.e `analyst_core` role beyond the standard `snowflake_analyst` or `snowflake_analyst_safe` roles, this needs to go through Permifrost and so `roles.yml` must be updated.
+
+There are two ways to do this, via CI job, and Manual Approach.
+
+#### CI Job Approach
+
+1. **Run CI jobs** following the [MR template](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/.gitlab/merge_request_templates/snowflake_provisioning.md)
+2. After the two CI jobs complete, **add the extra role**, i.e `analyst_core` to the user in `roles.yml`
+
+If you use the CI job approach, you will not have to worry about whether or not the user exists in `roles.yml` and in Snowflake.
+
+#### Manual Approach (Alternative)
+
+<details><summary>Click to expand</summary>
+
+If you prefer to handle this outside of CI jobs, you'll need to determine the current state first:
+
+**Step 1: Check if user exists:**
+
+This query should tell you if the user exists, and also how it was created:
+
+```sql
+SELECT name, created_on, deleted_on, disabled, owner
+FROM SNOWFLAKE.ACCOUNT_USAGE.users
+WHERE LOWER(name) IN 'username';
+```
+
+**Step 2: Handle accordingly based on user's current state:**
+
+* **User created via Permifrost/Security Admin:** Just add the extra role to `roles.yml`
+* **User created via Okta:** Add user + extra role to `roles.yml` + create just the role in Snowflake
+* **User never provisioned:** Add user + extra role to `roles.yml` + create user and role in Snowflake
+
+</details>
+
+**Important:** All extra roles must always be added to `roles.yml` (Permifrost), regardless of the approach used.
+
+### Additional Access Reminders
+
+* We loosely follow the paradigm explained in [this blog post](https://www.getdbt.com/blog/how-we-configure-snowflake) around permissioning users.
+* When asking to mirror an existing account, please note that access to restricted SAFE data will **not** be provisioned/mirrored (currently provided via `restricted_safe` role).
+* Snowflake is part of the [Access Review Procedure](/handbook/security/security-assurance/security-compliance/access-reviews/) and manager will be asked on a quarterly basis to review the access their team members have in Snowflake. It is expected from the manager to understand the available roles(structure) in Snowflake if approving an AR or reviewing their team member access.
+  * In the access review, only the first level of Snowflake roles are reported (the ones that are directly attached to the user). I.e. If a team member does have the `analyst_marketing` role, only the `analyst_marketing` is reported and all inherited roles in the `analyst_marketing` are not.
+    * Roles could be distinguished between functional roles and object roles (See permissions paradigm below)
+      * See this list of functional roles in Snowflake and object roles.
+      * Object roles are directly related to systems and gives Team Members access to **all** of the data we extract from those upstream source systems.
+      * To know in all detail what a role entails check the [`roles.yml` file](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml).
+      * If unsure, during AR process or Access Review, please reach out to a Data Platform Team Member to understand in detail what a specific role entails.
+
+### Historical Provisioning steps
+
+If for whatever reason a user needs to be provisioned outside of Okta and Lumos we have historically use the following process:
+
+<details>
+<summary>Manually Managing Users and Roles for Snowflake</summary>
+
+* Make sure we have an issue in the GitLab Data Team project linking the original access request with the `Provisioning` label applied
+* Login to Snowflake and switch to `securityadmin` role
+  * All roles should be under `securityadmin` ownership
+* Copy the [`user_provision.sql`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/snowflake_provisioning_automation/provision_users/sql_templates/provision_user.sql?ref_type=heads) script and replace the email, firstname, and lastname values in the initial block
+* Document in Snowflake [roles.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml) permifrost config file (this file is automatically loaded every day at 12:00a.m. UTC)
+  * Add the user and user role you created
+  * Assign the user role to new user
+  * Assign any additional roles to user
+* Ensure the user is assigned the application in Okta
+* Ensure the user is assigned to the `okta-snowflake-users` [Google Group](https://groups.google.com/my-groups)
+
+</details>
+
+Finally, are the proper steps for deprovisioning existing users which are not managed by Okta or have been given permissions beyond defaults:
+
+* Snowflake deprovision should be done via an offboarding issue or access request issue.
+* Make sure we have an issue in the GitLab Data Team project linking the original source request with the `Deprovisioning` label applied.
+* Login to Snowflake and switch to `securityadmin` role
+  * All roles should be under `securityadmin` ownership.
+* Copy the [`user_deprovision.sql`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/snowflake_provisioning_automation/provision_users/sql_templates/deprovision_user.sql?ref_type=heads) script and replace the USER_NAME. The reason for not removing and leaving the user in snowflake and setting disabled = TRUE is to have a record of when the user lost access.
+* Remove the user from `okta-snowflake-users` [Google Group](https://groups.google.com/my-groups)
+* Remove the user records in Snowflake [roles.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml) permifrost config file (this file is automatically loaded every day at 12:00a.m. UTC)
+
+For more information, watch this [recorded pairing session](https://youtu.be/-vpH0aSeO9c) (must be viewed as GitLab Unfiltered).
 
 ### Snowflake Permissions Paradigm
 
@@ -348,15 +393,15 @@ Also available is our [handbook page on Permifrost](/handbook/enterprise-data/pl
 
 We follow this general strategy for role management:
 
-- Every user has an associated user role
-- Functional roles exist to represent common privilege sets (`analyst_finance`, `data_manager`, `product_manager`)
-- Logical groups of data have their own object roles
-- Object roles are assigned primarily to functional roles
-- Higher privilege roles (`accountadmin`, `securityadmin`, `useradmin`, `sysadmin`) are assigned directly to users
-- Service accounts have an identically named role
-- Additional roles can be assigned either to the service account role or the service account itself, depending on usage and needs
-- Individual privileges can be granted at the granularity of the table & view
-- Warehouse usage can be granted to any role as needed, but granting to functional roles is recommended
+* Every user has an associated user role
+* Functional roles exist to represent common privilege sets (`analyst_finance`, `data_manager`, `product_manager`)
+* Logical groups of data have their own object roles
+* Object roles are assigned primarily to functional roles
+* Higher privilege roles (`accountadmin`, `securityadmin`, `useradmin`, `sysadmin`) are assigned directly to users
+* Service accounts have an identically named role
+* Additional roles can be assigned either to the service account role or the service account itself, depending on usage and needs
+* Individual privileges can be granted at the granularity of the table & view
+* Warehouse usage can be granted to any role as needed, but granting to functional roles is recommended
 
 #### User Roles
 
@@ -380,7 +425,7 @@ It makes the most sense when there are multiple people who have very similar job
 
 ##### Functional Role Assignment
 
-This list of functional roles gives a high level understanding of what the role entails. If missing or to know in all detail what a role entails check this YAML [file](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml).
+This list of functional roles gives a high level understanding of what the role entails. If missing or to know in all detail what a role entails check this YAML [file](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml).
 
 | Functional Role | Description | SAFE Data Y/N |
 | --- | --- | --- |
@@ -451,38 +496,11 @@ graph LR
     A -->|Member of| C[Privileged Role: securityadmin]
 ```
 
-#### **Managing Roles for Snowflake**
+## Snowflake CI jobs
 
-Here are the proper steps for provisioning a new user and user role:
+In FY25-Q1, we are moving towards semi-automating the above `Managing Roles for Snowflake` process, [OKR epic](https://gitlab.com/groups/gitlab-data/-/epics/1128).
 
-- Make sure we have an issue in the GitLab Data Team project linking the original request with the `Provisioning` label applied
-- Login to Snowflake and switch to `securityadmin` role
-  - All roles should be under `securityadmin` ownership
-- Copy the [`user_provision.sql`](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/user_provision.sql) script and replace the email, firstname, and lastname values in the initial block
-- If a password is needed, use [Password Generator](https://passwordsgenerator.net/) to create one
-  - Send username and password credentials to user with [One Time Secret](https://onetimesecret.com/) or via Slack
-- Document in Snowflake [roles.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml) permifrost config file (this file is automatically loaded every day at 12:00a.m. UTC)
-  - Add the user and user role you created
-  - Assign the user role to new user
-  - Assign any additional roles to user
-- Ensure the user is assigned the application in Okta
-- Ensure the user is assigned to the `okta-snowflake-users` [Google Group](https://groups.google.com/my-groups)
-
-Here are the proper steps for deprovisioning existing user:
-
-- Snowflake deprovision should be done via an offboarding issue or access request issue.
-- Make sure we have an issue in the GitLab Data Team project linking the original source request with the `Deprovisioning` label applied.
-- Login to Snowflake and switch to `securityadmin` role
-  - All roles should be under `securityadmin` ownership.
-- Copy the [`user_deprovision.sql`](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/user_deprovision.sql) script and replace the USER_NAME. The reason for not removing and leaving the user in snowflake and setting disabled = TRUE is to have a record of when the user lost access.
-- Remove the user from `okta-snowflake-users` [Google Group](https://groups.google.com/my-groups)
-- Remove the user records in Snowflake [roles.yml](https://gitlab.com/gitlab-data/analytics/-/blob/master/permissions/snowflake/roles.yml) permifrost config file (this file is automatically loaded every day at 12:00a.m. UTC)
-
-For more information, watch this [recorded pairing session](https://youtu.be/-vpH0aSeO9c) (must be viewed as GitLab Unfiltered).
-
-## Snowflake Provisioning Automation
-
-In FY25-Q1, we are moving towards semi-automating the above `Managing Roles for Snowflake` process, [OKR epic](https://gitlab.com/groups/gitlab-data/-/epics/1128). This will enable **all GitLab Team Members** to create a Snowflake user themselves with minimal support by the Data Platform Team. This will speed up the provisioning process and shorten the time a GitLab Team member can get access to Snowflake.
+The main driver for this change was that there was anticipated increase for access by Engineering teams, and we needed a process to allow provisioning multiple members at once. Furthermore, this will enable **all GitLab Team Members** to create a Snowflake user themselves with minimal support by the Data Platform Team. This will speed up the provisioning process and shorten the time a GitLab Team member can get access to Snowflake.
 
 All GitLab Team Members are encouraged to open a MR following this [runbook](https://gitlab.com/gitlab-data/runbooks/-/blob/main/snowflake_provisioning_automation/snowflake_provisioning_automation.md) if they need access to Snowflake.
 
@@ -560,25 +578,25 @@ ROLES_TEMPLATE: {"{{username}}": {"member_of": ["snowflake_analyst"],"warehouses
 
 Currently, these are the available template-able values that will be rendered:
 
-- `{{ username }}`
-- `{{ prod_db }}`
-- `{{ prep_db }}`
-- `{{ prod_schemas }}`
-- `{{ prep_schemas }}`
-- `{{ prod_tables }}`
-- `{{ prep_tables }}`
+* `{{ username }}`
+* `{{ prod_db }}`
+* `{{ prep_db }}`
+* `{{ prod_schemas }}`
+* `{{ prep_schemas }}`
+* `{{ prod_tables }}`
+* `{{ prep_tables }}`
 
 #### Common Custom Templates
 
 This section is meant to provide custom templates (non-default values) that represent common-occurring values in `roles.yml` that can be copy/pasted for use.
 
-- *Default* denotes that this is the template used if not explicitly overridden.
-- *Common* denotes that while the template is not used by default, these values are still commonly used within roles.yml
+* *Default* denotes that this is the template used if not explicitly overridden.
+* *Common* denotes that while the template is not used by default, these values are still commonly used within roles.yml
 
 ##### Databases
 
-- Default: None, no databases are added
-- Common: CI job argument to create a personal prep/prod database for each user:
+* Default: None, no databases are added
+* Common: CI job argument to create a personal prep/prod database for each user:
 
     ```sh
     DATABASES_TEMPLATE: [{"{{ prod_database }}": {"shared": false}}, {"{{ prep_database }}": {"shared": false}}]
@@ -586,13 +604,13 @@ This section is meant to provide custom templates (non-default values) that repr
 
 ##### Roles
 
-- Default:
+* Default:
 
     ```sh
     ROLES_TEMPLATE: {"{{ username }}": {"member_of": ["snowflake_analyst"], "warehouses": ["dev_xs"]}}
     ```
 
-- Common- CI job argument to create a role for a data engineer:
+* Common- CI job argument to create a role for a data engineer:
 
     ```sh
     ROLES_TEMPLATE: {"{{ username }}": {"member_of": ["engineer","restricted_safe"],"warehouses": ["dev_xs","dev_m","loading","reporting"],"owns": {"databases": ["{{ prep_database }}","{{ prod_database }}"],"schemas": ["{{ prep_schemas }}","{{ prod_schemas }}"],"tables": ["{{ prep_tables }}","{{ prod_tables }}"]},"privileges": {"databases": {"read": ["{{ prep_database }}","{{ prod_database }}"],"write": ["{{ prep_database }}","{{ prod_database }}"]},"schemas": {"read": ["{{ prep_schemas }}","{{ prod_schema }}"],"write": ["{{ prep_schemas }}","{{ prod_schema }}"]},"tables": {"read": ["{{ prep_tables }}","{{ prod_tables }}"],"write": ["{{ prep_tables }}","{{ prod_tables }}"]}}}}
@@ -600,13 +618,13 @@ This section is meant to provide custom templates (non-default values) that repr
 
 ##### Users
 
-- Default:
+* Default:
 
     ```sh
     USERS_TEMPLATE: {"{{ username }}": {"can_login": true, "member_of": ["{{ username }}"]}}
     ```
 
-- Common: N/A. There are no other templates that we currently use for users
+* Common: N/A. There are no other templates that we currently use for users
 
 </details>
 
@@ -632,6 +650,28 @@ The workaround is that at the bottom of `snowflake_users.yml`, it has this comme
 #### do not insert users below this line ####
 ```
 
+### Local Testing
+
+Both `update_roles_yaml` and `provision_users` can be run locally for faster testing compared to CI jobs.
+
+**Setup for `provision_users`:**
+
+1. Export required environment variables:
+
+   ```bash
+   export EMAIL_DOMAIN='gitlab.com'
+   export PERMISSION_BOT_USER="bot_user_123"
+   export PERMISSION_BOT_PASSWORD="random_pass_456"
+   export SNOWFLAKE_ACCOUNT="xy12345.us-east-1"
+   export PERMISSION_BOT_WAREHOUSE="COMPUTE_WH"
+   ```
+
+2. Python test run (no Snowflake user creation):
+
+   ```bash
+   python provision_users.py --users-to-add some-user1 user2 --test-run
+   ```
+
 ### Snowflake Deprovisioning Users
 
 Inactive Snowflake users will be deprovisioned weekly via `snowflake_cleanup` DAG, implemented in [this issue](https://gitlab.com/gitlab-data/analytics/-/issues/20347).
@@ -655,7 +695,7 @@ Provisioning USAGE permissions for external tables to user roles inside snowflak
 
 #### Logging in and using the correct role
 
-When you apply for a Snowflake account via an AR and get access provisioned it takes until 3.00AM UTC for the change to take effect. This is because we have a script running daily to provision the access in Snowflake. When you can login, you can do this via Okta. After you logged in via Okta, you need to select the right role that is attached to your account. This is by default the same as your account and it follows the convention of your email addres minus `@gitlab.com`.
+When you apply for priveldges to Snowflake via an AR and get access provisioned it takes until 3.00AM UTC for the change to take effect. This is because we have a script running daily to provision the access in Snowflake. When you can login, you can do this via Okta. After you logged in via Okta, you need to select the right role that is attached to your account. This is by default the same as your account and it follows the convention of your email addres minus `@gitlab.com`.
 
 When you don't select the right role in Snowflake, you only see the following Snowflake objects:
 
@@ -701,18 +741,18 @@ To use our credit consumption effectively, we try to minimize the amount of ware
 | `transforming_l`     | These are for production dbt jobs                                                               | 240                 |
 | `transforming_xl`    | These are for production dbt jobs                                                               | 180                 |
 | `transforming_2xl`   | For refreshing Snowplow models                                                                  | 120                 |
-| `transforming_4xl`   | This is for the Airflow dag: `dbt_full_refresh`                                                 | 120                 |
+| `transforming_4xl`   | This is for the Airflow dag: `dbt_full_refresh`                                                 | 180                 |
 | `usage_ping`         | This is used for the service_ping and service_ping_backfill load.                               | 120                 |
 
 If you're running into query time limits please check your query for optimisation. A bad performing query in development will result in a bad performing query in production, having impact on a daily basis. Please **always** use the right (size) warehouse. Ground rules of using/selecting a warehouse:
 
-- Warehouses are set as t-shirt sizes. Larger warehouses are more costly for GitLab
-- Consider using a running warehouse
-  - If you resume a paused warehouse, there is a initial start cost
-  - Every warehouse suspends after a set period, but when idle (time between query result and the suspend time), we still consume snowflake credits
-  - In general we don't spend more money if we run concurrent queries.
+* Warehouses are set as t-shirt sizes. Larger warehouses are more costly for GitLab
+* Consider using a running warehouse
+  * If you resume a paused warehouse, there is a initial start cost
+  * Every warehouse suspends after a set period, but when idle (time between query result and the suspend time), we still consume snowflake credits
+  * In general we don't spend more money if we run concurrent queries.
 
-- The query timeout in Snowflake is set to 30 minutes for the `REPORTING` warehouse.
+* The query timeout in Snowflake is set to 30 minutes for the `REPORTING` warehouse.
 
 ### Data Storage
 
@@ -720,20 +760,20 @@ We use three primary databases: `raw`, `prep`, and `prod`.
 The `raw` database is where data is first loaded into Snowflake; the other databases are for data that is ready for analysis (or getting there).
 
 {{% alert  color="warning" %}}
-All tables and views in `prep` and `prod` are controlled (created, updated) via dbt. [Every Quarter](/handbook/enterprise-data/data-management/#quarterly-data-health-and-security-audit) the Data Platform Team runs a check for tables and views that are not related to a dbt model and will be removed.
+All tables and views in `prep` and `prod` are controlled (created, updated) via dbt. [Every Quarter](/handbook/enterprise-data/data-governance/data-management/#quarterly-data-health-and-security-audit) the Data Platform Team runs a check for tables and views that are not related to a dbt model and will be removed.
 {{% /alert %}}
 
 The following list of schema are exceptions and not checked:
 
-- `SNOWPLOW_%`
-- `DOTCOM_USAGE_EVENTS_%`
-- `INFORMATION_SCHEMA`
-- `BONEYARD`
-- `TDF`
-- `CONTAINER_REGISTRY`
-- `FULL_TABLE_CLONES`
-- `QUALTRICS_MAILING_LIST`
-- `NETSUITE_FIVETRAN`
+* `SNOWPLOW_%`
+* `DOTCOM_USAGE_EVENTS_%`
+* `INFORMATION_SCHEMA`
+* `BONEYARD`
+* `TDF`
+* `CONTAINER_REGISTRY`
+* `FULL_TABLE_CLONES`
+* `QUALTRICS_MAILING_LIST`
+* `NETSUITE_FIVETRAN`
 
 There is a `snowflake` database, which contains information about the entire GitLab instance.
 This includes all tables, views, queries, users, etc.
@@ -758,14 +798,14 @@ Only the `prod` database should be used in Tableau as this data has been transfo
 
 No dbt models exist for this data and so it may be the case that the data needs review or transformation in order to be useful or accurate. This review, documentation, and transformation all happens downstream in dbt for `PREP` and `PROD`. This database should not be used in Tableau.
 
-- Raw may contain sensitive data, so permissions need to be carefully controlled
-- RAW will contain data that isn't ready for business use.
-- Data is stored in different schemas based on the source
-- User access can be controlled by schema and tables
+* Raw may contain sensitive data, so permissions need to be carefully controlled
+* RAW will contain data that isn't ready for business use.
+* Data is stored in different schemas based on the source
+* User access can be controlled by schema and tables
 
 ##### Snowflake Data Share
 
-Snowflake data sharing enables sharing various Snowflake objects like databases, tables, secure views, and a couple more from one Snowflake account to another. Snowflake shares can be both Inbound and outbound. Inbound share, which is being used at Gitlab, is for accessing third-party data sources like ZoomInfo and Zuora Revenue; the mechanism followed here is direct share, where data providers share specific database objects to our Snowflake account.
+Snowflake data sharing enables sharing various Snowflake objects like databases, tables, secure views, and a couple more from one Snowflake account to another. Snowflake shares can be both Inbound and outbound. Inbound share, which is being used at Gitlab, is for accessing third-party data sources like  Zuora Revenue; the mechanism followed here is direct share, where data providers share specific database objects to our Snowflake account.
 Outbound sharing is when we want to share our data with a third party. This involves creating an outbound share of a snowflake object in their account and granting access to the snowflake object (table, view, database, etc.) that needs to be shared to an external account using either a web interface or SQL.
 
 Snowflake Data Shares can be seen as an extension of the `raw` layer, but sharded (and) in different accounts. We don't see Snowflake Data Shares as a source from which data needs to be copied, but rather we connect directly to Snowflake Data Shares as we do to the `raw` layer (i.e., with dbt). This approach helps avoid creating extra processes and makes the pipeline more efficient.
@@ -774,15 +814,15 @@ Snowflake Data Shares can be seen as an extension of the `raw` layer, but sharde
 
 This is the first layer of verification and transformation in the warehouse, but is not yet ready for general business use. This database should not be used in Tableau.
 
-- [Source models](/handbook/enterprise-data/platform/dbt-guide/#source-models) are built in logical schemas corresponding to the data source (i.e. `sfdc`, `zuora`)
-- PREPARATION - this is the default schema where dbt models are built
-- SENSITIVE
+* [Source models](/handbook/enterprise-data/platform/dbt-guide/#source-models) are built in logical schemas corresponding to the data source (i.e. `sfdc`, `zuora`)
+* PREPARATION - this is the default schema where dbt models are built
+* SENSITIVE
 
 #### Prod
 
 This database and all schemas and tables in it are queryable by Tableau. This data has been transformed and modeled for business use.
 
-With the exception of `public`, and [`boneyard`](/handbook/enterprise-data/#mind-about-sheetload), all schemas are controlled by dbt.
+With the exception of `public`, and `boneyard`, all schemas are controlled by dbt.
 See the [dbt guide](/handbook/enterprise-data/platform/dbt-guide) for more information.
 
 #### Folder Structure in Analytics Project
@@ -832,8 +872,8 @@ This way we have the data in the `STATIC` database and even if we perform a full
 
 Examples of this implementation can be found below:
 
-- Qualtrics, [Link to the MR](https://gitlab.com/gitlab-data/analytics/-/merge_requests/7676)
-- Clari, [Link to the MR](https://gitlab.com/gitlab-data/analytics/-/merge_requests/7655)
+* Qualtrics, [Link to the MR](https://gitlab.com/gitlab-data/analytics/-/merge_requests/7676)
+* Clari, [Link to the MR](https://gitlab.com/gitlab-data/analytics/-/merge_requests/7655)
 
 ### Data Masking
 
@@ -875,10 +915,10 @@ The extracts we do for some [yaml files](https://gitlab.com/gitlab-data/analytic
 
 #### Language
 
-- Snapshot - The state of data at a specific point in time
-- Take a snapshot - Run the job that takes the state of the data currently and stores it. Can be used in the dbt context. Not recommended to reference our yaml extract jobs - these would be "run the extract".
-- Historical snapshots - A table that contains data for a given source table at multiple points in time. Most commonly used to reference dbt-generated snapshot tables. Can also be used to reference the yaml extract tables.
-- Latest snapshot - The most current state of the data we have stored. For dbt snapshots these are the records that have null for the `valid_to`. For yaml extracts this correspond to the last time the extraction job was run. For Greenhouse raw, this represents the data as it is in the warehouse. Were we to start taking snapshots of the Greenhouse data the speaker would have to clarify if they mean the raw table or the latest record in the historical snapshots table.
+* Snapshot - The state of data at a specific point in time
+* Take a snapshot - Run the job that takes the state of the data currently and stores it. Can be used in the dbt context. Not recommended to reference our yaml extract jobs - these would be "run the extract".
+* Historical snapshots - A table that contains data for a given source table at multiple points in time. Most commonly used to reference dbt-generated snapshot tables. Can also be used to reference the yaml extract tables.
+* Latest snapshot - The most current state of the data we have stored. For dbt snapshots these are the records that have null for the `valid_to`. For yaml extracts this correspond to the last time the extraction job was run. For Greenhouse raw, this represents the data as it is in the warehouse. Were we to start taking snapshots of the Greenhouse data the speaker would have to clarify if they mean the raw table or the latest record in the historical snapshots table.
 
 ### Backups
 
@@ -890,14 +930,14 @@ Note: the (Snowflake) Data Platform doesn't act as a data archival solution for 
 
 We've identified currently 2 types of unforeseen circumstances:
 
-- Incorrect events happening inside the data platform.
-- Unavailability of the Snowflake environment.
+* Incorrect events happening inside the data platform.
+* Unavailability of the Snowflake environment.
 
 ##### Incorrect events happening inside the data platform
 
 This can be data manipulation action done by a GitLab Team member or by services with access to the data in Snowflake. Some examples are accidentally dropping/truncating a table or running incorrect logic in a transformation.
 
-The vast majority of data in snowflake is copied or derived from copies of our [data sources](/handbook/enterprise-data/platform/#data-sources), which is all managed [idempotently](https://next.docs.getdbt.com/terms/idempotent) with **dbt** and so the most common procedure for data restoration or recovery is through recreating or refreshing objects using [dbt Full Refresh](/handbook/enterprise-data/platform/infrastructure/#dbt-full-refresh). For data in the `RAW` database, which comes from our extraction [pipelines](/handbook/enterprise-data/platform/pipelines/) we follow the appropriate [Data refresh procedure](/handbook/enterprise-data/platform/infrastructure/#data-refresh).
+The vast majority of data in snowflake is copied or derived from copies of our [data sources](/handbook/enterprise-data/platform/#data-sources), which is all managed [idempotently](https://next.docs.getdbt.com/terms/idempotent) with **dbt** and so the most common procedure for data restoration or recovery is through recreating or refreshing objects using [dbt Full Refresh](https://internal.gitlab.com/handbook/enterprise-data/platform/infrastructure/#dbt-full-refresh). For data in the `RAW` database, which comes from our extraction [pipelines](/handbook/enterprise-data/platform/pipelines/) we follow the appropriate Data refresh procedure.
 
 However, there are some exceptions to this. Any data in snowflake which is not a result of idempotent processes or that cannot be refreshed in a practical amount of time should be backed up. For this we use Snowflake Time travel. Which includes:
 
@@ -908,13 +948,13 @@ The data retention period is set via dbt This should be implemented in code via 
 
 The following set of rules and guidelines applies to backing up data/using time travel:
 
-- **It is the responsibility of the [CODEOWNER](https://gitlab.com/gitlab-data/analytics/-/blob/master/CODEOWNERS) to ensure that the backup processes has been correctly implemented for the data that their code builds or maintains.**
-- Backups (via Time Travel)  need not be applied on dbt models by [default](https://docs.getdbt.com/reference/resource-configs/snowflake-configs#transient-tables) since these are idempotent **and** this would result in a huge increase of the storage costs in Snowflake.
-- The retention period is set to 30 days.
+* **It is the responsibility of the [CODEOWNER](https://gitlab.com/gitlab-data/analytics/-/blob/master/CODEOWNERS) to ensure that the backup processes has been correctly implemented for the data that their code builds or maintains.**
+* Backups (via Time Travel)  need not be applied on dbt models by [default](https://docs.getdbt.com/reference/resource-configs/snowflake-configs#transient-tables) since these are idempotent **and** this would result in a huge increase of the storage costs in Snowflake.
+* The retention period is set to 30 days.
 
 At the moment the following snowflake objects are considered in scope for Time Travel recovery:
 
-- `RAW.SNAPSHOTS.*`
+* `RAW.SNAPSHOTS.*`
 
 Once a table is permanent with a retention period we are able to use [Time Travel (internal runbook)](https://gitlab.com/gitlab-data/runbooks/-/blob/main/data_restoration/time_travel.md) in the event we need to recover one of these tables.
 
@@ -930,42 +970,67 @@ In order to keep Snowflake up and running, we perform administrative work.
 
 In order for Snowflake to access the files in GCS bucket, the files must be copied into a Snowflake `external stage`.
 
-To create the external stage, the new path to the bucket must be included (included means **appended** to the existing list of storage locations) in the `STORAGE_ALLOWED_LOCATIONS` attribute. If it is not appended, but **overwritten** to the existing attributes, all existing storage locations will be **erased** and stop many pipelines to run. Follow these instructions to append the new external stage:
+To create the external stage, the new path to the bucket must be included (included means **appended** to the existing list of storage locations) in the `STORAGE_ALLOWED_LOCATIONS` attribute. If it is not appended, but **overwritten** to the existing attributes, all existing storage locations will be **erased** and stop many pipelines from running.
 
-The `GCS_INTEGRATION` is Snowflake storage integration for `gitlab-analysis` project in GCP. If the bucket is in different project, a new integration would need to be created.
+Follow these instructions to append the new external stage:
+*(Note: The `GCS_INTEGRATION` is Snowflake storage integration for `gitlab-analysis` project in GCP. If the bucket is in a different project, a new integration would need to be created.)*
 
-1. use role `ACCOUNTADMIN`, if you don't have access to this role, you cannot proceed
-1. get all *current* storage locations by running this:
+1. Get all *current* storage locations by running this:
 
     ```sql
     DESC INTEGRATION GCS_INTEGRATION;
     ```
 
-1. From the output, copy the value  under `property_value` where property=`STORAGE_ALLOWED_LOCATIONS`. It will look something like: `gcs://postgres_pipeline/,gcs://snowflake_backups,..`.
-1. Update the Storage Integration, instructions:
-    - take the 'current_paths' that you just copied and combine it with the 'new_path' that you want to add.
-        - Each path needs to be separated by a `,`
-        - Each path needs to have it's own pair of  `''`, These need to be added manually
-    - ALTER statement template:
+2. From the output, copy the value under `property_value` where `property=STORAGE_ALLOWED_LOCATIONS`. It will look something like: `gcs://postgres_pipeline/,gcs://snowflake_backups/,..`.
+
+3. Update the Claude prompt below with your specific values and paste it into Claude:
+   * Replace `<paste full output here>` with the DESC INTEGRATION output from step 1
+   * Replace `<your new gcs://bucket-path/>` with your new bucket path
+   * Replace `<database.schema.stage_name>` with your desired stage name
+
+   **Prompt to paste into Claude:**
+
+    ```shell
+    Paste output of DESC INTEGRATION GCS_INTEGRATION: <paste full output here>
+
+    New bucket path to add: <your new gcs://bucket-path/>
+    Stage name: <database.schema.stage_name>
+
+    Above are existing storage locations, can you please output the correct ALTER STORAGE INTEGRATION and CREATE STAGE commands?
+
+    It should be done like:
+    1. Update the Storage Integration instructions:
+        * Take the 'current_paths' that you just copied and combine it with the 'new_path' that you want to add.
+            * Each path needs to be separated by a `,`
+            * Each path needs to have its own pair of `''`, these need to be added manually
+        * ALTER statement template:
+
+            ```sql
+            ALTER STORAGE INTEGRATION GCS_INTEGRATION
+            SET STORAGE_ALLOWED_LOCATIONS = ('current_path1','current_path2','new_path');
+            ```
+
+        * ALTER statement example:
+
+            ```sql
+            ALTER STORAGE INTEGRATION GCS_INTEGRATION
+            SET STORAGE_ALLOWED_LOCATIONS = ('gcs://postgres_pipeline/','gcs://snowflake_backups/','gcs://snowflake_exports/');
+            ```
+
+    2. After you run the ALTER statement, the new stage can now be created, like so:
 
         ```sql
-        ALTER STORAGE INTEGRATION GCS_INTEGRATION
-        SET STORAGE_ALLOWED_LOCATIONS = ('current_path1','current_path2','new_path');
+        CREATE STAGE "RAW"."PTO".pto_load
+        STORAGE_INTEGRATION = GCS_INTEGRATION URL = 'bucket location';
         ```
 
-    - ALTER statement example:
-
-        ```sql
-        ALTER STORAGE INTEGRATION GCS_INTEGRATION
-        SET STORAGE_ALLOWED_LOCATIONS= ('gcs://postgres_pipeline/','gcs://snowflake_backups','gcs://snowflake_exports');
-        ```
-
-1. After you run the ALTER statement, the new stage can now be created, like so:
-
-    ```sql
-    CREATE STAGE "RAW"."PTO".pto_load
-    STORAGE_INTEGRATION = GCS_INTEGRATION URL = 'bucket location';
     ```
+
+4. Take the output from Claude and run the `ALTER STORAGE INTEGRATION` using `ACCOUNTADMIN` role
+
+5. Take the output from Claude and run the `CREATE STAGE` command using `LOADER` role
+
+6. If `COPY INTO` fails later, go to the GCS bucket in GCP Console, navigate to the Permissions tab, and grant the service account `dxglbtbppc@sfc-prod1-1-lu5.iam.gserviceaccount.com` the `Storage Object Viewer` role
 
 ## Create new Snowflake external stage for **AWS S3** storage bucket
 
@@ -981,8 +1046,8 @@ The process involves:
 
 ### Prerequisites
 
-- Access to `config-mgmt` repo, specifically the `aws-gitlab-analysis` environment.
-- Snowflake account access with `ACCOUNTADMIN` role
+* Access to `config-mgmt` repo, specifically the `aws-gitlab-analysis` environment.
+* Snowflake account access with `ACCOUNTADMIN` role
 
 ### Detailed Steps
 
@@ -1003,7 +1068,7 @@ The process involves:
 #### 2. Update the IAM Policy
 
 1. In the same repo as the previous step, navigate to the policy file in GitLab:
-   - File path: `environments/aws-gitlab-analysis/templates/iam_policy_snowflake_s3_integration.json`
+   * File path: `environments/aws-gitlab-analysis/templates/iam_policy_snowflake_s3_integration.json`
 
 1. Add the new bucket path under `Resource` array in the same pattern as of existing bucket.
 
@@ -1061,20 +1126,20 @@ See our [dbt guide](/handbook/enterprise-data/platform/dbt-guide) for more detai
 
 ## <i class="fas fa-check-double fa-fw -text-purple"></i>Trusted Data Framework
 
-Data Customers expect Data Teams to provide data they can trust to make their important decisions. And Data Teams need to be confident in the quality of data they deliver. But this is a hard problem to solve: the [Enterprise Data Platform](/handbook/enterprise-data/direction/#a-complete-enterprise-data-platform) is complex and involves multiple stages of data processing and transformation, with tens to hundreds of developers and end-users actively changing and querying data 24 hours a day. The Trusted Data Framework (TDF) supports these quality and trust needs by defining a standard  framework for data testing and monitoring across data processing stages, accessible by technical teams *and business teams*. Implemented as a stand-alone module separate from existing data processing technology, the TDF fulfills the need for an independent data monitoring solution.
+Data Customers expect Data Teams to provide data they can trust to make their important decisions. And Data Teams need to be confident in the quality of data they deliver. But this is a hard problem to solve: the Enterprise Data Platform is complex and involves multiple stages of data processing and transformation, with tens to hundreds of developers and end-users actively changing and querying data 24 hours a day. The Trusted Data Framework (TDF) supports these quality and trust needs by defining a standard  framework for data testing and monitoring across data processing stages, accessible by technical teams *and business teams*. Implemented as a stand-alone module separate from existing data processing technology, the TDF fulfills the need for an independent data monitoring solution.
 
-- Enable everyone to contribute to trusted data, not just analysts and engineers
-- Enable data validations from top to bottom and across all stages of data processing
-- Validate data from source system data pipelines
-- Validate data transforms into dimensional models
-- Validate critical company data
-- Deployable independently from central data processing technology
+* Enable everyone to contribute to trusted data, not just analysts and engineers
+* Enable data validations from top to bottom and across all stages of data processing
+* Validate data from source system data pipelines
+* Validate data transforms into dimensional models
+* Validate critical company data
+* Deployable independently from central data processing technology
 
 ### Key Terms
 
-- Assertion or Test Case - An [individual test](https://en.wikipedia.org/wiki/Test_case#:~:text=In%20software%20engineering%2C%20a%20test,verify%20compliance%20with%20a%20specific) and the smallest unit of a test that can be performed. In TDF the test case is expressed either as a SQL statement or via a YAML configuration within SQL-compilation tool, dbt.
-- Data Schema - The tables, columns, views, and other structural elements that make up a data subject area, create using [SQL Data Definition Language](https://en.wikipedia.org/wiki/Data_definition_language#:~:text=In%20the%20context%20of%20SQL,tables%2C%20indexes%2C%20and%20users.) (DDL).
-- Monitoring - [Tracking the results](https://www.edq.com/glossary/data-monitoring/#:~:text=Data%20monitoring%20is%20the%20process,using%20dashboards%2C%20alerts%20and%20reports.) of tests cases to help ensure data is ready for use.
+* Assertion or Test Case - An [individual test](https://en.wikipedia.org/wiki/Test_case#:~:text=In%20software%20engineering%2C%20a%20test,verify%20compliance%20with%20a%20specific) and the smallest unit of a test that can be performed. In TDF the test case is expressed either as a SQL statement or via a YAML configuration within SQL-compilation tool, dbt.
+* Data Schema - The tables, columns, views, and other structural elements that make up a data subject area, create using [SQL Data Definition Language](https://en.wikipedia.org/wiki/Data_definition_language#:~:text=In%20the%20context%20of%20SQL,tables%2C%20indexes%2C%20and%20users.) (DDL).
+* Monitoring - [Tracking the results](https://www.edq.com/glossary/data-monitoring/#:~:text=Data%20monitoring%20is%20the%20process,using%20dashboards%2C%20alerts%20and%20reports.) of tests cases to help ensure data is ready for use.
 
 ### Trusted Data Components
 
@@ -1092,10 +1157,10 @@ The primary elements of the TDF include:
 
 The TDF embraces business users as *the most important participant* in establishing trusted data and uses a simple and accessible testing model. With SQL and YAML as a test agent, a broad group of people can contribute test cases. The test format is straightforward with simple PASS/FAIL results and just four test case types. Adoption grows quickly as TDF demonstrates value:
 
-- Data Customers and Business Users learn the testing framework and create tests themselves
-- Teams embrace testing as a valuable activity to include *at all times*, not as a last-minute activity
-- The Data Team learns to add new tests as part of production-down retrospectives to more rapidly identify issues before they become large problems
-- Teams develop operational rythms to continually develop new tests and expand test coverage
+* Data Customers and Business Users learn the testing framework and create tests themselves
+* Teams embrace testing as a valuable activity to include *at all times*, not as a last-minute activity
+* The Data Team learns to add new tests as part of production-down retrospectives to more rapidly identify issues before they become large problems
+* Teams develop operational rythms to continually develop new tests and expand test coverage
 
 Over time, it is not uncommon to develop hundreds of tests cases which are run on a daily basis, continually validating data quality.
 
@@ -1107,10 +1172,10 @@ SQL is the universal language in databases and nearly everyone who works with da
 
 With all tests being run via dbt, storing tests results is simple. We store the results of every test run in the data warehouse. Storing test results enables a variety of valuable features, including:
 
-- data visualization and pattern analysis test results (total tests run by date, PASS/FAIL rate by subject area, and so on)
-- measurement of test coverage over a data subject or schema (number of tests by area)
-- measurement of system quality improvements over time (an increase in the PASS rate)
-- development of an alerting system based on test result
+* data visualization and pattern analysis test results (total tests run by date, PASS/FAIL rate by subject area, and so on)
+* measurement of test coverage over a data subject or schema (number of tests by area)
+* measurement of system quality improvements over time (an increase in the PASS rate)
+* development of an alerting system based on test result
 
 These test results are parsed and are available for querying in Tableau.
 
@@ -1139,9 +1204,9 @@ More to come.
 
 The row count tests reconciles the amount of rows between source database and target database by extracting data from source DB tables and load into Snowflake table and extract similar stats from Snowflake and perform comparison between source and target. Their is a challenge to have an exact match between source and target, because;
 
-- There is timing difference.
-- Data warehouse might keep history.
-- Deletions takes place on source database.
+* There is timing difference.
+* Data warehouse might keep history.
+* Deletions takes place on source database.
 
 Depending on the scenario, its advisable to check the row count not on the highest (table) level, but check the row counts on a lower granular level. This could be one or more fields with a logical distribution, but still on a aggregated level. An example could be an insert or update date in a table.
 
@@ -1174,16 +1239,16 @@ This is all orchestrated in the Data Pump [Airflow DAG](https://airflow.gitlabda
 
 ### Adding a Data Pump
 
-**Step 1:** Create a data model [using dbt](/handbook/enterprise-data/platform/dbt-guide/#using-dbt) in `/marts/pumps` (or `/marts/pumps_sensitive` if the model contains [RED or ORANGE Data](/handbook/security/data-classification-standard/#data-classification-levels)), following our [SQL](/handbook/enterprise-data/platform/sql-style-guide/) and [dbt](/handbook/enterprise-data/platform/dbt-guide/#style-and-usage-guide) style and documentation standards. Create an MR using dbt model changes template. Once this is merged and appears in Snowflake in `PROD.PUMPS` or `PROD.PUMPS_SENSITIVE` you are ready for steps two and three.
+**Step 1:** Create a data model [using dbt](/handbook/enterprise-data/platform/dbt-guide/#using-dbt) in `/marts/pumps` (or `/marts/pumps_sensitive` if the model contains [RED or ORANGE Data](/handbook/security/standards/data-classification-standard/#data-classification-levels)), following our [SQL](/handbook/enterprise-data/platform/sql-style-guide/) and [dbt](/handbook/enterprise-data/platform/dbt-guide/#style-and-usage-guide) style and documentation standards. Create an MR using dbt model changes template. Once this is merged and appears in Snowflake in `PROD.PUMPS` or `PROD.PUMPS_SENSITIVE` you are ready for steps two and three.
 
 **Step 2:** Add Model to [`pumps.yml`](https://gitlab.com/gitlab-data/analytics/-/blob/master/pump/pumps.yml) using the 'Pump Changes' MR template with the following attributes:
 
-- model - the name of the model in dbt and snowflake
-- timestamp_column - the name of the column that should be used to batch the data (or `null` if there is none and the table is small)
-- sensitive - `True` if this model contains sensitive data and is in the pumps_sensitive directory and schema
-- single - `True` if you want to create a single file in the target location. `False` if multiple files can be written
-- stage - The name of the snowflake stage you'd like to use for the target location
-- owner - your (or the business DRI's) GitLab handle
+* model - the name of the model in dbt and snowflake
+* timestamp_column - the name of the column that should be used to batch the data (or `null` if there is none and the table is small)
+* sensitive - `True` if this model contains sensitive data and is in the pumps_sensitive directory and schema
+* single - `True` if you want to create a single file in the target location. `False` if multiple files can be written
+* stage - The name of the snowflake stage you'd like to use for the target location
+* owner - your (or the business DRI's) GitLab handle
 
 **Step 3:** Create an [issue in the platypus project](https://gitlab.com/gitlab-com/business-technology/enterprise-apps/integrations/platypus/-/issues/new) using the 'change' issue template so that the Integration team can map and integrate the data into the target application.
 
@@ -1207,7 +1272,7 @@ The source model for the Daily Data Science Scores pump called [mart_crm_account
 
 #### Marketing Data Mart to Marketo
 
-The [Email Data Mart](/handbook/enterprise-data/data-catalog/email-data-mart/) is designed to automatically power updates to Marketo to enable creation of structured and targeted communications.
+The [Email Data Mart](https://internal.gitlab.com/handbook/enterprise-data/data-governance/data-catalog/email-data-mart/) is designed to automatically power updates to Marketo to enable creation of structured and targeted communications.
 
 #### Trusted Data Model to Gainsight
 
@@ -1235,10 +1300,11 @@ To reprocess a Qualtrics Mailing List request file:
 
 A Data Spigot is a concept/methodology to give external systems, access to Snowflake data in a controlled manner.  To give external systems access to Snowflake, the following controls are in place:
 
-- A dedicated service account.
-- A dedicated view (or views) only exposing the minimum required data. No Personally Identifiable Information (PII) may be disclosed.
-- A dedicated role (or equivalent) with access to only the specified tables/views.
-- A dedicated XS warehouse to limit and monitor costs.
+* A dedicated service account with a/an key-pair/OAuth authentication.
+* A dedicated view (or views) only exposing the minimum required data. No Personally Identifiable Information (PII) may be disclosed.
+* A dedicated role (or equivalent) with access to only the specified tables/views.
+* A dedicated XS warehouse to limit and monitor costs.
+* A network security policy to limit network traffic to a specific IP (range)
 
 The process for setting up a new Data Spigot is as follows:
 
@@ -1258,7 +1324,7 @@ The process for setting up a new Data Spigot is as follows:
 | Gainsight        |  | `prod.common_mart_product.mart_product_usage_paid_user_metrics_monthly` | No |
 | Gainsight        |  | `prod.common_mart_product.mart_product_usage_free_user_metrics_monthly` | No |
 | Gainsight        |  | `prod.restricted_safe_common_mart_sales.mart_arr` | Yes |
-| Salesforce       | [Snowflake API](/handbook/enterprise-data/platform/#Sales-Systems-Use-Case:-Using-the-Snowflake-API) | `mart_product_usage_paid_user_metrics_monthly`, `mart_product_usage_paid_user_metrics_monthly_report_view` | No |
+| Salesforce       |  | `mart_product_usage_paid_user_metrics_monthly`, `mart_product_usage_paid_user_metrics_monthly_report_view` | No |
 | Zapier           | t.b.d. | `prod.workspace_customer_success.mart_product_usage_health_score` | No |
 
 Sales Systems Use-Case: Using the Snowflake API
@@ -1296,11 +1362,11 @@ We use [Tableau](https://www.tableau.com/) as our Data Visualization and Busines
 
 ### Meta Analyses for the Data Team
 
-- Tableau Usage! 📈 - coming soon
-- Tableau Account Optimization 💪 - coming soon
-- Tableau Account Maintenance 🗑️ - coming soon
-- dbt Event Logging - coming soon
-- [Snowflake Spend ️❄](https://10az.online.tableau.com/t/gitlab/views/SnowflakeSpend/SnowflakeSpend)
+* Tableau Usage! 📈 - coming soon
+* Tableau Account Optimization 💪 - coming soon
+* Tableau Account Maintenance 🗑️ - coming soon
+* dbt Event Logging - coming soon
+* [Snowflake Spend ️❄](https://10az.online.tableau.com/t/gitlab/views/SnowflakeSpend/SnowflakeSpend)
 
 ## <i class="fas fa-user-lock fa-fw -text-purple"></i>Security
 
@@ -1325,20 +1391,20 @@ A new user in Stitch should by default be added to the `General` role. This role
 ## Google Data Studio
 
 Much like Google Drive all GitLab team members have access to Google's [Data Studio](https://datastudio.google.com/) which can be used to build dashboards with data from Google Sheets or other Google data sources. Hence there is no access request needed to get access provisioned to Google Data Studio.
-Google Data Studio is especially popular with Marketing with their use of Google Analytics. Though this resides outside of the platform described above, any data managed within Google's Data Studio must adhere to the same [Data Categorization and Management Policies](/handbook/security/data-classification-standard/) as we do in the rest of our platform.
+Google Data Studio is especially popular with Marketing with their use of Google Analytics. Though this resides outside of the platform described above, any data managed within Google's Data Studio must adhere to the same [Data Categorization and Management Policies](/handbook/security/standards/data-classification-standard/) as we do in the rest of our platform.
 
 There are 3 types of objects available in Google Data Studio:
 
-- Data Sources
-  - This is a connection to data sources. **Currently there is no connection available/supported towards our Snowflake data warehouse.**
-- Reports
-  - This is for creating reports based on any connected data set.
-- Explorer
-  - This is a tool to quickly explore data sets and find detailed insights.
+* Data Sources
+  -* This is a connection to data sources. **Currently there is no connection available/supported towards our Snowflake data warehouse.**
+* Reports
+  * This is for creating reports based on any connected data set.
+* Explorer
+  * This is a tool to quickly explore data sets and find detailed insights.
 
 The sharing and access process in Data Studio is comparable to sharing in Google Drive / Google Docs. Google Studio Objects can be shared with individuals in our GitLab organization account or with the Organization as a whole. There are no group or role level permissions available. Given the decentralized quality of managing dashboards and data sources in Data studio it is advised that business critical data and reporting be eventually migrated to Snowflake and Tableau. This is made easy with the use of [sheetload](https://internal.gitlab.com/handbook/enterprise-data/platform/pipelines/#sheetload) or FiveTran, which has a BigQuery connector.
 
-A GitLab Team Member that creates any artifacts in Google Studio owns the owner permissions of that particular object. With the ownership the GitLab Team Member holds responsibility to keep data [SAFE](/handbook/legal/safe-framework/) within GitLab and outside the organization. Google Data Studio currently doesn't provide an admin interface that can take over the ownership. Upon off-boarding any ownership of existing objects should be carried over to ensure business continuity by the respective object owner. Note that [Red Data](/handbook/security/data-classification-standard/#red) should never be stored or transmitted within Google Data Studio.
+A GitLab Team Member that creates any artifacts in Google Studio owns the owner permissions of that particular object. With the ownership the GitLab Team Member holds responsibility to keep data [SAFE](/handbook/legal/safe-framework/) within GitLab and outside the organization. Google Data Studio currently doesn't provide an admin interface that can take over the ownership. Upon off-boarding any ownership of existing objects should be carried over to ensure business continuity by the respective object owner. Note that [Red Data](/handbook/security/standards/data-classification-standard/#red) should never be stored or transmitted within Google Data Studio.
 
 ## Sales Analytics Notebooks
 
@@ -1358,10 +1424,10 @@ As of right now (subject to further iterations and changes), the steps are the f
 1. A Sales Analyst works on a Python Notebook (example notebook) and makes it ready for production (making sure the cell execution results are cleared, no local variables/secrets are laying around etc.)
 2. The Sales Analyst uploads the notebook and its respective query in the corresponding folder, depending on what schedule the notebook should run on. The available schedules (and therefore folders) under https://gitlab.com/gitlab-data/analytics/-/tree/master/sales_analytics_notebooks are:
 
-    - daily - daily at 6AM
-    - weekly - every Monday at 6AM
-    - monthly - every 7th day of the month, at 6AM
-    - quarterly - every 7th day of the quarter, at 6AM
+    * daily - daily at 6AM
+    * weekly - every Monday at 6AM
+    * monthly - every 7th day of the month, at 6AM
+    * quarterly - every 7th day of the quarter, at 6AM
 
 This has been implemented by creating 4 main DAGs (one per schedule) consisting of as many tasks as there are notebooks for that schedule. New tasks are dynamically added to the DAG as notebooks are committed to the repository.
 
@@ -1381,9 +1447,9 @@ In order to change the desired day of the week/time of these schedules, the Sale
 
 #### Failure notifications
 
-- Dag failure alerts are sent from Airflow to the `#sales-analytics-pipelines`, so the Sales Analysts can monitor errors with the notebooks
+* Dag failure alerts are sent from Airflow to the `#sales-analytics-pipelines`, so the Sales Analysts can monitor errors with the notebooks
 
-- If the errors seem to be platform-related, the Sales Analyst can reach out to the data platform engineers either via Slack (via the `#data-engineering` channel), or by opening an issue on the [gitlab-data/analytics](https://gitlab.com/gitlab-data/analytics) project
+* If the errors seem to be platform-related, the Sales Analyst can reach out to the data platform engineers either via Slack (via the `#data-engineering` channel), or by opening an issue on the [gitlab-data/analytics](https://gitlab.com/gitlab-data/analytics) project
 
 ### GSheets & Jupyter Notebooks
 
@@ -1423,7 +1489,7 @@ The `gCloud SERVICE ACCOUNT` requires  `Google Workspace Delegated Admin` permis
 
 #### Remaining work
 
-- Update the repository URL for the sales analytics notebooks ([link to issue](https://gitlab.com/gitlab-data/analytics/-/issues/14945))
+* Update the repository URL for the sales analytics notebooks ([link to issue](https://gitlab.com/gitlab-data/analytics/-/issues/14945))
 
 ## Sales Systems Use-Case: Using the Snowflake API
 
@@ -1445,4 +1511,4 @@ Exceptions to this standard will be tracked as per the Information Security Poli
 
 ## References
 
-The platform [infrastructure](/handbook/enterprise-data/platform/infrastructure/).
+The platform [infrastructure](/handbook/enterprise-data/platform/infrastructure/)

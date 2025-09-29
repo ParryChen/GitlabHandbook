@@ -24,9 +24,18 @@ Family & Friends days will be automatically loaded into Workday by end of Q1FY26
 
 In countries where a Family & Friends day falls on a public holiday, team members are encouraged to [utilize their public holiday on another day](https://docs.google.com/document/d/1c0Qp738HXEeIb_SxUeKZYlG3su086CO5Dxa618Rvffk/edit?usp=sharing), keeping in mind that the public holiday accrual balance needs to be used within the same calendar year.
 
+For example, if the Family & Friends day on 2025-12-26 is a public holiday in your country, create a new absence request in Workday for the public holiday on another day _within the same calendar year_, such as 2025-12-24, by selecting `Type of Absence > Time Offs > Public Holiday`, and add a note that you are using your public holiday on this day because 2025-12-26 is a public holiday in your location which falls on one of GitLab's Family & Friends days.
+
 - In Israel, Family & Friends days will be adjusted to 2025-12-28, 2025-12-29, 2025-12-30, and 2025-12-31.
 
-As with years past, team members in roles that require them to work on a date designated as a Family & Friends day can work with their manager to find an alternative day. Once you have identified which alternative day you’d like to have off, please [submit a request in HelpLab](https://helplab.gitlab.systems/esc?id=sc_cat_item&sys_id=4d78f24d47c4069067429ee0026d43b2), including the approval from your manager. The alternative date should be within 30 days (before or after) of the scheduled Family & Friends day.
+As with years past, team members in roles that require them to work on a date designated as a Family & Friends day can work with their manager to find an alternative day. Team members in roles that require them to work on a date designated as a Family & Friends day will be able to request the alternative(s) day in Workday (or via the Workday link in Slack).
+
+- Choose a day that works best for your manager and your team. Please note: The alternative date should be within 30 days (before or after) of the scheduled Family & Friends day.
+- Log into Workday and request time off using the category "Time Off in Lieu", reason “Family and Friends Day”.
+- In the comments section, please note: "In lieu of Family and Friends Day on XXX".
+- This will route to your manager for approval.
+
+Contact the Absence Management team via HelpLab (People > Absence menu) if you need further assistance or have questions. 
 
 ## FY'25 Family and Friends Days
 
@@ -45,7 +54,7 @@ In FY'25, the dates for Family & Friends Day were:
 1. 2023-12-29
 1. 2024-01-12
 
-We will look at scheduling future dates pending the global COVID-19 situation. Because we are living in unprecedented times and are trying to give our Team Members some extra space in their lives outside of work. In line with our [Paid Time Off](/handbook/people-group/paid-time-off/) policy, we encourage GitLab Team Members to continue to take additional days off, as needed. Family and Friends Day is a reminder to do this.
+We will look at scheduling future dates pending the global COVID-19 situation. Because we are living in unprecedented times and are trying to give our Team Members some extra space in their lives outside of work. In line with our [Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/) policy, we encourage GitLab Team Members to continue to take additional days off, as needed. Family and Friends Day is a reminder to do this.
 
 ## Past Family and Friends Days
 
@@ -112,7 +121,7 @@ We encourage you to take off the next working day. If this day isn't an option, 
 
 ### How is this any different than our vacation policy?
 
-Nothing about our [Paid Time Off](/handbook/people-group/paid-time-off/) policy is changing. We wanted to designate a specific day in order to more proactively force a pause for team members. If most of the company isn't working, there is less pressure for you to do so.
+Nothing about our [Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/) policy is changing. We wanted to designate a specific day in order to more proactively force a pause for team members. If most of the company isn't working, there is less pressure for you to do so.
 
 ### What about client or prospect meetings that conflict?
 
@@ -126,7 +135,7 @@ Feel better! Please work with your manager to find another day that works for yo
 
 Unless in circumstances described above (e.g., role requires you to work on a Family and Friends Day, the designated day falls on a non-working day), team members that want to benefit from Family and Friends Day should take the designated day off. This provides [different benefits from a regular PTO day](/handbook/company/family-and-friends-day/#how-is-this-any-different-than-our-vacation-policy).
 
-If you'd like to take a different day off for personal reasons, refer to the [Paid Time Off](/handbook/people-group/paid-time-off/) policy.
+If you'd like to take a different day off for personal reasons, refer to the [Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/) policy.
 
 ### How do I communicate that I'm off that day?
 

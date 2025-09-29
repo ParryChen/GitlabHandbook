@@ -7,13 +7,15 @@ As more teams are taking part in rapid prototyping activities to innovate within
 
 It's common that exciting break-through technologies lead to product innovations. However, this can result in teams presenting a technical solution that is looking for a user problem - instead of the other way around.
 
-We need to make sure to keep users' needs (and unmet needs) in mind while innovating. If we don't do this, the risk is that we end up building powerful AI solutions that may not address  identified user problems.
+We need to make sure to keep users' needs (and unmet needs) in mind while innovating. If we don't do this, the risk is that we end up building powerful AI solutions that may not address identified user problems.
 
-The guidelines on this page aim to provide direction on how to include the user's perspective throughout the design and development of AI solutions.
+This page guides you on how to **do UX research in the AI space**, by including the user's perspective throughout the design and development of AI solutions.
+
+For how you should **use AI in your UX research work**, see [AI usage in UX](/handbook/product/ux/how-we-work/ai-usage/).
 
 ## UX Researcher support
 
-**If you have an assigned UX Researcher in your stage:** If you need UX Research support, connect with your [assigned stage UX Researcher](/handbook/product/ux/ux-research/how-uxr-team-operates/#how-ux-researchers-are-assigned) following the [research prioritization process](/handbook/product/ux/ux-research/research-prioritization/#how-to-handle-newly-identified-research-projects). Your AI-specific research topic will be prioritized against the other research projects already identified within their stage.
+**If you have an assigned UX Researcher in your stage:** If you need UX Research support, connect with your [assigned stage UX Researcher](/handbook/product/ux/ux-research/how-uxr-team-operates/#how-team-members-are-assigned) following the [research prioritization process](/handbook/product/ux/ux-research/research-prioritization/#how-to-handle-newly-identified-research-projects). Your AI-specific research topic will be prioritized against the other research projects already identified within their stage.
 
 **If you DON'T have an assigned UX Researcher in your stage:** For those working in a stage group that doesn't have a UX Researcher assigned, Nick Hertz is managing those research requests. The [research prioritization process](/handbook/product/ux/ux-research/research-prioritization/#how-to-handle-newly-identified-research-projects) still applies and you can add your topic to this [AI research-specific prioritization calculator](https://docs.google.com/spreadsheets/d/16iLvrY-saOJsSxFkjVYEu_Db_02caTsQLqzZ59SwFgs/edit#gid=1093756030) after you have opened a research issue.
 
@@ -180,3 +182,4 @@ The quality bar for AI capabilities is just as high as our other experiences wit
 - [User research for machine learning systems - a case study](https://dl.acm.org/doi/10.1145/3290607.3299061)
 - [Testing AI concepts in user research](https://uxdesign.cc/testing-ai-concepts-in-user-research-b742a9a92e55)
 - [Human centered machine learning](https://medium.com/google-design/human-centered-machine-learning-a770d10562cd)
+- [How to use AI in UX research at GitLab](/handbook/product/ux/how-we-work/ai-usage/)

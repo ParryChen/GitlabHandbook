@@ -43,52 +43,68 @@ Not all Fulfillment features are available at the time for all types of customer
 | GitLab for Education, Open Source and Startups Customers | No | No | No | No |
 | Free Tier Users | No | No | No | No |
 
+## GitLab Trials: availability and provisioning
+
+### Self-serve trials
+
+| Base plan | Add on | Deployment and license type | Duration | Restrictions | Extensions | provisioning workflow |
+| ---------- | -------- | --------------- | -------- | ------------ | ---------- | --------- |
+| Premium or ultimate (including Duo Core) | None | SM (online cloud licensing) | Not offered today | NA | NA | NA | 
+| Ultimate (excluding Duo Core)| None | SM (legacy license) | 30 days | Free, Premium customers, 100 users | Not possible, requires a new $0 quote | User fills the form and marketo issues the legacy license that is generated from CDot |
+| Premium | Duo Pro | SM (online cloud licensing) | 60 days | Premium customers only, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Pro access based on existing cloud license | 
+| Premium | Duo Enterprise | SM (online cloud licensing) | Not offered today | NA | NA | NA |
+| Ultimate | Duo Pro | SM (online cloud licensing) | Not offered today | NA | NA | NA |
+| Ultimate | Duo Enterprise | SM (online cloud licensing) | 60 days | Active subscription required, 100 users | Not possible, requires a new $0 quote | User fills form with Subscription ID and we add Duo Enterprise access based on existing cloud license |
+| Premium (including Duo Core)| NA | .Com | Not offered today | NA | NA | NA |
+| Ultimate (including Duo Core) | NA | .Com | 30 days | Free, Premium and Ultimate customers | Possible via Support team Internal request | NA |
+| Premium | Duo Enterprise | .Com | Not offered today | NA | NA | NA |
+| Ultimate | Duo Enterprise | .Com | 30 days for free namespaces and 60 days for Premium and Ultimate customers | Free EE, Premium and Ultimate customers | Possible via Support team Internal request | User can start trial from namespace or marketing landing page |
+| Ultimate | Duo Enterprise | Dedicated | Not offered publicly but existing Self-managed forms support a self serve trial | Ultimate dedicated commercial customers, Not possible for Dedicated PubSec customers | Not possible, requires a new $0 quote | NA |
+
+**Eligibility criteria for Self serve trials:**
+
+- Self-serve trials are restricted to one trial per customer 
+- For most self serve-trials .Com restriction is based on namespace and for Self-managed the restriction is based on Subscription number (Exclusion is Ultimate only trial with a legacy license)
+- Duration varies between 30 or 60 days with limited seat count during the trial period
+- Dedicated customers can self-serve trial for Ultimate with Duo Enterprise if they were to use the existing trial form for Self-managed customers (we don't restrict dedicated commercial customers)
+
+### Sales-assisted trials
+
+- These are the non-standard trials that require extended duration or additional seat count for the customer to complete evaluation.
+- Sales-assisted trials are also offered for customers that want to try a product/plan that is not available in the self-serve flows for customers (examples: offline or air-gapped customers (SM) wanting to try self-hosted capabilities, Duo with Amazon Q, Dedicated etc).
+- Most of the sales-assisted trials require a $0 quote and approvals from Deal desk and Revenue teams
+
+| Trial | Deployment type | Assistance type | Duration | Trial creation | Restrictions |
+| ------------------- | --------------- | --------------- | -------- | ------------------ | ------------ |
+| Premium (excluding Duo Core) | SM (legacy license) | Sales and Support team (Requires internal request for Support team to create legacy license) | 30 days | No $0 quote required | Free EE, Premium and Ultimate customers, 100 users |
+| Ultimate (excluding Duo Core) | SM (legacy license) | Sales and Support team (Requires internal request for Support team to create legacy license) | 30 days | No $0 quote required | Free EE, Premium customers, 100 users |
+| Premium with Duo Pro | SM (online cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Premium with Duo Enterprise | SM (online cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Ultimate with Duo Pro | SM (online cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Ultimate with Duo Enterprise | SM (online cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Premium with Duo Enterprise | SM (offline cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Ultimate with Duo Enterprise | SM (offline cloud licensing) | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Premium (including Duo Core) | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Ultimate (including Duo Core) | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Premium with Duo Pro | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Ultimate with Duo Pro | .Com | Sales team | Customizable end date | Yes with $0 quote | Free EE, Premium and Ultimate customers |
+| Ultimate with Duo Enterprise | .Com | Sales team | Customizable end date | Yes with $0 order | Free EE, Premium and Ultimate customers | 
+| Ultimate with Duo with Amazon Q | SM (online cloud license) | Sales team | 30 days and Requires Leadership approval | Yes with $0 quote | NA |
+| Ultimate with Duo with Amazon Q | Dedicated | Sales team | 30 days and Requires Leadership approval | Yes with $0 quote | NA |
+| Ultimate (including Duo Core) | Dedicated | Sales team | Customizable end date | Yes with $0 quote | NA |
+| Ultimate with Duo Pro or Duo Enterprise | Dedicated | Sales team | Customizable end date | Yes with $0 quote | NA |
+
 ## Storage Enforcement
 
 > You can access the [internal handbook page](https://internal.gitlab.com/handbook/engineering/fulfillment/namespace-storage-enforcement/) for more details about the storage enforcement.
 
-## Fufillment support admin tooling  
+## Internal GitLab Duo license requests
 
-Last updated on 11-Nov-2024
+The [team member license process](/handbook/security/customer-support-operations/docs/team_member_licenses/) handled by Support Operations allows for generation of a legacy license file for team members looking to test or use GitLab Premium or Ultimate on a Self-managed instance. This license type is not compatible with GitLab Duo.
 
-Most of [mechanizer](https://gitlab.com/gitlab-com/support/toolbox/mechanizer) functions that are used by support L&R team is being migrated into CustomersDot admin [view](https://customers.staging.gitlab.com/admins/sign_in)
-
-- More details on phased approach can be found in this epic [here](https://gitlab.com/groups/gitlab-org/-/epics/14169)
-- We are currently making 2 functions available in production as part of our BETA roll out.
-- The goal here is to have these new CustomersDot functions co-exist with Mechanizer and identify any significant gaps during usage
-- Please provide feeback [here](https://gitlab.com/gitlab-org/fulfillment/meta/-/issues/2086 ) for future improvements or fixes as needed
-
-### New functionality in CustomersDot admin view
-
-Please navigate to **support** menu item on CustomersDot admin view to find the below functionalities
-
-#### Trial updates for Saas
-
-- This new functionality replaces the use of UpdateGitlabplan function on Mechanizer for .com trials
-- Shows a list of trials to edit
-- Click the pencil icon to open edit view of particular trial
-- Edit the end date of the trial
-- Convert to other applicable trials (Premium or Ultimate as applicable) More plans will be available in the future
-- Verify if updated trial is synced to Gitlab.com
-- [Demo](https://gitlab.com/gitlab-org/customers-gitlab-com/-/merge_requests/10561#screenshots-or-screen-recordings)
-
-#### Trial updates for SM  
-
-- This new page replaces the use of `UpdateGitlabplan` function on Mechanizer for SM trials
-- Displays a list of all trials for self managed
-- Add new license tab will allow creation of trial license for user email and user count with a start and end date
-- Please add the Zendesk ticket ID in the notes section for reference
-- [Demo](https://gitlab.com/groups/gitlab-org/-/epics/14262#note_2178647916)
-
-### How to get access to this feature on CustomersDot Admin view
-
-This feature is currently limited a few users from LnR support team but can be rolled out others in support once we have tested everything
-
-- Please note you will require the following permissions to be set via Okta to access these functions on CustomersDot view
-  - `okta-cdot-prod-support-admins` for production
-  - `okta-cdot-stg-support-admins` for staging
-- To be added to these groups - Please raise an AR request and get an approval from support team managers
-- Please note **you will not need** `license read/write permissions` on CustomersDot to use these new functions under support menu item.
+- For testing of GitLab Duo, a staging cloud license can be provided to team members. Please submit a request in the Slack channel [#g_provision](https://gitlab.enterprise.slack.com/archives/C01BPM66KNE).
+- In specific situations only, if a production cloud license is required for testing GitLab Duo, a $0 subscription may be created. Please reach out to the Order Management team to discuss in the Slack channel [#sales-support](https://gitlab.enterprise.slack.com/archives/CNLBL40H4).
+- Please note that legacy licenses are valid until expiration but a cloud license will require active staging or production data within Zuora and CustomersDot. If you have lost access during a staging refresh, please reach out in #g_provision.
 
 ## Temporary renewal extensions
 
@@ -115,7 +131,7 @@ The process of creating the temporary renewal extension from SFDC is also descri
 1. Temporary Renewal Extension form will load, and display the related OpportunityID and ZuoraSubscriptionID.
 1. Select `Reason` from the drop down, specify number of `Users` for the license, add optional `Notes`, then click `Next`.
    1. If creating a temporary renewal extension for SaaS subscription, the number of `Users` is irrelevant - extension will be created for the same number of users as the current subscription.
-1. Once the extension is created, you will see a success message. Otherwise, you will see an [error message](add-link).
+1. Once the extension is created, you will see a success message. Otherwise, you will see an error message.
 1. Several updates happen for a successfully created temporary extension:
    1. Several fields on the SFDC Renewal Opportunity are updated:
       1. `Temporary License Extension End Date` is updated with a date (equal to subscription end date + 21 days).
@@ -177,7 +193,9 @@ List of features managed by the [subscription management group](https://about.gi
 
 ### Subscription Renewal and Auto-Renewal
 
-Customers can renew their gitlab.com or Self-managed subscriptions using either auto-renewal or manual renewal. By default, subscriptions are set to auto-renew. Customers who are not eligible for auto-renew or do not want to auto-renew their subscription can manually renew their subscription through the `Renew` button on the subscription card in the [Customers Portal](https://customers.gitlab.com/).
+Customers can renew their GitLab.com or self-managed subscriptions through either auto-renewal or manual renewal. By default, subscriptions are set to auto-renew, which means they automatically renew at midnight UTC on the expiration date with no service interruption. If the billing account has `Auto-Pay = Yes`, payment is processed using the default payment method. Otherwise, an invoice is generated and sent to the customer.
+
+Customers who are either ineligible for auto-renewal or prefer not to use it can manually renew their subscription by clicking the **Renew** button on the subscription card in the [Customers Portal](https://customers.gitlab.com/).
 
 #### Auto-Renewal eligibility
 
@@ -186,12 +204,12 @@ We will not attempt to auto-renew if:
 - Self-Managed customer is not on Cloud Licensing
 - Customer is not on QSR
 - Customer is on QSR, but QSR failed and there's overage
-- Customer's credit card is expired
+- Customer's credit card is expired (if billing account has `Auto-Pay = Yes`)
 
 Auto-renewal will fail if:
 
 - Credit card payment failed
-- .com subscription is not assigned to a group
+- GitLab.com subscription is not assigned to a group
 - Another system error that wasn't accounted for previously
 
 Accounts and Subscriptions excluded from auto-renewal:
@@ -559,7 +577,7 @@ Currently a customer can only have one billing account membership.
 
 #### Add a new billing account membership
 
-Adding a new billing account membership between a customer and a billing account results in the customer becoming a [subscription management contact](/handbook/support/license-and-renewals/workflows/customersdot/associating_purchases/#add-subscription-management-contact-workflow).
+Adding a new billing account membership between a customer and a billing account results in the customer becoming a [subscription management contact](/handbook/support/license-and-renewals/workflows/customersdot/associating_purchases).
 
 1. Navigate to the `Billing account memberships` section.
 1. Select the `+ Add new` action.
@@ -679,6 +697,173 @@ It is important to know who received the license for further troubleshooting as 
 - [Troubleshooting: Licenses](/handbook/business-technology/enterprise-applications/entapps-crm/quote-to-cash/troubleshooting/#licenses)
 - [Changing License Owner (Contact Support)](/handbook/business-technology/enterprise-applications/entapps-crm/quote-to-cash/troubleshooting/#how-do-i-change-the-license-owner-for-self-managed-instances-with-licensegitlab)
 
+## Fulfillment Support Admin Tooling
+
+*Last updated: May 21, 2025*
+
+### Overview
+
+This document describes the Support Admin features that have been migrated from [mechanizer](https://gitlab.com/gitlab-com/support/toolbox/mechanizer) to the CustomersDot admin dashboard. These tools provide essential functionality for the Support Licensing & Renewals (L&R) team.
+
+**Current Status**: Migration is nearly complete, with the final function ([extend soon-to-expire SaaS subscriptions](https://gitlab.com/groups/gitlab-org/-/epics/17745)) being implemented in production.
+
+- For detailed information on the phased migration approach, see [Epic #14169](https://gitlab.com/groups/gitlab-org/-/epics/14169)
+
+### Access Requirements
+
+The Support Admin features are currently limited to select members of the L&R support team, with plans to expand access.
+
+#### Required Permissions
+
+To access these functions, you need to be part of the following Google group:
+
+- **Production environment**: `okta-cdot-prod-support-admins`
+- **Staging environment**: `okta-cdot-stg-support-admins`
+
+#### How to Request Access
+
+1. Submit an [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=role_support-CDot-full-access-request-template)
+2. Select template `role_support-CDot-full-access-request-template` (above link auto-applies the template)
+3. Obtain approval from Support team managers
+4. Obtain approval from Fulfillment team managers (`@jameslopez` / `@rhardarson` / `@dzubova`)
+5. For access to Production, please add yourself to `okta-cdot-stg-support-admins` Google group, and `okta-cdot-prod-support-admins` for access to Staging
+
+**Note**: With the Support role, admins will get access to edit and extend SaaS trials, create self-managed emergency licenses and perform various controls on SaaS paid namespaces as listed in the section below.
+Customer and License write access is not required to use the Support admin functionalities. The admins will get read-only access to other resources, by default.
+
+### Feature Navigation
+
+All Support Admin features are accessible via the **Support** menu in the CustomersDot admin interface:
+
+- Production: https://customers.gitlab.com/admins/sign_in
+- Staging: https://customers.staging.gitlab.com/admins/sign_in
+
+### Available Features
+
+#### 1. Trial Management (SaaS)
+
+Location: `Support` → `Trial changes (SaaS)`
+
+This feature replaces the UpdateGitlabplan function in Mechanizer for .com trials and supports:
+
+1. Editing plan type and expiration date for active/expired trials
+2. Canceling active trial plans
+
+##### Edit a SaaS Trial
+
+1. Click the pencil icon to open the edit view for a trial
+2. Modify the trial end date (if applicable)
+3. Select a different trial type from the dropdown list (if applicable)
+4. Enter the Zendesk ticket link
+5. Click 'Save'
+
+##### Cancel a SaaS Trial
+
+1. Click the no-entry icon to open the cancel view for a trial
+2. Enter the Zendesk ticket link
+3. Click 'Confirm'
+
+#### 2. Self-Managed Trial Licenses
+
+Location: `Support` → `Trials for SM`
+
+This feature replaces the Emergency license function in Mechanizer for SM trials.
+
+##### Generate a Self-Managed Legacy Trial License
+
+1. Click on the `Add new License` tab
+2. Enter the required details:
+    - User email
+    - User count
+    - Start date
+    - End date
+    - Zendesk ticket link
+3. Click 'Save'
+4. An email containing the legacy license will be sent to the provided email address
+
+#### 3. Namespace Controls
+
+Location: `Support` → `Namespace controls (SaaS)`
+
+This section provides various namespace management features:
+
+##### 3.1 Set Extra CI Minutes
+
+**Purpose**: Set a specific number of extra shared runners CI minutes for a GitLab namespace
+
+**Important**: The value entered will be the new total, not added to the existing value
+
+**Steps:**
+
+1. Select `Set extra CI minutes` tab
+2. Enter Namespace ID or Path
+3. Enter the new total for extra minutes
+4. Enter the Zendesk ticket link
+5. Click 'Submit'
+
+##### 3.2 Set Additional Storage
+
+**Purpose**: Set additional storage capacity for a GitLab namespace
+
+**Steps:**
+
+1. Select `Set additional storage` tab
+2. Enter Namespace ID or Path
+3. Enter the additional storage in MiB
+4. Enter the Zendesk ticket link
+5. Click 'Submit'
+
+##### 3.3 Clear Subscription
+
+**Purpose**: Unlink a subscription from its namespace and downgrade the namespace to Free tier
+
+**Steps:**
+
+1. Select `Clear subscription` tab
+2. Enter Zuora Subscription ID or Name
+3. Enter the Zendesk ticket link
+4. Click 'Submit'
+
+##### 3.4 Force Re-associate
+
+**Purpose**: Re-associate a subscription with a different namespace (the previous namespace will be downgraded to Free tier)
+
+**Steps:**
+
+1. Select `Force re-associate` tab
+2. Enter target Namespace ID or Path
+3. Enter Zuora Subscription ID or Name
+4. Enter the Zendesk ticket link
+5. Click 'Submit'
+
+##### 3.5 Reset Max Seats
+
+**Purpose**: Reset the maximum seat count for a namespace
+
+**Steps:**
+
+1. Select `Reset max seats` tab
+2. Enter Namespace ID or Path
+3. Enter new maximum seat count
+4. Enter the Zendesk ticket link
+5. Click 'Submit'
+
+##### 3.6 Extend Subscription
+
+**Purpose**: Temporarily extend soon-to-expire subscriptions
+
+**Current Limitation**: If the namespace has been associated with a trial, you'll be redirected to extend the trial to provision a temporary extension
+
+**Future Development**: Support for extending subscriptions for namespaces without previous trials is being implemented in [Issue #12874](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/12874)
+
+### Future improvements / Bug fixes
+
+For future improvements or bug fixes, please create issues in [CustomersDot project](https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/new), and tag the appropriate team:
+
+1. Trial, license & namespace tooling > Provision
+2. Consumables & max seat tooling > Utilization
+3. Billing account/contact & QSR tooling > Subscription management
+
 ## Action plan for Fulfillment-impacting bugs
 
 If a bug is discovered that impacts Fulfillment, including provisioning, purchasing, billing, subscription data, etc., please do the following:
@@ -686,7 +871,7 @@ If a bug is discovered that impacts Fulfillment, including provisioning, purchas
 **Reporting the issue**
 
 1. Open a new [Fulfillment Meta bug intake issue](https://gitlab.com/gitlab-org/fulfillment-meta/-/issues/new) (select the bug_intake template) outlining what is known about the bug.
-   1. Tag [Fulfillment Product Management](/handbook/engineering/development/fulfillment/#fulfillment-product-management) by mentioning the `@fulfillment-group/leadership/fulfillment-pm` group.
+   1. Tag [Fulfillment Product Management](/handbook/engineering/development/fulfillment/) by mentioning the `@fulfillment-group/leadership/fulfillment-pm` group.
    1. Assign the issue to `ofernandez2` for review and action.
 1. Post the link to the issue on Slack in #s_fulfillment and in #business-fulfillment-sync for broad awareness and review.
 
@@ -846,7 +1031,7 @@ Any proposed changes to the roadmap will be first communicated to cross-function
 
 If you have an urgent Fulfillment need that is not being prioritized by Fulfillment's regular prioritization process due to competing priorities, and it is both important and urgent, please work with your division's leadership for escalation. The first step can be an async discussion involving Fulfillment leadership (as of now include [ofernandez2](https://gitlab.com/ofernandez2)). Situations in which competing company-priority projects would need to be reprioritized to accommodate your request may require escalation to GitLab's [e-group](/handbook/company/structure/#executives).
 
-Team members in our Sales and Customer Success groups should escalate first via the [Top ARR Drivers meeting](/handbook/product/product-processes/#top-arr-drivers) for cross-team leadership visibility and prioritization. Simply add your item to the list of asks (link in the meeting agenda) for discussion.
+Team members in our Sales and Customer Success groups should escalate first via the [Top ARR Drivers meeting](/handbook/product/product-processes/) for cross-team leadership visibility and prioritization. Simply add your item to the list of asks (link in the meeting agenda) for discussion.
 
 #### Fulfillment OKR processes
 

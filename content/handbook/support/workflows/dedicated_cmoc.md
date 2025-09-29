@@ -14,10 +14,10 @@ The GDCMOC rotation currently uses the GitLab.com CMOC rotation to determine who
 
 The GDCMOC can be paged via Slack or directly via PagerDuty.
 
-- **Slack**: Using the `/pd trigger` command in Slack, select `Incident Management - GDCMOC` in the **Impacted Service** modal. Fill in the **Title** and click **Create**.
-- **PagerDuty**: From the [Incident Management - GDCMOC](https://gitlab.pagerduty.com/service-directory/P8WVAI0) page, click **New Incident**. Fill in the **Title** and click **Create**.
+- **Slack**: Using the `/pd trigger` command in Slack, select `Incident Management - GDCMOC` in the **Impacted Service** modal. Fill in the **Title** and click the **Add Details** button. Add a description with a link to the issue or Slack channel where you need the GDCMOC's attention, then click **Create**.
+- **PagerDuty**: From the [Incident Management - GDCMOC](https://gitlab.pagerduty.com/service-directory/P8WVAI0) page, click **New Incident**. Fill in the **Title**, add a desscription with a link to the issue or Slack channel where you need the GDCMOC's attention, and click **Create Incident**.
 
-While the **Description** field is optional, you should always include a link to an issue or ticket with more information for the engineer who is being paged.
+The **Description** field is optional, however it is the only way to inform the on-call support engineer about what is required or where they are needed, so please ensure it is filled in. 
 
 There is additional information about engaging the GDCMOC in the [on-call runbook](https://gitlab.com/gitlab-com/gl-infra/gitlab-dedicated/team/-/blob/main/runbooks/on-call.md#paging-the-gdcmoc) for the GitLab Dedicated team.
 
@@ -42,6 +42,7 @@ Follow these steps to create a new Outbound Contact Request ticket for the custo
     1. **CC** the other operational email addresses and the Customer CSM.
     1. Set the **Preferred Region for Support** to the region similar to where the tenants' `Primary Region` is located.
     1. Add a `dedicated_contacted_request` **tag** to the ticket.
+    1. Set the "Support Resolution Codes" to **Incident**.
 1. Assign the ticket to yourself.
 1. After sending the initial outreach message to the customer, mark the PagerDuty alert as **resolved**. The alert's purpose is specifically to engage the GDCMOC to start communication.
 

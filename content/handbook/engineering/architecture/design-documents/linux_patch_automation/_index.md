@@ -8,7 +8,7 @@ approvers: [  ]
 toc_hide: true
 ---
 
-{{< design-document-header >}}
+{{< engineering/design-document-header >}}
 
 This document is a work-in-progress and proposes architecture changes for the GitLab.com SaaS.
 The goal of this document is to define the processes followed for applying security patches to the major Linux fleets supporting GitLab.com.
@@ -27,7 +27,7 @@ services running on GitLab.com. The primary fleets being targeted are as follows
 | Service | Owner | Exposure | Maintenance Impact | Automation |
 | ------- | ----- | -------- | :----------------: | :--------: |
 | Runner Managers | scalability:practices | internal | low | no |
-| HAProxy | production_engineering_foundations | external | low | no |
+| HAProxy | production_engineering_networking_and_incident_management | external | low | no |
 | Gitaly | gitaly | internal | high | no |
 | Patroni | reliability_database_reliability | internal | low | no |
 | PGBouncer | reliability_database_reliability | internal | low | no |

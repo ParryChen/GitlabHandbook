@@ -21,11 +21,11 @@ We take a customer-centric approach to educating prospects on how GitLab enables
 | Senior Product Designer |[Trevor Storey](https://gitlab.com/trevor-storey) |
 | Product Designer |[Sylvie Le](https://gitlab.com/s.le) |
 | Frontend Engineer | [Javi Garcia](https://gitlab.com/jgarc)|
+| Frontend Engineer | [Eliezer Toribio Camacho](https://gitlab.com/eliezert)|
 | Senior Frontend Engineer| [Megan Filo](https://gitlab.com/meganfilo) |
 | Senior Frontend Engineer | [Laura Duggan](https://gitlab.com/lduggan) |
 | Senior Frontend Engineer | [Marg Mañunga](https://gitlab.com/mmanunga-ext) |
 | Staff Frontend Engineer | [Nathan Dubord](https://gitlab.com/ndubord) |
-| Fullstack Engineer | [Miracle Banks](https://gitlab.com/miraclebanks) |
 | Senior Fullstack Engineer | [John Arias](https://gitlab.com/jariasc-ext) |
 | Senior Fullstack Engineer | [Mateo Penagos](https://gitlab.com/mpenagos-ext) |
 | Engineering Manager | [Chris Frazer](https://gitlab.com/de_fraz) |
@@ -36,14 +36,15 @@ We take a customer-centric approach to educating prospects on how GitLab enables
 Our team leads the GitLab's digital marketing platform, or simply the "Marketing Site" refers to `https://about.gitlab.com`.
 **We own the following repositories:**
 
-- [Buyer Experience](https://gitlab.com/gitlab-com/marketing/digital-experience)
+- [About.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com)
 - [GitLab Blog](https://gitlab.com/gitlab-com/marketing/digital-experience/gitlab-blog)
 - [Navigation](https://gitlab.com/gitlab-com/marketing/digital-experience/navigation)
 - [Slippers Design System](https://gitlab.com/gitlab-com/marketing/digital-experience/slippers-ui)
+- [Buyer Experience (deprecated)](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience)
 
 **Our team strengths & core capabilities:**
 
-- Engineering and UX desing for about.gitlab.com
+- Engineering and UX design for about.gitlab.com
 - Cross collaboration
 - Speed and delivery
 - Customer journey maps
@@ -61,7 +62,7 @@ Our team leads the GitLab's digital marketing platform, or simply the "Marketing
 
 - [Handbook](https://gitlab.com/gitlab-com/content-sites/handbook)
 - [Internal handbook](https://gitlab.com/gitlab-com/content-sites/internal-handbook)
-- Content copwriting or edits
+- Content copywriting or edits
 - Cloudflare server infrastructure
 
 **Teams we work closely with:**
@@ -69,13 +70,13 @@ Our team leads the GitLab's digital marketing platform, or simply the "Marketing
 - SEO
 - Analytics
 - Product Marketing
-- Content Moarketing
+- Content Marketing
 - Brand Strategy
 - Marketing Ops
 - Blog
 - Globalization
 - Events
-- Competitve Intelligence
+- Competitive Intelligence
 
 ## OKRs
 
@@ -83,7 +84,7 @@ We collaboratively define OKRs as a team with cross functional partners in advan
 
 ### Current Quarterly Plan
 
-[FY25Q2 Digital Experience Quarterly Plan & OKRs](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/epics/386)
+[FY26Q3 Digital Experience Quarterly Plan & OKRs](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/epics/478)
 
 ## Iteration Process
 
@@ -108,7 +109,7 @@ The Digital Experience team uses the following labels for tracking merge request
 
 | What & Current Issues | Label                   |
 | ----------    | -----------             |
-| [Work to be triaged](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex-status%3A%3Atriage&first_page_size=100)| `~"dex-status::traige"`   |
+| [Work to be triaged](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex-status%3A%3Atriage&first_page_size=100)| `~"dex-status::triage"`   |
 | [Refinement on issue is needed](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex-status%3A%3Arefinement&first_page_size=100)| `~"dex-status::refinement"`   |
 | [Issues in the backlog](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex-status%3A%3Abacklog&first_page_size=100) | `~"dex-status::backlog"`   |
 | [Issues to be worked on](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex-status%3A%3Atodo&first_page_size=100)| `~"dex-status::to-do"`   |
@@ -116,7 +117,7 @@ The Digital Experience team uses the following labels for tracking merge request
 | [Work in review](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex-status%3A%3Areview&first_page_size=100)| `~"dex-status::review"`  |
 | [Unplanned work](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex-unplanned&first_page_size=100)| `~"dex-unplanned"`  |
 | [Issue for Conversion team to complete](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex-group%3A%3Aconversion&first_page_size=100) |  `~"dex-group::conversion"` |
-| [Issue for Optmization team to complete](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex-group%3A%3Aoptimization&first_page_size=100) |  `~"dex-group::optimization"` |
+| [Issue for Optimization team to complete](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex-group%3A%3Aoptimization&first_page_size=100) |  `~"dex-group::optimization"` |
 | [Issue for product designer to complete](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex%3A%3Aux&first_page_size=100) |  `~"dex::ux"` |
 | [Issue for engineer to complete](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/issues/?sort=created_date&state=opened&label_name%5B%5D=dex%3A%3Aengineering&first_page_size=100) |  `~"dex::engineering"` |
 
@@ -131,6 +132,7 @@ Digital Experience teams work across the GitLab codebase on multiple groups and 
 - [GitLab Blog](https://gitlab.com/gitlab-com/marketing/digital-experience/gitlab-blog)
 - [Slippers Design System](https://gitlab.com/gitlab-com/marketing/digital-experience/slippers-ui)
 - [Marketing Site Navigation Package](https://gitlab.com/gitlab-com/marketing/digital-experience/navigation)
+- [About.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com)
 
 ### Estimation
 
@@ -159,7 +161,7 @@ Iteration planning is an event that kicks off the start of an iteration. The pur
 
 **What:**
 
-- Capcity Discussion
+- Capacity Discussion
 - Review Iteration Board
 
 ### Iteration Release: Retrospective and Feedback
@@ -191,7 +193,7 @@ The retrospective is an event held at the end of each quarter, used to discuss w
 
 ### Iteration Changelogs
 
-At the end of every iteration we run a scheduled pipeline job that generates a [changelog for the Buyer Expeirence repository](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/blob/main/CHANGELOG.md). It shows all the chnages made to the project with semanitc commits.
+At the end of every iteration we run a scheduled pipeline job that generates a [changelog for the Buyer Experience repository](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/blob/main/CHANGELOG.md). It shows all the changes made to the project with semantic commits.
 
 ## **FAQ:**
 
@@ -205,7 +207,7 @@ An iteration is 2 weeks, running from Monday to the following Thursday.
 
 Iteration boards are created at the [team level](https://gitlab.com/groups/gitlab-com/marketing/digital-experience/-/boards/3804720?iteration_id=Current), and the individual level:
 
-[Digital Experience](https://gitlab.com/gitlab-com/marketing/digital-experience) > Issues - Boards > Then selecting an individual's name or group from the dropdown.
+[Digital Experience](https://gitlab.com/gitlab-com/marketing/digital-experience) > Issues - Boards > Then selecting an individual's name or group from the dropdown list.
 
 **What are the iteration boards used for?**
 
@@ -268,11 +270,11 @@ Each member of the Digital Experience team should be listed as a participant in 
 
 ## Production Change Lock (PCL)
 
-Similar to [the engineering department](/handbook/engineering/infrastructure/change-management/#production-change-lock-pcl), we sometimes temporarily halt production changes to [the Buyer Experience repository](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience) when team availability is reduced, or we expect atypical user behavior (such as during high-visibility public events).
+Similar to [the engineering department](/handbook/engineering/infrastructure-platforms/change-management/#production-change-lock-pcl), we sometimes temporarily halt production changes to [About.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com) repository when team availability is reduced, or we expect atypical user behavior (such as during high-visibility public events).
 
 Risks of making a production environment change during these periods includes immediate customer impact and/or reduced engineering team availability in case an incident occurs. Therefore, we have introduced a mechanism called Production Change Lock (PCL). We are listing the events here so that teams are aware of the PCL periods.
 
-The following dates are currently scheduled PCLs. Times for the dates below begin at 09:00 UTC and end the next day at 09:00 UTC.
+The following dates are currently scheduled PCL periods. Times for the dates below begin at 09:00 UTC and end the next day at 09:00 UTC.
 
 | Dates | Reason |
 | --- | --- |
@@ -297,7 +299,8 @@ At the end of every iteration cycle, Digital Experience team members can spend o
 The structure of Repository Health Day is as follows:
 
 1. Team members will choose what they wish to work on for this day.
-1. Each team member will submit a single merge request to the [Slippers Design System](https://gitlab.com/gitlab-com/marketing/digital-experience/slippers-ui), [Navigation](https://gitlab.com/gitlab-com/marketing/digital-experience/navigation), or [Buyer Experience](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience) repository by the end of repository health day.
+1. Each team member will submit a single merge request to the [Slippers Design System](https://gitlab.com/gitlab-com/marketing/digital-experience/slippers-ui), [Navigation](https://gitlab.com/gitlab-com/marketing/digital-experience/navigation), or [About.gitlab.com](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com)
+ repository by the end of repository health day.
 1. This merge request will be related to an issue from any partner or group within GitLab.
 
 By allowing our team members to contribute to the health of our repositories for a day, we can contribute low-effort, high-impact solutions that will drive results for our team, partners, and the entire marketing site. This will enable Digital Experience team members to use their strengths to efficiently drive results for <https://about.gitlab.com/>. We're all good at different things and come from different backgrounds. Let's use that to our advantage to build a better tech stack that is inclusive of the team members that use it everyday.
@@ -318,9 +321,9 @@ For any Digital Experience analytics request, please create an issue within the 
 4. The Sales Development Manager or Director, Sales Development will inform their Sales Development Reps (SDRs), and they will add you to relevant, upcoming Discovery calls with an Account Executive (AE).
 5. Accept the invite and review any supplied material when you add it to your calendar.
 6. When joining the call, remember:
-    1. You're there to observe. If asked to introduce yourself, come off mute and do so, then go back on mute and let the Sales team do what they do.
-    2. Keep your camera on.
-    3. Have a notes doc prepared and take notes on your observations and insights.
+   1. You're there to observe. If asked to introduce yourself, come off mute and do so, then go back on mute and let the Sales team do what they do.
+   2. Keep your camera on.
+   3. Have a notes doc prepared and take notes on your observations and insights.
 7. After the call, review your notes, and synthesize and create action items.
 8. Send a thank you message to the Sales team members who hosted you.
 9. Once all shadows are completed, share your notes and insights with the team.
@@ -341,7 +344,7 @@ Whoever gets closest to the customer wins. With this in mind, the Digital Experi
 
 ### Slack Application
 
-We have created a Slack application called Dex Bot to notify our team about important CMS changes, read more about it [here](/handbook/marketing/digital-experience/dexbot/)
+We have created a Slack application called Dex Bot to notify our team about important CMS changes, [read more about it here](/handbook/marketing/digital-experience/dexbot/)
 
 ## GitLab Unfiltered Playlist
 
@@ -354,8 +357,8 @@ Watch our team in action on YouTube!
 ### Things we don't do
 
 1. **Content changes**. You can do these yourself using our CMS, Contentful:
-    1. [Here's a quick video](https://www.youtube.com/embed/6pdXijDzYkg?si=8JbdUBmzPHcWgzTk) on how to search for and edit existing content for the marketing site. For completely new pages, please fill out an [issue](/handbook/marketing/digital-experience/#issue-template-to-submit-an-idea-to-drive-our-business-goals)
-    1. Want to learn more about our Contentful CMS? [Here's the documentation](/handbook/marketing/digital-experience/contentful-cms)
+   1. [Here's a quick video](https://www.youtube.com/embed/6pdXijDzYkg?si=8JbdUBmzPHcWgzTk) on how to search for and edit existing content for the marketing site. For completely new pages, please fill out an [issue](/handbook/marketing/digital-experience/#issue-template-to-submit-an-idea-to-drive-our-business-goals)
+   1. Want to learn more about our Contentful CMS? [Here's the documentation](/handbook/marketing/digital-experience/contentful-cms)
 2. **Create content**. You can collaborate with our excellent [Global Content team](/handbook/marketing/brand-and-product-marketing/content/) for these needs.
 3. **Create branded assets, custom graphics, illustrations**. Our [Brand design team](/handbook/marketing/brand-and-product-marketing/design/) is so good at this, you definitely want their expertise.
 
@@ -364,7 +367,7 @@ Watch our team in action on YouTube!
 We love collaborating on work that drives our North Star and supporting metrics. If you have an idea, a strategic initiative, or an OKR that we requires our support here's how you can kick off our collaboration:
 
 1. Review the FAQ section related to pre-work that will increase the chances your issue is prioritized.
-2. Create an issue using [this template](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/issues/new#)
+2. Create an issue using [this template](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/issues/new?type=ISSUE)
 
 ### DEX team members with platform access
 
@@ -376,8 +379,6 @@ We love collaborating on work that drives our North Star and supporting metrics.
     <li>@lduggan</li>
     <li>@mpenagos-ext</li>
     <li>@meganfilo</li>
-    <li>@mpreuss</li>
-    <li>@miraclebanks</li>
     <li>@ndubord</li>
 </details>
 

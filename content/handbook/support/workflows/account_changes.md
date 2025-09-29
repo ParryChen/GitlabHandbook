@@ -48,9 +48,10 @@ If ownership is verified, then:
 1. [Confirm permission for the changes](#asking-permission).
 1. Add an [Admin Note](/handbook/support/workflows/admin_note) to the user's account.
 
-Example:
+Examples:
 
-1. Removing an identity tied to the user account. The identity should also be verified in these cases.
+- Removing an identity tied to the user account. The identity should also be verified in these cases.
+- Adding a secondary email address to a paid user's account, such as when security emails cannot be delivered for any reason.
 
 ## Releasing an Email Address
 
@@ -68,7 +69,7 @@ The primary (for paid users only, all users should be able to get a new confirma
 1. If the ticket was submitted via the ZD form, please perform an email verification.
 1. Once the user has replied to confirm they own the email address, remove the secondary email from the account
 1. Add an Admin Note to the user's account: `2024-01-30 | removed secondary unverified email address from the account john@xyz.com| https://gitlab.zendesk.com/agent/tickets/`
-1. Reply to the user saying that their email address is now releasd and they can use it to create a new account.
+1. Reply to the user saying that their email address is now released and they can use it to create a new account.
 1. Comment on this feature request
 
 ### Release an email address for an inactive account
@@ -98,7 +99,7 @@ Check the user's activity page:
 ## Change primary email address of enterprise users
 
 Enterprise users [cannot modify their primary email address to an email with a non-verified domain](https://docs.gitlab.com/user/enterprise_user/#primary-email-change). An enterprise user can only change their primary email to an email their organization owns as per its verified domains. An enterprise user or a top level group owner can reach out to Support to request primary email address change.
-**Note that changing the primary email address to an email that is not part of the group domain verification will disassociate the user**: the user will no longer be an enterprise user.
+**Note that changing the primary email address to an email that is not part of the group domain verification will [disassociate the user](https://docs.gitlab.com/user/enterprise_user/#remove-enterprise-management-features-from-an-account)**: the user will no longer be an enterprise user.
 
 ### Request from a top level group owner
 
@@ -115,10 +116,10 @@ Until [the issue 412966](https://gitlab.com/gitlab-org/gitlab/-/issues/412966) i
 >
 > Could you please confirm that you would like us to change the enterprise user primary address from example@primary-email.address to example@new-primary-email address ? Replying in this ticket stating you provide permission will be sufficient.
 >
-> [Important notice](https://docs.gitlab.com/user/enterprise_user/#dissociation-of-the-user-from-their-enterprise-group): Changing an enterprise user's primary email to an email with a non-verified domain automatically disassociates them from their enterprise group. As a result of the change, your organization will **not** be able to manage the user account and GitLab Support will not intervene for any reason.
+> [Important notice](https://docs.gitlab.com/user/enterprise_user/#remove-enterprise-management-features-from-an-account): Changing an enterprise user's primary email to an email with a non-verified domain automatically disassociates them from their enterprise group. As a result of the change, your organization will **not** be able to manage the user account and GitLab Support will not intervene for any reason.
 
-1. Update the primary email address of the enterprise user(s).
-1. Add an Admin Note to the user's account(s).
+1. Update the primary email address of the enterprise user(s) using the UI and your admin account and add an Admin Note to the user's account(s).
+1. If the amount of users to modify is unpractical for manual modification, consider opening [a console escalation request](https://gitlab.com/gitlab-com/support/internal-requests/-/issues/new?description_template=GitLab.com%20Console%20Escalation) and request [this snippet](https://gitlab.com/gitlab-com/support/runbooks/-/commit/5870a924c936bf33f7f5a74e49d398b9b87de217) to be used.
 
 ### Request from an enterprise user that may or may not be part of the group
 
@@ -131,7 +132,7 @@ Enterprise users have user accounts that are administered by an organization tha
 > Your account is an enterprise user account, [enterprise users cannot modify their primary email address to an email with a non-verified domain](https://docs.gitlab.com/user/enterprise_user/#primary-email-change). An enterprise user can only change their primary email to an email their organization owns as per its verified domains.
 > Updating your primary email address to an email with a non-verified domain will automatically disassociate you from your enterprise group.
 >
-> If you still wish to update your primary email, address please note it will require involvement of a top level group owners. Please let us know if you wish to proceed.
+> If you still wish to update your primary email address, please note it will require involvement of a top level group owner. Please let us know if you wish to proceed.
 
 1. If they answer that they wish to proceed, use the [Account Ownership Verification workflow](/handbook/support/workflows/account_verification) to verify ownership.
 
@@ -139,7 +140,7 @@ Enterprise users have user accounts that are administered by an organization tha
 
 1. If successful, contact Owner:
 
-- Create a new Zendesk ticket with the top level group owner's email address as the requester (found in admin) by following [this specific workflow to create ticket and user](/handbook/support/readiness/operations/docs/zendesk/tickets/#creating-tickets-for-outbound-requests)
+- Create a new Zendesk ticket with the top level group owner's email address as the requester (found in admin) by following [this specific workflow to create ticket and user](/handbook/support/workflows/sending_notices#how-to-send-notices)
 - Apply the macro `General::Outbound Contact Request` that ensure the new ticket routes properly and the end-user we wish to contact receives the correct notification.
 - Copy the snippet below and mark the ticket as `On-hold`:
 

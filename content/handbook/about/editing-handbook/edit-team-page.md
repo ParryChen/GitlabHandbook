@@ -11,6 +11,8 @@ For the handbook, see the [editing handbook page](/handbook/about/editing-handbo
 
 We are happy to have you join our company and to include you in the team pages found on [our website](https://about.gitlab.com/company/team/) and [in the handbook](/handbook/company/team/)! [A sync](/handbook/people-group/engineering/onboarding/#sync-to-team-page) will add a basic entry for you on your third day of employment at GitLab. You are invited to personalize this entry and add more information to it. If an update is not properly reflected, verify that your Workday setting is correct. The same file is referenced for both team pages, however some of the fields that display are different. All of the available fields are documented in the [team member data schema](https://gitlab.com/gitlab-com/www-gitlab-com/-/blob/master/data/team_members/person/README.md).
 
+You can review [this document](https://docs.google.com/document/d/16_G0jQEjV3f08rGZ65g6RHTCSX5IfFalo9ZUdLEqH1s/edit?tab=t.0) for help on how to update the Workday settings for your team page entry.
+
 Ask anyone in the company for help if you need it, including the `#mr-buddies` Slack channel. There are **three** ways to update the website:
 
 1. [Add your info on GitLab.com using the Web IDE](#method-1-add-your-info-on-gitlabcom-using-web-ide) (recommended)
@@ -19,7 +21,7 @@ Ask anyone in the company for help if you need it, including the `#mr-buddies` S
 
 Choose the method below that feels most comfortable and have the following information handy:
 
-- Name of the People Connect Team member helping you with onboarding.
+- Name of the People Operations Team member helping you with onboarding.
 <a name="picture-requirements"></a>
 - A picture of yourself for the team page
   > **Picture Requirements**
@@ -89,7 +91,7 @@ For more information on setting the `Export Name/Location to Team Page?` opt-in 
    1. Select the image you want to upload, and `Open`.
    1. If the image filename is different from what you updated your team page file previous, you need navigate back to your team page entry. You can do this by either closing the `sites` folder and opening `data`, then `team members`, `person`, and the folder containing you file; or you can notice your file tab on the top bar, and you can click on it to be taken to that file.
    1. If you did the previous step, update your `picture` field to your filename. Delete the content that is this line after the `picture:` that starts with `../gitlab` etc. Make sure to match the letter case of your picture file. The completed line should look like this: `picture: yournameinlowercase.jpg` for example.
-1. Once you have finished, click the `Source Control` icon on the left. It should have a small circle with a number inside of it. See point 5 of [Using the new Web IDE to edit the handbook](/handbook/about/editing-handbook/#web-ide-editing-steps) for details.
+1. Once you have finished, click the `Source Control` icon on the left. It should have a small circle with a number inside of it. See point 5 of [Using the new Web IDE to edit the handbook](/handbook/about/editing-handbook/#use-the-web-ide-to-edit-the-handbook) for details.
 1. Add a short description of your changes in the box above the `Commit and push` button. An example description would be `Update details to my team page entry`.
 1. Click the ⋁ on the right side of the `Commit and push` button.
 1. Choose the `Create new branch and commit` option.
@@ -98,7 +100,7 @@ For more information on setting the `Export Name/Location to Team Page?` opt-in 
 1. Once on the `Create a new merge request` page, in the `Description` box, under the `Why is this change being made?` heading, explain what changes are being made and why. For this specific MR, you can enter something like: `Adding my information and picture to the team page as part of onboarding tasks.` For this MR, you do not need to change anything else in the description text.
 1. Scroll down and `Create merge request`.
 1. Review the Author Checklist in the description, and check off all applicable tasks.
-1. Add your People Connect onboarding team member and Manager as Reviewers. On the right side, you'll see a section for reviewers, and you can add them by editing the list and searching for their names or usernames.
+1. Add your People Operations onboarding team member and Manager as Reviewers. On the right side, you'll see a section for reviewers, and you can add them by editing the list and searching for their names or usernames.
 1. Once they have reviewed and do not request any changes, they should approve and merge the MR.
 
 ### Method 2: Add your info on GitLab.com using the 'web interface'
@@ -117,7 +119,7 @@ For more information on setting the `Export Name/Location to Team Page?` opt-in 
 1. Now [Create a merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html) in [GitLab.com](https://gitlab.com/gitlab-com/www-gitlab-com) with the branch that you created by clicking `Create merge request` button.
 1. Once on the `Create a new merge request` page, in the `Description` box, under the `Why is this change being made?` heading, explain what changes are being made and why. For this specific MR, you can enter something like: `Adding my information and picture to the team page as part of onboarding tasks.` For this MR, you do not need to change anything else in the description text.
 1. Click `Create merge request`.
-1. At the upper right of the new page, click `edit` next to `Reviewer`. Set your People Connect onboarding team member and your manager as reviewer for this merge request.
+1. At the upper right of the new page, click `edit` next to `Reviewer`. Set your People Operations onboarding team member and your manager as reviewer for this merge request.
 
 ### Method 3: Add your info using a Local Git clone (using the terminal and an IDE)
 
