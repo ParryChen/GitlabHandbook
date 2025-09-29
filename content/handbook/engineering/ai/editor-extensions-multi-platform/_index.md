@@ -211,6 +211,11 @@ For those reasons we assign [Deliverable](https://gitlab.com/groups/gitlab-org/-
 
 {{% /details %}}
 
+### Difference between Milestone Planning Issue & Rolling Backlog Issue
+
+- [Rolling backlog issue](#rolling-backlog-issue): a list of all prioritized issues, providing visibility into the top of our backlog, which can span several months of work.
+- [Milestone planning issue](#milestone-planning-issues): a subset from the rolling backlog backlog, the issues we prioritized from the backlog to implement in the current milestone as [deliverable or stretch](#flexibility--assigning-deliverables)
+
 ### Team sync meetings
 
 We have a sync meeting once per week. This is collaborative meeting between this team and the [Editor Extensions: VSCode](/handbook/engineering/ai/editor-extensions-vscode/) team
