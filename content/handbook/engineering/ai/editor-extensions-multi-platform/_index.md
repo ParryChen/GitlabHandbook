@@ -1,13 +1,13 @@
 ---
-title: Multi Editor Extensions Group
-description: "We own and maintain code editor extensions for JetBrains, Visual Studio, Neovim & Eclipse IDEs, as well as contributing to the Language Server bringing GitLab’s core features and AI capabilities directly into developer workflows"
+title: "Editor Extensions: Multi-Platform Group"
+description: We own and maintain code editor extensions for JetBrains, Visual Studio, Neovim & Eclipse IDEs, as well as contributing to the Language Server bringing GitLab’s core features and AI capabilities directly into developer workflows.
 ---
 
 ## 🚀 Vision
 
 We bring GitLab’s core features and AI capabilities directly into developer workflows, unlocking productivity by making GitLab accessible in the tools developers use every day.
 
-**Note:** Along with the [Core Editor Extension](/handbook/engineering/ai/core-editor-extensions/) team, we are responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group)]
+**Note:** Along with the [Editor Extensions: VSCode](/handbook/engineering/ai/editor-extensions-vscode/) team, we are responsible for all aspects of the product categories that fall under the [Editor Extensions group](/handbook/product/categories/#editor-extensions-group) of the [AI-Powered stage](/handbook/product/categories/#ai-powered-stage) of the [DevOps lifecycle](/handbook/product/categories/#devops-stages).
 
 ---
 
@@ -71,7 +71,7 @@ Editor Extensions Shared Calendar (Calendar ID: c_673d889354d021f7fa9f20a003b586
    3. [Backlog](https://gitlab.com/groups/gitlab-org/-/issues/?label_name%5B%5D=Editor%20Extensions%3A%3ANeovim)
    4. Slack Channel: [#f_neovim_plugin](https://gitlab.enterprise.slack.com/archives/C05BF7L6PEX)
 
-### As well as co-own with the Core Editor Extensions team
+### As well as co-own with the Editor Extensions: VSCode group
 
 1. **GitLab Language Server**
    1. [Repo](https://gitlab.com/gitlab-org/editor-extensions/gitlab-lsp)
@@ -213,7 +213,7 @@ For those reasons we assign [Deliverable](https://gitlab.com/groups/gitlab-org/-
 
 ### Team sync meetings
 
-We have a sync meeting once per week. This is collaborative meeting between this team and the [Core Editor Extension](/handbook/engineering/ai/core-editor-extensions/) team
+We have a sync meeting once per week. This is collaborative meeting between this team and the [Editor Extensions: VSCode](/handbook/engineering/ai/editor-extensions-vscode/) team
 
 - Recordings are uploaded to the [Editor Extensions Category](https://www.youtube.com/playlist?list=PL05JrBw4t0KoC0pFfuNOAQjKxe4_ypFKc) playlist on GitLab Unfiltered.
 - The timing of the call alternate every week between APAC/AMER & EMEA/AMER so everyone in both team in different timezones can join sync conveniently at least every other call, and everyone can contribute async as well every week
