@@ -232,7 +232,7 @@ When you exceed 250 credits in a single day:
 | 🔴 **Final Zone** | 241-249 credits (97-99%) | Nearly at limit | 
 | 🚫 **Limit Exceeded** | 250+ credits (100%+) | Access revoked for AI function. Contact Data Platform Team |  
 
-💡 **Daily Limit Reminder**: Each user has a 250 credit daily limit. Each day the limit resets. When overrun, AI function access is revoked until consultation with the Data Platform Team is completed. Plan your processing accordingly!
+💡 **Daily Limit Reminder**: Each team member has a 250 credit daily limit. Each day the limit resets. When overrun, AI function access is revoked until consultation with the Data Platform Team is completed. Plan your processing accordingly!
 
 -- Quick check: How many credits do I have left today?
 
