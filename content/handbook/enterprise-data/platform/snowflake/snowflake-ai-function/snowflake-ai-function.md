@@ -362,30 +362,9 @@ FROM sample_text;
 
 ### Daily Usage Tracking
 
-Monitor your daily credit consumption against the 250 credit limit:
+Monitor your daily credit consumption against the 250 credit limit.
 
-```sql
--- Check current daily usage and remaining capacity
-WITH daily_usage AS (
-    SELECT 
-        SUM(h.TOKEN_CREDITS) as credits_used_today
-    FROM SNOWFLAKE.ACCOUNT_USAGE.CORTEX_FUNCTIONS_QUERY_USAGE_HISTORY h
-    JOIN SNOWFLAKE.ACCOUNT_USAGE.QUERY_HISTORY q ON h.QUERY_ID = q.QUERY_ID
-    WHERE DATE(q.START_TIME) = CURRENT_DATE 
-    AND q.USER_NAME = CURRENT_USER()
-)
-SELECT 
-    COALESCE(credits_used_today, 0) as credits_used_today,
-    250 - COALESCE(credits_used_today, 0) as remaining_daily_credits,
-    CASE 
-        WHEN (250 - COALESCE(credits_used_today, 0)) >= 125 THEN '🟢 Plenty of capacity'
-        WHEN (250 - COALESCE(credits_used_today, 0)) >= 75 THEN '🟡 Moderate capacity'  
-        WHEN (250 - COALESCE(credits_used_today, 0)) >= 25 THEN '🟠 Limited capacity'
-        ELSE '🔴 Very limited capacity'
-    END as capacity_status,
-    ROUND(((COALESCE(credits_used_today, 0) / 250) * 100), 1) as percent_of_daily_limit
-FROM daily_usage;
-```
+For the daily usage monitoring query, see the [Daily Usage Planning](#daily-usage-planning-how-much-can-i-process-today) section above.
 
 ### High-Cost Query Identification
 
