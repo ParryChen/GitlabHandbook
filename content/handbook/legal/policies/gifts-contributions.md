@@ -52,9 +52,11 @@ For these reasons, GitLab restricts the provision of gifts and entertainment to 
 - The total value of gifts or entertainment provided to a U.S. government official cannot exceed $20 USD (or the equivalent in local currency) per person per event. The combined total value of all gifts and entertainment provided to the same government official cannot exceed $50 USD per calendar year;
 - The total value of gifts or entertainment provided to a foreign government official cannot exceed $80 USD (or the equivalent in local currency) per person per event, without pre-approval from GitLab’s Ethics and Compliance team using this form or the #ethics-and-compliance Slack channel; 
 - When submitting an expense report in Navan, Team Members must identify all government officials, including their (valid) email addresses, in the “Participants” field;
-- Gifts and entertainment must never be intended to influence official actions; and
-- No gifts or entertainment should be provided during pending licensing, investigations, or regulatory matters.
-- In addition to the restrictions in this Policy, any gifts or entertainment provided to government officials must also comply with GitLab’s [Public Sector Rules of Engagement](/handbook.gitlab.com/handbook/sales/public-sector/#federal-government-rules-of-engagement://handbook.gitlab.com/handbook/sales/public-sector/#federal-government-rules-of-engagement) and [GitLab Federal Code of Ethics](https://drive.google.com/file/d/1whEuxvIwy3M33N3vbUUkGrOKvkow5LAw/view) as applicable.
+- Gifts and entertainment must never be intended to influence official actions; 
+- No gifts or entertainment should be provided during pending licensing, investigations, or regulatory matters; and,
+- Team Members considering gifts or entertainment for state or tribal government officials may consult with the Ethics and Compliance team in the #ethics-and-compliance Slack channel to understand applicable local value thresholds and obtain approval for exceptions to the general limits where legally permissible.
+
+In addition to the restrictions in this Policy, any gifts or entertainment provided to government officials must also comply with GitLab’s [Public Sector Rules of Engagement](/handbook.gitlab.com/handbook/sales/public-sector/#federal-government-rules-of-engagement://handbook.gitlab.com/handbook/sales/public-sector/#federal-government-rules-of-engagement) and [GitLab Federal Code of Ethics](https://drive.google.com/file/d/1whEuxvIwy3M33N3vbUUkGrOKvkow5LAw/view) as applicable.
 
 ### Marketing Promotional Activities Exception
 
