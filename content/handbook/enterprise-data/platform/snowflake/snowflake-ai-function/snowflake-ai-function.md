@@ -3,6 +3,23 @@ title: "Snowflake AI Functions: Usage and Cost Management Guide"
 description: "How to use Snowflake AI Functions effectively while managing costs and token consumption in GitLab's Enterprise Data Platform"
 ---
 
+## Table of Contents
+
+- [What is Snowflake AI Functions?](#what-is-snowflake-ai-functions)
+- [Purpose](#purpose)
+- [Prerequisites](#prerequisites)
+- [Understanding Tokens and Credits](#understanding-tokens-and-credits)
+- [Available AI Functions](#available-ai-functions)
+- [Snowflake AI Functions: Fixed vs Variable Pricing](#snowflake-ai-functions-fixed-vs-variable-pricing)
+- [⚡ Quick Start Checklist](#-quick-start-checklist)
+- [Getting Started: 3-Step Approach](#getting-started-3-step-approach)
+- [Is My Token Usage Reasonable?](#is-my-token-usage-reasonable)
+- [Advanced Usage & Optimization](#advanced-usage--optimization)
+- [Monitoring & Support](#monitoring--support)
+- [Emergency Access Control Procedures - Data Platform Team](#emergency-access-control-procedures---data-platform-team)
+- [AI Functions Access Management - Standard Operations](#ai-functions-access-management---standard-operations)
+- [Related Resources](#related-resources)
+
 ## What is Snowflake AI Functions?
 
 Snowflake AI Functions are built-in machine learning capabilities that enable data analysts and engineers to perform advanced analytics directly within our [Enterprise Data Warehouse](/handbook/enterprise-data/platform/snowflake/). These functions leverage Snowflake's native AI/ML capabilities to provide insights without requiring external tools or complex model deployments.
