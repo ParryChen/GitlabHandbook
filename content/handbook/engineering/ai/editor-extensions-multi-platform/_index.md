@@ -256,5 +256,4 @@ Team members post weekly async updates on the in progress issues using the [Dev 
 
 - **Miscellaneous**
   - <a href="https://docs.google.com/document/d/1UJg-Prf5qGjiGImvaYl5HNjMcJddoeE4u33Ri6SxQ6g" target="_blank">Weekly Sync Meeting Agenda</a>
-  - <a href="https://about.gitlab.com/direction/create/editor_extensions/" target="_blank">Category Direction - Editor Extensions</a>
   - <a href="https://www.youtube.com/playlist?list=PL05JrBw4t0KoC0pFfuNOAQjKxe4_ypFKc" target="_blank">Editor Extensions playlist</a> on the GitLab Unfiltered YouTube channel
