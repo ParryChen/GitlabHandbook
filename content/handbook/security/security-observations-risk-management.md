@@ -260,6 +260,7 @@ The risk coordinator performs periodic reviews at these intervals:
 | Low | Every 24 months |
 
 For each review, the risk coordinator will:
+
 1. Evaluate if original risk conditions still exist
 2. Assess whether risk severity has changed
 3. Review changes to threat landscape or business environment
