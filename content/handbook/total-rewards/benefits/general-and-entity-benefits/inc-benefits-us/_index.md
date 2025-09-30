@@ -37,6 +37,7 @@ Whether you're planning for the future, starting a family, caring for aging pare
 - **1095-C Tax Documents:** Access via PlanSource through your Workday profile
 
 **Medicare Resources:**
+
 - Our plans are Medicare-creditable; check the [2025 Annual Notice](https://drive.google.com/file/d/1t17_KcSPt4l09YQL3Iiy544yxXf5z8Bx/view?usp=sharing) if you're Medicare-eligible
 - Visit [medicare.gov](http://medicare.gov/) or call 1-800-MEDICARE (1-800-633-4227)
 - Contact your State Health Insurance Assistance Program
@@ -56,6 +57,7 @@ For help understanding how benefits work, check out the [PlanSource Video Librar
 You're eligible if you're a full-time GitLab team member working at least 30 hours per week. Your benefits start on your first day.
 
 **You can also cover:**
+
 - Your spouse or domestic partner
 - Your children up to age 26 (including adopted and stepchildren)
 - Adult children with disabilities who can't support themselves
@@ -127,6 +129,7 @@ RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif
 HDHP: [2025 Cigna PPO 500](https://drive.google.com/file/d/1QCjFCIsbE73WnAvQTruangFOnPYsDhlP/view?usp=sharing) | [2025 HDHP](https://drive.google.com/file/d/1UoSJxzk4oCUvDlrtpFSn6XYaON_2neiC/view?usp=sharing)
 
 **GitLab HSA Contributions:**
+
 - Team Member Only Coverage: $100 a month
 - Team Member + Spouse/Child/Family Coverage: $125
 
@@ -193,6 +196,7 @@ Available to team members in Hawaii, California. Each state has its own Kaiser p
 Comprehensive dental care through Cigna offers two coverage levels. See the [**US Benefits Guide**](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view) for plan details and costs.
 
 **Plan Summaries:**
+
 - [DPPO Base Plan](https://drive.google.com/file/d/1nQ6a8ew4o5Kh7fG4x4wZVJxEvczPLmgV/view)
 - [DPPO 2025 Buy Up](https://drive.google.com/file/d/1wFpHm0mHX1vqbIxun59DjhvNhi3RxRc4/view?usp=sharing)
 
@@ -201,6 +205,7 @@ Comprehensive dental care through Cigna offers two coverage levels. See the [**U
 Vision care through Cigna in partnership with EyeMed. See the [**US Benefits Guide**](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view) for plan details and costs.
 
 **Plan Summaries:**
+
 - [Vision 2025 Base](https://drive.google.com/file/d/1mK8tCw9p5Nh6fG3x2wZVJxEvczPLmgV/view)
 - [Vision 2025 Buy Up](https://drive.google.com/file/d/13kattV90EQVyJN3ifV5suG4_kLLENvEw/view?usp=sharing)
 
@@ -209,6 +214,7 @@ Vision care through Cigna in partnership with EyeMed. See the [**US Benefits Gui
 Through New York Life Group Benefits, comprehensive support services available at no cost:
 
 **Services Included**
+
 - **Behavioral Health:** 3 face-to-face sessions with counselors
 - **Legal Services:** [Free 30-minute consultations and 25% fee discounts](https://drive.google.com/file/d/1B8Uh9OZq7BqoZ0PbeuDbwTRVCzrWunhR/view?usp=sharing)
 - **Financial Consultations:** [Free 30-minute consultation and 25% tax services discount](https://drive.google.com/file/d/1B8Uh9OZq7BqoZ0PbeuDbwTRVCzrWunhR/view?usp=sharing)
@@ -216,6 +222,7 @@ Through New York Life Group Benefits, comprehensive support services available a
 - **Travel Protection:** [Additional coverage beyond business travel policy](https://drive.google.com/file/d/1h15_UmnrwGccxCddWQOe8FH54VpARwEL/view?usp=sharing)
 
 **Resources**
+
 - [EAP Services Information](https://drive.google.com/file/d/1RRAOZKmhNzXLuXrSxt1mJJRs6Pr3ni-q/view?usp=sharing)
 
 ## Financial Security: Security You Can Count On
@@ -247,6 +254,7 @@ GitLab provides company-paid basic life insurance valued at two times your annua
 Additional voluntary life insurance is available through Cigna. See the [**US Benefits Guide**](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view) for plan details and costs.
 
 **Resources**
+
 - [Voluntary Life Insurance Details](https://drive.google.com/file/d/1tybaRkRL5SGpDObdRVlSt-VG5GQMoHeX/view?usp=sharing)
 - [2024 Cost Sheet](https://drive.google.com/file/d/1B_fNqboB3Nkkiq0mvd_yLs_-HceoY2ad/view?usp=sharing)
 
@@ -305,11 +313,13 @@ If you're unable to work due to a qualifying disability, contact the Absence Man
 Let the Absence Management team know which option you choose.
 
 **Step 2: NYLife Review Process**
+
 - Within 3 business days, NYLife will contact you if they need additional information
 - They may also contact your physician (with your authorization) and verify details with Absence Management
 - Review begins immediately once they have your information
 
 **Step 3: Decision**
+
 - **If denied:** NYLife will call to explain the decision, and Absence Management will process any owed pay
 - **If approved:** Both you and Absence Management receive confirmation with your approval date and estimated return-to-work date
 
@@ -344,6 +354,7 @@ See the [Fidelity FAQ](https://drive.google.com/file/d/1WtisN4O4O7X_vtS6YP4X8nVP
 Convert money from pre-tax to Roth source within your 401(k) plan. Converted amounts are taxable in the year of conversion. Consult your tax advisor.
 
 **Questions & Support:**
+
 - **401(k) changes, loans, conversions:** Call Fidelity at 800-835-5097
 - **Financial planning:** Schedule a [complimentary consultation with SageView](https://calendly.com/elamb-financial/30min?month=2023-10)
 - **General questions:** Contact [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382)
@@ -373,6 +384,7 @@ Borrow up to 50% of your vested balance or $50,000 (whichever is less) at Prime 
 <summary>401(k) Committee</summary>
 
 Our committee meets regularly with Fidelity to review plan performance:
+
 - Chief People Officer
 - Principal Accounting Officer
 - Director, Total Rewards
