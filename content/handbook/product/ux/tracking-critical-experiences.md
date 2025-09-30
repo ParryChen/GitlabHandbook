@@ -21,7 +21,7 @@ Tracking actual UX Quality through Critical Experiences enables data-driven deci
 
 ### Concepts Hierarchy
 
-```
+```text
 User Experience (Complete product experience)
 └── Critical Experiences (Make-or-break moments)
     ├── Critical User Journeys (Linear, sequential workflows)
@@ -88,7 +88,7 @@ Brainstorm possible critical experience candidates, and assign them into one of 
 - Select Top 3-5: Start with highest-scoring experiences (e.g. scoring 60+)
 - Validate with Stakeholders: Confirm alignment with product strategy
 
-Pro Tip: Limit yourself to 3-5 Critical Experience maximum. Better to deeply understand a few critical experiences than to spread efforts too thin.
+Pro Tip: Limit yourself to 3-5 Critical Experiences maximum. Better to deeply understand a few critical experiences than to spread efforts too thin.
 
 ### Step 2 - Define Indicators for Instrumentation
 
@@ -156,7 +156,7 @@ Owner: Engineering
   - Implement event tracking for each critical task
 - Coordinate with [Product Data Insights Team](/handbook/product/groups/product-analysis/):
   - Share your Critical Journey framework and task breakdown
-  - Work with [the Product Analyst in your area](https://handbook.gitlab.com/handbook/product/groups/product-analysis/#team-members) on event and variable setup
+  - Work with [the Product Analyst in your area](/handbook/product/groups/product-analysis/#team-members) on event and variable setup
   - Plan implementation timeline and testing approach
   - Set up review processes
 
@@ -223,4 +223,4 @@ Owner: Product, Support: UX, Engineering, Product Data Insights
 
 ## Provide feedback on this guide
 
-Is this guide working for your team in GitLab? Leave your comment in [the feedback issue](https://gitlab.com/gitlab-org/ux-research/-/issues/3642). We'd love to hear from you?
+Is this guide working for your team in GitLab? Leave your comment in [the feedback issue](https://gitlab.com/gitlab-org/ux-research/-/issues/3642). We'd love to hear from you!
