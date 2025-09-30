@@ -43,6 +43,8 @@ Coverage includes identified risk sources:
 
 ### Risk Response Authority Matrix
 
+When security risks are identified, the following management levels must be informed based on risk priority to make decisions about risk response (remediation, acceptance, or other treatment options).
+
 | Risk Priority | Business Risk Manager Authority Level | Security Risk Manager Authority Level |
 |---------------|--------------------------------|--------------------------------|
 | **Low (Priority 4)** | Manager level | Manager level (from originating security team) |
