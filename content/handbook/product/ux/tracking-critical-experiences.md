@@ -21,10 +21,12 @@ Tracking actual UX Quality through Critical Experiences enables data-driven deci
 
 ### Concepts Hierarchy
 
-    User Experience (Complete product experience)
-    └── Critical Experiences (Make-or-break moments)
-        ├── Critical User Journeys (Linear, sequential workflows)
-        └── Critical Features (Key capabilities, non-linear exploration)
+```
+User Experience (Complete product experience)
+└── Critical Experiences (Make-or-break moments)
+    ├── Critical User Journeys (Linear, sequential workflows)
+    └── Critical Features (Key capabilities, non-linear exploration)
+```
 
 ### User Experience vs. Critical Experience
 
@@ -63,11 +65,11 @@ Important Distinction: We track Critical Experiences by focusing on UX Quality M
 
 This is a collaborative process involving UX and cross-functional teams. We've outlined recommended ownership for each step below.
 
-### Step 1: Identify Your Critical Experiences
+### Step 1 - Identify Your Critical Experiences
 
 Owner: UX, Support: Product
 
-#### Use these three dimensions to evaluate potential Critical Experiences:
+#### Use these three dimensions to evaluate potential Critical Experiences
 
 |  |  |
 |---|---|
@@ -88,11 +90,11 @@ Brainstorm Candidate Experience in two categories:
 
 Pro Tip: Limit yourself to 3-5 Critical Experience maximum. Better to deeply understand a few critical experiences than to spread efforts too thin.
 
-### Step 2: Define Indicators for Instrumentation
+### Step 2 - Define Indicators for Instrumentation
 
 Owner: Product, Support: UX
 
-#### For Critical User Journeys:
+#### For Critical User Journeys
 
 - Map the Complete Flow: Document every task users perform from start to finish, following GitLab’s [User Journey Mapping](/handbook/product/ux/user-journeys/) best practices
 - Double-check the boundaries of each step: Make sure each step represents a clear task or interaction within the CUJ. If the task or interaction fails, the CUJ fails.
@@ -112,7 +114,7 @@ Owner: Product, Support: UX
   - Context Data: What additional information helps analysis?
 - Check for the Need of Self-Reported Data: Discuss whether self-reported data Is needed. And if so, whether we need to capture them in-app. For example, to capture the outcome quality of Duo, we need to capture the user's feedback in-app with voting up or down.
 
-#### For Critical Features:
+#### For Critical Features
 
 - Identify sub-features to measure:
   - Example Breakdown: Critical Feature: “Security Posture Dashboard”
@@ -127,11 +129,11 @@ Owner: Product, Support: UX
   - Context Data: What additional information helps analysis?
 - Check for the Need of Self-Reported Data: Discuss whether self-reported data Is needed. And if so, whether we need to capture them in-app.
 
-### Step 3: Set Up Instrumentation and Data Visualization
+### Step 3 - Set Up Instrumentation and Data Visualization
 
 Owner: Product, Support: UX, Engineering, Product Data Insights
 
-#### Phase 1: Audit Existing Tracking
+#### Phase 1 - Audit Existing Tracking
 
 Owner: Product
 
@@ -144,7 +146,7 @@ Owner: Product
   - Review current Tableau dashboards for related metrics in your product area (via [Atlan](http://gitlab.atlan.com))
   - Document what's already available vs. what's needed
 
-#### Phase 2: Implement Missing Tracking
+#### Phase 2 - Implement Missing Tracking
 
 Owner: Engineering
 
@@ -158,7 +160,7 @@ Owner: Engineering
   - Plan implementation timeline and testing approach
   - Set up review processes
 
-#### Phase 3: Set Up Self-Reported Metrics Collection (If Needed)
+#### Phase 3 - Set Up Self-Reported Metrics Collection If Needed
 
 Owner: UX
 
@@ -173,7 +175,7 @@ Owner: UX
   - Coordinate with the UX Research Operations team to avoid over-surveying users if applicable.
   - Set up longitudinal tracking for user experience trends
 
-#### Phase 4: Build UX Quality Dashboards
+#### Phase 4 - Build UX Quality Dashboards
 
 Owner: Product Data Insights
 
@@ -204,7 +206,7 @@ Owner: Product Data Insights
   - Provide context for metric interpretation
   - Enable export functionality for reporting if possible
 
-### Step 4: Agree on Quality Targets and Monitoring Cadence
+### Step 4 - Agree on Quality Targets and Monitoring Cadence
 
 Owner: Product, Support: UX, Engineering, Product Data Insights
 
