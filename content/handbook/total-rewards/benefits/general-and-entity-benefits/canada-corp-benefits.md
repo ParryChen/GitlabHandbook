@@ -109,7 +109,7 @@ GitLab makes employer contributions to CPP on your behalf.
 
 GitLab supplements government benefits to provide 100% salary for up to 16 weeks.
 
-#### Benefits
+### Benefits
 
 - GitLab top-up to reach 100% salary if receiving Employment Insurance
 - Full 100% salary if ineligible for Employment Insurance
@@ -228,12 +228,12 @@ Emergency travel assistance including up to $5,000 trip cancellation coverage.
 
 **Life Events**: Marriage, birth/adoption, death of spouse/child, loss of coverage, student status changes
 
-#### Process
+### Process
 
 - Existing dependents: Add through ManuLife Portal
 - First dependent: Email total-rewards@gitlab.com with full name, DOB, gender, coverage info
 
-#### Dependent Definition
+### Dependent Definition
 
 - Legally married/common-law spouses
 - Children under 21 (under 25 if full-time students with proof)
@@ -267,7 +267,7 @@ Emergency travel assistance including up to $5,000 trip cancellation coverage.
 - [ManuLife Portal](https://portal.manulife.ca/gb/sponsor-portal/public/welcomePage)
 - [Canada Life RRSP](https://mycanadalifeatwork.com)
 - [GitLab PTO Handbook](/handbook/people-group/time-off-and-absence/time-off-types/)
-- [GitLab Parental Leave Policy](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
+- [GitLab Parental Leave Policy](/handbook/people-group/time-off-and-absence/time-off-types/)
 
 ### New Team Member Checklist
 
