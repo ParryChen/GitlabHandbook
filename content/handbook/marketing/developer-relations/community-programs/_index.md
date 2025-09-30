@@ -19,30 +19,31 @@ We develop and manage scalable programs that deliver measurable value to both Gi
 * Define and curate a program, including scope, objectives, metrics, and requirements
 * Act as the DRI of a program, identifying, prioritizing and driving specific activities that contribute to its success
 * Oversee the entitlement process for the GitLab for Education|Open Source program (free, unlimited seats of GitLab Ultimate to qualifying applicants)
-* Provide support to the community via Service Desk
+* Provide program support to the community via Service Desk
 
 Please see the [Developer Relations Program Manager Job Family](/job-families/marketing/devrel-program-manager/) for more details about individual roles on the team.
 
 ## What is a Strategy Program?
 
-A Strategy Program is a coordinated set of activities designed to achieve specific long-term objectives within our focus areas. Strategy Programs are the tactical execution of the Developer Relations strategic vision, following the [open source growth strategy](/handbook/engineering/open-source/growth-strategy/). We drive Developer Relations [OKRs](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=division%3A%3AMarketing&label_name%5B%5D=OKR&label_name%5B%5D=Department%3A%3ADeveloper%20Relations&first_page_size=20) and contribute to its [KPIs](/handbook/marketing/developer-relations/performance-indicators/)
+A Strategy Program is a coordinated set of activities designed to achieve specific long-term objectives within our focus areas. Strategy Programs are the tactical execution of the Developer Relations strategic vision, following the [open source growth strategy](/handbook/engineering/open-source/growth-strategy/). We drive Developer Relations [OKRs](https://gitlab.com/gitlab-com/gitlab-OKRs/-/issues/?sort=updated_desc&state=opened&label_name%5B%5D=Division%3A%3AMarketing&label_name%5B%5D=Department%3A%3ADevRel%20%26%20Strategy&first_page_size=20) and contribute to its [KPIs](/handbook/marketing/developer-relations/performance-indicators/)
 
 As part of our work, we also lead community outreach efforts, marketing activities, and other strategic engagements (which may include serving on foundation boards, building partnerships, creating enablement and marketing content, delivering public presentations and learning sessions, and sponsoring events).
 We strive to be thought leaders in each respective community.
 
 ## What are we working on?
 
-For visibility into the ongoing work in community programs please refer to the [Community Programs issue board](https://gitlab.com/groups/gitlab-com/-/boards/8983654).
+For visibility into the ongoing work in community programs please refer to the [Strategy Programs group](https://gitlab.com/gitlab-org/developer-relations/strategy-programs).
 
 We receive support requests through email (see table below). Email requests are private to maintain confidentiality.
 Customer account teams can view our support queues by using the following links:
 
+* Triage: [Community Programs Support Issue Tracking](https://gitlab.com/gitlab-com/marketing/developer-relations/meta/-/issues/61)
 * Education Programs: [Support queue](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/strategy-programs/education-program/-/issues)
 * Open Source Programs: [Support queue](https://gitlab.com/groups/gitlab-com/marketing/developer-relations/strategy-programs/open-source-program/-/issues)
 
 ## Meet the programs
 
-We design, execute, and optimize comprehensive programs and initiatives that expand GitLab's impact in key strategic areas: enabling educational institutions to build the next generation of developers, fostering thriving open source ecosystems, and empowering the individual contributors who drive innovation across the software development landscape.
+We design, execute, and optimize comprehensive programs and initiatives that expand GitLab's impact in key strategic areas: enabling educational institutions to build the next generation of developers, fostering thriving open source ecosystems, and empowering the individual contributors who drive innovation across GitLab's software development landscape.
 
 For more information about specific programs in each area please check the handbook pages below.
 
