@@ -47,7 +47,8 @@ We design, execute, and optimize comprehensive programs and initiatives that exp
 
 For more information about specific programs in each area please check the handbook pages below.
 
-| Focus Area | Handbook Page | Marketing Page | Main Programs | Email Address |------------------------| -------------- | ---------------- |---------------------------------------------------|-----------|
+| Focus Area | Handbook Page | Marketing Page | Main Programs | Email Address |
+|-----------|-----------|-----------|-----------|-----------|
 | Education Programs | [Handbook](/handbook/marketing/developer-relations/community-programs/education-program/) | [Website](https://about.gitlab.com/solutions/education/) | [GitLab for Education Application](https://about.gitlab.com/solutions/education/join/) - | `education@gitlab.com` |
 | Open Source Programs | [Handbook](/handbook/marketing/developer-relations/community-programs/open-source-program/) | [Website](https://about.gitlab.com/solutions/open-source/) | [GitLab for Open Source Application](https://about.gitlab.com/solutions/open-source/join/) | `opensource@gitlab.com` |
 | Contributors Programs | Handbook(TBD) | [Website](https://contributors.gitlab.com) | [Co-Create](https://about.gitlab.com/solutions/startups/join/), [Notable Contributors](https://contributors.gitlab.com/docs/notable-contributors) | `contributors@gitlab.com` |
