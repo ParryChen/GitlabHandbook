@@ -19,7 +19,7 @@ We develop and manage scalable programs that deliver measurable value to both Gi
 * Define and curate a program, including scope, objectives, metrics, and requirements
 * Act as the DRI of a program, identifying, prioritizing and driving specific activities that contribute to its success
 * Oversee the entitlement process for the GitLab for Education|Open Source program (free, unlimited seats of GitLab Ultimate to qualifying applicants)
-* Provide program support to the community via Service Desk
+* Provide program support to the community through Service Desk
 
 Please see the [Developer Relations Program Manager Job Family](/job-families/marketing/devrel-program-manager/) for more details about individual roles on the team.
 
@@ -32,7 +32,7 @@ We strive to be thought leaders in each respective community.
 
 ## What are we working on?
 
-For visibility into the ongoing work in community programs please refer to the [Strategy Programs group](https://gitlab.com/gitlab-org/developer-relations/strategy-programs).
+For visibility into the ongoing work in strategy programs please refer to the [Strategy Programs group](https://gitlab.com/gitlab-org/developer-relations/strategy-programs).
 
 We receive support requests through email (see table below). Email requests are private to maintain confidentiality.
 Customer account teams can view our support queues by using the following links:
