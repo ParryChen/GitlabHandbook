@@ -3,6 +3,8 @@ title: "GitLab Inc (US) Benefits"
 description: "GitLab Inc (US) benefits specific to US based team members."
 ---
 
+# GitLab Inc. US Benefits Guide
+
 ## We've Got You Covered
 
 **Clear benefits, real support**
@@ -15,8 +17,8 @@ Whether you're planning for the future, starting a family, caring for aging pare
 
 ## 2025 Plan Year Information
 
-{{% cardpane %}}
-{{% card header="**Quick Start Resources**" %}}
+### Quick Start Resources
+
 - Need help selecting a plan? Use the [Flimp PlanSelect tool](https://myplanselect.com/navigation/Gitlab/2025) to find the plan that best fits you and your family's needs
 - **High-Level Information:** [Benefits At A Glance](https://drive.google.com/file/d/1-1Y15FG5oiksax_871eIX-bJBeDxIF_k/view)
 - **Complete plan details:** [2025 US Benefits Guide](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view)
@@ -25,8 +27,6 @@ Whether you're planning for the future, starting a family, caring for aging pare
 - **Mental Health Resources:** GitLab offers Mental Wellness Services through [Modern Health](https://handbook.gitlab.com/handbook/total-rewards/benefits/modern-health/). Cigna and Kaiser members also have access to their network of [Mental Health Programs and Resources](https://drive.google.com/file/d/1LT_LG1Px3xrGMBP0-iMPXaFyQvopfSiL/view?usp=sharing)
 - **Transparency in Coverage:** [Machine readable files](https://www.cigna.com/legal/compliance/machine-readable-files) available in response to federal Transparency in Coverage Rule
 - **Legal notices:** [2025 Annual Rights Notices](https://drive.google.com/file/d/1t17_KcSPt4l09YQL3Iiy544yxXf5z8Bx/view?usp=sharing)
-{{% /card %}}
-{{% /cardpane %}}
 
 <details markdown="1">
 <summary>Additional Important Documents, Archived Plans, Medicare Notices & Tax Documents</summary>
@@ -47,9 +47,7 @@ Whether you're planning for the future, starting a family, caring for aging pare
 
 You have **30 days from your start date** to sign up for benefits through PlanSource (our benefits system).
 
-{{% alert title="Important:" %}}
-If you don't choose a plan within 30 days, you'll automatically get the [**Medical Waiver Allowance**](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/#medical-waiver-allowance) and won't have other optional coverage.
-{{% /alert %}}
+> **Important:** If you don't choose a plan within 30 days, you'll automatically get the [**Medical Waiver Allowance**](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/#medical-waiver-allowance) and won't have other optional coverage.
 
 For help understanding how benefits work, check out the [PlanSource Video Library](https://videolibrary.plansource.com/). You can also find payroll deduction details on our [Accounting and Reporting page](https://handbook.gitlab.com/handbook/finance/accounting/).
 
@@ -99,33 +97,33 @@ You can make benefit changes outside of open enrollment when you experience qual
 
 ## Health & Wellbeing: Complete Wellness Support
 
-### Medical Coverage
+## Medical Coverage
 
 GitLab provides medical insurance through Cigna nationwide, with Kaiser options available for California and Hawaii residents. If you already have coverage elsewhere, you can opt out and receive a monthly allowance instead.
 
 **Need Help Choosing?** Use the [Flimp PlanSelect tool](https://myplanselect.com/navigation/Gitlab/2025) to find the right plan for you, or contact Cigna One Guide Service for personalized assistance walking through your options.
 
-#### Medical Waiver Allowance
+### Medical Waiver Allowance
 
 Already have group medical coverage? You can opt out and receive a $300 monthly benefit allowance while still enrolling in dental, vision, and other benefits. You must actively waive medical coverage in PlanSource to receive this allowance. *If you do not enroll in a plan within your benefits election period, you will automatically be enrolled in the Medical Waiver Allowance.*
 
-#### Cigna Medical Plans
+### Cigna Medical Plans
 
 Available to team members in all US states except Hawaii, with three coverage options. See plan details and monthly costs in the [**US Benefits Guide**](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view).
 
 <details markdown="1">
 <summary>Plan Summaries</summary>
 
-{{% cardpane %}}
-{{% card header="**Cigna EPO**" %}}
+#### Cigna EPO
+
 EPO: [2025 Cigna EPO (PPO $0)](https://drive.google.com/file/d/1V9oWpbYWBVuyYoiKNyFj_y7LoFH0QR8P/view?usp=sharing) | [2025 EPO](https://drive.google.com/file/d/1MAn1Y5GRKV_YaBGQK6onUeGI0fzbqTBL/view?usp=sharing)
 
 RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif1oh0e_KnMGNIXdnMw/view)
 
 *See Important Coverage Notes
-{{% /card %}}
 
-{{% card header="**Cigna High Deductible Health Plan**" %}}
+#### Cigna High Deductible Health Plan
+
 HDHP: [2025 Cigna PPO 500](https://drive.google.com/file/d/1QCjFCIsbE73WnAvQTruangFOnPYsDhlP/view?usp=sharing) | [2025 HDHP](https://drive.google.com/file/d/1UoSJxzk4oCUvDlrtpFSn6XYaON_2neiC/view?usp=sharing)
 
 **GitLab HSA Contributions:**
@@ -133,16 +131,14 @@ HDHP: [2025 Cigna PPO 500](https://drive.google.com/file/d/1QCjFCIsbE73WnAvQTrua
 - Team Member + Spouse/Child/Family Coverage: $125
 
 RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif1oh0e_KnMGNIXdnMw/view)
-{{% /card %}}
 
-{{% card header="**Cigna PPO**" %}}
+#### Cigna PPO
+
 PPO: [PPO](https://drive.google.com/file/d/147BcT7rRqth-m5VsU0zoMDvC6nawxxoi/view?usp=sharing) | [2025 PPO Utah](https://drive.google.com/file/d/17amF3mBc7duZbsjw92eLhBtmsInfhoUM/view?usp=sharing) | [2025](https://drive.google.com/file/d/147BcT7rRqth-m5VsU0zoMDvC6nawxxoi/view?usp=sharing)
 
 RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif1oh0e_KnMGNIXdnMw/view)
 
 *See Important Coverage Notes for details on Utah Network
-{{% /card %}}
-{{% /cardpane %}}
 
 </details>
 
@@ -169,7 +165,7 @@ RX Plan: [2025 Standard 3-Tier](https://drive.google.com/file/d/1mPLR54AnbOelaif
 
 </details>
 
-#### Kaiser Medical Plans
+### Kaiser Medical Plans
 
 Available to team members in Hawaii, California. Each state has its own Kaiser plan options. See coverage details and monthly costs in the [**US Benefits Guide**](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view).
 
@@ -192,7 +188,7 @@ Available to team members in Hawaii, California. Each state has its own Kaiser p
 
 </details>
 
-#### Dental Coverage
+### Dental Coverage
 
 Comprehensive dental care through Cigna offers two coverage levels. See the [**US Benefits Guide**](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view) for plan details and costs.
 
@@ -200,7 +196,7 @@ Comprehensive dental care through Cigna offers two coverage levels. See the [**U
 - [DPPO Base Plan](https://drive.google.com/file/d/1nQ6a8ew4o5Kh7fG4x4wZVJxEvczPLmgV/view)
 - [DPPO 2025 Buy Up](https://drive.google.com/file/d/1wFpHm0mHX1vqbIxun59DjhvNhi3RxRc4/view?usp=sharing)
 
-#### Vision Coverage
+### Vision Coverage
 
 Vision care through Cigna in partnership with EyeMed. See the [**US Benefits Guide**](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view) for plan details and costs.
 
@@ -208,7 +204,7 @@ Vision care through Cigna in partnership with EyeMed. See the [**US Benefits Gui
 - [Vision 2025 Base](https://drive.google.com/file/d/1mK8tCw9p5Nh6fG3x2wZVJxEvczPLmgV/view)
 - [Vision 2025 Buy Up](https://drive.google.com/file/d/13kattV90EQVyJN3ifV5suG4_kLLENvEw/view?usp=sharing)
 
-#### Employee Assistance Program (EAP)
+### Employee Assistance Program (EAP)
 
 Through New York Life Group Benefits, comprehensive support services available at no cost:
 
@@ -519,17 +515,17 @@ You and your dependents must be enrolled in a Cigna Medical Plan. Navia Benefit 
 
 ## Additional Benefits & Resources
 
-{{% cardpane %}}
-{{% card header="**Legal Protection**" %}}
+### Legal Protection
+
 ARAG Legal Insurance with two plan options:
 
 - **UltimateAdvisor:** $18.25/month for [comprehensive legal coverage](https://drive.google.com/file/d/1rYFWTxDG8i8wIxQDuZMfFdFJ7_o9wwBG/view?usp=sharing)
 - **UltimateAdvisor Plus:** $20.90/month with [enhanced services and family support](https://drive.google.com/file/d/1sXbG2plFRX5FQ8kpq299A9pacZ2HQEnf/view?usp=sharing)
 
 Network attorney fees 100% paid for most covered matters
-{{% /card %}}
 
-{{% card header="**Pet Insurance**" %}}
+### Pet Insurance
+
 MetLife Pet Insurance with flexible plans:
 
 - No breed exclusions
@@ -537,11 +533,9 @@ MetLife Pet Insurance with flexible plans:
 - 24/7 telehealth services
 - Coverage for pre-existing conditions when switching providers
 - Please view the [MetLife Pet Insurance Details](https://drive.google.com/file/d/11Q3NeSqNjqXMxSqADgNmKbGFCWTKLasH/view?usp=sharing) and [Enrollment Instructions](https://drive.google.com/file/d/1KDrCVNlTo9Kl8EZ3sp_HhtP2Cz36ZxTg/view?usp=sharing)
-{{% /card %}}
-{{% /cardpane %}}
 
-{{% cardpane %}}
-{{% card header="**Educational Support**" %}}
+### Educational Support
+
 **529 Savings Plans:** Tax-advantaged education savings through [ScholarShare 529](https://www.scholarshare529.com/) - call 800-544-5248 to enroll
 
 - [ScholarShare Flyer Guide](https://drive.google.com/file/d/1D3k31fDxkeks7XigTa_Cn0_itIYoQW1A/view?usp=sharing)
@@ -552,9 +546,9 @@ MetLife Pet Insurance with flexible plans:
 
 - [GitLab SoFi Benefits](https://drive.google.com/file/d/1kKZXeqwY96cHE4QpjrWjONSawwe-rkIf/view?usp=sharing)
 - Exclusive 0.25% rate discount on loan refinancing
-{{% /card %}}
 
-{{% card header="**Team Member Discounts**" %}}
+### Team Member Discounts
+
 **PerkSpot Platform:** Discounts on 10,000+ brands across 25+ categories
 
 - **Access:** [gitlab.perkspot.com](https://gitlab.perkspot.com/) - [Access Code Information](https://docs.google.com/document/d/1gWhxyWgqxdHA8LskuG93FiFXFJhA7TNWwu3MDifjyQ4/edit)
@@ -564,11 +558,9 @@ MetLife Pet Insurance with flexible plans:
 **ADP LifeMart:** Additional discount platform through ADP
 
 - **Access:** Log into [ADP Workforce Now](https://workforcenow.adp.com/) → MYSELF tab → Benefits → Employee Discounts - Life Mart
-{{% /card %}}
-{{% /cardpane %}}
 
-{{% cardpane %}}
-{{% card header="**Commuter Benefits**" %}}
+### Commuter Benefits
+
 Tax-advantaged transportation benefits through [WEX (Discovery Benefits)](https://drive.google.com/file/d/0B4eFM43gu7VPek1Ia0ZqYjhuT25zYjdYTUpiS1NFSXFXc0Vn/view?usp=sharing):
 
 - Up to $325/month for parking
@@ -579,8 +571,6 @@ Tax-advantaged transportation benefits through [WEX (Discovery Benefits)](https:
 **Claims Periods**
 - Active employees: 180 days after plan year
 - Terminated employees: 90 days after termination
-{{% /card %}}
-{{% /cardpane %}}
 
 ## Leave Policy & Accommodations
 
