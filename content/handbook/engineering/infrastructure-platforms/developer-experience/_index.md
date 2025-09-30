@@ -27,7 +27,7 @@ Every project starts with an epic. Follow the [Infrastructure Platforms epic gui
 - Every project should have a DRI assigned. The DRI is responsible for making decisions, maintaining the epic and issues, and providing the weekly epic status update.
 - We aim to have more than one person working on each project to allow for knowledge sharing. On prorjects with a single thread of work, we can knowledge share by working across timezones. Talk to your EM about the best way for the team to collaborate on work.
 
-Follow the steps on https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries#child-epics to enabled the weekly epic status automation used for Grand Reviews. 
+Follow the steps on https://gitlab.com/gitlab-com/gl-infra/epic-issue-summaries#child-epics to enable the weekly epic status automation used for Grand Reviews. 
 
 ### Completing a project
 
