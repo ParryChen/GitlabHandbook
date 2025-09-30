@@ -283,8 +283,7 @@ Short-term and long-term disability insurance provided at no cost, replacing up 
 <details markdown="1">
 <summary>How to apply for Short-Term Disability</summary>
 
-If you're unable to work due to a qualifying disability, contact the Absence Management team at [leaves@gitlab.com](mailto:leaves@gitlab.com) as soon as possible. See [Sick Time reporting procedures in the US](/handbook/people-group/paid-time-off/#sick-time-procedures---usa).
-
+If you're unable to work due to a qualifying disability, contact the Absence Management team at [leaves@gitlab.com](mailto:leaves@gitlab.com) as soon as possible. See [Sick Time reporting procedures](/handbook/people-group/time-off-and-absence/time-off-types/#sick-time)
 **The process:**
 
 1. The Absence Management team will guide you through the application process. This will include:
