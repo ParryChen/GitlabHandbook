@@ -189,7 +189,6 @@ Forms within Goldcast's "form library" are all designed to support UTM parameter
 |City | City| Only update if target is empty|Standard |
 | Country | Country|Only update if target is empty|Standard |
 | State |State |Only update if target is empty|Standard |
-
 |Province|Canadian Province|Don't update if source is empty| Custom |
 |Australian State/Territory|Australian State/Territory|Only update if target is empty| Custom |
 | UTM Campaign |original UTM campaign|Only update if target is empty|Standard |
