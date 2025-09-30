@@ -16,6 +16,7 @@ Can't find what you're looking for? Try the main [People Operations page](/handb
 ## Health & Wellbeing
 
 ### Occupational Healthcare
+
 GitLab provides preventative occupational healthcare through [Mehiläinen](https://www.mehilainen.fi/en) to keep you healthy and supported throughout your career.
 
 <details markdown="1">
@@ -34,6 +35,7 @@ GitLab provides preventative occupational healthcare through [Mehiläinen](https
 ## Financial Security
 
 ### Pension Insurance
+
 GitLab administers pension insurance through [ELO](https://www.elo.fi/en/about-elo#:~:text=We%20are%20Elo%2C%20a%20large,funds%20profitably%2C%20securely%20and%20responsibly.) to secure your financial future. Both you and GitLab contribute to ensure you're building toward retirement from day one.
 
 <details markdown="1">
@@ -52,6 +54,7 @@ Contributions are automatically handled through payroll.
 </details>
 
 ### Group Life & Accident Insurance
+
 Comprehensive life and accident coverage through [IF](https://www.if-insurance.com/large-enterprises/insurance-solutions/employee-benefits/employee-benefits-finland) Insurance.
 
 <details markdown="1">
@@ -64,6 +67,7 @@ Comprehensive life and accident coverage through [IF](https://www.if-insurance.c
 </details>
 
 ### Unemployment Insurance
+
 GitLab handles unemployment insurance contributions for your future financial security.
 
 <details markdown="1">
@@ -80,6 +84,7 @@ GitLab handles unemployment insurance contributions for your future financial se
 ## Family & Life Transitions
 
 ### Annual Holiday Leave
+
 Holiday entitlement grows with your tenure to ensure you have time to recharge.
 
 <details markdown="1">
@@ -98,6 +103,7 @@ Holiday entitlement grows with your tenure to ensure you have time to recharge.
 ### Family Leave - Supporting Life's Biggest Moments
 
 #### New System (Babies due September 4, 2022 or later)
+
 *Visit [Kela's pregnancy](https://www.kela.fi/during-pregnancy) and [families](https://www.kela.fi/families) pages for details.*
 
 <details markdown="1">
@@ -119,6 +125,7 @@ Holiday entitlement grows with your tenure to ensure you have time to recharge.
 </details>
 
 #### Previous System (Babies due before September 4, 2022)
+
 *Visit [Kela's families page](https://www.kela.fi/families) for details.*
 
 <details markdown="1">
@@ -147,6 +154,7 @@ Payment based on annual income. Find rates at [www.kela.fi/web/en](https://www.k
 ## Health Support
 
 ### Sick Leave
+
 9 days of sick leave, runs concurrently with GitLab's global Sick Time policy. Plus Finland's sickness allowance system for extended illness.
 
 <details markdown="1">
@@ -206,6 +214,7 @@ Contact [leaves@gitlab.com](mailto:leaves@gitlab.com) for any of these leave typ
 **Government Benefits:** [Kela](https://www.kela.fi/web/en)
 
 **Additional Resources:**
+
 - [Kela families page](https://www.kela.fi/families) - Family leave details
 - [Kela main page](https://www.kela.fi/main-page) - Sickness allowance claims
 
