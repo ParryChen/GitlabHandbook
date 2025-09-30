@@ -130,7 +130,7 @@ Leave starts 6 weeks before due date. Government provides 2/3 salary during enti
 3. **Coordinate**: Work with manager and People Operations
 
 **Important Information**
-s://handbook.gitlab.com
+
 - May coordinate with [GitLab Parental Leave](/handbook/people-group/time-off-and-absence/) if eligible
 
 </details>
@@ -217,7 +217,7 @@ Multiple support layers including job protection and income replacement through 
 **How to Access**
 
 1. **Report**: Mark "Out Sick" in Workday
-2. **Extended Leave**: For 5+ days, follow [Communicating Illness-Related Leave](/handbook/people-group/paid-time-off/#communicating-illness-related-leave) process
+2. **Extended Leave**: For 5+ days, follow [Communicating Illness-Related Leave](/handbook/people-group/time-off-and-absence/time-off-types/#communicating-illness-related-leave) process
    - **Sick Leaves beyond 25 working days**: Team members to apply [here](https://www.ibmjapankenpo.jp/eng/member/application/rest_b.html)
 
 </details>
