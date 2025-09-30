@@ -117,3 +117,8 @@ The following people are members of the [Performance Enablement group](performan
 The following people are members of the [Test Governance group](test-governance):
 
 {{< team-by-manager-slug manager="ndenisenko" team="Test Governance(.*)">}}
+
+## Additional Resources
+
+- [Dashboards](dashboards) - Central repository for all Developer Experience dashboards
+- [Data Golden Path](data-golden-path) - Guidance on data storage and visualization for teams
