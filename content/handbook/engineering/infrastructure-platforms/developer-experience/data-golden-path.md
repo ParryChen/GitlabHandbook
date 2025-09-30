@@ -176,11 +176,11 @@ Teams should maintain visibility into their data paths and dogfooding opportunit
 
 | Data Type | Current Path | Custom Tool/Process | Reasoning | Product Potential | Migration Target | Timeline |
 |-----------|--------------|---------------------|-----------|-------------------|------------------|----------|
-| CI Pipeline Duration | Bronze | Snowflake dashboards | Legacy, already implemented | High - Could become native CI analytics | Silver → Gold | Q2 FY26 |
-| Test Results Analytics | Silver | Custom ClickHouse pipeline + Grafana | Missing native test concept in product | High - Many customers need test visibility | Gold (Test Analytics feature) | Q3 FY26 |
-| Failure Categories | Silver | Custom triage-ops rules | Advanced automation not in product | High - Could be native issue automation | Gold (Advanced triage) | Q4 FY26 |
-| Caching data | Bronze | Custom BigQuery/Grafana stack (POC) | POC deployment, needs migration | Medium - Could benefit customers with CI optimization | Silver | Q1 FY26 |
-| Predictive tests data | Bronze | Internal events to Snowflake + Snowflake dashboards | Using existing Snowflake infrastructure | High - Predictive testing could be valuable feature | Silver → Gold | Q3 FY26 |
+| CI Pipeline Duration | Bronze | Snowflake dashboards | Legacy, already implemented | High - Could become native CI analytics | Silver → Gold | TBD |
+| Test Results Analytics | Silver | Custom ClickHouse pipeline + Grafana | Missing native test concept in product | High - Many customers need test visibility | Gold (Test Analytics feature) | TBD |
+| Failure Categories | Silver | Custom triage-ops rules | Advanced automation not in product | High - Could be native issue automation | Gold (Advanced triage) | TBD |
+| Caching data | Bronze | Custom BigQuery/Grafana stack (POC) | POC deployment, needs migration | Medium - Could benefit customers with CI optimization | Silver | TBD |
+| Predictive tests data | Bronze | Internal events to Snowflake + Snowflake dashboards | Using existing Snowflake infrastructure | High - Predictive testing could be valuable feature | Silver → Gold | TBD |
 
 #### API
 
