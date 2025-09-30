@@ -41,7 +41,7 @@ Coverage includes identified risk sources:
 | Security Risk Manager | DRI for validating the remediation plan addresses the recommendation |
 | Remediation Coordinator | DRI for ensuring security risks identified meet service level commitments and escalating as necessary |
 
-### Risk Response Authority Matrix
+### Authority Matrix
 
 When security risks are identified, the following management levels must be informed based on risk priority to make decisions about risk response (remediation, acceptance, or other treatment options).
 
@@ -234,9 +234,38 @@ Using your recommendation, work with the appropriate owner group to develop a [S
 | 1 | [Activity] | [Owner] | [Date] | [Status] |
 | 2 | [Activity] | [Owner] | [Date] | [Status] |
 
-#### Risk Acceptance
+### Risk Acceptance
 
-There may be instances where we decide to take or accept the risk rather than avoid, mitigate, transfer it. If risk acceptance is desired, follow the Security Division Risk Acceptance process. ([in-progress](https://gitlab.com/gitlab-com/content-sites/handbook/-/merge_requests/14542/diffs))
+There may be instances where we decide to accept risk rather than avoid, mitigate, or transfer it. If risk acceptance is desired, the remediation owner must provide:
+
+1. **Risk Description**: Clear statement of the risk
+2. **Business Justification**: Why acceptance is necessary
+3. **Compensating Controls**: What mitigations are in place to reduce exposure
+4. **Expected Duration**: How long acceptance is needed (maximum is 24 months based on risk rating)
+5. **Residual Risk**: What risk remains after compensating controls
+
+The risk coordinator validates that acceptance is appropriate based on our risk tolerance and compliance/regulatory obligations. Approvals are required from the department's management team per the [Authority Matrix](/handbook/security/security-observations-risk-management.md#authority-matrix).
+
+Once approved, apply the `risk-acceptance::active` label and the appropriate risk level label. **The issue remains open** as an active risk acceptance that will be tracked and periodically reviewed.
+
+#### Periodic Review Schedule
+
+The risk coordinator performs periodic reviews at these intervals:
+
+| Risk Level | Review Frequency |
+|------------|------------------|
+| Critical | Every 6 months |
+| High | Every 12 months |
+| Medium | Every 18 months |
+| Low | Every 24 months |
+
+For each review, the risk coordinator will:
+1. Evaluate if original risk conditions still exist
+2. Assess whether risk severity has changed
+3. Review changes to threat landscape or business environment
+4. Confirm acceptance justification remains valid
+5. Evaluate if remediation options have become available
+6. Verify compensating controls are still effective
 
 ### Security Acknowledgment
 
