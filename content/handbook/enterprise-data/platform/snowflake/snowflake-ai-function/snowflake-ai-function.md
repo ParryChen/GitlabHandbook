@@ -238,7 +238,7 @@ When you exceed 250 credits in a single day:
 
 1. **AI function access is revoked** *(Currently manual - Data Platform Team. Can be automated in the future)*
 2. **An issue is created in the analytics project** *(Manual - Data Platform Team)*  
-3. **You must contact the Data Platform Team for restoration** *(Manual - End user should respond to the issue)*
+3. **You must contact the Data Platform Team for restoration** *(Manual - Team member should respond to the issue)*
 4. **Access will only be restored after review and approval** *(Manual - Discussion and approval in issue)*
 
 **Note**: Detailed runbook procedures for the Data Platform Team are currently in development and will be maintained by the data platform team.
