@@ -244,9 +244,9 @@ When you exceed 250 credits in a single day:
 **Note**: Detailed runbook procedures for the Data Platform Team are currently in development and will be maintained by the data platform team.
 
 **Current State vs Future Automation:**
+
 - **Current**: All enforcement and restoration steps are manual processes
 - **Future**: Access revocation can be automated, but restoration will remain manual for cost control
-
 
 | Zone | Credits Used | What This Means | 
 |------|--------------|-----------------|
