@@ -13,7 +13,7 @@ At GitLab, we believe team member Benefits should be simple to understand and th
 
 Whether you're planning for the future, starting a family, caring for aging parents, or dealing with unexpected challenges, GitLab's Benefit offerings are designed to support you at every stage of life—with comprehensive coverage and transparent information when you need it most.
 
-**In addition to the benefits below, all team members have access to the [company-wide](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/) benefits.**
+**In addition to the benefits below, all team members have access to the [company-wide](../general-and-entity-benefits/) benefits.**
 
 ## 2025 Plan Year Information
 
@@ -23,8 +23,8 @@ Whether you're planning for the future, starting a family, caring for aging pare
 - **High-Level Information:** [Benefits At A Glance](https://drive.google.com/file/d/1-1Y15FG5oiksax_871eIX-bJBeDxIF_k/view)
 - **Complete plan details:** [2025 US Benefits Guide](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view)
 - **Watch our information:** [2025 Benefits Video](https://www.brainshark.com/1/player/willis?pi=zHgzXkIHdzaInCz0&r3f1=&fb=0)
-- **Company-Wide Benefits:** Don't forget the additional [benefits available company-wide](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/)
-- **Mental Health Resources:** GitLab offers Mental Wellness Services through [Modern Health](https://handbook.gitlab.com/handbook/total-rewards/benefits/modern-health/). Cigna and Kaiser members also have access to their network of [Mental Health Programs and Resources](https://drive.google.com/file/d/1LT_LG1Px3xrGMBP0-iMPXaFyQvopfSiL/view?usp=sharing)
+- **Company-Wide Benefits:** Don't forget the additional [benefits available company-wide](../general-and-entity-benefits/)
+- **Mental Health Resources:** GitLab offers Mental Wellness Services through [Modern Health](../modern-health/). Cigna and Kaiser members also have access to their network of [Mental Health Programs and Resources](https://drive.google.com/file/d/1LT_LG1Px3xrGMBP0-iMPXaFyQvopfSiL/view?usp=sharing)
 - **Transparency in Coverage:** [Machine readable files](https://www.cigna.com/legal/compliance/machine-readable-files) available in response to federal Transparency in Coverage Rule
 - **Legal notices:** [2025 Annual Rights Notices](https://drive.google.com/file/d/1t17_KcSPt4l09YQL3Iiy544yxXf5z8Bx/view?usp=sharing)
 
@@ -48,9 +48,9 @@ Whether you're planning for the future, starting a family, caring for aging pare
 
 You have **30 days from your start date** to sign up for benefits through PlanSource (our benefits system).
 
-> **Important:** If you don't choose a plan within 30 days, you'll automatically get the [**Medical Waiver Allowance**](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/#medical-waiver-allowance) and won't have other optional coverage.
+> **Important:** If you don't choose a plan within 30 days, you'll automatically get the [**Medical Waiver Allowance**](#medical-waiver-allowance) and won't have other optional coverage.
 
-For help understanding how benefits work, check out the [PlanSource Video Library](https://videolibrary.plansource.com/). You can also find payroll deduction details on our [Accounting and Reporting page](https://handbook.gitlab.com/handbook/finance/accounting/).
+For help understanding how benefits work, check out the [PlanSource Video Library](https://videolibrary.plansource.com/). You can also find payroll deduction details on our [Accounting and Reporting page](../../../finance/accounting/).
 
 ### Who Can Get Benefits?
 
@@ -285,7 +285,7 @@ Short-term and long-term disability insurance provided at no cost, replacing up 
 <details markdown="1">
 <summary>How to apply for Short-Term Disability</summary>
 
-If you're unable to work due to a qualifying disability, contact the Absence Management team at [leaves@gitlab.com](mailto:leaves@gitlab.com) as soon as possible. See [Sick Time reporting procedures in the US](https://handbook.gitlab.com/handbook/people-group/paid-time-off/#sick-time-procedures---usa).
+If you're unable to work due to a qualifying disability, contact the Absence Management team at [leaves@gitlab.com](mailto:leaves@gitlab.com) as soon as possible. See [Sick Time reporting procedures in the US](../../../people-group/paid-time-off/#sick-time-procedures---usa).
 
 **The process:**
 
@@ -409,6 +409,7 @@ GitLab contributes to your HSA each month: $100 for individual coverage and $125
 Your HSA lets you set aside pre-tax money for qualified medical expenses, reducing your overall healthcare costs.
 
 **Key benefits:**
+
 - **Tax advantages:** Contributions reduce taxable income, earnings grow tax-free, and withdrawals for medical expenses are tax-free
 - **Flexible timing:** Money rolls over annually and never expires—it's yours forever
 - **Investment options:** Once your balance reaches the minimum, you can invest in mutual funds, stocks, and bonds
@@ -433,6 +434,7 @@ Your HSA lets you set aside pre-tax money for qualified medical expenses, reduci
 You can adjust your HSA contributions anytime throughout the year. Changes take effect on the 1st of the following month. Use the Qualifying Life Event Process and select "Mid-Year HSA Contribution."
 
 **Front-loading contributions:** Contact WEX directly to front-load your portion of HSA contributions. Remember to:
+
 - Include GitLab's contribution in your calculation
 - Update your payroll deductions in PlanSource accordingly
 - Track your own maximum contribution limits (GitLab can't monitor contributions made outside payroll)
@@ -464,10 +466,12 @@ FSAs let you pay for healthcare and dependent care expenses with pre-tax dollars
 Rollover funds from prior year won't be available until 5-15 business days after March 31 of the current tax year (no later than April 22).
 
 **Contribution and Rollover Limits:**
+
 - **2024:** $3,200 max contribution, $640 max rollover
 - **2025:** $3,300 max contribution, $660 max rollover
 
 **Important Notes:**
+
 - Minimum $5 required for rollover; amounts $5 or less are forfeited
 - You can use rollover funds the following year, even if you don't enroll in FSA again
 
@@ -477,6 +481,7 @@ Rollover funds from prior year won't be available until 5-15 business days after
 <summary>Flexible Spending Accounts and Leaving GitLab</summary>
 
 **Medical FSA:** Your account terminates on your last day unless you continue through COBRA. You can use your full FSA balance up to and including your last day.
+
 - **COBRA option:** Available if you've contributed more than you've spent
 - **COBRA payments:** Continue monthly contributions on post-tax basis
 - **Claims deadline:** Submit all claims within 90 days of termination
@@ -511,6 +516,7 @@ GitLab offers a Travel HRA benefit to reimburse transportation and lodging expen
 You and your dependents must be enrolled in a Cigna Medical Plan. Navia Benefit Solutions administers this benefit.
 
 **Reimbursement Amounts**
+
 - **Pre-tax account:** Up to $2,100 for eligible travel expenses
 - **Post-tax account:** $900 for expenses exceeding the pre-tax limit
 
@@ -581,16 +587,17 @@ Tax-advantaged transportation benefits through [WEX (Discovery Benefits)](https:
 - **Mid-year Changes:** Available through Qualifying Life Event process
 
 **Claims Periods**
+
 - Active employees: 180 days after plan year
 - Terminated employees: 90 days after termination
 
 ## Leave Policy & Accommodations
 
-**All Leave Types:** Find complete information on US leave policies (including FMLA, CFRA, and state-specific leaves) on our [Leave of Absence - US handbook page](https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/).
+**All Leave Types:** Find complete information on US leave policies (including FMLA, CFRA, and state-specific leaves) on our [Leave of Absence - US handbook page](../../../people-policies/leave-of-absence/us/).
 
-**Parental Leave:** See our [Parental Leave information](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) for policy details and application instructions.
+**Parental Leave:** See our [Parental Leave information](../general-and-entity-benefits/#parental-leave) for policy details and application instructions.
 
-**Pregnancy Accommodations:** You may need [reasonable accommodations](https://handbook.gitlab.com/handbook/people-policies/inc-usa/#reasonable-accommodation) during pregnancy. For details on GitLab's [Pregnancy Accommodation](https://handbook.gitlab.com/handbook/people-policies/inc-usa/#pregnancy-accommodation) policy, refer to our [Individuals with Disabilities policy](https://handbook.gitlab.com/handbook/people-policies/inc-usa/#individuals-with-disabilities-policy).
+**Pregnancy Accommodations:** You may need [reasonable accommodations](../../../people-policies/inc-usa/#reasonable-accommodation) during pregnancy. For details on GitLab's [Pregnancy Accommodation](../../../people-policies/inc-usa/#pregnancy-accommodation) policy, refer to our [Individuals with Disabilities policy](../../../people-policies/inc-usa/#individuals-with-disabilities-policy).
 
 The [U.S. Fair Labor Standards Act (FLSA)](https://www.dol.gov/general/topic/workhours/vacation_leave) does not require payment for time not worked, such as vacations, sick leave or federal or other holidays.
 
@@ -629,6 +636,7 @@ If you leave GitLab, you may be eligible to continue medical, dental, and vision
 GitLab's medical plans are [CREDITABLE](https://drive.google.com/file/d/1t17_KcSPt4l09YQL3Iiy544yxXf5z8Bx/view?usp=sharing) (page 9) for Medicare Part D purposes.
 
 **Medicare Resources**
+
 - Visit [www.medicare.gov](https://www.medicare.gov/)
 - Call State Health Insurance Assistance Program (see ["Medicare & You" handbook](https://www.medicare.gov/medicare-and-you))
 - Call 1-800-MEDICARE (1-800-633-4227) or TTY 1-877-486-2048
