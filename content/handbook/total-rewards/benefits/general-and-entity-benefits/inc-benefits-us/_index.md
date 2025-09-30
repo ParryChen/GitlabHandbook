@@ -647,4 +647,3 @@ Access your 1095-C tax documents through PlanSource by logging in through Workda
 ---
 
 *GitLab retains the right to replace the provider or policy at any time and is not required to offer this benefit to those that may be ineligible. Any benefits provided under the plan do not impact the Team Member's or GitLab's rights to end the employment relationship.*
-
