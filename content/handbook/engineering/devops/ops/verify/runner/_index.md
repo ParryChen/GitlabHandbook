@@ -16,27 +16,27 @@ Our mission is to enable organizations to efficiently run GitLab CI/CD jobs on a
 Verify:Runner is made up of two teams:
 
 - [CI Functions Platform](/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/_index.md)
-- [Runner Core](/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/_index.md)
+- [Runner Core](/handbook/engineering/devops/ops/verify/runner/runner-core/_index.md)
 
 ### CI Functions Platform
 
-{{< team-by-manager-slug manager="nicole-williams" team="(Functions|Principal)" >}}
+{{< team-by-manager-slug manager="nicole-williams" team="Functions" >}}
 
 ### Runner Core
 
-{{< team-by-manager-slug manager="adebayo_a" team="Runner" >}}
+{{< team-by-manager-slug manager="adebayo_a" >}}
 
 ### Runner Leadership
 
-{{< team-by-manager-slug manager="nicole-williams" team="(Principal|Runner)" >}}
-
-#### Stable Counterparts
-
-For a more comprehensive list of counterparts, look at the [runner product categtories](/handbook/product/categories/#runner-group)
+{{< team-by-manager-slug manager="nicole-williams" role="(Principal|Manager)" >}}
 
 ## How To Contact Us
 
 Slack: [`#g_runner`](https://gitlab.slack.com/archives/CBQ76ND6W)
+
+## Stable Counterparts
+
+For a comprehensive list of counterparts, look at the [runner product categtories](/handbook/product/categories/#runner-group).
 
 ## Projects we maintain
 
