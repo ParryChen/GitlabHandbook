@@ -74,6 +74,7 @@ Review eligible products on the [National Labor Council website](https://cnt-nar
 ## Work & Life Support
 
 ### Mileage Reimbursement
+
 Business travel reimbursement at government rates.
 
 <details markdown="1">
@@ -81,9 +82,11 @@ Business travel reimbursement at government rates.
 
 - Current rates: [Belgian Government Portal](https://bosa.belgium.be/nl/news/het-staatsblad-kilometervergoeding-7)
 - Follows GitLab's [mileage & mileage rates policies](/handbook/finance/expenses/#how-mileage-rates-are-based)
+
 </details>
 
 ### First Aid Kit
+
 Required for home office compliance with Belgian Work Regulations.
 
 <details markdown="1">
@@ -93,6 +96,7 @@ Required for home office compliance with Belgian Work Regulations.
 
 1. Purchase approved kit ([This kit from Amazon](https://www.amazon.be/-/en/Medical-Outdoor-Survival-Emergency-Workplace/dp/B07R3RMFC4/ref%3Dsr_1_11?crid%3DBRSTI7BC72FQ%26keywords%3Dfirst%252Baid%252Bkit%252Bfor%252Bhome%252Boffice%26qid%3D1686872754%26sprefix%3Dfirst%252Baid%252Bkit%252Bfor%252Bhome%252Boffic%252Caps%252C198%26sr%3D8-11%26th%3D1&sa=D&source=docs&ust=1689883665744344&usg=AOvVaw3000OeBSFQU0GMfKNhd7KA) or similar)
 2. Expense through Navan with handbook link: /handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/#first-aid-kit
+
 </details>
 
 ---
@@ -117,6 +121,7 @@ Pursuant to Article 13 of the law on paid public holidays, employers are obliged
 | Thursday, December 25th | Christmas | |
 
 ### Sick Leave
+
 30 days full salary continuation, runs concurrently with GitLab's global Sick Time policy.
 
 <details markdown="1">
@@ -126,6 +131,7 @@ Pursuant to Article 13 of the law on paid public holidays, employers are obliged
 - Runs concurrently with GitLab's global Sick Time policy
 - Designate as "Out Sick" in Workday
 - Consecutive illnesses within 14 days count as one period unless medical certificate proves new illness
+
 </details>
 
 ### Parental Leave
@@ -139,6 +145,7 @@ Pursuant to Article 13 of the law on paid public holidays, employers are obliged
 - For team members with 6+ months tenure: 100% salary for up to 16 weeks
 - Runs concurrently with [GitLab Parental Leave](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 - Request via Workday 3 months before start date
+
 </details>
 
 <details markdown="1">
@@ -151,9 +158,11 @@ Pursuant to Article 13 of the law on paid public holidays, employers are obliged
 - 100% salary for up to 16 weeks (minus statutory entitlements)
 - Runs concurrently with [GitLab's 16-week Parental Leave policy](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave)
 - GitLab tops up mutual insurance fund payments to 100% salary
+
 </details>
 
 ### Vacation Leave
+
 20 statutory vacation days annually, runs concurrently with GitLab PTO.
 
 <details markdown="1">
@@ -162,9 +171,11 @@ Pursuant to Article 13 of the law on paid public holidays, employers are obliged
 - 20 statutory days, front-loaded annually for full-time team members and does not carry over to the next calendar year
 - Vacation certificate provided for job transitions
 - Runs concurrently with GitLab PTO
+
 </details>
 
 ### Circumstantial Leave (Klein Verlet)
+
 Paid leave for personal matters per [klein verlet](https://werk.belgie.be/nl/themas/arbeidsovereenkomsten/schorsing-van-de-arbeidsovereenkomst/oorzaken-van-schorsing-hoofde-12) regulations.
 
 <details markdown="1">
@@ -175,6 +186,7 @@ Paid leave for personal matters per [klein verlet](https://werk.belgie.be/nl/the
 1. Navigate to "Request Absence" in Workday
 2. Select "Belgium Circumstantial" under Leaves
 3. Choose appropriate reason and submit
+
 </details>
 
 ---
@@ -192,13 +204,14 @@ Belgian employees receive state benefits including sickness, medical, disability
 
 - No additional pension benefits planned due to comprehensive government coverage
 - Ongoing review of life insurance options based on budgetary availability
+
 </details>
 
 ---
 
 ## Important Notes
 
-GitLab maintains a global [flexible paid time off policy](/handbook/people-group/paid-time-off/#paid-time-off) applicable worldwide. Local statutory requirements ensure compliance while maintaining our comprehensive global approach.
+GitLab maintains a global [flexible paid time off policy](/handbook/people-group/time-off-and-absence/) applicable worldwide. Local statutory requirements ensure compliance while maintaining our comprehensive global approach.
 
 People Operations consults with Vistra to ensure statutory compliance.
 
