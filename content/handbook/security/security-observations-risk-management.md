@@ -1,5 +1,5 @@
 ---
-title: Security Observations & Exceptions Manangement Procedure
+title: Security Observations & Exceptions Management Procedure
 ---
 
 ## Purpose
