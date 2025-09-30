@@ -35,9 +35,11 @@ After the planned work is completed, follow the [Infrastructure Platforms guide 
 
 ## DevEx Grand Reviews
 
-Every Thursday, the DevEx Senior EM, and one of the DevEx EMs, or their delegates record a DevEx Grand Review to walk through all in-progress projects. [Top level epics](https://gitlab.com/groups/gitlab-org/quality/-/epics/113) are using to identify these projects. 
+Every Thursday, the DevEx Senior EM, and one of the DevEx EMs, or their delegates, record a DevEx Grand Review to walk through the projects that are in progress. The goal is to improve project visibility across the section. [Top level epics](https://gitlab.com/groups/gitlab-org/quality/-/epics/113) are used to identify these projects. 
 
-Before Thursday 17:00UTC the DevEx EMs use the epic status updates to [draft updates for the Friday Platforms Grand Review - internal link](https://docs.google.com/document/d/1gnoXNSpMXPfDqOyKRfIUHfNHUmSu88x8vjIeDOv73dE/edit?usp=sharing). The DevEx updates are finalized on [the internal issue before the Friday Grand Review](https://gitlab.com/groups/gitlab-com/-/epics/2115) recording. 
+Before Thursday 17:00UTC, DevEx EMs use the epic status updates to [draft updates for the Friday Platforms Grand Review - internal link](https://docs.google.com/document/d/1gnoXNSpMXPfDqOyKRfIUHfNHUmSu88x8vjIeDOv73dE/edit?usp=sharing). The DevEx updates are finalized on [the internal issue before the Friday Grand Review](https://gitlab.com/groups/gitlab-com/-/epics/2115) recording. 
+
+See the [Platforms Grand Review handbook section](/handbook/engineering/infrastructure/platforms/project-management/#projects-are-reviewed-weekly-in-the-grand-review) for more details about the department approach
 
 ## Developer Experience Demos
 
