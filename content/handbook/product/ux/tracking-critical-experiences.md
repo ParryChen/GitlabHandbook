@@ -79,7 +79,7 @@ Owner: UX, Support: Product
 
 #### Proposed Process
 
-Brainstorm Candidate Experience in two categories: 
+Brainstorm possible critical experience candidates, and assign them into one of two categories: 
 
 - User Journeys: Experiences in which users follow a relatively predictable sequence of steps to achieve a goal, and failure at any step prevents goal achievement
   - Key product capabilities: Experiences where users derive value through feature adoption, and the success is about accessing and utilizing capabilities effectively.
