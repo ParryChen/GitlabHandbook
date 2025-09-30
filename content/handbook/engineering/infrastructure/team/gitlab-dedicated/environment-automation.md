@@ -47,6 +47,7 @@ The team also has a set of regular synchronous calls:
 1. [Dedicated Group Demo](/handbook/engineering/infrastructure/team/gitlab-dedicated/#meetings-and-scheduled-calls)
 
 ### Quarterly Planning Process {#quarterly-planning-process}
+
 <details>
 <summary>Quarterly Planning Process</summary>
 
