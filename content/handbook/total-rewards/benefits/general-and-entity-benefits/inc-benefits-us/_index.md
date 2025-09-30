@@ -3,8 +3,6 @@ title: "GitLab Inc (US) Benefits"
 description: "GitLab Inc (US) benefits specific to US based team members."
 ---
 
-# GitLab Inc. US Benefits Guide
-
 ## We've Got You Covered
 
 **Clear benefits, real support**
@@ -13,18 +11,18 @@ At GitLab, we believe team member Benefits should be simple to understand and th
 
 Whether you're planning for the future, starting a family, caring for aging parents, or dealing with unexpected challenges, GitLab's Benefit offerings are designed to support you at every stage of life—with comprehensive coverage and transparent information when you need it most.
 
-**In addition to the benefits below, all team members have access to the [company-wide](../general-and-entity-benefits/) benefits.**
+**In addition to the benefits below, all team members have access to the [company-wide](/handbook/total-rewards/benefits/general-and-entity-benefits/) benefits.**
 
 ## 2025 Plan Year Information
 
 ### Quick Start Resources
 
-- Need help selecting a plan? Use the [Flimp PlanSelect tool](https://myplanselect.com/navigation/Gitlab/2025) to find the plan that best fits you and your family's needs
+- **Need help selecting a plan?** Use the [Flimp PlanSelect tool](https://myplanselect.com/navigation/Gitlab/2025) to find the plan that best fits you and your family's needs
 - **High-Level Information:** [Benefits At A Glance](https://drive.google.com/file/d/1-1Y15FG5oiksax_871eIX-bJBeDxIF_k/view)
 - **Complete plan details:** [2025 US Benefits Guide](https://drive.google.com/file/d/15L8LMWI1CoUUoU3DcimxU3edITKs8QrV/view)
 - **Watch our information:** [2025 Benefits Video](https://www.brainshark.com/1/player/willis?pi=zHgzXkIHdzaInCz0&r3f1=&fb=0)
-- **Company-Wide Benefits:** Don't forget the additional [benefits available company-wide](../general-and-entity-benefits/)
-- **Mental Health Resources:** GitLab offers Mental Wellness Services through [Modern Health](../modern-health/). Cigna and Kaiser members also have access to their network of [Mental Health Programs and Resources](https://drive.google.com/file/d/1LT_LG1Px3xrGMBP0-iMPXaFyQvopfSiL/view?usp=sharing)
+- **Company-Wide Benefits:** Don't forget the additional [benefits available company-wide](/handbook/total-rewards/benefits/general-and-entity-benefits/)
+- **Mental Health Resources:** GitLab offers Mental Wellness Services through [Modern Health](/handbook/total-rewards/benefits/modern-health/). Cigna and Kaiser members also have access to their network of [Mental Health Programs and Resources](https://drive.google.com/file/d/1LT_LG1Px3xrGMBP0-iMPXaFyQvopfSiL/view?usp=sharing)
 - **Transparency in Coverage:** [Machine readable files](https://www.cigna.com/legal/compliance/machine-readable-files) available in response to federal Transparency in Coverage Rule
 - **Legal notices:** [2025 Annual Rights Notices](https://drive.google.com/file/d/1t17_KcSPt4l09YQL3Iiy544yxXf5z8Bx/view?usp=sharing)
 
@@ -48,9 +46,9 @@ Whether you're planning for the future, starting a family, caring for aging pare
 
 You have **30 days from your start date** to sign up for benefits through PlanSource (our benefits system).
 
-> **Important:** If you don't choose a plan within 30 days, you'll automatically get the [**Medical Waiver Allowance**](#medical-waiver-allowance) and won't have other optional coverage.
+> **Important:** If you don't choose a plan within 30 days, you'll automatically get the [**Medical Waiver Allowance**](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/#medical-waiver-allowance) and won't have other optional coverage.
 
-For help understanding how benefits work, check out the [PlanSource Video Library](https://videolibrary.plansource.com/). You can also find payroll deduction details on our [Accounting and Reporting page](../../../finance/accounting/).
+For help understanding how benefits work, check out the [PlanSource Video Library](https://videolibrary.plansource.com/). You can also find payroll deduction details on our [Accounting and Reporting page](/handbook/finance/accounting/).
 
 ### Who Can Get Benefits?
 
@@ -285,7 +283,7 @@ Short-term and long-term disability insurance provided at no cost, replacing up 
 <details markdown="1">
 <summary>How to apply for Short-Term Disability</summary>
 
-If you're unable to work due to a qualifying disability, contact the Absence Management team at [leaves@gitlab.com](mailto:leaves@gitlab.com) as soon as possible. See [Sick Time reporting procedures in the US](../../../people-group/paid-time-off/#sick-time-procedures---usa).
+If you're unable to work due to a qualifying disability, contact the Absence Management team at [leaves@gitlab.com](mailto:leaves@gitlab.com) as soon as possible. See [Sick Time reporting procedures in the US](/handbook/people-group/paid-time-off/#sick-time-procedures---usa).
 
 **The process:**
 
@@ -487,6 +485,7 @@ Rollover funds from prior year won't be available until 5-15 business days after
 - **Claims deadline:** Submit all claims within 90 days of termination
 
 **Dependent Care FSA:** Cannot be continued through COBRA. Use funds for expenses through your last day only.
+
 - **Claims deadline:** Submit all claims within 90 days of termination
 
 **Questions?** Contact WEX (Discovery) at 866.451.3399 or customerservice@discoverybenefits.com
@@ -593,11 +592,11 @@ Tax-advantaged transportation benefits through [WEX (Discovery Benefits)](https:
 
 ## Leave Policy & Accommodations
 
-**All Leave Types:** Find complete information on US leave policies (including FMLA, CFRA, and state-specific leaves) on our [Leave of Absence - US handbook page](../../../people-policies/leave-of-absence/us/).
+**All Leave Types:** Find complete information on US leave policies (including FMLA, CFRA, and state-specific leaves) on our [Leave of Absence - US handbook page](/handbook/people-policies/leave-of-absence/us/).
 
-**Parental Leave:** See our [Parental Leave information](../general-and-entity-benefits/#parental-leave) for policy details and application instructions.
+**Parental Leave:** See our [Parental Leave information](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave) for policy details and application instructions.
 
-**Pregnancy Accommodations:** You may need [reasonable accommodations](../../../people-policies/inc-usa/#reasonable-accommodation) during pregnancy. For details on GitLab's [Pregnancy Accommodation](../../../people-policies/inc-usa/#pregnancy-accommodation) policy, refer to our [Individuals with Disabilities policy](../../../people-policies/inc-usa/#individuals-with-disabilities-policy).
+**Pregnancy Accommodations:** You may need [reasonable accommodations](/handbook/people-policies/inc-usa/#reasonable-accommodation) during pregnancy. For details on GitLab's [Pregnancy Accommodation](/handbook/people-policies/inc-usa/#pregnancy-accommodation) policy, refer to our [Individuals with Disabilities policy](/handbook/people-policies/inc-usa/#individuals-with-disabilities-policy).
 
 The [U.S. Fair Labor Standards Act (FLSA)](https://www.dol.gov/general/topic/workhours/vacation_leave) does not require payment for time not worked, such as vacations, sick leave or federal or other holidays.
 
