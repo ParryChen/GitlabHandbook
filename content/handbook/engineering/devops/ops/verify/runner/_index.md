@@ -18,6 +18,18 @@ Verify:Runner is made up of two teams:
 - [CI Functions Platform](/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/_index.md)
 - [Runner Core](/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/_index.md)
 
+### CI Functions Platform
+
+{{< team-by-manager-slug manager="nicolewilliams" team="(CI Functions Platform|Principal)" >}}
+
+### Runner Core
+
+{{< team-by-manager-slug manager="adebayo_a" team="Runner Core" >}}
+
+### Runner Leadership
+
+{{< team-by-manager-role role="Senior(.+)Manager(.+)(Runner)" team="(Principal|Runner)">}}
+
 #### Stable Counterparts
 
 For a more comprehensive list of counterparts, look at the [runner product categtories](/handbook/product/categories/#runner-group)
