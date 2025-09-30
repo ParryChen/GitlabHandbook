@@ -3,12 +3,6 @@ title: "Data Golden Path"
 description: "Guidance on data storage and visualization for Developer Experience teams"
 ---
 
-# Data Golden Path
-
-This section provides guidance on data storage and visualization to help our teams make rapid decisions and avoid building duplicate solutions.
-
-## Why This Matters
-
 When we build custom tooling because a product feature is missing, we also create custom data. This custom data needs to go somewhere so we can monitor and alert on it. By turning our custom tools into product features (when applicable), the data becomes part of the product too - helping customers while reducing our maintenance work.
 
 ## Our Data Paths: Gold, Silver, Bronze
@@ -17,26 +11,27 @@ We use a medal system to guide teams toward the best approach based on their nee
 
 ### 🥇 Golden Path (Target State)
 
-**Data Storage:** Your data is already part of a GitLab product feature  
+**Data Storage:** Your data is already part of a GitLab product feature
 **Visualizations:** In-product dashboards
 
 This is our target state. When data is part of the product, it's automatically available for dashboards and benefits both internal teams and customers.
 
 **Current blockers for Golden Path:**
-- **Data storage:** Most custom data cannot yet be stored in the product (depends on [Data Insights Platform](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/data_insights_platform/) - no production estimate yet in [roadmap](https://handbook.gitlab.com/handbook/engineering/architecture/design-documents/data_insights_platform/#rollout-roadmap))
+
+- **Data storage:** Most custom data cannot yet be stored in the product (depends on [Data Insights Platform](/handbook/engineering/architecture/design-documents/data_insights_platform/) - no production estimate yet in [roadmap](/handbook/engineering/architecture/design-documents/data_insights_platform/#rollout-roadmap))
 - **Custom dashboards:** Not yet available for product data (depends on Data Exploration feature in [Dashboard Foundations epic](https://gitlab.com/groups/gitlab-org/-/epics/18072) - planned for **FY26 Q4**)
 - **Alerting:** Real-time alerting on product data not yet planned (though feature teams are open to the idea)
 
 ### 🥈 Silver Path (Good Alternative)
 
-**Data Storage:** Custom data in ClickHouse  
+**Data Storage:** Custom data in ClickHouse
 **Visualizations:** Grafana dashboards
 
 Use this for custom data that isn't part of the product yet, or operational monitoring that needs real-time updates.
 
 ### 🥉 Bronze Path (Legacy/Special Cases Only)
 
-**Data Storage:** Snowflake  
+**Data Storage:** Snowflake
 **Visualizations:** Snowflake dashboards
 
 Use this only for existing data already in Snowflake where migration isn't cost-effective, or when you need specific Snowflake features.
@@ -44,17 +39,20 @@ Use this only for existing data already in Snowflake where migration isn't cost-
 ## When to Use Each Path
 
 **Choose Gold when:**
+
 - Your data could benefit GitLab customers
 - You're building something that should be a product feature
 - You want zero maintenance overhead
 
 **Choose Silver when:**
+
 - You need real-time monitoring and alerting (when migrating from Bronze)
 - Your data is custom/operational and not suitable for product features (yet)
 - You need self-service data pipeline setup
 - You're prototyping before building a product feature
 
 **Choose Bronze when:**
+
 - Your data already exists in Snowflake
 - You're doing one-off analysis that doesn't need real-time updates
 - You don't need alerting capabilities
@@ -70,9 +68,9 @@ flowchart TD
     D -->|No| F{Data already<br/>in Snowflake?}
     F -->|Yes| G[🥉 Bronze Path<br/>Snowflake dashboards]
     F -->|No| H[🥈 Silver Path<br/>ClickHouse + Grafana]
-    
+
     style C fill:#ffd700
-    style E fill:#c0c0c0  
+    style E fill:#c0c0c0
     style G fill:#cd7f32
     style H fill:#c0c0c0
 ```
@@ -80,6 +78,7 @@ flowchart TD
 ## Example: Backend Test Data
 
 **Bronze Path (Past Implementation):**
+
 ```mermaid
 flowchart LR
     A[JSON Reports] --> B[GCS Bucket]
@@ -87,7 +86,7 @@ flowchart LR
     C --> D[Python Script]
     D --> E[Snowflake Schema]
     E --> F[Snowflake Dashboard]
-    
+
     style A fill:#ffcccb
     style B fill:#ffcccb
     style C fill:#ffcccb
@@ -97,12 +96,13 @@ flowchart LR
 ```
 
 **Silver Path (Current Implementation):**
+
 ```mermaid
 flowchart LR
     A[JSON Reports] --> B[ClickHouse]
     B --> C[Grafana Dashboard]
     C --> D[Slack/Issue Alerts]
-    
+
     style A fill:#ffcccb
     style B fill:#ffcccb
     style C fill:#ffcccb
@@ -110,20 +110,21 @@ flowchart LR
 ```
 
 **Golden Path (Target Implementation):**
+
 ```mermaid
 flowchart LR
     A[GitLab Artifact Reports] --> B[Product Data Store]
     B --> C[In-Product Dashboard]
     C --> D[In-Product Alerts]
-    
+
     style A fill:#ccffcc
     style B fill:#ccffcc
     style C fill:#ccffcc
     style D fill:#ccffcc
 ```
 
-**Legend:**  
-🔴 Custom tooling/infra  
+**Legend:**
+🔴 Custom tooling/infra
 🟢 No custom tooling/infra
 
 This shows how the Golden path eliminates maintenance work for us while creating customer value.
@@ -131,6 +132,7 @@ This shows how the Golden path eliminates maintenance work for us while creating
 ## Migration Paths
 
 ### Bronze → Silver
+
 1. **Export existing Snowflake queries** to understand data structure
 2. **Set up ClickHouse data pipeline** from your data source
 3. **Recreate visualizations in Grafana** using ClickHouse data
@@ -140,6 +142,7 @@ This shows how the Golden path eliminates maintenance work for us while creating
 *Note: You can also migrate directly from Bronze to Gold if the data already exists in the GitLab database and can be exposed through product features.*
 
 ### Silver → Gold (Dogfooding)
+
 1. **Evaluate dogfooding opportunity** - can this data become a valuable addition for customers?
 2. **Choose your approach:**
    - **Existing feature with full functionality:** Start dogfooding it immediately
@@ -153,9 +156,11 @@ This shows how the Golden path eliminates maintenance work for us while creating
 ## Continuous Auditing & Migration Planning
 
 ### Quarterly Reviews
+
 Every team should regularly audit their data paths and identify migration opportunities, following the principle that **custom solutions often represent missing product features**:
 
 **Review Questions:**
+
 1. What data are we using that could become a customer feature?
 2. Which custom tools have we built that could benefit other GitLab users?
 3. Which Bronze path solutions can be migrated or sunset?
@@ -164,6 +169,7 @@ Every team should regularly audit their data paths and identify migration opport
 6. Could our internal workflows become features that help customers solve similar problems?
 
 ### Team Data Inventory Templates
+
 Teams should maintain visibility into their data paths and dogfooding opportunities. **Document not just what you're building, but why it hasn't become a product feature yet.**
 
 #### Development Analytics
