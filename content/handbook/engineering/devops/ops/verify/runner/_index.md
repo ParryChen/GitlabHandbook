@@ -20,7 +20,7 @@ Verify:Runner is made up of two teams:
 
 ### CI Functions Platform
 
-{{< team-by-manager-slug manager="nicole-williams" team="Functions" >}}
+{{< team-by-manager-slug manager="nicole-williams" team="(Principal|Functions)" >}}
 
 ### Runner Core
 
@@ -28,7 +28,7 @@ Verify:Runner is made up of two teams:
 
 ### Runner Leadership
 
-{{< team-by-manager-slug manager="nicole-williams" role="(Principal|Manager)" >}}
+{{< team-by-manager-slug manager="nicole-williams" team="(Principal|Runner)" >}}
 
 ## How To Contact Us
 
