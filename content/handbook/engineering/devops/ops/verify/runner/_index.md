@@ -20,15 +20,15 @@ Verify:Runner is made up of two teams:
 
 ### CI Functions Platform
 
-{{< team-by-manager-slug manager="nicolewilliams" team="(CI Functions Platform|Principal)" >}}
+{{< team-by-manager-slug manager="nicole-williams" team="(Functions|Principal)" >}}
 
 ### Runner Core
 
-{{< team-by-manager-slug manager="adebayo_a" team="Runner Core" >}}
+{{< team-by-manager-slug manager="adebayo_a" team="Runner" >}}
 
 ### Runner Leadership
 
-{{< team-by-manager-role role="Senior(.+)Manager(.+)(Runner)" team="(Principal|Runner)">}}
+{{< team-by-manager-slug manager="nicole-williams" team="(Principal|Runner)" >}}
 
 #### Stable Counterparts
 
