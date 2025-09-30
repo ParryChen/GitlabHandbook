@@ -109,6 +109,7 @@ For more information regarding confidentiality levels and compliancy, please vis
 [Claude](https://handbook.gitlab.com/handbook/tools-and-tips/ai/claude/) is the GitLab-approved AI tool utilized across the company. The Regional Marketing team has integrated Claude into daily workflows across several key areas, saving significant time (11.5 to 25.5 hours on the list below) and improving overall work quality. Claude even assisted in tweaking and organizing the details below! 
 
 ### Event Planning & Logistics
+
 - **Venue Research**: Search and compare event venues by feeding in all event specs and having Claude research locations ([example](https://claude.ai/share/c7263ab2-1b2d-4645-a44c-d8bf006a4e17))
   - TIME SAVINGS: 1-2 hours
 - **Event Timing Optimization**: Ask Claude for the best date/time for in-person events while avoiding holidays, regional large conferences, and high traffic times. Also used to find the best times to host virtual webinars, yielding maximum attendance
@@ -121,6 +122,7 @@ For more information regarding confidentiality levels and compliancy, please vis
   - TIME SAVINGS: 1-2 hours
 
 ### Data Analysis & List Management
+
 - **Lead List Cleaning**: Clean lead lists where entries need adjustments to formatting, removing junk data, etc. ([Asana project](https://app.asana.com/1/306855239930259/project/1209517412144204/overview/1209517533381809)) - MOps is working on one large Claude prompt for all lead lists
   - TIME SAVINGS: Depending on the size of the list (30 leads versus 1,000 leads) anywhere from 30 minutes to 2 hours
 - **Tableau Analysis**: Evaluate reporting for better visibility into ROI and generate strategic insights for implementing company initiatives into regional event tactics
@@ -133,6 +135,7 @@ For more information regarding confidentiality levels and compliancy, please vis
   - TIME SAVINGS: 30 minutes to 1 hour
 
 ### Content Creation & Communication
+
 - **Event Asset Copy**: Generate and refine copy for event materials, as well as general spelling and grammar checks
   - TIME SAVINGS: 30 minutes to 1 hour
 - **Translation Support**: Translate messages and conversations between GitLab and partners, and create first drafts of external communications (to be validated with a native speaker)
@@ -141,6 +144,7 @@ For more information regarding confidentiality levels and compliancy, please vis
   - TIME SAVINGS: 30 minutes to 1 hour
 
 ### Strategic Intelligence & Research
+
 - **Meeting Analysis**: Analyze meeting and offsite notes to extract key insights and action items ([example](https://claude.ai/share/70a93c4c-06d5-4b6f-9c6e-200844c747b4))
   - TIME SAVINGS: 30 minutes
 - **Account Research**: Conduct comprehensive account research using SA team methodologies ([example](https://docs.google.com/presentation/d/1xVzH7SLn6WigEkjoY1i94CkPk6bjyC1Am120Ve9SfB8/edit?slide=id.g358e5761807_0_1359#slide=id.g358e5761807_0_1359))
@@ -158,6 +162,7 @@ For more information regarding confidentiality levels and compliancy, please vis
     - TIME SAVINGS: 30 minutes to 1 hour
 
 ### Partner Collaboration
+
 - **Account Mapping**: When a partner provides a list of companies they're planning to target at a joint event, use Claude to easily map this list with the GitLab FO target account list. Provide feedback to the partner on what accounts to focus on and invite more decision-makers from these FO accounts
   - TIME SAVINGS: 30 minutes to 1 hour
 - **Partner Marketing Brainstorming**: Quickly analyze a new partner's broader technology partnerships and their target industries to better understand their audience ([example](https://claude.ai/share/c7263ab2-1b2d-4645-a44c-d8bf006a4e17)). Note: Critical analysis of Claude's ideas is needed and should always be checked with ESM and AE teams for accuracy
