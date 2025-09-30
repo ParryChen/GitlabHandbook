@@ -8,13 +8,13 @@ This page explains how we measure success in the Co-Create Program, how they're 
 
 ## Current OKR (FY26 Q3 Example)
 
-**Co-create with 7 large enterprise customers (100k ARR+) with > 10mm influenced nARR**
+Co-create with 7 large enterprise customers (enterprise tier) with > xxx amount influenced nARR**
 
 ### Components Explained
 
 #### Contributing Customers (7 large enterprise customers)
 
-**What it measures:** The number of unique enterprise customer organizations (100k+ ARR) that successfully contribute at least one merge request (MR) to GitLab within the quarter
+**What it measures:** The number of unique enterprise customer organizations (enterprise tier) that successfully contribute at least one merge request (MR) to GitLab within the quarter
 
 **Why it matters:**
 
@@ -27,12 +27,12 @@ This page explains how we measure success in the Co-Create Program, how they're 
 **How we count it:**
 
 1. A customer counts when they have at least one MR submitted to GitLab codebase during the quarter
-1. Customer must be enterprise level (100k+ ARR) - this is a qualifier, not measured separately
+1. Customer must be enterprise tier - this is a qualifier, not measured separately
 1. One customer counts once per quarter, regardless of number of MRs, contributors, or MR state
 1. MR must come from a company-sponsored contributor (using company email, company paying for their time)
 1. **MR state does not matter** - open, merged, or closed MRs all count
 
-#### Influenced Net ARR (> 10mm)
+#### Influenced Net ARR (> xxx amount)
 
 **What it measures:** The sum of current total ARR from all contributing customers in the quarter
 
