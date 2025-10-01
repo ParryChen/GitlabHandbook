@@ -268,7 +268,54 @@ to the new structure:
 
 ### Snowflake support portal access
 
+**Prerequisites:**
+
+- Team member must have a verified email address in Snowflake
+- Email verification can be completed via Settings → My Profile in Snowsight
+
+**Access Options:** 
+
+There are three privilege levels for support portal access:
+
+- `MANAGE USER SUPPORT CASES` - View and manage cases opened by the user themselves
+- `MANAGE ACCOUNT SUPPORT CASES` - View and manage all support cases for the account
+- `MANAGE ORGANIZATION SUPPORT CASES` - View and manage all support cases across the organization
+
+**Access Policy:**
+
+Always start with MANAGE USER SUPPORT CASES for individual requests. Higher access levels (MANAGE ACCOUNT or MANAGE ORGANIZATION SUPPORT CASES) require a business justification showing why individual-level access is insufficient.
+
+**Granting Access:**
+
+Only `ACCOUNTADMIN` can grant MANAGE ACCOUNT SUPPORT CASES or MANAGE USER SUPPORT CASES privileges.
+Only `ORGADMIN` can grant MANAGE ORGANIZATION SUPPORT CASES privilege.
+
+
+Execute the appropriate grant statement:
+
+-- MANAGE USER SUPPORT CASES
+```SQL
+USE ROLE ACCOUNTADMIN;
+GRANT MANAGE USER SUPPORT CASES ON ACCOUNT TO ROLE <role_name>;
+```
+-- MANAGE ACCOUNT SUPPORT CASES
+```SQL
+USE ROLE ACCOUNTADMIN;
+GRANT MANAGE ACCOUNT SUPPORT CASES ON ACCOUNT TO ROLE <role_name>;
+```
+-- MANAGE ORGANIZATION SUPPORT CASES 
+```SQL
+USE ORGADMIN;
+GRANT MANAGE ORGANIZATION SUPPORT CASES ON ACCOUNT TO ROLE <role_name>;
+```
+
+<role_name> :- This is individual role. 
+
+**First-Time Access:**
+When accessing Support for the first time, users must select "Enable Support" in Snowsight.
+
 To get access to snowflake support portal, please follow the below steps.
+
 
 * When you are in your [Snowsight](https://docs.snowflake.com/en/user-guide/ui-snowsight) instance, open your account (bottom-left corner) and go to the Support option
 
