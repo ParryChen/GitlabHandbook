@@ -15,13 +15,12 @@ The following teams comprise the Ops engineering:
   - Pipeline Execution - [handbook](/handbook/engineering/devops/ops/verify/pipeline-execution/), [jtbd](/handbook/engineering/devops/ops/verify/pipeline-execution/jtbd/)
   - Pipeline Authoring - [handbook](/handbook/engineering/devops/ops/verify/pipeline-authoring/), [jtbd](/handbook/engineering/devops/ops/verify/pipeline-authoring/jtbd/)
   - CI Platform - [handbook](/handbook/engineering/devops/ops/verify/ci-platform/)
+- Runner - [handbook](/handbook/engineering/devops/ops/verify/runner/), [jtbd](/handbook/engineering/devops/ops/verify/runner/jtbd/)
+  - CI Functions - [handbook](/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/)
+  - Runner Core - [handbook](/handbook/engineering/devops/ops/verify/runner/runner-core/)
 - Package - [handbook](/handbook/engineering/devops/ops/package/), [jtbd](/handbook/engineering/devops/ops/package/jtbd/)
   - Container Registry - [handbook](/handbook/engineering/devops/ops/package/)
   - Package Registry - [handbook](/handbook/engineering/devops/ops/package/)
-- Runner - [handbook](/handbook/engineering/devops/ops/verify/runner/), [jtbd](/handbook/engineering/devops/ops/verify/runner/jtbd/)
-  - CI Functions - [handbook](https://handbook.gitlab.com/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/)
-  - Runner Core - [handbook](https://handbook.gitlab.com/handbook/engineering/devops/ops/verify/runner/runner-core/)
-  - Deploy
 
 ## Product Direction
 
