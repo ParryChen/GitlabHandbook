@@ -131,6 +131,21 @@ This shows how the Golden path eliminates maintenance work for us while creating
 
 ## Migration Paths
 
+### Custom Solutions → Silver
+
+For teams with existing custom data storage and visualization solutions (InfluxDB/Grafana, fully custom UIs, custom databases, etc.), migrate to the standardized Silver path:
+
+1. **Audit existing data sources and pipelines** to understand what data you're collecting and how it's structured
+2. **Export sample data** to validate the migration approach
+3. **Set up ClickHouse data pipeline** from your existing data sources
+4. **Recreate key visualizations in Grafana** using standardized ClickHouse data
+5. **Validate data accuracy and performance** between old and new systems
+6. **Add improved alerting and monitoring** using Grafana's native capabilities
+7. **Gradually migrate users** from custom solutions to Grafana dashboards
+8. **Decommission legacy systems** once migration is complete and validated
+
+*Examples of custom solutions that should migrate: InfluxDB + Grafana stacks, BigQuery + custom UIs, PostgreSQL + custom dashboards, Elasticsearch + Kibana, custom time-series databases*
+
 ### Bronze → Silver
 
 1. **Export existing Snowflake queries** to understand data structure
