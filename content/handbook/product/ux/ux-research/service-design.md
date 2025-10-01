@@ -3,7 +3,7 @@ title: "Service Design"
 description: "Information page about Service Design at GitLab"
 ---
 
-# Service Design
+## Service Design at GitLab
 
 Service Design helps GitLab connect teams, match business goals with user needs, and create better experiences inside and outside the platform — leading to happier users and customers, fewer support tickets, and driving deeper adoption.
 
@@ -17,11 +17,11 @@ Service Design helps GitLab connect teams, match business goals with user needs,
 - **Back stage**: the processes, policies, and systems that enable those interactions
 
 GitLab specific example of a journey that we can understand using Service Design mindset: 
+
 | Step | Hearing about GitLab | trying the product | Concinving their organisation to become a customer | Adopting it in their org-wide tech stack |
 | ------ | ------ | ------ | ------ | ------ |
 |  Front Stage     |  A conference      | gitlab.com | internal and external meetings | Renewal meeting, gitlab.com |
 |  Back Stage      |   DevRel     | Product | Sales | Customer Success |
-
 
 ### Who Service Designers Work With
 
@@ -56,7 +56,7 @@ Effective service design starts with research. Though not explicitly called out 
 
 **Typical Deliverables**
 
-- [Journey maps (as-is, to-be)](https://handbook.gitlab.com/handbook/product/ux/user-journeys/)
+- [Journey maps (as-is, to-be)](/handbook/product/ux/user-journeys/)
 - [Service blueprints](https://www.nngroup.com/articles/service-blueprints-definition/)
 - [Stakeholder maps / ecosystem maps](https://miro.com/blog/stakeholder-mapping/)
 - [Experience visions](https://www.thoughtworks.com/insights/blog/experience-design/experience-visions)
@@ -68,7 +68,7 @@ Service Design is part of UX Research at GitLab because research is integral to 
 
 ### Current Focus Areas
 
-As we establish Service Design as a UX discipline in GitLab, we focus on spreading the mindset to build a shared perspective, collaborating cross-functionally to establish a practice, and diving into the [Growth Section](https://handbook.gitlab.com/handbook/product/categories/#growth-section) to immediately add value.
+As we establish Service Design as a UX discipline in GitLab, we focus on spreading the mindset to build a shared perspective, collaborating cross-functionally to establish a practice, and diving into the [Growth Section](/handbook/product/categories/#growth-section) to immediately add value.
 
 Ongoing Service Design focus areas:
 
