@@ -55,8 +55,10 @@ To use the ZenDuo Product Category prompt:
 
 The suggestions are expected to be reported by ZenDuo in the following format, where the %age is an indicator of confidence in the category being relevant to the cause of the ticket.  It will not return any suggestions that are below 76% confidence. 
 
-```Pipeline Composition | 92% | Pipeline failed during merge request
-Compliance Management | 78% | Branch protection rules not enforced```
+```markdown
+Pipeline Composition | 92% | Pipeline failed during merge request
+Compliance Management | 78% | Branch protection rules not enforced
+```
 
 
 ### Expected behavior and limitations
