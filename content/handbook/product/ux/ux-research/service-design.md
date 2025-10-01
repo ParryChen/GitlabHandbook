@@ -74,7 +74,7 @@ As we establish Service Design as a UX discipline in GitLab, we focus on spreadi
 - **Cross-Functional Collaboration**: Establish connections with different disciplines and teams to ensure we re-use existing foundations such as journeys, processes, customer overviews, etc.
 - **Spreading the Mindset**: Empower PDs, PMs, UXRs to further adopt a Service Design mindset by building Service Design into the handbook, offering walk-in office hours, and adding to the UX toolkit with SD specific templates.
 
-See who's working on what in the [UX Research and Service Design handbook page](https://handbook.gitlab.com/handbook/product/ux/ux-research/how-uxr-team-operates/#how-team-members-are-assigned).
+See who's working on what in the [UX Research and Service Design handbook page](/handbook/product/ux/ux-research/how-uxr-team-operates/#how-team-members-are-assigned).
 
 ---
 
@@ -148,7 +148,7 @@ For Product Designers, think often about:
 
 Service Design work will be prioritised by UX Research Managers in collaboration with Service Designer based on our strategic priorities. We also want to offer ongoing support for 2-4 hours/week through:
 
-- **Slack**: Tag the [service designer in your area](https://handbook.gitlab.com/handbook/product/ux/ux-research/how-uxr-team-operates/#how-team-members-are-assigned) on #ux-research for quick support/questions
+- **Slack**: Tag the [service designer in your area](/handbook/product/ux/ux-research/how-uxr-team-operates/#how-team-members-are-assigned) on #ux-research for quick support/questions
 - **Walk-in hours**: Join weekly office hours (Check [the UX Calendar](/handbook/product/ux/#ux-calendar) for upcoming sessions) for sparring or feedback
 - **Issues**: For larger efforts, create an issue after a meeting/walk-in hour in agreement with Service Designer to prioritize the work
 
