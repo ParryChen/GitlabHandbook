@@ -20,6 +20,12 @@ We focus on several key activities:
 - Provide analysis on spend trends, forecasting future expenses, and helping teams plan their budgets accordingly.
 - Helping stakeholders access and interpret the cloud cost data they need for decision-making.
 
+We achieve these responsbilies by:
+
+- Providing tooling for Engineers at GitLab to better understand their infrastructure spend, maintain budgets and foster a cost aware culture. 
+- Creating and publicizing views that bubble up cloud resource utilization in an easy to digest manner.
+- <Insert how to achieve responsbilities here>
+
 ## Our Goals
 
 - **Enable comprehensive cost visibility and accountability**
