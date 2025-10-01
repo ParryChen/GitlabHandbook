@@ -9,6 +9,7 @@ The UX Research team at GitLab has three functions: User Experience (UX) Researc
 #### Principle 1: Strategic Focus Over Broad Coverage
 
 We allocate 100% of our research capacity to strategic business areas that drive **differentiation, growth and retention**, meaning we will only be supporting a selection of initiatives or product teams from the product verticals below:
+
 - Core DevOps Workflow
 - Monetization and Analytics
 - Infrastructure Platforms
@@ -16,40 +17,42 @@ We allocate 100% of our research capacity to strategic business areas that drive
 - Secure
 - Docs Sites
 
-
 #### Principle 2: Innovative Insights Over Confirmation Studies
 
 We prioritize research that could reveal game-changing opportunities over studies that confirm what we already suspect with high confidence. 
 
 Our research will be hypotheses led, and we prioritize: 
+
 - **High-Risk, Low-Confidence Hypotheses**: Questions where being wrong could cost us significantly, but being right could unlock major opportunities 
 - **Differentiation Gaps**: Understanding where users struggle in ways our competitors haven't solved 
 - **Unmet User Needs**: Discovering problems users can't articulate but would pay to solve
 
 How we work: 
+
 - We partner with Product, Engineering, Design, Data, Customer Success and Marketing teams to identify knowledge gaps, and validate them
 - We observe and focus on real user behaviors and needs, and opportunities in core journeys, not edge cases
-
 
 #### Principle 3: Sustainable Intelligence Over One-Off Studies
 
 We build instrumentation that provides continuous insights with minimal ongoing effort, enabling faster decision-making. 
 
 Our instrumentation strategy: 
+
 - We identify core user experience (UX) metrics to track, such as satisfaction, perceived efficiency, funnel of feature activation vs abandonment 
 - We report openly and frequently with dashboards for leading indicators, deep-dives for strategic insights intervention 
 - We work with our counterparts to prioritize improvements when metrics drop below defined thresholds 
 
-
 ### How We Say No
 
 We decline research that: 
+
 - Doesn't connect to strategic business areas 
 - Seeks to confirm high-confidence, low-risk assumptions and table-stakes
 - Can be answered through existing data or quick usability tests 
 - Addresses edge cases affecting a small percentage of users
 
 Instead we offer: 
+
 - Guidance on self-service research methods, see [this section](### How to Work with UX Research) for more information. 
 - Data analysis support from our analytics partners 
 - Inclusion in future strategic research cycles 
@@ -57,6 +60,7 @@ Instead we offer:
 ### Success Metrics
 
 We know our strategy is working when:
+
 - Business Stakeholders proactively seek our input on strategic decisions
 - Our insights directly contribute to measurable improvements in core KPIs and UX Metrics
 - We can point to **specific competitive advantages** discovered through our research
@@ -64,6 +68,7 @@ We know our strategy is working when:
 ### We Iterate Quarterly
 
 Every quarter, we assess:
+
 - Resource Allocation: Are we truly focusing our effort on strategic areas?
 - Impact Measurement: Which studies led to the biggest business impact?
 - Principle Refinement: Do these principles need updating based on business changes?
@@ -85,7 +90,6 @@ We then apply rigorous data analysis and synthesis to transform this data into v
 Note that UX Researchers are **one of the many** GitLab Team Members who conduct user research. Other roles, such as Product Managers and Product Designers, frequently conduct research with guidance from the UX Research team. All Research DRIs are supported by our [UX Research Operations Coordination team](/handbook/product/ux/ux-research-coordination/) to conduct efficient and high-quality research.
 
 If you are planning to lead a research project, you can get started [here](/handbook/product/ux/ux-research/resources-for-research-dris).
-
 
 ### How to Work with UX Research
 
