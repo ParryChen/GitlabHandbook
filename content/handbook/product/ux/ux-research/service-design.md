@@ -16,7 +16,12 @@ Service Design helps GitLab connect teams, match business goals with user needs,
 - **Front stage**: what users see and interact with  
 - **Back stage**: the processes, policies, and systems that enable those interactions
 
-*Caption: A simplified illustration of what Service Design covers.*
+GitLab specific example of a journey that we can understand using Service Design mindset: 
+| Step | Hearing about GitLab | trying the product | Concinving their organisation to become a customer | Adopting it in their org-wide tech stack |
+| ------ | ------ | ------ | ------ | ------ |
+|  Front Stage     |  A conference      | gitlab.com | internal and external meetings | Renewal meeting, gitlab.com |
+|  Back Stage      |   DevRel     | Product | Sales | Customer Success |
+
 
 ### Who Service Designers Work With
 
