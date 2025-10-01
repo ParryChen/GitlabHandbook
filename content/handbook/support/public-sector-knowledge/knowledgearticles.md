@@ -136,7 +136,7 @@ Note: Knowledge base articles are dynamically suggested to a user while submitti
 
 ### Roles and Permissions
 
-There are three roles: Support Engineer, Knowledge Champions and Knowledge Admins.
+There are three roles: Support Engineer, Knowledge Champion and Knowledge Admin.
 
 - **Knowledge Contributors**: Create, update and use KB articles in tickets.
 - **Technical Reviewers**: Will review an article for technical accuracy before its published.
