@@ -22,8 +22,9 @@ We focus on several key activities:
 
 We achieve these responsbilies by:
 
-- Providing tooling for Engineers at GitLab to better understand their infrastructure spend, maintain budgets and foster a cost aware culture. 
-- Creating and publicizing views that bubble up cloud resource utilization in an easy to digest manner.
+- Implement industry-standard tooling to enable engineers at GitLab to understand and own their infrastructure resource spending, discover inefficiencies through resource utilization analysis, and take action on prioritized optimization recommendations.
+- Implement alerting tools and self-service forecasting that enable teams to manage their spending, predict future costs, and take action when trends deviate from normal patterns or approach budget limits.
+- Building out functional labeling solutions that track every cloud resource back to its owner, team, and business purpose for accurate cost allocation.
 - <Insert how to achieve responsbilities here>
 
 ## Our Goals
