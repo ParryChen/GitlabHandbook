@@ -53,7 +53,7 @@ To use the ZenDuo Product Category prompt:
 3. Select the "Product Category" prompt and wait for the suggested categories.
 4. Use the suggestions to populate the Product Category field. (This is a manual step for now.)
 
-The suggestions are expected to be reported by ZenDuo in the following format, where the %age is an indicator of confidence in the category being relevant to the cause of the ticket.  It will not return any suggestions that are below 76% confidence. 
+The suggestions are expected to be reported by ZenDuo in the following format, where the %age is an indicator of confidence in the category being relevant to the cause of the ticket.  It will not return any suggestions that are below 76% confidence.
 
 ```markdown
 Pipeline Composition | 92% | Pipeline failed during merge request
