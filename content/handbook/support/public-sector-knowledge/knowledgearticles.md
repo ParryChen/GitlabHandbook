@@ -1,6 +1,6 @@
 ---
 title: Public Sector Knowledge Base
-description: GitLab Public Sector  Knowledge Base
+description: GitLab Public Sector Knowledge Base
 ---
 
 The knowledge base (KB) is a repository of solutions to commonly-encountered problems, created and maintained by Support Engineers (SE).
