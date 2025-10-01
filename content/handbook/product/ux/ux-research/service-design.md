@@ -60,7 +60,7 @@ Effective service design starts with research. Though not explicitly called out 
 - [Service blueprints](https://www.nngroup.com/articles/service-blueprints-definition/)
 - [Stakeholder maps / ecosystem maps](https://miro.com/blog/stakeholder-mapping/)
 - [Experience visions](https://www.thoughtworks.com/insights/blog/experience-design/experience-visions)
-- Synthesis artifacts
+- Research Synthesis, e.g. insights reports, opportunity maps, thematic summaries
 
 ## Our Approach at GitLab
 
