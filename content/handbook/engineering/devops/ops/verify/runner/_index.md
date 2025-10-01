@@ -36,7 +36,7 @@ Slack: [`#g_runner`](https://gitlab.slack.com/archives/CBQ76ND6W)
 
 ## Stable Counterparts
 
-For a comprehensive list of counterparts, look at the [runner product categtories](/handbook/product/categories/#runner-group).
+For a comprehensive list of counterparts, look at the [runner product categories](/handbook/product/categories/#runner-group).
 
 ## Projects we maintain
 
