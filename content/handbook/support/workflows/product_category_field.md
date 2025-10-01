@@ -60,7 +60,6 @@ Pipeline Composition | 92% | Pipeline failed during merge request
 Compliance Management | 78% | Branch protection rules not enforced
 ```
 
-
 ### Expected behavior and limitations
 
 - The prompt analyzes the entire ticket conversation to identify relevant product areas
