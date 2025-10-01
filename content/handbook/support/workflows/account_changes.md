@@ -61,7 +61,7 @@ We can also use this workflow when a user cannot add an email address to their a
 
 For more information on unverified/unconfirmed accounts, please see the [confirmation emails](/handbook/support/workflows/confirmation_emails/) workflow.
 
-The primary (for paid users only, all users should be able to get a new confirmation email) and secondary email (for all users until [#367823](https://gitlab.com/gitlab-org/gitlab/-/issues/367823) is resolved) can be released following one of the processes below.
+The primary and secondary email can be released for paid users only following one of the processes below.
 
 ### Release an unverified secondary email address
 
