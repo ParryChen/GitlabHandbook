@@ -2,7 +2,7 @@
 title: "UX Research at GitLab"
 description: "We drive **competitive advantage** by delivering **high-impact** insights **grounded in user needs** to guide data-driven decision making, **differentiate our product**, and directly influence **business outcomes**."
 ---
-The UX Research team at GitLab has three functions: User Experience (UX) Research, [Research Operations (ReOps)](https://handbook.gitlab.com/handbook/product/ux/ux-research-coordination/), and [Service Design](https://handbook.gitlab.com/handbook/product/ux/ux-research/service-design/).
+The UX Research team at GitLab has three functions: User Experience (UX) Research, [Research Operations (ReOps)](/handbook/product/ux/ux-research-coordination/), and [Service Design](/handbook/product/ux/ux-research/service-design/).
 
 ### Our Strategic Principles
 
@@ -75,7 +75,7 @@ Every quarter, we assess:
 
 ### We Do Research, So Can You!
 
-##### Who we research
+#### Who we research
 
 The UX Research team researches customers, end users, potential users, stakeholders, competitor users, and specialized user groups to ensure the product meets diverse needs and expectations.
 
@@ -154,7 +154,7 @@ Below is a full list of our UX Research team handbook content:
 - [Mental modeling studies](/handbook/product/ux/ux-research/mental-modeling)
 - [Kano Model for feature prioritization](/handbook/product/ux/ux-research/kano-model/)
 - [User story mapping](/handbook/product/ux/ux-research/user-story-mapping/)
-- [User journey mapping](https://handbook.gitlab.com/handbook/product/ux/user-journeys/)
+- [User journey mapping](/handbook/product/ux/user-journeys/)
 - [Rapid Iterative Testing and Evaluation (RITE)](/handbook/product/ux/ux-research/rite/)
 - [Usability testing](/handbook/product/ux/ux-research/usability-testing/)
 - [Usability benchmarking](/handbook/product/ux/ux-research/usability-benchmarking/)
