@@ -139,7 +139,7 @@ Note: Knowledge base articles are dynamically suggested to a user while submitti
 There are three roles: Support Engineer, Knowledge Champion and Knowledge Admin.
 
 - **Knowledge Contributors**: Create, update and use KB articles in tickets.
-- **Technical Reviewers**: Will review an article for technical accuracy before its published.
+- **Technical Reviewers**: Will review an article for technical accuracy before it is published.
 - **Knowledge Champions (Coaches)**: Create, Modify, Review, publish, as well as Mentor Junior Members (knowledge), identify opportunities for knowledge.
 - **Knowledge Admins**:  Ensure processes are followed, assist with archive, restore.
 
