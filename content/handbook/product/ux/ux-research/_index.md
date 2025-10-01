@@ -73,7 +73,7 @@ Every quarter, we assess:
 - Impact Measurement: Which studies led to the biggest business impact?
 - Principle Refinement: Do these principles need updating based on business changes?
 
-### We Do Research, So Can You!
+### We Do Research, So Can You
 
 #### Who we research
 
