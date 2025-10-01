@@ -168,8 +168,14 @@ This will ensure a reasonable amount of emitted audit events.
 | :--- | :-------- | :--------- | :----- |
 | `*/project_<id>/secrets/kv/data/explicit/*` | `read` | `repository_read_secret` | No |
 | `*/project_<id>/secrets/kv/data/explicit/*` | `update` | `repository_update_secret` | Yes |
+| `*/project_<id>/secrets/kv/data/explicit/*` | `create` | `repository_create_secret` | Yes |
+| `*/project_<id>/secrets/kv/data/explicit/*` | `delete` | `repository_delete_secret` | Yes |
 | `*/group_<id>/secrets/kv/data/explicit/*` | `read` | `group_read_secret` | No |
 | `*/group_<id>/secrets/kv/data/explicit/*` | `update` | `group_update_secret` | Yes |
+| `*/group_<id>/secrets/kv/data/explicit/*` | `create` | `group_create_secret` | Yes |
+| `*/group_<id>/secrets/kv/data/explicit/*` | `delete` | `group_delete_secret` | Yes |
+
+
 
 ## Consequences
 
