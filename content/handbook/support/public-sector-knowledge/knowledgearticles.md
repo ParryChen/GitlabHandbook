@@ -91,8 +91,8 @@ Some questions to consider:
 - Overview
 - Workarounds, Root Cause, Issue
 - Videos (Link to video)
-- Screenshots (Be careful to not add screenshots of Personal Identifiable information)
-- References (be careful of internal links if the article is external)
+- Screenshots (be careful to refrain from adding screenshots of personal identifiable information)
+- References (be careful not to use internal links if the article is external)
 
 ### What Training is Available for Knowledge Articles in ZenDesk?
 
