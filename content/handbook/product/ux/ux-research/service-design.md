@@ -70,8 +70,6 @@ Service Design is part of UX Research at GitLab because research is integral to 
 
 As we establish Service Design as a UX discipline in GitLab, we focus on spreading the mindset to build a shared perspective, collaborating cross-functionally to establish a practice, and diving into the [Growth Section](/handbook/product/categories/#growth-section) to immediately add value.
 
-Ongoing Service Design focus areas:
-
 - **Growth**: Work with Growth Section to map the Trial Experience to have a full picture view of key value moments for different user types. Contribute to strategy, design concepts.
 - **Cross-Functional Collaboration**: Establish connections with different disciplines and teams to ensure we re-use existing foundations such as journeys, processes, customer overviews, etc.
 - **Spreading the Mindset**: Empower PDs, PMs, UXRs to further adopt a Service Design mindset by building Service Design into the handbook, offering walk-in office hours, and adding to the UX toolkit with SD specific templates.
