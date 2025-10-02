@@ -313,7 +313,7 @@ USE ORGADMIN;
 GRANT MANAGE ORGANIZATION SUPPORT CASES ON ACCOUNT TO ROLE <role_name>;
 ```
 
-<role_name> :- This is individual role. Note, users in Snowflake via Permifrost don't have an user role.
+<role_name> :- This is individual role. Note, users in Snowflake via Okta don't have an user role.
 
 **First-Time Access:**
 When accessing Support for the first time, users must select "Enable Support" in Snowsight.
