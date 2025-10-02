@@ -61,7 +61,7 @@ With a Best Effort Rotation:
 4. Conversely, Tier 1 rotations will make their best effort to only escalate in dire circumstances.
 5. Unanswered pages revert back to Tier 1. 
 
-If you want to use a Best Effort Rotation, you need to create an issue for tracking. Please include:
+If you want to use a Best Effort Rotation, you need to [create an issue for tracking](https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/issues/new?description_template=onboarding-best-effort-rotation). Please include:
 
 1. The participants for this rotation
 2. The location of the participants
