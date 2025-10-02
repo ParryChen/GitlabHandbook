@@ -80,6 +80,7 @@ This feature should enable customers with the following restrictions to do conve
 ### Non-Goals
 
 - Continuous syncs: direct transfer should support one-off migrations, but not syncing the diffs as the source changes. This is another opportunity requested by customers, but not the focus of this architecture. This work should not prevent it, but this capability is out of scope.
+- Backup/restore: although offline transfer creates what could be considered "export" files, this is not a data backup solution or any other form of disaster recovery.
 
 ### Nice-to-haves
 
