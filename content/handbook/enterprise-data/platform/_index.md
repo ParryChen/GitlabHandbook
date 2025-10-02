@@ -277,9 +277,9 @@ to the new structure:
 
 There are three privilege levels for support portal access:
 
-* `MANAGE USER SUPPORT CASES` - View and manage cases opened by the user themselves
-* `MANAGE ACCOUNT SUPPORT CASES` - View and manage all support cases for the account
 * `MANAGE ORGANIZATION SUPPORT CASES` - View and manage all support cases across the organization
+* `MANAGE ACCOUNT SUPPORT CASES` - View and manage all support cases for the account
+* `MANAGE USER SUPPORT CASES` - View and manage cases opened by the user themselves
 
 **Access Policy:**
 
@@ -313,7 +313,7 @@ USE ORGADMIN;
 GRANT MANAGE ORGANIZATION SUPPORT CASES ON ACCOUNT TO ROLE <role_name>;
 ```
 
-<role_name> :- This is individual role. 
+<role_name> :- This is individual role. Note, users in Snowflake via Permifrost don't have an user role.
 
 **First-Time Access:**
 When accessing Support for the first time, users must select "Enable Support" in Snowsight.
