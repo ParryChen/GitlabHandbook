@@ -175,8 +175,6 @@ This will ensure a reasonable amount of emitted audit events.
 | `*/group_<id>/secrets/kv/data/explicit/*` | `create` | `group_create_secret` | Yes |
 | `*/group_<id>/secrets/kv/data/explicit/*` | `delete` | `group_delete_secret` | Yes |
 
-
-
 ## Consequences
 
 Users _should_ have a way of capturing audit logs written to `/dev/stdout` for
