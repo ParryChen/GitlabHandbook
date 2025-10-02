@@ -270,16 +270,16 @@ to the new structure:
 
 **Prerequisites:**
 
-- Team member must have a verified email address in Snowflake
-- Email verification can be completed via Settings → My Profile in Snowsight
+* Team member must have a verified email address in Snowflake
+* Email verification can be completed via Settings → My Profile in Snowsight
 
 **Access Options:** 
 
 There are three privilege levels for support portal access:
 
-- `MANAGE USER SUPPORT CASES` - View and manage cases opened by the user themselves
-- `MANAGE ACCOUNT SUPPORT CASES` - View and manage all support cases for the account
-- `MANAGE ORGANIZATION SUPPORT CASES` - View and manage all support cases across the organization
+* `MANAGE USER SUPPORT CASES` - View and manage cases opened by the user themselves
+* `MANAGE ACCOUNT SUPPORT CASES` - View and manage all support cases for the account
+* `MANAGE ORGANIZATION SUPPORT CASES` - View and manage all support cases across the organization
 
 **Access Policy:**
 
@@ -289,7 +289,6 @@ Always start with MANAGE USER SUPPORT CASES for individual requests. Higher acce
 
 Only `ACCOUNTADMIN` can grant MANAGE ACCOUNT SUPPORT CASES or MANAGE USER SUPPORT CASES privileges.
 Only `ORGADMIN` can grant MANAGE ORGANIZATION SUPPORT CASES privilege.
-
 
 Execute the appropriate grant statement:
 
@@ -1396,17 +1395,20 @@ To decrease dbt runtime and enhance the efficiency of Snowflake's computing and 
 The deduplication framework consists of two main components:
 
 1. **Airflow**: Airflow consists of 3 deduplication DAG's:
- * Deduplication DAG for gitlab.com incremental extract `t_deduplication_gitlab_com_incremental`
- * Deduplication Staging DAG for gitlab.com scd (full) extract `t_deduplication_gitlab_db_scd`
- * Deduplication SCD DAG for CusotmerDot SCD extract.`t_gitlab_customers_db_dbt`
- Since we maintain the list of the tables, we extract data in the manifest file as part of gitab_data_extract pipeline. Airflow relies on the exact source of truth to get the list of the tables for which it has to run the deduplication logic.The DAG is scheduled to run weekly.
 
-2. **Snowflake**: In Snowflake, the following activities are carried out:
- * Backup tables are created using Snowflake `clone` command with timestamp suffixes in the `TAP_POSTGRES_BKP` schema inside of the RAW database.
- * A `temporary` table is created with a deduplicated dataset using a `GROUP BY` clause to eliminate duplicates while retaining the most recent records and managing special columns like `_uploaded_at` and `_task_instance`. The deduplication logic selects all unique rows from the table.
- * The temporary tables are swapped with the original tables, while maintaining current grants and permissions.
- * Temporary tables are dropped after a successful swap.
- * Delete the backup table older than 7 days.
+   * Deduplication DAG for gitlab.com incremental extract `t_deduplication_gitlab_com_incremental`
+   * Deduplication Staging DAG for gitlab.com scd (full) extract `t_deduplication_gitlab_db_scd`
+   * Deduplication SCD DAG for CusotmerDot SCD extract.`t_gitlab_customers_db_dbt`
+
+   Since we maintain the list of the tables, we extract data in the manifest file as part of gitab_data_extract pipeline. Airflow relies on the exact source of truth to get the list of the tables for which it has to run the deduplication logic.The DAG is scheduled to run weekly.
+
+1. **Snowflake**: In Snowflake, the following activities are carried out:
+
+   * Backup tables are created using Snowflake `clone` command with timestamp suffixes in the `TAP_POSTGRES_BKP` schema inside of the RAW database.
+   * A `temporary` table is created with a deduplicated dataset using a `GROUP BY` clause to eliminate duplicates while retaining the most recent records and managing special columns like `_uploaded_at` and `_task_instance`. The deduplication logic selects all unique rows from the table.
+   * The temporary tables are swapped with the original tables, while maintaining current grants and permissions.
+   * Temporary tables are dropped after a successful swap.
+   * Delete the backup table older than 7 days.
 
 ## <i class="fas fa-chart-bar fa-fw -text-orange"></i>Visualization
 
