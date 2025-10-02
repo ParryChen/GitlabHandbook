@@ -911,7 +911,7 @@ There is no contract that needs to be in place in order for payment to happen. T
 
 #### Option A
 
-1. Ensure that the expense is accounted for in a line items within [Allocadia](/handbook/marketing/strategy-performance/allocadia/). The spend type should default to what was selected at the `Sub-Category` level.
+1. Ensure that the expense is accounted for in a line items within [Allocadia](/handbook/marketing/marketing-analytics/allocadia/). The spend type should default to what was selected at the `Sub-Category` level.
 1. Open a [Coupa virtual card](/handbook/business-technology/enterprise-applications/guides/coupa-virtual-cards/#what-is-virtual-card) for the amount of money you believe will need to be on the card to account for the trip.
    - Take into consideration airfare, car service, hotel stay, and dining.
    - Ensure you've added the correct Allocadia ID to the virtual card.

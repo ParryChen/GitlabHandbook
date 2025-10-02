@@ -65,7 +65,7 @@ The goal is that we eventually have our partners aligned to our planning cycle, 
 
 1. The Channel Marketing Manager is responsible for identifying which of our partners are `Marketing-Ready`. This is done by the CMM completing a [marketing-ready issue](https://gitlab.com/gitlab-com/marketing/channel-marketing/-/issues/new?issuable_template=Channel_Mktg_Ready), indicating that the partner has committed resources to work with GitLab.
 2. The CMM builds a strategic plan of campaigns with the Channel partner's marketing contact. The team is expected meet on as frequent of a basis as is needed to support the plan. At least bi-monthly.
-3. In advance of the due date for the plans (due dates listed above), the CMM is expected to add their plan directly into [Allocadia](/handbook/marketing/strategy-performance/allocadia/). Our CMMs need to add their plan into Allocadia as this is where we track our program spend and can run reports based on the various attributes in the Allocadia details panel.
+3. In advance of the due date for the plans (due dates listed above), the CMM is expected to add their plan directly into [Allocadia](/handbook/marketing/marketing-analytics/allocadia/). Our CMMs need to add their plan into Allocadia as this is where we track our program spend and can run reports based on the various attributes in the Allocadia details panel.
 4. Each campaign run by the CMM should have a [related epic](https://gitlab.com/gitlab-com/marketing/channel-marketing/-/issues/new?issuable_template=MDF_Campaign ) that further details out with the specific campaign entails.
 5. In advance of the quarterly scheduled QBR, which is run in alignment with Regional Marketing's QBR schedule, the CMM's will complete this [regional deck](https://docs.google.com/presentation/d/10bUd4Zdk1NmbQB_a-JT_bBE5-fnZ7xZ9mElga4kn3-8/edit#slide=id.g1287bf62b57_0_209). This deck should be shared with the regional channel sales directora as well as the partner account managers (PAMs) and partner territory managers (PTMs).
    - Communication about the campaign should happen in the epics, this Google slide deck is for the purpose of the QBR and high-level plan sharing. Allocadia,the epics and issues are the SSOT.
@@ -110,7 +110,7 @@ Once a plan for the quarter has been established it is imperative that the CMM, 
 
 ## Tracking Success
 
-GitLab Marketing receives 'credit' for opportunities that are partner-sourced so long as the opportunity has a BATP (Bizable Touchpoint) from the campaign. We also track deal registrations specifically from MDF spend. This can be tracked on our lead sharing dashboard and is detailed out in our [Marketing Strategy & Analytics handbook page, here](/handbook/marketing/strategy-performance/marketing-metrics/#channel-marketing-reporting).
+GitLab Marketing receives 'credit' for opportunities that are partner-sourced so long as the opportunity has a BATP (Bizable Touchpoint) from the campaign. We also track deal registrations specifically from MDF spend. This can be tracked on our lead sharing dashboard and is detailed out in our [Marketing Strategy & Analytics handbook page, here](/handbook/marketing/marketing-analytics/marketing-metrics/#channel-marketing-reporting).
 
 ## How We Communicate with Channel Partners
 

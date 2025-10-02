@@ -304,7 +304,7 @@ Handbook Links
 {.h4}
 
 - [Marketing Operations](/handbook/marketing/marketing-operations/)
-- [Marketing Strategy & Analytics](/handbook/marketing/strategy-performance/)
+- [Marketing Analytics](/handbook/marketing/marketing-analytics/)
 - [Globalization & Localization](/handbook/marketing/localization/)
 
 ### Enterprise Data

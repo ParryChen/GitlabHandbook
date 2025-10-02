@@ -19,7 +19,7 @@ Say good-bye to multiple spreadsheets, disparate data sets and misaligned market
 
 Similar to prior year, if we do not use the full envelope provided to Marketing by the end of the **quarter**, we **will** lose those dollars.
 
-Allocadia integrates with multiple systems described further [below](/handbook/marketing/strategy-performance/allocadia/#integrations-behind-the-scenes). However, [this presentation](https://docs.google.com/presentation/d/1tIWyzb6P9_-c-S1tYEGX5fC_jdjrMt8_/edit?usp=sharing&ouid=118269909391513703853&rtpof=true&sd=true) gives a high level view.
+Allocadia integrates with multiple systems described further [below](/handbook/marketing/marketing-analytics/allocadia/#integrations-behind-the-scenes). However, [this presentation](https://docs.google.com/presentation/d/1tIWyzb6P9_-c-S1tYEGX5fC_jdjrMt8_/edit?usp=sharing&ouid=118269909391513703853&rtpof=true&sd=true) gives a high level view.
 
 ## Great links for more details in Allocadia support pages
 
@@ -311,7 +311,7 @@ Should a date on a campaign need to change and the issue has already been create
 
 ##### Help! The feature to create a GitLab issue is missing from the details panel
 
-You can **ONLY** create a GitLab issue from within a **SUB-CATEGORY**. Please double check you have created a subcategory, and a line item as listed in the [instructions here.](/handbook/marketing/strategy-performance/allocadia/#how-to-create-a-fmm-issue-from-within-allocadia)
+You can **ONLY** create a GitLab issue from within a **SUB-CATEGORY**. Please double check you have created a subcategory, and a line item as listed in the [instructions here.](/handbook/marketing/marketing-analytics/allocadia/#how-to-create-a-fmm-issue-from-within-allocadia)
 
 [Video walk through](https://www.youtube.com/watch?v=D-rxIHhbF0Q) of how to diagnose this problem and then how to also correct the problem if you've created a Category and need to move it to a sub-category.
 

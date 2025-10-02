@@ -18,8 +18,8 @@ The [enterprise data team](/handbook/enterprise-data/) serves as the hub for all
 All functional analytics teams are welcome to participate. We regularly see engagement from each of the following analytics teams:
 
 * [Product Data Insights](/handbook/product/groups/product-analysis/)
-* [Marketing Analytics](/handbook/marketing/strategy-performance/)
-* [HVS-FO Analytics](/handbook/sales/high-velocity-sales-fo-team/hvs_fo_data_ops/)
+* [Marketing Analytics](/handbook/marketing/marketing-analytics/)
+* [HVS-FO Analytics](/handbook/sales/high-velocity-sales-fo-team/hvs_fo_data_ops/)          
 * [Sales Analytics](/handbook/sales/field-operations/sales-strategy/)
 * [People Analytics](/handbook/people-group/people-ops-tech-analytics/people-analytics/)
 * [Enterprise Data Team](/handbook/enterprise-data/)
