@@ -968,7 +968,7 @@ If you are looking into a new tool, platform, or software product for your team,
 #### Events where partners are NOT paying sponsorship fees
 
 - Review past agreements for an understanding of what will be included and what details legal will require to build out the agreeement. (example agreement [in this comment](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/2177#note_2032851900))
-- Open an issue in the GitLab Legal project under the [Contract Review template](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/new?description_template=contract-review) ([example past issue](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/2177)) and specify the following items:
+- Open an issue in the GitLab Legal project under the [Contract Review template](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/new?description_template=contract-review) ([example past issue](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/2177)) and specify the following details:
   - Name of event
   - Date of event
   - Location of event
@@ -985,15 +985,19 @@ If you are looking into a new tool, platform, or software product for your team,
 ### Events where partners ARE paying sponsorship fees
 
 - Please follow the steps above (`Add anchor once merged`)
-- Create an Accounts Payable issue in the [GitLab Finance project](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues) ([example here](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues/6133)) and include the following items:
+- Create a Billing issue in the [GitLab Finance project](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues) ([example here](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues/6709)) to request an invoice be created for the partner(s) and include the following details:
+  - Requester name
   - Department: Regional Marketing
   - Total $ amount per sponsor
-  - Invoice terms: (upon receipt, net 30, etc.)
+  - Invoice terms: Due upon receipt
   - Partner(s) company name
   - Partner(s) address
-  - Partner(s) POC email address
-  - Attached countersigned agreement
+  - Partner(s) POC name and email (the person who should recieve the invoice)
+  - PO referenced: n/a 
+  - Attach countersigned agreement(s) with partner(s)
   - Link the legal issue created in the step above
+  - Description of purpose of the payment
+  - Assign `@shorton77` and `@k.mckinney` 
 
 ### GitLab Company Information (Including Tax ID)
 
