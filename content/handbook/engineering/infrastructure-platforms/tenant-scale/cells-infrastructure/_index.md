@@ -9,7 +9,7 @@ The Cells Infrastructure team is responsible for developing key services and com
 
 ## Team Members
 
-{{< team-by-manager-slug manager="dlogalbo" team="Cells Infrastructure" >}}
+{{< team-by-manager-slug manager="daveyleach" team="Cells Infrastructure" >}}
 
 ## How We Work
 
@@ -40,24 +40,14 @@ Issue status should be used to track the current state of work items throughout 
 
 - **Creating new issues**: All new issues should start with an appropriate status (typically "New" or "Planning breakdown")
 - **Transitioning between work phases**: Update the status whenever work moves from one phase to another (e.g., from "Ready for development" to "In dev")
-- **Indicating blockers or delays**: Use "Blocked" status to communicate when work cannot proceed
-- **Showing completion**: Apply "Complete" status when work is finished and verified
-- **During regular reviews**: Team members should verify and update issue status during weekly reviews and milestone planning
+- **Indicating blockers or delays**: Use "Blocked" status to communicate when work cannot proceed. Alternatively use `/blocked_by #item, group/project#item, url` quick action. If an issue is blocked by work required from another team please make sure that team is aware and the appropriate labels are applied.
 - **When work needs validation**: Use appropriate validation statuses ("Problem validation", "Solution validation") when research or validation is needed
-
-Issue status provides visibility into work progress and helps the team identify bottlenecks, prioritize efforts, and maintain accurate project tracking.
+- **Showing completion**: Apply "Complete" status when work is finished and verified, closing the issue will also mark an issue as complete
+- **Closing Issues when not complete**: Use the "Won't Do" status when work is not applicable
 
 #### Issue Descriptions
 
 All issues need to include a description of the work, any identified `action items` or `exit criteria`. When decisions are made regarding implementation details that change the initial description, update the description (and issue title if necessary) so that it always accurately reflects what the issue is implementing or achieving.
-
-#### Blocked Issues
-
-We use the following guidelines for denoting when an issue is blocked:
-
-- If an issue depends on the completion of another issue, we use the `blocked by` feature to denote the dependency.
-- If an issue was started but requires further input, completion of another issue, etc before progressing, we use the **Blocked** status.
-- If an issue is blocked by work required from another team please make sure that team is aware and the appropriate labels are applied.
 
 #### Epic Tracking
 
