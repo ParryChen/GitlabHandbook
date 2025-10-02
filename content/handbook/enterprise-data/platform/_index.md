@@ -19,7 +19,7 @@ Contributing to GitLab's Data Platform is easy and using the platform is intuiti
 
 ### Is Reliable
 
-The data plaform along with the data it delivers is consitent in availability and accuracy
+The data platform along with the data it delivers is consistent in availability and accuracy
 
 * All breaking changes are testable in Dev and/or Staging Environments
 * Automated tests are implemented at every stage of the data delivery process
@@ -29,7 +29,7 @@ The data plaform along with the data it delivers is consitent in availability an
 
 The Data Platform doesn't put people at risk
 
-* Data is only accisible to those authorized by documented approvals
+* Data is only accessible to those authorized by documented approvals
 * The GitLab data team will stick with the [Principle of Least Privilege](https://internal.gitlab.com/handbook/security/access-management-standard/#principle-of-least-privilege) regarding the authorization and authentication
 
 ### Is Maintainable
@@ -351,7 +351,7 @@ Snowflake can be used to perform analyses on the data that is available by writi
 
 ## Additional Access
 
-If a user was created in Snowflake either before the implementation of SCIM via Lumos & okta or if access beyond the default `snowflake_analyst` and `snowflake_analyst_safe` is needed, including the creation of a dev database needed for contrubuting to our dbt project, then please use an  [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
+If a user was created in Snowflake either before the implementation of SCIM via Lumos & okta or if access beyond the default `snowflake_analyst` and `snowflake_analyst_safe` is needed, including the creation of a dev database needed for contributing to our dbt project, then please use an  [Access Request](https://gitlab.com/gitlab-com/team-member-epics/access-requests) documenting the level of access required.
 
 ### Provisioning Additional Access
 
@@ -1398,9 +1398,9 @@ The deduplication framework consists of two main components:
 
    * Deduplication DAG for gitlab.com incremental extract `t_deduplication_gitlab_com_incremental`
    * Deduplication Staging DAG for gitlab.com scd (full) extract `t_deduplication_gitlab_db_scd`
-   * Deduplication SCD DAG for CusotmerDot SCD extract.`t_gitlab_customers_db_dbt`
+   * Deduplication SCD DAG for CustomerDot SCD extract.`t_gitlab_customers_db_dbt`
 
-   Since we maintain the list of the tables, we extract data in the manifest file as part of gitab_data_extract pipeline. Airflow relies on the exact source of truth to get the list of the tables for which it has to run the deduplication logic.The DAG is scheduled to run weekly.
+   Since we maintain the list of the tables, we extract data in the manifest file as part of gitlab_data_extract pipeline. Airflow relies on the exact source of truth to get the list of the tables for which it has to run the deduplication logic. The DAG is scheduled to run weekly.
 
 1. **Snowflake**: In Snowflake, the following activities are carried out:
 
