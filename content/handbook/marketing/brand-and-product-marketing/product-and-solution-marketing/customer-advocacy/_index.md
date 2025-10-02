@@ -86,7 +86,7 @@ Regional Marketing event speaker sourcing is supported by the Regional Marketers
   - Account use cases
   - Speaker title / level
   - Speaker expertise
-- FMM creates the Asana event project and completes the `Request staffing and internal support` task, following the instructions for requesting a customer speaker (which involves adding a CA tag to the task and tagging Nicole Smith)
+- FMM creates the Asana event project and completes the `Request staffing and internal support` task, following the instructions for determining a customer speaker (which involves adding a CA tag to the task and tagging Nicole Smith)
 - Nicole Smith will review (or assign someone) to ensure we do not have larger, strategic advocacy plans for that advocate, and/or haven’t over-activated that advocate. The CA POC can also provide feedback and help with suggestions, if needed.
 - Once confirmed, the FMM will continue to source the speaker
 
