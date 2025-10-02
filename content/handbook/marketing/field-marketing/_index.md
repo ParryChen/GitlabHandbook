@@ -997,7 +997,7 @@ If you are looking into a new tool, platform, or software product for your team,
   - Attach countersigned agreement(s) with partner(s)
   - Link the legal issue created in the step above
   - Description of purpose of the payment
-  - Assign `@shorton77` and `@k.mckinney` 
+  - Assign `@shorton77` and `@KingaPolgardi` 
 
 ### GitLab Company Information (Including Tax ID)
 
