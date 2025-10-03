@@ -141,12 +141,14 @@ Every issue that comes in during a Data Platform Team member's triage week must 
 
 1. All issues are assigned to triager as starting point.
 1. All issues are processed through the combined `triage & validation` stage, where the triager determines both the clarity of the problem statement and whether the work warrants development, then moved to `waiting for prioritization` - following the defined [workflow (criteria)](/handbook/enterprise-data/how-we-work/#workflow-summary). If the triager cannot prepare it adequately:
-   - **If missing information**: Label as `workflow::blocked`, comment with specific information needed, and assign back to issue reporter
+   - **If missing information**: Engage in iterative communication with the stakeholder to clarify requirements and gather needed details. Triaging is a collaborative process that often requires back-and-forth discussion. Label as `workflow::blocked` if the issue is truly blocked and triage cannot continue despite attempts to gather information. When blocked, comment with specific information needed and assign to both the issue reporter and keep the triager assigned to create shared accountability.
    - **If lacking domain expertise**: Assign to a team member with domain expertise, OR assign to Director Data Platform if appropriate expertise is unknown
 1. If an issue is **1-2** [issue points](/handbook/enterprise-data/how-we-work/#issue-pointing) they will fully implement the solution. This means moving through all workflow stages up until `workflow::6 - review`.
 1. If an issue is **3 or more** issue points, the issue will be labelled as `workflow::2 - waiting for prioritization`.
    - If an issue is not urgent. Triager unassigns themselves and issue has been placed in the backlog.
    - If an issue is urgent. Triager aligns with a team member on assignment or assigns to Director Data Platform.
+
+**Note on blocked issues**: If issues remain blocked for an extended period of time (several weeks) and there is no activity from stakeholder, consider closing the issue.
 
 ```mermaid
 flowchart TD
@@ -154,18 +156,22 @@ flowchart TD
     A[Assign to triager]
     T[workflow::1 - triage & validation]
     C{Can triager complete?}
-    B[workflow::blocked - assign to reporter]
+    B[workflow::blocked - assign to reporter & keep triager assigned]
     R[Assign to expert/director]
     W[workflow::2 - waiting for prioritization]
     D[workflow::3 - refinement]
     V[workflow::6 - review]
     U[Unassign]
+    UB{Issue unblocked?}
+    Close[Close issue]
 
     N-->A
     A-->T
     T-->C
     C-->|Missing info|B
-    B-->U
+    B-->UB
+    UB-->|Yes|T
+    UB-->|No, extended period|Close
     C-->|Need expertise|R
     R-->U
     C-->|No, not urgent|W
