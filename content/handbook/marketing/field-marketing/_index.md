@@ -961,7 +961,7 @@ If you are looking into a new tool, platform, or software product for your team,
 
 ### GitLab Owned Events with Partner Sponsorships
 
-*Note: This is a fairly new requirement for the Regional Marketing team and we are currently working with the legal team to create templates and a more refined process.*
+*Note: We are currently working with the Legal and Billing teams to create issue templates and a more refined process.*
 
 **SLA:** Please start working with legal as early as possible, but a quarter in advance would be preferred. 
 
@@ -988,15 +988,17 @@ If you are looking into a new tool, platform, or software product for your team,
 - Create a Billing issue in the [GitLab Finance project](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues) ([example here](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues/6709)) to request an invoice be created for the partner(s) and include the following details:
   - Requester name
   - Department: Regional Marketing
-  - Total $ amount per sponsor
-  - Invoice terms: Due upon receipt
-  - Partner(s) company name
-  - Partner(s) address
-  - Partner(s) POC name and email (the person who should recieve the invoice)
-  - PO referenced: n/a 
+  - Sponsorship fee amount
+  - Full legal business name of the sponsoring organization
+  - Complete billing address
+  - Tax identification number (EIN/VAT number as applicable)
+  - Accounts payable contact name, email, and phone number
+  - Purchase order (PO) number if required by sponsor
+  - Payment method accepted (check, wire transfer, ACH, credit card)
+  - Currency if international
   - Attach countersigned agreement(s) with partner(s)
   - Link the legal issue created in the step above
-  - Description of purpose of the payment
+  - Description of deliverables or payment details
   - Assign `@shorton77` and `@KingaPolgardi` 
 
 ### GitLab Company Information (Including Tax ID)
