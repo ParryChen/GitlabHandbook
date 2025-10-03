@@ -2,6 +2,7 @@
 title: "GitLab Data Classification Standard"
 aliases:
 - /handbook/security/data-classification-standard
+- /handbook/security/standards/data-classification-standard
 note: Do not remove alias due to extensive external use where it cannot be updated.
 toc_hide: true
 controlled_document: true
