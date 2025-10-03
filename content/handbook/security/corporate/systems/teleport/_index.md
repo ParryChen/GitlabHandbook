@@ -10,4 +10,5 @@ For help with:
 
 - Access - [open an access request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?issuable_template=Individual_Bulk_Access_Request).
 - Individual access approvals - Follow the runbook for [connecting to a database console](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/teleport/Connect_to_Database_Console_via_Teleport.md) or [rails console](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/teleport/Connect_to_Rails_Console_via_Teleport.md).
-- General assistance. Contact Infrastructure Security in [#security-help](https://gitlab.enterprise.slack.com/archives/C094L6F5D2A).
+- General assistance - [Contact Infrastructure Security](/handbook/security/product-security/infrastructure-security/_index.md#working-with-us).
+- 
