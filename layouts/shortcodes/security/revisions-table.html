@@ -1,0 +1,16 @@
+<table>
+  <tr>
+    <th>Date</th>
+    <th>Author</th>
+    <th>Notes</th>
+  </tr>
+  {{ with .Page.GitInfo }}
+    {{ range .Ancestors }} 
+      <tr>
+        <td><a href="https://gitlab.com/gitlab-com/content-sites/handbook/-/commit/{{- .Hash -}}">{{ .CommitDate.Format "2006-01-02" }}</a></td>
+        <td>{{ .AuthorName }}</td>
+        <td>{{ .Subject }}</td>
+      </tr>
+    {{ end }}
+  {{ end }}
+</table>
