@@ -6,7 +6,6 @@ description: A list of the General & Entity Specific Benefits that GitLab offers
 
 ## How Our Benefits Work
 
-
 **Company-Wide Benefits** are available to all GitLab team members worldwide, regardless of location (unless otherwise stated).
 
 **Entity-Specific Benefits** are additional benefits available to team members in countries where GitLab has established entities or uses Professional Employer Organizations (PEOs).
@@ -21,15 +20,15 @@ Additional benefits are available based on your employment location. Select your
 
 | EMEA  | Americas | APAC | Global Partners |
 |------|-----------|----------|----------|
-| [GitLab BV (Netherlands)](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/) | [GitLab Inc and GitLab Fed (US)](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/) | [GitLab PTY (Australia & New Zealand)](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/) | [Remote Technology (Brazil, Denmark, Italy, Switzerland, Hungary, and Sweden)](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/)
-| [GitLab BV (Belgium)](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/) | [GitLab Canada Corp](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/) | [GitLab GK (Japan)](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk/) | [Global Expansion (Austria, Chile, Costa Rica, Kenya, Latvia, Mexico, Philippines, South Africa, and UAE)](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/)
-| [GitLab BV (Finland)](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-finland/) |  | [GitLab Korea LTD](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits/) | [Global Upside (India)](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/global-upside-benefits-india/)
-| [GitLab LTD (UK)](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/) |  | [GitLab Singapore Pte Ltd](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/singapore-pte-ltd/) |
-| [GitLab GmbH (Germany)](https://handbook.gitlab.com/handbook/entity/gmbh-germany/) |  |  |
-| [GitLab Ireland LTD](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/) |  |  |
-| [GitLab France S.A.S.](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/) |  |  |
-| [GitLab Iberia s.r.l Spain](https://handbook.gitlab.com/handbook/entity/iberia-srl-spain/) |  |  |
-| [Gitlab Israel LTD](https://handbook.gitlab.com/handbook/entity/israel-ltd/) |  |  |
+| [GitLab BV (Netherlands)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-netherlands/) | [GitLab Inc and GitLab Fed (US)](/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/) | [GitLab PTY (Australia & New Zealand)](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/) | [Remote Technology (Brazil, Denmark, Italy, Switzerland, Hungary, and Sweden)](/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/)
+| [GitLab BV (Belgium)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-belgium/) | [GitLab Canada Corp](/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/) | [GitLab GK (Japan)](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-gk/) | [Global Expansion (Austria, Chile, Costa Rica, Kenya, Latvia, Mexico, Philippines, South Africa, and UAE)](/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/)
+| [GitLab BV (Finland)](/handbook/total-rewards/benefits/general-and-entity-benefits/bv-benefits-finland/) |  | [GitLab Korea LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/korea-ltd-benefits/) | [Global Upside (India)](/handbook/total-rewards/benefits/general-and-entity-benefits/global-upside-benefits-india/)
+| [GitLab LTD (UK)](/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/) |  | [GitLab Singapore Pte Ltd](/handbook/total-rewards/benefits/general-and-entity-benefits/singapore-pte-ltd/) |
+| [GitLab GmbH (Germany)](/handbook/entity/gmbh-germany/) |  |  |
+| [GitLab Ireland LTD](/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/) |  |  |
+| [GitLab France S.A.S.](/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/) |  |  |
+| [GitLab Iberia s.r.l Spain](/handbook/entity/iberia-srl-spain/) |  |  |
+| [Gitlab Israel LTD](/handbook/entity/israel-ltd/) |  |  |
 
 ## Company Wide Benefits - Available to All Team Members
 
@@ -45,14 +44,14 @@ Mental health support that's there when you need it most. Our comprehensive prog
 **Coverage:** Available to all team members and their dependents worldwide
 
 **Key Features:**
-- See everything Modern Health offers on the [Modern Health Handbook page](https://handbook.gitlab.com/handbook/total-rewards/benefits/modern-health/)
+- See everything Modern Health offers on the [Modern Health Handbook page](/handbook/total-rewards/benefits/modern-health/)
 - One-on-one therapy sessions with licensed therapists
 - Professional coaching for personal and career development
 - Self-guided courses and wellness resources
 - Family support including dependent coverage
 - Available in multiple languages
 
-**How to Access:** Register using the [step-by-step instructions](https://handbook.gitlab.com/handbook/total-rewards/benefits/modern-health/#team-member--family-registration) on the Modern Health handbook page
+**How to Access:** Register using the [step-by-step instructions](/handbook/total-rewards/benefits/modern-health/#team-member--family-registration) on the Modern Health handbook page
 
 </details>
 
@@ -120,7 +119,7 @@ Comprehensive parental leave to support you during one of life's most important 
 - Access to Your 4th Trimester coaching program
 - Support through #intheparenthood Slack channel
 
-For additional details on parental leave planning, commission policies during leave, and resources for returning to work, please see [Parental Leave handbook page](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
+For additional details on parental leave planning, commission policies during leave, and resources for returning to work, please see [Parental Leave handbook page](/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave).
 
 </details>
 
@@ -135,7 +134,7 @@ Returning to work after welcoming a new child is a major life transition, and yo
 - Open to all team members taking parental leave, regardless of gender
 - Participants should sign up before starting their parental leave (though you can also join while already on leave)
 - Barbara from Your 4th Trimester begins working with participants before their leave starts and continues through 30 days before their return
-- The program cost is funded under your [Growth and Development](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund) benefit
+- The program cost is funded under your [Growth and Development](/handbook/total-rewards/benefits/general-and-entity-benefits/#growth-and-development-fund) benefit
 
 **How to Apply:** To participate in this coaching program, email growth-development@gitlab.com and let Total Rewards know you'd like to join.
 
@@ -143,7 +142,7 @@ Returning to work after welcoming a new child is a major life transition, and yo
 
 #### Fertility & Family Planning
 
-Team Members can refer to their [entity-specific](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits) medical plans to understand the fertility and family planning benefits available to them, as applicable. Please contact [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382) should you have any questions.
+Team Members can refer to their [entity-specific](/handbook/total-rewards/benefits/general-and-entity-benefits/#entity-benefits) medical plans to understand the fertility and family planning benefits available to them, as applicable. Please contact [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=b7d7b30d474c069067429ee0026d4382) should you have any questions.
 
 GitLab plans to continue to iterate on fertility benefits as we evaluate and enhance our overall benefit plans. In a future state, GitLab aims to expand fertility and family planning services (including adoption support) in order to help our team members grow their families.
 
@@ -151,14 +150,14 @@ GitLab plans to continue to iterate on fertility benefits as we evaluate and enh
 
 #### Equity Compensation
 
-[Equity Compensation](https://handbook.gitlab.com/handbook/total-rewards/stock-options/) is offered to most GitLab team members. We strongly believe in team member ownership in our Company. We are in business to create value for our shareholders and we want our team members to benefit from that shared success.
+[Equity Compensation](/handbook/total-rewards/stock-options/) is offered to most GitLab team members. We strongly believe in team member ownership in our Company. We are in business to create value for our shareholders and we want our team members to benefit from that shared success.
 
 #### Incentives: Discretionary Performance & Referral Bonuses
 
 Performance and referral incentive programs that recognize your contributions and help us build our team together.
 
-- [Discretionary Bonuses](https://handbook.gitlab.com/handbook/total-rewards/incentives/#discretionary-bonuses)
-- [Referral Bonuses](https://handbook.gitlab.com/handbook/total-rewards/incentives/#referral-bonuses)
+- [Discretionary Bonuses](/handbook/total-rewards/incentives/#discretionary-bonuses)
+- [Referral Bonuses](/handbook/total-rewards/incentives/#referral-bonuses)
 
 #### Life Insurance Coverage
 
@@ -191,7 +190,7 @@ Whether you want to upskill with new certifications, attend industry conferences
 
 **Coverage Period:** January 1st - December 31st (with grace period until end of January for December courses)
 
-**How to Apply:** Visit the [Growth and Development handbook](https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/) page for application process and eligible expenses.
+**How to Apply:** Visit the [Growth and Development handbook](/handbook/people-group/learning-and-development/growth-and-development/) page for application process and eligible expenses.
 
 </details>
 
@@ -200,7 +199,7 @@ Whether you want to upskill with new certifications, attend industry conferences
 
 Resources and guidance to support your financial wellbeing and help you work toward your financial goals.
 
-**How to Access:** Review available resources on the [Financial Wellness handbook page](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/financial-wellness/)
+**How to Access:** Review available resources on the [Financial Wellness handbook page](/handbook/total-rewards/benefits/general-and-entity-benefits/financial-wellness/)
 
 </details>
 
@@ -208,13 +207,13 @@ Resources and guidance to support your financial wellbeing and help you work tow
 
 #### Flexible Paid Time Off
 
-Flexible time off designed to support your overall well-being, with the option to take up to 25 consecutive calendar days for vacation. We understand that everyone needs different amounts of time to truly disconnect and recharge - whether for travel, family moments, personal growth, or simply rest. Review the [full policy details here.](https://handbook.gitlab.com/handbook/people-group/paid-time-off/)
+Flexible time off designed to support your overall well-being, with the option to take up to 25 consecutive calendar days for vacation. We understand that everyone needs different amounts of time to truly disconnect and recharge - whether for travel, family moments, personal growth, or simply rest. Review the [full policy details here.](/handbook/people-group/paid-time-off/)
 
 #### All-Remote Work Environment
 
 GitLab's [all-remote work environment](https://about.gitlab.com/blog/the-case-for-all-remote-companies/) provides the flexibility and support you need to thrive professionally while maintaining work-life balance. Our comprehensive remote work resources help you succeed from any location, backed by a global community of team members who share the remote lifestyle.
 
-[Read stories](https://handbook.gitlab.com/handbook/company/culture/all-remote/stories/) from your colleagues and access detailed guidance on our [All Remote handbook](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#all-remote) page.
+[Read stories](/handbook/company/culture/all-remote/stories/) from your colleagues and access detailed guidance on our [All Remote handbook](/handbook/total-rewards/benefits/general-and-entity-benefits/#all-remote) page.
 
 Want to share your remote work experience? Add a remote_story: element to your team.yml entry.
 
@@ -230,7 +229,7 @@ We've got you covered from departure to return. Our 24/7 medical, safety, and se
 **Coverage:** Automatic year-round coverage for all team members
 
 **How to Access:**
-- Download the [ISOS emergency app](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#business-travel-emergency-assistance-program) using your GitLab email
+- Download the [ISOS emergency app](/handbook/total-rewards/benefits/general-and-entity-benefits/#business-travel-emergency-assistance-program) using your GitLab email
 - Note that this is not a GitLab application and is managed by ISOS. You can read more about the app [here](https://www.internationalsos.com/subscriber/assistance-app).
 - Press "Need Assistance" for immediate support
 - Alternative: Use [membership card](https://www.internationalsos.com/Private/NET_StandardMembershipCards/comprehensive.aspx?CustomerNumber=401GDA935395IT&CompanyID=GitLab%2c+Inc.&ProgramName=Assignee+%26+International+Traveler+Assistance&PhoneNum1=Philadelphia+++%2b1+215+942+8226&PhoneNum2=Sydney+++%2b61+2+9372+2468&PhoneNum3=London+++%2b44+%280%2920+8762+8008&PhoneNum4=Singapore+++%2b65+6338+7800&Language=en-US) with emergency contact details
@@ -285,7 +284,7 @@ When natural disasters or unexpected emergencies create financial hardship, GitL
 **Community Support:** GitLab established this fund with an initial contribution, and team members can choose to support their colleagues by making tax-deductible donations through the portal. Your contributions help ensure this safety net is available when fellow team members need it most.
 
 **Get Help or Contribute:**
-- **Need assistance?** Visit the [GitLab Cares Portal](https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#gitlab-cares---team-member-disaster-relief-program) to check eligibility and apply
+- **Need assistance?** Visit the [GitLab Cares Portal](/handbook/total-rewards/benefits/general-and-entity-benefits/#gitlab-cares---team-member-disaster-relief-program) to check eligibility and apply
 - **Want to contribute?** Select 'Contribute to the Fund' on the portal
 - **Tax Benefits:** Donations are tax-deductible (country-specific tax laws apply)
 
@@ -301,4 +300,4 @@ GitLab IT BV contractors are eligible for company-wide benefits but not entity-s
 
 **Changes and Updates:** GitLab continues to evaluate and enhance benefit offerings. We'll communicate any changes through official channels.
 
-**Questions?** Contact [HelpLab](https://helplab.gitlab.systems/esc) for any benefits-related questions or support.RetryClaude can make mistakes. Please double-check responses.
+**Questions?** Contact [HelpLab](https://helplab.gitlab.systems/esc) for any benefits-related questions or support.
