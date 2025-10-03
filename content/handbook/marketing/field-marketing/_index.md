@@ -971,7 +971,7 @@ If you are looking into a new tool, platform, or software product for your team,
 
 ### GitLab Owned Events with Partner Sponsorships
 
-*Note: We are currently working with the Legal and Billing teams to create issue templates and a more refined process.*
+*Note: We are currently working with the Procurement, Legal and Billing teams to create a template for this types of event in ZIP.*
 
 **SLA:** Please start working with legal as early as possible, but a quarter in advance is preferred. 
 
