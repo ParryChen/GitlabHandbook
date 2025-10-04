@@ -100,7 +100,6 @@ Chat channels:
 - Use `#content` for questions (also tag @sgittlen)
 - Use `#content-updates` to see updates on recently published articles
 - Slack @sgittlen directly
-- Add newsletter content requests to [this issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/content-ops/-/issues/902)
 
 ## Other related pages
 
