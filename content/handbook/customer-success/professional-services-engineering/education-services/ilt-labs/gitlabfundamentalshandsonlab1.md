@@ -9,19 +9,7 @@ description: "This Hands-On Guide walks you through the basics of organizing and
 
 In this lab, we will explore how we can organize work in GitLab, using groups, sub-groups, and projects.
 
-## Task A. Viewing a group structure
-
-To start, in the left sidebar, select **Groups**.
-
-1. In the **Groups** section, select the dropdown arrow on the left of **Training Users**. 
-
-1. Below **Training users**, you should now see a group with a name like **Session <string of characters and numbers>**.
-
-1. Click the dropdown arrow next to the **Session** group. You should now see a group named **My Test Group - <string of characters and numbers>**. Click this group to access it.
-
-This navigation shows an example of groups and subgroups. In the ILT GitLab instance, the **Training Users** group is a top-level group. This means that it is not part of any other groups in the instance. The **Training Users** group contains a set of subgroups, which represent classes running in the instance. Each of these subgroups is given a name like **Session <string of characters and numbers>**. Inside of these groups is a set of subgroups, one group for each student in the class. The **My Test Group** subgroup is your own group, which you can organize and modify in any way you like.
-
-## Task B. Creating a Group Structure
+## Task A. Creating a Group Structure
 
 To start, make sure you are in the **My Test Group** subgroup. For this task, imagine you are working at a company with two departments: Development, and QA. These departments have the following projects:
 
