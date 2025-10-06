@@ -292,15 +292,16 @@ The metadata file holds the following information:
 
 Example metadata file:
 
-```ndjson
-{"instance_version":"17.0.0"}
-{"instance_enterprise":true}
-{"export_tag":"export_2025-09-18_1hrwkrv"}
-{"source_hostname":"https://airgappedinstance.com"}
-{"batched":true}
-{"entities_mapping":
+```json
+{
+  "instance_version":"17.0.0",
+  "instance_enterprise":true,
+  "export_tag":"export_2025-09-18_1hrwkrv",
+  "source_hostname":"https://airgappedinstance.com",
+  "batched":true,
+  "entities_mapping":
   {
-    "top_level_group":"group_1"
+    "top_level_group":"group_1",
     "top_level_group/group":"group_2",
     "top_level_group/group/first_project":"project_1",
     "top_level_group/group/second_project":"project_2",
@@ -333,7 +334,7 @@ In direct transfer, the destination instance periodically queries the status of 
 
 #### New offline transfer models and relationships
 
-The only new model is `OfflineTransfers::ExportStatus` in order to connect all related `BulkImports::Export` records and determine an overall export status. `OfflineTransfers::ExportStatus` would also serve as a source of truth for compiling export metadata to be written to `metadata.ndjson`.
+The only new model is `OfflineTransfers::ExportStatus` in order to connect all related `BulkImports::Export` records and determine an overall export status. `OfflineTransfers::ExportStatus` would also serve as a source of truth for compiling export metadata to be written to `metadata.json`.
 
 `BulkImports::Configuration` attributes needed for offline transfer imports will be reused for `OfflineTransfers::ExportStatus` to store object storage export credentials on the source. `BulkImports::Export` and `BulkImports::ExportBatch` will continue to be used for offline exports, but `BulkImports::ExportUpload` records will not be created. Instead, compressed export files will be uploaded directly to the object storage location configured in `BulkImports::Configuration`.
 
@@ -387,8 +388,8 @@ The process for exporting relations will be nearly identical to the export proce
 1. Once validations pass, `OfflineTransfers::Export::CreateService` creates a new `OfflineTransfers::ExportStatus` and begins the export using a new async worker, `OfflineTransfers::ExportWorker` and returns a success message to the user. This new worker will function similarly to `BulkImportWorker`.
 1. `OfflineTransfers::ExportWorker` executes a new service, `OfflineTransfers::Export::ProcessService`, which executes `BulkImports::ExportService` for each entity provided. This worker re-enqueues itself on a delay while exports are still processing.
 1. `BulkImports::Export` are created and exported the same as they are in direct transfer, however, export files are written to the configured object storage instead of creating `BulkImports::ExportUpload` objects.
-1. Once the exports are complete, `OfflineTransfers::Export::ProcessService` writes the `metadata.ndjson` based on `OfflineTransfers::ExportStatus` attributes, its `BulkImports::Export`s, instance metadata, and `BulkImport::Configuration`. A new service may be the best approach for writing `metadata.ndjson` files.
-2. Finally, `OfflineTransfers::Export::ProcessService` sets the status of the `OfflineTransfers::ExportStatus` to `complete` and sends a notification email to the exporting user.
+1. Once the exports are complete, `OfflineTransfers::Export::ProcessService` writes the `metadata.json` based on `OfflineTransfers::ExportStatus` attributes, its `BulkImports::Export`s, instance metadata, and `BulkImport::Configuration`. A new service may be the best approach for writing `metadata.json` files.
+1. Finally, `OfflineTransfers::Export::ProcessService` sets the status of the `OfflineTransfers::ExportStatus` to `complete` and sends a notification email to the exporting user.
 
 ### User Contribution Mapping
 
@@ -401,7 +402,7 @@ The process for exporting relations will be nearly identical to the export proce
 
 **Proposed solution:**
 
-Given these challenges, exporting users must provide a source hostname when generating an offline transfer export. For convenience, it will be written to `metadata.ndjson` so the importing user does not need to re-specify it. The export UI, when it comes time to implement it, must warn the user that this is the hostname users will see on the destination when accepting their placeholder user reassignments. Using a different hostname on subsequent imports will result in users having to accept placeholder reassignments a second time.
+Given these challenges, exporting users must provide a source hostname when generating an offline transfer export. For convenience, it will be written to `metadata.json` so the importing user does not need to re-specify it. The export UI, when it comes time to implement it, must warn the user that this is the hostname users will see on the destination when accepting their placeholder user reassignments. Using a different hostname on subsequent imports will result in users having to accept placeholder reassignments a second time.
 
 Additionally, the email to accept user contributions must be updated to display a warning that the source hostname was manually entered by a user and it should not be trusted. It should also explicitly tell the user that the import type was offline transfer. This way, a malicious user can't send a reassignment request to a user from offline transfer where the source hostname was manually set to a trusted domain like `https://github.com`.
 
