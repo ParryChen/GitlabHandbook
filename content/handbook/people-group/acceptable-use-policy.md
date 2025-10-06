@@ -42,7 +42,7 @@ All GitLab data is categorized and must be handled in accordance with the [Data 
 
 ### Customer Support Data Exception
 
-While access to RED data on non-approved systems is generally prohibited as outlined in the GitLab [Data Classification Standard](/handbook/security/standards/data_classification_standard/), a limited exception exists for team members providing technical support to customers.
+While access to RED data on non-approved systems is generally prohibited as outlined in the GitLab [Data Classification Standard](/handbook/security/policies_and_standards/data-classification-standard/), a limited exception exists for team members providing technical support to customers.
 
 Team members are permitted to migrate RED classified customer data to their GitLab-managed laptops solely for the purposes of providing customer support services. This exception is subject to the following requirements:
 
