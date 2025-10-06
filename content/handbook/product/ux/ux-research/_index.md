@@ -79,7 +79,7 @@ Every quarter, we assess:
 
 The UX Research team researches customers, end users, potential users, stakeholders, competitor users, and specialized user groups to ensure the product meets diverse needs and expectations.
 
-#### How the UX Research team works
+#### How we research
 
 Using a range of research methodologies (including user interviews, surveys, usability testing, diary studies, and card sorting) we collect raw data on user behaviors, needs, and preferences.
 
