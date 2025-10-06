@@ -39,7 +39,7 @@ We build instrumentation that provides continuous insights with minimal ongoing 
 Our instrumentation strategy: 
 
 - We work with cross functional partners to identify [critical user experiences](/handbook/product/ux/tracking-critical-experiences/) to track 
-- We report openly and frequently with dashboards for leading indicators, deep-dives for strategic insights intervention 
+- We identify and report openly and frequently on core UX quality metrics and deep-dives for strategic insights intervention 
 - We work with our counterparts to prioritize improvements when metrics drop below defined thresholds 
 
 ### How We Say No
