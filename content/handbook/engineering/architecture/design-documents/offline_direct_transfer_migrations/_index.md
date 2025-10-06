@@ -331,9 +331,64 @@ The `user_contributions` relation export file was implemented in direct transfer
 
 In direct transfer, the destination instance periodically queries the status of exporting relations. There's no export-side process to determine when relation exports are done and ready to be transferred to an object storage location accessible to the destination instance. New models will need to be made within GitLab so that export progress can be tracked, the user can be notified when the export is complete, and export errors can be better tracked.
 
-#### GitLab Export Architecture
+#### New offline transfer models and relationships
 
-To facilitate offline transfer exports from the source instance without a destination instance driving the export, we will need to introduce new models to track export progress on the source.
+The only new model is `OfflineTransfers::ExportStatus` in order to connect all related `BulkImports::Export` records and determine an overall export status. `OfflineTransfers::ExportStatus` would also serve as a source of truth for compiling export metadata to be written to `metadata.ndjson`.
+
+`BulkImports::Configuration` attributes needed for offline transfer imports will be reused for `OfflineTransfers::ExportStatus` to store object storage export credentials on the source. `BulkImports::Export` and `BulkImports::ExportBatch` will continue to be used for offline exports, but `BulkImports::ExportUpload` records will not be created. Instead, compressed export files will be uploaded directly to the object storage location configured in `BulkImports::Configuration`.
+
+```mermaid
+---
+title: Offline transfer export model relationships
+config:
+  class:
+    hideEmptyMembersBox: true
+---
+classDiagram
+    class OfflineTransfersExport["OfflineTransfers::ExportStatus"] {
+      +Enum status
+      +Boolean batched
+    }
+
+    class BulkImportsExport["BulkImports::Export"] {
+      +Enum status
+    }
+
+    class BulkImportsConfiguration["BulkImports::Configuration"] {
+      +Boolean offline
+      +String export_prefix
+      +String bucket
+      +String source_hostname
+      +Hash offline_entities_mapping
+      +AttrEncrypted<Hash> object_storage_credentials
+    }
+
+    class BulkImportsExportUpload["BulkImports::ExportUpload"]
+
+    class BulkImportsExportBatch["BulkImports::ExportBatch"]
+
+    %% Relationships
+    OfflineTransfersExport "*" -- "1" User
+    OfflineTransfersExport "0..1" -- "*" BulkImportsExport
+    OfflineTransfersExport "0..1" -- "1" BulkImportsConfiguration
+
+    BulkImportsExport "1" -- "0..1" BulkImportsExportUpload
+    BulkImportsExport "1" -- "*" BulkImportsExportBatch
+    BulkImportsExportBatch "0..1" -- "0..1" BulkImportsExportUpload
+```
+
+#### Backend Export Process
+
+The process for exporting relations will be nearly identical to the export process in direct transfer. However, a new worker on the source instance will orchestrate exporting entities instead of the destination instance:
+
+1. The user calls an API endpoint with object storage credentials, configuration, and a list of entities to export.
+1. The API endpoint executes a new service, `OfflineTransfers::Export::CreateService` to create an `OfflineTransfers::ExportStatus`
+1. `OfflineTransfers::Export::CreateService` validates the configuration, the user's permissions for the entities provided and access to the object storage provider. If any are invalid, it returns and error which is served to the user.
+1. Once validations pass, `OfflineTransfers::Export::CreateService` creates a new `OfflineTransfers::ExportStatus` and begins the export using a new async worker, `OfflineTransfers::ExportWorker` and returns a success message to the user. This new worker will function similarly to `BulkImportWorker`.
+1. `OfflineTransfers::ExportWorker` executes a new service, `OfflineTransfers::Export::ProcessService`, which executes `BulkImports::ExportService` for each entity provided. This worker re-enqueues itself on a delay while exports are still processing.
+1. `BulkImports::Export` are created and exported the same as they are in direct transfer, however, export files are written to the configured object storage instead of creating `BulkImports::ExportUpload` objects.
+1. Once the exports are complete, `OfflineTransfers::Export::ProcessService` writes the `metadata.ndjson` based on `OfflineTransfers::ExportStatus` attributes, its `BulkImports::Export`s, instance metadata, and `BulkImport::Configuration`. A new service may be the best approach for writing `metadata.ndjson` files.
+2. Finally, `OfflineTransfers::Export::ProcessService` sets the status of the `OfflineTransfers::ExportStatus` to `complete` and sends a notification email to the exporting user.
 
 ### User Contribution Mapping
 
