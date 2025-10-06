@@ -108,7 +108,6 @@ This section will list the top three most recent, exciting accomplishments from 
 
 {{< team-by-manager-role role="Engineering Manager(.*)Pipeline Authoring" >}}
 
-
 ## Stable Counterparts
 
 To find our stable counterparts, look at the Pipeline Authoring [product category listing](/handbook/product/categories/#pipeline-authoring-group).
