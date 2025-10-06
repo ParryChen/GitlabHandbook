@@ -4,7 +4,7 @@ description: "We drive **competitive advantage** by delivering **high-impact** i
 ---
 The UX Research team at GitLab has three functions: User Experience (UX) Research, [Research Operations (ReOps)](/handbook/product/ux/ux-research-coordination/),
 
-```
+```text
  and [Service Design](/handbook/product/ux/ux-research/service-design/).
 ```
 
@@ -42,7 +42,7 @@ We build instrumentation that provides continuous insights with minimal ongoing 
 
 Our instrumentation strategy: 
 
-```
+```text
 - We work with cross functional partners to identify [critical user experiences](/handbook/product/ux/tracking-critical-experiences/) to track 
 ```
 
@@ -229,7 +229,7 @@ Below is a full list of our UX Research team handbook content:
 - [The IP Assignment and when to show it](/handbook/product/ux/ux-research-coordination/ip-assignment/)
 - [How to fill in for a UX Research Operations Coordinator](/handbook/product/ux/ux-research-coordination/research-coordinator-fill-in/)
 - [UX Research growth and development](/handbook/product/ux/ux-research/ux-research-growth-and-development/)
-- [Non-Disclosure Agreements for UX Research](/handbook/product/ux/ux-research-coordination/NDAs/)
+- [Non-Disclosure Agreements for UX Research](/handbook/product/ux/ux-research-coordination/ndas)
 - [How to publish a blog post to encourage community contributions on Actionable Insights](/handbook/product/ux/ux-research/community-contributions-for-actionable-insights/)
 - [How to Conduct UX Research Workshops](/handbook/product/ux/ux-research/how-to-conduct-ux-research-workshops)
 - [How to use AI in UX research](/handbook/product/ux/how-we-work/ai-usage/)
@@ -238,7 +238,7 @@ Below is a full list of our UX Research team handbook content:
 
 - [UXR Operations Coordination at GitLab](/handbook/product/ux/ux-research-coordination/)
 - [Recruitment methods](/handbook/product/ux/ux-research-coordination/recruitment-methods)
-- [Research participation gratuities](/handbook/product/ux/ux-research-coordination/incentives)
+- [Research participation gratuities](/handbook/product/ux/ux-research-coordination/participation-gratuities/)
 - [Getting the word out about research insights](/handbook/product/ux/ux-research-coordination/shareouts)
 - [ReOps procurement best practices](/handbook/product/ux/ux-research-coordination/reops-procurement)
 - [Finding SaaS users](/handbook/product/ux/ux-research/finding-saas-users/)
