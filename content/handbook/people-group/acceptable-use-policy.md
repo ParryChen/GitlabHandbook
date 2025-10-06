@@ -41,16 +41,16 @@ Linux users must install [SentinelOne](https://internal.gitlab.com/handbook/it/e
 All GitLab data is categorized and must be handled in accordance with the [Data Classification Standard](/handbook/security/standards/data-classification-standard/). All computing assets that connect to any part of the GitLab network, or 3rd party services that are used by GitLab, must comply with the applicable standards.
 
 ### Customer Support Data Exception
-While access to RED data on non-approved systems is generally prohibited as outlined in the GitLab [Data Classification Standard](/handbook/security/standards/data-classification-standard/), a limited exception exists for Customer Support operations.
+While access to RED data on non-approved systems is generally prohibited as outlined in the GitLab [Data Classification Standard](/handbook/security/standards/data-classification-standard/), a limited exception exists for team members providing technical support to customers.
 
-Teammembers are permitted to migrate RED classified customer data to their GitLab-managed laptops solely for the purposes of providing customer support services. This exception is subject to the following requirements:
+Team members are permitted to migrate RED classified customer data to their GitLab-managed laptops solely for the purposes of providing customer support services. This exception is subject to the following requirements:
 
 - Data migration is only permitted for active customer support cases
 - Customer data must be promptly deleted immediately upon resolution of the support case
   - On macOS, this must include emptying the Trash, or using the `rm` command-line utility (which skips the Trash).
 - All data handling activities must be logged and documented within the ZenDesk ticket
 
-Important: Migrating customer data to local machines is prohibited for all other business operations outside of providing customer support. Team members requiring similar data access for other purposes must follow the [Security and Technology Policy Exception Process](https://handbook.gitlab.com/handbook/security/security-and-technology-policy-exception/#exceptions) or contact the Security or Privacy teams with questions before proceeding.
+Important: Migrating customer data to local machines is prohibited for all other business operations outside of providing customer support. Team members requiring similar data access for other purposes must follow the [Security and Technology Policy Exception Process](/handbook/security/security-and-technology-policy-exception/#exceptions) or contact the Security or Privacy teams with questions before proceeding.
 
 ### Open source libraries
 
