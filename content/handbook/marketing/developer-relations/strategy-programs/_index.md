@@ -25,7 +25,6 @@ Our main responsibilities are:
 
 Please see the [Developer Relations Program Manager Job Family](/job-families/marketing/devrel-program-manager/) for more details about individual roles on the team.
 
-
 ## What are we working on?
 
 For visibility into our ongoing work please refer to the [Strategy Programs group](https://gitlab.com/gitlab-org/developer-relations/strategy-programs).
@@ -45,12 +44,12 @@ For more information about specific programs in each area please check the handb
 
 | Focus Area | Handbook Page | Marketing Page | Main Programs | Email Address |
 |-----------|-----------|-----------|-----------|-----------|
-| Education Programs | [Handbook](/handbook/marketing/developer-relations/community-programs/education-program/) | [Website](https://about.gitlab.com/solutions/education/) | [GitLab for Education Application](https://about.gitlab.com/solutions/education/join/) | `education@gitlab.com` |
-| Open Source Programs | [Handbook](/handbook/marketing/developer-relations/community-programs/open-source-program/) | [Website](https://about.gitlab.com/solutions/open-source/) | [GitLab for Open Source Application](https://about.gitlab.com/solutions/open-source/join/) | `opensource@gitlab.com` |
+| Education Programs | [Handbook](/handbook/marketing/developer-relations/strategy-programs/education-program/) | [Website](https://about.gitlab.com/solutions/education/) | [GitLab for Education Application](https://about.gitlab.com/solutions/education/join/) | `education@gitlab.com` |
+| Open Source Programs | [Handbook](/handbook/marketing/developer-relations/strategy-programs/open-source-program/) | [Website](https://about.gitlab.com/solutions/open-source/) | [GitLab for Open Source Application](https://about.gitlab.com/solutions/open-source/join/) | `opensource@gitlab.com` |
 | Contributors Programs | Handbook(TBD) | [Website](https://contributors.gitlab.com) | [Co-Create](https://about.gitlab.com/solutions/startups/join/), [Notable Contributors](https://contributors.gitlab.com/docs/notable-contributors) | `contributors@gitlab.com` |
 
 The following GitLab programs are not part of the Developer Relations Strategy Programs. For more information about these programs, please refer to their handbook pages:
 
 * **GitLab for Non-Profits Program**: [Handbook](/handbook/legal/esg/#gitlab-for-non-profits)  
 Managed by GitLab Environment, Social, and Governance (ESG)
-* **GitLab for Startups**: [Handbook](/handbook/marketing/developer-relations/community-programs/startups-program/)
+* **GitLab for Startups**: [Handbook](/handbook/marketing/developer-relations/strategy-programs/startups-program/)

@@ -6,11 +6,11 @@ description: Instructions for redirecting community programs subscription inquir
 
 GitLab offers several programs to help introduce GitLab's most powerful features to communities who may not otherwise have the means to access them. These include:
 
-- [GitLab for Education](/handbook/marketing/developer-relations/community-programs/education-program/)
-- [GitLab for Open Source](/handbook/marketing/developer-relations/community-programs/open-source-program/)
-- [GitLab for Startups](/handbook/marketing/developer-relations/community-programs/startups-program/)
+- [GitLab for Education](/handbook/marketing/developer-relations/strategy-programs/education-program/)
+- [GitLab for Open Source](/handbook/marketing/developer-relations/strategy-programs/open-source-program/)
+- [GitLab for Startups](/handbook/marketing/developer-relations/strategy-programs/startups-program/)
 
-[The Community Programs team](/handbook/marketing/developer-relations/community-programs/) is the DRI for these programs.
+[The Strategy Programs team](/handbook/marketing/developer-relations/strategy-programs/) is the DRI for these programs.
 
 For registered non-profit organizations, GitLab also offers discounts. Contact GitLab's [Environmental, Social, and Governance (ESG) team](/handbook/legal/esg/#faq) for more information regarding this program.
 

@@ -264,9 +264,9 @@ From the beginning, GitLab has been an [open source project](/handbook/company/s
 
 The [Developer Relations](/handbook/marketing/developer-relations/) team supports GitLab’s mission by working with our community to ensure they receive support and recognition for contributing to GitLab. This involves a multifaceted approach that includes creating educational content, organizing events and workshops, developing programs, and providing platforms for knowledge exchange and collaboration. The team focuses not only on promoting GitLab’s features and capabilities but also on actively listening to and incorporating feedback from our community to inform product development and improvements.
 
-##### GitLab Community Programs
+##### GitLab Strategy Programs
 
-GitLab’s [Community Programs](/handbook/marketing/developer-relations/community-programs/) aim to put GitLab’s most powerful features in the hands of communities that may not otherwise have the means to access them, helping them to grow and thrive. Members of the Community Programs team serve as liaisons, tracking the ways their respective communities prefer using GitLab and translating that knowledge into insights that help GitLab create a better product.
+GitLab’s [Strategy Programs](/handbook/marketing/developer-relations/strategy-programs/) aim to put GitLab’s most powerful features in the hands of communities that may not otherwise have the means to access them, helping them to grow and thrive. Members of the Strategy Programs team serve as liaisons, tracking the ways their respective communities prefer using GitLab and translating that knowledge into insights that help GitLab create a better product.
 
 While each program is unique in its organization and execution, benefits may include:
 
