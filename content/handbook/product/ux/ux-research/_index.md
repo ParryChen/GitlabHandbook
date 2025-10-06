@@ -38,7 +38,7 @@ We build instrumentation that provides continuous insights with minimal ongoing 
 
 Our instrumentation strategy: 
 
-- We identify core user experience (UX) metrics to track, such as satisfaction, perceived efficiency, funnel of feature activation vs abandonment 
+- We work with cross functional partners to identify [critical user experiences](/handbook/product/ux/tracking-critical-experiences/) to track 
 - We report openly and frequently with dashboards for leading indicators, deep-dives for strategic insights intervention 
 - We work with our counterparts to prioritize improvements when metrics drop below defined thresholds 
 
