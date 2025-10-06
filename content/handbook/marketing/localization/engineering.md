@@ -117,13 +117,13 @@ Localization Engineering helps review MRs that are authored in Decap CMS by the 
 
 [Work in progress guidelines](https://gitlab.com/gitlab-com/localization/docs-site-localization/-/blob/main/translation_mr_review_workflow.md)
 
-### GitLab product documentation projects automation
+### GitLab Technical Documentation fork automation
 
-#### Automated Sync process
+#### Automated Sync process of the forks
 
-We have automated the content synching between upstream [Technical Documentation projects](https://handbook.gitlab.com/handbook/marketing/localization/engineering/#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork). Here's how the process works:
+We have automated the content synching between upstream [Technical Documentation projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork). Here's how the process works:
 
-* The sync between `master`/`main` branch from [upstream projects](https://handbook.gitlab.com/handbook/marketing/localization/engineering/#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/ pipeline-sync-test/automate-tech-docs-fork) are completed using [project mirroring](https://docs.gitlab.com/user/project/repository/mirror/). 
+* The sync between `master`/`main` branch from [upstream projects](#translation-content-sources) and [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) using the project: [Automate tech docs fork](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork) are completed using [project mirroring](https://docs.gitlab.com/user/project/repository/mirror/). 
 * At the top of each hour, a [pipeline sync](https://gitlab.com/gitlab-com/localization/pipeline-sync-test/automate-tech-docs-fork/-/pipelines) merges the changes from master/main branch of the [downstream forks](https://gitlab.com/gitlab-com/localization/tech-docs-forked-projects/prod) to it's `main-translation` branch.
 
 #### Localization Alerts Channel
