@@ -392,7 +392,7 @@ WHERE LOWER(name) IN ($username);
   * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
 * ***State:* User does not exist in Snowflake:**
   * Create user in Snowflake
-      * via CI job `👥 users_snowflake_provisioning_snowflake`
+    * via CI job `👥 users_snowflake_provisioning_snowflake`
   * Update [`roles.yml`](https://gitlab.com/gitlab-data/snowflake-permissions/-/blob/main/roles.yml) with the additional roles and/or permissions needed in accordance with our [Snowflake Permissions Paradigm](/handbook/enterprise-data/platform/#snowflake-permissions-paradigm)
 
 </details>
