@@ -51,7 +51,7 @@ Please note that even if there is not a sales related opportunity on an account,
 
 GitLab does not currently have routing in place for leads related to Community Programs. If you are routed a lead that has contacted GitLab about a Community Program, please reply directly to the lead with the appropriate response whenever possible. Consider using one of [Community Programs' email templates](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/) to structure correspondence. Replying directly provides the optimal experience for the wider community member and the most efficient path for everyone.
 
-Please use the [lead routing workflow](/handbook/marketing/developer-relations/strategy-programs/#inbound-sales-requests-routing-workflows) to determine the best course of action.
+Please use the [lead routing workflow](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#inbound-sales-requests-routing-workflows) to determine the best course of action.
 
 Please do not forward leads or emails from individual program members to Community Programs team members' personal email addresses. With 4,700 license holders (and growing), we are not able to provide efficient and optimal response times from personal email addresses.
 
@@ -63,7 +63,7 @@ Below are details on the application process most pertinent to Sales team member
 
 ### Application
 
-The Community Programs team uses a third party vendor, [SheerID](https://www.sheerid.com/), to host the application forms for its programs. More details are in the [Application](/handbook/marketing/developer-relations/community-programs/community-programs-workflows/#automated-applications-workflow-overview) section of the Community Programs handbook page.
+The Community Programs team uses a third party vendor, [SheerID](https://www.sheerid.com/), to host the application forms for its programs. More details are in the [Application](/handbook/marketing/developer-relations/strategy-programs/community-programs-workflows/#automated-applications-workflow-overview) section of the Community Programs handbook page.
 
 Important points:
 
