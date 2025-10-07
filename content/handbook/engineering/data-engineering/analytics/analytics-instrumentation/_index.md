@@ -190,7 +190,7 @@ We orient our planning around the code-cut off as the last day of the milestone
 
 - **Timeline**: 2 weeks prior to code cut-off in month N
 
-- **Tasks**:
+##### Tasks
 
 1. Initial Planning
     1. PM: Milestone planning issue gets created ([example](https://gitlab.com/gitlab-org/analytics-instrumentation/-/issues/623)).
@@ -216,9 +216,9 @@ We orient our planning around the code-cut off as the last day of the milestone
 
 #### 2. Development Phase
 
-- **Timeline**:
+- **Timeline**: Monday after code cut-off in Month N to code cut-off in Month N+1
 
-- **Tasks**:
+##### Tasks
 
 1. Engineers: Work on the issues in the milestone based on the outlined priority:
     1. Engineers assign themselves to issues based on interest/experience.
