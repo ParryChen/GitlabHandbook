@@ -68,6 +68,6 @@ Exceptions to this policy will be managed in accordance with the [Information Se
 - [PostgreSQL Database Restore Validation Pipeline Runs](https://ops.gitlab.net/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-gprd/-/pipelines)
 - [Gitaly snapshot verification Project](https://gitlab.com/gitlab-com/gl-infra/data-access/durability/gitlab-restore/gitaly-snapshot-verification)
 - [Gitaly snapshot verification Project Pipeline Runs](https://ops.gitlab.net/gitlab-com/gl-infra/data-access/durability/gitlab-restore/postgres-prdsub/-/pipelines)
-- [Records Retention & Disposal](/handbook/security/standards/records-retention-deletion/)
+- [Records Retention & Disposal](/handbook/security/policies_and_standards/records-retention-deletion/)
 - [Disaster Recovery runbooks](https://runbooks.gitlab.com/disaster-recovery/recovery/)
 - [GameDays](https://gitlab.com/gitlab-com/runbooks/-/blob/master/docs/disaster-recovery/gameday.md)
