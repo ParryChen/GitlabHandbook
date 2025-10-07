@@ -43,6 +43,7 @@ It is the responsibility of each engineering group to create and maintain their 
 We are actively monitoring the overall health of internal events via [Monte Carlo alerts and Tableau dashboards](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/monitoring_troubleshooting/#snowplow).
 
 ### Billing Events
+
 We provide tooling to allow for emitting billing events across Gitlab's services, also via the internal events system. You can find more details about the Usage Billing documentation [here](https://docs.google.com/document/d/1uJXz4PaRysMPS6yAo8V9W_gOFp4qb27a-q0VYGz1-04/edit?tab=t.0#heading=h.wgt8cuxlxai7).
 
 ### Service Ping Metrics
@@ -233,7 +234,6 @@ We orient our planning around the code-cut off as the last day of the milestone
     1. Engineers assign themselves to issues based on interest/experience.
     2. If no more issues are available in the milestone, they first check if they can take over or help with problems in the milestone assigned to another engineer. Otherwise, they inform the EM, who pulls in issues from the next milestone.
 
-
 #### Milestone Capacity
 
 Our milestone capacity tells us how many issue weights we can expect to complete in a given milestone. To estimate this we calculate the average daily weight completed by an engineer per day across the previous three milestones. This is multiplied with the actual working days available to us in a given milestone.
@@ -419,7 +419,6 @@ Incidents may manifest through:
 - **Processing Failures:** Pipeline breakages, ETL/ELT job failures, model errors, or instrumentation logic failures that impact downstream processes
 - **Security Concerns:** Unauthorized data exposure, access control breaches, or data leakage
 - **Collection Disruptions:** Interruption to event tracking, data capture mechanisms, or source system failures
-
 
 Incident Criteria - not all issues qualify as incidents. An incident must meet one or more of these criteria:
 
