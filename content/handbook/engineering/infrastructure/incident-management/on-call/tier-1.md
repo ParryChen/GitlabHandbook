@@ -8,7 +8,7 @@ Tier 1 Rotations refer to on-call rotations that respond to pages from automated
 
 ### SRE EOC GitLab.com
 
-- Rotation Leader: Devin Sylva
+- Rotation Leader: Sarah Walker
 - Coverage: 24x7
 - Schedule: [schedule](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt/-/blob/main/environments/pagerduty/sre_locals.tf?ref_type=heads)
 
@@ -26,6 +26,6 @@ Tier 1 Rotations refer to on-call rotations that respond to pages from automated
 
 ### Incident Managers (aka IMOC)
 
-- Rotation Leader: Sarah Walker
+- Rotation Leader: Devin Sylva
 - Coverage: 24x7
 - Schedule: [schedule](https://ops.gitlab.net/gitlab-com/gl-infra/config-mgmt/-/blob/main/environments/pagerduty/im_locals.tf?ref_type=heads)
