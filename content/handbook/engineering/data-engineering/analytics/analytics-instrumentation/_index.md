@@ -144,6 +144,17 @@ We use issue boards to track issue progress on a daily basis. Issue boards are o
 - [**Analytics Instrumentation Issue Board - Current Milestone**](https://gitlab.com/groups/gitlab-org/-/boards/5071664?milestone_title=Started)
 - [**Analytics Instrumentation Issue Board _- by milestone_**](https://gitlab.com/groups/gitlab-org/-/boards/2774881?scope=all&not[label_name][]=product%20work&not[label_name][]=Technical%20Writing&not[label_name][]=UX)
 
+### Issue Labels
+We use the following labels to track epics and issues under each of our goals from our product direction. Every Issue or Epic we work on shall have at least one of the following labels to indicate how it contributes to our overall goals.
+
+| Goals from Product Direction | Label |
+| -- | -- |
+| Easy Instrumentation |  `~"Analytics Instrumentation::Easy Instrumentation"` |
+| Broaden Instrumentation Coverage |  `~"Analytics Instrumentation::Broaden Instrumentation Coverage"` |
+| Deepen Instrumentation Adoption |  `~"Analytics Instrumentation::Deepen Instrumentation Adoption"` |
+| Data Quality |  `~"Analytics Instrumentation::Data Quality"` |
+| Engineering & Tech Debt |  `~"Analytics Instrumentation::Engineering & Tech Debt"` |
+
 ### Picking something to work on
 
 Engineers can find and open [the board for the current milestone](https://gitlab.com/groups/gitlab-org/-/boards/5071664?milestone_title=Started).
