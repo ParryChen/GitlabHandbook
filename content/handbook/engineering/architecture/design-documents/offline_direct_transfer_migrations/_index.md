@@ -297,7 +297,7 @@ Example metadata file:
   "instance_version":"17.0.0",
   "instance_enterprise":true,
   "export_tag":"export_2025-09-18_1hrwkrv",
-  "source_hostname":"https://airgappedinstance.com",
+  "source_hostname":"https://offline-environment-gitlab.example.com",
   "batched":true,
   "entities_mapping":
   {
@@ -378,18 +378,18 @@ classDiagram
     BulkImportsExportBatch "0..1" -- "0..1" BulkImportsExportUpload
 ```
 
-#### Backend Export Process
+#### Backend export process
 
 The process for exporting relations will be nearly identical to the export process in direct transfer. However, a new worker on the source instance will orchestrate exporting entities instead of the destination instance:
 
 1. The user calls an API endpoint with object storage credentials, configuration, and a list of entities to export.
-1. The API endpoint executes a new service, `OfflineTransfers::Export::CreateService` to create an `OfflineTransfers::ExportStatus`
-1. `OfflineTransfers::Export::CreateService` validates the configuration, the user's permissions for the entities provided and access to the object storage provider. If any are invalid, it returns and error which is served to the user.
-1. Once validations pass, `OfflineTransfers::Export::CreateService` creates a new `OfflineTransfers::ExportStatus` and begins the export using a new async worker, `OfflineTransfers::ExportWorker` and returns a success message to the user. This new worker will function similarly to `BulkImportWorker`.
+1. The API endpoint executes a new service, `OfflineTransfers::Export::CreateService`, to create `OfflineTransfers::ExportStatus`.
+1. `OfflineTransfers::Export::CreateService` validates the configuration, the user's permissions for the entities, and access to the object storage provider. If any is invalid, an error is returned to the user.
+1. When validations pass, `OfflineTransfers::Export::CreateService` creates a new `OfflineTransfers::ExportStatus`. It begins the export using a new async worker, `OfflineTransfers::ExportWorker`, and returns a success message to the user. This new worker will function similarly to `BulkImportWorker`.
 1. `OfflineTransfers::ExportWorker` executes a new service, `OfflineTransfers::Export::ProcessService`, which executes `BulkImports::ExportService` for each entity provided. This worker re-enqueues itself on a delay while exports are still processing.
-1. `BulkImports::Export` are created and exported the same as they are in direct transfer, however, export files are written to the configured object storage instead of creating `BulkImports::ExportUpload` objects.
-1. Once the exports are complete, `OfflineTransfers::Export::ProcessService` writes the `metadata.json` based on `OfflineTransfers::ExportStatus` attributes, its `BulkImports::Export`s, instance metadata, and `BulkImport::Configuration`. A new service may be the best approach for writing `metadata.json` files.
-1. Finally, `OfflineTransfers::Export::ProcessService` sets the status of the `OfflineTransfers::ExportStatus` to `complete` and sends a notification email to the exporting user.
+1. `BulkImports::Export` is created and exported like in direct transfer. However, export files are written to the configured object storage instead of creating `BulkImports::ExportUpload` objects.
+1. When the exports are complete, `OfflineTransfers::Export::ProcessService` writes `metadata.json` based on `OfflineTransfers::ExportStatus` attributes, its `BulkImports::Export`, instance metadata, and `BulkImport::Configuration`. A new service might be the best approach for writing `metadata.json` files.
+1. `OfflineTransfers::Export::ProcessService` sets the status of `OfflineTransfers::ExportStatus` to `complete` and sends a notification email to the exporting user.
 
 ### User Contribution Mapping
 
