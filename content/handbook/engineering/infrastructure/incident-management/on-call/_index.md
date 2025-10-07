@@ -86,7 +86,7 @@ If you are on-call, you are expected to:
 1. If you are sick and will not be able to work, you should not be on-call. When you inform your manager of your sick day, let them know that you are on-call and they will arrange cover.
 1. If a personal emergency happens during your shift, in your message to your manager that you will be away you should let them know that you are on-call for this rotation. The manager will take responsibility for finding you cover.
 1. Acknowledge a page within 15 minutes and be at your place of work shortly thereafter to assist with incident resolution.
-1. If you will be on extended leave, you need to contact your toation owner to adjust the on-call schedule.
+1. If you will be on extended leave, you need to contact your rotation leader to adjust the on-call schedule.
 
 **Exceptions to the above**
 
