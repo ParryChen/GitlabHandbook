@@ -124,7 +124,6 @@ We use the issue `Status` field to indicate state, following the [Product Develo
 - **Cadence:** Every week
 - **Output:** Up-to-date [Rolling Backlog Issue](#rolling-backlog-issue) + possible weekly updates to the [milestone planning issue](#milestone-planning-issues)
 
-
 {{% details summary="Expand for more details"%}}
 
 #### Rolling Backlog Issue
@@ -219,7 +218,7 @@ The planning issues are [created automatically](https://gitlab.com/gitlab-org/ed
 ### Difference between Milestone Planning Issue & Rolling Backlog Issue
 
 - [Rolling backlog issue](#rolling-backlog-issue): a list of all prioritized issues, providing visibility into the top of our backlog, which can span several months of work.
-- [Milestone planning issue](#milestone-planning-issues): a subset from the rolling backlog backlog, the issues we prioritized from the backlog to implement in the current milestone as [deliverable or stretch](#flexibility--assigning-deliverables)
+- [Milestone planning issue](#milestone-planning-issues): a subset from the rolling backlog backlog, the issues we prioritized from the backlog to implement in the current milestone.
 
 ### Team sync meetings
 
