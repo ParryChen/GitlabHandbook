@@ -42,7 +42,6 @@ It is the responsibility of each engineering group to create and maintain their 
 
 We are actively monitoring the overall health of internal events via [Monte Carlo alerts and Tableau dashboards](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/monitoring_troubleshooting/#snowplow).
 
-
 ### Billing Events
 We provide tooling to allow for emitting billing events across Gitlab's services, also via the internal events system. You can find more details about the Usage Billing documentation [here](https://docs.google.com/document/d/1uJXz4PaRysMPS6yAo8V9W_gOFp4qb27a-q0VYGz1-04/edit?tab=t.0#heading=h.wgt8cuxlxai7).
 
@@ -122,8 +121,6 @@ Our team use the following workflow stages defined in the [Product Development F
 | `~"workflow::design"` | Applied by the Product Manager or Designer (or Analytics Instrumentation Engineer) to ideate and propose solutions. The proposed solutions should be reviewed by engineering to ensure technical feasibility. |
 | `~"workflow::solution validation"` | Applied by the Product Manager or Designer (or Analytics Instrumentation Engineer) to validate a proposed solution through user interviews or usability testing. |
 
-
-
 #### Build stage
 
 | Label | Usage |
@@ -136,7 +133,6 @@ Our team use the following workflow stages defined in the [Product Development F
 | `~"workflow::complete"` | Applied by the Engineer after all MRs have merged and the issue has been verified. At this step, the issue should also be closed. |
 | `~"workflow::blocked"` | Applied by any team member if at any time during development the issue is blocked. For example: technical issue, open question to PM or PD, cross-group dependency. |
 
-
 ### Issue boards
 
 We use issue boards to track issue progress on a daily basis. Issue boards are our single source of truth for the status of our work. Issue boards should be viewed at the highest group level for visibility into all nested projects in a group.
@@ -145,6 +141,7 @@ We use issue boards to track issue progress on a daily basis. Issue boards are o
 - [**Analytics Instrumentation Issue Board _- by milestone_**](https://gitlab.com/groups/gitlab-org/-/boards/2774881?scope=all&not[label_name][]=product%20work&not[label_name][]=Technical%20Writing&not[label_name][]=UX)
 
 ### Issue Labels
+
 We use the following labels to track epics and issues under each of our goals from our product direction. Every Issue or Epic we work on shall have at least one of the following labels to indicate how it contributes to our overall goals.
 
 | Goals from Product Direction | Label |
@@ -178,11 +175,12 @@ We prioritize our product roadmap in the [Issue Board by Milestone](https://gitl
 60% of our development time is spent on issues priotized by product management and the remaining 40% on issues prioritized by engineering as described in our [engineering initiatives](/handbook/engineering/).
 
 ### Unscheduled issues
+
 It happens that sometimes we need to work on an issue or task that wasn't planned or scheduled in the current milestone.
 In that case apply the `~Unscheduled` label and assign it to the current milestone so that we can track it on our [milestone board](https://gitlab.com/groups/gitlab-org/-/boards/5071664?milestone_title=Started).
 
-
 ### Milestone Planning and Timeline
+
 Our team mostly follows the [Product Development Timeline](/handbook/engineering/workflow/#product-development-timeline) as our group is dependent on the [GitLab self-managed release cycle](https://about.gitlab.com/upcoming-releases/).
 
 The specific application of this timeline to the Analytics Instrumentation Milestone planning process is summarized below.
@@ -236,7 +234,6 @@ We orient our planning around the code-cut off as the last day of the milestone
     2. If no more issues are available in the milestone, they first check if they can take over or help with problems in the milestone assigned to another engineer. Otherwise, they inform the EM, who pulls in issues from the next milestone.
 
 
-
 #### Milestone Capacity
 
 Our milestone capacity tells us how many issue weights we can expect to complete in a given milestone. To estimate this we calculate the average daily weight completed by an engineer per day across the previous three milestones. This is multiplied with the actual working days available to us in a given milestone.
@@ -285,7 +282,7 @@ If an initial estimate needs to be adjusted, we revise the estimate immediately 
 - [Unweighed, upcoming issues in gitlab-org](https://gitlab.com/groups/gitlab-org/-/issues?sort=created_date&state=opened&label_name[]=group::analytics+instrumentation&weight=None&milestone_title=Upcoming&not[label_name][]=product+work)
 - [Unweighed, upcoming issues in gitlab-services](https://gitlab.com/groups/gitlab-services/-/issues?sort=created_date&state=opened&label_name[]=group::analytics+instrumentation&weight=None&milestone_title=Upcoming&not[label_name][]=product+work)
 
-Issues estimation examples
+#### Issues estimation examples
 
 | Weight | Definition | Example (Engineering) |
 | ------ | ---------- | ------------------------- |
@@ -416,20 +413,20 @@ We define incidents as a deviation from the intended process that significantly 
 
 Incidents may manifest through:
 
-* **Availability Issues:** Data, dashboards, or analytics tools becoming inaccessible or unavailable to users
-* **Quality Degradation:** Data inaccuracy, corruption, validation failures, or unexpected schema changes
-* **Timeliness Violations:** Data not refreshing within expected timeframes, stale metrics, or delayed reporting
-* **Processing Failures:** Pipeline breakages, ETL/ELT job failures, model errors, or instrumentation logic failures that impact downstream processes
-* **Security Concerns:** Unauthorized data exposure, access control breaches, or data leakage
-* **Collection Disruptions:** Interruption to event tracking, data capture mechanisms, or source system failures
+- **Availability Issues:** Data, dashboards, or analytics tools becoming inaccessible or unavailable to users
+- **Quality Degradation:** Data inaccuracy, corruption, validation failures, or unexpected schema changes
+- **Timeliness Violations:** Data not refreshing within expected timeframes, stale metrics, or delayed reporting
+- **Processing Failures:** Pipeline breakages, ETL/ELT job failures, model errors, or instrumentation logic failures that impact downstream processes
+- **Security Concerns:** Unauthorized data exposure, access control breaches, or data leakage
+- **Collection Disruptions:** Interruption to event tracking, data capture mechanisms, or source system failures
 
 
 Incident Criteria - not all issues qualify as incidents. An incident must meet one or more of these criteria:
 
-* Whether there is immediate impact on downstream models or dependencies, business operations or data consumers
-* Whether there is an SLO breach
-* Whether there is immediate action required
-* Whether there is potential for permanent data loss or corruption if not addressed immediately
+- Whether there is immediate impact on downstream models or dependencies, business operations or data consumers
+- Whether there is an SLO breach
+- Whether there is immediate action required
+- Whether there is potential for permanent data loss or corruption if not addressed immediately
 
  These reasons should lead to the creation of an incident:
 
@@ -448,23 +445,23 @@ When choosing whether to declare an incident:
 1. If there's an existing incident issue with the data team still follow our process and link the data team's issue in ours.
 
 ### Incident Severity
+
 Incident severity is determined by evaluating three key dimensions:
 
-* Business disruption and impact
-* Data criticality and impact
-* Downstream dependencies
+- Business disruption and impact
+- Data criticality and impact
+- Downstream dependencies
 
 Based on the factors above, we formulate the severity levels below:
 
-* **Sev1:** Production data pipelines failed, customer-facing teams blocked, critical business decisions cannot be made, data breach/exposure, impending or actual data loss affecting multiple systems/metrics, or moderate to severe degradation in business-critical metrics.
+- **Sev1:** Production data pipelines failed, customer-facing teams blocked, critical business decisions cannot be made, data breach/exposure, impending or actual data loss affecting multiple systems/metrics, or moderate to severe degradation in business-critical metrics.
 
-* **Sev2:** Significant workflow disruption requiring manual workarounds, data pipeline delays impacting downstream consumers, potential security vulnerability/compliance issues, or partial system/service degradation.
+- **Sev2:** Significant workflow disruption requiring manual workarounds, data pipeline delays impacting downstream consumers, potential security vulnerability/compliance issues, or partial system/service degradation.
 
-* **Sev3:** Inconvenience but work continues with minimal impact, non-critical data pipeline delays, internal-only data inappropriately accessed, performance degradation in development/staging environments, or minor data quality issues with known workarounds.
+- **Sev3:** Inconvenience but work continues with minimal impact, non-critical data pipeline delays, internal-only data inappropriately accessed, performance degradation in development/staging environments, or minor data quality issues with known workarounds.
 
-* **Sev4:** Nice-to-have features/improvements missing, cosmetic issues, documentation updates needed, or technical debt items with no immediate operational impact.
+- **Sev4:** Nice-to-have features/improvements missing, cosmetic issues, documentation updates needed, or technical debt items with no immediate operational impact.
 When in doubt between two severity levels, choose the higher one initially. Severity can be downgraded or re-classified as more information becomes available and understanding improves.
-
 
 ### Incident Creation
 
