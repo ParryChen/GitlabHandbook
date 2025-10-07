@@ -59,7 +59,6 @@ If a team members would like to work on a public holiday, they may switch their 
 Exceptions:
 
 1. The Netherlands - If a team member cannot take an assigned shift, they must notify their rotation leader and the rotation leader (not the team member) is reponsible for finding cover. (As agreed with the Works Council).
-2. New Zealand - If a team member wants to volunteer for a pulic holiday shift, this requires manager approval because responding to pages on a public holiday requires compenstation. [Please see the New Zealand guide for full details](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-engineering-only-1).
 
 ## How to determine if we need a specific set of Subject Matter Experts to form a Tier 2 rotation
 

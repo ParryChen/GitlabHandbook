@@ -30,15 +30,15 @@ A rotation has a tier and a coverage target.
 
 There are three tiers of rotations:
 
-1. Tier 1 - where a team member is paged by a system (through automated alerting)
-2. Tier 2 - where a team member is paged by a human (a human involved in an incident makes a specific decision to request more help)
+1. [Tier 1](./tier-1.md) - where a team member is paged by a system (through automated alerting)
+2. [Tier 2](./tier-2.md) - where a team member is paged by a human (a human involved in an incident makes a specific decision to request more help)
 3. Escalations - where leadership intervention is required or when a page is missed
 
 ### Coverage
 
 There are several different levels of cover:
 
-1. 24x7 - At any time there is always a named team member available to respond to a page. Tier 1 rotations are always 24x7.
+1. 24x7 - At any time there is always a named team member available to respond to a page. Tier 1 rotations are always 24x7. Tier 2 rotations can be 24x7.
 2. 24x5 (full coverage) - At any time during the working week (M/T/W/T/F) there is always a named team member available to respond to a page.
 3. 24x5 (partial coverage) - At most times during the working week (M/T/W/T/F) there is a named team member available to respond to a page. There are documented gaps in coverage.
 4. Best Effort Rotation - Pages are sent to a group of team members instead of a named team member. There is no single team member with the responsibility of responding to the page at any given time.
@@ -64,6 +64,14 @@ The recommendation is (UTC):
 3. AMER 15:00 - 23:00
 
 Rotation leaders may choose different 8-hour periods to suit their needs.
+
+#### Coverage on weekends and public holidays
+
+If a rotation is 24x7, then coverage on weekends and public holidays is required. Please see the tier pages for more specific information.
+
+##### Country specific requirements
+
+1. New Zealand - Pulic holiday shifts are voluntary, if a team member chooses to work a shift on a public holiday, this requires manager approval because responding to pages on a public holiday requires compenstation. [Please see the New Zealand guide for full details](/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/#on-call-engineering-only-1).
 
 ## Responsibilies for Rotation Leaders
 
