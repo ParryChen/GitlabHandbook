@@ -8,7 +8,10 @@ description: "Information about monitoring and logging tools of Flows."
 Duo Flows uses the following logging and monitoring tools:
 
 1. [LangSmith](https://smith.langchain.com/o/477de7ad-583e-47b6-a1c4-c4a0300e7aca/projects/p/5409132b-2cf3-4df8-9f14-70204f90ed9b?timeModel=%7B%22duration%22%3A%227d%22%7D) - collects logs scoped to underlaying graph execution, including information like: LLM completions or tool calls
-1. [Google Cloud (GCP) logs explorer](https://cloudlogging.app.goo.gl/wqUxHXbqYzQ7ebb6A)
+1. [Google Cloud (GCP) logs explorer](https://cloudlogging.app.goo.gl/wqUxHXbqYzQ7ebb6A) are the logs from the Duo Workflow Service
+   1. Users can provide you with a "session ID" and you can search for this in these GCP logs. For example if the user has a session ID of `123` then you can perform a [search for `resource.labels.service_name="duo-workflow-svc" and jsonPayload.workflow_id="1234"`](https://console.cloud.google.com/logs/query;query=resource.labels.service_name%3D%22duo-workflow-svc%22%20and%20jsonPayload.workflow_id%3D%221234%22;duration=PT30M?project=gitlab-runway-production) to get all log entries related to that user session.
+1. In the GCP logs you will also see the `correlation_id`. This `correlation_id` can be used to correlate to logs from Rails and workhorse. You can find these logs at <https://log.gprd.gitlab.net/>. In the dropdown on the top left corner you can select `pubsub-rails-inf-gprd-*` for rails logs or `pubsub-workhorse-inf-gprd-*` for workhorse logs.
+1. In Kibana, use the plus button next to the search bar to filter by `json.correlation_id.keyword`. You can find more Kibana tips at <https://handbook.gitlab.com/handbook/engineering/monitoring/#logs> and <https://handbook.gitlab.com/handbook/support/workflows/kibana/>.
 1. Sentry error tracking collects error traces for:
    1. [Duo Workflow Service](https://new-sentry.gitlab.net/organizations/gitlab/issues/?limit=5&project=36&query=&sort=freq&statsPeriod=14d)
    1. [Duo Workflow Executor](https://new-sentry.gitlab.net/organizations/gitlab/issues/?limit=5&project=40&query=&sort=freq&statsPeriod=14d)
@@ -100,7 +103,7 @@ This will enable detailed tracing in LangSmith, which provides the most comprehe
 
 **⚠️ Data Privacy Warning**: Extended logging captures detailed workflow execution data in LangSmith, including LLM completions, tool calls, prompts, and model responses.
 
-* **NO [RED](../../../security/standards/data-classification-standard#red) DATA**: Do not use Agentic Chat with [RED](../../../security/standards/data-classification-standard#red) data when the `duo_workflow_extended_logging` feature flag is enabled
+* **NO [RED](/handbook/security/policies_and_standards/data-classification-standard#red) DATA**: Do not use Agentic Chat with [RED](/handbook/security/policies_and_standards/data-classification-standard#red) data when the `duo_workflow_extended_logging` feature flag is enabled
 * **Forward-only logging**: This feature only logs new interactions after it's enabled. If you experienced an issue before enabling the flag, you'll need to reproduce the issue after enabling the enhanced logging
 * **Access restrictions**: Only GitLab AI Engineering team members have access to the LangSmith logs for troubleshooting purposes
 

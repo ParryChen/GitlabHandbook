@@ -548,6 +548,10 @@ For Brilliant support, please see email addresses below. For any questions or co
 
 If you would like to source a new swag item for the team's inventory, please reach out to `@krogel` directly. All new swag items must be approved by the Brand team for brand consistency.
 
+#### Note about swag and PubSec audiences
+
+Please coordinate with our Regional Marketing PubSec team with regards to swag cost limits. Also note that PubSec audiences will not accept any electronic swag made from China due to privacy concerns. The Regional Marketing team's bulk swag purchases will no longer include swag, such as wall adapters or anything that plugs into an electronics device, that is made from China.
+
 #### Event Assets
 
 Event assets utilized for shows (including backwalls, tablecloths, popup banners, event kits, etc.) are stocked at the Brilliant warehouse and can be ordered for events using the [Brilliant store portal](https://app.brilliantmade.com/users/sign_in). It is also recommended that each Field Marketer keep a separate GitLab tablecloth, popup banner and table runner with them at home for easy access and to be utilized for events.
@@ -968,6 +972,48 @@ TBD
 ### Request for a New Regional Marketing Tool/Platform/Software Product
 
 If you are looking into a new tool, platform, or software product for your team, please immediately reach out to the Marketing Operations team before moving forward with any sourcing, testing, demoing, contracting, etc. A Marketing Ops evaluation is required for all new Marketing vendors and Marketing Operations will be the team responsible for sourcing and comparing products, as well as handling the procurement process.
+
+### GitLab Owned Events with Partner Sponsorships
+
+*Note: We are currently working with the Procurement, Legal and Billing teams to create a template for this types of event in ZIP.*
+
+**SLA:** Please start working with legal as early as possible, but a quarter in advance is preferred. 
+
+#### Events where partners are NOT paying sponsorship fees
+
+- Review past agreements for an understanding of what will be included and what details legal will require to build out the agreeement. (example agreement [in this comment](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/2177#note_2032851900))
+- Open an issue in the GitLab Legal project under the [Contract Review template](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/new?description_template=contract-review) ([example past issue](https://gitlab.com/gitlab-com/legal-and-compliance/-/issues/2177)) and specify the following details:
+  - Name of event
+  - Date of event
+  - Location of event
+  - Due date of agreement
+  - Partner name(s)
+  - Sponsorship fee amount or what the partner is providing (example - office space)
+  - Lead sharing specifics
+  - Assign `@dcolesjr` and `@ndjohnson`
+- Legal will create and stamp the agreement, once it's ready for signature and countersignature
+- FMM/FMC to obtain partner signature on stamped agreement or provide any redlines or partner concerns questions back to the GitLab legal team
+- Once the partner has signed the agreement, FMM/FMC to ping `@RendiMiller` in the issue for GitLab signature
+- FMM/FMC to send the partner the fully executed agreement
+
+### Events where partners ARE paying sponsorship fees
+
+- Please follow the steps [above](/handbook/marketing/field-marketing/#events-where-partners-are-not-paying-sponsorship-fees) 
+- Create a Billing issue in the [GitLab Finance project](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues) ([example here](https://gitlab.com/gitlab-com/Finance-Division/finance/-/issues/6709)) to request an invoice be created for the partner(s) and include the following details:
+  - Requester name
+  - Department: Regional Marketing
+  - Sponsorship fee amount
+  - Full legal business name of the sponsoring organization
+  - Complete billing address
+  - Tax identification number (EIN/VAT number as applicable)
+  - Accounts payable contact name, email, and phone number
+  - Purchase order (PO) number if required by sponsor
+  - Payment method accepted (check, wire transfer, ACH, credit card)
+  - Currency if international
+  - Attach countersigned agreement(s) with partner(s)
+  - Link the legal issue created in the step above
+  - Description of deliverables or payment details
+  - Assign `@shorton77` and `@KingaPolgardi` 
 
 ### GitLab Company Information (Including Tax ID)
 
