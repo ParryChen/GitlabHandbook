@@ -6,7 +6,7 @@ title: "Workato"
 
 Workato is an automation platform that enables us to integrate third party apps and automate business workflows that would otherwise require more resource intensive efforts to achieve the same results.
 
-## MOPs managed Workato workflows
+## MOPs Workato workflows
 
 ### Marketing Data Pump
 
@@ -31,3 +31,7 @@ This is an automated workflow for list imports in Marketo. Refer to [handbook pa
 ### Email domain
 
 Process developed to extract the domain from an email address and populate the field `Email Domain` in Marketo.
+
+### Data Clean
+
+Process to clean Country values to match exact picklists in SFDC.
