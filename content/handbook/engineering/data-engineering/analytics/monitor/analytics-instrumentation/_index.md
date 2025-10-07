@@ -392,7 +392,8 @@ Note that the budget spend is calculated proportionally by requests failing apde
 
 ## Incidents
 
-Within Analytics Instrumentation we have an incident process that's separate to [GitLab's main incident management process](https://docs.gitlab.com/ee/operations/incident_management/slack.html#declare-an-incident), because most incidents that Analytics Instrumentation faces are not customer facing and can be resolved more effectively within the team.
+Within Analytics Instrumentation we have an incident process that is consistent with the Incident management framework defined by the [Data Governance team](/handbook/enterprise-data/data-governance/incident-management/) (Related discussion [here](https://gitlab.com/gitlab-data/analytics/-/issues/24468)).
+
 The process below outlines the different stages of the Analytics Instrumentation incident detection and resolution process and the steps to be taken by the corresponding Directly Responsible Individuals (DRIs).
 Please reach out to the [Analytics Instrumentation Group EM/PM](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/#team-members) for any recommendations to changes in the process.
 
@@ -416,8 +417,6 @@ Incident Criteria - not all issues qualify as incidents. An incident must meet o
 * Whether there is an SLO breach
 * Whether there is immediate action required
 * Whether there is potential for permanent data loss or corruption if not addressed immediately
-
-
 
  These reasons should lead to the creation of an incident:
 
