@@ -5,10 +5,18 @@ description: "The Analytics Instrumentation group work on feature enhancements a
 
 ## Vision
 
-The Analytics Instrumentation Group is part of the Analytics section. Our group focuses on providing GitLab's team with data-driven product insights to build a better GitLab.
+The Analytics Instrumentation Group is part of the Analytics section.
+Our group focuses on:
+    1. Empowering internal teams within Gitlab with data-driven product insights to build a better GitLab.
+    2. Help evolve Gitlab's product offerings to include usage based services that align costs with customer value.
+
 To do this, we build data collection and analytics tools within the GitLab product in a privacy-focused manner.
+
 Insights generated from Analytics Instrumentation enable us to identify the best places to invest people and resources, what product categories mature faster, where our user experience can be improved, and how product changes impact the business.
-You can learn more about what we're building next on the [Analytics Instrumentation Direction page](https://about.gitlab.com/direction/monitor/analytics-instrumentation/).
+
+The billing events collected by the Analytics Instrumentation tooling enables Gitlab to provide robust usage metering capabilities across Gitlab's product portfolio.
+
+You can learn more about the overall direction of  [Analytics Instrumentation Direction page](https://about.gitlab.com/direction/monitor/analytics-instrumentation/).
 
 ## How we work
 
