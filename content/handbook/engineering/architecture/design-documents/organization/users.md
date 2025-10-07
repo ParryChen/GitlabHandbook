@@ -11,21 +11,29 @@ Previously the architecture assumed a single GitLab instance, with a single User
 
 Our destination will have multiple GitLab instances, each with a User table, having traffic routed between them as needed. A User could be managed entirely by an Organization with the ability to prevent the User from accessing other Organizations or even deleting the User account completely. Legacy Users will remain undisturbed and will have the option of moving to the new architecture.
 
-## User belongs to Organization
+## The User's Home Organization
+
+A User belongs to one Organization known as the Home Organization. This Organization has full rights over their Users.
+
+Existing users will belong to the Default Organization which is administered by GitLab. We are working on a migration path to allow Users to move out of the Default Organization and into their own Organizations.
 
 Now that a User will belong to a single Organization, the `users` table will have a `NOT NULL` `organization_id` column. This `organization_id` column will also shard the `users` table such that the User and their associated data such as `user_statistics` is also scoped to the Organization.
 
-A User will belong to a single Organization and can only be a member of a single Organization. In the case of GitLab Team Members on GitLab.com we will enable a facility for these Users to access multiple Organizations. Eventually, it's proposed all Users will be able to interact with other Organizations, likely through an authorization mechanism like OAuth.
+A User will only have access to their Home Organization. In the case of GitLab Team Members on GitLab.com we will enable a facility for Users to access multiple Organizations (see the [dog-fooding](#dog-fooding) section below). Eventually, it's proposed all Users will be able to interact with other Organizations, likely through an authorization mechanism like OAuth.
 
 ## Usernames
 
 The end goal is Organization-scoped user records, where usernames only need to be unique within an Organization rather than globally. This will enable Organizations to have full control over their user namespace, allowing username reuse across different Organizations. Achieving this state will happen in iterations over time.
 
+## Personal Namespaces
+
+Users will have a single personal namespace within their Home Organization. Personal namespaces are not accessible outside of their associated Home Organization, even by the User that owns them.
+
 ## Dog fooding
 
 We will make accommodations for a User to exist within multiple Organizations on the same Cell for dog fooding purposes. The User will still only belong to a single Organization through `users.organization_id` but they will have multiple `organization_users` entries. This makes it easy for the GitLab Team to create new Isolated Organizations. However, this comes with the caveat that these types of dog food Organizations can only exist on the same cell as the Default Organization which is the Legacy Cell.
 
-Dog fooding will have the assurance that an Organization context is provided with every request.
+Dog fooding will have the assurance that an Organization context is provided with every request so that teams can begin to scope their features accordingly.
 
 ## Global Bot Users
 
@@ -48,17 +56,17 @@ Organization members can get access to Groups and Projects in an Organization as
 - A Non-Member: this grants access to public and internal Groups and Projects of
   that Organization. To access a private Group or Project in an Organization, a
   user must become a member. Internal visibility will not be available for
-  Organization in Cells 1.0.
+  Organization initially.
 
 Organization members can be managed in the following ways:
 
 - As [Enterprise Users](https://docs.gitlab.com/ee/user/enterprise_user/index.html), managed by the
   Organization. This includes control over their User account and the ability to
-  block the User. In the context of Cells 1.0, Organization members will
+  block the User. In the context of Protocells, Organization members will
   essentially function like Enterprise Users.
 - As Non-Enterprise Users, managed by the default Organization. Non-Enterprise Users
   can be removed from an Organization, but the User keeps ownership of
-  their User account. This will only be considered post Cells 1.0.
+  their User account. This will only be considered post Protocells.
 
 Enterprise Users are only available to Organizations with a Premium or Ultimate
 subscription. Organizations on the free tier will only be able to host
@@ -69,8 +77,8 @@ Non-Enterprise Users.
 Users are visible across all Organizations. This allows Users to move between
 Organizations. Users can join an Organization by:
 
-1. Being invited by an Organization Owner. Because Organizations are private on
-   Cells 1.0, only the Organization Owner can add new Users to an Organization
+1. Being invited by an Organization Owner. Because Organizations are private for
+   now, only the Organization Owner can add new Users to an Organization
    by iniviting them to create an account.
 
 1. Becoming a Member of a Namespace (Group, Subgroup, or Project) contained
@@ -97,7 +105,7 @@ TBD
 
 ## When can Users see an Organization?
 
-For Cells 1.0, an Organization can only be private. Private Organizations can
+For Protocells, an Organization can only be private. Private Organizations can
 only be seen by their Organization members. They can only contain private Groups
 and Projects.
 
@@ -213,7 +221,7 @@ There are two charts as the flow is different for each:
 
 ## How can Users switch between different Organizations?
 
-For Organizations in the context of Cells 1.0, Users will only be able to be
+For Organizations in the context of Cells, Users will only be able to be
 part of a single Organization. If a user wants to be part of multiple
 Organizations, they have to join every additional Organization with a new user
 account.

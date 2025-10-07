@@ -33,7 +33,7 @@ A Referral is **not**
 
 1. Check alignment with the role and its requirements
     - While they don’t need to meet all requirements, alignment with the majority is essential.
-2. Confirm a candidate lives in a location we can hire in by checking the [Country Hiring Status page](https://comp-calculator.gitlab.net/hiring_status/index) in the Compensation Calculator. 
+2. Confirm a candidate lives in a location we can hire in by checking the [Employment Solutions page](/handbook/people-group/employment-solutions/#team-member-types-by-country).
     - If the country is not listed or is marked as Not Open for Hiring, we unfortunately will not be able to move forward. 
 3. Please remember that GitLab does not offer any form of work or study sponsorship anywhere in the world other than support for highly skilled candidates in certain countries, where a candidate is already based in that country. We also do not offer any form of support to transfer an existing work permit. Please refer to the Visas handbook page and DM the recruiter if any clarification is needed.
 4. Inform the candidate you are referring them, and receive their approval. 
@@ -97,7 +97,6 @@ As a way of ensuring a consistent and positive experience with both the candidat
 
 - Your Referral was referred by someone else.
   - In the event that your claimed Referral was submitted by someone else, the **first** Team Member to have submit the candidate will be considered their *Referrer*.
-  - In the event multiple Referrers have submitted a candidate and they are hired, TA will work with People Ops to split the bonus.
 - If the Referrer is part of the Hiring Team they’ll recuse themselves from interviewing the candidate and the Hiring Manager will choose a replacement Interviewer.
 - When a Referral is from a Referring Manager they:
   - May choose to move the candidate on in the interview process, even if the candidate received a “no” from a fellow Interviewer - we don’t operate on a single-veto basis

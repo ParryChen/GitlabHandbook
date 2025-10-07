@@ -28,15 +28,19 @@ If you have questions about the GitLab Blog, please reach out to [sgittlen@gitla
 
 ## How to suggest a blog idea - NEW PROCESS {#how-to-suggest-a-blog-post}
 
-Please create an issue using the [blog submission template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/blog/-/issues/new?issuable_template=blog-post-submission).
+To suggest a blog idea, create an issue using the [blog submission template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/blog/-/issues/new?issuable_template=blog-post-submission).
 
-- Answer all the questions on the template. They help us provide feedback on your idea.
+When submitting your idea:
+
+- Answer all the questions in the template. They help us provide feedback on your idea.
 - Submit your idea at least two weeks before your targeted publication date.
-- For corporate/comms requests or blogs on a tight turnaround, please submit an issue and reach out to @sgittlen directly.
+- For corporate/comms requests or blogs on a tight turnaround, submit the issue and reach out to @sgittlen directly.
 
-The blog editor will review the pitch and either a) greenlight the post, b) offer suggestions for improvements, or c) explain why the idea might not be a fit for the blog and offer other ideas for getting the message out.
+**Note:** You can also notify the Blog team of a typo or request a change via the [blog submission template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/blog/-/issues/new?issuable_template=blog-post-submission).
 
-**Note: You can also notify the Blog team of a typo or request a change via the [blog submission template](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/blog/-/issues/new?issuable_template=blog-post-submission).
+The blog editor will review your pitch and either a) approve the post, b) offer suggestions for improvements, or c) explain why the idea might not be a fit for the blog and offer other ideas for getting the message out.
+
+**For newsletter content requests:** Add your request to [this issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/content-ops/-/issues/902).
 
 ### External contributions
 
@@ -77,6 +81,40 @@ Whatever way you choose to submit your blog, please ensure that @sgittlen is tag
 
 **BLOGS CANNOT BE PUBLISHED WITHOUT REVIEW/APPROVAL FROM THE BLOG TEAM.**
 
+## Guide to the frontmatter in the MR
+
+The MR will include the following frontmatter. Please see the comments after each section
+
+```text
+seo:
+  title: the blog post title
+  description: the blog post description
+  <!-- Blog team will fill this area in -->
+config:
+  slug: blog-post-slug
+  featured: false
+  template: BlogPost
+  <!-- blog team will fill this in -->
+content:
+  title: the blog post title
+  <!-- ideal length - 55-60 characters -->
+  description: the blog post description
+  <!-- ideal length - no more than 155 characters -->
+  authors:
+    - Blog post author
+  <!-- Format: Sandra Gittlen (if this is your first time contributing, leave blank, and if there are multiple authors, add a comma no space between)-->
+  heroImage: images/blog/hero-images/logoforblogpost.jpg
+  <!-- blog team will fill this in -->
+  date: '2021-03-31'
+  category: engineering
+  <!-- blog team will fill this in -->
+  tags:
+    - community
+  <!-- blog team will fill this in -->
+  body: |
+    add the blog post body text in markdown
+```
+
 ## The blog edit process
 
 The blog team will communicate initial edits/questions for the author using the issue and Google Doc. The blog team will then put the blog into the CMS and, if necessary, share a preview link with the author/DRI. Note: The blog will be published from Contentful.
@@ -108,7 +146,6 @@ Chat channels:
 - Use `#content` for questions (also tag @sgittlen)
 - Use `#content-updates` to see updates on recently published articles
 - Slack @sgittlen directly
-- Add newsletter content requests to [this issue](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/content-strategy-and-ops/content-ops/-/issues/902)
 
 ## Other related pages
 
@@ -132,7 +169,7 @@ It is important that our blog content represents our company values of diversity
 
 #### More DIB writing tips
 
-- Is your blog post biased? We all have unconscious biases. Check the [list of unconscious biases in our DIB handbook page](/handbook/company/culture/inclusion/unconscious-bias/#unconscious-biases-to-look-out-for-in-ourselves-and-in-others) and practice strategies for [recognizing and managing yours](/handbook/company/culture/inclusion/unconscious-bias/#tips-on-recognizing-and-avoiding-bias).
+- Is your blog post biased? We all have unconscious biases. Check the [list of unconscious biases in our DIB handbook page](/handbook/company/culture/inclusion/unconscious-bias) and practice strategies for recognizing and managing yours.
 - If you still have questions, don't hesitate to tag the editorial team lead @sgittlen, leads of the appropriate [team member resource group (TMRG)](/handbook/company/culture/inclusion/erg-guide/) in your blog issue, or email diversityinclusionandbelonging@gitlab.com with your questions.
 
 ### Blog categories and tags

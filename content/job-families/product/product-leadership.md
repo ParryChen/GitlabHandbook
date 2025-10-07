@@ -25,7 +25,7 @@ The VP of UX is a [grade 12](/handbook/total-rewards/compensation/compensation-c
 - **UX initiatives:** Identify ways to elevate the GitLab product experience, manage initiatives to address those concerns, and track and communicate about progress.
 - **Coach UX leaders:** Help UX leaders grow their skills and leadership experience.
 - **Culture:** Foster an open and collaborative culture based on trust in the UX department, where everyone feels empowered to do their best work.
-- **Cross-product collaboration:** Ensure that UX is well-integrated into the [Product Development Flow](/handbook/product-development/product-development-flow/), and advocate for process changes that help product management, engineering, and UX work together to build a great experience.
+- **Cross-product collaboration:** Ensure that UX is well-integrated into the [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/), and advocate for process changes that help product management, engineering, and UX work together to build a great experience.
 - **Design system:** Define and promote design guidelines, best practices, and standards, and help to drive GitLab's [design system](https://design.gitlab.com/) forward at a strategic level.
 - **Research evangelism:** Work with product leadership to prioritize research efforts, so that we validate whether we're solving the right problems in the right ways.
 - **Democratize UX:** Ensure that Development is included in the UX process by offering the opportunity to participate in and understand the outcomes of user research, give early feedback on upcoming designs, and participate in design system strategy.
@@ -82,7 +82,7 @@ The VP of Product Management is a [grade 12](/handbook/total-rewards/compensatio
 - Align team with end-to-end product line vision and goals
 - Leverage portfolio product management techniques to ensure product investments are properly allocated across the end-to-end GitLab product
 - Partner effectively with Engineering, Design, and Product Marketing to ensure we validate, build, launch, and measure product experiences that customers love and value
-- Help refine and implement the GitLab [product development flow](/handbook/product-development/product-development-flow/), ensuring team members receive training and coaching required to work effectively within the system
+- Help refine and implement the GitLab [product development flow](/handbook/product-development/how-we-work/product-development-flow/), ensuring team members receive training and coaching required to work effectively within the system
 - Serve as a spokesperson for the end-to-end GitLab product internally and externally
 
 #### VP of Product Management - Requirements
@@ -182,9 +182,9 @@ Candidates for this position can generally expect the hiring process to follow t
 
 The Chief of Staff, Product acts as a trusted advisor to the Chief Product Officer (CPO). The Chief of Staff, Product and the CPO work closely together to get more than twice as much done as the CPO would be able to do alone. This is a unique opportunity to see every aspect of a public company at the CPO level.
 
-This is a senior leadership role within the Product Leadership team reporting directly to the CPO. The Chief of Staff, Product drives alignment to the product strategy set by the CPO as well as overseeing R&D's product development operations. For example, the Chief of Staff, Product will drive the Objective and Key Results (OKR) process for R&D including alignment to GitLab's [R&D Investment Themes](https://about.gitlab.com/direction/#fy25-rd-investment-themes). Furthermore, the Chief of Staff, Product will partner with the CPO to prepare content for high visibility meetings including Product Leadership Offsites, E-Group Offsites, and GitLab Board of Directors updates (including both quarterly GitLab Board of Directors meetings and semi-regular asynchronous updates).
+This is a senior leadership role within the Product Leadership team reporting directly to the CPO. The Chief of Staff, Product drives alignment to the product strategy set by the CPO as well as overseeing R&D's product development operations. For example, the Chief of Staff, Product will drive the Objective and Key Results (OKR) process for R&D including alignment to GitLab's [R&D Investment Themes](https://about.gitlab.com/direction/#fiscal-year-product-investment-themes). Furthermore, the Chief of Staff, Product will partner with the CPO to prepare content for high visibility meetings including Product Leadership Offsites, E-Group Offsites, and GitLab Board of Directors updates (including both quarterly GitLab Board of Directors meetings and semi-regular asynchronous updates).
 
-A detailed list of the types of projects the Chief of Staff, Product might work on can be found in the Product Handbook as well as on GitLab's [Direction](https://about.gitlab.com/direction/#fy25-rd-investment-themes), [Strategy](/handbook/company/strategy/), and [Vision](/handbook/company/vision/) pages.
+A detailed list of the types of projects the Chief of Staff, Product might work on can be found in the Product Handbook as well as on GitLab's [Direction](https://about.gitlab.com/direction/#fiscal-year-product-investment-themes), strategy, and [Vision](/handbook/company/vision/) pages.
 
 #### Chief of Staff - Job Grade
 

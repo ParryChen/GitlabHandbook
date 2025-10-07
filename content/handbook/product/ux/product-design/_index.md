@@ -29,20 +29,21 @@ In cases where our counterparts have differing opinions, we consider their persp
 
 Our [design principles](https://design.gitlab.com/get-started/principles/) are outlined in the Pajamas Design System.
 
-Product Designer Tools
+Product designer tools:
 
-- [UX Scorecard](/handbook/product/ux/ux-scorecards/)
+- [AI usage in UX](/handbook/product/ux/how-we-work/ai-usage/)
 - [Category Maturity Scorecard](/handbook/product/ux/category-maturity/category-maturity-scorecards/)
-- [UX Issue Triage](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/#ux)
-- [Heuristics](/handbook/product/ux/heuristics/)
 - [Competitor Evaluation](https://gitlab.com/gitlab-org/competitor-evaluations) (*GitLab Team Member access only*)
+- [Heuristics](/handbook/product/ux/heuristics/)
 - [UX Cloud Sandbox](/handbook/product/ux/ux-research/ux-cloud-sandbox/)
+- [UX Issue Triage](/handbook/product-development/how-we-work/issue-triage/#ux)
+- [UX Scorecard](/handbook/product/ux/ux-scorecards/)
 
 Figma and Figjam are our primary design tool of choice. Refer to the [usage and access details](/handbook/product/ux/product-designer/figma).
 
 ## Product Design Workflow
 
-Product Designers adhere to the [Product Development flow](/handbook/product-development/product-development-flow/) in collaboration with stable counterparts. Key aspects include:
+Product Designers adhere to the [Product Development flow](/handbook/product-development/how-we-work/product-development-flow/) in collaboration with stable counterparts. Key aspects include:
 
 - [Planning and managing capacity](/handbook/product/ux/product-designer/capacity-management)
 - [Prioritization](/handbook/product/ux/product-designer/capacity-management/#priorities)
@@ -52,8 +53,9 @@ Product Designers adhere to the [Product Development flow](/handbook/product-dev
 - [Partnering with Technical Writers](/handbook/product/ux/product-designer/#partnering-with-technical-writers)
 - [Contributing to Pajamas](https://design.gitlab.com/get-started/contributing/)
 - [Designing with AI](/handbook/product/ux/product-designer/#designing-with-ai)
+- [Design Reach Program](/handbook/product/ux/product-design/design-reach-program)
 
-New GitLab Product Designers should refer to the [Product Designer Workflow handbook page](/handbook/ux/product-design/workflow/) for a comprehensive guide to getting started.
+New GitLab Product Designers should refer to the [Product Designer Workflow handbook page](/handbook/product/ux/product-designer/) for a comprehensive guide to getting started.
 
 ## Product Design Management Workflow
 

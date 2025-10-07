@@ -45,7 +45,7 @@ We use our  Security Insights Priorities page for [17.x](https://about.gitlab.co
 
 ### Product Workflow
 
-The Security Insights group largely follows GitLab's [Product Development Flow](/handbook/product-development/product-development-flow/).
+The Security Insights group largely follows GitLab's [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/).
 
 Additional information can be found on the [Planning page](/handbook/engineering/development/sec/security-risk-management/srm-planning/).
 
@@ -202,7 +202,7 @@ Ensure the following before running tests:
   export GITLAB_SIMULATE_SAAS=0
   ```
 
-* Ensure EE License is set as an environment variable.
+* Ensure EE License is set as an environment variable in your .env file.
 
 #### Running QA Tests
 
@@ -234,7 +234,7 @@ You can also run a specific RSpec line using <filename>:<line_number> to target 
 
 ```shell
 GITLAB_QA_USER_AGENT=<USER_AGENT> GITLAB_ADMIN_USERNAME=<ADMIN_USERNAME>  GITLAB_ADMIN_PASSWORD=<ADMIN_PASSWORD>
-GITLAB_USERNAME=<USERNAME> GITLAB_QA_ACCESS_TOKEN=<ACCESS_TOKEN> GITLAB_PASSWORD=<GITLAB_PASSWORD> QA_DEBUG=true WEBDRIVER_HEADLESS=true bundle exec bin/qa Test::Instance::All https://staging.gitlab.com <filename/path>
+GITLAB_USERNAME=<USERNAME> GITLAB_QA_ACCESS_TOKEN=<ACCESS_TOKEN> GITLAB_PASSWORD=<GITLAB_PASSWORD> QA_LOG_LEVEL=debug WEBDRIVER_HEADLESS=true bundle exec bin/qa Test::Instance::All https://staging.gitlab.com <filename/path>
 ```
 
 The credentials are to be found in 1Password.
@@ -302,6 +302,25 @@ See the [related handbook entry](https://docs.gitlab.com/ee/development/ee_featu
       ```shell
       gdk data-reset
       ```
+
+* **Error: Webpack Module Parse Failed**
+  * Error message:
+  
+    ```plaintext
+    /.../.../.../gdk/gitlab/node_modules/graphql-ws/dist/client.js 75:56
+    Module parse failed: Unexpected token (75:56)
+    You may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See
+    https://webpack.js.org/concepts#loaders
+    |         },
+    |         emit(message2) {
+    >           if ("id" in message2) listeners2[message2.id]?.(message2);
+    |         }
+    |     };
+    ```
+
+  * Solution:
+    * Switch from Webpack to Vite
+    * Run `gdk update`
 
 ### Running E2E specs in the MR pipeline
 
@@ -373,17 +392,3 @@ If a team member creates an issue or finds an issue where we would be open to a 
 ### Group discussion
 
 We hold group discussions every other week.  We alternate between a milestone kickoff and general discussion format. Everyone is invited to attend, and it's a great forum to ask questions about Vulnerability Management, customer queries, our road map, and what the Security Insights team might be thinking about. You can find the meetings on the [Security Insights calendar](#common-links); take a look at [the agenda](https://docs.google.com/document/d/1nnjYPNKtYzbpdEz16u0U2raDdLcIFY-0ibjxGLltyG0/edit?tab=t.0#heading=h.j80itk3qkjs3) (internal link). We hope to see you there!
-
-### Metrics
-
-{{< tableau height="600px" toolbar="hidden" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/TopEngineeringMetrics/TopEngineeringMetricsDashboard" >}}
-  {{< tableau/filters "GROUP_LABEL"="security insights" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/MergeRequestMetrics/OverallMRsbyType_1" >}}
-  {{< tableau/filters "GROUP_LABEL"="security insights" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" toolbar="hidden" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/Flakytestissues/FlakyTestIssuesDetails" >}}
-  {{< tableau/filters "GROUP_NAME"="security insights" >}}
-{{< /tableau >}}

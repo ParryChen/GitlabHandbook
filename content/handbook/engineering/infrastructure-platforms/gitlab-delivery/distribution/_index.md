@@ -95,12 +95,6 @@ Build team focus is ensuring GitLab components are tested, current, license comp
 
 Deploy team focus is configuration, deployment, and operation of GitLab as a whole product. The goal is to deliver an intuitive, clear, and frictionless installation experience, followed by smooth, seamless upgrade and maintenance processes for deployments of any scale. We strive to deliver ongoing operational behaviors for scaling, little to zero downtime upgrades, and highly reliable experiences for not only instance administrators but their users.
 
-## Goals
-
-[Increase # of active installations](https://10az.online.tableau.com/#/site/gitlab/workbooks/2298821/views)
-
-[Reduce average days behind latest version](https://10az.online.tableau.com/#/site/gitlab/views/VersionUpgradeMetrics/InstallationsonLatestVersionsofGitLab?:iid=1)
-
 ## Team members
 
 ### Distribution Build Team
@@ -251,7 +245,7 @@ In Distribution we strive for the following in our public projects:
 ### Working with Open Source communities
 
 The [open core of GitLab](/handbook/company/stewardship) is built on top of thousands of open source
-dependencies. These dependencies and their communities are important to the [GitLab strategy](/handbook/company/strategy/#flywheel-with-two-turbos),
+dependencies. These dependencies and their communities are important to the GitLab strategy,
 and working with these dependencies is an essential part of the projects the Distribution team maintains.
 
 In Distribution we strive to:
@@ -343,7 +337,6 @@ The following important areas of the GitLab Handbook impact how we work and are 
 - [Continue to serve smaller users](https://internal.gitlab.com/handbook/leadership/mitigating-concerns/#serve-smaller-users) (internal only)
 - [Promises to our Open Source community](/handbook/company/stewardship/#promises)
 - [How to follow our Product Principles](/handbook/product/product-principles/#how-we-follow-our-principles)
-- [Principles of our company strategy](/handbook/company/strategy/#principles)
 - [Effective & Responsible Communication Guidelines](/handbook/communication/#effective--responsible-communication-guidelines)
 - [Test Platform in Distribution group](/handbook/engineering/testing/distribution/)
 
@@ -363,7 +356,7 @@ The following GitLab Handbook areas are key in maintaining a healthy work/life b
 
 - [Family and Friends First, work second](/handbook/values/#family-and-friends-first-work-second)
 - [Combating burnout, isolation, and anxiety in the remote workplace](/handbook/company/culture/all-remote/mental-health/)
-- [Recognizing Burnout](/handbook/people-group/paid-time-off/#recognizing-burnout)
+- [Recognizing Burnout](/handbook/people-group/time-off-and-absence/time-off-types/)
 
 ## How to work with Distribution
 
@@ -435,21 +428,3 @@ and ensure that the right parties are involved at the correct time.
 ## Trivia
 
 How did Distribution get its name? We iterated, as always. "Distribution" was chosen as better than "Install" when renaming the original "Build" team, [live on an AMA](https://www.youtube.com/watch?v=gSyAFN6LPHU) with our co-founder, Sid. Since then we have [iterated further](https://gitlab.com/gitlab-org/distribution/team-tasks/-/issues/936) in order to grow the team, and now have subgroups for "Build" and "Deploy".
-
-## Dashboards
-
-{{< tableau height="600px" toolbar="hidden" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/TopEngineeringMetrics/TopEngineeringMetricsDashboard" >}}
-  {{< tableau/filters "GROUP_LABEL"="distribution" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/MergeRequestMetrics/OverallMRsbyType_1" >}}
-  {{< tableau/filters "GROUP_LABEL"="distribution" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/Flakytestissues/FlakyTestIssues" >}}
-  {{< tableau/filters "GROUP_NAME"="distribution" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/SlowRSpecTestsIssues/SlowRSpecTestsIssuesDashboard" >}}
-  {{< tableau/filters "GROUP_LABEL"="distribution" >}}
-{{< /tableau >}}

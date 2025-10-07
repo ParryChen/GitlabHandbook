@@ -48,8 +48,8 @@ The Verify Pipeline teams focused on the following Engineering-led initiatives, 
 1. Review of the [data retention strategy of CI data on gitlab.com](https://gitlab.com/gitlab-org/verify-stage/-/issues/440)
 1. Security vulnerabilities and infradev issues related to SaaS availability
 1. S1/S2 bug burndown of Categories that do not have planned feature development for FY24.
-    1. Note that this also includes the `Continuous Integration` category, which has the biggest backlog of bugs in Verify.  While it may be considered to be "Maintenance" (no new feature development planned), this work remains critical in ensuring we keep GitLab CI performant and reliable.
-    1. [Pipeline Execution](/handbook/engineering/devops/ops/verify/pipeline-execution/) owns the `Continuous Integration` category. The team is also the DRI for CI Data Partitioning and Pipeline speed improvement efforts.
+   1. Note that this also includes the `Continuous Integration` category, which has the biggest backlog of bugs in Verify.  While it may be considered to be "Maintenance" (no new feature development planned), this work remains critical in ensuring we keep GitLab CI performant and reliable.
+   1. [Pipeline Execution](/handbook/engineering/devops/ops/verify/pipeline-execution/) owns the `Continuous Integration` category. The team is also the DRI for CI Data Partitioning and Pipeline speed improvement efforts.
 
 ### FY23
 
@@ -88,7 +88,7 @@ The Verify stage is made up of 5 groups:
 
 ### Verify:CI Platform
 
-{{< team-by-manager-role role="Senior Manager(.+)Verify" team="CI Platform" >}}
+{{< team-by-manager-role role="Engineering Manager(.+)CI Platform" >}}
 
 ### Verify Engineering Leaders
 
@@ -228,13 +228,13 @@ The Verify Technical Discussions are automatically recorded and added to [Google
 
 ## Weekly Triage Reports
 
-The Product Manager, Engineering Manager(s), and Designer for each group are responsible for triaging and scheduling [feature proposals and bugs as part of the Weekly Triage Report](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#group-level-bugs-features-and-deferred-ux). Product Managers schedule issues by assigning them to a Milestone or the Backlog.  For bug triage, Engineering Managers and Product Managers work together to ensure that the correct `severity` and `priority` labels have been applied.  Since [Product Managers are the DRIs for prioritization](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/#priority), they will validate and/or apply the initial `priority` label to bugs.  Engineering Managers are responsible for adding or updating the `severity` labels for bugs listed in the triage report, and to help Product Management with understanding the criticality and technical feasibility of the bug, as needed.
+The Product Manager, Engineering Manager(s), and Designer for each group are responsible for triaging and scheduling [feature proposals and bugs as part of the Weekly Triage Report](/handbook/engineering/infrastructure/engineering-productivity/triage-operations/#group-level-bugs-features-and-deferred-ux). Product Managers schedule issues by assigning them to a Milestone or the Backlog.  For bug triage, Engineering Managers and Product Managers work together to ensure that the correct `severity` and `priority` labels have been applied.  Since [Product Managers are the DRIs for prioritization](/handbook/product-development/how-we-work/issue-triage/#priority), they will validate and/or apply the initial `priority` label to bugs.  Engineering Managers are responsible for adding or updating the `severity` labels for bugs listed in the triage report, and to help Product Management with understanding the criticality and technical feasibility of the bug, as needed.
 
 While SLOs for resolving bugs are tied to severities, it is up to Product Management to set priorities for the group with an appropriate target resolution time. For example, criteria such as the volume of `severity::2` level bugs may make it appropriate for the Product Manager to adjust the priority accordingly to reflect the expected time to resolution.
 
 ### Availability, security, performance, and bug triage process
 
-In the Verify Stage, we aim to solve new availability, security, performance issues within the SLO of the assigned severity. These types of issues are the top priority followed by bugs and technical debt according to our [severity SLO chart](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/#severity-slos).
+In the Verify Stage, we aim to solve new availability, security, performance issues within the SLO of the assigned severity. These types of issues are the top priority followed by bugs and technical debt according to our [severity SLO chart](/handbook/product-development/how-we-work/issue-triage/#severity-slos).
 
 Availability and performance issues (commonly referred to as infradev) are also triaged in the [Infra/Dev Triage Board](https://gitlab.com/groups/gitlab-org/-/boards/1193197?label_name[]=gitlab.com&label_name[]=infradev).
 
@@ -283,7 +283,7 @@ In order to prevent the inflow of Community Contributions overwhelming engineers
 
 ## Managing urgent priorities
 
-In the event of escalations or high priority tasks that come up, we will adopt a [follow-the-sun rotation](https://www.lucidchart.com/blog/follow-the-sun-model) to ensure that the task is completed as quickly as possible. Examples of these urgent tasks include (but are not limited to): critical customer fixes, high severity security issues or corrective actions related to a high severity incident, with this level of urgency to be confirmed by the team's leadership (e.g. Engineering Manager and Product Manager). The follow-the-sun rotation requires an engineer to focus on that task within their working hours, then transitions to the next engineer once they come online, and engineers will arrange handoff of work to one another as needed (for example, when collaborating on an MR together as the contributor and reviewer, respectively).  This effort can also be a cross-stage effort, which involves collaboration amongst engineers across Verify stage groups.
+In the event of escalations or high priority tasks that come up, we will adopt a [follow-the-sun rotation](https://www.lucidchart.com/blog/follow-the-sun-model) to ensure that the task is completed as quickly as possible. Examples of these urgent tasks include (but are not limited to): critical customer fixes, high severity security issues or corrective actions related to a high severity incident, with this level of urgency to be confirmed by the team's leadership (For example Engineering Manager and Product Manager). The follow-the-sun rotation requires an engineer to focus on that task within their working hours, then transitions to the next engineer once they come online, and engineers will arrange handoff of work to one another as needed (for example, when collaborating on an MR together as the contributor and reviewer, respectively).  This effort can also be a cross-stage effort, which involves collaboration amongst engineers across Verify stage groups.
 
 As part of our GitLab values, we strive to be [inclusive to those in regions with fewer employees](/handbook/values/#inclusive-and-fair-policy-to-regions-with-fewer-employees). As a result, there is no expectation that people are expected to continuously work outside of their regular business hours. In the event we have limited people available in certain regions (such as APAC), we should look to escalate outside of the Verify stage to maintain focus on the escalated effort, by reaching out to engineers or other SMEs, and have managers help with this escalation path as needed.
 

@@ -41,7 +41,7 @@ For all external parties meeting with CEO (both video call and in-person), the E
 ```text
 GitLab is a very transparent company and materials that are normally confidential can be found online, please consider looking at the following Handbook links prior to your meeting with GitLab:
 
-Company strategy: https://about.gitlab.com/company/strategy/
+Company strategy
 All team members and numbers per department: https://about.gitlab.com/company/team/
 Handbook with all our processes in: /handbook/
 Pricing plans: https://about.gitlab.com/pricing/
@@ -86,7 +86,7 @@ The initial content review for the CEO should be in bullet points only.
 Then the CEO can talk through the slides and a team member can capture the CEO's tone of voice as he talks through the talk.
 This helps ensure the talk track is in the CEO's voice.
 
-The Chief of Staff to the CEO is responsible for making sure that all of the CEO's Evangelism engagements are on our events page by updating the [events.yml](https://gitlab.com/gitlab-com/marketing/digital-experience/buyer-experience/-/blob/main/content/events/index.yml) file.
+The Chief of Staff to the CEO is responsible for making sure that all of the CEO's Evangelism engagements are on our events page by updating the [events.yml](https://gitlab.com/gitlab-com/marketing/digital-experience/about-gitlab-com/-/blob/main/content/en-us/events/index.yml) file.
 
 ### Pick Your Brain meetings
 
@@ -96,7 +96,7 @@ If people want advice on open source, remote work, or other things related to Gi
 >
 > GitLab is a very transparent company and many things that are normally confidential can be found in our handbook, available online. Please consider looking at the following pages prior to our meeting.
 >
-> - [Company strategy](/handbook/company/strategy/)
+> - Company strategy
 > - [All team members and numbers per department](/handbook/company/team/)
 > - [Handbook with all our processes](/handbook/)
 > - [Pricing plans](https://about.gitlab.com/pricing/)

@@ -24,7 +24,6 @@ Steps to uplevel triaging process:
 | People Analytics Triage | `@PeopleAnalyticsTriage` | People Group Analytics Team, G&A Data Fusion Team |
 | Engineering Analytics Triage | `@EngineeringAnalyticsTriage` | Engineering Analytics Team, G&A Data Fusion Team |
 | Data Platform Triage | `@DataPlatformTriage`   | Data Platform Team |
-| Tableau Triage | `@TableauTriage`   | Enterprise Analytics & Insights Team |
 
 ### Enterprise Data GitLab Projects
 
@@ -49,16 +48,16 @@ Steps to uplevel triaging process:
 | `@R&DAnalyticsTriage` | Product Data Insights |  | `@Matthew Petersen` `@Carolyn Braza` | `@Dave Peterson` | `@Emma Neuberger` | `@Nicole Hervas` | `@Neil Raisinghani` |
 | `@PeopleAnalyticsTriage` | People Analytics | |  | | | `@Adrian Pérez` | |
 | `@DataPlatformTriage` | Data Platform | | Weekly rotation | Weekly rotation | Weekly rotation | Weekly rotation | Weekly rotation |
-| `@TableauTriage` | Analytics & Insights |  | Weekly rotation  | Weekly rotation | Weekly rotation  | Weekly rotation | Weekly rotation |
+|            | BI Team - Tableau |  | BI Team Member  | BI Team Member | BI Team Member  | BI Team Member | BI Team Member |
 |  `@GTMAnalyticsTriage` `@R&DAnalyticsTriage`  `@PeopleAnalyticsTriage` | Analytics Engineering |  | Weekly rotation  | Weekly rotation | Weekly rotation  | Weekly rotation | Weekly rotation |
 
 #### Data Platform weekly rotation schedule
 
 In FY23-Q4, the data platform team moved to a weekly triage schedule. The schedule is maintained on the Data Program Google Calendar.
 
-#### Tableau weekly rotation schedule
+#### Tableau Support
 
-For days that show `Weekly rotation` on the Tableau triage schedule, i.e. Monday - Friday, the triage responsibilities will be rotated between Enterprise Data Analysts.
+The BI / Tableau Administration team supports requests and ad hoc questions in the #data-tableau channel. There is no individual on triage - any team member can help with Tableau needs. The team also facilitates Tableau Office Hours each week.
 
 #### Analytics Engineering weekly rotation schedule
 
@@ -112,10 +111,6 @@ The Data Platform triager is responsible for resolving problems with our data pl
 The Analytics Engineer triager has two primary responsibilities: addressing dbt-related errors (both new and existing) and supporting issue organization. 
 
 They monitor the `#analytics-pipelines` Slack channel for `dbt-test`, `dbt-run` errors and MonteCarlo anomalies, creating new issues using the [AE Triage Errors](https://gitlab.com/gitlab-data/analytics/-/issues/new?issuable_template=Triage:%20Errors%20AE%20) issue template when needed. 
-
-**BI / Tableau Team Responsibilities**
-
-The BI / Tableau triager is primarily responsible for acting as the primary owner of responses to ad hoc questions in the #data-tableau channel (others will continue to pitch in, but the person on triage will be the DRI) and facilitating Tableau Office Hours that week
 
 **Data Science Responsibilities**
 
@@ -182,34 +177,6 @@ flowchart TD
     5 --> 6
     6 --> U
 ```
-
-### Incident
-
-The Data Team follows the [incident definition](/handbook/engineering/infrastructure/incident-management) from Engineering: Incidents are anomalous conditions that result in—or may lead to—service degradation or outages. These events require human intervention to avert disruptions or restore service to operational status.
-
-Service degradation or outages in data can be seen as:
-
-- Data is not available
-- Data is not correct
-- Data is outdated
-- Data leakage
-
-This means the following events (not extensive) are likely to be incidents:
-
-- DBT model failed (and downstream models are skipped)
-- DBT test failure
-- DBT source freshness failure
-- Infrastructural incident (Snowflake not accessible, Tableau not accessible)
-- Data source not available
-- Data pipeline not running
-
-#### Severity
-
-Depending on the nature and impact of the [incident](/handbook/enterprise-data/how-we-work/#incidents) a severity needs to be determined. Currently we don't have a decision matrix in place. To determine the severity, take the following aspects into consideration:
-
-- In case of a data source or data pipeline incident, check the [Data Source Tier](/handbook/enterprise-data/platform/#data-sources).
-- Number of users impacted
-- Impacting Trusted Data models
 
 #### Follow up
 

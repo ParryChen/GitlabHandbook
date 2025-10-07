@@ -8,8 +8,7 @@ description: "Contributor Success Team"
 |  | |
 |-----|-----|
 | **GitLab Team Handle** | [`@gitlab-org/developer-relations/contributor-success`](https://gitlab.com/gitlab-org/developer-relations/contributor-success) |
-| **Slack Channel** | [`#contributor-success`](https://gitlab.slack.com/archives/C02R0NE6P6C) & [`#contributor-success-confidential`](https://gitlab.slack.com/archives/C04KENT97K7) |
-| **Slack Channels from initiatives that we help drive**| [`#leading_organizations`](https://gitlab.slack.com/archives/C03KC7N184D)  |
+| **Slack Channel** | [`#contributor-success`](https://gitlab.slack.com/archives/C02R0NE6P6C) & [`#contributor-success-and-strategy-programs-confidential`](https://gitlab.slack.com/archives/C04KENT97K7) |
 | **Team Boards** | [`gitlab-org/-/boards/4296693`](https://gitlab.com/groups/gitlab-org/-/boards/4296693) |
 | **Issue Tracker** | [`gitlab-org/developer-relations/contributor-success/team-task`](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues) |
 
@@ -45,7 +44,7 @@ In FY26 we will be continue our focus on the following key initiatives
 - Growing the number of unique new monthly contributors, code and non-code. Aligned with our [open source growth strategy](/handbook/engineering/open-source/growth-strategy/)
 - Reducing [Open Community MR Age (OCMA)](#open-community-mr-age-ocma). Aligned with our [open source growth strategy](/handbook/engineering/open-source/growth-strategy/)
 - Shifting the focus towards higher valued contributions aligned with our product roadmap. Aligned with our [open source growth strategy](/handbook/engineering/open-source/growth-strategy/)
-  
+
 As an internal priority we'll focus on improving project & issue scoping and prioritization per the [FY25Q3 retrospective](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues/665#note_2248454288).
 
 Any engineering work required to reach these goals is within limits. For example, GDK work, POC's of Duo, Triage-ops refactors with AI assisted classifications and more.
@@ -80,7 +79,7 @@ cross-functional initiative that is led by the [Contributor Success team](/handb
 - Collaborate closely with our [Marketing counterparts](/handbook/marketing/developer-relations/) and [Core team](https://about.gitlab.com/community/core-team/).
 - Improve community recognition system, awards and engineering assistance in collaboration with the [Developer Relations team](/handbook/marketing/developer-relations/).
 - Participate in GitLab's overall open source outreach events and processes.
-- [Triage community issues](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/) to be picked up by the community or GitLab team members
+- [Triage community issues](/handbook/product-development/how-we-work/issue-triage/) to be picked up by the community or GitLab team members
 - [Triage community merge requests](/handbook/engineering/infrastructure/engineering-productivity/merge-request-triage/#partial-triage-gitlab-org) from the daily merge request coach report
 - [Review merge requests](https://docs.gitlab.com/ee/development/code_review.html) assigned as a merge request coach or from the reviewer roulette
 
@@ -210,7 +209,7 @@ Questions asked are
 - What should we continue?
 
 Contributor Success' DRI is responsible for creating an issue in the team tracker
-[`gitlab-org/developer-relations/contributor-success/team`](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team/-/issues)
+[`gitlab-org/developer-relations/contributor-success/team-task`](https://gitlab.com/gitlab-org/developer-relations/contributor-success/team-task/-/issues)
 so that it can be easily retrieved in the future.
 
 Contributor Success' DRI is responsible for digesting the feedback and selecting one, after votes, issue to take into the new quarter.
@@ -228,7 +227,7 @@ A curated list of external resources for improving open source community relatio
 
 - [Diversity, Equity, and Inclusion in Open Source](https://www.linuxfoundation.org/research/the-2021-linux-foundation-report-on-diversity-equity-and-inclusion-in-open-source)
 - [Working in Public: The Making and Maintenace of Open Source Software](https://press.stripe.com/working-in-public)
-- [Growing Your Contributors](https://docs.oscollective.org/guides/growing-your-contributors)
+- [Growing Your Contributors](https://docs.oscollective.org/resources#growing-your-contributors)
 - [Building Welcoming Communities](https://opensource.guide/building-community/)
 - [Open Source Survey](https://opensourcesurvey.org/2017/)
 - [Non-code contributions are the secret to open source success](https://github.com/readme/featured/open-source-non-code-contributions)

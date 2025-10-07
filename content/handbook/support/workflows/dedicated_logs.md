@@ -12,13 +12,19 @@ When working on a GitLab Dedicated ticket, prioritize asking for information tha
 
 The logs in OpenSearch will all be presented in the UTC time zone, regardless of the customer's time zone.
 
+### Tagging logs while running tests
+
+Customers can add a custom identifier, such as the ticket ID, to the `user-agent` field when testing. This makes it easier to filter logs related to the test.
+
+For example:
+
+```bash
+curl -k -vvv -A"GitLabSupport012345" "https://tenant.gitlab-dedicated.com/users/sign_in"
+```
+
 ### Preprod deployments
 
-Use the [GitLab Dedicated Preprod switchboard](./dedicated_switchboard.md#customers-with-dedicated-preprod-deployments) to find links to Opensearch logs for a specific customer's Preprod environment, when applicable.
-
-### Log requests older than 7 days
-
-If the customer requests logs for a period older than 7 days, a security issue should be created. Follow the same procedure as the [Security - log request workflow](./log_requests.md).
+Use the [GitLab Dedicated Preprod switchboard](/handbook/support/workflows/dedicated_switchboard.md#customers-with-dedicated-preprod-deployments) to find links to Opensearch logs for a specific customer's Preprod environment, when applicable.
 
 ## Identifying tenants
 
@@ -60,7 +66,23 @@ directly with the customer by default. If you think sharing the log entry would
 benefit the customer, please read
 [Sharing internal logs, data & graphs](/handbook/support/workflows/dedicated/#sharing-internal-logs-data--graphs).
 
-GitLab Dedicated customers can request [access to application logs](https://docs.gitlab.com/administration/dedicated/configure_instance/#access-to-application-logs).
+GitLab Dedicated customers can request [access to application logs](https://docs.gitlab.com/administration/dedicated/monitor/#request-access-to-application-logs).
+
+#### Log requests older than 7 days
+
+If the customer requests logs for a period older than 7 days, a security issue should be created. Follow the same procedure as the [Security - log request workflow](/handbook/support/workflows/log_requests.md).
+
+#### Granting customers access to application logs
+
+Customers may request access to their logs stored in a AWS S3 bucket to [monitor their instance](https://docs.gitlab.com/administration/dedicated/monitor/).
+
+1. In the ticket, ask the customer to provide the [required information](https://docs.gitlab.com/administration/dedicated/monitor/#request-access-to-application-logs). In this case, it's an **IAM principal**.
+
+   - The IAM principal must be an [IAM role principal](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements_principal.html#principal-roles) or [IAM user principal](https://docs.aws.amazon.com/IAM/latest/UserGuide/).
+
+1. Open a [Request for Help issue](https://gitlab.com/gitlab-com/request-for-help/-/issues/new?issuable_template=SupportRequestTemplate-GitLabDedicated) in the GitLab Dedicated issue tracker.
+1. Provide the IAM principal to the Environment Automation team.
+1. Provide the name of the S3 bucket to the customer.
 
 #### Sharing log links within GitLab
 
@@ -172,6 +194,23 @@ To temporarily disable a filter, click the text of the filter to get a menu of o
 
 To re-enable a filter, click the text of the filter and select `Re-enable.` 
 ![Filter menu showing Re-enable option](/images/support/workflows/assets/dedicated_logs_re-enable_filter.png "Re-enable")
+
+#### Creating indexes for fields
+
+Sometimes an OpenSearch field will not be indexed and you will not be able to filter on it. This is indicated by a warning triangle with a `!` next to the value for that field.
+
+To refresh the mappings and update the indexes you can (using the Support login):
+
+1. Open the hamburger menu (top left)
+1. Click `Stack Management` (`Management` section right at the bottom)
+1. Click `Index Patterns`
+1. Click on the pattern you want to refresh
+1. Click the "refresh" (circular arrow) on the top right, between the star and trash can
+1. Click `Refresh` in the dialog
+
+The `Fields` count will go up.
+
+You can now go back to the log search page and filter on the field.
 
 ### Examples
 
@@ -299,3 +338,10 @@ Read more on [troubleshooting Elasticsearch](https://docs.gitlab.com/integration
 #### Debug Hosted Runners for GitLab Dedicated
 
 To debug tickets about Hosted Runners for GitLab Dedicated, [verify that the customer is using Hosted Runners](./dedicated_runners.md#who-is-using-hosted-runners). Refer to the [Hosted Runners for GitLab Dedicated](./dedicated_runners.md#viewing-logs) documentation page to view OpenSearch filters you can use to filter these logs.
+
+### Debug Duo related errors
+
+If a Duo chat feature fails, the customer will most likely get an error code on the UI from one of the listed codes in the [documentation](https://docs.gitlab.com/user/gitlab_duo_chat/troubleshooting/#the-gitlab-duo-chat-button-is-not-displayed).
+
+To gather more logs on the actual cause of the failure, first filter for the Duo chat code the customer provided using the `duo_chat_error_code` field.
+You can then review the values in `ai_component`, `ai_event_name`, `class`, `error`, and `message` to gather more information on the actual error message.

@@ -11,54 +11,32 @@ By 2025, our vision for GitLab Runner is that the runner's setup and day-to-day 
 
 Our mission is to enable organizations to efficiently run GitLab CI/CD jobs on any computing platform and do so in an operationally efficient and highly secure way at any scale.
 
-This team maps to [Verify](/handbook/product/categories/#verify-stage) DevOps stage.
+## Who We Are
 
-## Product Strategy and Roadmap
+Verify:Runner is made up of two teams:
 
-The product strategy and roadmap for the runner product categories are covered on the following direction pages.
+- [CI Functions Platform](/handbook/engineering/devops/ops/verify/runner/ci-functions-platform/_index.md)
+- [Runner Core](/handbook/engineering/devops/ops/verify/runner/runner-core/_index.md)
 
-- [Runner Core](https://about.gitlab.com/direction/verify/runner_core/)
-- [Hosted Runners](https://about.gitlab.com/direction/verify/hosted_runners/)
-- [Fleet Visibility](https://about.gitlab.com/direction/verify/fleet_visibility/)
+### CI Functions Platform
 
-## UX strategy
+{{< team-by-manager-slug manager="nicole-williams" team="(Principal|Functions)" >}}
 
-Our UX vision, more information around how UX and Development collaborate, and other UX-related information will be documented in the [UX Strategy page](/handbook/product/ux/product-design/ux-roadmaps/).
-Our [Jobs to be Done](/handbook/product/ux/jobs-to-be-done) are documented in [Verify:Runner JTBD](/handbook/engineering/devops/ops/verify/runner/jtbd/) and provide a high-level view of the main objectives. Our User Stories are documented in [Runner Group - User Stories](/handbook/engineering/devops/ops/verify/runner/user-stories/) which guide our solutions as we create design deliverables, and ultimately map back to JTBDs.
+### Runner Core
 
-## Performance Indicator
+{{< team-by-manager-slug manager="adebayo_a" >}}
 
-In the [OPS section](https://internal.gitlab.com/handbook/company/performance-indicators/product/ops-section/), we continuously define, measure, analyze, and iterate or Performance Indicators (PIs). One of the PI process goals is to ensure that, as a product team, we are focused on strategic and operational improvements to improve leading indicators, precursors of future success.
+### Runner Leadership
 
-## Team Members
+{{< team-by-manager-slug manager="nicole-williams" team="(Principal|Runner)" >}}
 
-The following people are permanent members of the Verify:Runner group:
+## How To Contact Us
 
-{{< team-by-manager-role "Engineering Manager(.*)Verify:Runner" >}}
+Slack: [`#g_runner`](https://gitlab.slack.com/archives/CBQ76ND6W)
 
 ## Stable Counterparts
 
-{{< engineering/stable-counterparts role="Verify:Runner" manager-role="Engineering Manager(.*)Verify:Runner" >}}
-
-For a more comprehensive list of counterparts, look at the [runner product categtory](/handbook/product/categories/#runner-group)
-
-## Dashboards
-
-{{< tableau height="600px" toolbar="hidden" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/TopEngineeringMetrics/TopEngineeringMetricsDashboard" >}}
-  {{< tableau/filters "GROUP_LABEL"="runner" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/MergeRequestMetrics/OverallMRsbyType_1" >}}
-  {{< tableau/filters "GROUP_LABEL"="runner" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/Flakytestissues/FlakyTestIssues" >}}
-  {{< tableau/filters "GROUP_NAME"="runner" >}}
-{{< /tableau >}}
-
-{{< tableau height="600px" src="https://us-west-2b.online.tableau.com/t/gitlabpublic/views/SlowRSpecTestsIssues/SlowRSpecTestsIssuesDashboard" >}}
-  {{< tableau/filters "GROUP_LABEL"="runner" >}}
-{{< /tableau >}}
+For a comprehensive list of counterparts, look at the [runner product categories](/handbook/product/categories/#runner-group).
 
 ## Projects we maintain
 
@@ -192,18 +170,18 @@ At a minimum we will always identify our top priorities using `~"Runner::P1"`.
 1. `~"Runner::P2"` means "normal priority".
 1. `~"Runner::P3"` means "reduced priority".
 1. `~"Runner::P*"` labels can and should differ from `~priority:*` labels.
-    [`~priority:*`](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/#priority) labels imply the timeline for when issues will be addressed.
+    [`~priority:*`](/handbook/product-development/how-we-work/issue-triage/#priority) labels imply the timeline for when issues will be addressed.
     While `~"Runner::P*"` indicate priority for the scheduled iteration.
 
 ### Design and development process
 
-We follow the [product development flow](/handbook/product-development/product-development-flow/). Our team uses one issue as SSOT for design, backend, and frontend work.
+We follow the [product development flow](/handbook/product-development/how-we-work/product-development-flow/). Our team uses one issue as SSOT for design, backend, and frontend work.
 
-Once a problem is [validated](/handbook/product-development/product-development-flow/#validation-phase-2-problem-validation), the issue enters the [design phase](/handbook/product-development/product-development-flow/#validation-phase-3-design) where the product designer collaborates with the team to ideate solutions and explore different approaches before converging on a single solution that is feasible and has requirements meet the business goals.
+Once a problem is [validated](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-2-problem-validation), the issue enters the [design phase](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-3-design) where the product designer collaborates with the team to ideate solutions and explore different approaches before converging on a single solution that is feasible and has requirements meet the business goals.
 
-Sometimes we need to increase our confidence that the proposed solution meets the user's needs and expectations. This confidence can be obtained from additional research during the [solution validation](/handbook/product-development/product-development-flow/#validation-phase-4-solution-validation) phase.
+Sometimes we need to increase our confidence that the proposed solution meets the user's needs and expectations. This confidence can be obtained from additional research during the [solution validation](/handbook/product-development/how-we-work/product-development-flow/#validation-phase-4-solution-validation) phase.
 
-Following the design and validation phases, the problem should already be broken down into the quickest change possible to improve the user's outcome and be ready for a more detailed review by engineering before moving to the [build track](/handbook/product-development/product-development-flow/#build-track).
+Following the design and validation phases, the problem should already be broken down into the quickest change possible to improve the user's outcome and be ready for a more detailed review by engineering before moving to the [build track](/handbook/product-development/how-we-work/product-development-flow/#build-track).
 
 Once the PM intends to prioritize the issue for the next milestone, the `~"workflow::planning breakdown"` label is applied and the EM will assign a developer to further break down and apply weights to that work so that the issue can be `~"workflow::ready for development"`.
 
@@ -276,8 +254,8 @@ At GitLab, our release post policy specifies that deprecation notices need to be
 ### Managing CVE vulnerability report issues
 
 Managing CVE vulnerability issues is part of GitLab's vulnerability management effort
-([1](https://internal.gitlab.com/handbook/security/threat_management/vulnerability_management/),
-[2](../../../../../security/product-security/vulnerability-management/)), and is an important part of maintaining the
+([1](https://internal.gitlab.com/handbook/security/product_security/vulnerability_management/),
+[2](/handbook/security/product-security/vulnerability-management/)), and is an important part of maintaining the
 GitLab FedRAMP certification.
 
 Using the [`container-scanners`](https://gitlab.com/gitlab-com/gl-security/appsec/container-scanners) project, GitLab
@@ -351,7 +329,7 @@ Once the deviation request issue is created, add:
 
 - A note to all the relevant `gitlab-runner` issues pointing to the deviation request issue
 - The label `FedRAMP::DR Status::Open`
-- The [most relevant label](../../../../../security/product-security/vulnerability-management/labels) from this list:
+- The [most relevant label](/handbook/security/product-security/vulnerability-management/labels/) from this list:
 
   - `Vulnerability::Vendor Base Container::Fix Unavailable`
   - `Vulnerability::Vendor Base Container::Will Not Be Fixed`

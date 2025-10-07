@@ -443,7 +443,7 @@ While there are other hardware tokens that are also decent and will function wit
 
 What GitLab team members need to keep in mind is that if you travel with your company laptop - either on a business trip, a trip to visit family and friends in another location but you intend to keep working, or just a trip to the local coffee shop - treat the token with the same level of care as a credit card. Do not leave it where it could be stolen.
 
-If you are concerned about potentially losing your hardware token, be sure to add [Touch ID](/handbook/security/corporate/end-user-services/okta/#i-want-to-add-touch-id--face-id--face-authentication--yubikey-to-okta) and potentially a [mobile device](/handbook/security/corporate/systems/okta/verify/) as an accepted authentication token. Sites following the FIDO2/WebAuthn standard should support multiple tokens. That way if one is lost or stolen, you can still login use another method. Currently YubiKey's are limited to one per user, in the case of lost or damaged, please reach out in the #it_security_help Slack channel and we'll assist you with a replacement.
+If you are concerned about potentially losing your hardware token, be sure to add [Touch ID](/handbook/security/corporate/end-user-services/onboarding101/#macbook-step-5-okta-account-verification) and potentially a [mobile device](/handbook/security/corporate/end-user-services/onboarding101/onboarding-mobile-devices) as an accepted authentication token. Sites following the FIDO2/WebAuthn standard should support multiple tokens. That way if one is lost or stolen, you can still login use another method. Currently YubiKey's are limited to one per user, in the case of lost or damaged, please reach out in the #it_security_help Slack channel and we'll assist you with a replacement.
 
 Usage of 2FA is mandatory for GitLab team members.
 
@@ -530,33 +530,10 @@ See also [Live Doc Meetings](/handbook/company/culture/all-remote/live-doc-meeti
 
 [Google Analytics (GA)](https://analytics.google.com/) is an essential tool for making data-driven decisions.
 It receives data from both about.gitlab.com and docs.gitlab.com websites.
-Read through the [Inbound Marketing Handbook](/handbook/marketing/inbound-marketing/search-marketing/analytics/) for more information on GA.
+Read through the [Google Analytics Handbook](/handbook/marketing/strategy-performance/google-analytics-4/) for more information on GA.
 
 For example, you can look at the GA data to analyze how visited is a certain page, in a period of your choice.
 You can also look at the GA referrals data to understand where the users are coming from and where they go when they leave a certain page.
-
-To see the data for a specific page:
-
-- Open [GA](https://analytics.google.com/analytics/web/), and expand **Behavior** on the sidebar
-- Click **Site content > All pages**
-- On the top-right, adjust the period of time you'd like to analyze
-- On the middle of the page, look for a search bar and paste the URL you'd like to analyze (without `https://`) and click on the magnifier button to search:
-![Google Analytics - find pageviews](/images/tools-and-tips/google-analytics-find-pageviews.png)
-Note that you can use the search tool with:
-  - A full URL, which will return results for that specific URL
-  - Part of an URL, e.g., `/2017/`, which will return the results for all the blog posts published on 2017
-  - The higher directory on the file tree, which will return the results for a range of URLs in that tree.
-    E.g., `docs.gitlab.com/ee/ci/` will return the results for all the range of pages contained in the `/ci/` directory
-- GA will output the data about the page (or range of pages) you searched for, including pageviews, unique pageviews, and other data:
-![Google Analytics - see pageviews](/images/tools-and-tips/google-analytics-pageviews.png)
-
-To find the referrals for a certain page, continue from the steps above.
-
-- Click on one of the website links to look at the data for a page of your choice
-![Google Analytics - find referrals](/images/tools-and-tips/google-analytics-find-referrals.png)
-- Just above the graph, click **Navigation summary**
-- GA will output the referrals, including **Previous Page Path** and **Next Page Path**:
-![Google Analytics - see referrals](/images/tools-and-tips/google-analytics-referrals.png)
 
 ### Set your picture in Google
 
@@ -593,7 +570,7 @@ For meetings spanning across multiple time zones and with external parties, [Tim
 #### GitLab availability calendar
 
 The GitLab Availability Calendar has been deprecated to allow for GitLab to scale effectively.
-We have created [tools and tips for managing your time off](/handbook/people-group/paid-time-off/).
+We have created [tools and tips for managing your time off](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 #### Setting working hours & location
 
@@ -613,7 +590,7 @@ The GitLab Team Meetings Calendar is available to all team members and can be fo
 1. Select `Subscribe to calendar`
 1. Enter in the search field `gitlab.com_6ekbk8ffqnkus3qpj9o26rqejg@group.calendar.google.com` and then press enter on your keyboard
 
-Please reach out to a People Connect Team member if you have any questions. NOTE: Please do NOT remove any meetings from this calendar or any other shared calendars, as it removes the event from everyone's calendar.
+Please reach out to a People Operations Team member if you have any questions. NOTE: Please do NOT remove any meetings from this calendar or any other shared calendars, as it removes the event from everyone's calendar.
 
 You can find the details for the Company Calls, Group Conversations, 101s, and other teams' meetings here, so you can attend a different teams' meeting and ask questions, learn about what they're working on, and get to know the rest of the GitLab Departments and teams.
 
@@ -621,7 +598,7 @@ These meetings are open to everyone in GitLab.
 
 If you are creating a new team meeting, please [add it](#adding-an-event-to-the-gitlab-team-meetings-calendar) to the GitLab Team Meetings calendar
 
-Please reach out to the People Connect Team in the `#people-connect` Slack channel with any questions, requests or changes to the GitLab Team Meetings calendar.
+Please reach out to the People Operations Team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d) with any questions, requests or changes to the GitLab Team Meetings calendar.
 
 ##### Adding an event to the GitLab Team Meetings calendar
 
