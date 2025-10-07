@@ -6,7 +6,7 @@ title: Engineering
 
 ## Engineering Direction
 
-GitLab has a [Three-Year Strategy](/handbook/company/strategy/), and we're excited to see every member of the Engineering division contribute to achieving it. Whether you're creating something new or improving something that already exists, we want you to feel empowered to bring your best ideas for influencing the product direction through improved scalability, usability, resilience, and system architectures. And when you feel like you need to expand your knowledge in a particular area, know that you're supported in having the resources to learn and improve your skills.
+GitLab has a Three-Year Strategy, and we're excited to see every member of the Engineering division contribute to achieving it. Whether you're creating something new or improving something that already exists, we want you to feel empowered to bring your best ideas for influencing the product direction through improved scalability, usability, resilience, and system architectures. And when you feel like you need to expand your knowledge in a particular area, know that you're supported in having the resources to learn and improve your skills.
 
 Our focus is to make sure that GitLab is enterprise grade in all its abilities and to support the AI efforts required to successfully launch AI features to General Availability.
 
@@ -39,7 +39,7 @@ Work in the 40% time budget should be coordinated and prioritized by the Enginee
 
 - Contributing to broad engineering initiatives and participating in working group-related tasks.
 - Review fixes from our support team. These merge requests are tagged with the `Support Team Contributions` label. You can [filter on open MRs](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?label_name%5B%5D=Support%20Team%20Contributions).
-- Working on high priority issues as a result of [issue triaging](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/). This is our commitment to the community and we need to include some capacity to review MRs or work on defects raised by the community.
+- Working on high priority issues as a result of [issue triaging](/handbook/product-development/how-we-work/issue-triage/). This is our commitment to the community and we need to include some capacity to review MRs or work on defects raised by the community.
 - Improvements to the performance, stability and scalability of a feature or dependency including underlying infrastructure. Again, the Product team should be involved in the definition of these issues but Engineering may lead here by planning, prioritizing, and coordinating the recommended improvements.
 - Improvements and upgrades to our toolchain in order to boost efficiency.
 - Codebase improvements: Removing technical debt, updating or replacing outdated dependencies, and enhancing logging and monitoring capabilities.
@@ -157,7 +157,7 @@ Once planning for a milestone has been completed (see [**Monday, 5 days before t
 
 These issues will help inform teams as they plan their milestones to ensure the work teams are committed to can be achieved with the staff available, or if there will be a lack of staff to achieve those commitments, to work with team members to see what can be done to achieve the results for our customers.
 
-The process below helps to clarify and expand upon the [Flexible PTO Policy](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) by making the coordination with the team members manager explicit.
+The process below helps to clarify and expand upon the [Flexible PTO Policy](/handbook/people-group/time-off-and-absence/time-off-types/) by making the coordination with the team members manager explicit.
 
 #### 1. Creating an Engineering coverage issue
 
@@ -169,7 +169,7 @@ It is recommended to work with your manager and other stakeholders when consider
 
 #### 2. Sharing your Engineering coverage issue with your manager
 
-Once you’ve filed your engineering coverage issue, share this with your manager prior to milestone planning so they can review and approve. Check the [latest guidance in our PTO policy](/handbook/people-group/paid-time-off/#a-gitlab-team-members-guide-to-time-off) on how much notice is required.
+Once you’ve filed your engineering coverage issue, share this with your manager prior to milestone planning so they can review and approve. Check the [latest guidance in our PTO policy](/handbook/people-group/time-off-and-absence/time-off-types/) on how much notice is required.
 
 Consider whether any new commitments would be affected by your planned PTO. If a team member falls behind on something, they will need to make sure they have a coverage plan in place to ensure success of their commitments.
 
@@ -181,7 +181,7 @@ The manager will make a decision on approval or discuss different arrangements o
 
 #### 4. Communicate your time off
 
-After team members' coverage issue is approved, team members will [communicate their time off](/handbook/people-group/paid-time-off/#communicating-your-time-off) and enter the PTO into Deel/Workday including a link to their coverage issue. Team members will share their coverage issue with their relevant colleagues via Slack channels, GitLab status, etc. ahead of the milestone planning.
+After team members' coverage issue is approved, team members will [communicate their time off](/handbook/people-group/time-off-and-absence/time-off-types/) and enter the PTO into Deel/Workday including a link to their coverage issue. Team members will share their coverage issue with their relevant colleagues via Slack channels, GitLab status, etc. ahead of the milestone planning.
 
 #### 5. Take your time off
 
@@ -189,7 +189,7 @@ Please disconnect and take the time off that you need!
 
 #### 6. Returning from Time Off
 
-Returning from time off can be overwhelming and daunting. You should work with your DRIs to understand what has changed during your absence and what the current priorities are. Also, communicate transparently that your response time may be slower because you are catching up. Here are some additional tips on [how to return back to work after time off](/handbook/people-group/paid-time-off/#returning-from-pto).
+Returning from time off can be overwhelming and daunting. You should work with your DRIs to understand what has changed during your absence and what the current priorities are. Also, communicate transparently that your response time may be slower because you are catching up. Here are some additional tips on [how to return back to work after time off](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 ## Engineering Departments
 
@@ -197,19 +197,18 @@ There are five departments within the Engineering Division:
 
 - [DevOps Engineering Department](/handbook/engineering/devops/)
 - [AI Engineering Department](/handbook/engineering/ai/)
-- [Expansion Development Department](/handbook/engineering/expansion-development/)
+- [Sec Department](/handbook/engineering/development/sec/)
 - [Infrastructure Platforms](/handbook/engineering/infrastructure-platforms/)
 - [Support Engineering Department](/handbook/support/)
 
 ## Other Related Pages
 
 - [CTO Leadership Team](/handbook/engineering/cto-leadership-team/)
-- [Communication](/handbook/engineering/communication/)
+- [Strategic Priority Codes](/handbook/engineering/strategic-priority-codes/)
 - [Database Engineering](/handbook/engineering/development/database/)
 - [Development Principles](/handbook/engineering/development/principles/)
 - [Engineering Automation](/handbook/engineering/automation/)
 - [Engineering Metrics](/handbook/product/groups/product-analysis/engineering/dashboards/)
-- [Engineering OKRs](/handbook/engineering/okrs/)
 - [Engineering READMEs](/handbook/engineering/readmes/)
 - [Frequently Used Projects](/handbook/engineering/projects/)
 - [GitLab Innovation Program](/handbook/legal/patent-program/), managed by the GitLab Legal Team
@@ -227,11 +226,11 @@ There are five departments within the Engineering Division:
   - [Security Issues](/handbook/engineering/workflow/#security-issues)
   - [Architecture Design](/handbook/engineering/architecture/workflow/)
 - [GitLab Repositories](/handbook/engineering/gitlab-repositories/)
-- [Issue Triage Policies](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/)
+- [Issue Triage Policies](/handbook/product-development/how-we-work/issue-triage/)
 - [Contributing to Go projects](https://docs.gitlab.com/ee/development/go_guide/index.html)
 - [Wider Community Merge Request Triage Policies](/handbook/engineering/infrastructure/engineering-productivity/merge-request-triage/)
 - [Root Cause Analysis](/handbook/engineering/root-cause-analysis/)
-- [Unplanned Critical Patch releases](/handbook/engineering/releases/patch-releases/#unplanned-critical-patch-release-process)
+- [Unplanned Critical Patch releases](/handbook/engineering/releases/patch-releases/#patch-release-types)
 - [Incident Management](/handbook/engineering/infrastructure/incident-management/)
 
 ### GitLab in Production
@@ -246,10 +245,8 @@ There are five departments within the Engineering Division:
 
 - [Engineering Career Development](/handbook/engineering/careers/)
 - [Engineering Career Mobility Principles](/handbook/engineering/careers/#mobility-principles)
-- [Emerging Talent @ GitLab](/handbook/hiring/emerging-talent/)
-- [Engineering Secondments](/handbook/engineering/secondments/)
+- [Emerging Talent @ GitLab](/handbook/hiring/)
 - [Engineering Management](/handbook/engineering/management/)
-- [Starting New Teams](/handbook/engineering/starting-new-teams/)
 
 ### Cross-Functional Prioritization
 
@@ -302,7 +299,7 @@ FCL xxxx - [team name]
 - Mitigation
 - Status of Planned/completed work associated with FCL
 
-{{% include "includes/feature-change-locks.md" %}}
+{{% include "includes/engineering/feature-change-locks.md" %}}
 
 ## Engineering Performance Indicator process
 
@@ -316,7 +313,7 @@ but manual verification provides a higher level of confidence that features beha
 
 We manually verify issues when they are in the `workflow::verification` state.
 Generally, after you have manually verified something, you can close the associated issue.
-See the [Product Development Flow](/handbook/product-development/product-development-flow/) to learn more about this issue state.
+See the [Product Development Flow](/handbook/product-development/how-we-work/product-development-flow/) to learn more about this issue state.
 
 We manually verify in the staging environment whenever possible.
 In certain cases we may need to manually verify in the production environment.

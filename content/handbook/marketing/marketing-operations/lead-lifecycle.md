@@ -5,9 +5,17 @@ description: "This page is a dedicated resource for information on how GitLab ma
 
 This page is a dedicated resource for all information on how we manage our lead lifecycle. We have two elements covering the lifecyle - The Lead / Contact Status in SFDC, and the Lifecycle Classifications Fields in SFDC.
 
+## FY26 Sales Lead Flowchart
+
+<figure class="video_container">
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQtU0ceaIrrE3u8N7L-FZ8PdWTQ4Tkdp5QsKCGX-F5u3NafGW1D4BLzzJXwUQBnaWSTYR2qp7w2wRux/pubembed" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+</figure>
+
+You can also click into the slide with this [link](https://docs.google.com/presentation/d/1jdn5Ba5ipVYoDXkj6rI96WIC82M7IJzd2IkjVPb0imE/edit?slide=id.p#slide=id.p).
+
 ## Lead / Contact Status
 
-We have nine Lead / Contact Statuses to represent where the lead currently sits within our sales cycle in Salesforce. Each `Status` that represents a situation where Sales Development is not actively engaging a lead or contact record has a corresponding queue that owns records until they meet the criteria to be assigned to Sales Development again for reengagement and qualification. This means there are currently "holding" queues for Lead / Contact Statuses with a queue indicated in the third column of the table below. (Note: The renaming or replacement of these queues with ones that match the updated Lead / Contact Statuses is ongoing and this handbook page will be updated with their new names as soon as the queues are created and actively being used in Salesforce.)
+We have nine Lead / Contact Statuses to represent where the lead currently sits within our sales cycle in Salesforce. Each `Status` that represents a situation where Sales Development is not actively engaging a lead or contact record has a corresponding queue that owns records until they meet the criteria to be assigned to Sales Development again for re-engagement and qualification. This means there are currently "holding" queues for Lead / Contact Statuses with a queue indicated in the third column of the table below. (Note: The renaming or replacement of these queues with ones that match the updated Lead / Contact Statuses is ongoing and this handbook page will be updated with their new names as soon as the queues are created and actively being used in Salesforce.)
 
 | Status | Definition | Related Salesforce queue, if applicable |
 |--------|--------|--------|
@@ -21,7 +29,7 @@ We have nine Lead / Contact Statuses to represent where the lead currently sits 
 | Recycle | Record is not ready for our services or buying conversation now, possibly later | `Recycle Queue` |
 | Ineligible | All leads/contacts that are ineligible to go through the sales process after an initial review | `Ineligible Queue` |
 
-Note: Once a lead/contact is marked as `Ineligible`, the only way for the lead/contact to change status is a manual override by a team member with the correct permissions in Salesfoce or Marketo. Similarly, once a lead/contact enters `Qualified` status there is not an automation to allow for a different staus. A [flow within Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC62680B2ZN19) will allow a lead/contact in `Disqualified` status to re-MQL under specific circumstances, but those circumstances are reliant on specific "requests for contact", like `Hand Raise PQLs`, [Follow Up Requests](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC62905A1ZN19) or specific `Contact Us` form fills.
+Note: Once a lead/contact is marked as `Ineligible` or `Disqualified`, there are only a few automations for the lead/contact to change status back to a scorable status. A manual override by a team member within Marketo or Salesforce is possible with the correct permissions. Similarly, once a lead/contact enters `Qualified` status there is not an automation to allow for a different staus. A [flow within Marketo](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC62680B2ZN19) will allow a lead/contact in `Disqualified` or `Ineligible` status to re-MQL under specific circumstances, but those circumstances are reliant on specific "requests for contact", like `Hand Raise PQLs`, [Follow Up Requests](https://experience.adobe.com/#/@gitlab/so:194-VVC-221/marketo-engage/classic/SC62905A1ZN19) or specific high profile `Contact Us` form fills.
 
 In addition to our statuses, there are substatus that are required for XDRs to use. The substates are in use for the following Statuses: Disqualified, Ineligilble, Recycle & Bad Data:
 

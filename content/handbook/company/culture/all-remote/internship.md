@@ -7,7 +7,7 @@ twitter_site: "@gitlab"
 twitter_creator: "@gitlab"
 ---
 
-On this page, we're detailing considerations for both employee and employer as it relates to [remote internships](/handbook/hiring/emerging-talent/) (also referred to as apprenticeships and co-ops).
+On this page, we're detailing considerations for both employee and employer as it relates to [remote internships](/handbook/hiring/) (also referred to as apprenticeships and co-ops).
 
 ## What are the benefits of remote internships?
 
@@ -160,9 +160,9 @@ Too, it's important to select projects which are important or notable to a large
 
 If possible, avoid time critical work. Great intern projects tend to be items which are largely seen as "nice to haves" by full-time staff. These are projects that everyone recognizes would benefit the organization, but do not rise to the level of priority necessary to demand senior staff attention.
 
-### Make your strategy and onboarding public
+### Make your onboarding public
 
-At GitLab, we make our [strategy](/handbook/company/strategy) and [OKRs](/handbook/company/okrs) (objectives and key results) public, and offer copious context on the question of "[What's it like to work at GitLab?](/handbook/hiring/candidate-faq/)" This shows respect for job seekers, and it ensures that those who apply resonate with our [values](/handbook/values/).
+At GitLab, we offer copious context on the question of "[What's it like to work at GitLab?](/handbook/hiring/candidate-faq/)" This shows respect for job seekers, and it ensures that those who apply resonate with our [values](/handbook/values/).
 
 Hiring remote interns is hard. An organization shouldn't make it harder by concealing their vision and values until *after* an intern is hired. Given the remarkably short duration of the internship experience, it's vital to act [transparently](/handbook/values/#transparency) in order to create as much pre-start alignment as possible.
 
@@ -188,6 +188,6 @@ Don't forget to gather information they are willing to share such as their email
 
 ## Contribute your lessons
 
-GitLab is currently piloting an [engineering internship program](/handbook/hiring/emerging-talent/). We expect to learn a great deal from the experience, while documenting challenges and solutions. If you or your organization has experience offering remote internships which would benefit the greater world, consider creating a [merge request](https://docs.gitlab.com/ee/user/project/merge_requests/) and adding a contribution to this page.
+GitLab is currently piloting an [engineering internship program](/handbook/hiring/). We expect to learn a great deal from the experience, while documenting challenges and solutions. If you or your organization has experience offering remote internships which would benefit the greater world, consider creating a [merge request](https://docs.gitlab.com/ee/user/project/merge_requests/) and adding a contribution to this page.
 
 Return to the main [all-remote page](_index.md).

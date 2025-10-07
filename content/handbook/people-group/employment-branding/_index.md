@@ -14,7 +14,7 @@ We partner across the organization to define our employer value proposition, bui
 
 Through strategic branding and storytelling, we position GitLab as the place to grow, innovate, and co-create the future.
 
-<div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/947155019?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Get to Know GitLab"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+<div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1093814919?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Co-Create the future with GitLab"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
 
 ## Defining our talent brand vision
 
@@ -44,8 +44,8 @@ As we build GitLab into one of the world's best workplaces, we will look to incr
 
 1. **Everyone can contribute**
     - We've got big ambitions to make GitLab the [top AI-Powered DevSecOps platform](https://about.gitlab.com/solutions/devops-platform/) and need skilled contributors to get us there.
-    - Our [mission](/handbook/company/mission/) makes it clear that we believe in a world where everyone can contribute. We make that possible at GitLab by [running our operations](/handbook/people-group/using-gitlab-at-gitlab/) on our product. This means everything is read-write by default.
-    - We operate around the world. We welcome people of all backgrounds to contribute to our success and have built [Diversity, Inclusion, and Belonging programs](/handbook/company/culture/inclusion/) and practices into all parts of our company.
+    - Our [mission](/handbook/company/mission/) makes it clear that we believe in a world where everyone can contribute. We make that possible at GitLab by [running our operations](/handbook/people-group/) on our product. This means everything is read-write by default.
+    - We operate around the world. We welcome people of all backgrounds to contribute to our success and have built [DIB programs](/handbook/company/culture/inclusion/) and practices into all parts of our company.
 1. **Anyone can thrive**
     - Building a company where anyone can thrive means putting in place the programs needed for our team members to manage their [health, wealth, and well-being](/handbook/total-rewards/benefits/) regardless of location.
     - [Career development](/handbook/people-group/learning-and-development/career-development/), clarity in expectations by having defined performance indicators, [learning & development](/handbook/people-group/learning-and-development), and access to opportunity are all things that are top of mind as we grow GitLab.
@@ -93,7 +93,7 @@ Spread the word about life at GitLab by becoming a GitLab talent ambassdor.
 1. Sales managers, celebrate your sales team's quota achievements by posting one of [these Sales Quota Acheivement Social Cards](https://docs.google.com/presentation/d/1D8AHlzlpmStVdIHVQnhEgNIEBFHAjFBAy2Qk4HxkV1I/edit#slide=id.p) to recognize their achievement.
 1. Include the #LifeatGitLab hashtag and the [link to our careers page](https://about.gitlab.com/jobs/) in your posts.
 
-Whether you're a hiring manager or an individual contributor, [this page](/handbook/hiring/gitlab-ambassadors) outlines additional steps you can take to help represent our talent brand and attract more great people to join the team.
+Whether you're a hiring manager or an individual contributor, [this page](/handbook/people-group/employment-branding/) outlines additional steps you can take to help represent our talent brand and attract more great people to join the team.
 
 ### Additional talent brand resources
 
@@ -120,7 +120,7 @@ As we create campaigns, post jobs, sponsor events, and attract top talent to Git
    1. Why should candidates apply to this role and to GitLab? What is in it for them?
 - @cchiodo will create a project in Cinebody with the provided topic and questions. Once the project is built, @cchiodo will send the project PDF back to the requester to be shared with team members being featured
 - Once videos are finalized (as notified by @cchiodo), requester to create a video editing request in GitLab by using [this issue template](https://gitlab.com/gitlab-com/marketing/inbound-marketing/global-content/digital-production/-/issues/new), applying the video-editing-request template, and tagging @cchiodo in the issue
-- Asked to participate in a video? Learn more about what you can expect by scrolling to the bottom of [this page](/handbook/hiring/gitlab-ambassadors/)
+- Asked to participate in a video? Learn more about what you can expect by scrolling to the bottom of [this page](/handbook/people-group/employment-branding/)
 
 </details>
 
@@ -130,7 +130,7 @@ As we create campaigns, post jobs, sponsor events, and attract top talent to Git
 
 - [Builtin](https://builtin.com/company/gitlab), the online community for United States-based startups and national tech companies
 - Write your own blog, or have a team member write it, and publish on the GitLab blog. Learn more about [how to contribute a blog to GitLab](/handbook/marketing/blog/#how-to-suggest-a-blog-post)
-- Asked to participate in an article? Learn more about what you can expect by scrolling to the bottom of [this page](/handbook/hiring/gitlab-ambassadors/)
+- Asked to participate in an article? Learn more about what you can expect by scrolling to the bottom of [this page](/handbook/people-group/employment-branding/)
 
 </details>
 
@@ -171,7 +171,7 @@ As an engaged employer with Glassdoor, we're able to customize the branded conte
 
 ##### Responding to Glassdoor reviews
 
-The Talent Brand Manager keeps track of new company reviews and escalates them as needed for an external response and internal action. [Here's our process](/handbook/people-group/employment-branding/glassdoor-escalation/) for tracking and escalating reviews.
+The Talent Brand Manager keeps track of new company reviews and escalates them as needed for an external response and internal action. [Here's our process](/handbook/people-group/employment-branding/) for tracking and escalating reviews.
 
 ##### Profile updates on Glassdoor
 
@@ -207,7 +207,7 @@ Check out the content library for a [list of the latest awards and recognition](
 
 ### How we apply for employer and workplace awards
 
-We partner closely with the Corporate Marketing team to apply for and track employer awards and recognition each year. More details and our process for applying to these awards can be found [on this page](/handbook/people-group/employment-branding/awards-process/).
+We partner closely with the Corporate Marketing team to apply for and track employer awards and recognition each year. More details and our process for applying to these awards can be found [on this page](/handbook/people-group/employment-branding/).
 
 These awards are important to GitLab's talent brand beacuse they raise awareness for why GitLab is such a unqiue place to work.
 

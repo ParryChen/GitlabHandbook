@@ -49,19 +49,23 @@ The Secure Design and Development Team's accountability is feature focused, asse
 
 The [Product Security Incident Response Team's](appsec-operations/psirt-services.md) accountability is to triage and technically assesses critical and exploitable vulnerabilities, determine company and customer risk, and coordinate external communications regarding these issues.  PSIRT has several partners across the company including:
 
-- [Security Operations](../../security-operations/) is DRI for Incident Command and Threat Detection (IOCs, TTPs)
-- [Security Research](../../product-security/security-platforms-architecture/security-research/) is a key partner on exploitability and POC development
-- [PR and Communications](../../../security/external-security-communications-procedure.md)
-- [Legal](../../../legal/)
-- [Delivery](../../../engineering/infrastructure-platforms/gitlab-delivery/delivery/)
-- [Customer Support](../../../security/customer-support-operations/)
+- [Security Operations](/handbook/security/security-operations/) is DRI for Incident Command and Threat Detection (IOCs, TTPs)
+- [Security Research](/handbook/security/product-security/security-platforms-architecture/security-research/) is a key partner on exploitability and POC development
+- [PR and Communications](/handbook/security/external-security-communications-procedure/)
+- [Legal](/handbook/legal/)
+- [Delivery](/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/)
+- [Customer Support](/handbook/security/customer-support-operations/)
 
 ## Out of Scope
 
-- [SBOM production](../../../security/security-assurance/security-compliance/sbom-plan/)
+- [SBOM production](/handbook/security/security-assurance/security-compliance/sbom-plan/)
 - Container Scanning
-- [Customer Escalations regarding security scanner findings](../application-security/responding-customers-scan-review-requests.md)
-- [Security Compliance](../../../security/security-assurance/)
+- [Customer Escalations regarding security scanner findings](/handbook/security/product-security/application-security/responding-customers-scan-review-requests/)
+- [Security Compliance](/handbook/security/security-assurance/)
+
+## Appliction Security Organization
+
+Learn more how our team work is organized on [this specific page](appsec-organization.md). You will find how we plan our work and our main repositories used in our daily work.
 
 ## Contacting us
 
@@ -82,7 +86,7 @@ In FY26, our key focus areas are:
 - Establish [Product Security Incident Response Team (PSIRT)](appsec-operations/psirt-services.md)
 - Expand [Security Design & Development](appsec-operations/sdd-services.md) team services at scale
 
-**Support [Company](../../../company/strategy.md) and [Division](../../../security/) Priorities:**
+**Support Company and [Division](/handbook/security/) Priorities:**
 
 - Authorization & Authentication
 - AI Security & Safety
@@ -176,10 +180,6 @@ Learn how to identify or remediate security issues using real examples with GitL
 ## Reproducible Builds
 
 Learn how GitLab is implementing [Reproducible Builds](/handbook/security/product-security/application-security/reproducible-builds/) for our build processes.
-
-## Milestone Planning
-
-The GitLab Application Security team plans work based around Milestones, see [this page for a description of that process](/handbook/security/product-security/application-security/milestone-planning/)
 
 ## Application Security Automation and Monitoring
 

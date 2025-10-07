@@ -5,7 +5,7 @@ description: "GitLab contract information and associated procedures."
 
 ## Contract Templates
 
-GitLab's Team Member contract templates are accessible (for reference) within GitLab only [(here)](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/#employment-agreements). The DRI for all GitLab Team Member contracts is the People Connect Team. Any changes to any contracts should be requested to the People Connect Team and will require approval from our Senior Director of Legal, Employment.
+GitLab's Team Member contract templates are accessible (for reference) within GitLab only [(here)](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/#employment-agreements). The DRI for all GitLab Team Member contracts is the People Operations Team. Any changes to any contracts should be requested to the People Operations Team and will require approval from our Senior Director of Legal, Employment.
 
 ## Process for Suggesting Changes to the Contract Templates
 
@@ -13,7 +13,7 @@ Contracts are audited and updated on a regular basis. All suggested changes shou
 
 1. Create a Contract Update Issue - The template can be found [here](https://gitlab.com/gitlab-com/people-group/people-operations/General/-/blob/master/.gitlab/issue_templates/Contract-Update-Add.md).
 1. Open the relevant contract template, which automatically redirects to its original editable Google Doc.
-1. If you have editing rights in the doc, change the document view to "Suggesting" mode (top right corner). If you do not have editing rights, you are able to make a comment on the doc or alternatively ping the People Connect Team member for assistance with having the suggestions added to the contract for approval.
+1. If you have editing rights in the doc, change the document view to "Suggesting" mode (top right corner). If you do not have editing rights, you are able to make a comment on the doc or alternatively ping the People Operations Team member for assistance with having the suggestions added to the contract for approval.
 1. Any edits that are made will then be made as a suggestion to the contract.
 1. Once you have made the required changes, please tag the Senior Manager, People Operations as well as our Director of Legal, Employment to view and approve the relevant changes.
 1. Once the changes have been approved, it is important to notify the Candidate Experience Specialist Team to update the contracts in Greenhouse.
@@ -41,16 +41,16 @@ The Senior Manager, Global Enablement reviews if all Greenhouse tokens are corre
     - Make a copy of the template and save it to the working documents folder on Google Drive to edit
 1. Once the new contract and cover letter have been created, ping a Candidate Experience Specialist for auditing.
 1. Send the audited created documents and any additional details on the correction to Legal for review.
-1. Once approved by Legal stage the cover letter and new contract in DocuSign and send it for signature first to the [Company signatory](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) and subsequently to the team member.
+1. Once approved by Legal stage the cover letter and new contract in DocuSign and send it for signature first to the [Company signatory](/handbook/hiring) and subsequently to the team member.
 1. Upload the signed documents to the team member's documents folder in Workday.
 1. If applicable, make any necessary updates to the team member's Workday profile and email Total Rewards total-rewards@ gitlab.com and Payroll uspayroll@ gitlab.com or nonuspayroll@ gitlab.com to notify them of the changes.
 
 ## Job Change Letter
 
-If a team member changes roles at GitLab and the approval goes through Greenhouse, the process for a Job Change Letter is laid out in the [Job Change Letter](/handbook/hiring/talent-acquisition-framework/coordinator/#job-change-letter) section on the CES Contract Processes handbook page.
+If a team member changes roles at GitLab and the approval goes through Greenhouse, the process for a Job Change Letter is laid out in the [Job Change Letter](/handbook/hiring) section on the CES Contract Processes handbook page.
 If a team member changes roles at GitLab and the approval goes through Workday, the process for a Job Change Letter is laid out in the [Job Change Letter](/handbook/people-group/promotions-transfers/#job-change-letter) section on the Promotions & Transfers handbook page.
 
-For other instances such as a [Relocation](/handbook/people-group/relocation/), the People Connect Team member will create a [Relocation letter](/handbook/people-group/relocation/#once-approved) according to the parameters as listed in the [Relocation within the Same Country](/handbook/people-group/relocation/#once-approved) section on the Relocation handbook page.
+For other instances such as a [Relocation](/handbook/people-group/relocation/), the People Operations Team member will create a [Relocation letter](/handbook/people-group/relocation/#once-approved) according to the parameters as listed in the [Relocation within the Same Country](/handbook/people-group/relocation/#once-approved) section on the Relocation handbook page.
 
 ### Job Change Letter Inc to Fed Entity Change
 
@@ -62,13 +62,13 @@ For US team members who are changing from the Federal entity to Inc, or Inc to F
 
 GitLab uses appropriate controls to ensure that its team members, assets, customer relationships, and information are protected. To reduce these risks, GitLab will obtain and review background information of covered prospective, and, as applicable, current team members as allowed by local law.
 
-GitLab currently contracts with Sterling Talent Solutions to provide background screenings. For all candidates being considered for a position at GitLab, an employment history for the last 5 years and/or the three most recent employers will be verified in accordance with applicable local law (if applicable local law limits the review of employment history to fewer years and/or employers, then GitLab follows local law) and screening will be performed against various denied party lists including but not limited to the Office of Foreign Asset Control's Specially Designated Nationals and Blocked Persons List. In jurisdictions where criminal records may be reviewed, criminal records will be requested. Additional screenings may include, where applicable and in accordance with local law, digital or document-based identity verification, a search against the U.S. Department of Health and Human Services Office of Inspector General's List of Excluded Individuals/Entities and/or screening for financial related offenses and credit checks, when relevant to the position. GitLab may use the returned background information to make decisions regarding employment, where allowed by local law. No background screening will be run until a conditional offer has been made, unless local law explicitly requires otherwise.
+GitLab currently contracts with Sterling Talent Solutions (currently migrating to First Advantage) to provide background screenings. For all candidates being considered for a position at GitLab, an employment history for the last 5 years and/or the three most recent employers will be verified in accordance with applicable local law (if applicable local law limits the review of employment history to fewer years and/or employers, then GitLab follows local law) and screening will be performed against various denied party lists including but not limited to the Office of Foreign Asset Control's Specially Designated Nationals and Blocked Persons List. In jurisdictions where criminal records may be reviewed, criminal records will be requested. Additional screenings may include, where applicable and in accordance with local law, digital or document-based identity verification, a search against the U.S. Department of Health and Human Services Office of Inspector General's List of Excluded Individuals/Entities and/or screening for financial related offenses and credit checks, when relevant to the position. GitLab may use the returned background information to make decisions regarding employment, where allowed by local law. No background screening will be run until a conditional offer has been made, unless local law explicitly requires otherwise.
 
 Candidate's are required to complete their background screening before onboarding at GitLab. All necessary steps will be taken to ensure background screenings are completed before a candidate begins their employment and a candidate's start date may be adjusted to satisfy this requirement. Circumstances beyond GitLab's control may serve as exceptions to this requirement such as exigent circumstances that affect access to background information such as natural disasters, public emergencies, significant outages, and other potentially unforeseen circumstances. All exceptions will be reviewed on an individual basis. GitLab will ensure each background screening is completed and satisfactory should a candidate need to onboard before their background screening has completed due to any exception.
 
 GitLab does not currently require subsequent background screenings, or re-screenings, for current team members beyond onboarding/pre-hire requirements. Current team members may opt-in for additional background screenings if requested to work with specific customers.
 
-The Candidate Experience Specialists will [initiate](/handbook/hiring/talent-acquisition-framework/coordinator/#background-screenings) all background screenings for candidates. The Senior Background Check Specialist will initiate any applicable retroactive background screenings or requested enhanced background screenings for current team members.
+The Candidate Experience Specialists will [initiate](/handbook/hiring) all background screenings for candidates. The Senior Background Check Specialist will initiate any applicable retroactive background screenings or requested enhanced background screenings for current team members.
 
 Please contact the Senior Background Check Specialist at `backgroundchecks@gitlab.com` or submit a request in [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=1f5cb781478c069067429ee0026d4392) for additional assistance or questions.
 
@@ -80,7 +80,7 @@ Background screenings will be completed or verified for contractors, contingent 
 
 Candidates (and, as applicable, current team members) will receive an email to fill out the background screening application. The application will ask for personal and professional information. The application process includes signing disclosure and consent forms which explain the rights of an individual undergoing the background screening. The application process is designed to take less than fifteen minutes to complete.
 
-Candidates should gather each previous employer's name, address, position title held, employment start and end dates, manager's name, and contact information. Details for a Human Resources contact can be entered instead of a manager's contact details. Occasionally, and where permitted by law, Sterling will reach out to the candidate to retrieve additional documentation to act as proof of previous employment. Proof of employment can typically be provided in various ways, such as tax returns (e.g. W2s), pay stubs, LLC documentation, official company registrations, etc. In certain circumstances, the Senior Background Check Specialist may also reach out to candidates and/or team members for additional documentation.
+Candidates should gather each previous employer's name, address, position title held, employment start and end dates, manager's name, and contact information. Details for a Human Resources contact can be entered instead of a manager's contact details. Occasionally, and where permitted by law, Sterling (currently migrating to First Advantage) will reach out to the candidate to retrieve additional documentation to act as proof of previous employment. Proof of employment can typically be provided in various ways, such as tax returns (e.g. W2s), pay stubs, LLC documentation, official company registrations, etc. In certain circumstances, the Senior Background Check Specialist may also reach out to candidates and/or team members for additional documentation.
 
 Background screenings will act as an additional mechanism of transparency and will help to build trust with our clients.
 
@@ -95,7 +95,7 @@ If criminal record information has been provided, then it will be adjudicated in
 Upon joining GitLab, some team members (location-dependent, see the below table for detail about each location) will have a probationary period between 1 and 9 months. Common practice is for contracts in each country to have the maximum allowable probationary period. In case of relocation to a different country or change of contract, if a team member has continued service with GitLab (tenure with GitLab has been uninterrupted) and they have already passed the probationary period of their original location or contract, they do not need to go through the probation period of their new location or contract.
 As per the onboarding process, the probation period status is added to Workday.
 
-The People Connect Team is responsible for managing the probationary period process internally (communication with the team member, their manager, confirmation of probationary period completion, and updating Workday). In some instances, the People Connect Team may also be responsible for managing relationships with legal counsel externally on a global scale to ensure compliance and iteration.
+The People Operations Team is responsible for managing the probationary period process internally (communication with the team member, their manager, confirmation of probationary period completion, and updating Workday). In some instances, the People Operations Team may also be responsible for managing relationships with legal counsel externally on a global scale to ensure compliance and iteration.
 
 If an exception request is made to end a probation period early, this should be escalated by the team member's manager to a skip-level and the People Business Partner/Team Member Relations Specialist via email. We will then evaluate the risk, performance and overall reason for the request. Further escalation to Legal might be necessary as well as decision making on how to proceed. There should be no expectation of approval.
 
@@ -126,7 +126,7 @@ If an exception request is made to end a probation period early, this should be 
 
 GitLab strives to help its team members maintain the ability to work on projects that are unrelated to GitLab's business, including other open-source projects. Our PIAA does not grant GitLab any rights to any creations that you may make that are not related to GitLab's business or the work you do for GitLab. That is, you are free to develop those creations without requesting approval in advance from GitLab.
 
-If your employment contract was created prior to November 2017, we have created an amendment to the PIAA agreement which can be viewed [here](https://docs.google.com/document/d/1oEfDCIht7Vy6KdcGXWPHZBUXLUUZS9hsvYnOYhQjllg/edit). It amends the 2A section of the PIAA. Please email people-connect@ who will complete and stage the document for signatures. The Amendment will first be signed by the team member and then by the requisite Company signatory.
+If your employment contract was created prior to November 2017, we have created an amendment to the PIAA agreement which can be viewed [here](https://docs.google.com/document/d/1oEfDCIht7Vy6KdcGXWPHZBUXLUUZS9hsvYnOYhQjllg/edit). It amends the 2A section of the PIAA. Please reach out to the People Operations team via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d) who will complete and stage the document for signatures. The Amendment will first be signed by the team member and then by the requisite Company signatory.
 
 ### Outside Employment (Paid or Unpaid), Projects, and Potentially-Conflicting Activities
 
@@ -174,19 +174,19 @@ any inventions or side projects that should be listed on the PIAA.
 
 1. The manager will ask any additional questions if necessary. A manager may not approve a request for outside projects or activities for a variety of reasons, including team member performance or a provision in an individual employment contract which provides otherwise.
 1. If the manager and Team Member Relations **approves**, they will then confirm this in the thread and add the applicable Director-level leader to the thread, for their review and approval. If the direct manager is also at a Director-level, they will add the next level leader (VP or C-level as appropriate) to the email thread for review and approval.
-1. If a decision by the manager and Team Member Relations is made to **deny**, the manager will relay this to the team member, and then will forward the email thread to the People Connect Team member at `people-connect@gitlab.com` to be saved in the team member's Workday Documents folder.
+1. If a decision by the manager and Team Member Relations is made to **deny**, the manager will relay this to the team member, and the Team Member Relations team will save any communicatio in the team member's Workday Documents folder.
 1. If the Director/next-level leader feels additional review and approval is needed, they will then add the next level leader (VP or C-level as appropriate) to the email thread. If this is not deemed necessary, the Director/next-level leader will respond indicating their approval.
 *Note: A minimum of two leaders must review all outside projects up to the E-group leader. If the E-group leader is the next level manager, the E-group leader approval or denial is sufficient.  Direct manager and Director-level are the usual levels. If the direct manager is at a Director-level, an additional level must approve or deny.*
-1. If the next level leader (VP or C-level) and Team Member Relations team feels additional review and guidance is needed, they will add the Senior Director of Legal, Employment and any other relevant leader to the thread. Any potential conflict of interest must be disclosed to and approved by the Chief Legal Officer in line with the [Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d)
-1. If a decision is made to approve and all approvals are documented, the People Connect Team member will save the entire thread as a pdf to the team member's Workday Documents folder.
-1. The People Connect Team member will then respond confirming receipt and state that the entire thread has been saved in the team member's Workday profile.
-1. For team members employed in the Netherlands, The People Connect Team member will state the given in the form of the [Authorization Letter](https://docs.google.com/document/d/1sDIRTqZZu46uiX8McOVuyfPKh-26rTDnQ3xBaoWzNjM/edit). This letter must first be sent to the relevant E-group leader for signature, then to the team member. Once signed, this will be saved in the team member's Workday Documents folder.
+1. If the next level leader (VP or C-level) and Team Member Relations team feels additional review and guidance is needed, they will add the Senior Director of Legal, Employment and any other relevant leader to the thread. Any potential conflict of interest must be disclosed to and approved by the Chief Legal Officer in line with the [Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx)
+1. If a decision is made to approve and all approvals are documented, the People Operations Team member will save the entire thread as a pdf to the team member's Workday Documents folder.
+1. The People Operations Team member will then respond confirming receipt and state that the entire thread has been saved in the team member's Workday profile.
+1. For team members employed in the Netherlands, The People Operations Team member will state the given in the form of the [Authorization Letter](https://docs.google.com/document/d/1sDIRTqZZu46uiX8McOVuyfPKh-26rTDnQ3xBaoWzNjM/edit). This letter must first be sent to the relevant E-group leader for signature, then to the team member. Once signed, this will be saved in the team member's Workday Documents folder.
 
 For any approved outside activity in which the GitLab team member will use their GitLab account, this activity must be stored in a separate, personal project. All other work completed as part of the work they perform on behalf of GitLab should be stored in a GitLab namespace.
 
 ## Annual Code of Business Conduct & Ethics Administration Process
 
-Employees are required to review and acknowledge GitLab's [Code of Business Conduct & Ethics](https://ir.gitlab.com/static-files/7d8c7eb3-cb17-4d68-a607-1b7a1fa1c95d) (aka "CoBCE") upon starting employment at GitLab, and annually thereafter, regardless if there are any changes to the code.
+Employees are required to review and acknowledge GitLab's [Code of Business Conduct & Ethics](https://ir.gitlab.com/governance/governance-documents/default.aspx) (aka "CoBCE") upon starting employment at GitLab, and annually thereafter, regardless if there are any changes to the code.
 
 The [People Connect Team](/job-families/people-group/people-connect) tracks the Code of Business Conduct & Ethics [signature completion by new hires](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/onboarding_process/#request-signature-for-code-of-conduct-2021-acknowledgement-of-relocation-2021-consent-to-collect-and-use-data-regarding-race-ethnicity-and-social-media-policy-acknowledgment) during onboarding. The [Ethics & Compliance team](https://handbook.gitlab.com/handbook/legal/ethics-compliance-program/#training) oversees and administers the Code of Conduct refresher training, which requires employees to sign the certification on an annual basis. Completion is tracked in the related learning management platform, Level Up. signature process, which is tracked and distributed through Workday. The annual signature process usually launches in April if every year. 
 
@@ -210,40 +210,40 @@ When renewing a contract, if it is to be for 12 months, the timeframes are at be
 - First 12-month contract starts on June 14, 2019. That entails that the contract ends on June 13, 2020.
 - Second 12-month contract will start on June 14, 2020 and end on June 13, 2021.
 
-1. Add the team member's contract details to the People Connect Task [Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=84302455) under the Contracts tab. On the sheet you will assign the People Connect Team member owner, if you are the owner be sure to note the end date and start the below process 2 months before the end date.
+1. Add the team member's contract details to the People Operations Task [Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=84302455) under the Contracts tab. On the sheet you will assign the People Operations Team member owner, if you are the owner be sure to note the end date and start the below process 2 months before the end date.
 1. Take note of the team members details and reach out to the team members manager via email using the following [template](https://gitlab.com/gitlab-com/people-group/General/-/blob/master/.gitlab/email_templates/netherlands_temp_contract_renewal.md).
 1. Once you have received confirmation on next steps from the team members line manager, be sure to save the thread under the team member's profile in Workday in the 'Approvals - Confidential' document folder.
-1. Using the correct contract template from the [templates folder](https://internal.gitlab.com/handbook/people-group/people-operations/people-connect/employment_contracts/#employment-agreements) complete with required team member details. These details can be found on the team member's Workday profile.
+1. Using the correct contract template from the [templates folder](https://internal.gitlab.com/handbook/people-group/people-operations/people-operations/employment_contracts/#employment-agreements) complete with required team member details. These details can be found on the team member's Workday profile.
 
 - As we would honour the original hire date in terms of GitLab seniority add the following sentence into the contract after the contract start date: "Your continuity of service for statutory purposes begins on the {{Original Hire Date}}."
 - Do not keep the `Stock Options` line in the Key Terms section, unless additional shares are being given.
 - Be sure to write both the Start date and Birth date of the team member in the **Month DD, YYYY** format to prevent confusion.
 - Remove any wording regarding Probation Period [if applicable](#probation-period).
 
-1. When you have a completed contract be sure to allow a team member to peer review it for you. This can be done by posting the document link in the connect-ops-team private slack channel. Indicate that you are reviewing it by using the 'Eyes' emoji.
+1. When you have a completed contract be sure to allow a team member to peer review it for you. This can be done by posting the document link in the People Operations private slack channel. Indicate that you are reviewing it by using the 'Eyes' emoji.
 1. Once reviewed, stage the contract for signing in Docusign.
 1. Ensure that the GitLab signatory is the first to sign, followed by the team member. This can be done by selecting the assign signing order option.
 1. When signed by both parties, save the contract to the team member's Workday Documents folder.
 1. [Update Workday](https://docs.google.com/document/d/1qnRUH2vkBGDi1hWnpGjvfF0G1GvfZLVHUVFuKeu9vKI/edit) to reflect the new contract information along with an end date if applicable.
-1. Notify the People Connect team so that they may audit any Workday changes.
-1. The People Connect Team member updates the People Connect Task [Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=84302455) confirming the contract has been completed.
+1. Notify the People Operations team so that they may audit any Workday changes.
+1. The People Operations Team member updates the People Operations Task [Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=84302455) confirming the contract has been completed.
 
 ## Netherlands Renewal Process
 
-1. Two months before the contract ends, HR Savvy will send an email to the People Connect Team member email address.
-1. The People Connect Team member that is in charge of allocating contract renewals will assign a member of the People Connect team to complete the contract renewal process.
-1. The People Connect Team member adds the team member's contract details to the People Connect Task [Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=84302455) under the Netherlands Contracts tab.
-1. The People Connect Team member will follow [this HelpLab Job Aid](https://docs.google.com/document/d/1hm707ieQVskaRhBl_89AHq-V3wXbsaiSbYmCiFF3_40/edit) to request approval from the team member's manager two months before the team member's contract ends.
+1. Two months before the contract ends, HR Savvy will send an email to the People Operations Team member email address.
+1. The People Operations Team member that is in charge of allocating contract renewals will assign a member of the People Operations team to complete the contract renewal process.
+1. The People Operations Team member adds the team member's contract details to the People Operations Task [Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=84302455) under the Netherlands Contracts tab.
+1. The People Operations Team member will follow [this HelpLab Job Aid](https://docs.google.com/document/d/1hm707ieQVskaRhBl_89AHq-V3wXbsaiSbYmCiFF3_40/edit) to request approval from the team member's manager two months before the team member's contract ends.
 1. GitLab offers one fixed term 12-month contract to start. After the year-long fixed term contract, if the team member is in good standing, they are given an Indefinite Agreement beginning at the team member's second year with the company. If a team member has been with GitLab for over one year after their first fixed term contract finished due to a relocation, they are given an Indefinite Contract.
 1. The Manager has then 2 weeks to evaluate the performance of the team member.
 
-- If satisfied with the performance, the manager informs the People Connect team to extend the contract for an indefinite term.
+- If satisfied with the performance, the manager informs the People Operations team to extend the contract for an indefinite term.
 - If there are performance concerns the manager will discuss the planned course of action with the Team Member Relations Team. The contract may end or get extended for another fixed term. The Team Member Relations Team can help with providing guidance on the messaging.
 
 1. At least 1 month before the end of the contract, the manager informs the team member of the extension or not.
-1. If a salary increase is required due to updated [visa salary requirements](/handbook/people-group/visas/#right-to-immigrate-to-the-netherlands) the People Connect Team member requests approvals from the team member's manager, total rewards and finally the team member's Division's E-Group leader.
-1. The People Connect Team member uploads the approval to the Workday Documents folder.
-1. If the contract extension is approved, the People Connect Team member creates the contract
+1. If a salary increase is required due to updated [visa salary requirements](/handbook/people-group/visas/#right-to-immigrate-to-the-netherlands) the People Operations Team member requests approvals from the team member's manager, total rewards and finally the team member's Division's E-Group leader.
+1. The People Operations Team member uploads the approval to the Workday Documents folder.
+1. If the contract extension is approved, the People Operations Team member creates the contract
 
 - As we would honour the original hire date in terms of GitLab seniority add the following sentence into the contract after the contract start date: "Your continuity of service for statutory purposes begins on the {{Original Hire Date}}."
 - Do not keep the `Stock Options` line in the Key Terms section, unless additional shares are being given.
@@ -253,14 +253,14 @@ When renewing a contract, if it is to be for 12 months, the timeframes are at be
 - Note: A second [probation period](#probation-period) should only be implemented if the team member's new contract reflects the start of an [entirely new role](https://wsadvocaten.nl/probationary-period-netherlands-dismissal/). If the contract is simply a continuation of employment in the current role, a second probation period should not be applied.
 - Remove any wording regarding certificate of good conduct, as this was already requested as part of their first Netherlands contract.
 
-1. The People Connect team member stages the contract via Docusign for the [GitLab signatory](/handbook/hiring/talent-acquisition-framework/coordinator/#entity-contract-signatories) and the team member to sign. Add hr@savvy-group.eu to 'Receive a copy' once signed.
+1. The People Operations team member stages the contract via Docusign for the [GitLab signatory](/handbook/hiring) and the team member to sign. Add hr@savvy-group.eu to 'Receive a copy' once signed.
 
 - If another temporary contract is issued follow [these steps](https://gl-people-operations.gitlab.io/internal-handbook/people_connect/lead/#netherlands-renewal-process---temporary-contracts) and include the mentioned message when sending the contract via DocuSign
 
-1. The People Connect Team member uploads the signed contract to the team members Workday Documents folder.
-1. The People Connect Team member [updates Workday to reflect the new contract](https://docs.google.com/document/d/1qnRUH2vkBGDi1hWnpGjvfF0G1GvfZLVHUVFuKeu9vKI/edit?usp=sharing): Open the team member's Workday profile > Click on actions > Job Change > add contract. Fill in start and end date, contract type and reason (if applicable)
-1. Notify another People Connect Team member so that they may audit any Workday changes.
-1. The People Connect Team member updates the People Connect Task [Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=84302455) confirming the contract has been completed.
+1. The People Operations Team member uploads the signed contract to the team members Workday Documents folder.
+1. The People Operations Team member [updates Workday to reflect the new contract](https://docs.google.com/document/d/1qnRUH2vkBGDi1hWnpGjvfF0G1GvfZLVHUVFuKeu9vKI/edit?usp=sharing): Open the team member's Workday profile > Click on actions > Job Change > add contract. Fill in start and end date, contract type and reason (if applicable)
+1. Notify another People Operations Team member so that they may audit any Workday changes.
+1. The People Operations Team member updates the People Operations Task [Tracker](https://docs.google.com/spreadsheets/d/1Z45eOZ2rCRIKgGae3eOKQ8lhIbAPikSs5gLz3V8Kh9U/edit?ts=5e7a2c42#gid=84302455) confirming the contract has been completed.
 
 Note: A team member cannot have more than three fixed term contracts with the same employer in a row. If a fourth contract is offered by GitLab then it must be a permanent one.
 
@@ -276,10 +276,10 @@ CXC contracts are issued on a yearly basis, with contracts expiring after one ye
 
 - CXC will make contact with team members 2 weeks before their contracts are due to expire.
 - CXC will create renewal contract and send for signing to the relevant team members.
-- Once signed, CXC will send the renewed contract to People Connect.
-- The People Connect Team member uploads the renewed contract to the team member's Workday Contracts & Changes folder and [updates Workday](https://docs.google.com/document/d/1qnRUH2vkBGDi1hWnpGjvfF0G1GvfZLVHUVFuKeu9vKI/edit?usp=sharing) to reflect the new contract.
+- Once signed, CXC will send the renewed contract to People Operations.
+- The People Operations Team member uploads the renewed contract to the team member's Workday Contracts & Changes folder and [updates Workday](https://docs.google.com/document/d/1qnRUH2vkBGDi1hWnpGjvfF0G1GvfZLVHUVFuKeu9vKI/edit?usp=sharing) to reflect the new contract.
 
-Standard practice is to automatically renew CXC contracts. The [offboarding process](/handbook/people-group/engineering/offboarding/) will apply should a team member be terminated voluntarily or involuntarily.
+Standard practice is to automatically renew CXC contracts. The [offboarding process](https://theloop.gitlab.com/site/4455aa7f-24d9-41f2-b940-467b54962e4d/page/0fa19bf4-fd6a-41b9-9316-c2dcf3add854/) will apply should a team member be terminated voluntarily or involuntarily.
 
 ## GitLab Inc Best Practices
 

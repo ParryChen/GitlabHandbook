@@ -76,7 +76,7 @@ They should select "GitLab.com (SaaS) User Accounts and Login Issues" as the rea
 
 ### If a customer cannot login to GitLab Support Zendesk / customer portal
 
-Customers having difficulty logging into the Zendesk customer portal should first [try our documented troubleshooting steps](https://about.gitlab.com/support/portal/#troubleshooting-support-portal-issues). These steps almost always resolve the difficulty.
+Customers having difficulty logging into the Zendesk customer portal should first [try our documented troubleshooting steps](https://about.gitlab.com/support/portal/#support-portal-troubleshooting). These steps almost always resolve the difficulty.
 
 If those tips do not resolve the problem, you can open an [Internal Request > Other](#internal-requests) on their behalf.
 
@@ -116,7 +116,7 @@ Note that you cannot send public replies to customers with a Light Agent account
 | Who is on-call for GitLab.com CMOC? | Run `/chatops run oncall cmoc` in a direct message to `GitLab Chatops` and review the results. This will **not** page the on-call engineer. |
 | Excessive reCaptcha on GitLab.com | While it's happening, post in [#support_gitlab-com](https://gitlab.slack.com/messages/C4XFU81LG/) and link to the issue/MR in question to be added to the allowlist. |
 | Report complaints about support that you received from a client or prospect | [Open an issue](https://gitlab.com/gitlab-com/support/feedback/-/issues/new?issuable_template=Indirect%20Feedback) using the `Indirect Feedback` template. |
-| See if an inactive GitLab.com Namespace can be claimed | If you are a GitLab team member requesting on behalf of a customer, please use the [GitLab Support Form](https://support.gitlab.com/hc/en-us/requests/new?ticket_form_id=360000803379) and select `Namesquatting Requests` as the Problem Type. Prospects, free users and GitLab team members do not qualify for name squatting requests.|
+| Check the availability of a GitLab.com Namespace | If you are a GitLab team member and would like to check the availability of a namespace, please use the [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) and select `Check Namespace Availability` when filling out the `What is this request concerning?` field. If a customer with a paid subscription on GitLab.com wants to proceed with a name squatting request, they can submit a ticket using the [GitLab.com user accounts and login issues](https://support.gitlab.com/hc/en-us/requests/new?ticket_form_id=360000803379) form and select `Namesquatting Assistance` as the Problem Type. Prospects, free users and GitLab team members do not qualify for name squatting requests.|
 
 ### GitLab plan or license for team members
 
@@ -126,7 +126,7 @@ For local or sandbox testing purposes, GitLab team members can provision their o
    1. Visit the purchase page for the subscription you'd like to select. The staging Customers Portal links will redirect to a pricing page, so you must navigate directly to the purchase URL. The full list of URLs for staging subscriptions are documented [here](https://gitlab.com/gitlab-org/customers-gitlab-com/-/blob/main/doc/flows/self_service_flow_urls.md#new-subscription-purchase-links). If you aren't sure which subscription you'd like, **Self-Managed Ultimate** is a good default. 
    1. Purchase the subscription using [a test credit card](https://gitlab.com/gitlab-org/customers-gitlab-com/#testing-credit-card-information).
 
-  Note that both this is a **staging license**, so you must configure your GitLab instance to use the staging Customers Portal. For an Omnibus install, [here](https://docs.gitlab.com/omnibus/development/setup.html#use-customers-portal-staging-in-gitlab) is how you point to staging Customers Portal. For GDK, set `export CUSTOMER_PORTAL_URL=https://customers.staging.gitlab.com` in [`env.runit`](https://gitlab.com/gitlab-org/gitlab-development-kit/-/blob/main/doc/runit.md).
+  Note that both this is a **staging license**, so you must configure your GitLab instance to use the staging Customers Portal. For an Omnibus install, [here](https://docs.gitlab.com/omnibus/development/setup.html#use-customers-portal-staging-in-gitlab) is how you point to staging Customers Portal. For GDK, there is no action required as the environment points to the staging Customers Portal by [default](https://gitlab-org.gitlab.io/gitlab-development-kit/#use-gitlab-enterprise-features).
 
 If for some reason self-provisioning is not working, team members should request a license via the [Support Super Form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) by selecting
 "Request a team member license" from the drop down options.
@@ -134,7 +134,7 @@ If for some reason self-provisioning is not working, team members should request
 If a GitLab team member would like an Ultimate license for GitLab.com, there are two options:
 
 1. Request an Ultimate group license for demo purposes through an [access request](https://gitlab.com/gitlab-com/team-member-epics/access-requests/-/issues/new?description_template=GitlabCom_Licensed_Demo_Group_Request).
-1. [Request an Ultimate license for your personal namespace](/handbook/total-rewards/incentives/#gitlab-ultimate).
+1. [Request an Ultimate license for your personal namespace](/handbook/total-rewards/incentives/#gitlab-ultimate-with-duo-enterprise).
 
 ### Contacting users about GitLab incidents or changes
 
@@ -158,7 +158,7 @@ You can request Support to contact GitLab.com users on your behalf. Here are som
 
 ### Internal Requests
 
-All internal requests regarding licensing, subscriptions, trials, and grace period extensions should be filed using the [GitLab Support Internal Request form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/). Customers should not be cc'd on Internal Requests.
+All internal requests regarding licensing, subscriptions, and trials period extensions should be filed using the [GitLab Support Internal Request form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/). Customers should not be cc'd on Internal Requests.
 
 #### Internal Request SLO
 
@@ -172,7 +172,7 @@ For internal requests, our SLO varies depending on the selected `Priority` for t
 - Criteria: service loss
 - Common Scenarios:
   - SaaS group downgraded
-  - SM license expired and grace period exhausted
+  - SM license expired
 
 **High**
 
@@ -180,7 +180,6 @@ For internal requests, our SLO varies depending on the selected `Priority` for t
 - Criteria: time sensitive tasks
 - Common Scenarios:
   - Customer will lose SaaS service today
-  - SM license grace period will end today
 
 **Normal**
 
@@ -234,7 +233,7 @@ A list of common scenarios and the appropriate option are detailed in the follow
 
 ### Extend an (almost) expired subscription
 
-Use this when the customer has a subscription with us and their grace period is (almost) expired. Please note we cannot extend the actual subscription. This instead makes a trial for the namespace and uses that for the extension. Check the [What is included and excluded in trials](https://about.gitlab.com/free-trial/#what-is-included-in-my-free-trial-what-is-excluded) page for more context.
+Use this when the customer has a subscription with us and is (almost) expired. Please note we cannot extend the actual subscription. This instead makes a trial for the namespace and uses that for the extension. Check the [What is included and excluded in trials](https://about.gitlab.com/free-trial/#what-is-included-in-my-free-trial-what-is-excluded) page for more context.
 
 ### Investigate incorrect subscription info
 
@@ -270,7 +269,7 @@ Use this when you want to make changes to the plan of a currently active trial, 
 
 ### Extend an (almost) expired subscription
 
-Use this when the customer has a license and their grace period is (almost) expired. Please note we cannot extend the actual license. This instead makes a trial license for the customer and uses that for the extension. The following video [How to extend an extension for an almost-expired subscription (self-managed)](https://www.youtube.com/watch?v=g8k8PAUY2pM) demonstrates how to correctly submit a `Extend an (almost) expired subscription` request.
+Use this when the customer has a license and is (almost) expired. Please note we cannot extend the actual license. This instead makes a trial license for the customer and uses that for the extension. The following video [How to extend an extension for an almost-expired subscription (self-managed)](https://www.youtube.com/watch?v=g8k8PAUY2pM) demonstrates how to correctly submit a `Extend an (almost) expired subscription` request.
 
 ### Resend existing license to the email on the license
 
@@ -330,15 +329,6 @@ Use this to request a community license be generated. Please note for any licens
 Use this for any license & renewal issues where no other options fit. Please note if this form is used when an option **does** exist, the request will be closed and you will need to submit a new request using the correct form.
 
 ---
-
-#### Extending the grace period on a subscription
-
-Grace period extensions are treated similarly to trial extensions for both Self-managed and GitLab.com SaaS. To request these, file a request using the [GitLab Support Internal Request form](https://support-super-form-gitlab-com-support-support-op-651f22e90ce6d7.gitlab.io/) with the correct option as highlighted in the sections above.
-
-Please consider the following:
-
-1. To extend a trial, a previous trial needs to exist for the customer. If no trial was created at any point, a trial should be created by the customer the day after the plan expires.
-1. We can provide grace period extensions as long as the current plan is not ongoing. In other words, if the plan expires on the 15th, we can increase the grace period starting the next day (16th). Please plan accordingly.
 
 #### Obtaining Proof of Delivery for a Subscription
 
@@ -448,8 +438,8 @@ For information relating to priority prospects, please see
 
 The customer has more than likely run into an issue during the purchase process, or is unaware how to apply their subscription to their group. The following documentation outlines how to subscribe to GitLab.com, link their GitLab.com account to [CustomersDot](https://customers.gitlab.com), and apply that subscription to their group.
 
-- [Obtain a GitLab Subscription](https://docs.gitlab.com/subscriptions/#obtain-a-gitlab-subscription)
-- [Manage Your GitLab Account](https://docs.gitlab.com/subscriptions/#manage-your-gitlab-account)
+- [Obtain a GitLab Subscription](https://docs.gitlab.com/subscriptions/manage_subscription/#buy-a-subscription)
+- [Manage Your Subscription](https://docs.gitlab.com/subscriptions/manage_subscription/#renew-subscription)
 
 ### Users in an account I own would like more visibility into their organization's support tickets
 

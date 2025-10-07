@@ -1,6 +1,6 @@
 ---
 title: FAQ & Best Practices
-description: Common questions and best practice suggestions for partifipating in the Knowledge Base
+description: Common questions and best practice suggestions for participating in the Knowledge Base
 ---
 
 This section is provided to help guide you through Knowledge article best practices, and address frequently asked questions.
@@ -13,6 +13,7 @@ Best Practices:
 
 - Use GitLab Terminology Consistently (Naming Structure).
 - Use Proper [Templates](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR?usp=sharing) and Structure when creating articles
+- **Search articles before creating a new article to avoid having duplicates**
 - Keep articles clear, and focused.
 - Write for Localization (Keep it simple, Write Clearly, and in terms customers can understand/use)
 - Maintain Versions (use a label where appropriate)
@@ -21,7 +22,7 @@ Best Practices:
     **Note**: If customer facing, make sure they can access any links that are within the article. If they cannot, do not add it.
 - Categorize articles appropriately. This helps with search!
 - Keep articles updated (review). If you find an article that could use more information, updates… do it! We all can contribute to knowledge!
-- Titles of articles need to be Specific (Using key words to help be descriptive). Titles should not be log.
+- Titles of articles need to be Specific (Using key words to help be descriptive). Titles should not be long.
 - Have a Summary of what the article is about to give an overview of the article.
 - Have a Problem statement to help the user understand if it applies to them.
 - Have Clear instructions (Bullet Points, Pictures, Details)
@@ -49,9 +50,9 @@ There are many slides (with a table of contents) available [in Google drive](htt
 
 Yes! A list of available training resources is available on the Knowledge Base training page](./knowledge-base-training)
 
-### How do I become a Knowledge Champion/Technical Reviewer?
+### How do I become a Technical Reviewer?
 
-Review the [Technical Reviewers responsibilities](_index.md#technical-reviewers-knowledge-champions) before committing to the role.
+Review the [Technical Reviewers responsibilities](_index.md#technical-reviewers) before committing to the role.
 
 Please talk with your manager, and let them know you wish to become a knowledge champion.
 
@@ -77,3 +78,7 @@ There are pre-populated labels to choose from, or create your own relevant to th
 ### How do I add internal notes to a knowledge article?
 
 Use the markdown editor in the knowledge article.  Add a comment using the comment out syntax (example <! adding notes that are not seen externally>). Commments will not be visiblle to the end user. For a visual see slide in the [knowledge slide here](https://docs.google.com/presentation/d/1flmNz8K6SF5JLMFSFSV00v3lt1Z53UtuH3FgHtNQJEc/edit?slide=id.g34b9665e659_7_23#slide=id.g34b9665e659_7_23)
+
+### How do I create a Knowledge Article if I am not in ZenDesk or I am a Light Agent?
+
+You can create a knowledge article by using a template from the [folder](https://drive.google.com/drive/folders/1hpHAB51x49bRS1tfUqxiQ56UnlITtFHR?usp=sharing). You can add the file to an ISSUE and ASSIGN to  Contact {{< member-by-name "Kirsty Allen" >}} . Or you can add to the [#spt_Knowledge-base](https://join.slack.com/share/enQtODg0OTU5Mzk4OTQ3NC1lZDZjYjViODEzYzgxMjg0ZmZjY2Q5Mzc2ZTc1ZDQxZDkyZWRiYTA4ZmI0MmQyZWMyMjI3ZTMzMjgxYzdjYjVk) channel

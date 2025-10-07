@@ -30,104 +30,121 @@ The GitLab Brand Design and Video teams will elevate the brand beyond the logo a
 
 Create simple, effective, and intentional brand experiences by solving complex problems; defining the what, why, and how, resulting in a message that's easy to understand.
 
-## Requesting Support
+## Requesting Brand and Creative Support
 
-Please fill out one of these issue templates to request support. Please note, if these are not filled out we won't have the proper information for us to support your request.
+To help streamline our creative intake process and enable our team to work more efficiently, we've updated how design and video requests are submitted.
 
 For more information on the brand video process, you can visit the brand video team [handbook page](/handbook/marketing/brand-and-product-marketing/brand-video/).
 
-![brand moving to asana](/images/marketing/brand-and-product-marketing/product-and-solution-marketing/brand-creative-asana.png)
+### **Service Level Agreement (SLA) for Requests**
 
-- For more information, please see this announcement on Slack [HERE](https://gitlab.slack.com/archives/C0259241C/p1749243648660229)
+Below are the SLAs for our key request types: brand reviews, design requests, custom swag, team expressions, and video requests.
 
-### Brand Design & Video Issue Templates
+Please note that minimum **turnaround times begin from the date we receive all the necessary information** to start the design and **NOT from the date your request is submitted.**
 
-#### 1. Blog Image Request
+- If your deadline falls within the minimum turnaround time for any request type, we cannot guarantee delivery by that date.
 
-Need an image for a blog? Please use [this template to request blog images](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?description_template=blog-asset-request).
+- When inputting your project deadline, **please be mindful of time zone differences**. For example, if you're operating a day ahead of our Brand Design Team (PT / GMT-8 time zone) and need deliverables completed by Tuesday, Feb 20, please select Monday, Feb 19 as your deadline to accommodate for the time difference.
 
-#### 2. Brand Review Request
+If you have any questions or concerns about your creative request, feel free to reach out to our Senior Creative Operations Manager.
 
-Need a brand review? Please use [this template to request a brand or design review](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=brand-review-request) of multiple or single assets.
+1. Brand Review requests - Minimum of **1 week** for turnaround
 
-- For brand review only - do NOT use this template for requesting new assets or designs*.
-- Do NOT use any of the below issues for brand review*.
+    - This includes time for any discussion or feedback to be addressed and reviewed again. Initial review will typically happen within 72 hours.
 
-#### 3. Brand Review Request of Localized Assets
+2. Design Requests - Miinimum of **three weeks** for turnaround
 
-Need a brand review of a localized asset? Please use [this template to request a brand or design review of multiple or single localized assets](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=brand-review-request-localized-asset).
+3. Swag requests - Minimum of **four weeks** for turnaround
 
-- For brand review only - do NOT use this template for requesting new assets or designs*.
-- For non-English design or video assets only
-- Do NOT use any of the below issues for brand review*.
+    - If you are requesting custom swag for GitLab teams, TMRG groups, or special projects, please note that you'll need to submit a Tanuki Tab for Teams Expressions request **first** by using the design request linked in the section below.
+    - Before submitting a request, please confirm that your team or program has approved budget for this order. If you're unsure, contact your Finance Business Partner. You will need a PO to complete the order. Please review the custom swag creative request process in the handbook.
+    - If you have any questions, comments, or concerns regarding your creative swag request, please reach out in the #[brand](https://gitlab.enterprise.slack.com/archives/C0119M5HUER) Slack channel.
 
-#### 4. Content Design Request
+4. Tanuki Tab for Teams Expressions requests - Minimum of **four weeks** for turnaround
 
-Please use [this issue request template for net new creative or refreshes](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=content-design-request) needed for the following asset types:
+    - A Tanuki Tab should be created first using the "Tanuki Tab for Team Expressions" issue template linked in the below section before swag or additional asset requests are addressed. If swag or additional assets are needed, please open a separate request.
+    - Please review the [GitLab Team Expressions Style Guide](https://design.gitlab.com/brand-overview/brand-applications/#team-expressions) that we will be utilizing for your Tanuki Tab request.
 
-- eBook / Solution Briefs
-- Infographic / Diagrams
-- One-Pager / Two-Pager
-- Quarterly Update of Executive Candidate Info Packet
-- Surveys
-- Whitepaper
-- Other but within the same category of assets
+5. Video Requests - Updated SLAs Coming Soon!
 
-#### 5. Event Asset Request
+**Please note: We understand that project priorities can shift over time. To keep our project board organized and focused on active work, any request with no activity for two months will be closed out. If the project still needs to remain open, feel free to reopen the request and notify our Senior Creative Operations Manager on Slack.**
 
-Please use [this issue template when requesting net new or refreshing](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=event-asset-request) any of the following event-related assets:
+### **How to Submit a Request**
 
-- Event Booth
-- Event Signage
-- Event Social Posts
+Please fill out one of these issue templates to request support. Please note, if these are not filled out we won't have the proper information for us to support your request.
 
-Do NOT use this template for For Event Swag + Giveaways. INSTEAD, please use the [Swag Request](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=social-media-request) issue template.
+Please note that if a request is submitted through Asana, Slack, or other unofficial channels, you will be asked to resubmit your request using the appropriate intake form. This ensures we have all the necessary information to begin work efficiently and keep everything properly tracked in GitLab. 
 
-#### 6. Illustration + Iconography Requests
+### **Brand Design and Video Issue Templates**
 
-Please use [this issue template for any illustration and iconography needs](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=illustration-and-iconography-request).
+#### 1. **Brand Review Requests**
 
-#### 7. Presentation Request
+- [**Brand Review Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=brand-review-request) - For brand review only - do NOT use this template for requesting new assets or designs.
 
-Please use [this issue request template for updating existing presentation decks or when requesting design for net new decks](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=presentation-request).
+- [**Brand Review Request of Localized Assets**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=brand-review-request-localized-asset)- For brand review of localized assets only, do NOT use this template for requesting net new assets or designs.
 
-#### 8. Social Asset Request
+  - For non-English design or video assets only.
 
-Please use [this issue template for net new or refreshing organic and/or paid social requests](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=social-media-request).
+#### 2. **Design Requests**
 
-#### 9. Swag Request
+**Do NOT use any of the below issues for brand review**
 
-This [issue template should be used for all custom swag requests](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=swag-request) including swag for TMRG programs, event swag + giveaways, etc.
+- [**Blog Image Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?description_template=blog-asset-request)
 
-#### 10. Tanuki Tab Request for Team Expressions
+- [**Content Design Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=content-design-request) - Please use this issue request template for net new creative or refreshes needed for the following asset types:
 
-Please use [this issue template for custom badge or assets](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=tanuki-tab-for-team-expressions-request) for your TMRG, Department or special project. Be sure to review the [GitLab Team Expressions Style Guide](https://design.gitlab.com/#team-expressions), as this will be the system used for your Tanuki Tab request.
+  - eBook / Solution Briefs
+  - Informational Graphics / Diagrams
+  - One-Pager / Two-Pager
+  - Quarterly Update of Executive Candidate Info Packet
+  - Surveys
+  - Whitepaper
+  - Other but within the same category of assets
 
-#### 11. General Design Request
+- [**Digital Advertising Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?description_template=digital-advertising-request)- Please use this issue template when requesting net new or refreshing digital advertising assets such as:
 
-If your design request does not fall within one of the above categories, or if you need a Zoom background, please use [this issue template to request a new design of multiple or a single asset](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=general-design-request).
+  - Paid Social
+  - Organic Social
+  - Native Ads
+  - Display Assets
 
-- Do NOT use this template for brand reviews.*
+- [**Email Asset Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?description_template=email-asset-request)
 
-#### 12. New Brand Video Request
+- [**Event Asset Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=event-asset-request) - Please use this issue template when requesting net new or refreshing any of the following event-related assets:
+  - **Please note: DO NOT use this event request template for** Event Swag + Giveaways. INSTEAD, please use the [Swag Request](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=social-media-request) issue template.
 
-Please use [this issue when requesting a net new video](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=new-video-request).
+    - Event Booth
+    - Event Signage
+    - Event Social Posts
 
-#### 13. Upload Video Request
+- [**Illustration + Iconography Requests**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=illustration-and-iconography-request)
 
-Please us [this issue template when requesting to have a video uploaded](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=upload-request) to Vimeo, YouTube, or another similar platform.
+- [**OOH Requests**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?description_template=ooh-request)
 
-#### 14. Video Edit Request
+- [**Presentation Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=presentation-request) - Please use this issue request template for updating existing presentation decks or when requesting design for net new decks.
 
-Please use [this issue when requesting an update to an existing video or edits to video footage](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=video-editing-request) such as adding lower thirds, bumpers or slides to a zoom recording.
+- [**General Design Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=general-design-request) - If your design request does not fall within one of the above categories, or if you need a Zoom background, please use this issue template to request a new design of multiple or a single asset.
 
-#### **Request Instructions and Tips:**
+#### 3. Swag Requests (Net New or Existing/Refresh)
+
+- [**Swag Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=swag-request) - This issue template should be used for all custom swag requests including swag for TMRG programs, event swag + giveaways, etc.
+
+#### 4. Team Expressions (TMRGs, Special Projects & Department Teams)
+
+- [**Tanuki Tab Request for Team Expressions**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design/-/issues/new?issuable_template=tanuki-tab-for-team-expressions-request) - Please use this issue template for custom badge or assets for your TMRG, Department or special project. Be sure to review the [GitLab Team Expressions Style Guide](https://design.gitlab.com/#team-expressions), as this will be the system used for your Tanuki Tab request.
+
+#### 5. **Video Requests**
+
+- [**New Brand Video Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=new-video-request) - Please use this issue when requesting a net new video.
+
+- [**Upload Video Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=upload-request) - Please use this issue template when requesting to have a video uploaded to Vimeo, YouTube, or another similar platform.
+
+- [**Video Edit Request**](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-video/-/issues/new?issuable_template=video-editing-request) - Please use this issue when requesting an update to an existing video or edits to video footage such as adding lower thirds, bumpers or slides to a zoom recording.
+
+#### **Request Instructions and Tips**
 
 - When submitting your request, please title the request "CREATIVE REQUEST: [Descriptive name]"
 - Please complete the issue form to the best of your ability. The more information our team can receive upfront, the quicker we can get started on your request.
-- **Please note, all requests need a minimum of a two-week turnaround, starting from the date we receive ALL the necessary information to begin the design, not from the date of your request submission. Please note that we cannot guarantee meeting your deadline if it falls under this two-week window.**
-- **If the deadline for your request is under a two-week window,** please ping our Senior Creative Operations Manager in Slack and include a link to your request, the deadline date, and why this is a quick-turn ask.
-- When inputting your project deadline, **please be mindful of time zone differences**. For example, if you're operating a day ahead of our Brand Design Team (PT / GMT-8 time zone) and need deliverables completed by Tuesday, Feb 20, please select Monday, Feb 19 as your deadline to accommodate for the time difference.
 - If you have any questions, comments, or concerns regarding your creative request, please reach out to our Senior Creative Operations Manager.
 
 #### Contacting the team
@@ -240,7 +257,7 @@ If you have questions, reach out to the Brand Creative and Brand Strategy teams 
 
 ## Canva best practices
 
-Canva enables team members to self-service their design needs and create on-brand assets. Canva is a great tool for items that need a quick-turnaround or that have ever-changing content (like A/B ad testing). Canva supports print and digital designs, as well as video and animation; team members most frequently use it for digital ads and promotional items. For larger projects that require greater detail or concepting, we recommend you [submit a design request](/handbook/marketing/brand-and-product-marketing/design/#requesting-support) to the Brand Design team instead.
+Canva enables team members to self-service their design needs and create on-brand assets. Canva is a great tool for items that need a quick-turnaround or that have ever-changing content (like A/B ad testing). Canva supports print and digital designs, as well as video and animation; team members most frequently use it for digital ads and promotional items. For larger projects that require greater detail or concepting, we recommend you submit a design request instead.
 
 **To get started in Canva, please complete the checklist below:**
 
@@ -251,7 +268,7 @@ Canva enables team members to self-service their design needs and create on-bran
 
 ### GitLab Enterprise access
 
-If you regularly create designs in Canva, we ask that you work in the `GitLab Enterprise` Canva Pro account instead of using a free or personal account. To gain access, please submit an [access request](/handbook/security/corporate/end-user-services/onboarding-access-requests/access-requests/) issue. Once this is completed, someone from the Brand Design team will grant you access.
+If you regularly create designs in Canva, we ask that you work in the `GitLab Enterprise` Canva Pro account instead of using a free or personal account. To gain access, please submit an [access request](/handbook/security/corporate/end-user-services/access-requests/access-requests/) issue. Once this is completed, someone from the Brand Design team will grant you access.
 
 We have a limited number of seats available, so we encourage teams to consolidate the number of people on their team who need access. *Note: Shared logins are prohibited*.
 
@@ -338,7 +355,7 @@ Depending on your Canva permissions, you may be able to share the file as a temp
 
 ### Requesting design approval
 
-Always share your work for review. If you are working from an existing Canva template, you will see the option to request [design approval](https://www.canva.com/help/get-approval/) in the top right of the file. If you are creating your own design, you can open a [brand review issue](/handbook/marketing/brand-and-product-marketing/design/#requesting-support) and link your file. For expedited requests, please reach out in the `#marketing-design` channel on Slack with a link to the issue or file.
+Always share your work for review. If you are working from an existing Canva template, you will see the option to request [design approval](https://www.canva.com/help/get-approval/) in the top right of the file. If you are creating your own design, you can open a Brand Review issue and link your file. For expedited requests, please reach out in the `#marketing-design` channel on Slack with a link to the issue or file.
 
 ## How we work
 
@@ -364,7 +381,7 @@ The team should feel empowered to make the best decisions possible for the GitLa
 ### Team workflow
 
 - **Team check-ins:** We have two recurring team syncs: (1) Monday [Brand Creative hours](https://docs.google.com/document/d/1SOxh6UPZ7n0oGUdxc1p4CggCXbz-uLzQN8DL-_AUEMg/edit?usp=sharing) call where we catch up and talk about work for the upcoming week. (2) Wednesday Brand Creative hours call where we get feedback on projects and collaborate on topics that need to be addressed.
-- **Working in issues:** All design requests should use our [issue templates](#brand-design--video-issue-templates) and include the `mktg-status::triage`, `corporate-marketing`, and `design` issue labels to show up on our [team's triage board](https://gitlab.com/groups/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/-/boards/7300835?label_name&label_name&label_name). Michelle, the Senior Creative Operations Manager on the team, triages work at the beginning of the week, and team members are able to assign work to themselves, too.
+- **Working in issues:** All design requests should use our [issue templates](#brand-design-and-video-issue-templates) and include the `mktg-status::triage`, `corporate-marketing`, and `design` issue labels to show up on our [team's triage board](https://gitlab.com/groups/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/-/boards/7300835?label_name&label_name&label_name). Michelle, the Senior Creative Operations Manager on the team, triages work at the beginning of the week, and team members are able to assign work to themselves, too.
   - Note: Everyone can see their personalized board by selecting the drop-down option where it currently says "Brand Design TRIAGE Board" on the left of the search bar.
   - Note: Epics can be viewed on the [Epic board](https://gitlab.com/groups/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/-/epic_boards).
 - **Collaborating together:** We work together as a team by playing to each of our strengths. Work is usually triaged out to team members whose design skills fit the request, or we collaborate together on a project using our combined talents.
@@ -372,7 +389,7 @@ The team should feel empowered to make the best decisions possible for the GitLa
 - **Medium and large projects:** For larger projects, we assess the request and then propose a timeline. For campaigns or projects with a unique concept, we kick off a brainstorming session either async or on a cross-functional call with the larger team, or whoever has been assigned, and then we pitch the concept(s) to the stakeholders.
 - **Sharing work:** Work should be shared early and often, either in our team calls or async in our private `#brand-design-team` slack channel. Drafts are typically shared async with the stakeholder using the [design tab](https://docs.gitlab.com/ee/user/project/issues/design_management.html) in issues or as a screenshot in comments.
 
-#### Saving work
+### Saving work
 
 We upload and pull work locally from the [Brand Design repository](https://gitlab.com/gitlab-com/marketing/brand-product-marketing/brand-product-marketing/brand-design). Confidential projects and large print files are stored in the team [Google Drive](https://drive.google.com/drive/u/0/folders/0AG8nDFLsOkOvUk9PVA), which is organized the same way as the repository. We also have a team [Figma](https://www.figma.com/files/972612628770206748/team/997176040728593838/GitLab-Brand-Design?fuid=816750625196599153) for collaborative work.
 
@@ -380,6 +397,19 @@ We upload and pull work locally from the [Brand Design repository](https://gitla
 - By default, all source files should be stored in the repository, along with smaller exported files (such as digital ads). For larger exports (such as print-ready files), please store and share them in the team Drive.
 - For folder names, use lowercase, dashes instead of space, and do not include any special characters.
   - *Example:* field-marketing-events
+
+#### Using Terminal for the Brand Design Repository
+
+- [Push and pull](https://docs.gitlab.com/ee/topics/git/commands.html#pull-and-push) work frequently, at least once a day, to keep our work up-to-date. If you are working on a file that others may be in as well, communicate it with the team so that no one saves over someone else's work.
+- To get started with pushing and pulling our design assets, [set up](https://docs.google.com/document/d/1u7iNFnbD4Nj4aeLRFpmnzHewgKBjCwdyjvTuOND0rfA/edit?usp=sharing) a local clone of the `brand-design` repository to your machine. For your day-to-day work, here are the typical git commands for pulling and pushing work, in the order of which they should be used:
+  - `cd brand-design` - this command only needs to be used once upon opening the [Terminal app](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac). Depending on where you've stored the repository on your machine, the `cd` [parent folder name] command may need to be done multiple times, until you get into the `brand-design` folder
+  - `git pull` - this updates your local repository to mirror any changes made by the rest of the team; do this command before starting work or pushing any new work
+  - `git status` - optional command; this provides a summary of all the changes you've made locally that need to be pushed back the repository
+  - `git checkout [`insert file path`]` - optional command; this can be used to remove any files you do not want to push to repository
+  - `git add .` - use this command before pushing your work; it will add all the files you have made changes to
+  - `git commit -m "`[insert description of changes]`"` - include a message with a summary of your changes; this is viewable to everyone and provides context
+  - `git push origin main` - this will push all your changes back to the repository, including the commit message to describe the changes
+  - `git pull --rebase`, followed by, `git push origin main` - use these two commands to reset if you receive an error when pushing
 
 #### File naming conventions
 
@@ -389,19 +419,6 @@ We upload and pull work locally from the [Brand Design repository](https://gitla
 - If the vendor specs or project requires you to follow a specific naming convention, then that convention overrides ours. No need to rename files once delivered.
 - File names should be lowercase and use hyphens in place of spaces. Include the file dimensions in the file name. [Avoid acronyms](/handbook/communication/#writing-style-guidelines).
 - Both the Google Drive and repository save version history; for that reason, files can be saved over as edits to the file are made.
-
-#### Using git and terminal
-
-- [Push and pull](https://docs.gitlab.com/ee/topics/git/commands.html#pull-and-push) work frequently, at least once a day, to keep our work up-to-date. If you are working on a file that others may be in as well, communicate it with the team so that no one saves over someone else's work.
-- To get started, [set up](https://docs.google.com/document/d/1u7iNFnbD4Nj4aeLRFpmnzHewgKBjCwdyjvTuOND0rfA/edit?usp=sharing) a local clone of the `brand-design` repository to your machine. For your day-to-day work, here are the typical git commands for pulling and pushing work, in the order of which they should be used:
-  - `cd brand-design` - this command only needs to be used once upon opening the [Terminal app](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac). Depending on where you've stored the repository on your machine, the `cd` [parent folder name] command may need to be done multiple times, until you get into the `brand-design` folder
-  - `git pull` - this updates your local repository to mirror any changes made by the rest of the team; do this command before starting work or pushing any new work
-  - `git status` - optional command; this provides a summary of all the changes you've made locally that need to be pushed back the repository
-  - `git checkout [`insert file path`]` - optional command; this can be used to remove any files you do not want to push to repository
-  - `git add .` - use this command before pushing your work; it will add all the files you have made changes to
-  - `git commit -m "`[insert description of changes]`"` - include a message with a summary of your changes; this is viewable to everyone and provides context
-  - `git push origin main` - this will push all your changes back to the repository, including the commit message to describe the changes
-  - `git pull --rebase`, followed by, `git push origin main` - use these two commands to reset if you receive an error when pushing
 
 #### eBooks, whitepapers, and one-pagers
 
@@ -418,28 +435,29 @@ We upload and pull work locally from the [Brand Design repository](https://gitla
 - Trade Show booths should default to using our general GitLab brand. General events such as these are organized by year within the repository.
 - Recurring events that we host (Sales Kickoff, Contribute, Commit) have a different theme each year, which inspires a new creative direction. These events have their own folder, and are then organized within by year.
 
-#### Brand Guidelines
+### Maintaining the Brand Guidelines on design.gitlab.com (Pajamas)
 
-The Brand Design team maintains the Brand Guidelines on [design.gitlab.com](https://design.gitlab.com/brand-introduction) ([Pajamas](https://design.gitlab.com/)). For our team's purposes, we can make updates to the guidelines using [Web IDE](https://docs.gitlab.com/ee/user/project/web_ide/).
+The Brand Design team maintains the Brand Guidelines on [design.gitlab.com](https://design.gitlab.com/brand-introduction) ([Pajamas](https://design.gitlab.com/)). For our team's purposes, we can make updates to the guidelines using [Web IDE](https://docs.gitlab.com/ee/user/project/web_ide/), with the exception of amending commits.
 
-To get started, follow the workflow outlined below and check out our [demo](https://youtu.be/d8vUeHCkbnk) with the Product team.
+To get started, follow the workflow outlined below and check out our [demo](https://youtu.be/d8vUeHCkbnk) with the Product team. To make changes locally or to amend commits, follow these [instructions for Terminal](https://docs.google.com/document/d/1u7iNFnbD4Nj4aeLRFpmnzHewgKBjCwdyjvTuOND0rfA/edit?tab=t.qjs7a6jmfyjx).
 
-**Using Web IDE**
+#### Using Web IDE
 
 1. Open [Pajamas](https://design.gitlab.com/) and navigate to the page you need to make updates to.
 1. Scroll to the bottom of the page and select `Open Web IDE`.
 
-**Pajamas structure**
+#### Pajamas content structure in Web IDE
 
-Our Brand Guideline pages are located in the `Contents` folder and organized accordingly:
+Our Brand Guideline pages are located in the `Contents` folder. Make your changes in the corresponding `.md` text file. Here are our related contents:
 
-1. `brand:` This folder contains the Brand Guidelines Overview page.
-1. `brand-design:` This contains pages related to design guidelines.
-1. `brand-logo:` This contains pages relating to logo guidelines.
+1. `brand-design:` This folder contains pages related to our design foundations.
+1. `brand-logo:` This folder contains pages related to our logo guidelines.
+1. `brand-messaging:` This folder contains pages related to our messaging and brand identity.
+1. `brand-introduction.md`, `resources.md`, and `style-guides.md`: These are additional top-level pages on the site related to our Brand Guidelines.
 1. `static` > `img` > `brand:` The `brand` folder is where all media will be stored that links back to the Brand Guidelines.
 1. `nav.json:` This file dictates the structure reflected in the navigation bar on Pajamas.
 
-**Creating a new page**
+#### Adding a new page to Pajamas
 
 1. Right click on the folder where the page will be located. Select `New File`.
 1. Add your file name (this is what will be reflected in the URL path). End with the `.md` extension to denote a new markdown page.
@@ -450,17 +468,17 @@ Our Brand Guideline pages are located in the `Contents` folder and organized acc
 
 **Note:** Pajamas uses markdown and the heading styles match the handbook. Add content as you normally would.
 
-**Optimizing and uploading media**
+#### Optimizing and uploading media
+
+Choose the right file format and optimize it accordingly:
 
 1. `.svg` format is ideal because it scales with the page. Optimize your file before uploading by using [SVGO](https://jakearchibald.github.io/svgomg/).
 1. `.png` or `.jpg` work well for graphics that contain images. [Optimize](https://tinypng.com/) your graphic before uploading.
 1. `.gif` format is not accepted.
-1. Upload all files to `static` > `img` > `brand` folder.
-1. Videos can be embedded (either from Vimeo or YouTube).
+1. Upload all files to the `brand` folder (`static` > `img` > `brand`).
+1. Videos can be embedded either from Vimeo or YouTube.
 
-**Adding media**
-
-Add media using `figures`, which connect the visual with a caption. Here is the breakdown of their structure:
+Add media using `figures`, which connect the visual with a caption. Here is the breakdown of the `figures` format:
 
 1. `aria-label=` This text can be the same as the `fig caption`.
 1. `img class=` This formats the image's display size. `img-50` scales the width down to 50% of the page. `gl-p-5` scales to the full width of the page.
@@ -468,22 +486,25 @@ Add media using `figures`, which connect the visual with a caption. Here is the 
 1. `alt=` This is alternate text that displays in the case that the media does not populate on the page; this should be more descriptive and unique from the `aria-label` and `fig caption`.
 1. `fig caption` This is the descriptive text displayed below the graphic.
 
-**Pushing your merge request**
+#### Pushing your merge request
 
-Smaller commits make collaboration easier.
+Smaller commits make collaboration easier. To keep things organized, only make the smallest changes necessary within a single merge request. For instance, if you need to make updates to both the Typography and the Brand Motion pages, break up the changes into two MRs.
 
-1. Use [conventional commits](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/main/doc/commits.md#pajamas-commit-conventions). The title of your commit can be generic, and the merge request description can be more detailed. `Type:feature` covers most of the updates our team makes.
+1. Use [conventional commits](https://gitlab.com/gitlab-org/gitlab-services/design.gitlab.com/-/blob/main/doc/commits.md#pajamas-commit-conventions). The commit message needs to start with a capital letter and be under 72 characters in length; the merge request description is where you can add more details.
+   1. **Commit example:** `Feat(BrandMotion): embed video samples`.
+      1. '*Feat*' indicates the '*type*' of commit.
+      1. '*BrandMotion*' identifies the site page the changes were made to.
+      1. '*embed video samples*' describes the changes that were made.
+1. `push` your commit to a `new branch`. Then select `create MR`.
+1. Use the merge request description to add more detail that would be helpful for the reviewer, including the related issue or documentation for the change.
+1. Assign the merge request to yourself.
+1. Assign at least one other person from our team as the `Reviewer`. Ideally this is someone who has already been made aware of the changes needed.
+1. Add the label that reflects the type of commit you made; for our purposes, it will almost always be the `type:feature:` label.
    1. `type:feature:` Effort to deliver new features, feature changes & improvements.
    1. `type:maintenance:` Up-keeping efforts & catch-up corrective improvements that are not Features nor Bugs.
    1. `type:bug:` Defects in shipped code and fixes for those defects.
-   1. **Commit example:** `feat(BrandMotion): embed samples`.
-      1. '*feat*' indicates the '*type*' of commit.
-      1. '*BrandMotion*' identifies the page the changes were made to.
-      1. '*embed samples*' describes the update that was made.
-1. `push` your commit to a `new branch`. Then select `create MR`.
-1. Use the merge request description to add more detail that would be helpful for the reviewer.
-1. Assign the merge request to yourself.
-1. Add the label that reflects the commit type you made.
+1. Attach the [milestone](https://about.gitlab.com/releases/) that matches up with your desired timeline.
+1. Under `Merge options`, select the box for *Squash commits when merge request is accepted.*
 1. Select `create merge request`.
 1. Wait for the pipeline to complete, then assign either Jeremy or Taurie as the `reviewer`.
 1. Once the pipeline has passed, check out the `review app` to preview changes.

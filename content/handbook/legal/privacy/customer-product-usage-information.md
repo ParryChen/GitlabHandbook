@@ -29,7 +29,7 @@ The first exception is in the collection of hostname and IP address for Self-Man
 
 *Cadence*: Service Ping collected via Self-Managed instances, Dedicated and GitLab.com namespaces are automatically generated on a weekly basis. The data will appear in our data warehouse within one-day after generation. Only the metrics that were instrumented through the version the Self-Managed instance is running on are available. For example, if a metric is instrumented during the development of version 16.9, it will be available on instances running versions equal to or greater than 16.9.
 
-*Ownership*: Service Ping is owned by the [GitLab Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/).
+*Ownership*: Service Ping is owned by the [GitLab Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/).
 
 *Types of Data*: Service Ping Metrics have been broken down into the four categories of Metrics listed below:
 
@@ -54,10 +54,10 @@ The first exception is in the collection of hostname and IP address for Self-Man
 - **Operational Data**
   - <ins>Free Self-Managed instances (CE or EE Distribution)</ins>: Operational Data is not collected since the purpose of these Metrics are to assist customers with optimal use of the Software.
   - <ins>Paid Self-Managed instances (EE Distribution) and Dedicated </ins>: Operational Data is intended to be required and configuration is connected to your paid license. If you wish to opt-out you can speak with a GitLab sales representative or [contact support](https://support.gitlab.com/hc/en-us/requests/new).  If your instance is on an [Offline License](/handbook/support/license-and-renewals/workflows/self-managed/cloud-licensing/#cloud-licensing-exemptions), GitLab will not automatically collect Operational Data as long as the instance has followed the instructions for [disabling Service Ping](https://docs.gitlab.com/ee/administration/settings/usage_statistics.html#enable-or-disable-optional-data-in-service-ping).
-  - <ins>Free and Paid GitLab.com users</ins>: Do-Not-Track ("DNT") signals may prevent the collection of certain Operational Data Metrics that relate to browser level aggregate totals, such as the number of times a button was clicked by a user with DNT signals enabled. However, please note that DNT signals depend on how the event is triggered and thus may not be recognized in all situations. Further, DNT signals will not prevent the collection of downstream non-synchronous Metrics. For  example, if a user with DNT enabled signals clicks a button to start a CI job, this button click will not be tracked. But if the same user pushes new code to a repository, thereby inciting an automated run of the same job, this run will be counted since it occurred non-synchronously from the user's direct action. Any other interactions that happen outside of the browser, such as a direct call to GitLab's API, may also be included in the Metrics.
+  - <ins>Free and Paid GitLab.com users</ins>: Global Privacy Control ("GPC") signals may prevent the collection of certain Operational Data Metrics that relate to browser level aggregate totals, such as the number of times a button was clicked by a user with GPC signals enabled. However, please note that GPC signals depend on how the event is triggered and thus may not be recognized in all situations. Further, GPC signals will not prevent the collection of downstream non-synchronous Metrics. For  example, if a user with GPC enabled signals clicks a button to start a CI job, this button click will not be tracked. But if the same user pushes new code to a repository, thereby inciting an automated run of the same job, this run will be counted since it occurred non-synchronously from the user's direct action. Any other interactions that happen outside of the browser, such as a direct call to GitLab's API, may also be included in the Metrics.
 - **Optional Data**:
   - <ins>Free and Paid Self-Managed instances (CE or EE distribution) or Dedicated</ins>: These Metrics are collected by default. Optional Data can be disabled through an in-app admin setting or through modifying the configuration file.  Please [visit our documentation](https://docs.gitlab.com/ee/administration/settings/usage_statistics.html#enable-or-disable-optional-data-in-service-ping) to learn more.
-  - <ins>Free and Paid GitLab.com users</ins>: Similar to Operational Data, DNT signals may prevent the collection of certain Optional Data Metrics that relate to browser level aggregate totals. However, please note that DNT signals depend on how the event is triggered and thus may not be recognized in all situations.
+  - <ins>Free and Paid GitLab.com users</ins>: Similar to Operational Data, GPC signals may prevent the collection of certain Optional Data Metrics that relate to browser level aggregate totals. However, please note that GPC signals depend on how the event is triggered and thus may not be recognized in all situations.
 - **Subscription Data**:
   - <ins>Free Self-Managed instances (CE or EE distribution)</ins>: These Metrics are collected by default.  Subscription Data can be disabled through an in-app admin setting or through modifying the configuration file.  Please [visit our documentation](https://docs.gitlab.com/ee/administration/settings/usage_statistics.html#enable-or-disable-usage-statistics) to learn more.
   - <ins>Paid Self-Managed instances (EE distribution) and Dedicated</ins>: Subscription Data collection is dependent on the license type used to activate your instance. Its collection is described in our Subscription Agreement. If you activate your instance using an activation code, usage data will be [automatically synchronized between your Self-Managed instance and GitLab on a daily basis](https://docs.gitlab.com/ee/subscriptions/self_managed/#subscription-data-synchronization). If your instance is on an [Offline License](https://docs.gitlab.com/ee/subscriptions/self_managed/#export-your-license-usage), then no data will be automatically collected. Once a month, the instance admin will be prompted to manually submit usage data to GitLab by email, but this is not required.  Further, if your instance is on a [Legacy License](/handbook/support/license-and-renewals/workflows/self-managed/cloud-licensing/#1-which-license-type-should-i-provide-for-an-approved-opt-out), then Subscription Data is not collected.
@@ -81,11 +81,11 @@ The first exception is in the collection of hostname and IP address for Self-Man
 
 *Cadence*: Snowplow Metrics collected from Self-Managed, GitLab.com and Dedicated are sent to the data warehouse contemporaneously.
 
-*Ownership*: Snowplow is owned by the [GitLab Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/).
+*Ownership*: Snowplow is owned by the [GitLab Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/).
 
 *Types of Metrics*: Snowplow Metrics are composed of all the pseudonymized user interaction Metrics found [here](https://metrics.gitlab.com/events/), as well as Project_ID, Namespace_ID/Group_ID, and the country and region of the user's location.
 
-*Opting-Out*: For GitLab.com, Snowplow Metrics pertain to individual pseudonymized user events and can only be opted-out on an individual basis using DNT signals.  However, please note that DNT signals depend on how the event is triggered and thus may not be recognized in all situations. For Self-Managed and Dedicated, Snowplow Metrics can be disabled through an in-app admin setting. In addition, please see our [FAQ](/handbook/legal/privacy/product-usage-events-faq/) for more information on scenarios where Snowplow Metrics are disabled on Self-Managed instances by default.
+*Opting-Out*: For GitLab.com, Snowplow Metrics pertain to individual pseudonymized user events and can only be opted-out on an individual basis using GPC signals.  However, please note that GPC signals depend on how the event is triggered and thus may not be recognized in all situations. For Self-Managed and Dedicated, Snowplow Metrics can be disabled through an in-app admin setting. In addition, please see our [FAQ](/handbook/legal/privacy/product-usage-events-faq/) for more information on scenarios where Snowplow Metrics are disabled on Self-Managed instances by default.
 
 ### License Sync
 
@@ -109,7 +109,7 @@ The first exception is in the collection of hostname and IP address for Self-Man
 
 ## Switchboard
 
-*Purpose*: GitLab customers using the Dedicated single tenant SaaS offering have access to a customer console called [Switchboard](https://about.gitlab.com/direction/saas-platforms/switchboard/). Switchboard is used by customer teams to maintain and configure their own Dedicated tenant. Metrics from the Switchboard application are collected to help GitLab better understand how Dedicated customers are using Switchboard. In turn, these Metrics will assist in driving further development of the Switchboard application.
+*Purpose*: GitLab customers using the Dedicated single tenant SaaS offering have access to a customer console called [Switchboard](https://about.gitlab.com/direction/platforms/switchboard/). Switchboard is used by customer teams to maintain and configure their own Dedicated tenant. Metrics from the Switchboard application are collected to help GitLab better understand how Dedicated customers are using Switchboard. In turn, these Metrics will assist in driving further development of the Switchboard application.
 
 *Applicable Software*: Switchboard Metrics are collected only from Dedicated users with access to the Switchboard application.
 
@@ -121,7 +121,7 @@ The first exception is in the collection of hostname and IP address for Self-Man
 
 *Cadence*: Switchboard Metrics are collected from GitLab.com and sent to the data warehouse contemporaneously.
 
-*Ownership*: Switchboard Metrics are owned by the [GitLab Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/) and the [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/).
+*Ownership*: Switchboard Metrics are owned by the [GitLab Dedicated Group](/handbook/engineering/infrastructure/team/gitlab-dedicated/) and the [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/).
 
 *Types of Data*: A full list of the Switchboard Metrics collected can be viewed [here](https://metrics.gitlab.com/events/?serviceName=Switchboard).
 
@@ -129,20 +129,20 @@ The first exception is in the collection of hostname and IP address for Self-Man
 
 ## GitLab Duo (AI-Powered Features)
 
-*Purpose*: GitLab collects [Snowplow events](/handbook/legal/privacy/customer-product-usage-information/#snowplow) from GitLab Duo users in order for GitLab to gain insights into the success and value of certain Duo features, understand end-to-end user interaction with these features, and ensure the features are debugged and working properly. 
+*Purpose*: GitLab collects [Snowplow events](/handbook/legal/privacy/customer-product-usage-information/#snowplow) from GitLab Duo users in order for GitLab to gain insights into the success and value of certain Duo features, understand end-to-end user interaction with these features, and ensure the features are debugged and working properly.
 
 *Applicable Software*: GitLab Duo Metrics are collected from GitLab.com, Dedicated and Self-Managed users that have Duo licenses since GitLab Duo is a cloud-connected feature add-on.  For instances that use only self-hosted models, please see the opt-out directions at the bottom of this section.
 
 *Configuration*:  For GitLab.com or Dedicated, first-party Duo Metrics are collected from the editor extension by our Snowplow collector and then sent to our data warehouse. For Self-Managed instances, first-party Duo Metrics are collected from the editor extension, sent to the instance, and our Snowplow collector sends the Metrics from the instance to our data warehouse.
 
-*Personal Data Collected*: GitLab Duo Metrics may contain the personal data of individual users in a raw format. These raw Metrics, however, are sent through a pseudonymization process and subsequently purged, meaning only the pseudonymized Metrics are delivered to our data warehouse. Specifically, we pseudonymize fields such as [user_id, namespace_id, project_id and page_url](https://metrics.gitlab.com/identifiers/) to protect user privacy while still maintaining the ability to analyze usage patterns. These pseudonymized Metrics are still considered personal data under applicable data protection laws since these Metrics are capable of re-identification. GitLab, however, does not undertake any processes to re-identify or relate the Metrics back to individual users. 
+*Personal Data Collected*: GitLab Duo Metrics may contain the personal data of individual users in a raw format. These raw Metrics, however, are sent through a pseudonymization process and subsequently purged, meaning only the pseudonymized Metrics are delivered to our data warehouse. Specifically, we pseudonymize fields such as [user_id, namespace_id, project_id and page_url](https://metrics.gitlab.com/identifiers/) to protect user privacy while still maintaining the ability to analyze usage patterns. These pseudonymized Metrics are still considered personal data under applicable data protection laws since these Metrics are capable of re-identification. GitLab, however, does not undertake any processes to re-identify or relate the Metrics back to individual users.
 
 *Data Sharing*: GitLab Duo Metrics are not shared with independent third-parties. All systems and software used in the collection and transfer of GitLab Duo Metrics are GitLab-controlled systems.
 
 *Cadence*: GitLab Duo Metrics that are collected from GitLab.com, Dedicated, and Self-Managed are sent to our data warehouse contemporaneously.
 
-*Ownership*: GitLab Duo Metrics are owned by the [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/monitor/analytics-instrumentation/).
+*Ownership*: GitLab Duo Metrics are owned by the [Analytics Instrumentation Group](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/).
 
-*Types of Data*: A full list of the GitLab Duo Metrics collected can be viewed [here](https://metrics.gitlab.com/events/?category=duo). In addition, you can find a general overview of Duo telemetry [here](https://docs.gitlab.com/user/gitlab_duo/data_usage/#telemetry).
+*Types of Data*: A list of the GitLab Duo Metrics collected can be viewed [here](https://metrics.gitlab.com/events/?searchText=duo). In addition, you can find a general overview of Duo telemetry [here](https://docs.gitlab.com/user/gitlab_duo/data_usage/#telemetry).
 
 *Opting-Out*: Currently, there is no mechanism within the GitLab settings to opt-out of GitLab Duo Metrics for an entire instance or namespace. However, if you opt-out of telemetry in the extension editor, GitLab will honor that user-level opt-out across GitLab.com, Dedicated, or Self-Managed. For Self-Managed instances that only power Duo with self-hosted models, GitLab Duo Metrics may be disabled through the same in-app administrative setting used to disable all Snowplow Metrics for Self-Managed.

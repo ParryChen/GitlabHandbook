@@ -48,7 +48,7 @@ We have a channel on Slack called `#office-today` where our team members can sha
 
 It's important to clarify that being able to work from anywhere does **not** replace the need to take time off of work.
 
-We recognize how crucial it is to build in time where you can mentally take a break from your work, and as a company, we encourage our team members to do that. Learn more about [how time off works at GitLab](/handbook/people-group/paid-time-off/).
+We recognize how crucial it is to build in time where you can mentally take a break from your work, and as a company, we encourage our team members to do that. Learn more about [how time off works at GitLab](/handbook/people-group/time-off-and-absence/time-off-types/).
 
 ### Dedicate time for health and fitness
 
@@ -284,8 +284,6 @@ Learn more on GitLab's [Results value in our Handbook](/handbook/values/#results
 All-remote companies should go beyond striving for results. They should add as much detail and clarity as possible to what those results are, and what is measured along the way.
 
 This can be achieved by implementing Objectives and Key Results (OKRs), a widely used framework for setting strategy and removing ambiguity over what matters.
-
-Learn more about [GitLab's implementation of OKRs](/handbook/company/okrs).
 
 ### Key Performance Indicators (KPIs)
 

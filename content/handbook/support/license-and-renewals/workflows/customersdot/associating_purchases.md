@@ -128,7 +128,7 @@ We need **one** of the following in order to verify eligibility for the subscrip
 1. Copy of last loaded license (Self-Managed only) in text format only.
    - Screenshots are not valid
    - To obtain the license code:
-     - GitLab version 14.2 and newer: Use [license usage export](https://docs.gitlab.com/subscriptions/self_managed/#export-your-license-usage).
+     - GitLab version 14.2 and newer: Use [license usage export](https://docs.gitlab.com/administration/license_usage/#export-license-usage).
      - GitLab version 14.1, run the command `sudo gitlab-rails runner 'print License.current.data'` on the GitLab instance. N.B. this command can take a few minutes to complete.
      - GitLab versions older than 14.1, use `Download license` from the `Admin area > License` page.
    - License file can be decoded in customersDot from `Licenses` -> `Validate License` (`/admin/license/validate_license`)
@@ -171,7 +171,17 @@ If the Zuora information is not updated properly, or the `Bill To:` and the `Sol
 
 ### Remove a billing account membership
 
-You can remove an existing billing account membership:
+#### Self-service option
+
+Subscription contacts have the ability to [remove existing billing account managers who already have access to their billing information.](https://docs.gitlab.com/subscriptions/customers_portal/#remove-a-billing-account-manager).
+
+An existing billing account manager can also [cancel invitations that were sent to potential billing account managers that haven't been accepted yet.](https://docs.gitlab.com/subscriptions/customers_portal/#revoke-a-billing-account-manager-invitation)
+
+#### Support-assisted option
+
+This process should be a last resort for **all customers** (including reseller customers). Only after ruling out the [self-service option](#self-service-option-1) above will we consider making the requested change.
+
+First, verify the customer's identity as outlined under [ownership verification](#ownership-verification) before removing an existing billing account membership:
 
 1. Navigate to the `Billing account memberships` section.
 1. Locate the correct billing account membership by searching for the CustomersDot user's email.

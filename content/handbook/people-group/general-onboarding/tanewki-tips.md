@@ -7,9 +7,9 @@ description: New Hires Guide to Starting at GitLab
 
 We're thrilled that you will be joining GitLab! This guide will walk new hires through what to expect before and during your first few weeks with us.
 
-## Meet the People Connect team
+## Meet the People Operations team
 
-The People Connect team will be your primary guide throughout onboarding and your journey at GitLab. A team member from the People Connect team will be assigned to your Onboarding Issue to provide guidance as you begin. Learn more about the team on our [team page](/handbook/company/team/?department=people-connect-team).
+The People Operations team will be your primary guide throughout onboarding and your journey at GitLab. A team member from the People Operations team will be assigned to your Onboarding Issue to provide guidance as you begin.
 
 ## Your Onboarding Journey
 
@@ -17,13 +17,13 @@ The People Connect team will be your primary guide throughout onboarding and you
 
 #### Equipment Setup
 
-- Watch for your Welcome Email from the Candidate Experience Specialist team with instructions for ordering your [laptop](/handbook/security/corporate/end-user-services/laptop-management/#gitlab-laptops) and [equipment](/handbook/finance/expenses/#equipment)
-- Once your laptop arrives, feel free to explore it (Mac users: skip creating an Apple ID—you'll create one with your GitLab email on day one).
+- Watch for your Welcome Email from the Candidate Experience Specialist team with instructions for ordering your [laptop](/handbook/security/corporate/end-user-services/laptop-management/) and [equipment](/handbook/finance/expenses/#equipment)
+- Please note that your laptop will be locked and will only be unlocked on your official first day (start date). You will then be able to complete the necessary onboarding steps and relevant access per the below.
 
 #### Documentation
 
 - **US new hires**: Complete your I9 via LawLogix (email arrives one week before start date)
-- **Belgium/Japan new hires**: Look for an email from People Connect regarding payroll documents
+- **Belgium/Japan new hires**: Look for an email from People Operations regarding payroll documents
 - **Team Members in certain countries**: Watch for communications from our external partners:
   - France, Germany, Singapore, UK: Papaya
   - Netherlands: HR Savvy
@@ -34,7 +34,7 @@ The People Connect team will be your primary guide throughout onboarding and you
 
 - Join our TaNEWki call to meet other new team members (invite sent 1-2 weeks before start).
 - You will receive an email from Okta (our SSO/security application portal) with an invite to register. Please do not take action on this email until you receive your onboarding welcome email on your first day with us. This will ensure that no issues are experienced with your access levels on your first day.
-- Your GitLab email address will be created using your first name initial and full last name @gitlab.com. If you have a preferred first name or preferred last name, please send the People Connect team an email to people-connect@gitlab.com to let us know your preferred name. **Please note that some security restrictions may apply.**
+- Your GitLab email address will be created using your first name initial and full last name @gitlab.com. If you have a preferred first name or preferred last name, please send the People Operations team an email to people_operations@gitlab.com to let us know your preferred name. **Please note that some security restrictions may apply.**
 
 ### First day
 
@@ -53,7 +53,7 @@ The People Connect team will be your primary guide throughout onboarding and you
 
 - The onboarding process is [self-paced](/handbook/values/#self-service-and-self-learning), but items marked with 🔴 should be completed on the assigned day. For the other tasks, the breakdown of days are there as a guideline, please do not work beyond your working hours to feel you need to complete the tasks.
 - Take your time—you have two full weeks dedicated to onboarding. You also have the support of your manager, onboarding buddy and the whole of GitLab to help you along your journey.
-- Reach out to the People Connect team or IT Ops via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d) whenever you need assistance via HelpLab or Slack.
+- Reach out to the People Operations team or IT Ops via [HelpLab](https://helplab.gitlab.systems/esc?id=emp_taxonomy_topic&topic_id=57e1ad3997804e50a326158de053af3d) whenever you need assistance via HelpLab or Slack.
 - There is plenty of helpful content in the onboarding issue and, applicable Handbook pages to read. Consider enabling one of the helpful text to speech tools in the Helpful Tools section above and remember to take breaks. Also feel free to bookmark certain Handbook pages for a later time to refer back to (except those marked with a big red dot - 🔴 which require immediate action).
 
 #### Communication Tools
@@ -71,7 +71,7 @@ The People Connect team will be your primary guide throughout onboarding and you
 
 #### Equipment
 
-- If your laptop hasn't arrived near your start date, email `it-help@gitlab.com` (cc: `people-connect@gitlab.com`)
+- If your laptop hasn't arrived near your start date, email `it-help@gitlab.com` (cc: `people_operations@gitlab.com`)
 - New to Mac? Check our [handbook page](/handbook/tools-and-tips/mac/) for helpful tips or explore [YouTube tutorials](https://www.youtube.com/watch?v=Ag3NWYr5CD8)
 
 ### New Hire FAQ: Everything You Need to Know
@@ -102,7 +102,7 @@ A: Yes! All new team members receive $1,500 USD (or local equivalent) via a [vir
 
 **Q: When will my first paycheck be?**
 
-A: After your date of hire you can check the payroll cut-off dates in our internal handbook to determine your first pay date. **Please note the internal handbook can only be accessed once you have started at GitLab**. If you're hired after the cut-off date, the prorated amount will be included in the following month's paycheck.  If you have any questions prior to your start date on the payroll cut off in respect to your start date, please reach out to us via `people-connect@gitlab.com`.
+A: After your date of hire you can check the payroll cut-off dates in our internal handbook to determine your first pay date. **Please note the internal handbook can only be accessed once you have started at GitLab**. If you're hired after the cut-off date, the prorated amount will be included in the following month's paycheck.  If you have any questions prior to your start date on the payroll cut off in respect to your start date, please reach out to us via `people_operations@gitlab.com`.
 
 **Q: How should I handle pre-planned vacations?**
 
@@ -178,7 +178,7 @@ As point 23 on our [Communication Handbook page](/handbook/communication/#writin
 | Acronym| Word/Saying/Title |
 |:---------------|:---------------|
 | AMA | [Ask Me Anything](/handbook/communication/ask-me-anything/) |
-| AR | [Access Request](/handbook/security/corporate/end-user-services/onboarding-access-requests/access-requests/) |
+| AR | [Access Request](/handbook/security/corporate/end-user-services/access-requests/access-requests/) |
 | DRI | Directly Responsible Individual |
 | E-Group | Executive Group |
 | EBA | Executive Business Administrator |
@@ -191,7 +191,7 @@ As point 23 on our [Communication Handbook page](/handbook/communication/#writin
 | MR | Merge Request  |
 | MVC| [Minimal Valuable Change](/handbook/values/#minimal-valuable-change-mvc) (not related to Model-View-Controller)|
 | OKRs | [Objectives & Key Results](/handbook/company/okrs) |
-| PTO | [Paid Time Off](/handbook/people-group/paid-time-off/) |
+| PTO | [Paid Time Off](/handbook/people-group/time-off-and-absence/time-off-types/) |
 | SIRT | [Security Incident Response Team](/handbook/security/security-operations/sirt) |
 | TMRG | [Team Member Resource Group](/handbook/company/culture/inclusion/#tmrgs---team-member-resource-groups) |
 
@@ -209,7 +209,7 @@ As point 23 on our [Communication Handbook page](/handbook/communication/#writin
 |:---------------|:---------------|
 | CES | Candidate Experience Specialist |
 | PBP | People Business Partner |
-| PC | People Connect |
+| POps | People Operations |
 | TA | Talent Acquisition |
 | TR | Total Rewards |
 

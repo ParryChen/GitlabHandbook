@@ -71,7 +71,11 @@ Once you join the incident Zoom call, take note of any updates that have been ma
 
 #### Provide a clear message and path forward
 
-Use the following table as a **guideline**. If there aren't any material updates to post, but we are approaching the update frequency we can ask the incident manager about posting an update that explains that. For example, if we are in the process of resolving the issue, and we know the process is going to take some time (for example an hour or two), we can provide the update that explains that, and provide an explanation when the next update is going to be posted.
+{{% alert title="Note" color="primary" %}}
+Use the following table as a **guideline**. If there aren't any material updates to post, but we are approaching the update frequency we can ask the incident manager about posting an update that explains that.
+{{% /alert %}}
+
+For example, if we are in the process of resolving the issue, and we know the process is going to take some time (for example an hour or two), we can provide the update that explains that, and provide an explanation when the next update is going to be posted.
 
 | Incident Status | Severity 1 Update Frequency | Severity 2 Update Frequency | Severity 3/4 Update Frequency |
 |--|--|--|--|
@@ -202,7 +206,7 @@ To identify the issue:
 
 #### Create Incident
 
-You can create an incident directly through the `status.io` website **OR** through Slack (provided by Woodhouse). It is recommended to use the `status.io` website directly as it permits further customization of the incident beyond what the Slack form allows. It is also easier to confirm that the incident was created properly when using the `status.io` website.
+You can create an incident directly through the `status.io` website.
 
 If the incident is related to GitLab Duo features, please review [GitLab Duo Special Handling](#gitlab-duo-special-handling)
 
@@ -220,7 +224,7 @@ Then, fill out all of the details of the incident. The following values should b
 
 `Details` - In keeping with our value of [transparency](/handbook/values/#transparency), we should go above and beyond for our audience and give them as much information as possible about the incident. This field should **always** include a link to the incident issue from the [production issue tracker](https://gitlab.com/gitlab-com/gl-infra/production/issues) so that our audience can follow along.
 
-`Incident Status` - This should be set to either `Degraded Performance`, `Partial Service Disruption`, or `Service Disruption` depending on the [severity](/handbook/engineering/infrastructure/engineering-productivity/issue-triage/#availability) of the incident. If you're unsure of which to pick, ask the IM for guidance.
+`Incident Status` - This should be set to either `Degraded Performance`, `Partial Service Disruption`, or `Service Disruption` depending on the [severity](/handbook/product-development/how-we-work/issue-triage/#availability) of the incident. If you're unsure of which to pick, ask the IM for guidance.
 
 `Broadcast` - Make sure all boxes are checked.
 
@@ -231,19 +235,6 @@ Then, fill out all of the details of the incident. The following values should b
 The following is an example of an incident ready to be created regarding a delay in job processing on GitLab.com, and is generally what this page should look like before being submitted based on the guidelines above.
 
 ![Incident details](/images/support/cmoc_incident_details.png)
-
-#### Create Through Slack
-
-You simply need to issue `/woodhouse incident post-statuspage` from anywhere on Slack. You will be presented with a pre-filled form that you can update to your liking. Once submitted, the incident will be broadcast to the following media:
-
-- Email subscribers
-- Webhook subscribers
-- Slack subscribers
-- IRC (#gitlab on [Libera Chat](https://libera.chat))
-- MS Teams subscribers
-- [Twitter](https://twitter.com/gitlabstatus)
-- [RSS feed](https://status.gitlab.com/pages/5b36dc6502d06804c08349f7/rss)
-- [iCalendar](webcal://status.gitlab.com/pages/5b36dc6502d06804c08349f7/calendar/all.ics)
 
 #### Notify Stakeholders
 
@@ -403,24 +394,6 @@ A ready to be published update that closes the incident should look similar to t
 
 After the incident has been closed double check that the status page looks right.
 
-#### Add Post-Mortem
-
-A review will be conducted by production engineering for every incident that matches a [certain criteria](/handbook/engineering/infrastructure-platforms/incident-review). Status.io allows us to add a link to a post-mortem after an incident has been resolved which will then be viewable on our status page for that specific incident.
-
-Do the following to add a post-mortem to a resolved incident:
-
-1. From the dashboard click the `Incidents` button.
-
-   ![Active incident dashboard icon](/images/support/cmoc_update_incident_dashboard.png)
-
-1. Scroll down and click on the title of the incident.
-
-   ![Incident history list](/images/support/cmoc_post_mortem_incident_list.png)
-
-1. Click `Add Post-Mortem` and supply the link to the issue being used for the incident review, this is usually the same issue that was opened for the incident.
-
-   ![Add post-mortem link](/images/support/cmoc_add_post_mortem.png)
-
 #### Check Zendesk
 
 As a final step, perform one more check of Zendesk and ensure that there are no remaining tickets that need to be tagged and responded to. Refer back to the [Monitor Zendesk](#monitor-zendesk) section for how to do this.
@@ -476,7 +449,7 @@ Once the GitLab Status Twitter account has posted about the maintenance schedule
 
 The CMOC rotation has some specific procedures for handover that substantiate what's in the general [On-call - Ending your on-call shift](/handbook/support/on-call/#ending-your-on-call-shift)) section.
 
-It's necessary to inform the ingress CMOC of any relevant activity that ocurred during your shift or if there are incidents that are still ongoing. To perform a handover create an issue in the [CMOC Handover](https://gitlab.com/gitlab-com/support/dotcom/cmoc-handover/issues) issue tracker using the [Handover](https://gitlab.com/gitlab-com/support/dotcom/cmoc-handover/issues/new?issuable_template=Handover) template. Do this even if nothing happened during your shift, signaling that everything is fine is also useful information.
+It's necessary to inform the ingress CMOC of any relevant activity that ocurred during your shift or if there are incidents that are still ongoing. To perform a handover create an issue in the [CMOC Handover](https://gitlab.com/gitlab-com/support/dotcom/cmoc-handover/issues) issue tracker using the [Handover](https://gitlab.com/gitlab-com/support/dotcom/cmoc-handover/-/issues/new?description_template=Default) template. Do this even if nothing happened during your shift, signaling that everything is fine is also useful information.
 
 If handover occurs during an active incident where the quick summary you'd provide in the issue is insufficient to properly prepare the ingress CMOC of the situation, you are encouraged to start a Zoom call in [#support_gitlab-com](https://gitlab.slack.com/archives/C4XFU81LG) and invite the ingress CMOC to it so that they can be caught up synchronously. You can use the following slash command to expedite setting the meeting up.
 

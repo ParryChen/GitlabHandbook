@@ -63,7 +63,9 @@ MRs added after the Thursday, 1 week before release should target the `release-x
 
 ### Monday through Tuesday of release week
 
-- **Contributor Success** adds the [Notable Contributor](#notable-contributor)
+- **Contributor Success** team:
+  - Adds the [Notable Contributor](#notable-contributor)
+  - Verifies the [contributions total](https://10az.online.tableau.com/#/site/gitlab/views/WiderCommunityPIsPart1/MergedMRsperMilestonebasedondate) in the wider community thank you note
 - **Release Post Manager and Technical Writer** perform final reviews
   - Changes after <time datetime="16:00">4 pm UTC (11 am ET / 8 am PT)</time> on the Monday of release week will be done via the `release-X-Y` branch and are subject to approval by the Release Post Manager.
   - The TW Lead verifies the deprecations and removals links in the release post
@@ -498,8 +500,6 @@ Please respond to comments in the MR thread as soon as possible. We have a non-n
 
 Please add the `documentation_link` at the same time you add a content block to the release post. When you leave it to add it later, you will probably forget it, the reviewer will ping you later on during the review stage, and you will have little time to write, get your MR reviewed, approved, merged, and available in [the documentation](https://docs.gitlab.com/).
 
-Always link to the "EE" version of GitLab docs `https://docs.gitlab.com/ee/` (not `/ce/`) in the blog post, even if it is a CE feature.
-
 ## PMM Reviewers
 
 ### Messaging review
@@ -645,7 +645,7 @@ or both of them to the same post.
 
 When a new GitLab version is released [every month](/handbook/engineering/releases/), the Technical Writer who completed the release post structural check for the previous milestone sets up the release of the published documentation for that version.
 
-For instructions, see the GitLab docs [monthly release process](https://gitlab.com/gitlab-org/gitlab-docs/-/blob/main/doc/releases.md).
+For instructions, see the GitLab docs [monthly release process](https://gitlab.com/gitlab-org/technical-writing/docs-gitlab-com/-/blob/main/doc/releases.md).
 
 ## TW Reviewers
 
@@ -949,22 +949,76 @@ For the subscription tier where the feature is available, use `available_in` wit
 
   **Important note**: The GitLab Free tier is listed as `core` in the data file. This is intentional and the page templates will apply the proper tier name on the frontend.
 
-##### Offering (GitLab.com or self-managed)
+##### Offering
 
-For features available on both self-managed and GitLab.com:
+Features can be made available on GitLab.com, GitLab Self-Managed, and GitLab Dedicated using the following fields:
 
-- Use `gitlab_com: true`, or do not include `gitlab_com` in the yaml file.
+| Field | Description | Default |
+|----|----|---|
+| `gitlab_com` | Controls availability on GitLab.com. | `true` |
+| `self_managed` | Controls availability on GitLab Self-Managed. | `true` if the tier contains `core`, `premium`, or `ultimate` |
+| `gitlab_dedicated` | Controls availability on GitLab Dedicated. | `false` |
 
-For features available on self-managed only:
+Common scenarios:
 
-- Use `gitlab_com: false`. For example:
+- For features available only on GitLab.com:
 
   ```yaml
-  available_in: [premium, ultimate]
-  gitlab_com: false
+    gitlab_com: true
+    self_managed: false
+    gitlab_dedicated: false
   ```
 
-  This setting greys out the orange badges on the GitLab SaaS row.
+- For features available only on GitLab Self-Managed:
+
+  ```yaml
+    gitlab_com: false
+    self_managed: true
+    gitlab_dedicated: false
+  ```
+
+  Or simply:
+
+  ```yaml
+    available_in: [ultimate]
+    gitlab_com: false
+  ```
+
+- For features available for GitLab.com and GitLab Self-Managed:
+
+  ```yaml
+    gitlab_com: true
+    self_managed: true
+    gitlab_dedicated: false
+  ```
+
+  Or simply:
+
+  ```yaml
+    available_in: [ultimate]
+    gitlab_com: true
+  ```
+
+- For features available only on GitLab Dedicated:
+
+  ```yaml
+    gitlab_com: false
+    self_managed: false
+    gitlab_dedicated: true
+  ```
+
+- For features available in all offerings:
+
+  ```yaml
+    gitlab_com: true
+    self_managed: true
+    gitlab_dedicated: true
+  ```
+
+##### Legacy configurations using `available_in`
+
+NOTE:
+While the following configurations still work for backwards compatibility, we recommend using the explicit offering flags shown above for clearer and more maintainable configuration.
 
 For features available on GitLab.com only, use `available_in:` with:
 
@@ -972,7 +1026,7 @@ For features available on GitLab.com only, use `available_in:` with:
 - For GitLab.com Silver, `[silver, gold]`
 - For GitLab.com Gold, `[gold]`
 
-You can also mix the GitLab.com badges with the self-managed badges. However, for this to work, the `gitlab_com` variable must be set to `false`:
+You can also mix the GitLab.com badges with the self-managed badges when `gitlab_com: false` is set:
 
 - `available_in`:
   - For availability in all tiers on GitLab.com and only Premium and Ultimate tiers on self-managed, use `[free, silver, gold, premium, ultimate]` and set `gitlab_com: false`
@@ -1146,9 +1200,9 @@ The release post will link directly to closed issues or merge requests for the r
 
 - Bug fixes: `type::bug` `workflow::complete` `workflow::verification` `workflow::production`
 - Performance improvements: `bug::performance` `workflow::complete` `workflow::verification` `workflow::production`
-- UI improvements: `UI polish` `Beautifying our UI` `UX Paper Cuts`
+- UI improvements: `UI polish` `Beautifying our UI`
 
-`workflow::verification` and `workflow::production` are being included while we adopt the [addition of the `workflow::complete` label](/handbook/product-development/product-development-flow/#required-labels-2). `workflow::complete` is the desired label to indicate an issue is considered by users to be delivered.
+`workflow::verification` and `workflow::production` are being included while we adopt the [addition of the `workflow::complete` label](/handbook/product-development/how-we-work/product-development-flow/#required-labels-2). `workflow::complete` is the desired label to indicate an issue is considered by users to be delivered.
 
 ### Omnibus improvements
 
@@ -1198,11 +1252,7 @@ When the MR is approved, add the `Ready` label before merging.
 
 Deprecation, removal, and breaking change announcements appear [in GitLab Docs](https://docs.gitlab.com/ee/update/deprecations.html) and in the release post of the announcement's corresponding milestone.
 
-Before making an announcement, review the [breaking changes, deprecations and removals guidance](https://docs.gitlab.com/ee/development/deprecation_guidelines/) to ensure you:
-
-- Are minimizing disruption for our customers.
-- Are providing the required advance notice for workflow changes.
-- Have [determined if the change is a breaking change](https://docs.gitlab.com/ee/development/deprecation_guidelines/).
+Review and follow the [breaking changes, deprecations and removals guidance](https://docs.gitlab.com/ee/development/deprecation_guidelines/) as leadership approval is required before announcing or proceeding with any breaking change.
 
 #### Milestone due dates
 
@@ -1325,13 +1375,11 @@ When the MR is approved, add the `Ready` label before merging.
 
 ## Major releases
 
-Major releases happen once a year and start a new versioning cycle: 14.0 - 14.10 --> 15.0 and so on.  Contribution to and management of content for major releases follows the same schedule as [monthly releases](#schedule). But for major releases, the Release Post Manager can expect some extra coordination and communication from the Social, PR, and Marketing teams, due to extra activities and needs for a major release. Additionally, during a major release, the Release Post Manager may need to support PM volunteers managing communication of removals that are breaking changes.
+Major releases happen once a year and start a new versioning cycle: 14.0 - 14.10 --> 15.0 and so on.  Contribution to and management of content for major releases follows the same schedule as [monthly releases](#schedule). But for major releases, the Release Post Manager can expect some extra coordination and communication from the Social, PR, and Marketing teams, due to extra activities and needs for a major release.
 
 ### Communicating breaking changes
 
-Product Operations will lead the communication of breaking changes for major releases as part of the release post. It is important the breaking changes be flagged for SaaS users prior to the rollout of the updates in the major version, so they are prepared and their workflow is not unexpectedly disrupted. Beginning as early as 3 milestones ahead of the major release, Product operations will start communictions/coordination for announcements and a [breaking changes blog](https://about.gitlab.com/blog/2021/06/04/gitlab-moving-to-14-breaking-changes/). Starting as early as 2 milestones ahead of the major release, Product Operations we will use the [broadcast message feature](https://docs.gitlab.com/ee/administration/broadcast_messages.html) to communicate upcoming breaking changes with SaaS users.
-
-Product Operations initiates breaking changes communications when they're assigned an [automated GitLab issue](https://gitlab.com/gitlab-com/Product/-/tree/main/.gitlab/issue_templates/ProdOps-Breaking-Changes-Comms.md), with a task list and timeline. These communications rampup three minor releases before the major release. For example: if the major 15.0 release is planned for May 22, the communications rampup with the automated issue being generated  during release 14.8.
+Product and Engineering Managers are responsible for the communications plan for any breaking changes they are releasing. For major releases we also publish a [blog post](https://about.gitlab.com/blog/a-guide-to-the-breaking-changes-in-gitlab-18-0/) that describes all of the breaking changes in one place.
 
 ## Adding content
 

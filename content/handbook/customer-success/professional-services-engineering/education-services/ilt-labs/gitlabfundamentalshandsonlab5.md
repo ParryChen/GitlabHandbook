@@ -15,7 +15,7 @@ Before we start creating a CI/CD process, we need some code to run our CI/CD pro
 
 1. In your project, select **+ > New file**.
 
-1. In the **Filename** field, select `main.go`. 
+1. In the **Filename** field, write `main.go`. 
 
 1. Inside of `main.go`, add the following code:
 
@@ -34,7 +34,9 @@ Before we start creating a CI/CD process, we need some code to run our CI/CD pro
 
 1. Select **Commit changes**.
 
-1. Click the radio button **Commit to a new branch**. This will give you an option to be able to create a new branch and merge request. In the **Branch name**, enter `initial-code`. Leave **Create a merge request for this change** checked. Select **Commit changes**.
+1. Write an appropriate message for the commit, and change the name of the branch to `initial-code`.
+
+1. Make sure that the merge request checkbox is checked, and click **Commit changes**.
 
 1. Leave all the merge request options at their defaults and select **Create merge request**.
 
@@ -186,7 +188,9 @@ Job succeeded
 To summarize, there are a few important ideas to keep in mind when considering running jobs in your pipeline.
 
 - Jobs will generally use a Docker image to run your job scripts
+
 - Every job runs on a separate runner, within its own Docker container, so there are no concerns about jobs interfering with each other
+
 - You have full access to your Git repository and any other system resources during the execution of your jobs
 
 ## Lab Guide Complete

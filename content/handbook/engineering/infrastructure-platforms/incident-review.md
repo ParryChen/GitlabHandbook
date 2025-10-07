@@ -29,6 +29,7 @@ The Incident Lead or review requestor is responsible for opening the review issu
 - Setting the correct `Severity::*` label
 - Linking the review to the incident
 - Finding the appropriate DRI to own the review and assigning them the issue
+- Ensuring no RED data is in the incident review, redacting any red data if found
 - Announcing the incident review in Slack
 
 ### The Service Owner
@@ -79,5 +80,5 @@ There may be some services which do not have a team which owns it.  We are curre
 
 ## Timeline that we expect for reviews to be completed
 
- It is expected that the incidnet review will be complieted **within 5 working days of the incident**.  A reminder will be sent out after 5 days if the incident review issue is still open.
+ It is expected that the incident review will be completed **within 5 working days of the incident resolution**.  A reminder will be sent out after 5 days if the incident review issue is still open. Customers should expect the public RCA to be available within **7 days** of the incident resolution for Severity 1 incidents.
  

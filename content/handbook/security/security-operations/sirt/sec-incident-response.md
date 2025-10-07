@@ -3,12 +3,14 @@ title: "Security Incident Response Guide"
 description: " "
 weight: 20
 controlled_document: true
+tags:
+  - security_standard
+  - security_standard_cpir
 ---
 
 ## Purpose
 
-The [Security Incident Response Team (SIRT)](/handbook/security/security-operations/sirt/) is on-call [24/7/365](/handbook/engineering/on-call/#security-team-on-call-rotation) to assist with any security incidents. If an urgent security incident has been identified or you suspect an incident may have occurred, please refer to [Engaging the Security Engineer On-Call](/handbook/security/security-operations/sirt/engaging-security-on-call/) and use the Slack /security command by writing a new message to either yourself, or a public/private channel in Slack (this command does not work inside Slack threads), typing the following command and pressing enter:
-/security
+The [Security Incident Response Team (SIRT)](/handbook/security/security-operations/sirt/) is on-call [24/7/365](/handbook/engineering/on-call/#security-team-on-call-rotation) to assist with any security incidents. If an urgent security incident has been identified or you suspect an incident may have occurred, please refer to [Engaging the Security Engineer On-Call](/handbook/security/security-operations/sirt/engaging-security-on-call/) and use the Slack `/security` command by writing a new message to either yourself, or a public/private channel (this command does not work inside Slack threads).
 
 Information about SIRT responsibilities and incident ownership is available in the [SIRT On-Call Guide](/handbook/security/security-operations/secops-oncall/).
 
@@ -84,7 +86,7 @@ All artifacts from an investigation must be handled per the [Artifact Handling a
 
 Assigning severity to an incident isn't an exact science and it takes some rational concepts mixed with past experiences and gut feelings to decide how bad a situation may be. When considering severity, look at:
 
-- The type of data involved and how it's classified using the [Data Classification Policy](/handbook/security/standards/data-classification-standard/)
+- The type of data involved and how it's classified using the [Data Classification Policy](/handbook/security/policies_and_standards/data-classification-standard/)
   - Was this data leaked or disclosed to parties who should not have visibility to it?
   - Has the data been modified in our records? (either confirmed or believed to be)
 - Was a user or service account taken over?

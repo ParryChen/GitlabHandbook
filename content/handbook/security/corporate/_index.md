@@ -8,7 +8,7 @@ title: Corporate Security (CorpSec)
 
 Please try exploring the following pages to see if your question has been answered in the handbook pages. If not, please ask in the `#it_help` channel and one of our Support Analysts will reply as soon as possible.
 
-- [CorpSec Onboarding 101 Guide](/handbook/security/corporate/support/onboarding)
+- [CorpSec Onboarding 101 Guide](/handbook/security/corporate/end-user-services/onboarding101/)
 - [CorpSec Support Guide](/handbook/security/corporate/support)
 - [CorpSec Services](/handbook/security/corporate/services)
 - [CorpSec Systems and Tech Stack Apps](/handbook/security/corporate/systems)
@@ -81,7 +81,7 @@ GitLab is both a company and a product. The Corporate Security department focuse
 - 📚 [Applications and Systems](/handbook/security/corporate/systems)
 - 🛟 [Helpdesk Services](/handbook/security/corporate/services/helpdesk)
   - 🔐 [Access Requests](/handbook/security/corporate/services/access-requests)
-  - 💻 [Laptop and Logistics Services](/handbook/security/corporate/services/laptops)
+  - 💻 [Laptop and Logistics Services](/handbook/security/corporate/end-user-services/laptop-management)
   - 🛬 [Onboarding](/handbook/security/corporate/services/onboarding)
   - 🛫 [Offboarding](/handbook/security/corporate/services/offboarding)
   - 🧑‍💻 [Tech Support (for Team Members)](/handbook/security/corporate/support/)
