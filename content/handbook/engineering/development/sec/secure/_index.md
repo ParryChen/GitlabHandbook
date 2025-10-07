@@ -154,8 +154,7 @@ See [QA Process](qa_process.html) for more info.
 
 We use [The Vulnmapper tool](https://gitlab.com/gitlab-com/gl-security/product-security/vulnerability-management/vulnerability-management-internal/vulnmapper) to automate our vulnerability lifecycle, it performs these actions for us
 
-1. Creating Actionable Tracking issues with appropriate labels to clarify ownership, operating syste ect.
-  - This is filtered to FedRAMP Issues only at this stage.
+1. Creating Actionable Tracking issues with appropriate labels to clarify ownership, operating syste ect. This is filtered to FedRAMP Issues only at this stage.
 1. Creating Deviation Request issues for FedRAMP related security issues that should have one.
 1. Updating & Closing Issues when a vulnerability is resolved.
 
