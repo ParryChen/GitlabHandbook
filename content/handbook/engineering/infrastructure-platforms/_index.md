@@ -76,12 +76,10 @@ flowchart LR
 
     SD --> B[Build]
     click B "/handbook/engineering/infrastructure-platforms/gitlab-delivery/distribution/"
-    SD --> Framework
-    click Framework "/handbook/engineering/infrastructure-platforms/gitlab-delivery/framework/"
     SD --> R[Release]
     click R "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
-    SD --> D[Deploy]
-    click D "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/"
+    SD --> O[Operate]
+    click O "/handbook/engineering/infrastructure-platforms/gitlab-delivery/delivery/operate/"
 
 
     TS --> DA[Data Access]
