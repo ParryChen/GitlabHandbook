@@ -423,7 +423,7 @@ The company will cover all work-related travel expenses. This includes lodging a
 - Webcam
 - Monitor(s) and monitor stands
 - External microphone
-- Headphones or headset
+- Headphones (over-ear/in-ear, [including](https://gitlab.com/gitlab-com/content-sites/handbook/-/commit/ac411903e3ded5e93599b502a4cee68ab0237fa3) AirPods Pro >= 2 or headset
 - Docking station or USB hubs
 - Cables and Adapters
 - Privacy Screen
