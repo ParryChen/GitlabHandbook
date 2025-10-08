@@ -47,7 +47,7 @@ It is important to note that team members participating in best effort rotations
 
 When someone is on-call, we are giving them a specific duty to perform. They will hold the pager and they are expected to respond in a timely fashion when it pages them. You are expected to set aside your current item and respond to the pager.
 
-When on a best-effort rotation, there is no single team member with role responsibility for responding at any given time. You can choose to respond or not. We really hope you do, but there is no expectation that you will.
+When on a best-effort rotation, there is no single team member with role responsibility for responding at any given time. If you are working you should respond to a page and this page should take priority over other work items.
 
 The distinction is important because there are legal and HR implications for on-call cover (which differs by level) but there are no legal or HR implications for best effort rotations.
 
