@@ -221,3 +221,7 @@
 /handbook/eba/vp-scheduling/ /handbook/eba/ 301
 /handbook/people-group/employment-branding/awards-process/ /handbook/people-group/employment-branding/ 301
 /handbook/people-group/employment-branding/glassdoor-escalation/ /handbook/people-group/employment-branding/ 301
+
+# DevRel Strategy Programs name and path update - remove 2026-01-06
+/handbook/marketing/developer-relations/community-programs/ /handbook/marketing/developer-relations/strategy-programs/ 301
+/handbook/marketing/developer-relations/community-programs/* /handbook/marketing/developer-relations/strategy-programs/:splat 301
