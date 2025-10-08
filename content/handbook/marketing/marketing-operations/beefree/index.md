@@ -25,35 +25,28 @@ Beefree will be integrated with Marketo and Iterable. To follow along on the pro
 
 ## Using Tokens with BeeFree and Marketo
 
-BeeFree uses the term "merge tags" for dynamic content, but since we're integrated with Marketo, we use Marketo Tokens instead.
+BeeFree uses the term "merge tags" for dynamic content, but since we're integrated with Marketo and Iterable, we use Marketo Tokens and Iterable Merge Parameters instead.
 
 When building emails in BeeFree for Marketo, add tokens using the format `{{my.tokenName}}`. For UTM tracking in links, use `{{my.utm}}`.
 
-## Temporary Workaround: Custom HTML Button
+## Quick best practices
 
-Due to a confirmed internal bug in BeeFree affecting button rendering in Outlook dark mode, use this HTML solution:
-
-1. Drag an HTML block onto your canvas
-2. Insert this code:
-
-```html
-<table border="0" cellspacing="0" cellpadding="0" width="100%" style="text-align: left;">
-  <tr>
-    <td style="padding-left: 25px; padding-top: 10px; text-align: left;">
-      <table border="0" cellspacing="0" cellpadding="0" align="left">
-        <tr>
-          <td bgcolor="#A989F5" style="border-radius:4px;">
-            <a href="https://events.gitlab.com/e/event-epic-conference-singapore/?{{my.utm}}" 
-               target="_blank" 
-               style="display:inline-block; padding:12px 24px; font-family: 'Inter', helvetica, arial, sans-serif; font-size:18px; font-weight:600; color:#171321; background-color:#A989F5; border-radius:4px; text-decoration:none; border:1px solid #A989F5; line-height: 100%;">
-              Register now
-            </a>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
-```
-
-To customize: Update the URL, button text, and colors as needed.
+1. Always build from a template, rather than from cloning
+2. Utilize the saved modules from the folders, rather than building from scratch where possible. If you have a new module in mind, ask @aklatzkin or @cbaun for support.
+3. Ensure you're using the right modules for footer & hero based on if you're using Marketo vs. Iterable:
+  - The Iterable version will have {{utm}}, {{email}}, {{unsubscribeUrl}}, {{viewInBrowserUrl}}
+  - The Marketo version will have {{my.utm}}, {{my.email address}}, {{system.unsubscribeLink}}, {{system.viewasWebPageLink}}
+4. Always ensure you update the email details (subject line and preheader text only) within the email. This shows up in the title & preview text of the email
+<img src="~/content/handbook/marketing/marketing-operations/beefree/Screenshot 2025-10-06 at 5.19.51 PM.png">
+5. If you have one main CTA link in the email, use a token for the link (i.e. https://{{my.LandingPageURL}}?lb_email={{lead.email address}}&{{my.utm}} for marketo for scalability)
+6. Ensure that any links are correct on both the desktop and mobile versions
+7. If you're using arrows or checkmarks as bullet points, set these to bullets on the mobile version.
+8. For events, tokenize as much of the email as you can for scalability. 
+9. Once you add the email to marketo or Iterable:
+  - Update the text only version of the email
+  - Ensure any tokens are copied over correctly, including:
+    - Unsub links: {{system.unsubscribeLink}} for Marketo or {{unsubscribeUrl}} for Iterable
+    - View as web page links {{system.viewAsWebpageLink}} for Marketo or {{viewInBrowserUrl}}
+  - Ensure subject line and preheader text are reflected 
+    - For Marketo, ensure these details are filled out: <img src="content/handbook/marketing/marketing-operations/beefree/Screenshot 2025-10-07 at 2.10.59 PM.png>
+    - For Iterable: ensure these details are filled out: <img src="content/handbook/marketing/marketing-operations/beefree/Screenshot 2025-10-07 at 2.12.58 PM.png">
