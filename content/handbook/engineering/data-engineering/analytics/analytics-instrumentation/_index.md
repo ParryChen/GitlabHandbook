@@ -5,10 +5,19 @@ description: "The Analytics Instrumentation group work on feature enhancements a
 
 ## Vision
 
-The Analytics Instrumentation Group is part of the Analytics section. Our group focuses on providing GitLab's team with data-driven product insights to build a better GitLab.
+The Analytics Instrumentation Group is part of the Analytics section.
+Our group focuses on:
+    1. Empowering internal teams within Gitlab with data-driven product insights to build a better GitLab.
+    2. Help evolve Gitlab's product offerings to include usage based services that align costs with customer value.
+
 To do this, we build data collection and analytics tools within the GitLab product in a privacy-focused manner.
+
 Insights generated from Analytics Instrumentation enable us to identify the best places to invest people and resources, what product categories mature faster, where our user experience can be improved, and how product changes impact the business.
-You can learn more about what we're building next on the [Analytics Instrumentation Direction page](https://about.gitlab.com/direction/monitor/analytics-instrumentation/).
+
+The billing events collected by the Analytics Instrumentation tooling enables Gitlab to provide robust usage metering capabilities across Gitlab's product portfolio.
+
+You can learn more about the overall direction of our team from the [Analytics Instrumentation Direction page](https://about.gitlab.com/direction/monitor/analytics-instrumentation/).
+You can learn about our team's roadmap from the [Analytics Instrumentation wiki page](https://gitlab.com/groups/gitlab-org/analytics-section/analytics-instrumentation/-/wikis/Analytics-Instrumentation-Direction-and-Roadmap)
 
 ## How we work
 
@@ -29,9 +38,13 @@ If you have any questions start by @ mentioning the product manager for the Anal
 
 We provide the tooling to allow for instrumentation of product usage events across GitLab's services through a system we call internal events which uses the [Snowplow event collection infrastructure](https://snowplow.io/) under the hood.
 A list of all instrumented events can be found in our [metrics dictionary](https://metrics.gitlab.com/snowplow).
-It is the responsibility of each engineering group to create and maintain their own events as those are domain specific, but Analytics Instrumentation is always willing to help on those issues be it via pair programming or our [office hours](https://docs.google.com/document/d/13GHTIfaPTHKh_eYXAhhCyYHHisZQvKlVNqhlo6EyqbE).
+It is the responsibility of each engineering group to create and maintain their own events as those are domain specific, but Analytics Instrumentation is always willing to help on those issues be it via pair programming or code reviews.
 
 We are actively monitoring the overall health of internal events via [Monte Carlo alerts and Tableau dashboards](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/monitoring_troubleshooting/#snowplow).
+
+### Billing Events
+
+We provide tooling to allow for emitting billing events across Gitlab's services, also via the internal events system. You can find more details about the Usage Billing documentation [here](https://docs.google.com/document/d/1uJXz4PaRysMPS6yAo8V9W_gOFp4qb27a-q0VYGz1-04/edit?tab=t.0#heading=h.wgt8cuxlxai7).
 
 ### Service Ping Metrics
 
@@ -112,7 +125,7 @@ Our team use the following workflow stages defined in the [Product Development F
 #### Build stage
 
 | Label | Usage |
-| -- | -- | -- |
+|--|--|
 | `~"workflow::planning breakdown"` | Applied by the Product Manager for Engineers to begin breaking down issues and [adding estimates](#estimation). |
 | `~"workflow::ready for development"` |  Applied by either Engineering or Product Manager after an issue has been broken down and scheduled for development. |
 | `~"workflow::in dev"` | Applied by the Engineer after work (including documentation) has begun on the issue. An MR is typically linked to the issue at some point throughout this stage. |
@@ -121,18 +134,24 @@ Our team use the following workflow stages defined in the [Product Development F
 | `~"workflow::complete"` | Applied by the Engineer after all MRs have merged and the issue has been verified. At this step, the issue should also be closed. |
 | `~"workflow::blocked"` | Applied by any team member if at any time during development the issue is blocked. For example: technical issue, open question to PM or PD, cross-group dependency. |
 
-### OKRs & Epics
-
-Analytics Instrumentation uses [OKRs](/handbook/company/okrs/) to plan quarterly goals and direct prioritization.
-To make key results present in daily prioritization we create an epic for every objective or key result, like in the [FY25Q2 OKRs](https://gitlab.com/gitlab-com/gitlab-OKRs/-/work_items/6893).
-Our long term roadmap is written down on our [direction page](https://about.gitlab.com/direction/monitor/analytics-instrumentation/).
-
 ### Issue boards
 
 We use issue boards to track issue progress on a daily basis. Issue boards are our single source of truth for the status of our work. Issue boards should be viewed at the highest group level for visibility into all nested projects in a group.
 
 - [**Analytics Instrumentation Issue Board - Current Milestone**](https://gitlab.com/groups/gitlab-org/-/boards/5071664?milestone_title=Started)
 - [**Analytics Instrumentation Issue Board _- by milestone_**](https://gitlab.com/groups/gitlab-org/-/boards/2774881?scope=all&not[label_name][]=product%20work&not[label_name][]=Technical%20Writing&not[label_name][]=UX)
+
+### Issue Labels
+
+We use the following labels to track epics and issues under each of our goals from our product direction. Every Issue or Epic we work on shall have at least one of the following labels to indicate how it contributes to our overall goals.
+
+| Goals from Product Direction | Label |
+| -- | -- |
+| Easy Instrumentation |  `~"Analytics Instrumentation::Easy Instrumentation"` |
+| Broaden Instrumentation Coverage |  `~"Analytics Instrumentation::Broaden Instrumentation Coverage"` |
+| Deepen Instrumentation Adoption |  `~"Analytics Instrumentation::Deepen Instrumentation Adoption"` |
+| Data Quality |  `~"Analytics Instrumentation::Data Quality"` |
+| Engineering & Tech Debt |  `~"Analytics Instrumentation::Engineering & Tech Debt"` |
 
 ### Picking something to work on
 
@@ -181,7 +200,7 @@ We orient our planning around the code-cut off as the last day of the milestone
 
 - **Timeline**: 2 weeks prior to code cut-off in month N
 
-- **Tasks**:
+##### Tasks
 
 1. Initial Planning
     1. PM: Milestone planning issue gets created ([example](https://gitlab.com/gitlab-org/analytics-instrumentation/-/issues/623)).
@@ -203,17 +222,17 @@ We orient our planning around the code-cut off as the last day of the milestone
     1. EM: Adds issues that probably need to be carried over from the current milestone to the planning issue.
     1. EM & PM: Add or remove issues based on weights and capacity.
     1. EM: Prioritizes issues in the [Issue Board by Milestone](https://gitlab.com/groups/gitlab-org/-/boards/2774881) based on the planning issue.
+    1. PM & EM: Present the plan for the milestone in the last Analytics Instrumentation sync of the previous milestone focusing on the overall objective and themes.
 
 #### 2. Development Phase
 
-- **Timeline**:
+- **Timeline**: Monday after code cut-off in Month N to code cut-off in Month N+1
 
-- **Tasks**:
+##### Tasks
 
 1. Engineers: Work on the issues in the milestone based on the outlined priority:
     1. Engineers assign themselves to issues based on interest/experience.
-    1. If no more issues are available in the milestone, they first check if they can take over or help with problems in the milestone assigned to another engineer. Otherwise, they inform the EM, who pulls in issues from the next milestone.
-1. PM/EM: Present the plan for the milestone in the first Analytics Instrumentation sync of the new milestone focusing on the overall objective and themes.
+    2. If no more issues are available in the milestone, they first check if they can take over or help with problems in the milestone assigned to another engineer. Otherwise, they inform the EM, who pulls in issues from the next milestone.
 
 #### Milestone Capacity
 
@@ -263,7 +282,7 @@ If an initial estimate needs to be adjusted, we revise the estimate immediately 
 - [Unweighed, upcoming issues in gitlab-org](https://gitlab.com/groups/gitlab-org/-/issues?sort=created_date&state=opened&label_name[]=group::analytics+instrumentation&weight=None&milestone_title=Upcoming&not[label_name][]=product+work)
 - [Unweighed, upcoming issues in gitlab-services](https://gitlab.com/groups/gitlab-services/-/issues?sort=created_date&state=opened&label_name[]=group::analytics+instrumentation&weight=None&milestone_title=Upcoming&not[label_name][]=product+work)
 
-Issues estimation examples
+#### Issues estimation examples
 
 | Weight | Definition | Example (Engineering) |
 | ------ | ---------- | ------------------------- |
@@ -383,13 +402,32 @@ Note that the budget spend is calculated proportionally by requests failing apde
 
 ## Incidents
 
-Within Analytics Instrumentation we have an incident process that's separate to [GitLab's main incident management process](https://docs.gitlab.com/ee/operations/incident_management/slack.html#declare-an-incident), because most incidents that Analytics Instrumentation faces are not customer facing and can be resolved more effectively within the team.
+Within Analytics Instrumentation we have an incident process that is consistent with the Incident management framework defined by the [Data Governance team](/handbook/enterprise-data/data-governance/incident-management/) (Related discussion [here](https://gitlab.com/gitlab-data/analytics/-/issues/24468)).
+
 The process below outlines the different stages of the Analytics Instrumentation incident detection and resolution process and the steps to be taken by the corresponding Directly Responsible Individuals (DRIs).
 Please reach out to the [Analytics Instrumentation Group EM/PM](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/#team-members) for any recommendations to changes in the process.
 
 ### Incident Definition
 
-We define incidents as a deviation from the intended process that significantly disrupts the reporting of metrics to the point that immediate action is required. These reasons should lead to the creation of an incident:
+We define incidents as a deviation from the intended process that significantly disrupts the reporting of metrics to the point that immediate action is required.
+
+Incidents may manifest through:
+
+- **Availability Issues:** Data, dashboards, or analytics tools becoming inaccessible or unavailable to users
+- **Quality Degradation:** Data inaccuracy, corruption, validation failures, or unexpected schema changes
+- **Timeliness Violations:** Data not refreshing within expected timeframes, stale metrics, or delayed reporting
+- **Processing Failures:** Pipeline breakages, ETL/ELT job failures, model errors, or instrumentation logic failures that impact downstream processes
+- **Security Concerns:** Unauthorized data exposure, access control breaches, or data leakage
+- **Collection Disruptions:** Interruption to event tracking, data capture mechanisms, or source system failures
+
+Incident Criteria - not all issues qualify as incidents. An incident must meet one or more of these criteria:
+
+- Whether there is immediate impact on downstream models or dependencies, business operations or data consumers
+- Whether there is an SLO breach
+- Whether there is immediate action required
+- Whether there is potential for permanent data loss or corruption if not addressed immediately
+
+ These reasons should lead to the creation of an incident:
 
 1. Any SEV-1 Monte Carlo alert posted into #g_analytics_instrumentation_alerts that's not directly associated with an exisiting incident.
 1. Any disruption of event collection on our main Snowplow event collection infrastructure.
@@ -405,17 +443,32 @@ When choosing whether to declare an incident:
 1. Rather err on the side of declaring an incident even if you run the risk of it not being one. We'd rather close an incident as false positive than miss out on one.
 1. If there's an existing incident issue with the data team still follow our process and link the data team's issue in ours.
 
+### Incident Severity
+
+Incident severity is determined by evaluating three key dimensions:
+
+- Business disruption and impact
+- Data criticality and impact
+- Downstream dependencies
+
+Based on the factors above, we formulate the severity levels below:
+
+- **Sev1:** Production data pipelines failed, customer-facing teams blocked, critical business decisions cannot be made, data breach/exposure, impending or actual data loss affecting multiple systems/metrics, or moderate to severe degradation in business-critical metrics.
+
+- **Sev2:** Significant workflow disruption requiring manual workarounds, data pipeline delays impacting downstream consumers, potential security vulnerability/compliance issues, or partial system/service degradation.
+
+- **Sev3:** Inconvenience but work continues with minimal impact, non-critical data pipeline delays, internal-only data inappropriately accessed, performance degradation in development/staging environments, or minor data quality issues with known workarounds.
+
+- **Sev4:** Nice-to-have features/improvements missing, cosmetic issues, documentation updates needed, or technical debt items with no immediate operational impact.
+When in doubt between two severity levels, choose the higher one initially. Severity can be downgraded or re-classified as more information becomes available and understanding improves.
+
 ### Incident Creation
 
 _(DRI: The team/individual detecting the issue or first team member to see the
 alert)_
 
 1. Create an issue and fill all necessary information using the [Analytics Instrumentation Incident Template](https://gitlab.com/gitlab-org/gitlab/-/issues/new?issuable_template=Analytics+Instrumentation+Incident).
-1. Add appropriate label using the below guideline
-    - `~"Analytics Instrumentation::Incident-High Severity"` for impending loss of data for many metrics or moderate to severe loss in business critical metrics that have a performance_indicator_type value.
-    - `~"Analytics Instrumentation::Incident-Medium Severity"` for data delay.
-    - Add an appropriate bug severity as per the [definition](/handbook/product-development/how-we-work/issue-triage/#severity)
-    - For cases when there is minimal impact on data and manual steps or correction is needed, please raise a bug rather than an incident.
+1. Add appropriate label using the severity guideline described above.
 1. Assign the issue to [Analytics Instrumentation Group PM and EM](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/#team-members).
 1. Post in the [#g_analyze_analytics_instrumentation](https://gitlab.slack.com/archives/CL3A7GFPF) slack channel and tag [Analytics Instrumentation Group PM and EM](/handbook/engineering/data-engineering/analytics/analytics-instrumentation/#team-members).
 1. Notify these slack channels [#analytics-section](https://gitlab.slack.com/archives/C03GRURTGM9), [#data-rd-analytics](https://gitlab.slack.com/archives/C02C82WDP0U), [#data](https://gitlab.slack.com/archives/C8D1LGC23) with link to the issue.
@@ -427,12 +480,12 @@ _(DRI: To be identified by EM of the Analytics Instrumentation group)_
 
 1. DRI to work on resolving the issue as quickly as possible. The first priority is to find a fix, even if that is a temporary one, before working on a long term resolution. Our [monitoring and troubleshooting guide](./monitoring_troubleshooting.html) can be helpful here.
 1. EM to review severities assigned by detection DRI.
-1. In case of a ~"Analytics Instrumentation::Incident-High Severity" issue:
+1. In case of a ~"Severity 1" incident:
     - DRI to create a temporary channel for the incident in Slack and invite the whole group including PM and relevant stakeholders based on the incident.
     - EM (or DRI if EM not available) to announce a feature change lock specific to the analytics instrumentation group.
     - All group members concentrate on finding a fix for the issue.
     - DRI to post an update in the channel about the current status at least twice per day.
-1. In case of a ~"Analytics Instrumentation::Incident-Medium Severity" issue:
+1. In case of a ~"Severity 2" incident:
     - DRI to create a slack thread within [#g_analyze_analytics_instrumentation](https://gitlab.slack.com/archives/CL3A7GFPF) for coordination around the incident.
     - DRI to post daily updates in the channel and issue about the current status of the incident.
 1. DRI to update the incident issue with an expected resolution time as soon as one is clear.
@@ -447,8 +500,10 @@ The expected timeline for us to address incidents.
 
 | Severity | Time to mitigate (TTM)(1) | Time to resolve (TTR)(2) |
 |-|-|-|
-| `~"Analytics Instrumentation::Incident-High Severity"` | Within 24 hrs | Within 7 days |
-| `~"Analytics Instrumentation::Incident-Medium Severity"` | Within 72 hrs | Within 30 days |
+| `~"Severity 1"` | Within 24 hrs | Within 7 days |
+| `~"Severity 2"` | Within 72 hrs | Within 30 days |
+| `~"Severity 3"` | Within 7 days | Within 60 days |
+| `~"Severity 4"` | Within 1 milestone | Within 90 days |
 
 (1) - Mitigation aims to reduce further impact by investigating and addressing the cause as quickly as possible.
 
